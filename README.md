@@ -14,508 +14,387 @@ From the repository root with Python 3.12, run `python scripts/recompute_phase4_
 
 Live inference additionally requires the frozen corpus, retrieval indexes and model weights. These large artifacts are stored separately. The dataset manifest in `datasets/FROZEN_DATASET_MANIFEST.json` identifies the snapshot and checksums. With those artifacts and the Phase 4 Python environment in place, run `python web/server.py`, open `http://127.0.0.1:8765`, and wait for **Ready**. The experiment notes below describe the build and evaluation commands.
 
+Phase 1 froze the dataset. Phase 2 established the evaluation splits, passage chunking, repository-level evaluator and BM25 baseline. Phase 3 compared dense and hybrid retrieval. Phase 4 added local answer generation and evaluated whether citations supported each required fact.
 
-围绕 DSH plugin README 语料的检索实验工作目录。Phase 1 完成数据集准备与冻结；
-Phase 2 完成 evaluation set、chunking、repo-level evaluator 与 BM25 baseline；
-Phase 3A 完成 Dense Retrieval 的实现、模型选型与 dev 基准。
+On the frozen English test, the assistant answered **202 of 318 required facts** with supporting citations. Across 164 questions, macro F_ans was **0.6575**. The Phase 4B development comparison kept v1 as the default passage selector. The final audit scored v1 at 0.6551 and v2 at 0.6875, a gain of 3.24 percentage points against a 5-point adoption threshold. All generation experiments used the 4B model.
 
-> 当前阶段：**Phase 4 英文 test 生成评测已收尾（closed）**。Phase 4A 的本地 RAG CLI 可用，
-> 4B 在 36 题 held-out dev 上配对比较两种 README 选段策略；最终英文审计（修复盲评与判分假阴性）为
-> **v1 0.6551 / v2 0.6875（+3.24pp）**，未达 +5pp 阈值，默认仍为 **v1**。按更新后的范围，
-> 9B/其他候选模型的比较未执行。
-> Phase 4 英文 test（164 题）在**冻结的 4B 配置**（v1 / prompt 2600 / max_new 280）下跑完并完成逐事实判读：
-> **macro F_ans 0.6575、micro 202/318**；discovery **100/168 = 59.52%**、docQA **102/150 = 68.00%**；
-> 引用支持率 **202/219 = 92.24%**、非法引用 0；独立复算/验收 **36/36**（不加载生成模型）。
-> 详见 `reports/PHASE4B_FINAL_EN.md` 与 `reports/PHASE4_TEST_EN_REPORT.md`。
+## Experiment workspace layout
 
-## 目录结构
+The tree includes generated files from the full experiment workspace. A fresh checkout contains the code, configuration, reports and selected evaluation artifacts.
 
-```
-dsh-readme-rag/
-├── corpus/source/                  # 指向原始 snapshot（只读，不复制）
-├── configs/                        # ★ Phase 3A：模型登记表与实验配置
-│   ├── dense_models.json           #   模型/变体的 HF id、revision、前缀、pooling、max_length
-│   ├── dense_experiments.json      #   协议、选择规则、检索参数、run 清单
-│   └── generation_models.json      # ★ Phase 4A：生成模型 / revision / 解码 / 上下文与证据预算
+```text
+dsh-plugin-rag/
+├── corpus/source/                  # Read-only pointer to the source snapshot
+├── configs/                        # Model registry and experiment settings
+│   ├── dense_models.json           # Hugging Face IDs, revisions, prefixes, pooling and maximum length
+│   ├── dense_experiments.json      # Protocol, selection rules, retrieval settings and run list
+│   └── generation_models.json      # Generator revision, decoding settings and evidence budget
 ├── data/
-│   ├── processed/                  # ★ 主 corpus（24,339 条 Tier A）
+│   ├── processed/                  # Main corpus of 24,339 Tier A records
 │   │   ├── tier_a_corpus.jsonl
 │   │   ├── tier_a_manifest.jsonl
 │   │   └── tier_a_stats.json
-│   ├── holdout/                    # 不进主实验，但一条不丢
-│   │   ├── tier_b_corpus.jsonl     # 233 条
-│   │   └── excluded_corpus.jsonl   # 1 条显式排除（截断的超长 README）
-│   ├── eval/                       # ★ evaluation set（v1，只读）
-│   │   ├── eval_dev.jsonl          # 171 条，仅用于调参
-│   │   ├── eval_test.jsonl         # 164 条，锁定，只跑一次
-│   │   ├── candidates.jsonl        # 350 条候选 + 最终状态
+│   ├── holdout/                    # Records retained separately from the main experiment
+│   │   ├── tier_b_corpus.jsonl     # 233 Tier B records
+│   │   └── excluded_corpus.jsonl   # One oversized README truncated at acquisition
+│   ├── eval/                       # Original read-only evaluation set (v1)
+│   │   ├── eval_dev.jsonl          # 171 development queries for tuning
+│   │   ├── eval_test.jsonl         # 164 locked test queries
+│   │   ├── candidates.jsonl        # 350 candidates and their final status
 │   │   ├── EVAL_DATASET_MANIFEST.json
-│   │   └── work/                   # digests / 生成 / 验证 / expansion 原始产物
-│   ├── eval_reviewed/v2/           # ★ 当前使用的 qrels（dsh-readme-eval/v2）
-│   │   ├── eval_dev.jsonl          #   171 条，dev sha 1ba92e1d…
-│   │   ├── eval_test.jsonl         #   164 条（Phase 3A 未使用）
+│   │   └── work/                   # Digests, generation, validation and expansion artifacts
+│   ├── eval_reviewed/v2/           # Reviewed relevance judgments (v2)
+│   │   ├── eval_dev.jsonl          # 171 development queries, SHA prefix 1ba92e1d
+│   │   ├── eval_test.jsonl         # 164 test queries, unused in Phase 3A
 │   │   ├── EVAL_MANIFEST_V2.json
 │   │   ├── CHANGELOG.jsonl / V2_CHANGES.md / decisions_v2.csv
 │   │   └── review_changeset_5ba0b5f58683.json
-│   ├── chunks/                     # 4 个 chunk 配置（jsonl.gz + stats）
-│   ├── work/index/                 # 4 个 BM25 索引（npz + meta + vocab）
-│   └── dense/                      # ★ Phase 3A
-│       ├── embeddings/<model>/     #   分片 fp16 embeddings + manifest + 截断清单
-│       ├── index/<model>.npy|.json #   精确余弦索引 + chunk→repo→heading 映射
+│   ├── chunks/                     # Four chunk configurations with compressed JSONL and statistics
+│   ├── work/index/                 # Four BM25 indexes with metadata and vocabulary
+│   └── dense/                      # Phase 3A dense retrieval
+│       ├── embeddings/<model>/     # Sharded fp16 embeddings, manifest and truncation records
+│       ├── index/<model>.npy|.json # Exact cosine index and chunk-to-repository/heading map
 │       └── query_features_dev_v2.jsonl
 ├── datasets/FROZEN_DATASET_MANIFEST.json
-├── results/                        # sweep / test / per-query / error analysis / artifact hashes
-│   ├── phase3a/                    # ★ Phase 3A 全部结果、表、manifest、Phase 3C 候选
-│   ├── phase3b/                    # ★ Phase 3B：网格、冻结选择、4 系统 per-query、3C 候选池
-│   └── phase3c/                    # ★ Phase 3C：盲判、一致性、复评、表、manifest
-├── data/hybrid/                    # ★ Phase 3B：两路深排名缓存（100 repo + 300 chunk / query）
-├── data/index/content.sqlite       # ★ Phase 3C：按 chunk_id / repo 读取冻结正文的索引
-├── data/phase3c/                   # ★ Phase 3C：判定批次（batches/）、输出（out/）、补证据与复判
-├── data/phase3d_test/              # ★ Phase 3D：物体范围 / 继承 / 盲判 / 双判 / 裁决 / 补标
-├── results/phase3d_test/           # ★ Phase 3D：test 排名、池、qrels 复评、表、manifest
-├── results/phase4a/                # ★ Phase 4A：验收记录、可读答案、链接抽查、人工判读
-├── results/phase4b_final_en/       # ★ Phase 4B 英文最终审计：盲评包、逐事实表、分数、验收、复算
-├── results/phase4_test_en/         # ★ Phase 4 英文 test：冻结、164 份答案、逐事实判读、分数、复算、收尾
+├── results/                        # Sweeps, test results, per-query metrics, error analyses and hashes
+│   ├── phase3a/                    # Dense results, tables, manifest and Phase 3C candidates
+│   ├── phase3b/                    # Fusion grid, frozen selection, four systems and judging pool
+│   └── phase3c/                    # Blind judgments, agreement, reevaluation, tables and manifest
+├── data/hybrid/                    # Rankings from both retrievers, 100 repositories and 300 chunks per query
+├── data/index/content.sqlite       # Frozen passage text indexed by chunk ID and repository
+├── data/phase3c/                   # Judgment batches, outputs, evidence backfill and second reviews
+├── data/phase3d_test/              # Repository scope, inherited judgments, blind reviews and adjudication
+├── results/phase3d_test/           # Test rankings, pool, revised judgments, tables and manifest
+├── results/phase4a/                # Acceptance records, answers, link checks and manual review
+├── results/phase4b_final_en/       # Blind review packets, fact-level scores and independent checks
+├── results/phase4_test_en/         # Frozen inputs, 164 answers, judgments, scores and closeout
 ├── reports/
-│   ├── INSPECTION_REPORT.md        # Phase 1：数据体检与冻结
-│   ├── PHASE2_REPORT.md            # Phase 2 总报告
-│   ├── PHASE3A_REPORT.md           # ★ Phase 3A 总报告（实现、选型、结果、推荐）
-│   ├── PHASE3B_REPORT.md           # ★ Phase 3B 总报告（融合、冻结、3C 候选池）
-│   ├── PHASE3C_REPORT.md           # ★ Phase 3C 总报告（盲判、v3-dev、复评）
-│   ├── PHASE3C_REVISION_REPORT.md  # ★ Phase 3C 定向修订（docQA 对象身份、v3.1-dev）
-│   ├── PHASE3D_PROTOCOL.md         # ★ Phase 3D 冻结协议（检索前）
-│   ├── PHASE3D_TEST_REPORT.md      # ★ Phase 3D 最终 test 报告
-│   ├── PHASE4A_REPORT.md           # ★ Phase 4A 本地 RAG 问答入口（模型、预算、延迟、四类验收）
-│   ├── PHASE4A_ERRATA.md           # ★ Phase 4A 审计勘误与回归样例
-│   ├── PHASE4B_REPORT.md           # ★ Phase 4B 原始报告（评分已被修订，首页有提示）
-│   ├── PHASE4B_REVISION_REPORT.md  # ★ Phase 4B 修订：重标 72 事实、重评 72 份答案、重判默认策略
-│   ├── PHASE4B_FINAL_EN.md         # ★ Phase 4B 英文最终审计：盲评修复、逐事实复核、验收、复算、冻结判断
-│   ├── PHASE4_TEST_EN_REPORT.md    # ★ Phase 4 英文 test 生成评测：164 题、逐事实判读、错误分析、勘误与收尾
-│   ├── DENSE_BENCHMARK.md          # ★ 模型对比、系统性能、分组结果
-│   ├── DENSE_ERROR_ANALYSIS.md     # ★ BM25 vs dense 互补性与失败模式
-│   ├── EVAL_FULL_REVIEW.md         # 全量 335 条 query 人工审查材料
-│   ├── EVAL_AUDIT_REPORT.md        # 评测集审计报告（76 个 flag）
-│   ├── PHASE3_EVALUATION_PROTOCOL.md  # pooled judging / evidence 协议
-│   ├── EVAL_DECISION_LIST.md       # 62 道重点题的逐插件裁决清单
-│   ├── RESULTS_TABLES.md           # dev/test 指标表
-│   ├── ERROR_ANALYSIS.md           # BM25 失败模式
-│   └── eval_sample_for_human_review.md   # 30 条分层样本
-├── data/audit/                     # 审计导出、复核模板、judgment、manifest
+│   ├── INSPECTION_REPORT.md        # Corpus inspection and freeze
+│   ├── PHASE2_REPORT.md            # BM25 baseline and evaluation
+│   ├── PHASE3A_REPORT.md           # Dense implementation, model selection and results
+│   ├── PHASE3B_REPORT.md           # Fusion, frozen settings and candidate pool
+│   ├── PHASE3C_REPORT.md           # Blind evaluation and v3 development judgments
+│   ├── PHASE3C_REVISION_REPORT.md  # Repository identity revision and v3.1 judgments
+│   ├── PHASE3D_PROTOCOL.md         # Protocol frozen before retrieval
+│   ├── PHASE3D_TEST_REPORT.md      # Final retrieval test results
+│   ├── PHASE4A_REPORT.md           # Local RAG model, budgets, latency and four acceptance cases
+│   ├── PHASE4A_ERRATA.md           # Audit corrections and regression cases
+│   ├── PHASE4B_REPORT.md           # Original passage-selection report with superseded scores
+│   ├── PHASE4B_REVISION_REPORT.md  # Revised labels for 72 facts and rescoring of 72 answers
+│   ├── PHASE4B_FINAL_EN.md         # Final blind review, fact-level audit and selection decision
+│   ├── PHASE4_TEST_EN_REPORT.md    # English generation test, error analysis and corrections
+│   ├── DENSE_BENCHMARK.md          # Model comparisons, runtime and subgroup results
+│   ├── DENSE_ERROR_ANALYSIS.md     # Complementary retrieval results and failure modes
+│   ├── EVAL_FULL_REVIEW.md         # Review material for all 335 queries
+│   ├── EVAL_AUDIT_REPORT.md        # Evaluation audit with 76 flags
+│   ├── PHASE3_EVALUATION_PROTOCOL.md  # Pooled judging and evidence protocol
+│   ├── EVAL_DECISION_LIST.md       # Per-plugin decisions for 62 priority questions
+│   ├── RESULTS_TABLES.md           # Development and test metrics
+│   ├── ERROR_ANALYSIS.md           # BM25 failure modes
+│   └── eval_sample_for_human_review.md   # Stratified sample of 30 queries
+├── data/audit/                     # Audit exports, review templates, judgments and manifest
 ├── scripts/
 └── logs/
 ```
 
-## 快速开始
+## Build and evaluation commands
+
+These commands document the full experiment workflow, including historical one-time test runs. To verify scores from a fresh checkout, use the model-free command at the top of this README.
 
 ```bash
-# 数据集（确定性，约 6 秒）
-python scripts/refreeze_dataset.py     # 重建 24,339 并校验 lineage + 11 项检查
-python scripts/smoke_test.py           # 21 项完整性检查
+# Dataset preparation (deterministic, approximately six seconds on the experiment machine)
+python scripts/refreeze_dataset.py     # Rebuild 24,339 records and verify lineage with 11 checks
+python scripts/smoke_test.py           # Run 21 integrity checks
 
-# Phase 2
-python scripts/build_chunks.py --all   # 4 个 chunk 配置
-python scripts/build_bm25.py --all     # 4 个索引
-python scripts/run_sweep.py --stage chunking     # dev 调参（只用 dev）
+# Phase 2: BM25 baseline
+python scripts/build_chunks.py --all   # Build four passage configurations
+python scripts/build_bm25.py --all     # Build four indexes
+python scripts/run_sweep.py --stage chunking     # Tune on the development split
 python scripts/evaluate_retrieval.py --config md_cap512 \
     --queries data/eval/eval_test.jsonl --split test \
     --agg max --k1 2.0 --b 0.75 --out results/bm25_test_results.json
 
-# Phase 3A —— dense（可断点续跑；GPU 需要 workspace 内的 CUDA torch，见下）
-python scripts/benchmark_dense.py                      # 小样本吞吐/显存/外推
-python scripts/build_dense_index.py --all              # 6 个配置：embed + index + verify
-python scripts/run_phase3a.py --stage all              # 1 BM25 + 6 dense dev 评测 + 全部分析
-python scripts/smoke_test_phase3a.py                   # 完整性 / 等价性 / 精确性检查
+# Phase 3A: resumable dense indexing with CUDA-enabled PyTorch
+python scripts/benchmark_dense.py                      # Estimate throughput, GPU memory and full-run cost on a sample
+python scripts/build_dense_index.py --all              # Embed, index and verify six configurations
+python scripts/run_phase3a.py --stage all              # Evaluate one BM25 and six dense runs on development queries
+python scripts/smoke_test_phase3a.py                   # Check integrity, equivalence and exact search
 
-# Phase 3B —— hybrid（按顺序执行；全部只跑 dev）
-python scripts/freeze_hybrid_config.py                 # 先冻结配置（sha 写入 freeze 记录）
-python scripts/judgments.py                            # 修正后的已判定集合（743 对）
-python scripts/analyze_judgment_fix.py                 # 修正前后对比
-python scripts/hybridlib.py --build-cache --verify     # 两路深排名缓存 + 与 3A 校验
-python scripts/sweep_hybrid.py                         # 24 点网格 + 按预登记规则冻结选择
-python scripts/evaluate_hybrid.py                      # 4 系统并列评测 + per-query + bootstrap
-python scripts/bench_hybrid_latency.py --mode serial   # 延迟（serial / parallel 各独立进程）
-python scripts/build_phase3c_pool.py                   # 3C 候选池（溯源视图 + 盲判视图）
+# Phase 3B: hybrid retrieval (run in order on development data)
+python scripts/freeze_hybrid_config.py                 # Freeze settings and record their hash
+python scripts/judgments.py                            # Build the corrected set of 743 judged pairs
+python scripts/analyze_judgment_fix.py                 # Compare original and corrected judgments
+python scripts/hybridlib.py --build-cache --verify     # Cache both rankings and check against Phase 3A
+python scripts/sweep_hybrid.py                         # Search 24 settings and apply the preregistered rule
+python scripts/evaluate_hybrid.py                      # Compare four systems with per-query scores and bootstrap intervals
+python scripts/bench_hybrid_latency.py --mode serial   # Measure serial and parallel latency in separate processes
+python scripts/build_phase3c_pool.py                   # Build provenance and blind-review views
 python scripts/make_phase3b_tables.py
-python scripts/smoke_test_phase3b.py                   # 15 项完整性检查
+python scripts/smoke_test_phase3b.py                   # Run 15 integrity checks
 
-# Phase 3D —— test（协议冻结后只跑一次；判定输出在 data/phase3d_test/out/）
-python scripts/phase3d_freeze.py --verify                  # 先确认冻结记录完整
-python scripts/phase3d_object_scope.py --build             # 检索前：docQA 物体范围
-python scripts/phase3d_retrieve.py --build-cache           # BM25 + dense 基础排名（164 条）
-python scripts/phase3d_retrieve.py --rankings              # 三套系统逐题排名
-python scripts/phase3d_retrieve.py --verify                # 13 项排名校验
-python scripts/phase3d_inherit.py --build                  # 继承表（558 条 expansion 对账）
-python scripts/phase3d_pool.py --build                     # 2,424 pair 候选池
-python scripts/phase3d_batches.py --build                  # 96 个盲判批次
-python scripts/phase3d_ingest.py --ingest                  # 引文校验 / 合并
+# Phase 3D: historical one-time frozen test run; judgments in data/phase3d_test/out/
+python scripts/phase3d_freeze.py --verify                  # Verify the protocol freeze
+python scripts/phase3d_object_scope.py --build             # Resolve documentation query targets before retrieval
+python scripts/phase3d_retrieve.py --build-cache           # Build BM25 and dense rankings for 164 questions
+python scripts/phase3d_retrieve.py --rankings              # Rank candidates with all three systems
+python scripts/phase3d_retrieve.py --verify                # Run 13 ranking checks
+python scripts/phase3d_inherit.py --build                  # Reconcile 558 expansion records
+python scripts/phase3d_pool.py --build                     # Build the pool of 2,424 pairs
+python scripts/phase3d_batches.py --build                  # Create 96 blind-review batches
+python scripts/phase3d_ingest.py --ingest                  # Validate quotes and merge judgments
 python scripts/phase3d_recheck.py --build --ingest --agreement
-python scripts/phase3d_build_qrels.py                      # v4-test qrels
-python scripts/phase3d_evaluate.py                         # 主表 + bootstrap
-python scripts/phase3d_recompute.py                        # 独立复算
+python scripts/phase3d_build_qrels.py                      # Build v4-test judgments
+python scripts/phase3d_evaluate.py                         # Produce the main table and bootstrap intervals
+python scripts/phase3d_recompute.py                        # Recompute independently
 python scripts/make_phase3d_manifest.py
 python scripts/verify_manifest.py results/phase3d_test/PHASE3D_ARTIFACTS.json --out results/phase3d_test/PHASE3D_MANIFEST_VERIFICATION.json
 
-# 问一个新问题（冻结的 hybrid 配置）
-python scripts/query_hybrid.py --query "插件崩了 web UI，想只扫描我装的插件并隔离坏掉的那个"
+# Ask a new question with the frozen hybrid retriever
+python scripts/query_hybrid.py --query "A plugin crashed the web UI. How can I scan my installed plugins and isolate the broken one?"
 
-# Phase 4A —— 本地 RAG 问答（冻结 hybrid 检索 + 本地 Qwen3.5-4B 生成 + 可核验引用）
-python scripts/ask_readme.py --question "我想在 headless 环境里用 Gmail，有哪些 DSH 插件可选，怎么配？"
-python scripts/ask_readme.py --question "..." --json            # 完整记录（检索/证据/引用映射/耗时）
+# Phase 4A: local answers with verifiable citations
+python scripts/ask_readme.py --question "Which DSH plugins support Gmail in a headless environment, and how do I configure them?"
+python scripts/ask_readme.py --question "..." --json            # Return retrieval records, evidence, citation mapping and timings
 python scripts/ask_readme.py --questions-file results/phase4a/questions_dev.jsonl --out-dir results/phase4a/runs
-python scripts/run_phase4a_acceptance.py                        # 四类验收 + 链接复核（约 3 分钟）
-python scripts/run_phase4a_acceptance.py --only q2_repo_docqa   # 只复跑一例
+python scripts/run_phase4a_acceptance.py                        # Run four acceptance cases and link checks (about three minutes)
+python scripts/run_phase4a_acceptance.py --only q2_repo_docqa   # Rerun one case
 
-# 首次（需要网络）：下载固定 revision 的生成模型到 workspace 内 .hf-cache/
+# One-time online download of pinned model weights to .hf-cache/
 python scripts/fetch_generation_model.py
 
-# Phase 4B —— 选段策略配对实验（同一 top-10 检索、同一提示词/解码/预算）
-python scripts/build_phase4b_dev.py          # 分层抽样 + 标注，生成 dev_set.jsonl
-python scripts/freeze_phase4b.py             # 冻结 dev 集 / 指标协议 / 配置哈希
+# Phase 4B: paired selectors, with shared top ten, prompt, decoding and budget
+python scripts/build_phase4b_dev.py          # Stratify and annotate the development questions
+python scripts/freeze_phase4b.py             # Freeze questions, metrics and configuration hashes
 python scripts/run_phase4b_experiment.py --phase retrieve --prompt-budget 4000
 python scripts/run_phase4b_experiment.py --phase generate --prompt-budget 4000 --max-new-tokens 400
-python scripts/run_phase4b_experiment.py --only d4b_docqa_01   # 单题重跑（可中断续跑）
-python scripts/score_phase4b.py              # 配对评分 -> results/phase4b/SCORES.json
-python scripts/run_phase4b_regressions.py    # 4A 审计四条回归样例
-python scripts/measure_phase4b_vram.py       # 峰值显存（空卡上单独测）
+python scripts/run_phase4b_experiment.py --only d4b_docqa_01   # Resume or rerun a single question
+python scripts/score_phase4b.py              # Write paired scores to results/phase4b/SCORES.json
+python scripts/run_phase4b_regressions.py    # Run four Phase 4A audit regressions
+python scripts/measure_phase4b_vram.py       # Measure peak VRAM on an idle GPU
 
-# Phase 4B 评分修订（事后审计）：重标 + 从原始记录重评，不重跑模型
-python scripts/build_phase4b_revision.py     # 36 题 -> 72 条可判分事实 + 差异表
-python scripts/rescore_phase4b_revision.py   # 重评 72 份原始答案（含旧分数自检）
-python scripts/make_phase4b_blind_packet.py  # A/B 匿名盲评包
+# Phase 4B retrospective audit using saved answers
+python scripts/build_phase4b_revision.py     # Relabel 36 questions into 72 facts and record changes
+python scripts/rescore_phase4b_revision.py   # Rescore 72 answers and cross-check historical scores
+python scripts/make_phase4b_blind_packet.py  # Build the anonymous A/B packet
 
-# Phase 4B 英文最终审计（36 题 / 72 答案；不重跑模型）
-python scripts/build_phase4b_final_en.py           # 逐事实判定表 + 最终分数
-python scripts/rescore_phase4b_final_en.py         # 修复后的自动规则 + 规则/语义分歧
-python scripts/run_phase4b_final_en_acceptance.py  # 27 个验收用例 + 盲评包检查
-python scripts/recompute_phase4b_final_en.py       # 从已保存记录独立复算 + 跑验收（一条命令）
-python scripts/build_phase4b_zh.py           # 中文 5 题子集
+# Final English audit using 36 questions and 72 saved answers
+python scripts/build_phase4b_final_en.py           # Generate fact-level judgments and final scores
+python scripts/rescore_phase4b_final_en.py         # Compare corrected automatic rules with semantic judgments
+python scripts/run_phase4b_final_en_acceptance.py  # Run 27 acceptance cases and check the blind packet
+python scripts/recompute_phase4b_final_en.py       # Recompute and run acceptance checks from saved records
+python scripts/build_phase4b_zh.py           # Build the separate five-question Chinese subset
 
-# Phase 4 英文 test 生成评测（164 题；4B / v1 / 2600 / 280）
-python scripts/freeze_phase4_test_en.py             # 冻结题目/语料/索引/检索/模型/预算哈希
-python scripts/phase4_test_en_parity.py             # 普通 CLI vs 批处理同配置（3 道 dev）
-python scripts/phase4_test_en_verify_retrieval.py   # 实时检索与 Phase 3D 冻结排名一致（164/164）
-python scripts/freeze_rubric_test_en.py             # 生成前冻结 318 条答案级评分要点
+# English generation test: 164 questions, 4B model, v1, 2600/280 token budgets
+python scripts/freeze_phase4_test_en.py             # Freeze hashes for inputs, indexes, retrieval, model and budgets
+python scripts/phase4_test_en_parity.py             # Verify CLI and batch parity on three development questions
+python scripts/phase4_test_en_verify_retrieval.py   # Match all 164 rankings against frozen Phase 3D retrieval
+python scripts/freeze_rubric_test_en.py             # Freeze 318 required facts before generation
 python scripts/run_phase4_test_en.py --phase retrieve
 python scripts/run_phase4_test_en.py --phase generate
-python scripts/phase4_test_en_adjudicate_prepare.py # 逐题判读包 + 机械表
-python scripts/build_adjudication.py                # 合并评审 -> ADJUDICATION.jsonl
-python scripts/recompute_phase4_test_en.py          # 从已保存记录独立复算 + 36 项验收（不加载模型）
-python scripts/mark_phase4_test_en_closed.py        # 写 CLOSEOUT.json（收尾标记，核对最终数字）
+python scripts/phase4_test_en_adjudicate_prepare.py # Prepare question-level review packets and mechanical checks
+python scripts/build_adjudication.py                # Merge reviews into ADJUDICATION.jsonl
+python scripts/recompute_phase4_test_en.py          # Recompute from saved records and run 36 checks without loading the model
+python scripts/mark_phase4_test_en_closed.py        # Write CLOSEOUT.json and verify the final scores
 
-# 普通 CLI 调用实验预算（2600/280）而不是默认 7228/900
+# Use the experimental 2600/280 budget in the CLI (default 7228/900)
 python scripts/ask_readme.py --question "..." --budget-preset phase4b --json
 ```
 
-Python 3.12；Phase 2 依赖只有 `numpy` / `scipy` / `tiktoken`；Phase 3A 额外需要
-`torch`（CUDA 构建）、`transformers`、`sentence-transformers`；Phase 4A 额外需要
-`transformers`（≥5.14，支持 `Qwen3_5ForCausalLM`）与约 9.3 GB 磁盘给生成模型权重，
-不需要 `accelerate` / `bitsandbytes`。
+## Environment and offline use
 
-**Phase 3A 的 CUDA torch**：环境里的 `torch` 是 CPU 版，因此把官方
-`torch-2.13.0+cu130`（cp312/win_amd64）解包到 `.deps/torch_cu130/`，由
-`scripts/denselib.py` 在导入时前置到 `sys.path`，不改动全局 Python 环境。
-模型权重缓存在 workspace 内 `.hf-cache/`，实验自包含。详见
-`reports/PHASE3A_REPORT.md` §2。
+The experiments ran on Python 3.12. Phase 2 uses NumPy, SciPy and tiktoken. Dense retrieval adds CUDA-enabled PyTorch, transformers and sentence-transformers. Generation requires transformers 5.14 or later with support for `Qwen3_5ForCausalLM`, plus about 9.3 GB for weights. The recorded setup ran without accelerate or bitsandbytes.
 
-**离线运行（Phase 4B 修复）**：生成模型与查询编码器都按**固定 revision** 缓存在
-`.hf-cache/`，加载时优先用本地快照并带 `local_files_only`，因此断网、且**不需要**用户预设
-`HF_HOME` 或 `HF_HUB_OFFLINE` 也能跑：
+The experiment machine had a global CPU build of PyTorch. The official Windows CPython 3.12 wheel for `torch-2.13.0+cu130` was unpacked under `.deps/torch_cu130/`. During import, `scripts/denselib.py` prepends that directory to the Python search path. See section 2 of the [Phase 3A report](reports/PHASE3A_REPORT.md).
+
+The query encoder and generator load pinned local snapshots from `.hf-cache/`. Once the weights are present, the CLI runs offline with the default environment. These checks exercise both the offline path and the missing-cache message:
 
 ```bash
-python scripts/verify_offline_entry.py            # 断网（socket 全禁）+ 清空 HF_* 环境跑真实 CLI
-python scripts/verify_offline_entry.py --negative # 缓存缺失时检查报错是否给出下载命令
+python scripts/verify_offline_entry.py            # Block sockets and clear HF_* variables
+python scripts/verify_offline_entry.py --negative # Verify recovery instructions for a missing cache
 ```
 
-缓存缺失时的提示形如：
+If the generator snapshot is missing, run `python scripts/fetch_generation_model.py` once with network access, or point `HF_HOME` at a cache containing `Qwen/Qwen3.5-4B` revision `851bf6e8...`.
 
-```
-generation model weights are not in the local cache.
-  model:    Qwen/Qwen3.5-4B
-  revision: 851bf6e8...
-  fix:      python scripts/fetch_generation_model.py   (needs network, one time)
-  or point HF_HOME at an existing cache that already holds this snapshot.
-```
+## Frozen dataset and judgments
 
-## 冻结契约
+The processed corpus is `data/processed/tier_a_corpus.jsonl`. Its dataset ID is `sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c`. The dataset manifest records the checksum and expected record count. Corpus-dependent experiments call `dsrlib.load_frozen()` to verify both. A change to the processed content produces a new dataset ID and requires a new manifest and downstream runs.
 
-```python
-CORPUS = "data/processed/tier_a_corpus.jsonl"
-META   = "datasets/FROZEN_DATASET_MANIFEST.json"
-```
+Each report names its relevance judgment set (qrels). Compare systems within the same qrels version.
 
-- `dataset_id`：`sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c`
-- 只要 `dataset_id` 与 `processed_corpus.sha256` 没变，就认为后续实验用的是同一个 dataset。
-- 所有脚本启动时调用 `dsrlib.load_frozen()` 重新核验 hash 与记录数，不一致直接拒绝运行。
-- 任何处理改动导致 hash 变化都算**新 dataset**，必须更新 manifest 并重跑下游。
+- **v1** — Original read-only Phase 2 evaluation set in `data/eval/`.
+- **v2** — Development judgments for Phases 3A–3C, including 77 manual decisions and three confirmations, in `data/eval_reviewed/v2/`.
+- **v3 and v3.1** — Pooled development judgments and the targeted revision in `data/eval_reviewed/v3/` and `v3_1/`.
+- **v4-test** — Final Phase 3D judgments in `data/eval_reviewed/v4_test/`, covering 2,461 pairs, SHA `0a75d35f…f77fb`.
 
-## Qrels 版本
+## Phase 2: BM25 baseline
 
-| 版本 | 路径 | 用途 |
-|---|---|---|
-| v1 | `data/eval/` | Phase 2 原始评测集，只读 |
-| v2 | `data/eval_reviewed/v2/` | Phase 3A/3B/3C 的 dev qrels（人工裁决 77 项 + 3 项确认） |
-| v3 / v3.1 | `data/eval_reviewed/v3/`、`v3_1/` | Phase 3C 的 dev pooled 版与定向修订版 |
-| **v4-test** | `data/eval_reviewed/v4_test/` | **Phase 3D 定稿的 test qrels**（2,461 judged；sha `0a75d35f…f77fb`） |
+The 335 queries comprise 171 development and 164 test queries. Each query has 1.50 relevant repositories on average, and 24.5% have multiple relevant repositories. Development experiments compared fixed 256- and 512-token chunks with Markdown chunks capped at 512 or 1,024 tokens. They selected `md_cap512`, maximum passage-score aggregation, BM25 k1=2.0 and b=0.75.
 
-不同版本的指标**不得混在同一张表里比较**；每份报告都标注所用 qrels 版本。
+| Test subset | Recall@10 | MRR | nDCG@10 |
+|---|---:|---:|---:|
+| Overall | 0.865 | 0.796 | 0.787 |
+| Plugin discovery | 0.817 | 0.747 | 0.721 |
+| Documentation QA | 0.930 | 0.861 | 0.875 |
 
-## Phase 2 关键结果（详见 `reports/PHASE2_REPORT.md`）
+Evidence hit@10 was 0.561. Semantic discovery had recall@1 of 0.177 and recall@10 of 0.607, motivating a dense retriever for questions with little lexical overlap. [Phase 2 report](reports/PHASE2_REPORT.md)
 
-| 项 | 值 |
-|---|---|
-| eval queries | 335（dev 171 / test 164），multi-relevant 24.5%，avg 1.50 relevant/query |
-| chunking 配置 | fixed 256/512、markdown cap 512/1024，共 4 个 |
-| 选定配置 | `md_cap512` + `max` 聚合 + BM25 k1=2.0 b=0.75（仅凭 dev 选出） |
-| test overall | R@10 0.865 · MRR 0.796 · nDCG@10 0.787 |
-| test discovery | R@10 0.817 · MRR 0.747 · nDCG@10 0.721 |
-| test docQA | R@10 0.930 · MRR 0.861 · nDCG@10 0.875 |
-| evidence hit@10 | 0.561 |
+## Phase 3A: dense retrieval
 
-最弱环节是 **semantic discovery**（R@1 0.177 / R@10 0.607），lexical discovery 与 docQA 已接近饱和——
-这是 Phase 3 引入 dense / hybrid 的直接动机。
+The development benchmark compared bge-small-en-v1.5 (33M parameters, 384 dimensions), bge-m3 (568M, 1,024) and Qwen3-Embedding-0.6B (595M, 1,024). Each model encoded either the passage body alone or the body prefixed with its Markdown heading path. Scores use 171 queries and v2 judgments.
 
-## Phase 3A 关键结果（详见 `reports/PHASE3A_REPORT.md`）
+| Retriever | Recall@10 | MRR | nDCG@10 | Evidence hit@10 |
+|---|---:|---:|---:|---:|
+| BM25 | 0.866 | 0.806 | 0.799 | 0.749 |
+| Qwen, passage body | 0.702 | 0.587 | 0.583 | 0.626 |
+| Qwen, body and heading | 0.747 | 0.592 | 0.598 | 0.667 |
 
-数值取自最终运行产物 `results/phase3a/dense_qwen3_emb_06b_dev_v2.json` 与
-`..._hctx_dev_v2.json`（dev，qrels v2，171 queries，top-10 输出）。
+Qwen with headings also achieved span recall@10 of 0.656 and became the dense retriever. The lighter alternative was bge-small with headings. An earlier summary attributed the body-only scores to the best dense run. The corrected rows above use the final `dense_qwen3_emb_06b_dev_v2.json` and heading-context results under `results/phase3a/`.
 
-| 项 | 值 |
-|---|---|
-| 候选模型 | bge-small-en-v1.5 (33M/384d)、bge-m3 (568M/1024d)、Qwen3-Embedding-0.6B (595M/1024d) |
-| 表示变体 | 每个模型再加一个 "chunk 前拼接 markdown heading path" 的消融 |
-| dev（v2 qrels）BM25 | R@10 0.866 · MRR 0.806 · nDCG@10 0.799 · evidence hit@10 0.749 |
-| dev Qwen3-Embedding-0.6B（正文版） | R@10 0.702 · MRR 0.587 · nDCG@10 0.583 · evidence hit@10 0.626 |
-| **dev Qwen3-Embedding-0.6B + heading（3A 最佳 dense）** | **R@10 0.747 · MRR 0.592 · nDCG@10 0.598 · evidence hit@10 0.667 · span recall@10 0.656** |
-| 推荐 dense | **Qwen3-Embedding-0.6B + heading context**（备选 bge-small + heading，轻量档） |
-| 互补性（3A 口径，未取交集） | BM25 ∪ dense top-10 的 R@10 = **0.942**（+0.076 over BM25） |
-| 关键限定 | qrels 由 BM25 单系统成池；修正后的 dense `unjudged@10` = 0.880（3A 报告为 0.892，见 Phase 3B §2） |
+Taking the union of BM25 and dense top-ten lists yielded recall of 0.942, a gain of 0.076 over BM25. This measures the combined candidate lists before fusion. BM25 supplied the original judging pool, leaving many dense hits unjudged. Phase 3B corrected dense unjudged@10 from 0.892 to 0.880. [Phase 3A report](reports/PHASE3A_REPORT.md)
 
-> **更正记录（Phase 3B 第 1 项修正）**：本表此前把"Qwen 正文版"的数字（R@10 0.702 / nDCG@10 0.583）
-> 当作"dev 最佳 dense"写进了摘要。实际最佳是加 heading 的版本（**R@10 0.747 / nDCG@10 0.598**）。
-> 现在两行分列，数值直接取自最终运行产物。`reports/PHASE3A_REPORT.md` 与 `DENSE_BENCHMARK.md`
-> 的分模型表格本来就是两行分列的，无需改动。
-> `0.942` 是两路 top-10 并集召回，**不是**任何融合系统的实际成绩；融合成绩见下一节。
+## Phase 3B: hybrid retrieval
 
-## Phase 3B 关键结果（详见 `reports/PHASE3B_REPORT.md`）
+Repository-level weighted reciprocal rank fusion used a 24-point grid with rank constants of 10, 60 and 100 and eight weight combinations. The preregistered rule selected **rrf_k=10, w_bm25=1.5, w_dense=1.0**.
 
-| 项 | 值 |
-|---|---|
-| 融合方式 | repo 级 weighted RRF，24 点网格（rrf_k ∈ {10,60,100} × 8 组权重） |
-| 冻结配置 | **rrf_k=10, w_bm25=1.5, w_dense=1.0**（按预先写入的规则自动选出） |
-| dev hybrid | R@10 **0.914** · MRR 0.842 · nDCG@10 **0.840** · evidence hit@10 **0.825** · span recall@10 **0.801** |
-| 相对 BM25 | nDCG@10 **+0.042**，95% CI [+0.016, +0.067]；R@10 +0.048；span recall@10 +0.070 |
-| semantic discovery | nDCG@10 0.536 → **0.662**，R@10 0.623 → 0.777 |
-| 端到端延迟 | 串行 warm P50 **68.4 ms** / P95 71.6 ms（RTX 5070，含 query 编码、两路检索、融合、证据选择） |
-| Phase 3C 候选池 | 2,493 pair（704 可继承判定 + **1,789 新增待判**），另有盲判视图 |
+- On development queries, hybrid recall@10 was 0.914, MRR 0.842, nDCG@10 0.840, evidence hit@10 0.825 and span recall@10 0.801.
+- Gains over BM25 were 0.042 nDCG@10 (95% CI 0.016 to 0.067), 0.048 recall@10 and 0.070 span recall@10. For semantic discovery, nDCG@10 rose from 0.536 to 0.662 and recall@10 from 0.623 to 0.777.
+- Warm serial latency on an RTX 5070 was 68.4 ms at P50 and 71.6 ms at P95, including query encoding, both searches, fusion and evidence selection.
+- The Phase 3C pool contained 2,493 pairs, including 704 inherited judgments and 1,789 pairs sent for blind review. [Phase 3B report](reports/PHASE3B_REPORT.md)
 
-## Phase 3C 关键结果（详见 `reports/PHASE3C_REPORT.md`）
+## Phase 3C: pooled development judgments
 
-| 项 | 值 |
-|---|---|
-| 证据匹配修正 | 命中必须同时满足 **仓库身份一致 + 正文匹配**；全 dev 只有 `q-beginner-009` 结论改变 |
-| v2 修正后（对照基准） | hybrid evidence hit@10 **0.8187** / spanR@10 **0.7954**；BM25 0.7427 / 0.7252 |
-| 正文读取 | SQLite `data/index/content.sqlite`，300 chunk + 300 repo 与冻结源逐字节一致；正文取出 ~10 s → **1.5 ms** |
-| 查询入口延迟 | 问题 → 可引用证据正文 **P50 105.4 ms / P95 118.9 ms**（空闲机同命令 71.3 / 78.3 ms） |
-| 盲判 | 1,789 pair / 75 批；**引文 1,440/1,440 校验通过**；继承正例补证据 95/95 |
-| 一致性 | 10% 双判 179 条，raw 0.7933，**Cohen's κ 0.6225**；37 分歧全部裁决 |
-| v3-dev | strict relevant **260 → 466**；已判 pair 743 → **2,532**；evidence span 263 → **1,788** |
-| 新增判定 | relevant 206 / partial 483 / not_relevant 1,097 / ambiguous 3 |
-| **hybrid − BM25（v3）** | nDCG@10 **+0.0716** [+0.0480, +0.0960]；R@10 +0.0805；spanR@10 **+0.1275** |
-| **semantic discovery 反转** | v2: BM25 0.536 > dense 0.397；**v3: dense 0.626 > hybrid 0.535 > BM25 0.368** |
-| 新 relevant 归因 | 206 个中 BM25 只覆盖 66（32%），dense 覆盖 164（80%），hybrid 104（50%） |
+An evidence hit now requires both the correct repository and matching text. This changed the conclusion for one development query, `q-beginner-009`. Under corrected v2 scoring, hybrid evidence hit@10 and span recall@10 were 0.8187 and 0.7954. BM25 scored 0.7427 and 0.7252.
 
-> 结论：**冻结 hybrid 仍是默认检索器**（strict overall 最好、unjudged 最低）。
-> semantic discovery 上 dense 领先 hybrid +0.0907，但 25 条 query 的 95% CI 跨 0，
-> 因此只记为**待验证假设**、不作为路由规则（详见下方定向修订与 `PHASE3C_REVISION_REPORT.md`）。
-> 所有结论来自 dev；test 未检索。
+The SQLite content store matched the frozen source byte for byte on 300 passages and 300 repositories. Passage lookup fell from about 10 seconds to 1.5 ms. End-to-end retrieval of citable text took 105.4 ms at P50 and 118.9 ms at P95, or 71.3 and 78.3 ms on an idle machine.
 
-### Phase 3C 定向修订（v3.1-dev，详见 `reports/PHASE3C_REVISION_REPORT.md`）
+Review covered 1,789 pairs in 75 batches. All 1,440 quotations passed validation, and evidence was added to all 95 inherited positives needing it. A second review of 179 pairs yielded raw agreement of 0.7933 and Cohen's kappa of 0.6225. All 37 disagreements were adjudicated.
 
-| 项 | 值 |
-|---|---|
-| docQA 对象身份复核 | **197 条全部降级**（85 relevant + 112 partial → not_relevant） |
-| 独立交叉检查 | 0/197 是目标仓库；**仅 2/197** 提到目标全名（1 派生 + 1 对比表），逐条核对后维持；21/197 与目标同名不同 owner |
-| 开放式对照 | 3/3 题目保留 ≥2 个正例 ⇒ 规则没有过度压制多实现 |
-| v3.1-dev | strict relevant **466 → 381**，partial **489 → 377**，evidence span **1,788 → 1,401**，sha `c86b4151…` |
-| 验收 | 9/9 通过；6 处 heading 修正（4 保留集 + 2 仅审计）；正例 100% 有可定位证据 |
-| **v3.1 整体（@10）** | BM25 0.7955 / dense 0.7915 / **hybrid 0.8525**（R@10）；nDCG@10 0.7498 / 0.6462 / **0.8028** |
-| **docQA @5** | **hybrid 0.9158 > BM25 0.8924 ≫ dense 0.7232**（nDCG@5） |
-| hybrid − BM25 | nDCG@10 **+0.0531** [+0.0279, +0.0785]；R@10 +0.0570（仍显著，幅度较 v3 缩小） |
-| 修正 3C 两处结论 | `q-technical_power_user-029` 的 chr003 在 v2 已是正例（相关数 1→5，v3.1 回到 1）；semantic 路由改为**待验证假设**（dense−hybrid +0.0907，CI 跨 0） |
-| test 协议 | 草案已交付（`PHASE3C_REVISION_REPORT.md` §6），本轮不执行 test |
+- v3 expanded strict positives from 260 to 466, judged pairs from 743 to 2,532 and evidence spans from 263 to 1,788. New judgments comprised 206 relevant, 483 partial, 1,097 irrelevant and three ambiguous pairs.
+- Hybrid gained 0.0716 nDCG@10 over BM25 (95% CI 0.0480 to 0.0960), 0.0805 recall@10 and 0.1275 span recall@10. Of the 206 new positives, BM25 retrieved 66, dense 164 and hybrid 104.
+- Semantic discovery reversed order under the expanded pool. On v2, BM25 scored 0.536 and dense 0.397. On v3, dense scored 0.626, hybrid 0.535 and BM25 0.368. The dense advantage over hybrid was 0.0907 across 25 queries, with a confidence interval crossing zero. Hybrid remained the default based on overall performance and judgment coverage. [Phase 3C report](reports/PHASE3C_REPORT.md)
 
-## Phase 3D 关键结果（test，详见 `reports/PHASE3D_TEST_REPORT.md`）
+### Targeted v3.1 revision
 
-| 项 | 值 |
-|---|---|
-| 协议冻结 | `reports/PHASE3D_PROTOCOL.md` + `configs/phase3d_test.json`，检索前哈希 |
-| test | 164 条（discovery 93 / docQA 71；semantic 25），三套系统各跑一次 |
-| docQA 物体范围 | **48 identified / 23 ambiguous**；dev 校准 19/19；判定后审计 4 个正例，2 个降级 |
-| 候选池 | 2,424 pairs（继承 686 + **新增 1,738**）；池外 19 个正例全部保留 |
-| 盲判 | 96 批 / 1,738 pair；引文 **664/664** 通过；执行失败 0；证据不足 19；补证据 75/75 |
-| 双判 | 174 条（10%），raw 0.9310，**Cohen's κ 0.8048**（pass）；12 分歧全部裁决 |
-| v4-test qrels | 2,461 judged；relevant **358** / partial 259 / ambiguous 86 / not-relevant 1,758；sha `0a75d35f…f77fb` |
-| **overall 主指标** | BM25 0.7302 / dense 0.5757 / **hybrid 0.7543**（strict nDCG@task-depth） |
-| hybrid − BM25 | nDCG **+0.0242** [+0.0017, +0.0467]；R +0.0367；Evidence Hit +0.0488；Span Recall +0.0741 |
-| discovery @10 | BM25 0.6143 / dense 0.5094 / **hybrid 0.6664**；hybrid − BM25 +0.0520 [+0.0219, +0.0833] |
-| docQA @5 | **BM25 0.8819** / hybrid 0.8696 / dense 0.6626；hybrid − BM25 −0.0123（CI 跨 0） |
-| semantic discovery | dense 0.5085 > hybrid 0.4422 > BM25 0.3262；dense − hybrid +0.0663（CI 跨 0） |
-| 结论 | hybrid 仍是默认检索器（overall/discovery/证据领先）；dev 的 docQA 优势**未复现**，按协议不改配置 |
-| Phase 4 | 接入 frozen hybrid：`python scripts/query_hybrid.py --query "..." --json`；正文用 `content_store.py`；英文 test 生成评测已收尾（见下节） |
+Reviewers downgraded 197 documentation pairs (85 relevant and 112 partial) after checking repository identity. None was the requested repository. Only two mentioned its full name, in a derivative project and a comparison table respectively. Another 21 shared its name under different owners. All three open-ended control questions retained at least two positives.
 
-> 必读声明：Phase 2 已在同一 test split 报告过 BM25（v2 qrels），test 不是"首次使用"；
-> Phase 3D 是首次在统一补判后的 test qrels 上比较三套系统。本轮无人工复核。
+Strict positives fell from 466 to 381, partial judgments from 489 to 377 and spans from 1,788 to 1,401 (SHA prefix `c86b4151`). All nine checks passed. Six headings were corrected, four in retained evidence and two in audit records. Every positive had locatable evidence.
 
-## Phase 4A 关键结果（本地 RAG 问答入口，详见 `reports/PHASE4A_REPORT.md`）
+| Metric | BM25 | Dense | Hybrid |
+|---|---:|---:|---:|
+| Overall recall@10 | 0.7955 | 0.7915 | 0.8525 |
+| Overall nDCG@10 | 0.7498 | 0.6462 | 0.8028 |
+| Documentation nDCG@5 | 0.8924 | 0.7232 | 0.9158 |
 
-入口：`python scripts/ask_readme.py --question "<自然语言问题>"`（`--json` 输出完整记录）。
+Hybrid gained 0.0531 nDCG@10 over BM25 (95% CI 0.0279 to 0.0785) and 0.0570 recall@10. For `q-technical_power_user-029`, chr003 was already positive in v2. Its positive count went from one to five and back to one after revision. The semantic-routing hypothesis remained unconfirmed. Section 6 records the draft protocol for the subsequent test. [Revision report](reports/PHASE3C_REVISION_REPORT.md)
 
-| 项 | 值 |
-|---|---|
-| 检索 | **冻结** Phase 3 hybrid（rrf_k=10 / w_bm25=1.5 / w_dense=1.0 / depth 10 / ≤3 chunks per repo），权重与池深未改 |
-| 生成模型 | `Qwen/Qwen3.5-4B` @ `851bf6e8`，**bf16 无量化**，transformers + `torch 2.13.0+cu130`，greedy，`enable_thinking=false` |
-| 上下文预算 | 8192 = 证据 7228 + 生成 900 + 64 余量；单段 ≤900 tokens；证据块 12（未点名仓库）/ 16（点名仓库） |
-| 证据装配 | 按 `chunk_id` 批量读**全文**（400 字预览仅供预览）、正文去重、按预算整段取舍、**编号在选定后分配** |
-| 引用链接 | 冻结元数据生成三态：`pinned_commit` 7,009（28.8%）/ `head_only` 17,330（71.2%）/ `missing_source`；**不给 `#L` 行号**（清洗后 README 行号会错位） |
-| 链接抽查 | 12 条：`sha256` 与冻结 `readme_sha256` **12/12 一致**，引文行级覆盖 **12/12 = 1.0**；4 条 pinned 全部 `ok` |
-| 四类验收 | q1 多条件发现 **部分通过** / q2 指定仓库 **通过** / q3 跨仓库比较 **部分通过** / q4 证据不足 **通过** |
-| 引用有效性 | 4 例共 **0 个非法编号**、**0 处跨仓库归属冲突**；仍有 2 处“看到证据却答错”（q3 的 `Both …` 账户清单、q1 的“无需额外服务进程”） |
-| 延迟（warm，冷启动不计入） | 检索 72–198 ms；TTFT 4.7–17.7 s；解码 15–20 tok/s；端到端 **18–45 s** |
-| 冷启动（单独记录） | 检索器 15.1 s + 生成器 9.2 s + CUDA warm-up 16.4 s |
-| 本轮修复 | `query_hybrid.py` 的 `readme_url=None`；编码器与生成器抢显存（1.1 → 15 tok/s）；点名仓库只给 3 段导致漏答；同所有者仓库混入比较上下文 |
+## Phase 3D: frozen retrieval test
 
-> 三类问题已分开记录：**没检索到证据 0 例**、**检索到了但没选进上下文**（q1/q3 的 headless 段落）、
-> **模型看到了却答错**（2 处）。C 类只能人工判读，见 `results/phase4a/MANUAL_REVIEW.md`。
+The protocol and `configs/phase3d_test.json` were hashed before retrieval. Each system ran once on 164 queries, including 93 discovery and 71 documentation questions. The discovery set included 25 semantic queries. Phase 2 had already used this split for BM25. Phase 3D compared all three systems on the same expanded judgments for the first time.
 
-## Phase 4B 关键结果（选段策略配对实验，详见 `reports/PHASE4B_REPORT.md`）
+- Documentation scope included 48 identified targets and 23 ambiguous ones. Development calibration matched 19/19. A post-judgment audit reviewed four positives and downgraded two.
+- The 2,424-pair pool comprised 686 inherited and 1,738 new pairs. All 19 out-of-pool positives were retained. Across 96 batches, 664/664 quotations passed, all batches completed, 19 pairs lacked sufficient evidence and 75/75 backfills were completed.
+- Double review of 174 pairs yielded raw agreement of 0.9310 and kappa of 0.8048. All 12 disagreements were adjudicated. The 2,461 final judgments included 358 relevant, 259 partial, 86 ambiguous and 1,758 irrelevant pairs. Test judgments were machine-generated, with no human review.
 
-> **评分已修订（事后审计）**：旧报告的标注把不少题的事实写成了安装命令/版本号，与题意不符。
-> 修订版把 36 题重标为 72 条可独立判分的事实，并重评 72 份原始答案，结论与数字以下表为准；
-> 详见 [`reports/PHASE4B_REVISION_REPORT.md`](reports/PHASE4B_REVISION_REPORT.md) 与 `results/phase4b_revision/`。
->
-> **最终英文审计（2026-12-06）**：修复盲评 A/B 双重交换与字面串假阴性后，36 题 / 72 份答案逐事实复核为
-> 宏平均 v1 **0.6551** / v2 **0.6875（+3.24pp，未达 +5pp）**，默认仍 **v1**；验收 **28/28**、独立复算 **17/17**。
-> 详见 [`reports/PHASE4B_FINAL_EN.md`](reports/PHASE4B_FINAL_EN.md) 与 `results/phase4b_final_en/`。
-> **下表是历史修订版数字，保留对照；最终数字以本条为准。**
+| Strict nDCG | BM25 | Dense | Hybrid |
+|---|---:|---:|---:|
+| Overall at task depth | 0.7302 | 0.5757 | 0.7543 |
+| Discovery @10 | 0.6143 | 0.5094 | 0.6664 |
+| Documentation @5 | 0.8819 | 0.6626 | 0.8696 |
+| Semantic discovery | 0.3262 | 0.5085 | 0.4422 |
 
-同一份冻结 top-10 检索、同一提示词/解码/预算（2,600 token prompt、`max_new_tokens=280`），
-只比较“原版 4A 选段（v1）”与“按章节选段（v2）”，36 题 held-out dev / **72 条必答事实**：
+Hybrid gained 0.0242 overall nDCG over BM25 (95% CI 0.0017 to 0.0467), 0.0367 recall, 0.0488 evidence hit and 0.0741 span recall. The discovery nDCG gain was 0.0520 (0.0219 to 0.0833). The documentation difference of −0.0123 and the semantic dense-over-hybrid difference of 0.0663 both had intervals crossing zero. The development advantage on documentation did not replicate. Phase 4 kept the frozen hybrid retriever, exposed through `query_hybrid.py`, and read evidence with `content_store.py`. [Test report](reports/PHASE3D_TEST_REPORT.md)
 
-| 指标（修订评分） | v1（4A 选段） | v2（按章节选段） | 结论 |
-|---|---:|---:|---|
-| **宏平均 F_ans（主指标，36 题等权）** | **0.5185** | 0.4815 | v2 **−3.7pp** |
-| 微平均 F_ans（答对/事实） | 33/72 = 0.4583 | 36/72 = **0.5000** | v2 +4.2pp |
-| 事实进入 prompt | 47/72 | 50/72 | +3 |
-| 逐题 更好/持平/更差 | — | **9 / 19 / 8** | — |
-| 跨仓库归属错误 | 2 | **0** | v2 清零 |
-| 未知条件正确处理 | 0/6 | 0/6 | 都不行 |
-| 端到端 P50 / P95 | 12.29 s / 18.39 s | 13.13 s / 17.75 s | 基本持平 |
+## Phase 4A: local answers and citations
 
-分类（修订）：docqa **0.4286 → 0.5238（+9.5pp）**、comparison **0.30 → 0.40（+10pp）**、
-discovery 0.5606 → 0.5455、partial **0.8333 → 0.3333（−50pp）** —— v2 的损失全部来自“能力型/部分可答”题。
+Run `python scripts/ask_readme.py --question "How do I configure this plugin?"`. Add `--json` for retrieval, evidence, citations and timings.
 
-- **默认配置：保留 v1**（`configs/generation_models.json::selection_strategy = "v1"`）。
-  修订后 v2 的主指标反而更低，“是否切换”不再取决于 +5pp 阈值，方向本身就不支持切换。
-- 旧评分下的自检值（复算通过）：宏 v1 0.5139 / v2 0.5278，微 28/58、30/58。
-- 4A 修复：离线启动（断网 + 无 `HF_*` 变量可跑）、4 条审计勘误与回归（`reports/PHASE4A_ERRATA.md`）。
-- 峰值显存 10.89 GB / 12.79 GB；prompt 预算因此压到 2,600 token（三次预算修改都在跑批之前，
-  见 `results/phase4b/PROTOCOL_AMENDMENT_*.json`；实跑 `max_new_tokens=280` 的勘误见
-  `results/phase4b_revision/PROTOCOL_ERRATUM_BUDGET.json`）。
-- 中文 5 题子集单列（`results/phase4b_revision/zh_SCORES.md`）：宏 v1 **0.6167** / v2 0.4833。
+The retriever uses the frozen weights, returns ten repositories and keeps up to three retrieved chunks per repository. The generator is `Qwen/Qwen3.5-4B` revision `851bf6e8`, using bf16, greedy decoding, thinking disabled and PyTorch 2.13.0+cu130. The original 8,192-token context allocated 7,228 tokens to the prompt, 900 to output and 64 to reserve. Each passage was capped at 900 tokens, with up to 12 evidence blocks or 16 for a named repository.
 
-## Phase 4 英文 test 生成评测（已收尾，详见 `reports/PHASE4_TEST_EN_REPORT.md`）
+The selector fetches complete passages by chunk ID, deduplicates their text, fits whole passages into the budget and then assigns citation numbers. The 400-character retrieval previews are for inspection only. Source metadata supports `pinned_commit` (7,009 repositories, 28.8%), `head_only` (17,330, 71.2%) and `missing_source`. Cleaned text uses heading anchors because line numbers can differ from the source. All 12 sampled links matched their frozen README hashes and covered the quoted lines. All four sampled pinned links passed.
 
-164 道英文 test 题，冻结配置：frozen hybrid + **v1** 选段 + `Qwen/Qwen3.5-4B@851bf6e8`
-（bf16、greedy、thinking off），`prompt_budget=2600` / `max_new_tokens=280`。生成前先冻结
-**318 条答案级评分要点**（164 题；87 recommendation / 65 condition / 166 fact；0 未知条件），
-生成端只读 `query_id + question`。
+The named-repository and insufficient-evidence cases passed acceptance. Multi-constraint discovery and cross-repository comparison partially passed. The four cases produced zero invalid citation numbers or cross-repository citation mapping conflicts. Two answers still misread visible evidence: a comparison merged account lists under “Both,” and a discovery answer incorrectly ruled out an extra service process. The audit found no retrieval misses in these four cases, but the selector omitted headless-operation evidence for two questions. [Manual review](results/phase4a/MANUAL_REVIEW.md)
 
-| 指标 | 值 |
-|---|---|
-| 完成 | **164/164**（0 失败、0 重试、0 非法引用） |
-| **macro F_ans（主）** | **0.6575** |
-| 微平均 | **202/318 = 0.6352** |
-| plugin_discovery | macro 0.6398；**100/168 = 59.52%**（constrained 22/61 = 36.07%） |
-| documentation_qa | macro 0.6808；**102/150 = 68.00%** |
-| 引用支持率 | **202/219 = 92.24%**（分母＝已表达事实） |
-| 无依据/错误额外断言 | 24 条 |
-| 截断（280） | 73/164 = 44.5% |
-| 延迟（预热） | 生成 P50 22.3 s / P95 28.0 s；检索 0.091 s；选段 0.061 s |
-| 验收 | **36/36**（`python scripts/recompute_phase4_test_en.py`，不加载模型） |
+Warm retrieval took 72–198 ms, time to first token 4.7–17.7 s, decoding 15–20 tokens/s and end-to-end generation 18–45 s. Cold start added 15.1 s for retrieval initialization, 9.2 s for generator loading and 16.4 s for CUDA warm-up. Fixes addressed missing README URLs, GPU contention (1.1 to 15 tokens/s), inadequate named-repository context and same-owner repositories leaking into comparisons. [Phase 4A report](reports/PHASE4A_REPORT.md)
 
-- 错误主要集中在**检索/选段层**：116 条未答对事实中 87 条（75%）是 `repo_not_retrieved` 或
-  `passage_not_in_context`；生成层 12 条（10.3%）、引用不支持 17 条。
-- 用户最常遇到：①“这些片段没有说明……”的检索假阴性；②正确内容没有 `[n]` 或引到兄弟仓库；
-  ③ 280 token 截断（44.5% 的答案被截断，但核心事实常在截断前答出）。
-- 本版含两处勘误：**E1** discovery 数字统一（100/168、22/61）；**E2** OpenPencil F1 改判为内容错误。
-  详见报告 §9.1 与 `results/phase4_test_en/LEAD_AUDIT.json`。
-- **状态：已收尾（closed）**；`results/phase4_test_en/CLOSEOUT.json` 记录最终数字与哈希。
+## Phase 4B: paired passage-selection experiment
 
-## Phase 2 评测集审计（历史记录，只读）
+The two strategies shared frozen top-ten retrieval results, prompts, decoding and budgets (2,600 prompt tokens and 280 output tokens). The experiment compared the original v1 selector against the section-based v2 selector on 36 held-out development questions.
+
+**Final English audit, December 6, 2026.** After correcting an A/B label swap and literal-match false negatives, reviewers reassessed 72 answers fact by fact. Macro F_ans was **0.6551 for v1 and 0.6875 for v2**. The 3.24-point gain fell below the 5-point adoption threshold, so v1 remained the default. Acceptance passed 28/28 and independent recomputation passed 17/17. [Final English audit](reports/PHASE4B_FINAL_EN.md)
+
+**Scoring history.** Some original labels rewarded installation commands or version numbers that the questions did not ask for. An intermediate revision defined 72 independently scorable facts and rescored the saved answers. The table records that intermediate audit so readers can interpret the earlier reports.
+
+| Intermediate measure | v1 | v2 |
+|---|---:|---:|
+| Macro F_ans, equal weight per question | 0.5185 | 0.4815 |
+| Correct facts | 33/72 | 36/72 |
+| Required facts present in the prompt | 47/72 | 50/72 |
+| Cross-repository attribution errors | 2 | 0 |
+| Unspecified conditions handled correctly | 0/6 | 0/6 |
+| End-to-end P50 / P95 | 12.29 / 18.39 s | 13.13 / 17.75 s |
+
+Under intermediate scoring, v2 improved nine questions, tied on 19 and regressed on eight. Documentation scores rose from 0.4286 to 0.5238 and comparisons from 0.30 to 0.40. Discovery fell from 0.5606 to 0.5455 and partially answerable capability questions from 0.8333 to 0.3333. The intermediate audit also retained v1. Recomputing the original scoring reproduced macro values of 0.5139 and 0.5278 and micro counts of 28/58 and 30/58. The separate five-question Chinese subset scored 0.6167 and 0.4833 under revised scoring. [Revision report](reports/PHASE4B_REVISION_REPORT.md)
+
+The 4A regressions cover offline startup and four audit corrections. Peak VRAM reached 10.89 of 12.79 GB. Three pre-run budget amendments are recorded under `results/phase4b/PROTOCOL_AMENDMENT_*.json`. The corrected output budget is documented in `results/phase4b_revision/PROTOCOL_ERRATUM_BUDGET.json`. [Phase 4A errata](reports/PHASE4A_ERRATA.md)
+
+## Phase 4: frozen English generation test
+
+The frozen hybrid retriever, v1 selector and 4B model answered 164 English questions with greedy bf16 decoding, thinking disabled and 2,600/280 token budgets. Before generation, the rubric froze 318 required items: 87 recommendations, 65 conditions and 166 facts, with zero unknown conditions. Generation received only the question ID and text.
+
+| Measure | Result |
+|---|---:|
+| Completed | 164/164, zero failures or retries |
+| Macro F_ans | 0.6575 |
+| Micro F_ans | 202/318 (63.52%) |
+| Discovery | Macro 0.6398, 100/168 facts (59.52%) |
+| Constrained discovery | 22/61 facts (36.07%) |
+| Documentation QA | Macro 0.6808, 102/150 facts (68.00%) |
+| Citation support among expressed facts | 202/219 (92.24%) |
+| Invalid citation numbers | 0 |
+| Unsupported or incorrect extra assertions | 24 |
+| Answers reaching the 280-token limit | 73/164 (44.5%) |
+| Warm generation P50 / P95 | 22.3 / 28.0 s |
+| Retrieval / passage selection | 0.091 / 0.061 s |
+| Independent checks from saved records | 36/36 |
+
+Of 116 missed facts, 87 (75%) traced to a missing repository or a passage omitted from the prompt. Generation accounted for 12 (10.3%) and unsupported citations for 17. Typical failures included claims that information was absent, missing citation markers and references to sibling repositories. Answers frequently reached the token cap after stating their main facts.
+
+The final audit reconciled the discovery counts and reclassified OpenPencil F1 as a content error. See section 9.1 and `results/phase4_test_en/LEAD_AUDIT.json`. Final numbers and hashes are in `results/phase4_test_en/CLOSEOUT.json`. [English test report](reports/PHASE4_TEST_EN_REPORT.md)
+
+## Phase 2: evaluation-set audit
 
 ```bash
-python scripts/audit_stats.py              # 自动统计 + pooling 模拟
-python scripts/build_audit_inputs.py       # 14 个审计批次
-python scripts/merge_audit.py              # 合并 agent 判断（335/335）
-python scripts/export_eval_review.py       # 全量导出 MD + JSONL
-python scripts/make_review_template.py     # 人工复核 CSV
-python scripts/verify_audit_exports.py     # 19 项独立校验
-python scripts/make_audit_manifest.py      # 交付 manifest
+python scripts/audit_stats.py              # Compute statistics and simulate pooling
+python scripts/build_audit_inputs.py       # Build 14 audit batches
+python scripts/merge_audit.py              # Merge judgments for all 335 queries
+python scripts/export_eval_review.py       # Export Markdown and JSONL
+python scripts/make_review_template.py     # Generate the human-review CSV
+python scripts/verify_audit_exports.py     # Run 19 independent checks
+python scripts/make_audit_manifest.py      # Build the delivery manifest
 ```
 
-| 项 | 值 |
-|---|---|
-| 导出 | 335 条（dev 171 / test 164），校验 19/19 通过 |
-| 被标记 query | 73（21.8%），76 个 flag，62 条建议人工复核 |
-| 主要问题 | `query_evidence_mismatch` 20、`answer_leakage` 18（全部在 lexical 子类）、`multi_constraint_mismatch` 13 |
-| Repo 满足度 | 502 个 relevant 中 446 full / 55 partial / 1 insufficient |
-| Pooling bias | 4 个 BM25 配置池并集仅 21 repo/query；单配置漏 11.6%–20.1% gold |
-| Evidence 缺口 | evidence 仅覆盖 seed repo，167 个 expansion relevant repo 无 span |
+The audit exported all 335 queries (171 development, 164 test) and passed 19 independent checks. It flagged 73 queries (21.8%) with 76 issues and recommended 62 for human review. Frequent flags included 20 query/evidence mismatches, 18 answer leaks (all lexical) and 13 multi-constraint mismatches.
 
-**原始 eval / qrels / corpus / BM25 结果均未修改**；所有 flag 都是建议，等待人工确认。
-人工修正通过 `apply_review_decisions.py` 生成新版本 `data/eval_reviewed/v2/`，不覆盖原文件。
-Phase 3A 使用的就是该 v2 版本（dev 部分）。
+Of 502 relevant repositories, 446 fully satisfied the query, 55 partially satisfied it and one had insufficient evidence. The union of four BM25 pools covered only 21 repositories per query. A single configuration missed 11.6%–20.1% of gold repositories. Evidence initially covered only seed repositories, leaving 167 relevant additions without spans.
 
-## 关键约定
+Reviewers treated flags as proposals. Approved decisions were applied with `apply_review_decisions.py` to create v2 under `data/eval_reviewed/v2/`. Phase 3A used its development split. The original judgments, corpus and BM25 results were preserved.
 
-1. **原始 snapshot 只读**：所有脚本只读打开源文件；`corpus/source/` 是 pointer 而非副本。
-2. **不重新分类**：记录字段原样复制，唯一例外是白名单里的 1 条显式排除（留档可逆）。
-3. **确定性**：corpus/chunk 均为规范化序列化 + 内容寻址 id；同输入重复运行字节一致。
-4. **test 锁定**：test set 只允许在配置确定后跑一次；Phase 3D 已按冻结协议执行并结束，
-   不再重跑，也不根据 test 结果调参。
-5. **流式处理**：README 正文边读边写，BM25 索引构建内存受限。
-6. **不覆盖历史产物**：每个 Phase 的新文件落在各自目录；旧 qrels 与排名不改写。
+## Experiment conventions
 
-## 已知限制
+1. Treat the source snapshot as read-only. The files in `corpus/source/` point to it.
+2. Preserve source fields and classifications. The one explicitly excluded record is retained for audit.
+3. Use canonical serialization and content-addressed IDs for repeatable corpus and chunk builds.
+4. Freeze configurations before the test run. Phase 3D completed its single protocol run. Tuning uses development data.
+5. Stream README processing and bound memory use during BM25 indexing.
+6. Write each phase to its own directory to preserve historical rankings and judgments.
 
-见各 Phase 报告末节。Phase 3D 新增：**test 上没有人工复核**（1,738 条机器判定 +
-174 条双判 κ=0.8048）；docQA 的 23 条对象歧义题允许同名多实现，已单列；
-**3 条 docQA 的 gold seed 三系统都没召回**；docQA 第 6–10 名判定覆盖仅 8%–37%，
-所以 docQA 只用 @5；池深受三系统召回限制。Phase 4 若要提高 docQA 召回，
-应先扩展池深并补判，而不是改权重或加路由。
+## Known limitations
 
-Phase 4A 新增：
-
-1. **链接只有 28.8% 能钉到 commit**：其余 17,330 个仓库冻结时没有 `commit_sha`，
-   只能用 `/blob/HEAD` 链接 + 冻结 `readme_sha256`；这不是实现问题，是抓取阶段的数据限制。
-2. **没有 `#L` 行号锚点**：语料存的是清洗后的 README（删 `<img>`、badge 行、HTML 注释），
-   行号与 GitHub 原文不一致（例：`0-0-user/dsh-plan-note` 冻结 6,843 字节 vs 原文 8,771 字节），
-   所以只给章节锚点，把精确位置交给引文本身。
-3. **4B 的输出纪律仍不稳**：长比较题会把一个仓库的清单合并成 “Both …”。
-   系统提示词已加约束，但没有根治；下一阶段需要更强模型或程序化拦截。
-4. **中文查询的检索噪声**：BM25 按 CJK 单字切分，中文问题会把大量中文 README 排到前面，
-   轮转选择因此浪费证据位。属检索层问题，按协议本轮不改权重。
-5. **延迟偏大**：长 prompt（6–7 K tokens）TTFT 12–18 s、端到端 18–45 s；
-   `flash-linear-attention` / `causal-conv1d` 在 Windows 不可装，只能走 PyTorch fallback。
-   llama.cpp + GGUF（同一权重、4-bit）是下一阶段最直接的加速路径。
-
-Phase 4B 新增：
-
-6. **生成受显存悬崖限制**：transformers 为每个 prompt 位置物化 logits
-   （`tokens × 248,320 × 2 B`），3.5 K token 时峰值已达 10.89 / 12.79 GB；
-   4.7–7.2 K token 时 TTFT 从 9 s 涨到 71 s、解码从 17 掉到 3 tok/s。
-   本轮被迫把实验 prompt 预算压到 2,600 token（4A 用到 6.9 K），两臂都只有 4–6 段证据。
-7. **只评估了 4B 上的选段**：9B 与其他候选模型未下载、未评测，本报告不能回答“换模型能带来多少”。
-8. **dev 集 40 题（36 eval + 4 debug）、全英文**，comparison/partial 为人工构造；
-   差值只能作为方向性证据，未做显著性检验。
-9. **事实按字面串判定**，同义改写会被判错，绝对分数偏低；两臂同尺，配对比较仍有效。
+- **Retrieval judgments.** The test pool used 1,738 machine judgments and 174 double reviews (kappa 0.8048). The 23 ambiguous documentation questions allowed multiple same-name implementations. All three retrievers missed the gold seed for three documentation questions. Judgment coverage at ranks 6–10 was only 8%–37%, so documentation metrics use depth five. A deeper pool with additional judgments would support a stronger recall analysis.
+- **Source links.** Only 28.8% of repositories had a commit SHA at acquisition. The other 17,330 use HEAD links and a frozen content hash. Cleaning removed images, badge lines and HTML comments. For example, the frozen `0-0-user/dsh-plan-note` README contains 6,843 bytes against 8,771 in the original. Section anchors and exact excerpts identify the evidence.
+- **Answer attribution.** Long comparisons sometimes merge repository-specific capabilities under “Both.” Stronger prompts reduced this problem but did not eliminate it.
+- **Chinese queries.** BM25 tokenizes CJK text by individual character. This can move many Chinese-language documents up the ranking and use up evidence slots in round-robin selection.
+- **Latency.** At 6,000–7,000 prompt tokens, time to first token reached 12–18 s and end-to-end latency 18–45 s. The Windows setup used the PyTorch fallback for unavailable flash-linear-attention and causal-conv1d kernels. A possible acceleration experiment is llama.cpp with 4-bit GGUF weights.
+- **GPU memory.** Transformers materialized logits at every prompt position (tokens × 248,320 × 2 bytes). At 3,500 tokens, peak usage was 10.89 of 12.79 GB. Across longer prompts of 4,700–7,200 tokens, time to first token rose from 9 to 71 s and decoding fell from 17 to 3 tokens/s. The 2,600-token experimental budget left four to six passages per arm. Phase 4A used up to 6,900 prompt tokens.
+- **Model and sample scope.** Passage selection was evaluated on the 4B model. The 9B model and other candidates were outside the final evaluation. The English development set contained 36 evaluation questions and four debug cases. Comparison and partially answerable questions were constructed manually. The paired differences are descriptive, without significance tests.
+- **Scoring.** Earlier literal-match scoring penalized paraphrases and depressed absolute scores in both arms. The final English audit reviewed the answers fact by fact to correct those false negatives.
