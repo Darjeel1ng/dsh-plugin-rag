@@ -5,7 +5,7 @@
 \title{\normalfont\normalsize\textsc{Northeastern University, Khoury College of Computer Sciences}\\[16pt]
 \horrule{0.5pt}\\[8pt]\large CS 6120 Natural Language Processing\\[4pt]
 \LARGE\bfseries\assignment\\[6pt]\normalfont\normalsize Final Project Report, December 2026\\\horrule{2pt}}
-\author{\textbf{Chao Qin}\\ \href{mailto:qin.chao@northeastern.edu}{qin.chao@northeastern.edu}\\
+\author{\textbf{Chao Qin}\\
 \href{https://github.com/Darjeel1ng/dsh-plugin-rag}{github.com/Darjeel1ng/dsh-plugin-rag}}
 \setlength{\parskip}{4pt}\setlength{\emergencystretch}{1em}\renewcommand{\ttdefault}{lmtt}
 \begin{document}
@@ -27,12 +27,12 @@ Retrieval-augmented generation conditions an answer on external documents \cite{
 
 A paired development experiment compared the original selector (v1) with a section-aware selector (v2) on 36 English questions. After a blinded semantic reassessment of the same 72 answers, mean supported-fact coverage was 0.6551 for v1 and 0.6875 for v2. The 3.24-point gain fell below the prespecified five-percentage-point adoption threshold. The English test run therefore used v1 throughout. Only this generator and selector combination received an end-to-end test score.
 
-\textbf{Running and checking the system.} From the project root, with the frozen indexes, Python environment, and model weights in place, run the command below. The JSON output exposes the answer, retrieved repositories, and citation mapping. The project \href{https://github.com/Darjeel1ng/dsh-plugin-rag#readme}{README} documents the build and evaluation commands. Run \texttt{python web/server.py} for the local demonstration at \url{http://127.0.0.1:8765}. Selecting a citation opens its frozen excerpt.
+\textbf{Running and checking the system.} From the project root, with the frozen indexes, Python environment, and model weights in place, run the command below. The JSON output exposes the answer, retrieved repositories, and citation mapping. The project \href{https://github.com/Darjeel1ng/dsh-plugin-rag#readme}{README} documents the build and evaluation commands.
 \begin{flushleft}\small\ttfamily
 python scripts/ask\_readme.py --budget-preset phase4b --json\\
 \hspace*{1em}--question "How do I install the Phone Bridge plugin?"
 \end{flushleft}
-The two displayed lines form one command. To reproduce the aggregate scores from saved judgments without loading a model, run \texttt{python} \nolinkurl{scripts/recompute_phase4_test_en.py}. The web demonstration includes a later passage-ordering experiment, described in Section~\ref{results}.
+The two displayed lines form one command. To reproduce the aggregate scores from saved judgments without loading a model, run \texttt{python} \nolinkurl{scripts/recompute_phase4_test_en.py}.
 
 \section{Data and Data Analysis}
 The November 18, 2026 snapshot contains 24,573 accepted public GitHub repository READMEs. Candidates came from \href{https://github.com/AdamPlatin123/dsh-plugin-radar}{DSH Plugin Radar}, community catalogs, and GitHub search. Tier A required a DSH manifest in the root package metadata. Tier B relied on README evidence and installation instructions. The source text belongs to the respective repository authors. The project retained 24,339 Tier A records, held out 233 Tier B records, and excluded one Tier A README truncated at acquisition. Each retained record preserves its repository identity, README URL, and content hash. Where a commit could be resolved, the manifest also identifies the revision. For the others, the frozen text is the reproducible source even if the live README changes.
@@ -76,12 +76,11 @@ Overall & 164 & 0.6575 & 202/318 & 63.52\%\\\bottomrule
 
 Of the 116 required facts that missed credit, 33 were attributed to a repository retrieval miss and 54 to a needed passage missing from the prompt. Together these account for 75\% of misses. In documentation QA alone, missing passages accounted for 35 of 48 misses. This explains how repository-level evidence hit can exceed 90\% while many configuration details still go unanswered. With a 280-token limit, 73 of 164 answers reached the cap. Their mean score was 0.621 versus 0.687 for the others. More complex questions may both require longer answers and receive lower scores, so this comparison cannot isolate the effect of the cap.
 
-\textbf{Runtime and web pilot.} After warm-up, the median retrieval time was 0.091 seconds and median generation time was 22.3 seconds. End-to-end time was 22.5 seconds at the median and 28.2 seconds at the 95th percentile. A later web pilot prioritized retrieved passages from named repositories and interleaved repositories for comparisons. Eight development questions received three configurations each. Four more received only the final configuration. For Phone Bridge, the revised answer recovered the instruction to connect the phone over USB and authorize debugging. For a comment-policy checker, it inferred that IDE integration was unsupported from an excerpt that only described harness integrations. Eligibility required the target repository to appear in the top ten. These cases describe behavior after a retrieval hit and provide no estimate of discovery accuracy.
+\textbf{Runtime.} After warm-up, the median retrieval time was 0.091 seconds and median generation time was 22.3 seconds. End-to-end time was 22.5 seconds at the median and 28.2 seconds at the 95th percentile.
 
 \clearpage\section{Conclusions and Future Work}
 Hybrid search is a reasonable default for discovery across this snapshot. Exact names remain valuable for documentation questions, especially when several authors publish similarly named plugins. The clearest next experiment is to hold the top-ten repositories, generator, and token budget fixed and vary which passages enter the prompt. Measuring support in the prompt alongside credited facts would show whether better section selection recovers installation and configuration details. A separate evaluation should include naturally occurring questions, human judgments of citation support, and cases whose requested properties are undocumented. The English test rubric contained no explicit unknown-condition items, so it cannot measure how reliably the assistant abstains.
 
-\textbf{Public demonstration.} The \href{http://35.202.35.214/}{live demo} serves static files over HTTP from a CPU-only Google Cloud VM. Nginx forwards API calls through a reverse SSH tunnel to the local inference host. The web service loads the query encoder onto the GPU during warm-up and prepares it for the next query after generation. Two consecutive requests for the same email-plugin question returned answers and citations in 16.9 and 15.5 seconds. An earlier run took 81.3 seconds, including 57.1 seconds to move the encoder before retrieval. Duplicate server processes were also removed, so these observations do not isolate the scheduling change. The VM limits submissions to five per minute per client IP with a burst of five, and at most five concurrent submissions overall. The local GPU serves one question at a time.
 
 \begin{thebibliography}{9}\small
 \bibitem{rag} P. Lewis et al. \href{https://arxiv.org/abs/2005.11401}{Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks}. NeurIPS, 2020.

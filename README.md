@@ -3,7 +3,6 @@
 A local retrieval-augmented assistant for discovering DSH plugins and answering documentation questions with citations to frozen README passages.
 
 - [Final project report (PDF)](reports/final_project/final-report.pdf)
-- [Live web demonstration](http://35.202.35.214/) · [Run the demo locally or through the VM](web/README.md)
 - [Frozen English test results](reports/PHASE4_TEST_EN_REPORT.md)
 
 ## Reproduce the reported generation scores
@@ -12,7 +11,7 @@ From the repository root with Python 3.12, run `python scripts/recompute_phase4_
 
 ## Run inference
 
-Live inference additionally requires the frozen corpus, retrieval indexes and model weights. These large artifacts are stored separately. The dataset manifest in `datasets/FROZEN_DATASET_MANIFEST.json` identifies the snapshot and checksums. With those artifacts and the Phase 4 Python environment in place, run `python web/server.py`, open `http://127.0.0.1:8765`, and wait for **Ready**. The experiment notes below describe the build and evaluation commands.
+Live inference additionally requires the frozen corpus, retrieval indexes and model weights. These large artifacts are stored separately. The dataset manifest in `datasets/FROZEN_DATASET_MANIFEST.json` identifies the snapshot and checksums. With those artifacts and the Phase 4 Python environment in place, run `python scripts/ask_readme.py --budget-preset phase4b --question "How do I install the Phone Bridge plugin?"`. The experiment notes below describe the build and evaluation commands.
 
 Phase 1 froze the dataset. Phase 2 established the evaluation splits, passage chunking, repository-level evaluator and BM25 baseline. Phase 3 compared dense and hybrid retrieval. Phase 4 added local answer generation and evaluated whether citations supported each required fact.
 
