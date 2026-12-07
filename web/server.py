@@ -65,6 +65,7 @@ class Engine:
             self.searcher.set_dense_device("cpu")
             self.model = ask_readme.localgen.build_backend("transformers", "qwen3_5_4b")
             self.model.generate([{"role": "user", "content": "Reply with READY."}], max_new_tokens=8)
+            self.searcher.set_dense_device("cuda")
             self.state = "ready"
         except Exception:
             traceback.print_exc()
@@ -72,9 +73,13 @@ class Engine:
 
     def answer(self, question):
         from ask_readme import answer_one
-        record = answer_one(question, self.searcher, self.model, self.budget, strategy="named_hits_first",
-                            extra_instructions=WEB_DISCOVERY_GUIDANCE,
-                            named_instructions=WEB_DOCUMENTATION_GUIDANCE)
+        try:
+            record = answer_one(question, self.searcher, self.model, self.budget, strategy="named_hits_first",
+                                extra_instructions=WEB_DISCOVERY_GUIDANCE,
+                                named_instructions=WEB_DOCUMENTATION_GUIDANCE)
+        finally:
+            # Queue on the same GPU worker so the next retrieval waits its turn.
+            self.pool.submit(self.prepare_next_query)
         cited = {entry["number"] for entry in record["checks"]["citations"]}
         sources = [{key: item[key] for key in (
             "cite", "repo", "heading_path", "quote", "url", "citation_status", "commit_sha", "chunk_id"
@@ -90,6 +95,13 @@ class Engine:
                 "model": record["model"]["model"], "revision": record["model"]["revision"],
                 "config": "named_hits_first · document/discovery prompts · 2600 prompt / 280 output tokens",
                 "timings": record["timings"]}
+
+    def prepare_next_query(self):
+        try:
+            self.searcher.set_dense_device("cuda")
+        except Exception:
+            # answer_one retries placement before searching on the next request.
+            traceback.print_exc()
 
 
 class Handler(BaseHTTPRequestHandler):

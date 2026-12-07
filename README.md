@@ -3,7 +3,7 @@
 A local retrieval-augmented assistant for discovering DSH plugins and answering documentation questions with citations to frozen README passages.
 
 - [Final project report (PDF)](reports/final_project/final-report.pdf)
-- [Web demonstration instructions](web/README.md)
+- [Live web demonstration](http://35.202.35.214/) · [Run the demo locally or through the VM](web/README.md)
 - [Frozen English test results](reports/PHASE4_TEST_EN_REPORT.md)
 
 ## Reproduce the reported generation scores
