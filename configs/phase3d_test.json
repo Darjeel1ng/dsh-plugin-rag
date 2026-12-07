@@ -1,0 +1,265 @@
+{
+  "protocol_version": "phase3d-test-protocol/v1",
+  "judging_version": "phase3d-judging/v1",
+  "rubric_version": "phase3d-rubric/v1",
+  "card_schema": "phase3d-judgment/v1",
+  "created_at": "2026-12-06T06:30:00Z",
+  "status": "FROZEN BEFORE TEST RETRIEVAL",
+  "freeze_note": [
+    "Written and hashed before any test-split retrieval, judging or scoring in Phase 3D.",
+    "The only test ranking that existed before this freeze is the Phase 2 BM25 result already reported in PHASE2_REPORT.md; it is disclosed, not re-used for any choice.",
+    "Nothing in this file may be tuned on test. Any deviation is recorded in results/phase3d_test/PROTOCOL_DEVIATIONS.md."
+  ],
+
+  "scope": {
+    "split": "test",
+    "queries": 164,
+    "by_task_type": {"plugin_discovery": 93, "documentation_qa": 71},
+    "semantic_discovery": 25,
+    "qrels_input": "data/eval_reviewed/v2/eval_test.jsonl",
+    "qrels_input_sha256": "b7243585c7c88299ac50aee25b55e7c135014520518099cda14c5ea10fb31152",
+    "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "corpus_repos": 24339,
+    "chunk_config": "md_cap512",
+    "chunks": 239037,
+    "chunk_file": "data/chunks/md_cap512.jsonl.gz",
+    "chunk_file_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+    "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae",
+    "content_store": "data/index/content.sqlite",
+    "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+    "prior_test_use": "Phase 2 reported BM25 on this same test split (R@10 0.865 / MRR 0.796 / nDCG@10 0.787). Phase 3D is the first three-system comparison on a unified re-judged test qrels; test is still never used for tuning."
+  },
+
+  "systems": {
+    "bm25": {
+      "role": "lexical baseline",
+      "chunk_config": "md_cap512",
+      "k1": 2.0,
+      "b": 0.75,
+      "aggregation": "max",
+      "agg_topn": 3,
+      "index": "data/work/index/md_cap512.npz",
+      "index_sha256": "4d33f1b33758f480a55598a54096c9166360e8d38f310da510d7ed0c60b9155c",
+      "emits_repos": 10
+    },
+    "dense": {
+      "role": "semantic retriever",
+      "model_key": "qwen3_emb_06b_hctx",
+      "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "dim": 1024,
+      "max_length": 2048,
+      "doc_context": "heading_path",
+      "aggregation": "max",
+      "agg_topn": 3,
+      "index": "data/dense/index/qwen3_emb_06b_hctx.npy",
+      "index_sha256": "4262f66635eec3466d31e00f261ddf5241157d05ef40716f1ff976e7980df0dd",
+      "emits_repos": 10
+    },
+    "hybrid": {
+      "role": "frozen default retriever under test",
+      "method": "weighted reciprocal rank fusion over repository rankings",
+      "rrf_k": 10,
+      "weights": {"bm25": 1.5, "dense": 1.0},
+      "candidate_depth": 100,
+      "final_depth": 10,
+      "tie_break": ["higher fused score", "lower best single retriever rank", "lexicographically smaller repo"],
+      "reuses_base_rankings": true,
+      "config_file": "configs/hybrid_experiments.json",
+      "config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+      "selection_file": "results/phase3b/HYBRID_SELECTION.json",
+      "selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea"
+    }
+  },
+
+  "retrieval": {
+    "query_text": "the raw test question exactly as stored in v2 eval_test.jsonl; no seed, target plugin, owner, label or metadata is added to the system input",
+    "chunk_topk": 300,
+    "candidate_depth": 100,
+    "final_depth": 10,
+    "report_depth": 100,
+    "evidence_budget_chunks_per_repo": 3,
+    "evidence_selection": "union of the two retrievers' best chunks for that repo, deduplicated by chunk_id, ordered by best rank then score, capped at 3",
+    "ranking_validation": [
+      "all 164 queries present for all three systems",
+      "exactly 10 emitted repositories per query, no duplicate repo",
+      "BM25/dense deep rankings monotonic in rank and score",
+      "hybrid top-10 independently recomputed from the two saved 100-deep base rankings; must match byte for byte",
+      "every evidence chunk_id resolves in the frozen content store and belongs to the ranked repository"
+    ],
+    "save_before_judging": true
+  },
+
+  "pool": {
+    "depth_by_task": {"plugin_discovery": 10, "documentation_qa": 5},
+    "merge": "union of the three systems' emitted repositories at the task depth, deduplicated by (query_id, repo)",
+    "visibility": "full provenance (found_by, ranks, scores, seed flag) stored in the pool table; blind cards drop all of it",
+    "docqa_6_10": "docQA ranks 6-10 are not pooled and not judged; reported only as judgment coverage in the auxiliary @10 table"
+  },
+
+  "docqa_object_scope": {
+    "recorded_when": "before any test retrieval, from the question text alone",
+    "allowed_inputs": ["question_id", "question text", "frozen corpus repository names and READMEs"],
+    "forbidden_inputs": ["seed_repos", "gold labels", "system rankings", "system scores"],
+    "classes": {
+      "identified": "the question contains an exact owner/repo, or a name/alias/document title that resolves to exactly one repository in the frozen corpus",
+      "ambiguous": "no resolvable reference, or the reference resolves to two or more repositories (bare package name without owner, generic product label, unnamed 'the plugin')"
+    },
+    "resolution_method": [
+      "explicit owner/repo match on full_name",
+      "normalized basename match: lowercase, strip dsh-/dsh-plugin-/plugin-/theme- prefixes, remove spaces and punctuation",
+      "README package-name / document-title match when the basename does not resolve",
+      "a reference that matches more than one repository is ambiguous even if one of them is the benchmark seed"
+    ],
+    "identity_evidence_allowed": [
+      "same package (same repository full_name, or the README declares the same npm/package name)",
+      "verifiable alias documented by the package itself",
+      "official migration/successor that explicitly carries the target behaviour",
+      "a document that explicitly records the target plugin's behaviour"
+    ],
+    "identity_evidence_insufficient": [
+      "similar repository name",
+      "same feature category",
+      "similar implementation",
+      "highly similar README (near-duplicate sibling)"
+    ],
+    "ambiguous_queries_policy": "a document that supports a reasonable interpretation of the question and answers the asked detail may receive the matching label; these queries are kept, counted and reported separately, and the object-identified subset is reported alongside",
+    "no_question_rewriting": "owner names or gold repository names must never be inserted into the question after the fact",
+    "calibration_dev": [
+      {"query_id": "q-beginner-023", "checks": "the two sibling browser plugins must be distinguished by their configuration path; dsh-dual-browser stores its mode in plugin-data/dsh-dual-browser/settings.json while dsh-browser-mode stores browser-source.json"},
+      {"query_id": "q-devops_infra-030", "checks": "the question names dsh-plugin-store without an owner; the judge must not treat a different-owner dsh-plugin-store as the same object on name alone. The query is an object-ambiguous by missing owner."}
+    ],
+    "calibration_gate": "both dev calibration cases must pass before test judging begins; the result is saved with the protocol freeze"
+  },
+
+  "rubric": {
+    "labels": {
+      "relevant": "the core need is met and every explicit requirement in the question is supported by README text; no stated constraint is violated",
+      "partially_relevant": "the core need is supported, but at least one explicit constraint is missing from the README (or only partly met) and that constraint is not decisive; also used when the capability is documented but a decisive condition is left unstated and the document does not contradict it",
+      "not_relevant": "the candidate is a different object, or the README contradicts a necessary condition, or it only shares vocabulary / documents a different capability; the decisive mismatch must be named",
+      "ambiguous": "the document is genuinely silent on the decisive requirement, or the object identity cannot be verified at all, and nothing contradicts the need; this is NOT 'looks unrelated'"
+    },
+    "boundary_rules": [
+      "B1 explicit contradiction of a necessary condition -> not_relevant (decisive).",
+      "B2 no statement about that condition, core capability documented, condition non-decisive -> partially_relevant.",
+      "B3 no statement about a decisive condition, nothing contradicts -> ambiguous (not not_relevant).",
+      "B4 different object identity (docQA) -> not_relevant even when the README looks like a sibling; name/README similarity is not identity.",
+      "B5 open-ended discovery is judged by capability and explicit constraints; several independent implementations may all be relevant.",
+      "B6 a positive label always requires a verbatim supporting quote from the candidate repository's frozen README."
+    ],
+    "constraint_status": ["satisfied", "missing", "unconfirmed"],
+    "constraint_rule": "relevant requires every explicit constraint satisfied; any missing non-decisive constraint -> partially_relevant; any decisive unconfirmed constraint -> ambiguous"
+  },
+
+  "inheritance": {
+    "precedence": ["qrels_v2_label", "qrels_v2_revision", "phase2_expansion_v1"],
+    "filter": "strictly query_id in the 164 test queries",
+    "expected_expansion_records": {
+      "total": 558,
+      "not_relevant": 421,
+      "relevant": 73,
+      "ambiguous": 64,
+      "note": "the pre-merge Phase 2 expansion verdicts for test queries; must reconcile exactly"
+    },
+    "dedupe_key": "(query_id, repo), one final label with one winning source",
+    "out_of_pool": "existing labels outside the three-system pool are all retained, in particular positive repositories no system recalled",
+    "docqa_conflict_review": "an inherited docQA positive whose repository cannot be the plugin named by the question is blind re-reviewed under this same rubric; old label, new label and the identity basis are reported separately",
+    "evidence": "positives without a locatable span are backfilled in a dedicated evidence batch; completion rate reported; downgraded pairs have their spans removed from the positive evidence set and kept in the audit trail"
+  },
+
+  "judging": {
+    "unit": "one (query_id, repo) pair = one card",
+    "blind_card_contains": ["query_id", "query text", "candidate repo full_name", "repo description", "language", "section headings", "README excerpt", "surfaced passage", "full-README command"],
+    "blind_card_excludes": ["seed_repos", "is_seed", "historical label", "label source", "system name", "rank", "score", "found_by", "n_systems", "pool_status"],
+    "labeler": {"kind": "llm_agent", "provider": "deepseek-official", "model": "deepseek-flash"},
+    "batch_size_cards": 24,
+    "record_fields": ["schema", "pair_id", "query_id", "repo", "label", "rationale", "constraints", "object", "evidence", "context_used", "judge", "batch_id", "status"],
+    "evidence_validation": "quote must appear verbatim in the candidate repository's frozen README and inside the claimed chunk; repo identity and chunk locatability are both required; char offsets stored",
+    "failure_handling": "records with status NEEDS_RETRY are not accepted as final; the batch is retried and records deduplicated by pair_id; insufficient evidence is a separate status, not an execution failure",
+    "double_judge": {
+      "rate": 0.10,
+      "sample": "sort new pairs by sha256(pair_id + 'phase3d-recheck-2026-12-06'), take the first ceil(0.10 * N)",
+      "independence": "second judge sees the same card, never the first label or rationale",
+      "metrics": ["four-class Cohen's kappa", "raw agreement", "per-class agreement", "confusion matrix"],
+      "pass": "kappa >= 0.60",
+      "rubric_review": "0.45 <= kappa < 0.60: review rubric and rejudge affected samples",
+      "full_rejudge": "kappa < 0.45: rejudge every new pair with the revised rubric",
+      "gate": "agreement must be resolved before any system score on test is computed"
+    },
+    "adjudication": "every disagreement goes to a third judge that sees the question, the frozen README and both labels (not the rationales) and re-judges independently; its label wins and is recorded with source=adjudication",
+    "human_review": "none in this phase; the report labels every judgment as machine-made and does not claim human verification"
+  },
+
+  "analysis": {
+    "primary_depths": {"plugin_discovery": 10, "documentation_qa": 5},
+    "primary_metric_by_task": {
+      "plugin_discovery": "repo-level strict nDCG@10",
+      "documentation_qa": "repo-level strict nDCG@5"
+    },
+    "overall_primary": "macro-average over all 164 queries of repo-level strict nDCG at each query's task depth (discovery 10, docQA 5)",
+    "primary_comparison": "frozen hybrid minus BM25 on the overall primary metric",
+    "secondary_metrics": [
+      "strict Recall@1/@5/@10", "MRR", "strict nDCG@5/@10", "graded nDCG@10",
+      "lenient Recall@10", "lenient nDCG@10", "Evidence Hit@10", "Span Recall@10",
+      "Full Evidence@10", "unjudged@10", "judged pairs per query", "query count"
+    ],
+    "denominators": {
+      "strict": "only relevant repositories; ambiguous excluded from every denominator; not_relevant never scores",
+      "lenient": "relevant union partially_relevant",
+      "unjudged": "share of emitted repositories with no judgment at all; not_relevant is judged",
+      "evidence": "per query over its annotated spans; queries without spans are skipped, not scored as zero; spans of repositories not retrieved count as misses",
+      "evidence_matching": "chunk must belong to the annotated repository and contain the quote (repo identity + text), max 3 chunks per repo"
+    },
+    "auxiliary_at10": "a unified @10 table is reported for continuity with Phase 2/3A/3B/3C, with docQA ranks 6-10 judgment coverage stated explicitly",
+    "bootstrap": {"resamples": 10000, "seed": 20261205, "ci": "95% percentile", "paired_by_query": true},
+    "subsets": {
+      "semantic_discovery": "task_type=plugin_discovery and subtype=semantic (25 queries); report dense minus hybrid difference and CI",
+      "docqa_object_identified": "docQA queries whose object scope is identified; reported separately from object-ambiguous docQA",
+      "docqa_object_ambiguous": "docQA queries whose object scope is ambiguous; reported separately with its count",
+      "multi_relevant": "queries with more than one strict relevant repository"
+    },
+    "frozen_outcomes": "leading, flat or reversed results are all reported as measured; no weights, routing, pool depth or metric may be changed after seeing test results"
+  },
+
+  "qrels": {
+    "version": "dsh-readme-eval/v4-test",
+    "directory": "data/eval_reviewed/v4_test",
+    "files": ["eval_test.jsonl", "judged_pairs_v4_test.jsonl", "evidence_changes_v4_test.jsonl", "label_transitions_v4_test.jsonl", "EVAL_MANIFEST_V4_TEST.json", "V4_TEST_CHANGES.md"],
+    "acceptance": [
+      "164 queries present, ids match v2 exactly",
+      "every pooled pair has exactly one final status: relevant / partially_relevant / not_relevant / ambiguous",
+      "no duplicate (query_id, repo)",
+      "inheritance counts reconcile with 558 expansion records + v2 labels + v2 revisions",
+      "all out-of-pool inherited positives retained and traceable to source",
+      "quotes of downgraded pairs removed from the positive evidence set but kept in the transition audit",
+      "every positive has at least one locatable evidence span, or its backfill status is recorded",
+      "qrels sha256 saved in the manifest before scoring"
+    ]
+  },
+
+  "deliverables": {
+    "protocol": "reports/PHASE3D_PROTOCOL.md",
+    "config": "configs/phase3d_test.json",
+    "freeze": "results/phase3d_test/PROTOCOL_FREEZE.json",
+    "object_scope": "data/phase3d_test/object_scope/docqa_object_scope.jsonl",
+    "rankings": "results/phase3d_test/rankings/",
+    "pool": "results/phase3d_test/pool/",
+    "inheritance": "data/phase3d_test/inheritance/",
+    "judgments": "data/phase3d_test/out/",
+    "agreement": "results/phase3d_test/recheck/",
+    "qrels": "data/eval_reviewed/v4_test/",
+    "evaluation": "results/phase3d_test/",
+    "tables": "results/phase3d_test/phase3d_tables.md",
+    "report": "reports/PHASE3D_TEST_REPORT.md",
+    "manifest": "results/phase3d_test/PHASE3D_ARTIFACTS.json"
+  },
+
+  "prohibitions": [
+    "no test retrieval before this protocol is hashed",
+    "no test-based change of k1/b, model, chunking, pooling depth, RRF k, weights, evidence budget or metrics",
+    "no seed or owner injection into test questions or blind cards",
+    "no use of labels, ranks, scores or retriever identity inside blind judging",
+    "no deleting historical labels; every change is a recorded transition",
+    "no human-review claim: all judgments in this phase are machine-made"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+ "version": "phase4-test-en-lead-audit/v3",
+ "checked": {
+  "missed_facts": 116,
+  "lenient_flagged_passes_reviewed": 15,
+  "lenient_flagged_passes_current": 14,
+  "extra_claims": 24,
+  "mechanical_downgrades": 1,
+  "citation_adjustments": 2
+ },
+ "mechanical_revalidation": "Every expressed answer_sentence and every citation_supports cited_excerpt was re-checked verbatim against the answer and the cited passage by build_adjudication.py; the recompute script re-checks the same invariants.",
+ "application": "build_adjudication.py reads this file and applies every errata/override entry with an after_state (and every extra_claims_added entry) on top of the reviewer drafts, so rerunning the build reproduces the corrections even if a draft is regenerated.",
+ "errata": [
+  {
+   "id": "E1",
+   "kind": "reporting",
+   "date": "2026-12-06",
+   "what": "The report's plugin_discovery and constrained-discovery micro numbers were left over from before the q-devops_infra-011 F2 override.",
+   "before": {
+    "plugin_discovery": "101/168 = 60.12%",
+    "discovery_constrained": "23/61 = 37.70%"
+   },
+   "after": {
+    "plugin_discovery": "100/168 = 59.52%",
+    "discovery_constrained": "22/61 = 36.07%"
+   },
+   "source": "results/phase4_test_en/SCORES.json, recomputed from ADJUDICATION.jsonl",
+   "action": "report corrected (front page, summary table, subtype table, body); no adjudication change"
+  },
+  {
+   "id": "E2",
+   "kind": "adjudication",
+   "date": "2026-12-06",
+   "query_id": "q-advanced_dsh_user-022",
+   "fact_id": "F1",
+   "before": {
+    "expressed": true,
+    "citation_supports": false,
+    "verdict": "missed",
+    "error": "citation_not_supporting"
+   },
+   "after": {
+    "expressed": false,
+    "citation_supports": false,
+    "verdict": "missed",
+    "error": "generation_error"
+   },
+   "after_state": {
+    "expressed": false,
+    "citation_supports": false
+   },
+   "reason": "Content error (erratum E2): the answer says DSH must be installed globally ('Yes, you need DSH installed globally'), but the cited README makes global installation the normal path and explicitly offers `pnpm dlx` for people who prefer not to install DSH globally; the frozen accept_note excludes 'global is the only option'. The claim is therefore not expressed correctly and carries no citation.",
+   "evidence": {
+    "answer_sentence": "Yes, you need DSH installed globally before adding the OpenPencil plugin.",
+    "gold_support": "Prefer not to install DSH globally? Run the same two steps through `pnpm dlx`:",
+    "chunk_id": "md_cap512-3c2caaa86c1d44b1",
+    "accept_note": "A global install satisfies it, but saying global is the only option contradicts the passage, which offers `pnpm dlx` for people who prefer not to install DSH globally."
+   },
+   "derived_effect": {
+    "expressed": "220 -> 219",
+    "citation_support": "202/220 (91.82%) -> 202/219 (92.24%)",
+    "docqa_citation_support": "102/110 (92.73%) -> 102/109 (93.58%)",
+    "citation_not_supporting": "18 -> 17",
+    "generation_error": "11 -> 12",
+    "zero_groups": "29/3/2/6 -> 29/2/2/7",
+    "macro_micro_unchanged": "0.6575 / 202/318"
+   },
+   "source": "results/phase4_test_en/adjudication_drafts/batch_01.json (F1 expressed=false + reason); rebuild with scripts/build_adjudication.py"
+  }
+ ],
+ "post_errata": {
+  "facts": 318,
+  "answered": 202,
+  "missed": 116,
+  "expressed": 219,
+  "citation_support": "202/219 = 92.24%",
+  "errors": {
+   "passage_not_in_context": 54,
+   "repo_not_retrieved": 33,
+   "citation_not_supporting": 17,
+   "generation_error": 12
+  },
+  "zero_groups": {
+   "retrieval_only": 29,
+   "citation_only": 2,
+   "generation_only": 2,
+   "mixed": 7
+  },
+  "per_question": {
+   "perfect": 92,
+   "partial": 32,
+   "zero": 40
+  }
+ },
+ "overrides": [
+  {
+   "query_id": "q-devops_infra-011",
+   "fact_id": "F2",
+   "from": "expressed=true, citation_supports=true",
+   "to": "expressed=false, citation_supports=false, verdict=missed, error=generation_error",
+   "after_state": {
+    "expressed": false,
+    "citation_supports": false
+   },
+   "reason": "The answer says 'local capture' and no third-party relay but never states the local capture service address/port (localhost / 127.0.0.1:8098) required by the accept_note; the address half is absent.",
+   "evidence": "results/phase4_test_en/records/q-devops_infra-011.json answer, second bullet; gold support chunk md_cap512-a3263d92c54aada4"
+  }
+ ],
+ "extra_claims_added": [
+  {
+   "query_id": "q-devops_infra-011",
+   "type": "unsupported_assertion",
+   "sentence": "*   **alice/dsh-plugin-wremote**: This plugin mirrors a single window of a Windows desktop app (built for WeChat) into a DSH sidebar panel, with mouse, wheel, keyboard, and text going back to the real window [1].",
+   "reason": "The owner name is the prompt template example (alice/), not wz1184197761/dsh-plugin-wremote; the recommended repository is not resolvable as written."
+  }
+ ],
+ "downgrades": [
+  {
+   "query_id": "q-security_privacy-006",
+   "fact_id": "F2",
+   "kind": "support_repo_not_gold",
+   "support_cite_repo": "qing-gu-web/dsh-prompt-expansion",
+   "fact_repo": "cwbcheng/dsh-commandcode-provider-zdr"
+  }
+ ],
+ "adjustments": [
+  {
+   "query_id": "q-technical_power_user-014",
+   "fact_id": "F2",
+   "kind": "cited_numbers_recomputed",
+   "reviewer": [],
+   "derived": [3]
+  },
+  {
+   "query_id": "q-technical_power_user-025",
+   "fact_id": "F1",
+   "kind": "citation_from_adjacent_unit",
+   "numbers": [2, 3]
+  }
+ ],
+ "note": "Errata are applied to the adjudication drafts before the final build_adjudication.py run; the report quotes the post-errata numbers. Rerunning build_adjudication.py and recompute_phase4_test_en.py reproduces them."
+}

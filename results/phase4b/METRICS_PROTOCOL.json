@@ -1,0 +1,54 @@
+{
+  "phase": "4B",
+  "protocol_version": "phase4b-metrics/v1",
+  "written_before_running": true,
+  "scope": {
+    "model": "Qwen/Qwen3.5-4B @ 851bf6e8, bf16, greedy, enable_thinking=false (the Phase 4A verified configuration)",
+    "retrieval": "frozen Phase 3 hybrid, top-10 repositories, reused identically by both arms per question",
+    "changed_between_arms": "only rAGlib.assemble_evidence(strategy=...) — which passages are offered and in what order",
+    "unchanged_between_arms": ["retrieval results", "system prompt", "user prompt template", "decode parameters", "prompt token budget (7228)", "max_new_tokens (900)", "per-chunk token cap (900)"],
+    "excluded": "the 164-item test split; only the dev split and authored items are used"
+  },
+  "arms": {
+    "v1": "Phase 4A selection: unnamed repos contribute their frozen retrieval evidence in retriever order (<=3 chunks), named repos contribute all chunks in README order, block cap 12/16",
+    "v2": "section-aware selection: every retrieved repo's chunks are ranked by IDF-weighted question-term overlap + heading prior (install/config/usage) + install-command bonus, one best chunk per repo first, then global fill with a per-repo cap (3 unnamed / 8 named), block cap 20, same 7228-token budget"
+  },
+  "facts": {
+    "literal": {
+      "in_prompt": "normalized literal (or alias) occurs in the concatenated sent passage text",
+      "answered": "normalized literal (or alias) occurs in the answer AND at least one citation in the answer resolves to a passage of fact.repo",
+      "normalization": "lowercase, collapse whitespace, strip backticks"
+    },
+    "repo_mention": {
+      "in_prompt": "at least one sent passage belongs to fact.repo",
+      "answered": "fact.repo (full owner/name, or its unique bare name) occurs in the answer AND at least one citation resolves to a passage of fact.repo"
+    }
+  },
+  "metrics": {
+    "F_prompt": "mean over questions of (facts whose gold evidence reached the prompt / required facts)",
+    "F_ans": "mean over questions of (facts answered correctly with citation / required facts)  [PRIMARY]",
+    "citation_support_rate": "share of cited sentences where every cited passage belongs to a repository named in the sentence (or the sentence names none) and every code-ish identifier in the sentence occurs in a cited passage",
+    "cross_repo_errors": "count of attribution_conflicts + shared_claims_single_source from raglib.check_answer",
+    "unsupported_assertions": "count of uncited factual sentences (>=3 content words, no citation)",
+    "unknown_retention": "partial questions only: answer states the evidence does not cover the unknown condition and does not assert support for it",
+    "latency": "per-arm warm end-to-end P50/P95 over eval questions, TTFT P50/P95, cold start recorded separately",
+    "peak_vram_gb": "torch.cuda.max_memory_allocated after the run"
+  },
+  "per_question_reporting": ["facts_in_prompt", "facts_answered", "required_facts", "citation_support", "attribution_ok", "unknown_retained", "timings", "error_classes"],
+  "error_classes": {
+    "repo_not_retrieved": "no passage of the fact's repository is in the frozen top-10",
+    "passage_not_in_context": "repository retrieved but the fact's literal is absent from the sent passages",
+    "model_misread": "fact's passage in context, answer cites the right repo, but the required literal is missing or contradicted",
+    "over_assertion": "answer asserts a claim with no supporting passage (uncited claim or unknown condition claimed as supported)"
+  },
+  "primary_metric": "F_ans over the 36 eval questions (macro average over questions)",
+  "selection_rule": {
+    "rule": "adopt v2 as the default only if F_ans(v2) - F_ans(v1) >= +0.05 absolute AND no question category loses more than 0.05 F_ans; otherwise keep the Phase 4A v1 selector",
+    "tie_breakers_in_order": ["higher F_prompt", "fewer cross-repo errors", "lower warm end-to-end P50"]
+  },
+  "reporting_rules": {
+    "paired": "every question is reported for both arms with the same retrieval; improved/regressed/tied are counted per question using F_ans",
+    "debug_split": "the 4 debug questions are excluded from all reported numbers",
+    "manual_review": "every question whose F_ans changes between arms is read manually; machine scores and manual verdicts are reported separately"
+  }
+}

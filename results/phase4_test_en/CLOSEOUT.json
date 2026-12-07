@@ -1,0 +1,113 @@
+{
+  "phase": "phase4_test_en",
+  "status": "closed",
+  "closed_at": "2026-12-07T00:57:13Z",
+  "scope": {
+    "split": "english test",
+    "questions": 164,
+    "task_types": {
+      "plugin_discovery": 93,
+      "documentation_qa": 71
+    },
+    "system": "frozen Phase 3 hybrid + v1 evidence selection + Qwen/Qwen3.5-4B@851bf6e8",
+    "decoding": "bf16, greedy, thinking off",
+    "budget": "prompt_budget=2600, max_new_tokens=280",
+    "out_of_scope": [
+      "v2",
+      "9B",
+      "Chinese questions",
+      "frontend",
+      "deployment"
+    ],
+    "prior_use": "the same questions were used in Phase 3D retrieval evaluation; this round freezes generation performance only"
+  },
+  "final_numbers": {
+    "macro_f_ans": 0.65752,
+    "micro_f_ans": 0.63522,
+    "micro": "202/318",
+    "categories": {
+      "plugin_discovery": {
+        "macro": 0.639785,
+        "micro": "100/168"
+      },
+      "documentation_qa": {
+        "macro": 0.680751,
+        "micro": "102/150"
+      }
+    },
+    "citation_support": "202/219 = 0.9224",
+    "illegal_citations": 0,
+    "unsupported_assertions": 24,
+    "unknown_conditions": "0/0 (no doc-gap conditions in the frozen rubric)",
+    "truncated": 73,
+    "per_question": {
+      "perfect": 92,
+      "partial": 32,
+      "zero": 40
+    },
+    "errors": {
+      "repo_not_retrieved": 33,
+      "citation_not_supporting": 17,
+      "passage_not_in_context": 54,
+      "generation_error": 12
+    },
+    "latency": {
+      "generation_ms_p50": 22292.655,
+      "generation_ms_p95": 28002.732,
+      "end_to_end_sum_ms_p50": 22478.32,
+      "end_to_end_sum_ms_p95": 28167.159,
+      "cold_start": {
+        "model_load_s": 13.26,
+        "warmup_s": 15.98,
+        "note": "cold start reported separately; excluded from per-question latency"
+      }
+    }
+  },
+  "verification": {
+    "acceptance_passed": 36,
+    "acceptance_total": 36,
+    "acceptance_all_ok": true,
+    "recompute_all_checks_ok": true,
+    "recompute_model_free": true,
+    "command": "python scripts/recompute_phase4_test_en.py"
+  },
+  "errata": [
+    {
+      "id": "E1",
+      "kind": "reporting"
+    },
+    {
+      "id": "E2",
+      "kind": "adjudication"
+    }
+  ],
+  "artifacts": {
+    "report": "reports/PHASE4_TEST_EN_REPORT.md",
+    "scores": "results/phase4_test_en/SCORES.json",
+    "adjudication": "results/phase4_test_en/ADJUDICATION.jsonl",
+    "rubric": "results/phase4_test_en/RUBRIC_FROZEN.jsonl",
+    "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+    "questions_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+    "freeze": "results/phase4_test_en/FREEZE.json"
+  },
+  "expected": {
+    "questions": 164,
+    "macro_f_ans": 0.65752,
+    "micro_answered": 202,
+    "micro_required": 318,
+    "perfect": 92,
+    "partial": 32,
+    "zero": 40,
+    "discovery_answered": 100,
+    "discovery_required": 168,
+    "docqa_answered": 102,
+    "docqa_required": 150,
+    "expressed": 219,
+    "citation_support_answered": 202,
+    "citation_not_supporting": 17,
+    "generation_error": 12,
+    "truncated": 73
+  },
+  "mismatches": {},
+  "note": "Closed for the 4B/v1/2600-280 English test configuration only; the numbers are reproduced by mark_phase4_test_en_closed.py and the report quotes them."
+}

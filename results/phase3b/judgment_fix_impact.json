@@ -1,0 +1,84 @@
+{
+  "analysis_version": "phase3b-judgment-fix/v1",
+  "judged_set": {
+    "phase3a_pairs": 350,
+    "corrected_pairs": 743,
+    "added_pairs": 393,
+    "added_by_label": {
+      "not_relevant": 393
+    },
+    "added_by_source": {
+      "phase2_expansion_v1": 389,
+      "qrels_v2_revision": 4
+    },
+    "by_label_total": {
+      "not_relevant": 393,
+      "ambiguous": 84,
+      "relevant": 260,
+      "partially_relevant": 6
+    }
+  },
+  "metric_impact": {
+    "bm25": {
+      "queries": 171,
+      "unjudged@10_phase3a_judged": 0.8164,
+      "unjudged@10_corrected": 0.5988,
+      "unjudged@10_delta": -0.2175,
+      "queries_whose_unjudged_changed": 90,
+      "max_relevance_metric_drift": {
+        "ndcg@10": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0
+      },
+      "relevance_metrics_unchanged": true
+    },
+    "dense": {
+      "queries": 171,
+      "unjudged@10_phase3a_judged": 0.8918,
+      "unjudged@10_corrected": 0.8801,
+      "unjudged@10_delta": -0.0117,
+      "queries_whose_unjudged_changed": 15,
+      "max_relevance_metric_drift": {
+        "ndcg@10": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0
+      },
+      "relevance_metrics_unchanged": true
+    },
+    "rrf_equal_k60": {
+      "queries": 171,
+      "unjudged@10_phase3a_judged": 0.8398,
+      "unjudged@10_corrected": 0.7626,
+      "unjudged@10_delta": -0.0772,
+      "queries_whose_unjudged_changed": 64,
+      "max_relevance_metric_drift": {
+        "ndcg@10": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0
+      },
+      "relevance_metrics_unchanged": true
+    },
+    "hybrid_selected": {
+      "queries": 171,
+      "unjudged@10_phase3a_judged": 0.8129,
+      "unjudged@10_corrected": 0.6228,
+      "unjudged@10_delta": -0.1901,
+      "queries_whose_unjudged_changed": 87,
+      "max_relevance_metric_drift": {
+        "ndcg@10": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0
+      },
+      "relevance_metrics_unchanged": true
+    }
+  },
+  "candidate_pool": {
+    "phase3a_cards": 2052,
+    "phase3a_cards_overlapping_historical_negatives": 161,
+    "phase3a_cards_overlapping_corrected_judged_set": 163,
+    "phase3b_pool_pairs": 2493,
+    "phase3b_new_to_judge": 1789,
+    "phase3b_new_overlapping_judged": 0
+  },
+  "conclusion": "Adding historical negatives changes only the unjudged rate and the candidate list. Every relevance and evidence metric is bit-identical, because those metrics never consult negatives."
+}

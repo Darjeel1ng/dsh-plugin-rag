@@ -1,0 +1,212 @@
+{
+  "freeze_version": "phase4-test-en-freeze/v1",
+  "frozen_at": "2026-12-06T13:52:57Z",
+  "scope": {
+    "split": "test",
+    "language": "en",
+    "systems": 1,
+    "strategy": "v1",
+    "out_of_scope": [
+      "v2",
+      "9B",
+      "Chinese questions",
+      "frontend",
+      "deployment"
+    ]
+  },
+  "inventory": {
+    "questions": 164,
+    "unique_query_ids": 164,
+    "by_task_type": {
+      "plugin_discovery": 93,
+      "documentation_qa": 71
+    },
+    "expected": {
+      "plugin_discovery": 93,
+      "documentation_qa": 71,
+      "total": 164
+    },
+    "counts_match": true,
+    "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+    "eval_sha256_matches_manifest": true,
+    "manifest_records": 164,
+    "manifest_queries": 164,
+    "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "dataset_id_matches": true,
+    "non_english_question_ids": [],
+    "all_english": true
+  },
+  "parent_manifest": {
+    "eval_version": "dsh-readme-eval/v4-test",
+    "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "counts": {
+      "plugin_discovery": 93,
+      "documentation_qa": 71
+    }
+  },
+  "phase3d_frozen_inputs": {
+    "declared_queries": 164,
+    "status": "FROZEN_BEFORE_TEST_RETRIEVAL",
+    "mismatches": [],
+    "checked": [
+      {
+        "key": "corpus",
+        "sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+        "matches": true
+      },
+      {
+        "key": "chunk_file",
+        "sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+        "matches": true
+      },
+      {
+        "key": "content_store",
+        "sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+        "matches": true
+      },
+      {
+        "key": "hybrid_config",
+        "sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+        "matches": true
+      },
+      {
+        "key": "hybrid_selection",
+        "sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+        "matches": true
+      }
+    ]
+  },
+  "config": {
+    "phase": "phase4_test_en",
+    "eval": {
+      "path": "data\\eval_reviewed\\v4_test\\eval_test.jsonl",
+      "sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+      "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+      "manifest_path": "data\\eval_reviewed\\v4_test\\EVAL_MANIFEST_V4_TEST.json",
+      "manifest_sha256": "f81e3c3bd1ce7517592bbad382dda3eeaaa0ed22d04dde3b1d61bf50c3af13ce"
+    },
+    "corpus": {
+      "path": "data\\processed\\tier_a_corpus.jsonl",
+      "sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+      "chunks": "data\\chunks\\md_cap512.jsonl.gz",
+      "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+      "content_store": "data\\index\\content.sqlite",
+      "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188"
+    },
+    "retrieval": {
+      "module": "scripts/hybridlib.py",
+      "hybrid_config": "configs\\hybrid_experiments.json",
+      "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+      "selection_record": "results\\phase3b\\HYBRID_SELECTION.json",
+      "selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+      "selection_label": "bm25_x1.5",
+      "rrf_k": 10,
+      "weights": {
+        "bm25": 1.5,
+        "dense": 1.0
+      },
+      "candidate_depth": 100,
+      "final_depth": 10,
+      "aggregation": "max",
+      "evidence_budget_per_repo": 3,
+      "frozen_values": {
+        "rrf_k": 10,
+        "weights": {
+          "bm25": 1.5,
+          "dense": 1.0
+        },
+        "candidate_depth": 100,
+        "final_depth": 10,
+        "evidence_budget_per_repo": 3,
+        "aggregation": "max"
+      }
+    },
+    "selection": {
+      "strategy": "v1",
+      "expand_named": true,
+      "module": "scripts/raglib.py::assemble_evidence"
+    },
+    "generation": {
+      "model_key": "qwen3_5_4b",
+      "hf_id": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "dtype": "bfloat16",
+      "enable_thinking": false,
+      "do_sample": false,
+      "decode": {
+        "do_sample": false,
+        "temperature": null,
+        "top_p": null,
+        "top_k": null,
+        "note": "greedy decoding. Verified byte-identical generation across two separate processes for the same prompt (reports/PHASE4A_REPORT.md §4.1); the harness still records every prompt and every output so a rerun can be diffed."
+      },
+      "budget": {
+        "prompt_budget": 2600,
+        "max_new_tokens": 280,
+        "max_context_tokens": 2944,
+        "prompt_safety_margin": 64,
+        "max_chunk_tokens": 900,
+        "max_blocks": 12,
+        "max_blocks_named": 16,
+        "depth": 10,
+        "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+      }
+    },
+    "prompt": {
+      "module": "scripts/raglib.py::build_messages",
+      "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018"
+    },
+    "code": {
+      "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+      "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+      "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+      "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+      "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+      "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+      "scripts/run_phase4_test_en.py": "cd4710e43ca53881da0e40c381987dc4ff92f0cdd720ea0e27cada3ef3bf4e8e"
+    },
+    "protocol": {
+      "metric": "macro mean over questions of per-question answer-fact rate",
+      "fact_requires": "expressed AND citation-supported",
+      "judging": "model review (deepseek-flash) with rule-assisted candidate matching"
+    }
+  },
+  "param_checks": {
+    "rrf_k_10": true,
+    "weights_1.5_1.0": true,
+    "candidate_depth_100": true,
+    "final_depth_10": true,
+    "evidence_budget_3": true,
+    "selection_v1": true,
+    "expand_named": true,
+    "budget_2600_280": true,
+    "model_revision_pinned": true,
+    "bf16": true,
+    "greedy": true,
+    "thinking_off": true
+  },
+  "all_param_checks_pass": true,
+  "answers_before_rubric_freeze": 0,
+  "rubric": {
+    "path": "results\\phase4_test_en\\RUBRIC_FROZEN.jsonl",
+    "sha256": null,
+    "exists": false
+  },
+  "questions_input": {
+    "path": "results\\phase4_test_en\\inputs\\questions.jsonl",
+    "sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+    "fields": [
+      "query_id",
+      "question"
+    ]
+  },
+  "checks": {
+    "inventory_164_unique": true,
+    "all_english": true,
+    "eval_hash_matches_manifest": true,
+    "frozen_inputs_unchanged": true,
+    "frozen_retrieval_params": true,
+    "no_answers_before_freeze": true
+  },
+  "all_checks_pass": true
+}

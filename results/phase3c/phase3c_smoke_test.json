@@ -1,0 +1,87 @@
+{
+  "smoke_test_version": "phase3c-smoke/v1",
+  "passed": 16,
+  "failed": 0,
+  "results": [
+    {
+      "check": "content_store_verified",
+      "status": "PASS",
+      "detail": "239,037 chunks / 24,339 repos; 300 chunks + 300 repos byte-identical"
+    },
+    {
+      "check": "evidence_matcher_fixed_and_regression",
+      "status": "PASS",
+      "detail": "hybrid 0.8187/0.7954, BM25 0.7427/0.7252; only q-beginner-009 changed"
+    },
+    {
+      "check": "repo_identity_enforced",
+      "status": "PASS",
+      "detail": "identical text from another repo is rejected; same repo accepted"
+    },
+    {
+      "check": "v3_acceptance",
+      "status": "PASS",
+      "detail": "12/12 acceptance checks; strict relevant 260 → 466"
+    },
+    {
+      "check": "v2_labels_preserved",
+      "status": "PASS",
+      "detail": "260 pairs preserved; 16 out-of-pool pairs kept, 14 seeds"
+    },
+    {
+      "check": "new_pairs_judged_exactly_once",
+      "status": "PASS",
+      "detail": "1,789 unique judgments (pre-adjudication {'not_relevant': 1097, 'partially_relevant': 489, 'relevant': 200, 'ambiguous': 3}); final after adjudication {'not_relevant': 1097, 'partially_relevant': 483, 'relevant': 206, 'ambiguous': 3}"
+    },
+    {
+      "check": "quotes_verified_and_positives_evidenced",
+      "status": "PASS",
+      "detail": "1440/1440 quotes verified; all 689 positives carry evidence"
+    },
+    {
+      "check": "inherited_evidence_backfilled",
+      "status": "PASS",
+      "detail": "inherited positives with evidence 266/266 (rate 1.0)"
+    },
+    {
+      "check": "new_pairs_disjoint_from_judged",
+      "status": "PASS",
+      "detail": "1,789 new pairs ∩ 743 previously judged = 0"
+    },
+    {
+      "check": "blind_view_hides_provenance",
+      "status": "PASS",
+      "detail": "1789 judge cards, none of ['best_rank', 'found_by', 'inherited_label', 'inherited_source', 'is_seed', 'judged_before', 'n_systems', 'pool_status', 'ranks', 'seed_repos'] present (the Phase 3B pool blind file keeps judged_before by design)"
+    },
+    {
+      "check": "double_judge_sample",
+      "status": "PASS",
+      "detail": "n=179, raw=0.7933, κ=0.6225, acceptable"
+    },
+    {
+      "check": "adjudication_covers_disagreements",
+      "status": "PASS",
+      "detail": "37/37 disagreements adjudicated"
+    },
+    {
+      "check": "metrics_recomputable",
+      "status": "PASS",
+      "detail": "v3 hybrid nDCG@10 0.7964 / R@10 0.8307 recomputed == reported"
+    },
+    {
+      "check": "bundle_sizes",
+      "status": "PASS",
+      "detail": "v2_corrected 743 judged pairs, v3 2,532"
+    },
+    {
+      "check": "v2_not_modified",
+      "status": "PASS",
+      "detail": "v2 dev sha256 1ba92e1d522d unchanged"
+    },
+    {
+      "check": "configs_frozen",
+      "status": "PASS",
+      "detail": "judging config frozen; hybrid selection k=10 w={'bm25': 1.5, 'dense': 1.0}"
+    }
+  ]
+}

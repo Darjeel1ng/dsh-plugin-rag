@@ -1,0 +1,20 @@
+{
+  "phase": "4B",
+  "amendment": "final-budget/v5",
+  "recorded_at": "2026-12-06T12:20:00Z",
+  "recorded_before_batch": true,
+  "supersedes": "two-phase-run-and-output-cap/v4 (4000 / 400)",
+  "changes": [
+    "Prompt token budget for BOTH arms: 3000 (was 4000, before that 4800 / 5500 / 7228).",
+    "max_new_tokens for BOTH arms: 300 (was 400, before that 900).",
+    "All 36 questions are regenerated under this configuration; the 4000-token records from the interrupted run are kept in records_interrupted/ and excluded."
+  ],
+  "why": [
+    "At 4000 tokens the run kept crossing the VRAM cliff unpredictably: d4b_disc_03 took v1 41 s and v2 136 s, and the batch had produced 3 records in ~13 minutes.",
+    "At 3000 tokens / 300 new tokens the same two questions measured TTFT 1.24-1.27 s and 17.4-17.8 tok/s in BOTH arms (d4b_disc_03: 18 s per arm; d4b_docqa_01: 13-14 s per arm).",
+    "Generation is the cost driver on this stack (linear-attention PyTorch fallback); a 300-token cap bounds it and is applied equally to both arms. finish_reason is recorded, so truncated answers stay visible."
+  ],
+  "effect_on_fairness": "Identical prompt budget, identical output cap, identical model, identical decode parameters, identical cached retrieval. The only difference between arms remains rAGlib.assemble_evidence(strategy).",
+  "cost": "Both arms see less evidence than Phase 4A did (6-8 passages instead of 12-16), so absolute quality is not comparable to the 4A report; the paired difference is the Phase 4B result.",
+  "unchanged": ["dev set and annotations", "metrics protocol", "system prompt", "user prompt template", "per-chunk token cap 900", "retrieval cache"]
+}

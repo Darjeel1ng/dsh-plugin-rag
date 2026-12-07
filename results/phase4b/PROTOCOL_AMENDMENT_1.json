@@ -1,0 +1,22 @@
+{
+  "phase": "4B",
+  "amendment": "prompt-budget-cap/v3",
+  "recorded_at": "2026-12-06T11:40:00Z",
+  "recorded_before_batch": true,
+  "supersedes": "prompt-budget-cap/v2 (4800 tokens) and v1 (5500 tokens)",
+  "change": "The prompt token budget for BOTH arms is capped at 4000 tokens for the whole paired experiment.",
+  "why": [
+    "Three smoke questions were run before the batch at 7228 / 5500 / 4800 (records in results/phase4b/records_smoke/).",
+    "TTFT was not monotone in prompt length but thresholded: 3726 tokens -> 4.7-12.2 s, 4658-5176 -> 8.9-25.1 s, 5397 -> 54.8 s, 7194 -> 71.1 s; decode fell from 17 tok/s to 3-8 tok/s past the threshold.",
+    "transformers materialises logits for every prompt position (tokens x 248,320 vocab x 2 bytes): ~1.9 GB at 3.8 K, ~2.7 GB at 5.4 K, against ~2.1-2.5 GB free after the 9.3 GB of bf16 weights.",
+    "At 4000 tokens both arms measured TTFT 8.3 / 10.5 s and decode 13.7 / 13.4 tok/s on the same question, i.e. the comparison is no longer measuring allocator luck."
+  ],
+  "effect_on_fairness": "Identical cap for both arms, enforced inside assemble_evidence before either arm runs. The cap costs evidence relative to Phase 4A (which used up to 6.9 K prompt tokens), so absolute quality in this experiment is lower than 4A for both arms; the paired difference is what Phase 4B reports.",
+  "unchanged": ["model and decode parameters", "system prompt", "user prompt template", "max_new_tokens=900", "per-chunk token cap 900", "dev set", "retrieval", "scoring protocol"],
+  "smoke_records_kept": [
+    "results/phase4b/records_smoke/d4b_disc_01_uncapped.json",
+    "results/phase4b/records_smoke/d4b_disc_01_cap5500.json",
+    "results/phase4b/records_smoke/d4b_part_01_cap5500.json",
+    "results/phase4b/records_smoke/d4b_disc_01_cap4000.json"
+  ]
+}

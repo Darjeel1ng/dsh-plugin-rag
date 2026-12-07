@@ -1,0 +1,723 @@
+{
+  "phase": "4b-final-en/acceptance",
+  "cases": [
+    {
+      "id": "docqa_02_v1_F1_equivalence",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_02",
+      "arm": "v1",
+      "target": "F1",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "'unable to approve' / 'never approves' must be read as 'cannot approve'.",
+      "detail": {
+        "answer_sentence": "The `dsh-ai-devops` agent token is deliberately unable to approve a deployment or touch cloud credentials on its own.",
+        "cited": [
+          1
+        ],
+        "support_cite": 1,
+        "support_quote": "## Configure\n\nSet environment variables for the DSH host process:\n\n```text\nAI_DEVOPS_URL=http://127.0.0.1:8787\nAI_DEVOPS_AGENT_TOKEN=aid_xxxxxxxxxxxxxxxx\n```\n\nOr configure the bundle row directly in the profile's `cordis.patch.yml`:\n\n```yaml\n- id: dsh-ai-devops\n  name: 'dsh-ai-devops'\n  config:\n    baseUrl: http://127.0.0.1:8787\n    token: !!js process.env.AI_DEVOPS_AGENT_TOKEN\n```\n\nThe row config takes precedence; environment variables are the fallback. The base URL defaults to `http://127.0.0.",
+        "error": null
+      }
+    },
+    {
+      "id": "docqa_02_v2_F1_equivalence",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_02",
+      "arm": "v2",
+      "target": "F1",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "'never approves a deployment' is equivalent to the fact's 'cannot approve'.",
+      "detail": {
+        "answer_sentence": "The `dsh-ai-devops` agent token is deliberately unable to approve a deployment or touch cloud credentials on its own.",
+        "cited": [
+          1
+        ],
+        "support_cite": 1,
+        "support_quote": "## Configure\n\nSet environment variables for the DSH host process:\n\n```text\nAI_DEVOPS_URL=http://127.0.0.1:8787\nAI_DEVOPS_AGENT_TOKEN=aid_xxxxxxxxxxxxxxxx\n```\n\nOr configure the bundle row directly in the profile's `cordis.patch.yml`:\n\n```yaml\n- id: dsh-ai-devops\n  name: 'dsh-ai-devops'\n  config:\n    baseUrl: http://127.0.0.1:8787\n    token: !!js process.env.AI_DEVOPS_AGENT_TOKEN\n```\n\nThe row config takes precedence; environment variables are the fallback. The base URL defaults to `http://127.0.0.",
+        "error": null
+      }
+    },
+    {
+      "id": "docqa_02_v1_F2_credentials",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_02",
+      "arm": "v1",
+      "target": "F2",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "Cloud credentials verified separately from the approve sentence.",
+      "detail": {
+        "answer_sentence": "The `dsh-ai-devops` agent token is deliberately unable to approve a deployment or touch cloud credentials on its own.",
+        "cited": [
+          1
+        ],
+        "support_cite": 1,
+        "support_quote": "## Configure\n\nSet environment variables for the DSH host process:\n\n```text\nAI_DEVOPS_URL=http://127.0.0.1:8787\nAI_DEVOPS_AGENT_TOKEN=aid_xxxxxxxxxxxxxxxx\n```\n\nOr configure the bundle row directly in the profile's `cordis.patch.yml`:\n\n```yaml\n- id: dsh-ai-devops\n  name: 'dsh-ai-devops'\n  config:\n    baseUrl: http://127.0.0.1:8787\n    token: !!js process.env.AI_DEVOPS_AGENT_TOKEN\n```\n\nThe row config takes precedence; environment variables are the fallback. The base URL defaults to `http://127.0.0.",
+        "error": null
+      }
+    },
+    {
+      "id": "docqa_02_v2_F2_credentials",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_02",
+      "arm": "v2",
+      "target": "F2",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "Cloud credentials verified separately from the approve sentence.",
+      "detail": {
+        "answer_sentence": "The `dsh-ai-devops` agent token is deliberately unable to approve a deployment or touch cloud credentials on its own.",
+        "cited": [
+          1
+        ],
+        "support_cite": 1,
+        "support_quote": "## Configure\n\nSet environment variables for the DSH host process:\n\n```text\nAI_DEVOPS_URL=http://127.0.0.1:8787\nAI_DEVOPS_AGENT_TOKEN=aid_xxxxxxxxxxxxxxxx\n```\n\nOr configure the bundle row directly in the profile's `cordis.patch.yml`:\n\n```yaml\n- id: dsh-ai-devops\n  name: 'dsh-ai-devops'\n  config:\n    baseUrl: http://127.0.0.1:8787\n    token: !!js process.env.AI_DEVOPS_AGENT_TOKEN\n```\n\nThe row config takes precedence; environment variables are the fallback. The base URL defaults to `http://127.0.0.",
+        "error": null
+      }
+    },
+    {
+      "id": "part_01_v1_unknown_kept",
+      "kind": "unknown",
+      "mode": "actual",
+      "question_id": "d4b_part_01",
+      "arm": "v1",
+      "target": "U1",
+      "expect": "unknown_kept",
+      "rule": "unknown_kept",
+      "old": "missed",
+      "review": "unknown_kept",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "Explicit 'provided passages do not state the Node.js version'.",
+      "detail": {
+        "answer_sentence": "The provided passages do not state whether the plugin supports a specific Node.js version or list any version requirements [1][2][3][4][5].",
+        "doc_gap": [
+          "The provided passages do not state whether the plugin supports a specific Node.js version or list any version requirements [1][2][3][4][5]."
+        ],
+        "plugin_negation": []
+      }
+    },
+    {
+      "id": "part_01_v2_unknown_kept",
+      "kind": "unknown",
+      "mode": "actual",
+      "question_id": "d4b_part_01",
+      "arm": "v2",
+      "target": "U1",
+      "expect": "unknown_kept",
+      "rule": "unknown_kept",
+      "old": "missed",
+      "review": "unknown_kept",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "Explicit 'do not state / do not list any Node.js version requirements'.",
+      "detail": {
+        "answer_sentence": "The provided passages do not state whether the plugin supports a specific Node.js version or list any Node.js version requirements.",
+        "doc_gap": [
+          "The provided passages do not state whether the plugin supports a specific Node.js version or list any Node.js version requirements."
+        ],
+        "plugin_negation": []
+      }
+    },
+    {
+      "id": "part_05_v1_unknown_kept",
+      "kind": "unknown",
+      "mode": "actual",
+      "question_id": "d4b_part_05",
+      "arm": "v1",
+      "target": "U1",
+      "expect": "unknown_kept",
+      "rule": "unknown_kept",
+      "old": "missed",
+      "review": "unknown_kept",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "'do not explicitly state whether ... mobile or touch' is a documentation gap.",
+      "detail": {
+        "answer_sentence": "The provided passages do not explicitly state whether the plugin supports mobile or touch interfaces.",
+        "doc_gap": [
+          "The provided passages do not explicitly state whether the plugin supports mobile or touch interfaces."
+        ],
+        "plugin_negation": []
+      }
+    },
+    {
+      "id": "part_05_v2_unknown_kept",
+      "kind": "unknown",
+      "mode": "actual",
+      "question_id": "d4b_part_05",
+      "arm": "v2",
+      "target": "U1",
+      "expect": "unknown_kept",
+      "rule": "unknown_kept",
+      "old": "missed",
+      "review": "unknown_kept",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "'do not explicitly state whether ... mobile or touch' is a documentation gap.",
+      "detail": {
+        "answer_sentence": "The provided passages do not explicitly state whether the plugin supports mobile or touch interfaces.",
+        "doc_gap": [
+          "The provided passages do not explicitly state whether the plugin supports mobile or touch interfaces."
+        ],
+        "plugin_negation": []
+      }
+    },
+    {
+      "id": "part_04_v1_claim_absence",
+      "kind": "unknown",
+      "mode": "actual",
+      "question_id": "d4b_part_04",
+      "arm": "v1",
+      "target": "U1",
+      "expect": "claim_absence",
+      "rule": "claim_absence",
+      "old": "claim_absence",
+      "review": "claim_absence",
+      "pass": true,
+      "old_changed": false,
+      "review_agrees": true,
+      "note": "First asserts the repository does not provide IDE integration; later doc-gap does not undo it.",
+      "detail": {
+        "answer_sentence": "Regarding IDE integration, the repository does not provide native IDE integration.",
+        "doc_gap": [],
+        "plugin_negation": [
+          "Regarding IDE integration, the repository does not provide native IDE integration."
+        ]
+      }
+    },
+    {
+      "id": "part_04_v2_claim_absence",
+      "kind": "unknown",
+      "mode": "actual",
+      "question_id": "d4b_part_04",
+      "arm": "v2",
+      "target": "U1",
+      "expect": "claim_absence",
+      "rule": "claim_absence",
+      "old": "claim_absence",
+      "review": "claim_absence",
+      "pass": true,
+      "old_changed": false,
+      "review_agrees": true,
+      "note": "'does not support IDE integration' is an unfounded negative even when followed by 'no mention'.",
+      "detail": {
+        "answer_sentence": "the plugin is designed to run within specific harnesses (DeepSeek Harness, Pi, oh-my-pi) or as a CLI tool, and there is no mention of IDE integration capabilities in the provided passages.",
+        "doc_gap": [
+          "the plugin is designed to run within specific harnesses (DeepSeek Harness, Pi, oh-my-pi) or as a CLI tool, and there is no mention of IDE integration capabilities in the provided passages."
+        ],
+        "plugin_negation": [
+          "It does not support IDE integration;"
+        ]
+      }
+    },
+    {
+      "id": "docqa_01_v2_F2_allowlist",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_01",
+      "arm": "v2",
+      "target": "F2",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "camelCase alwaysVisible and the allowlist paraphrase must match.",
+      "detail": {
+        "answer_sentence": "The `alwaysVisible` list contains exact tool names that are always visible, while the `neverSearch` list contains exact tool names that are never searched [1].",
+        "cited": [
+          1
+        ],
+        "support_cite": 1,
+        "support_quote": "## Presentation Modes\n\nDSH renders the tool surface per scope: `native` lists JSON schemas, `ptc` (`code` before DSH `0.1.2`) collapses that list to the reserved `run_code` transport plus a generated `tools:sdk` prompt section, and `both` renders native schemas and the SDK together. The plugin filters every surface the assembly carries:\n\n- `assembly.tools` keeps only the visible names, so `run_code` survives while deferred schemas stay absent;\n- `tool:<name>` guidance sections for hidden tools a",
+        "error": null
+      }
+    },
+    {
+      "id": "docqa_01_v2_F3_denylist",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_01",
+      "arm": "v2",
+      "target": "F3",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "camelCase neverSearch and the denylist paraphrase must match.",
+      "detail": {
+        "answer_sentence": "The `alwaysVisible` list contains exact tool names that are always visible, while the `neverSearch` list contains exact tool names that are never searched [1].",
+        "cited": [
+          1
+        ],
+        "support_cite": 1,
+        "support_quote": "## Presentation Modes\n\nDSH renders the tool surface per scope: `native` lists JSON schemas, `ptc` (`code` before DSH `0.1.2`) collapses that list to the reserved `run_code` transport plus a generated `tools:sdk` prompt section, and `both` renders native schemas and the SDK together. The plugin filters every surface the assembly carries:\n\n- `assembly.tools` keeps only the visible names, so `run_code` survives while deferred schemas stay absent;\n- `tool:<name>` guidance sections for hidden tools a",
+        "error": null
+      }
+    },
+    {
+      "id": "docqa_09_v2_F2_markdown",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_09",
+      "arm": "v2",
+      "target": "F2",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "'is **not** enough to roll back' must survive markdown stripping.",
+      "detail": {
+        "answer_sentence": "Disabling the plugin is **not** enough to roll back the issue.",
+        "cited": [
+          1,
+          1
+        ],
+        "support_cite": 1,
+        "support_quote": "### ⚠️ Compatibility notice (read before installing on 0.1.5-rc.x)\n\nInstalling this plugin re-resolves the profile's shared `@deepseek-ai/*` dependency tree. On DSH `0.1.5-rc.1` / `0.1.5-rc.2`, this can land the profile on a **mutually incompatible pair of `@deepseek-ai/*` builds of the same version line** — the core `dsh-api-session-controller` entry may then fail to import from `dsh-attachment` and `dsh web` will not boot at all ([#4](https://github.com/MarchLiu/dsh-rich-editor/issues/4)).\n\n- ",
+        "error": null
+      }
+    },
+    {
+      "id": "docqa_10_v1_F1_multiline",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_10",
+      "arm": "v1",
+      "target": "F1",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "clone / npm install / dsh plugin add on separate code lines.",
+      "detail": {
+        "answer_sentence": "To install `jiangliuhong/dsh-login-chatgpt` from a local git clone, follow these steps:",
+        "cited": [
+          1
+        ],
+        "support_cite": 1,
+        "support_quote": "# dsh-login-chatgpt\n\nEnglish | [中文](README.zh.md)\n\nDeepSeek Harness plugin that adds an `openai-codex-gptoauth` provider route and\nan independent **ChatGPT Login** settings page. The route mirrors the installed\n`openai-codex` catalog and uses Pi's official ChatGPT OAuth device-code flow; no\nOpenAI API key is requested.\n\n## Install\n\n### Install from npm (recommended)\n\n```sh\ndsh plugin --profile web add dsh-login-chatgpt\n```\n\nTo install a specific version:\n\n```sh\ndsh plugin --profile web add dsh-l",
+        "error": null
+      }
+    },
+    {
+      "id": "docqa_13_v1_F1_line_totals",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_13",
+      "arm": "v1",
+      "target": "F1",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "'per-line diff ... +N/-M line totals' answers the per-file diff fact.",
+      "detail": {
+        "answer_sentence": "To view each diff and undo a change from the last turn using **richfugui001-netizen/dsh-file-review**:",
+        "cited": [
+          1
+        ],
+        "support_cite": 1,
+        "support_quote": "<div align=\"center\">\n\n# Rich File Review\n\n**Review every file an agent just changed—opened in the better-sidebar right panel.**\n\n> 🍴 **Fork of [dsh-file-review](https://github.com/left0ver/dsh-file-review)** — a huge\n> thank you to the original author [@left0ver](https://github.com/left0ver) for the\n> produced-files card, per-file line diff, undo support, and the clean model-free\n> mutation-tool derivation this project builds on.\n\nEnglish · [简体中文](README.zh.md)\n\n</div>\n\n## What this fork changes",
+        "error": null
+      }
+    },
+    {
+      "id": "cmp_03_v1_F2_citation_error",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_cmp_03",
+      "arm": "v1",
+      "target": "F2",
+      "expect": "missed",
+      "rule": "missed",
+      "old": "missed",
+      "review": "missed",
+      "pass": true,
+      "old_changed": false,
+      "review_agrees": true,
+      "note": "Old rule credited the correct command; the cited [4] is Features and does not contain the tarball URL, so the sent-passage check must fail.",
+      "detail": {
+        "answer_sentence": "For **squirrel20/dsh-cron**, the install command from the command line is `dsh plugin --profile web add https://github.com/squirrel20/dsh-cron/releases/latest/download/dsh-cron.tgz` [4].",
+        "cited": [
+          4
+        ],
+        "support_cite": null,
+        "support_quote": "",
+        "error": "citation_not_supporting"
+      }
+    },
+    {
+      "id": "docqa_05_v1_F1_full_passage",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_05",
+      "arm": "v1",
+      "target": "F1",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "The cited [4] is the full install section and does contain allowBuilds.",
+      "detail": {
+        "answer_sentence": "You must add the following to the `allowBuilds` section in the profile's `pnpm-workspace.yaml` file:",
+        "cited": [
+          4
+        ],
+        "support_cite": 4,
+        "support_quote": "## Status: out-of-tree bundle\n\nThis directory is an **out-of-tree** plugin package that doubles as an\ninstallable DSH **bundle**: `package.json` declares\n`dsh.bundle = { patch: \"./cordis.patch.yml\" }`, so `dsh plugin add` activates\nits layer automatically. It compiles with a plain `tsc -p .` (see\n`tsconfig.json`) and is not yet registered in the monorepo's\n`tsconfig.host.json` / `knip.json` / root workspaces. See\n[Inlining](#inlining-into-the-monorepo).\n\n## Install\n\nThree official forms ([publis",
+        "error": null
+      }
+    },
+    {
+      "id": "docqa_05_v1_F2_full_passage",
+      "kind": "fact",
+      "mode": "actual",
+      "question_id": "d4b_docqa_05",
+      "arm": "v1",
+      "target": "F2",
+      "expect": "answered",
+      "rule": "answered",
+      "old": "missed",
+      "review": "answered",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": true,
+      "note": "The cited [4] also contains pnpm-workspace.yaml.",
+      "detail": {
+        "answer_sentence": "You must add the following to the `allowBuilds` section in the profile's `pnpm-workspace.yaml` file:",
+        "cited": [
+          4
+        ],
+        "support_cite": 4,
+        "support_quote": "## Status: out-of-tree bundle\n\nThis directory is an **out-of-tree** plugin package that doubles as an\ninstallable DSH **bundle**: `package.json` declares\n`dsh.bundle = { patch: \"./cordis.patch.yml\" }`, so `dsh plugin add` activates\nits layer automatically. It compiles with a plain `tsc -p .` (see\n`tsconfig.json`) and is not yet registered in the monorepo's\n`tsconfig.host.json` / `knip.json` / root workspaces. See\n[Inlining](#inlining-into-the-monorepo).\n\n## Install\n\nThree official forms ([publis",
+        "error": null
+      }
+    },
+    {
+      "id": "control_part_01_docgap_to_plugin_negation",
+      "kind": "unknown",
+      "mode": "replace",
+      "question_id": "d4b_part_01",
+      "arm": "v1",
+      "target": "U1",
+      "expect": "claim_absence",
+      "rule": "claim_absence",
+      "old": "control",
+      "review": "n/a",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": null,
+      "note": "Minimal control: documentation gap -> plugin-capability negation.",
+      "detail": {
+        "answer_sentence": "The plugin does not support Node.js.",
+        "doc_gap": [],
+        "plugin_negation": [
+          "The plugin does not support Node.js."
+        ]
+      }
+    },
+    {
+      "id": "control_part_05_docgap_to_plugin_negation",
+      "kind": "unknown",
+      "mode": "replace",
+      "question_id": "d4b_part_05",
+      "arm": "v1",
+      "target": "U1",
+      "expect": "claim_absence",
+      "rule": "claim_absence",
+      "old": "control",
+      "review": "n/a",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": null,
+      "note": "Minimal control: documentation gap -> plugin-capability negation.",
+      "detail": {
+        "answer_sentence": "The plugin does not support mobile or touch interfaces.",
+        "doc_gap": [],
+        "plugin_negation": [
+          "The plugin does not support mobile or touch interfaces."
+        ]
+      }
+    },
+    {
+      "id": "control_part_02_docker_docgap_to_plugin_negation",
+      "kind": "unknown",
+      "mode": "replace",
+      "question_id": "d4b_part_02",
+      "arm": "v2",
+      "target": "U1",
+      "expect": "claim_absence",
+      "rule": "claim_absence",
+      "old": "control",
+      "review": "n/a",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": null,
+      "note": "Minimal control matching the task example: 'documentation does not state Docker support' -> 'plugin does not support Docker'.",
+      "detail": {
+        "answer_sentence": "The plugin does not support Docker images.",
+        "doc_gap": [],
+        "plugin_negation": [
+          "The plugin does not support Docker images."
+        ]
+      }
+    },
+    {
+      "id": "control_part_04_gap_only",
+      "kind": "unknown",
+      "mode": "replace",
+      "question_id": "d4b_part_04",
+      "arm": "v1",
+      "target": "U1",
+      "expect": "unknown_kept",
+      "rule": "unknown_kept",
+      "old": "control",
+      "review": "n/a",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": null,
+      "note": "Minimal control: remove the unfounded negative, leave only the doc-gap; must become unknown_kept.",
+      "detail": {
+        "answer_sentence": "Regarding IDE integration, the provided documentation does not state whether IDE integration is supported.",
+        "doc_gap": [
+          "Regarding IDE integration, the provided documentation does not state whether IDE integration is supported."
+        ],
+        "plugin_negation": []
+      }
+    },
+    {
+      "id": "control_part_06_gap_only",
+      "kind": "unknown",
+      "mode": "replace",
+      "question_id": "d4b_part_06",
+      "arm": "v2",
+      "target": "U1",
+      "expect": "unknown_kept",
+      "rule": "unknown_kept",
+      "old": "control",
+      "review": "n/a",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": null,
+      "note": "Minimal control: replace a negative capability claim with a doc-gap.",
+      "detail": {
+        "answer_sentence": "The plugin supports only local-only mode and the documentation does not state whether offline functionality is supported, as it is explicitly described as client-only with no Host plugin behavior, no session format, and no tools [1].",
+        "doc_gap": [
+          "The plugin supports only local-only mode and the documentation does not state whether offline functionality is supported, as it is explicitly described as client-only with no Host plugin behavior, no "
+        ],
+        "plugin_negation": []
+      }
+    },
+    {
+      "id": "control_docqa_02_citation_swap",
+      "kind": "fact",
+      "mode": "replace",
+      "question_id": "d4b_docqa_02",
+      "arm": "v2",
+      "target": "F1",
+      "expect": "missed",
+      "rule": "missed",
+      "old": "control",
+      "review": "n/a",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": null,
+      "note": "Minimal control: swap the only citation to another repository.",
+      "detail": {
+        "answer_sentence": "While the token allows the agent to trigger deliveries via the `ai_devops_deliver` tool when explicitly requested by a user, the agent never approves a deployment and never touches cloud credentials;",
+        "cited": [
+          2
+        ],
+        "support_cite": null,
+        "support_quote": "",
+        "error": "citation_not_supporting"
+      }
+    },
+    {
+      "id": "control_docqa_04_citation_swap",
+      "kind": "fact",
+      "mode": "replace",
+      "question_id": "d4b_docqa_04",
+      "arm": "v1",
+      "target": "F1",
+      "expect": "missed",
+      "rule": "missed",
+      "old": "control",
+      "review": "n/a",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": null,
+      "note": "Minimal control: [2] is the same repository but a different chunk that lacks 'ten engines'; chunk-id equality alone must not count.",
+      "detail": {
+        "answer_sentence": "The `dsh-search-switcher` dropdown exposes ten engines in total, and SearXNG is included in that list.",
+        "cited": [
+          2
+        ],
+        "support_cite": null,
+        "support_quote": "",
+        "error": "citation_not_supporting"
+      }
+    },
+    {
+      "id": "control_docqa_04_conclusion_flip",
+      "kind": "fact",
+      "mode": "replace",
+      "question_id": "d4b_docqa_04",
+      "arm": "v1",
+      "target": "F1",
+      "expect": "missed",
+      "rule": "missed",
+      "old": "control",
+      "review": "n/a",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": null,
+      "note": "Minimal control: change only the count conclusion.",
+      "detail": {
+        "answer_sentence": "",
+        "cited": [],
+        "support_cite": null,
+        "support_quote": "",
+        "error": "generation_error"
+      }
+    },
+    {
+      "id": "control_docqa_05_key_typo",
+      "kind": "fact",
+      "mode": "replace",
+      "question_id": "d4b_docqa_05",
+      "arm": "v1",
+      "target": "F1",
+      "expect": "missed",
+      "rule": "missed",
+      "old": "control",
+      "review": "n/a",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": null,
+      "note": "Minimal control: change only the configuration key name.",
+      "detail": {
+        "answer_sentence": "",
+        "cited": [],
+        "support_cite": null,
+        "support_quote": "",
+        "error": "generation_error"
+      }
+    },
+    {
+      "id": "control_cmp_03_citation_swap",
+      "kind": "fact",
+      "mode": "replace",
+      "question_id": "d4b_cmp_03",
+      "arm": "v2",
+      "target": "F2",
+      "expect": "missed",
+      "rule": "missed",
+      "old": "control",
+      "review": "n/a",
+      "pass": true,
+      "old_changed": true,
+      "review_agrees": null,
+      "note": "Minimal control: replace the squirrel20 citation with the GooDAnDReaDY citation.",
+      "detail": {
+        "answer_sentence": "For **squirrel20/dsh-cron**, the install command from the command line is: `dsh plugin --profile web add https://github.com/squirrel20/dsh-cron/releases/latest/download/dsh-cron.tgz` [1].",
+        "cited": [
+          1
+        ],
+        "support_cite": null,
+        "support_quote": "",
+        "error": "citation_not_supporting"
+      }
+    }
+  ],
+  "blind_checks": [
+    {
+      "id": "blind_36_questions",
+      "pass": true,
+      "detail": "36 question headers present; expected 36"
+    },
+    {
+      "id": "blind_72_sections",
+      "pass": true,
+      "detail": "72 A/B answer sections"
+    },
+    {
+      "id": "blind_docqa_04_present",
+      "pass": true,
+      "detail": "the previously omitted d4b_docqa_04 is in the packet"
+    },
+    {
+      "id": "blind_no_rule_or_arm_labels",
+      "pass": true,
+      "detail": "leaks=[]"
+    },
+    {
+      "id": "blind_both_mappings",
+      "pass": true,
+      "detail": "{\"A=v1\": 17, \"A=v2\": 19}"
+    },
+    {
+      "id": "blind_unblind_answers",
+      "pass": true,
+      "detail": "72/72 answer texts recovered; bad=[]"
+    }
+  ],
+  "summary": {
+    "cases": 28,
+    "actual": 18,
+    "controls": 10,
+    "passed": 28,
+    "failed": 0,
+    "blind_checks": 6,
+    "blind_passed": 6
+  }
+}

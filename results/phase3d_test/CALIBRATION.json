@@ -1,0 +1,313 @@
+{
+  "calibration_version": "phase3d-calibration/v1",
+  "passed": true,
+  "checks": [
+    {
+      "check": "q-beginner-023:Shad0wwa1ker/dsh-browser-mode:label_valid",
+      "ok": true
+    },
+    {
+      "check": "q-beginner-023:Shad0wwa1ker/dsh-browser-mode:negative",
+      "ok": true
+    },
+    {
+      "check": "q-beginner-023:Shad0wwa1ker/dsh-browser-mode:object_different",
+      "ok": true
+    },
+    {
+      "check": "q-beginner-023:Shad0wwa1ker/dsh-browser-mode:quote",
+      "ok": true,
+      "why": null
+    },
+    {
+      "check": "q-beginner-023:SiliconSailor/dsh-dual-browser:label_valid",
+      "ok": true
+    },
+    {
+      "check": "q-beginner-023:SiliconSailor/dsh-dual-browser:positive",
+      "ok": true
+    },
+    {
+      "check": "q-beginner-023:SiliconSailor/dsh-dual-browser:quote",
+      "ok": true,
+      "why": null
+    },
+    {
+      "check": "q-beginner-023:SiliconSailor/dsh-dual-browser:quote",
+      "ok": true,
+      "why": null
+    },
+    {
+      "check": "q-beginner-023:wqty123/dsh-browser:label_valid",
+      "ok": true
+    },
+    {
+      "check": "q-beginner-023:wqty123/dsh-browser:negative",
+      "ok": true
+    },
+    {
+      "check": "q-beginner-023:wqty123/dsh-browser:object_different",
+      "ok": true
+    },
+    {
+      "check": "q-beginner-023:wqty123/dsh-browser:quote",
+      "ok": true,
+      "why": null
+    },
+    {
+      "check": "q-devops_infra-030:0xKcyzz/dsh-plugin-store:label_valid",
+      "ok": true
+    },
+    {
+      "check": "q-devops_infra-030:0xKcyzz/dsh-plugin-store:object_ambiguous",
+      "ok": true
+    },
+    {
+      "check": "q-devops_infra-030:0xKcyzz/dsh-plugin-store:quote",
+      "ok": true,
+      "why": null
+    },
+    {
+      "check": "q-devops_infra-030:0xKcyzz/dsh-plugin-store:quote",
+      "ok": true,
+      "why": null
+    },
+    {
+      "check": "q-devops_infra-030:izliang/dsh-plugin-store:label_valid",
+      "ok": true
+    },
+    {
+      "check": "q-devops_infra-030:izliang/dsh-plugin-store:object_ambiguous",
+      "ok": true
+    },
+    {
+      "check": "q-devops_infra-030:izliang/dsh-plugin-store:quote",
+      "ok": true,
+      "why": null
+    }
+  ],
+  "records": [
+    {
+      "query_id": "q-beginner-023",
+      "repo": "Shad0wwa1ker/dsh-browser-mode",
+      "expected": {
+        "positive": false,
+        "object": "different"
+      },
+      "record": {
+        "schema": "phase3d-judgment/v1",
+        "pair_id": "q-beginner-023__Shad0wwa1ker_dsh-browser-mode",
+        "label": "not_relevant",
+        "rationale": "Different plugin: this README documents dsh-browser-mode (@local/dsh-browser-mode), whose switchable browser-source setting lives in $DSH_PROFILE_DIR/browser-source.json. It never mentions dsh-dual-browser, its hidden/visible mode or its settings.json, so object identity fails (B4).",
+        "constraints": [
+          {
+            "constraint": "Documents where the dsh-dual-browser hidden/visible mode is stored",
+            "status": "missing",
+            "note": "README only documents this plugin's own browser-source.json; no dsh-dual-browser mode file."
+          },
+          {
+            "constraint": "Documents that the mode survives a Harness restart",
+            "status": "missing",
+            "note": "Only this plugin's own consent is described as memory-only; no dual-browser mode persistence."
+          }
+        ],
+        "object": {
+          "scope": "identified",
+          "match": "different",
+          "note": "Question names dsh-dual-browser; this repo is a different package, dsh-browser-mode (@local/dsh-browser-mode), despite the similar name and browser theme."
+        },
+        "evidence": [
+          {
+            "chunk_id": "md_cap512-f073be2855c244bf",
+            "heading_path": "dsh-browser-mode > 浏览器来源 > 让模型切换",
+            "quote": "切换结果保存在 `$DSH_PROFILE_DIR/browser-source.json`"
+          }
+        ],
+        "context_used": "full_readme",
+        "judge": "deepseek-flash"
+      }
+    },
+    {
+      "query_id": "q-beginner-023",
+      "repo": "SiliconSailor/dsh-dual-browser",
+      "expected": {
+        "positive": true
+      },
+      "record": {
+        "schema": "phase3d-judgment/v1",
+        "pair_id": "q-beginner-023__SiliconSailor_dsh-dual-browser",
+        "label": "relevant",
+        "rationale": "README states the mode is global per profile and \"сохраняется между запусками\" in <profileDir>/plugin-data/dsh-browser/settings.json, and documents auto (hidden) vs visible modes; both the storage location and restart persistence are answered explicitly.",
+        "constraints": [
+          {
+            "constraint": "Plugin runs in hidden or visible mode",
+            "status": "satisfied",
+            "note": "Two-mode table: Авто (auto, hidden by default) and Показывать всё (visible)."
+          },
+          {
+            "constraint": "README gives where the mode is stored",
+            "status": "satisfied",
+            "note": "<profileDir>/plugin-data/dsh-browser/settings.json ({\"mode\":\"auto\"}); config mode is only a fallback."
+          },
+          {
+            "constraint": "README says the choice persists across Harness restarts",
+            "status": "satisfied",
+            "note": "Mode is profile-global, saved between launches, and read at call time rather than cached at startup."
+          }
+        ],
+        "object": {
+          "scope": "identified",
+          "match": "same_package",
+          "note": "Only repository in the frozen corpus whose basename is dsh-dual-browser; the README declares the dsh-dual-browser bundle package."
+        },
+        "evidence": [
+          {
+            "chunk_id": "md_cap512-8acdcad9b5ff70e8",
+            "heading_path": "dsh-dual-browser > Два режима",
+            "quote": "Режим — **глобальный для профиля** (действует на все сессии) и **сохраняется между запусками**\nв `<profileDir>/plugin-data/dsh-browser/settings.json` (`{\"mode\":\"auto\"}`)."
+          },
+          {
+            "chunk_id": "md_cap512-8acdcad9b5ff70e8",
+            "heading_path": "dsh-dual-browser > Два режима",
+            "quote": "| **Авто** (`auto`, по умолчанию) | агент, для каждого действия | скрытый браузер для приватного ресёрча; `visible=true` — когда пользователь просит показать |"
+          }
+        ],
+        "context_used": "full_readme",
+        "judge": "deepseek-flash"
+      }
+    },
+    {
+      "query_id": "q-beginner-023",
+      "repo": "wqty123/dsh-browser",
+      "expected": {
+        "positive": false,
+        "object": "different"
+      },
+      "record": {
+        "schema": "phase3d-judgment/v1",
+        "pair_id": "q-beginner-023__wqty123_dsh-browser",
+        "label": "not_relevant",
+        "rationale": "Different plugin: this README is the community dsh-builtin-browser package (\"DeepSeek Harness 浏览器插件\"), installed with `dsh plugin --profile web add dsh-builtin-browser`. It documents its own browser settings and tools, never dsh-dual-browser's hidden/visible mode or its settings.json, so identity fails (B4).",
+        "constraints": [
+          {
+            "constraint": "Is the dsh-dual-browser package named in the question",
+            "status": "missing",
+            "note": "Install commands use dsh-builtin-browser; a similar repo basename is explicitly not identity."
+          },
+          {
+            "constraint": "Gives the storage location of the hidden/visible mode",
+            "status": "missing",
+            "note": "Only this plugin's 浏览器设置/高级设置 options are described; no settings.json path."
+          },
+          {
+            "constraint": "Says the mode survives a Harness restart",
+            "status": "missing",
+            "note": "No statement about a hidden/visible mode or its persistence."
+          }
+        ],
+        "object": {
+          "scope": "identified",
+          "match": "different",
+          "note": "Question names dsh-dual-browser; the README declares dsh-builtin-browser, a different community plugin."
+        },
+        "evidence": [
+          {
+            "chunk_id": "md_cap512-0aa54cea32ddfe87",
+            "heading_path": "DeepSeek Harness 浏览器插件 > 快速开始 > Web 端(`dsh web`)",
+            "quote": "dsh plugin --profile web add dsh-builtin-browser"
+          }
+        ],
+        "context_used": "full_readme",
+        "judge": "deepseek-flash"
+      }
+    },
+    {
+      "query_id": "q-devops_infra-030",
+      "repo": "0xKcyzz/dsh-plugin-store",
+      "expected": {
+        "ambiguous_object": true
+      },
+      "record": {
+        "schema": "phase3d-judgment/v1",
+        "pair_id": "q-devops_infra-030__0xKcyzz_dsh-plugin-store",
+        "label": "relevant",
+        "rationale": "README answers both asks: after `dsh plugin --profile web add github:0xKcyzz/dsh-plugin-store`, it says 安装后重启 DSH and then 打开 设置 → 插件 → 「插件商店」; the client registers settings.plugins.tab (id=store), so the step and the surface are explicit.",
+        "constraints": [
+          {
+            "constraint": "Command or step that makes the store tab appear after adding",
+            "status": "satisfied",
+            "note": "Install command given; the README states 安装后重启 DSH, and 需重启 DSH 才挂载."
+          },
+          {
+            "constraint": "Where the store tab surfaces",
+            "status": "satisfied",
+            "note": "设置 → 插件 → 「插件商店」; the client registers settings.plugins.tab (id=store)."
+          }
+        ],
+        "object": {
+          "scope": "ambiguous",
+          "match": "unverifiable",
+          "note": "Bare name dsh-plugin-store with no owner: six same-name repositories exist in the frozen corpus (0xKcyzz, anjaymi, izliang, maoruoyu, rainoffire, sandbaseai), so the user's package cannot be pinned down."
+        },
+        "evidence": [
+          {
+            "chunk_id": "md_cap512-0c3c9914ce0e0d18",
+            "heading_path": "(preamble)",
+            "quote": "dsh plugin --profile web add github:0xKcyzz/dsh-plugin-store"
+          },
+          {
+            "chunk_id": "md_cap512-0c3c9914ce0e0d18",
+            "heading_path": "(preamble)",
+            "quote": "安装后**重启 DSH**，打开 设置 → 插件 → 「插件商店」。"
+          }
+        ],
+        "context_used": "full_readme",
+        "judge": "deepseek-flash"
+      }
+    },
+    {
+      "query_id": "q-devops_infra-030",
+      "repo": "izliang/dsh-plugin-store",
+      "expected": {
+        "ambiguous_object": true
+      },
+      "record": {
+        "schema": "phase3d-judgment/v1",
+        "pair_id": "q-devops_infra-030__izliang_dsh-plugin-store",
+        "label": "relevant",
+        "rationale": "README states the activation step and surface verbatim: \"After adding, restart `dsh web`, then open **Settings → Plugins → Store**.\" It also describes the Store tab showing the backend URL with a source badge, so both the step and where it surfaces are answered.",
+        "constraints": [
+          {
+            "constraint": "Command or step that makes the store tab appear after adding",
+            "status": "satisfied",
+            "note": "After adding, restart `dsh web`; the committed lib/ means no build step is needed."
+          },
+          {
+            "constraint": "Where the store tab surfaces",
+            "status": "satisfied",
+            "note": "Settings → Plugins → Store; described as a Store tab on the Web Plugins settings page."
+          }
+        ],
+        "object": {
+          "scope": "ambiguous",
+          "match": "unverifiable",
+          "note": "Bare name dsh-plugin-store with no owner: six same-name repositories exist in the frozen corpus (0xKcyzz, anjaymi, izliang, maoruoyu, rainoffire, sandbaseai), so the user's package cannot be pinned down."
+        },
+        "evidence": [
+          {
+            "chunk_id": "md_cap512-5eb5124e234e4efc",
+            "heading_path": "dsh-plugin-store",
+            "quote": "After adding, restart `dsh web`, then open **Settings → Plugins → Store**."
+          }
+        ],
+        "context_used": "full_readme",
+        "judge": "deepseek-flash"
+      }
+    }
+  ],
+  "cases": {
+    "q-beginner-023": "sibling browser plugins are rejected by object identity; the target is credited",
+    "q-devops_infra-030": "missing owner is recorded and same-name different-owner repos are not assumed same"
+  },
+  "input": "data/phase3d_test/calibration/out.jsonl"
+}

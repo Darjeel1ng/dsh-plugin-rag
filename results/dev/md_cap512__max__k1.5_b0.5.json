@@ -1,0 +1,190 @@
+{
+  "eval_id": "eval_dev",
+  "split": "dev",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "config": {
+    "chunking": "md_cap512",
+    "aggregation": "max",
+    "agg_topn": 3,
+    "k1": 1.5,
+    "b": 0.5,
+    "chunk_topk": 300,
+    "bm25": "Okapi BM25, idf=ln(1+(N-df+0.5)/(df+0.5))",
+    "tokenizer": "dsrlib.tokenize (identifier-preserving, lowercased)",
+    "index_sha256": "4d33f1b33758f480a55598a54096c9166360e8d38f310da510d7ed0c60b9155c"
+  },
+  "queries": 171,
+  "metrics": {
+    "overall": {
+      "recall@1": 0.6272,
+      "recall@5": 0.7992,
+      "recall@10": 0.8477,
+      "ndcg@5": 0.7701,
+      "ndcg@10": 0.7898,
+      "mrr": 0.8088
+    },
+    "by_task_type": {
+      "documentation_qa": {
+        "n": 76,
+        "metrics": {
+          "recall@1": 0.8158,
+          "recall@5": 0.9211,
+          "recall@10": 0.9342,
+          "ndcg@5": 0.872,
+          "ndcg@10": 0.8767,
+          "mrr": 0.8601
+        }
+      },
+      "plugin_discovery": {
+        "n": 95,
+        "metrics": {
+          "recall@1": 0.4763,
+          "recall@5": 0.7018,
+          "recall@10": 0.7785,
+          "ndcg@5": 0.6886,
+          "ndcg@10": 0.7204,
+          "mrr": 0.7677
+        }
+      }
+    },
+    "by_subtype": {
+      "documentation_qa:capabilities": {
+        "n": 10,
+        "metrics": {
+          "recall@1": 0.5,
+          "recall@5": 0.9,
+          "recall@10": 0.9,
+          "ndcg@5": 0.7323,
+          "ndcg@10": 0.7323,
+          "mrr": 0.6786
+        }
+      },
+      "documentation_qa:commands": {
+        "n": 10,
+        "metrics": {
+          "recall@1": 0.9,
+          "recall@5": 0.9,
+          "recall@10": 0.9,
+          "ndcg@5": 0.9,
+          "ndcg@10": 0.9,
+          "mrr": 0.9
+        }
+      },
+      "documentation_qa:configuration": {
+        "n": 9,
+        "metrics": {
+          "recall@1": 0.7778,
+          "recall@5": 0.8889,
+          "recall@10": 0.8889,
+          "ndcg@5": 0.8256,
+          "ndcg@10": 0.8256,
+          "mrr": 0.8088
+        }
+      },
+      "documentation_qa:installation": {
+        "n": 9,
+        "metrics": {
+          "recall@1": 0.8889,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "ndcg@5": 0.9319,
+          "ndcg@10": 0.9319,
+          "mrr": 0.9111
+        }
+      },
+      "documentation_qa:limitations": {
+        "n": 10,
+        "metrics": {
+          "recall@1": 0.9,
+          "recall@5": 0.9,
+          "recall@10": 0.9,
+          "ndcg@5": 0.9,
+          "ndcg@10": 0.9,
+          "mrr": 0.9031
+        }
+      },
+      "documentation_qa:options": {
+        "n": 9,
+        "metrics": {
+          "recall@1": 0.8889,
+          "recall@5": 0.8889,
+          "recall@10": 0.8889,
+          "ndcg@5": 0.8889,
+          "ndcg@10": 0.8889,
+          "mrr": 0.8968
+        }
+      },
+      "documentation_qa:troubleshooting": {
+        "n": 10,
+        "metrics": {
+          "recall@1": 0.9,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "ndcg@5": 0.9631,
+          "ndcg@10": 0.9631,
+          "mrr": 0.95
+        }
+      },
+      "documentation_qa:usage": {
+        "n": 9,
+        "metrics": {
+          "recall@1": 0.7778,
+          "recall@5": 0.8889,
+          "recall@10": 1.0,
+          "ndcg@5": 0.8333,
+          "ndcg@10": 0.8729,
+          "mrr": 0.8333
+        }
+      },
+      "plugin_discovery:constrained": {
+        "n": 25,
+        "metrics": {
+          "recall@1": 0.4093,
+          "recall@5": 0.6407,
+          "recall@10": 0.6907,
+          "ndcg@5": 0.6113,
+          "ndcg@10": 0.6338,
+          "mrr": 0.6608
+        }
+      },
+      "plugin_discovery:lexical": {
+        "n": 20,
+        "metrics": {
+          "recall@1": 0.86,
+          "recall@5": 0.99,
+          "recall@10": 1.0,
+          "ndcg@5": 0.9569,
+          "ndcg@10": 0.962,
+          "mrr": 0.9625
+        }
+      },
+      "plugin_discovery:semantic": {
+        "n": 25,
+        "metrics": {
+          "recall@1": 0.29,
+          "recall@5": 0.5,
+          "recall@10": 0.6433,
+          "ndcg@5": 0.518,
+          "ndcg@10": 0.5745,
+          "mrr": 0.6413
+        }
+      },
+      "plugin_discovery:technical_capability": {
+        "n": 25,
+        "metrics": {
+          "recall@1": 0.4228,
+          "recall@5": 0.734,
+          "recall@10": 0.8243,
+          "ndcg@5": 0.7219,
+          "ndcg@10": 0.7595,
+          "mrr": 0.8452
+        }
+      }
+    }
+  },
+  "evidence": {
+    "evidence_hit@10": 0.6082,
+    "evidence_hit@20": 0.6316
+  },
+  "eval_queries_sha256": "20f53ba0843744663cdc9b1b696a327fc3983cd749a8bc4e847395354803debc"
+}

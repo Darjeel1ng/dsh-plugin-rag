@@ -1,0 +1,25 @@
+{
+  "selection_version": "phase3b-hybrid-selection/v1",
+  "frozen_at": "2026-12-06T01:05:45Z",
+  "label": "bm25_x1.5",
+  "weights": {
+    "bm25": 1.5,
+    "dense": 1.0
+  },
+  "rrf_k": 10,
+  "config_id": "rrf_k10__bm25_x1.5",
+  "dev_metrics": {
+    "recall@10": 0.9138,
+    "mrr": 0.842,
+    "ndcg@10": 0.8404,
+    "unjudged@10": 0.6228
+  },
+  "selected_by": "pre-registered rule in configs/hybrid_experiments.json",
+  "config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "sweep_file": "results/phase3b/hybrid_sweep.json",
+  "baseline_equal_rrf": {
+    "rrf_k": 60,
+    "ndcg@10": 0.8052
+  },
+  "tie_band_size": 1
+}

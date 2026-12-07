@@ -1,0 +1,52 @@
+{
+  "smoke_test_version": "phase3c1-smoke/v1",
+  "passed": 9,
+  "failed": 0,
+  "results": [
+    {
+      "check": "v3_not_modified",
+      "status": "PASS",
+      "detail": "v3 dev sha256 13369c9b7581 unchanged"
+    },
+    {
+      "check": "v31_acceptance",
+      "status": "PASS",
+      "detail": "9/9 acceptance; strict relevant 466 -> 381"
+    },
+    {
+      "check": "review_197_complete",
+      "status": "PASS",
+      "detail": "197 unique verdicts, all object=different / answers=none / not_relevant"
+    },
+    {
+      "check": "independent_identity_crosscheck",
+      "status": "PASS",
+      "detail": "0/197 are the target; 2/197 name it in full and both are documented as reviewed; 21 share the basename (not identity)"
+    },
+    {
+      "check": "heading_corrections",
+      "status": "PASS",
+      "detail": "6 corrections recorded (4 retained / 2 audit-only); all retained Phase 3C evidence headings consistent"
+    },
+    {
+      "check": "positives_locatable",
+      "status": "PASS",
+      "detail": "every retained positive has evidence with a chunk_id"
+    },
+    {
+      "check": "open_ended_control",
+      "status": "PASS",
+      "detail": "3/3 open-ended questions kept >=2 positives (multi-implementation preserved)"
+    },
+    {
+      "check": "phase3c_report_corrected",
+      "status": "PASS",
+      "detail": "banner present, 3 revision records, both corrected claims quoted"
+    },
+    {
+      "check": "metrics_recomputable",
+      "status": "PASS",
+      "detail": "nDCG@10 recomputed 0.8028; v3 466 -> v3.1 381 strict pairs; hybrid-BM25 CI [+0.0279, +0.0785] excludes 0"
+    }
+  ]
+}

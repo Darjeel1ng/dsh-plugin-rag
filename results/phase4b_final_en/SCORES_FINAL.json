@@ -1,0 +1,2750 @@
+{
+  "phase": "4b-final-en",
+  "scope": "36 English dev questions, v1/v2 original answers, 2600 prompt budget / 280 output cap",
+  "reviewer": "deepseek-flash (DSH model review), 2026-12-06",
+  "review_mode": "blind A/B packet; mapping opened after verdicts were drafted",
+  "decisions_file": "results/phase4b_final_en/ADJUDICATION_DECISIONS.json",
+  "table_file": "results/phase4b_final_en/ADJUDICATION.jsonl",
+  "questions": 36,
+  "answers": 72,
+  "unique_facts": 72,
+  "fact_judgments": 144,
+  "summary": {
+    "v1": {
+      "questions": 36,
+      "facts_required": 72,
+      "facts_answered": 46,
+      "facts_in_prompt": 58,
+      "macro_F_ans": 0.6551,
+      "micro_F_ans": 0.6389,
+      "macro_F_prompt": 0.7824,
+      "unknown_required": 6,
+      "unknown_ok": 2,
+      "claim_absence": 3,
+      "truncated_answers": 12,
+      "questions_all_answered": 19,
+      "errors": {
+        "citation_not_supporting": 3,
+        "generation_error": 8,
+        "output_truncated": 1,
+        "passage_not_in_context": 7,
+        "repo_not_retrieved": 7
+      }
+    },
+    "v2": {
+      "questions": 36,
+      "facts_required": 72,
+      "facts_answered": 51,
+      "facts_in_prompt": 57,
+      "macro_F_ans": 0.6875,
+      "micro_F_ans": 0.7083,
+      "macro_F_prompt": 0.7708,
+      "unknown_required": 6,
+      "unknown_ok": 4,
+      "claim_absence": 2,
+      "truncated_answers": 14,
+      "questions_all_answered": 21,
+      "errors": {
+        "citation_not_supporting": 1,
+        "generation_error": 3,
+        "output_truncated": 2,
+        "passage_not_in_context": 8,
+        "repo_not_retrieved": 7
+      }
+    },
+    "by_category": {
+      "comparison": {
+        "v1": {
+          "questions": 5,
+          "facts": 20,
+          "macro_F_ans": 0.45,
+          "micro_F_ans": 0.45,
+          "unknown_ok": 0,
+          "unknown_required": 0
+        },
+        "v2": {
+          "questions": 5,
+          "facts": 20,
+          "macro_F_ans": 0.55,
+          "micro_F_ans": 0.55,
+          "unknown_ok": 0,
+          "unknown_required": 0
+        }
+      },
+      "discovery": {
+        "v1": {
+          "questions": 11,
+          "facts": 15,
+          "macro_F_ans": 0.5606,
+          "micro_F_ans": 0.5333,
+          "unknown_ok": 0,
+          "unknown_required": 0
+        },
+        "v2": {
+          "questions": 11,
+          "facts": 15,
+          "macro_F_ans": 0.5455,
+          "micro_F_ans": 0.6,
+          "unknown_ok": 0,
+          "unknown_required": 0
+        }
+      },
+      "docqa": {
+        "v1": {
+          "questions": 14,
+          "facts": 31,
+          "macro_F_ans": 0.7976,
+          "micro_F_ans": 0.8065,
+          "unknown_ok": 0,
+          "unknown_required": 0
+        },
+        "v2": {
+          "questions": 14,
+          "facts": 31,
+          "macro_F_ans": 0.8571,
+          "micro_F_ans": 0.871,
+          "unknown_ok": 0,
+          "unknown_required": 0
+        }
+      },
+      "partial": {
+        "v1": {
+          "questions": 6,
+          "facts": 6,
+          "macro_F_ans": 0.6667,
+          "micro_F_ans": 0.6667,
+          "unknown_ok": 2,
+          "unknown_required": 6
+        },
+        "v2": {
+          "questions": 6,
+          "facts": 6,
+          "macro_F_ans": 0.6667,
+          "micro_F_ans": 0.6667,
+          "unknown_ok": 4,
+          "unknown_required": 6
+        }
+      }
+    },
+    "paired": {
+      "improved": [
+        {
+          "question_id": "d4b_disc_05",
+          "category": "discovery",
+          "v1": 0.666667,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_disc_10",
+          "category": "discovery",
+          "v1": 0.0,
+          "v2": 0.5
+        },
+        {
+          "question_id": "d4b_docqa_01",
+          "category": "docqa",
+          "v1": 0.666667,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_docqa_06",
+          "category": "docqa",
+          "v1": 0.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_docqa_07",
+          "category": "docqa",
+          "v1": 0.5,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_docqa_08",
+          "category": "docqa",
+          "v1": 0.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_cmp_03",
+          "category": "comparison",
+          "v1": 0.5,
+          "v2": 0.75
+        },
+        {
+          "question_id": "d4b_cmp_05",
+          "category": "comparison",
+          "v1": 0.25,
+          "v2": 0.5
+        },
+        {
+          "question_id": "d4b_part_03",
+          "category": "partial",
+          "v1": 0.0,
+          "v2": 1.0
+        }
+      ],
+      "tied": [
+        {
+          "question_id": "d4b_disc_01",
+          "category": "discovery",
+          "v1": 0.5,
+          "v2": 0.5
+        },
+        {
+          "question_id": "d4b_disc_02",
+          "category": "discovery",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_disc_03",
+          "category": "discovery",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_disc_06",
+          "category": "discovery",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_disc_07",
+          "category": "discovery",
+          "v1": 0.0,
+          "v2": 0.0
+        },
+        {
+          "question_id": "d4b_disc_08",
+          "category": "discovery",
+          "v1": 0.0,
+          "v2": 0.0
+        },
+        {
+          "question_id": "d4b_disc_09",
+          "category": "discovery",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_disc_11",
+          "category": "discovery",
+          "v1": 0.0,
+          "v2": 0.0
+        },
+        {
+          "question_id": "d4b_docqa_02",
+          "category": "docqa",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_docqa_04",
+          "category": "docqa",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_docqa_05",
+          "category": "docqa",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_docqa_09",
+          "category": "docqa",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_docqa_10",
+          "category": "docqa",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_docqa_11",
+          "category": "docqa",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_docqa_12",
+          "category": "docqa",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_docqa_14",
+          "category": "docqa",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_cmp_01",
+          "category": "comparison",
+          "v1": 0.5,
+          "v2": 0.5
+        },
+        {
+          "question_id": "d4b_cmp_02",
+          "category": "comparison",
+          "v1": 0.5,
+          "v2": 0.5
+        },
+        {
+          "question_id": "d4b_cmp_04",
+          "category": "comparison",
+          "v1": 0.5,
+          "v2": 0.5
+        },
+        {
+          "question_id": "d4b_part_02",
+          "category": "partial",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_part_04",
+          "category": "partial",
+          "v1": 0.0,
+          "v2": 0.0
+        },
+        {
+          "question_id": "d4b_part_05",
+          "category": "partial",
+          "v1": 1.0,
+          "v2": 1.0
+        },
+        {
+          "question_id": "d4b_part_06",
+          "category": "partial",
+          "v1": 1.0,
+          "v2": 1.0
+        }
+      ],
+      "regressed": [
+        {
+          "question_id": "d4b_disc_04",
+          "category": "discovery",
+          "v1": 1.0,
+          "v2": 0.0
+        },
+        {
+          "question_id": "d4b_docqa_03",
+          "category": "docqa",
+          "v1": 1.0,
+          "v2": 0.0
+        },
+        {
+          "question_id": "d4b_docqa_13",
+          "category": "docqa",
+          "v1": 1.0,
+          "v2": 0.0
+        },
+        {
+          "question_id": "d4b_part_01",
+          "category": "partial",
+          "v1": 1.0,
+          "v2": 0.0
+        }
+      ],
+      "improved_n": 9,
+      "tied_n": 23,
+      "regressed_n": 4
+    }
+  },
+  "decision": {
+    "primary_metric": "macro mean of per-question F_ans over 36 English dev questions",
+    "delta_macro_F_ans": 0.0324,
+    "category_deltas": {
+      "comparison": 0.1,
+      "discovery": -0.0151,
+      "docqa": 0.0595,
+      "partial": 0.0
+    },
+    "worst_category_delta": -0.0151,
+    "rule": "adopt v2 iff macro delta >= +0.05 and no category loses > 0.05",
+    "adopt_v2": false,
+    "recommended_arm": "v1",
+    "scope": "English dev, prompt_budget=2600, max_new_tokens=280"
+  },
+  "per_question": [
+    {
+      "question_id": "d4b_disc_01",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_disc_02",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_disc_03",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_disc_04",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "output_truncated",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_disc_05",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "output_truncated",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 3,
+        "facts_answered": 2,
+        "facts_in_prompt": 3,
+        "macro_F_ans": 0.666667,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 3,
+        "facts_answered": 3,
+        "facts_in_prompt": 3,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_disc_06",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_disc_07",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_disc_08",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_disc_09",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_disc_10",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": true,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "citation_not_supporting",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 0,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_disc_11",
+      "category": "discovery",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_01",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 3,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 0.666667,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 3,
+        "facts_answered": 3,
+        "facts_in_prompt": 3,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_docqa_02",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_03",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_04",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_05",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_06",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_07",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_08",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": true,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "citation_not_supporting",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 0,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_09",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_10",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_11",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_12",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 4,
+        "facts_in_prompt": 4,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 4,
+        "facts_in_prompt": 4,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_docqa_13",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_docqa_14",
+      "category": "docqa",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 2,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_cmp_01",
+      "category": "comparison",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 2,
+        "facts_in_prompt": 4,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "output_truncated",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 2,
+        "facts_in_prompt": 3,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_cmp_02",
+      "category": "comparison",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_cmp_03",
+      "category": "comparison",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": true,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "citation_not_supporting",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 2,
+        "facts_in_prompt": 4,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": true,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "citation_not_supporting",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 3,
+        "facts_in_prompt": 4,
+        "macro_F_ans": 0.75,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_cmp_04",
+      "category": "comparison",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "repo_not_retrieved",
+            "answer_truncated": true
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 2,
+        "facts_in_prompt": 2,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": true
+      }
+    },
+    {
+      "question_id": "d4b_cmp_05",
+      "category": "comparison",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 1,
+        "facts_in_prompt": 4,
+        "macro_F_ans": 0.25,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F2",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F3",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          },
+          {
+            "fact_id": "F4",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [],
+        "facts_required": 4,
+        "facts_answered": 2,
+        "facts_in_prompt": 4,
+        "macro_F_ans": 0.5,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_part_01",
+      "category": "partial",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "unknown_kept",
+            "unknown_ok": true
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 1,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "unknown_kept",
+            "unknown_ok": true
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 1,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_part_02",
+      "category": "partial",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "claim_absence",
+            "unknown_ok": false
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 1,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "unknown_kept",
+            "unknown_ok": true
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 1,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_part_03",
+      "category": "partial",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": true,
+            "error": "generation_error",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "claim_absence",
+            "unknown_ok": false
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 1,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "unknown_kept",
+            "unknown_ok": true
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 1,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_part_04",
+      "category": "partial",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": true
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "claim_absence",
+            "unknown_ok": false
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 1,
+        "answer_truncated": true
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "missed",
+            "expressed": false,
+            "citation_supports": false,
+            "in_prompt": false,
+            "error": "passage_not_in_context",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "claim_absence",
+            "unknown_ok": false
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 0,
+        "facts_in_prompt": 0,
+        "macro_F_ans": 0.0,
+        "unknown_ok": 0,
+        "claim_absence": 1,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_part_05",
+      "category": "partial",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "unknown_kept",
+            "unknown_ok": true
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 1,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "unknown_kept",
+            "unknown_ok": true
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 1,
+        "claim_absence": 0,
+        "answer_truncated": false
+      }
+    },
+    {
+      "question_id": "d4b_part_06",
+      "category": "partial",
+      "v1": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "claim_support",
+            "unknown_ok": false
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 0,
+        "answer_truncated": false
+      },
+      "v2": {
+        "facts": [
+          {
+            "fact_id": "F1",
+            "verdict": "answered",
+            "expressed": true,
+            "citation_supports": true,
+            "in_prompt": true,
+            "error": "",
+            "answer_truncated": false
+          }
+        ],
+        "unknowns": [
+          {
+            "unknown_id": "U1",
+            "status": "claim_absence",
+            "unknown_ok": false
+          }
+        ],
+        "facts_required": 1,
+        "facts_answered": 1,
+        "facts_in_prompt": 1,
+        "macro_F_ans": 1.0,
+        "unknown_ok": 0,
+        "claim_absence": 1,
+        "answer_truncated": false
+      }
+    }
+  ]
+}

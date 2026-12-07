@@ -1,0 +1,110 @@
+{
+  "eval_version": "dsh-readme-eval/v3.1",
+  "split": "dev",
+  "created_at": "2026-12-06T05:24:32Z",
+  "parent": {
+    "eval_version": "dsh-readme-eval/v3",
+    "dev_sha256": "13369c9b7581bb77d6a6c1b2c153c637bf17818a984ef3690f1831ea3255afbe"
+  },
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "review": {
+    "scope": "197 docQA pairs newly judged relevant/partial in Phase 3C",
+    "rule": "object identity first (same package / verifiable alias / official migration / doc explicitly recording target behaviour), then answer completeness",
+    "batches": 12,
+    "pairs": 197,
+    "changed": 197,
+    "unchanged": 0,
+    "transitions": {
+      "partially_relevant->not_relevant": 112,
+      "relevant->not_relevant": 85
+    },
+    "object_match": {
+      "different": 197
+    },
+    "answers": {
+      "none": 197
+    },
+    "quotes_ok": 229,
+    "quotes_bad": 0
+  },
+  "heading_corrections": [
+    {
+      "query_id": "q-security_privacy-016",
+      "repo": "Eligahyu/dsh-sentinel-scanner",
+      "chunk_id": "md_cap512-9f0b6295f6c138dd",
+      "old_heading": "English > Installation and quick start > Standalone CLI",
+      "new_heading": "English > Dynamic Analysis (Phase B) > Lockfile dependency intelligence > Bun"
+    },
+    {
+      "query_id": "q-security_privacy-034",
+      "repo": "WODE25500/dsh-mem",
+      "chunk_id": "md_cap512-b6d3bafbc9a79766",
+      "old_heading": "dsh-mem > Concurrency",
+      "new_heading": "dsh-mem > How it compares to a claude-mem adapter"
+    },
+    {
+      "query_id": "q-technical_power_user-003",
+      "repo": "447662/dsh-copy-image",
+      "chunk_id": "md_cap512-0e56f1ba6b001873",
+      "old_heading": "dsh-copy-image > English > Known limitations",
+      "new_heading": "dsh-copy-image > English > Fixed in 0.2.0"
+    },
+    {
+      "query_id": "q-technical_power_user-005",
+      "repo": "RickT34/dsh-compaction-manager",
+      "chunk_id": "md_cap512-52cc4fc54015811e",
+      "old_heading": "dsh-compaction-manager > How compaction runs",
+      "new_heading": "dsh-compaction-manager > Install"
+    },
+    {
+      "query_id": "q-technical_power_user-027",
+      "repo": "dsh-plugin-lab/dsh-workbuddy-bridge",
+      "chunk_id": "md_cap512-2c487cc185545863",
+      "old_heading": "安装",
+      "new_heading": "能力"
+    },
+    {
+      "query_id": "q-windows_desktop-007",
+      "repo": "EasonMWS/dsh-plugin-health",
+      "chunk_id": "md_cap512-c94c0879f8616cf1",
+      "old_heading": "dsh-plugin-health > When DSH will not start at all",
+      "new_heading": "dsh-plugin-health > What 3.x promises"
+    }
+  ],
+  "heading_corrections_retained": 4,
+  "heading_corrections_audit_only": 2,
+  "spans_resolved_to_chunk": 262,
+  "evidence_changes": 387,
+  "counts": {
+    "queries": 171,
+    "strict_relevant_pairs": 381,
+    "strict_relevant_pairs_v3": 466,
+    "partially_relevant_pairs": 377,
+    "ambiguous_pairs": 87,
+    "judged_pairs": 2532,
+    "evidence_spans": 1401,
+    "positives_without_evidence": 0
+  },
+  "acceptance_checks": {
+    "queries_171": true,
+    "v3_relevant_preserved_except_reviewed": true,
+    "target_pairs_197": true,
+    "every_target_has_final_verdict": true,
+    "no_duplicate_verdicts": true,
+    "labels_valid": true,
+    "quotes_verified": true,
+    "positives_have_evidence": true,
+    "headings_consistent": true
+  },
+  "all_checks_pass": true,
+  "files": {
+    "eval_dev.jsonl": {
+      "records": 171,
+      "sha256": "c86b4151ad91ea096b57971e158e635769b2b40c497f35f1e86795cc6546f8a5"
+    },
+    "judged_pairs_v31.jsonl": {
+      "records": 2532,
+      "sha256": "e696f9ac8558f7dcaa526ef8aa1120c24f898b80312ecddfe339d19c2be2290c"
+    }
+  }
+}

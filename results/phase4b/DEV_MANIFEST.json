@@ -1,0 +1,51 @@
+{
+  "phase": "4B",
+  "built_at": "2026-12-06T11:18:15Z",
+  "seed": 20261206,
+  "source": {
+    "dev_queries": "data/eval_reviewed/v2/eval_dev.jsonl",
+    "dev_queries_sha256": "1ba92e1d522db6f2f08202af1a2973288cc87df22b0cceddf16bfa7e6c498451",
+    "note": "discovery + docQA sampled from the Phase 3 dev split only; the 164-item test split is untouched. comparison + partial are authored because the dev split contains neither."
+  },
+  "quotas": {
+    "discovery": {
+      "eval": 11,
+      "debug": 2
+    },
+    "docqa": {
+      "eval": 14,
+      "debug": 1
+    },
+    "comparison": {
+      "eval": 5,
+      "debug": 1
+    },
+    "partial": {
+      "eval": 6,
+      "debug": 0
+    }
+  },
+  "counts": {
+    "comparison/debug": 1,
+    "comparison/eval": 5,
+    "discovery/debug": 2,
+    "discovery/eval": 11,
+    "docqa/debug": 1,
+    "docqa/eval": 14,
+    "partial/eval": 6
+  },
+  "total": 40,
+  "eval_total": 36,
+  "debug_total": 4,
+  "dev_set_sha256": "58d1dabcc71284672a4bc884405524775af2cc7cda46de78e7c7a754c3e0f5e4",
+  "dev_set": "results/phase4b/dev_set.jsonl",
+  "fact_kinds": {
+    "repo_mention": 16,
+    "literal": 47
+  },
+  "unknowns": 6,
+  "languages": {
+    "en": 40
+  },
+  "freeze_rule": "dev_set.jsonl + this manifest are hashed before any candidate configuration runs; the debug split is excluded from all reported numbers and is only used for smoke runs."
+}

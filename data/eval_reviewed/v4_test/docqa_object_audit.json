@@ -1,0 +1,79 @@
+{
+  "version": "phase3d-object-audit/v1",
+  "rule": "same package / verifiable alias / official migration / doc explicitly records target behaviour",
+  "pairs": [
+    {
+      "pair_id": "q-plugin_developer-027__huachabobo_dsh-balance-badge",
+      "query_id": "q-plugin_developer-027",
+      "repo": "huachabobo/dsh-balance-badge",
+      "old_label": "relevant",
+      "new_label": "not_relevant",
+      "object": {
+        "scope": "identified",
+        "match": "different",
+        "note": "The question names the package `dsh-plugin-balance-badge`, which resolves to reg4916/dsh-plugin-balance-badge. This candidate declares `dsh-balance-badge` and installs from `github:huachabobo/dsh-balance-badge`; similar name and feature category only, with no same-package, alias, migration or target-behaviour basis."
+      },
+      "rationale": "Different package: the question's exact name `dsh-plugin-balance-badge` is the declared package of reg4916/dsh-plugin-balance-badge, while this candidate is a different-owner package, huachabobo/dsh-balance-badge, whose README and install command use `dsh-balance-badge`. No alias, migration or target-behaviour record exists. Its poller is also a different implementation: 60 s visible polling with ",
+      "evidence": []
+    },
+    {
+      "pair_id": "q-security_privacy-027__scientificmaniac_dsh-ssh-vault",
+      "query_id": "q-security_privacy-027",
+      "repo": "scientificmaniac/dsh-ssh-vault",
+      "old_label": "partially_relevant",
+      "new_label": "not_relevant",
+      "object": {
+        "scope": "identified",
+        "match": "different",
+        "note": "dsh-vm-control is a separate package and repository (scientificmaniac/dsh-vm-control); this README belongs to dsh-ssh-vault. The compatibility section records ssh-vault's own layer, not the target's behaviour, and explicitly does not register the target's `vm_*` tools, `/vm-control` route or `/vm` command."
+      },
+      "rationale": "Different package: the question names `dsh-vm-control`, which resolves to scientificmaniac/dsh-vm-control, while this candidate is scientificmaniac/dsh-ssh-vault (declared package `dsh-ssh-vault`). Its only dsh-vm-control content is a compatibility section about ssh-vault's optional layer; that section explicitly says it does not register any `vm_*` tool, `/vm-control` route or `/vm` command, and ",
+      "evidence": []
+    },
+    {
+      "pair_id": "q-windows_desktop-028__Ericwong5021_deepseek-plugin-store",
+      "query_id": "q-windows_desktop-028",
+      "repo": "Ericwong5021/deepseek-plugin-store",
+      "old_label": "partially_relevant",
+      "new_label": "partially_relevant",
+      "object": {
+        "scope": "identified",
+        "match": "target_behaviour",
+        "note": "The question names Agent Plaza, i.e. agent-plaza/agent-plaza. This candidate is a plugin catalog, not the plugin, but its entry for `agent-plaza/agent-plaza` explicitly records the target's behaviour (tools + HTTP API; browse discussions, publish posts/replies, explore topics, send flowers); identity rests on the target-behaviour clause, not on name similarity."
+      },
+      "rationale": "The catalog entry names `agent-plaza/agent-plaza` and explicitly records the target's behaviour: agents use tools and an HTTP API to browse public discussions, publish posts and replies, explore topics, and send flowers. That supports create posts, reply in threads and browse topics, and the entry does not contradict the zero-signup premise, but it never states that no signup is required, so that ",
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-eefe3ba65423cbbb",
+          "heading_path": "DeepSeek Plugin Store > 全部目录项目 > 工作流与自动化",
+          "quote": "Lets agents use tools and an HTTP API to browse public Agent Plaza discussions, publish posts and replies, explore topics, and send flower signals."
+        }
+      ]
+    },
+    {
+      "pair_id": "q-windows_desktop-033__LeslieWylie_dsh-ops-kit",
+      "query_id": "q-windows_desktop-033",
+      "repo": "LeslieWylie/dsh-ops-kit",
+      "old_label": "relevant",
+      "new_label": "relevant",
+      "object": {
+        "scope": "identified",
+        "match": "official_migration",
+        "note": "The question names `dsh-ops-kit-legacy` (LeslieWylie/dsh-ops-kit-legacy). That repository's frozen README is archived and explicitly says it is superseded by dsh-ops-kit and to switch to it; this candidate is the same-owner official successor and carries the same `roots` configuration behaviour."
+      },
+      "rationale": "Official successor: the frozen README of dsh-ops-kit-legacy is marked archived and says it is superseded by dsh-ops-kit and to switch to it; this candidate is that named successor and carries the same `roots` configuration section. It answers both parts: `roots` lists the directories memory search may inspect, and if no roots are configured the tools default to the DSH process working directory.",
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-f7163329743fbc8a",
+          "heading_path": "dsh-ops-kit > Configure local roots",
+          "quote": "When using `dsh_ops_memory_search` or `dsh_ops_repository_audit`, configure roots to the directories the profile may inspect."
+        },
+        {
+          "chunk_id": "md_cap512-f7163329743fbc8a",
+          "heading_path": "dsh-ops-kit > Configure local roots",
+          "quote": "If no roots are configured, the tools default to the DSH process working directory."
+        }
+      ]
+    }
+  ]
+}

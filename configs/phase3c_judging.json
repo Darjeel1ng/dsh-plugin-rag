@@ -1,0 +1,91 @@
+{
+  "judging_config_version": "phase3c-judging/v1",
+  "created_at": "2026-12-05T18:05:00Z",
+  "status": "FROZEN BEFORE BULK JUDGING",
+  "note": [
+    "This file defines the rubric and the judge prompt. It is hashed before the bulk run.",
+    "Changing it forces a re-judge of every affected pair (scripts/phase3c_rejudge.py).",
+    "The judge never sees retriever names, ranks, scores, seed identity or prior labels."
+  ],
+
+  "judge": {
+    "kind": "llm_agent",
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "model_family_note": "the retrievers under judgement are BM25 (lexical) and Qwen3-Embedding (embedding model); the judge is a DeepSeek chat model, so it is not the same family as either retriever",
+    "janitor_minutes_per_batch": null,
+    "independence": "each batch judged by one agent that sees only that batch; the second (recheck) judge for a sampled pair never sees the first verdict"
+  },
+
+  "task": {
+    "question": "Given one user question about DSH plugins and one candidate repository with its frozen README, decide whether the repository satisfies the stated need.",
+    "unit": "one (query_id, repo) pair = one card",
+    "context_source": "frozen README from data/processed/tier_a_corpus.jsonl via data/index/content.sqlite"
+  },
+
+  "labels": {
+    "relevant": "Every explicit requirement in the question is supported by README text. The core need is met and no stated constraint is violated.",
+    "partially_relevant": "The core need is met, but at least one explicit constraint is missing from the README or is only partly met. Also use this when the README documents the capability but leaves one decisive condition unstated.",
+    "not_relevant": "The README shows a different capability, or states something that contradicts the need, or only shares vocabulary without addressing the need.",
+    "ambiguous": "The README does not contain enough information to confirm or deny the need, and nothing contradicts it. This is NOT the same as 'looks unrelated'; use it only when the document is genuinely silent."
+  },
+
+  "decision_rules": [
+    "R1. Judge the need, not lexical overlap. Repeating query words is not evidence.",
+    "R2. Silence is not a negative. If a capability is not mentioned but nothing rules it out, and the core capability is documented, prefer partially_relevant or ambiguous over not_relevant.",
+    "R3. A contradiction found in the README (e.g. 'no group chats', 'requires admin rights') is a decisive not_relevant for a query that requires the opposite.",
+    "R4. For multi-constraint questions, enumerate every explicit requirement in `constraints` and give each one status satisfied / missing / unconfirmed. `relevant` requires all satisfied; any missing makes it partially_relevant; any unconfirmed that is decisive makes it ambiguous.",
+    "R5. If the supplied excerpt is insufficient, read more before deciding: run `python scripts/content_store.py --repo <owner/name>` to print the full frozen README, or `--chunk <chunk_id> --json` for one section. Record `context_used: \"full_readme\"` when you do.",
+    "R6. A repository that already implements the same feature under a different name IS relevant if the README documents it; do not penalise naming differences.",
+    "R7. Do not reward or punish a repository for being popular, for its language, or for being a fork."
+  ],
+
+  "evidence_rules": [
+    "E1. For relevant and partially_relevant, supply at least one verbatim quote copied from the frozen README. Paraphrase is rejected by the validator.",
+    "E2. Each evidence item records: repo, heading_path (from the section it came from), chunk_id (the section's chunk id, obtainable with `--repo ... --sections`), quote (12-400 characters, copied exactly, whitespace may differ).",
+    "E3. Quote the passage that actually supports the decision, not the README title.",
+    "E4. For not_relevant, a quote is optional; if the decision rests on a contradiction such as 'No group chats.', quote it.",
+    "E5. For ambiguous, quote what is there if it helps explain the gap."
+  ],
+
+  "output_schema": {
+    "format": "JSON Lines, one object per card, no wrapper",
+    "schema": "phase3c-judgment/v1",
+    "fields": {
+      "schema": "literal \"phase3c-judgment/v1\"",
+      "pair_id": "copied from the card",
+      "label": "relevant | partially_relevant | not_relevant | ambiguous",
+      "rationale": "8-400 characters, concrete, mentions the decisive README fact",
+      "constraints": "array; one entry per explicit requirement of the question with {constraint, status: satisfied|missing|unconfirmed, note}. Use [] for single-requirement questions.",
+      "evidence": "array of {chunk_id, heading_path, quote}; may be [] only for not_relevant / ambiguous",
+      "context_used": "excerpt | full_readme",
+      "judge": "the model id you are running as"
+    }
+  },
+
+  "batching": {
+    "cards_per_batch": 12,
+    "batches": 150,
+    "pairs": 1789,
+    "batch_dir": "data/phase3c/batches",
+    "output_dir": "data/phase3c/out",
+    "resume_unit": "batch; a batch is complete when every card has a valid record in its output file",
+    "failure_handling": "a card that cannot be judged is written with label \"ambiguous\" and rationale prefixed NEEDS_RETRY:, and is retried before ingest",
+    "insufficient_evidence_handling": "genuine document silence is label \"ambiguous\" with rationale starting INSUFFICIENT_EVIDENCE: — recorded separately from failures"
+  },
+
+  "consistency": {
+    "double_judge_rate": 0.10,
+    "sampling": "sha256(pair_id + seed) sorted, take first 179 new pairs",
+    "seed": "phase3c-recheck-2026-12-05",
+    "agreement_metric": "Cohen's kappa over the four labels, plus raw agreement",
+    "low_agreement_policy": "kappa < 0.60 triggers a rubric review; kappa < 0.45 forces a full re-judge with the revised rubric",
+    "adjudication": "disagreements go to a third adjudicator that sees both verdicts and the frozen README; its label wins and is recorded with source=adjudication"
+  },
+
+  "provenance": {
+    "blind_view_excludes": ["found_by", "ranks", "best_rank", "n_systems", "inherited_label", "inherited_source", "is_seed"],
+    "join_key": "pair_id",
+    "provenance_table": "results/phase3b/phase3c_pool_dev_v1.jsonl"
+  }
+}

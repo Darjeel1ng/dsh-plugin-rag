@@ -1,0 +1,50 @@
+{
+  "experiment_version": "phase3a-dense-experiments/v1",
+  "created_at": "2026-12-04T08:30:00Z",
+  "protocol": {
+    "selection_split": "dev",
+    "test_policy": "Phase 3A never touches the test split. Model selection, aggregation choice and any parameter use dev only.",
+    "qrels_version": "dsh-readme-eval/v2",
+    "qrels_dev_path": "data/eval_reviewed/v2/eval_dev.jsonl",
+    "qrels_dev_sha256": "1ba92e1d522db6f2f08202af1a2973288cc87df22b0cceddf16bfa7e6c498451",
+    "primary_metric": "ndcg@10 (repo-level, strict binary)",
+    "secondary_metrics": ["recall@10", "mrr", "evidence_span_recall@10"],
+    "tie_break_rule": "dev nDCG@10 desc, then dev MRR desc, then evidence span recall@10 desc, then lower latency."
+  },
+  "corpus": {
+    "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "chunk_config": "md_cap512",
+    "chunks": 239037,
+    "repos": 24339
+  },
+  "retrieval": {
+    "chunk_topk": 300,
+    "report_depth": 100,
+    "aggregation": "max",
+    "agg_topn": 3,
+    "min_score_dense": null,
+    "min_score_bm25": 0.0,
+    "index": "exact cosine (normalized dot product, full brute-force scan); no ANN",
+    "ann_check": "exactness verified by comparing the ANN-free scan against a second independent implementation in smoke_test_phase3a.py"
+  },
+  "bm25_baseline": {
+    "config": "md_cap512",
+    "k1": 2.0,
+    "b": 0.75,
+    "agg": "max",
+    "frozen": true,
+    "note": "Phase 2 frozen parameters. Re-run unchanged on the v2 qrels; no re-tuning in Phase 3A."
+  },
+  "embedding": {
+    "shard_size": 5000,
+    "shard_dtype": "float16",
+    "search_dtype": "float32",
+    "batch_size_grid": [8, 16, 32, 64, 128],
+    "benchmark_chunks": 2048
+  },
+  "runs": [
+    {"run_id": "dense_bge_small_en_v15", "model": "bge_small_en_v15", "split": "dev"},
+    {"run_id": "dense_bge_m3", "model": "bge_m3", "split": "dev"},
+    {"run_id": "dense_qwen3_emb_06b", "model": "qwen3_emb_06b", "split": "dev"}
+  ]
+}

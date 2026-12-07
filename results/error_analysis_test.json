@@ -1,0 +1,350 @@
+{
+  "config": "md_cap512",
+  "queries": 164,
+  "depth": 10,
+  "failed_queries": 30,
+  "failure_rate": 0.1829,
+  "failure_by_task_type": {
+    "documentation_qa": {
+      "failed": 5,
+      "total": 71
+    },
+    "plugin_discovery": {
+      "failed": 25,
+      "total": 93
+    }
+  },
+  "modes": {
+    "multi_relevant_miss": 13,
+    "unknown": 9,
+    "rank_too_low": 8,
+    "vocabulary_mismatch": 2
+  },
+  "rank1_miss_hit10": {
+    "n": 6,
+    "examples": [
+      {
+        "query_id": "q-advanced_dsh_user-005",
+        "query": "Before I hand a laptop back I want one conversation gone for good — transcript, attachments, every local copy of it — while the rest of my history stays exactly where it is.",
+        "first_gold_rank": 10
+      },
+      {
+        "query_id": "q-advanced_dsh_user-011",
+        "query": "Windows 11, a web profile, and source files that live on a mapped network share: I want to hand the agent the genuine UNC path by dragging the file in, with no upload and no copy.",
+        "first_gold_rank": 9
+      },
+      {
+        "query_id": "q-beginner-012",
+        "query": "The machine I'm working on has no internet access, and I need the agent to pull text from PDFs inside the project folder. It must not upload anything or read paths outside the repo.",
+        "first_gold_rank": 2
+      },
+      {
+        "query_id": "q-security_privacy-004",
+        "query": "Is there a study tutor I can host myself, where my notes and progress stay in my own database and there are no accounts or billing to think about?",
+        "first_gold_rank": 5
+      },
+      {
+        "query_id": "q-security_privacy-006",
+        "query": "I want a provider integration that pulls the key from the harness credential store instead of keeping its own copy, and promises the key is never logged or sent anywhere except that one upstream API. Does that exist?",
+        "first_gold_rank": 2
+      },
+      {
+        "query_id": "q-windows_desktop-005",
+        "query": "I want to jump back to a prompt from twenty turns ago, fix the wording, and let the agent answer again, with the files from that point restored too.",
+        "first_gold_rank": 4
+      }
+    ]
+  },
+  "examples": {
+    "unknown": [
+      {
+        "query_id": "q-advanced_dsh_user-002",
+        "query": "Half the time I want to show the agent something small that is on my screen, and saving a file first is a waste of a step. I'd like to grab a region and have it show up in the message I'm already writing.",
+        "task_type": "plugin_discovery",
+        "subtype": "semantic",
+        "gold": [
+          "xiaoy616/dsh-screenshot-chat"
+        ],
+        "retrieved": [
+          "Alphainfix/wechat-clawbot",
+          "howie79794-sys/dsh-voice-polish",
+          "Anilams/dsh-session-observer",
+          "paulalesius/dsh-hindsight-advanced",
+          "miqian-nomad/dsh-browser-playwright-codex"
+        ],
+        "lexical_overlap": 0.429,
+        "tags": [
+          "unknown"
+        ]
+      },
+      {
+        "query_id": "q-beginner-013",
+        "query": "Web profile, pnpm and a recent git already on the machine. I want a right-hand dock with diffs, a shell and file previews, and I don't want it to fall over when a host capability is missing.",
+        "task_type": "plugin_discovery",
+        "subtype": "constrained",
+        "gold": [
+          "navid-kianfar/dsh-advanced-sidebar"
+        ],
+        "retrieved": [
+          "jaxhu1108/dsh-code-intelligence",
+          "raholly/dsh-temp-task",
+          "KiriuKazurei/dsh-git-tree",
+          "QinpanWan/dsh-doc-quick",
+          "Phant0Meow/femo-plugin"
+        ],
+        "lexical_overlap": 0.667,
+        "tags": [
+          "unknown"
+        ]
+      },
+      {
+        "query_id": "q-devops_infra-005",
+        "query": "We keep re-solving the same incidents. I want to mine the records of past agent work into reviewed, citable know-how that later sessions can pull in as reusable artefacts instead of re-deriving everything.",
+        "task_type": "plugin_discovery",
+        "subtype": "semantic",
+        "gold": [
+          "lizhiyao/oh-my-knowledge"
+        ],
+        "retrieved": [
+          "knopki/dsh-prompt-profiles",
+          "funcpn/volens",
+          "lpeixin/dsh-qualityforge",
+          "CaveNightingale/dsh-rcon",
+          "Nesarf/dsh-shell-surfaces"
+        ],
+        "lexical_overlap": 0.308,
+        "tags": [
+          "unknown"
+        ]
+      },
+      {
+        "query_id": "q-devops_infra-015",
+        "query": "Client-side only: the web profile should have its stock sidebar replaced and a prebuilt client plugin mounted, with no build step on the server and the whole thing pinned to one exact harness release.",
+        "task_type": "plugin_discovery",
+        "subtype": "constrained",
+        "gold": [
+          "Magic-Mercury/dsh-chat-customizer"
+        ],
+        "retrieved": [
+          "haozhu11/dsh-plugin-background",
+          "Stijnus/dsh-workspace-status",
+          "ghgjkbf/dsh-session-deleter",
+          "TT-Wang/dsh-agent-swarm",
+          "omdsh-plugins/omdsh-remdev"
+        ],
+        "lexical_overlap": 0.435,
+        "tags": [
+          "unknown"
+        ]
+      }
+    ],
+    "rank_too_low": [
+      {
+        "query_id": "q-advanced_dsh_user-003",
+        "query": "I have a screen recording of a UI bug sitting in a folder, and I want to watch it beside the conversation while I explain what goes wrong, with the clip's real resolution and frame count visible.",
+        "task_type": "plugin_discovery",
+        "subtype": "semantic",
+        "gold": [
+          "XIANGDEEN/dsh-sidebar-video-player"
+        ],
+        "retrieved": [
+          "tyouter/dsh-recorder",
+          "davidmercer0620-ai/dsh-game-preview",
+          "BillCx330/dsh-plugin-notify-sounds",
+          "Anilams/dsh-session-observer",
+          "linxuhao/Deepseek-Continuity"
+        ],
+        "lexical_overlap": 0.524,
+        "tags": [
+          "rank_too_low"
+        ]
+      },
+      {
+        "query_id": "q-devops_infra-010",
+        "query": "I need something that lives outside the pnpm → sh → node process tree so it can notice the web server dying, restart it, and pick up sessions that were interrupted mid-turn, running as a systemd user unit.",
+        "task_type": "plugin_discovery",
+        "subtype": "technical_capability",
+        "gold": [
+          "ddtcorex/dsh-maestro-core"
+        ],
+        "retrieved": [
+          "edusrez/dsh-smart-restart",
+          "androidly/dsh-restart-control",
+          "mkpoli/dsh-continue-all",
+          "7starsseeker/dsh-task-anchor",
+          "davidgereb/dsh-plugin-watchdog"
+        ],
+        "lexical_overlap": 0.652,
+        "tags": [
+          "rank_too_low"
+        ]
+      },
+      {
+        "query_id": "q-devops_infra-023",
+        "query": "For dsh-jira, where do I declare which project keys are visible in the ticket view, and does editing that config need a restart?",
+        "task_type": "documentation_qa",
+        "subtype": "configuration",
+        "gold": [
+          "pimili-app/dsh-jira"
+        ],
+        "retrieved": [
+          "ltsone9/dsh-filemenu",
+          "William20100221/dsh-clear-conversation",
+          "Phocinae/dsh-batch-triage",
+          "czpGhost/dsh-glm-web-search",
+          "railgun20001/dsh-session-status-hub"
+        ],
+        "lexical_overlap": 0.25,
+        "tags": [
+          "rank_too_low"
+        ]
+      },
+      {
+        "query_id": "q-devops_infra-031",
+        "query": "I already ran the dsh-purge install command, so why is nothing patched yet, and what are the three follow-up steps it expects?",
+        "task_type": "documentation_qa",
+        "subtype": "commands",
+        "gold": [
+          "LanJinGod/dsh-purge"
+        ],
+        "retrieved": [
+          "liutingqiu/dsh-purge",
+          "wweir/dsh-advisor",
+          "chs-1108/dsh-purge",
+          "HandlerOne01/dsh-purge",
+          "cxkctrl24-lgtm/dsh-purge-021"
+        ],
+        "lexical_overlap": 0.846,
+        "tags": [
+          "rank_too_low"
+        ]
+      }
+    ],
+    "multi_relevant_miss": [
+      {
+        "query_id": "q-advanced_dsh_user-005",
+        "query": "Before I hand a laptop back I want one conversation gone for good — transcript, attachments, every local copy of it — while the rest of my history stays exactly where it is.",
+        "task_type": "plugin_discovery",
+        "subtype": "semantic",
+        "gold": [
+          "fufu1437/dsh-delete-chat"
+        ],
+        "retrieved": [
+          "cloudoyx/any-audio",
+          "adithyanraj03/dsh-verbose",
+          "sleep123937/dsh-assist-chat",
+          "Pro12447890/rus-image-percent-gen",
+          "Anilams/dsh-session-observer"
+        ],
+        "lexical_overlap": 0.579,
+        "tags": [
+          "multi_relevant_miss"
+        ]
+      },
+      {
+        "query_id": "q-advanced_dsh_user-006",
+        "query": "I want an agent to start a session with a small core tool set and pull the rest in only after it searches for them, so the first request is not carrying dozens of JSON tool schemas.",
+        "task_type": "plugin_discovery",
+        "subtype": "technical_capability",
+        "gold": [
+          "Anionex/dsh-tool-search"
+        ],
+        "retrieved": [
+          "vibeinging/dsh-tool-search",
+          "imaused/dsh-mcp-bridge",
+          "LuminariSoftwares/tool-guardian",
+          "troytse/dsh-plugin-codegraph-project",
+          "swimmwatch/dsh-tool-search"
+        ],
+        "lexical_overlap": 0.55,
+        "tags": [
+          "multi_relevant_miss"
+        ]
+      },
+      {
+        "query_id": "q-advanced_dsh_user-011",
+        "query": "Windows 11, a web profile, and source files that live on a mapped network share: I want to hand the agent the genuine UNC path by dragging the file in, with no upload and no copy.",
+        "task_type": "plugin_discovery",
+        "subtype": "constrained",
+        "gold": [
+          "AKIRACOD/dsh-drag-and-drop"
+        ],
+        "retrieved": [
+          "Ados6666/dsh-review-note",
+          "11zz-prog/dsh-delivery-box",
+          "Endless-zby/dsh-lan-share",
+          "Mooling0602/dsh-web-file-uploader",
+          "ji-tz/dsh-build-servers"
+        ],
+        "lexical_overlap": 0.737,
+        "tags": [
+          "multi_relevant_miss"
+        ]
+      },
+      {
+        "query_id": "q-beginner-012",
+        "query": "The machine I'm working on has no internet access, and I need the agent to pull text from PDFs inside the project folder. It must not upload anything or read paths outside the repo.",
+        "task_type": "plugin_discovery",
+        "subtype": "constrained",
+        "gold": [
+          "ralfsqual/dsh-pdf-reader"
+        ],
+        "retrieved": [
+          "khglobal/dsh-nocco",
+          "slder/local-knowledge-base",
+          "alitrack/dsh-wechat-article",
+          "Li-Evan/BloomTutor",
+          "daoyan2142/dsh-repot"
+        ],
+        "lexical_overlap": 0.55,
+        "tags": [
+          "multi_relevant_miss"
+        ]
+      }
+    ],
+    "vocabulary_mismatch": [
+      {
+        "query_id": "q-devops_infra-003",
+        "query": "Most of my jobs run unattended and I wander off, so I want a short audible cue at the exact moment a turn finishes or the agent stops and waits for me to approve something.",
+        "task_type": "plugin_discovery",
+        "subtype": "semantic",
+        "gold": [
+          "uAcharGG/dsh-ui-chime"
+        ],
+        "retrieved": [
+          "mkpoli/dsh-finish-sound",
+          "DevTarlow/dsh-response-chime",
+          "furkancak1r/dsh-composer-plus",
+          "DoreiHime/dsh-help-me-to-ask",
+          "Manta-Network/lifeclaw"
+        ],
+        "lexical_overlap": 0.125,
+        "tags": [
+          "vocabulary_mismatch",
+          "multi_relevant_miss"
+        ]
+      },
+      {
+        "query_id": "q-technical_power_user-001",
+        "query": "I want the assistant to actually look at a screenshot I paste and describe what is in it, and it should keep going if the first vision API I configured starts rejecting requests.",
+        "task_type": "plugin_discovery",
+        "subtype": "semantic",
+        "gold": [
+          "huashenglian/dsh-her-eyes"
+        ],
+        "retrieved": [
+          "mengruoa/dsh-vision-toolkit",
+          "Anionex/dsh-vision-toolkit",
+          "ashafizullah/dsh-telegram",
+          "simveit/dsh-whalepod",
+          "LLYlab/DSHEssentialTools"
+        ],
+        "lexical_overlap": 0.059,
+        "tags": [
+          "vocabulary_mismatch",
+          "multi_relevant_miss"
+        ]
+      }
+    ]
+  }
+}

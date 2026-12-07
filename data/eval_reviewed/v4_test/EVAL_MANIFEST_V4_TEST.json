@@ -1,0 +1,179 @@
+{
+  "eval_version": "dsh-readme-eval/v4-test",
+  "split": "test",
+  "created_at": "2026-12-06T07:26:42Z",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "parent": {
+    "eval_version": "dsh-readme-eval/v2",
+    "test_sha256": "b7243585c7c88299ac50aee25b55e7c135014520518099cda14c5ea10fb31152"
+  },
+  "files": {
+    "eval_test.jsonl": {
+      "records": 164,
+      "sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+      "bytes": 827474
+    },
+    "judged_pairs_v4_test.jsonl": {
+      "records": 2461,
+      "sha256": "53089e77fa26e4279c3b3f14a883e898ee2b64162098d622762b6dd15dfb46de"
+    },
+    "evidence_changes_v4_test.jsonl": {
+      "records": 1059,
+      "sha256": "192ffbbf034c81918da922cb0f0f6121692fae1e384148d73066c3c99f0f85c0"
+    },
+    "label_transitions_v4_test.jsonl": {
+      "records": 2461,
+      "sha256": "e87163848431fff930c621bde657a6c4e6a4c7bd19ecb159de1db8f9f7494985"
+    }
+  },
+  "counts": {
+    "queries": 164,
+    "by_task_type": {
+      "plugin_discovery": 93,
+      "documentation_qa": 71
+    },
+    "judged_pairs": 2461,
+    "inherited_pairs": 723,
+    "new_pairs": 1738,
+    "labels": {
+      "not_relevant": 1758,
+      "relevant": 358,
+      "ambiguous": 86,
+      "partially_relevant": 259
+    },
+    "sources": {
+      "phase2_expansion_v1": 421,
+      "qrels_v2_label": 301,
+      "qrels_v2_revision": 1,
+      "phase3d_blind_judgment": 1722,
+      "adjudication": 12,
+      "docqa_object_audit": 4
+    },
+    "strict_relevant_pairs": 358,
+    "partially_relevant_pairs": 259,
+    "ambiguous_pairs": 86,
+    "negatives": 1758,
+    "evidence_spans": 1054,
+    "positives_without_evidence": 0,
+    "positives_without_evidence_recorded": 0,
+    "positives_without_evidence_unrecorded": 0,
+    "chunk_ids_resolved_for_v2_spans": 265,
+    "chunk_ids_unresolved_for_v2_spans": 1,
+    "backfill_records": 75,
+    "object_audit_pairs": 4,
+    "object_audit_changed": 2,
+    "docqa_object_scope": {
+      "identified": 48,
+      "ambiguous": 23
+    }
+  },
+  "evidence_changes_by_action": {
+    "resolved_chunk_id": 265,
+    "chunk_id_unresolved": 1,
+    "added_evidence_backfill": 172,
+    "added_evidence_blind_judgment": 608,
+    "removed_from_positive_evidence_set": 4,
+    "added_evidence_phase3d_adjudication": 9
+  },
+  "object_audit": [
+    {
+      "pair_id": "q-plugin_developer-027__huachabobo_dsh-balance-badge",
+      "query_id": "q-plugin_developer-027",
+      "repo": "huachabobo/dsh-balance-badge",
+      "old_label": "relevant",
+      "new_label": "not_relevant",
+      "object": {
+        "scope": "identified",
+        "match": "different",
+        "note": "The question names the package `dsh-plugin-balance-badge`, which resolves to reg4916/dsh-plugin-balance-badge. This candidate declares `dsh-balance-badge` and installs from `github:huachabobo/dsh-balance-badge`; similar name and feature category only, with no same-package, alias, migration or target-behaviour basis."
+      },
+      "rationale": "Different package: the question's exact name `dsh-plugin-balance-badge` is the declared package of reg4916/dsh-plugin-balance-badge, while this candidate is a different-owner package, huachabobo/dsh-balance-badge, whose README and install command use `dsh-balance-badge`. No alias, migration or target-behaviour record exists. Its poller is also a different implementation: 60 s visible polling with ",
+      "evidence": []
+    },
+    {
+      "pair_id": "q-security_privacy-027__scientificmaniac_dsh-ssh-vault",
+      "query_id": "q-security_privacy-027",
+      "repo": "scientificmaniac/dsh-ssh-vault",
+      "old_label": "partially_relevant",
+      "new_label": "not_relevant",
+      "object": {
+        "scope": "identified",
+        "match": "different",
+        "note": "dsh-vm-control is a separate package and repository (scientificmaniac/dsh-vm-control); this README belongs to dsh-ssh-vault. The compatibility section records ssh-vault's own layer, not the target's behaviour, and explicitly does not register the target's `vm_*` tools, `/vm-control` route or `/vm` command."
+      },
+      "rationale": "Different package: the question names `dsh-vm-control`, which resolves to scientificmaniac/dsh-vm-control, while this candidate is scientificmaniac/dsh-ssh-vault (declared package `dsh-ssh-vault`). Its only dsh-vm-control content is a compatibility section about ssh-vault's optional layer; that section explicitly says it does not register any `vm_*` tool, `/vm-control` route or `/vm` command, and ",
+      "evidence": []
+    },
+    {
+      "pair_id": "q-windows_desktop-028__Ericwong5021_deepseek-plugin-store",
+      "query_id": "q-windows_desktop-028",
+      "repo": "Ericwong5021/deepseek-plugin-store",
+      "old_label": "partially_relevant",
+      "new_label": "partially_relevant",
+      "object": {
+        "scope": "identified",
+        "match": "target_behaviour",
+        "note": "The question names Agent Plaza, i.e. agent-plaza/agent-plaza. This candidate is a plugin catalog, not the plugin, but its entry for `agent-plaza/agent-plaza` explicitly records the target's behaviour (tools + HTTP API; browse discussions, publish posts/replies, explore topics, send flowers); identity rests on the target-behaviour clause, not on name similarity."
+      },
+      "rationale": "The catalog entry names `agent-plaza/agent-plaza` and explicitly records the target's behaviour: agents use tools and an HTTP API to browse public discussions, publish posts and replies, explore topics, and send flowers. That supports create posts, reply in threads and browse topics, and the entry does not contradict the zero-signup premise, but it never states that no signup is required, so that ",
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-eefe3ba65423cbbb",
+          "heading_path": "DeepSeek Plugin Store > 全部目录项目 > 工作流与自动化",
+          "quote": "Lets agents use tools and an HTTP API to browse public Agent Plaza discussions, publish posts and replies, explore topics, and send flower signals."
+        }
+      ]
+    },
+    {
+      "pair_id": "q-windows_desktop-033__LeslieWylie_dsh-ops-kit",
+      "query_id": "q-windows_desktop-033",
+      "repo": "LeslieWylie/dsh-ops-kit",
+      "old_label": "relevant",
+      "new_label": "relevant",
+      "object": {
+        "scope": "identified",
+        "match": "official_migration",
+        "note": "The question names `dsh-ops-kit-legacy` (LeslieWylie/dsh-ops-kit-legacy). That repository's frozen README is archived and explicitly says it is superseded by dsh-ops-kit and to switch to it; this candidate is the same-owner official successor and carries the same `roots` configuration behaviour."
+      },
+      "rationale": "Official successor: the frozen README of dsh-ops-kit-legacy is marked archived and says it is superseded by dsh-ops-kit and to switch to it; this candidate is that named successor and carries the same `roots` configuration section. It answers both parts: `roots` lists the directories memory search may inspect, and if no roots are configured the tools default to the DSH process working directory.",
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-f7163329743fbc8a",
+          "heading_path": "dsh-ops-kit > Configure local roots",
+          "quote": "When using `dsh_ops_memory_search` or `dsh_ops_repository_audit`, configure roots to the directories the profile may inspect."
+        },
+        {
+          "chunk_id": "md_cap512-f7163329743fbc8a",
+          "heading_path": "dsh-ops-kit > Configure local roots",
+          "quote": "If no roots are configured, the tools default to the DSH process working directory."
+        }
+      ]
+    }
+  ],
+  "positives_without_evidence": [],
+  "acceptance_checks": {
+    "queries_164": true,
+    "query_ids_match_v2": true,
+    "query_text_unchanged": true,
+    "seed_repos_unchanged": true,
+    "pool_pairs_all_judged": true,
+    "pairs_unique": true,
+    "labels_valid": true,
+    "inherited_pairs_723": true,
+    "new_pairs_1738": true,
+    "adjudication_applied": true,
+    "object_audit_applied": true,
+    "out_of_pool_positives_retained": true,
+    "positives_with_evidence_or_recorded_backfill": true,
+    "backfill_completion_recorded": true,
+    "qrels_hash_saved": true
+  },
+  "all_checks_pass": true,
+  "provenance": {
+    "inheritance": "data/phase3d_test/inheritance/inherited_pairs.jsonl",
+    "primary_judgments": "data/phase3d_test/judgments/judgments_new.jsonl",
+    "adjudication": "data/phase3d_test/adjudication/adjudication.jsonl",
+    "backfill": "data/phase3d_test/backfill/evidence_backfill.jsonl",
+    "object_scope": "data/phase3d_test/object_scope/docqa_object_scope.jsonl"
+  }
+}
