@@ -1,0 +1,151 @@
+{
+  "checked_at": "2026-12-06T13:59:55Z",
+  "purpose": "prove the normal CLI and the batch runner use the same frozen configuration",
+  "dev_questions": [
+    "d4b_disc_01",
+    "d4b_docqa_01",
+    "d4b_cmp_01"
+  ],
+  "cli_command": "python scripts/ask_readme.py --question <q> --json --budget-preset phase4b --selection-strategy v1",
+  "batch_command": "python scripts/run_phase4_test_en.py --phase both --questions-file <qfile>",
+  "frozen_budget": {
+    "prompt_budget": 2600,
+    "max_new_tokens": 280,
+    "max_context_tokens": 2944,
+    "prompt_safety_margin": 64,
+    "max_chunk_tokens": 900,
+    "max_blocks": 12,
+    "max_blocks_named": 16,
+    "depth": 10,
+    "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+  },
+  "per_question": [
+    {
+      "question_id": "d4b_disc_01",
+      "category": "discovery",
+      "retrieval_top10_identical": true,
+      "evidence_blocks_identical": true,
+      "prompt_messages_identical": true,
+      "prompt_tokens_identical": true,
+      "budget_prompt_budget": [
+        2600,
+        2600
+      ],
+      "budget_max_new_tokens": [
+        280,
+        280
+      ],
+      "budget_identical": true,
+      "answer_text_identical": true,
+      "completion_tokens": [
+        280,
+        280
+      ],
+      "finish_reason": [
+        "length",
+        "length"
+      ],
+      "model_identical": true,
+      "strategy": [
+        "v1",
+        "v1"
+      ],
+      "answer_head": "The provided passages do not contain a plugin that automatically opens every new chat session with the user's current context and task history pre-loaded.\n\n*   **dsh-assist-chat** [4] opens a *second*",
+      "checks": [
+        "retrieval_top10_identical",
+        "evidence_blocks_identical",
+        "prompt_messages_identical",
+        "prompt_tokens_identical",
+        "budget_identical",
+        "answer_text_identical",
+        "model_identical"
+      ],
+      "ok": true
+    },
+    {
+      "question_id": "d4b_docqa_01",
+      "category": "docqa",
+      "retrieval_top10_identical": true,
+      "evidence_blocks_identical": true,
+      "prompt_messages_identical": true,
+      "prompt_tokens_identical": true,
+      "budget_prompt_budget": [
+        2600,
+        2600
+      ],
+      "budget_max_new_tokens": [
+        280,
+        280
+      ],
+      "budget_identical": true,
+      "answer_text_identical": true,
+      "completion_tokens": [
+        151,
+        151
+      ],
+      "finish_reason": [
+        "stop",
+        "stop"
+      ],
+      "model_identical": true,
+      "strategy": [
+        "v1",
+        "v1"
+      ],
+      "answer_head": "The provided passages do not specify a numeric range or default value for the result count of `tool_search`.\n\nRegarding the behavior of the lists:\n- **`alwaysVisible`**: Tools added to this list are i",
+      "checks": [
+        "retrieval_top10_identical",
+        "evidence_blocks_identical",
+        "prompt_messages_identical",
+        "prompt_tokens_identical",
+        "budget_identical",
+        "answer_text_identical",
+        "model_identical"
+      ],
+      "ok": true
+    },
+    {
+      "question_id": "d4b_cmp_01",
+      "category": "comparison",
+      "retrieval_top10_identical": true,
+      "evidence_blocks_identical": true,
+      "prompt_messages_identical": true,
+      "prompt_tokens_identical": true,
+      "budget_prompt_budget": [
+        2600,
+        2600
+      ],
+      "budget_max_new_tokens": [
+        280,
+        280
+      ],
+      "budget_identical": true,
+      "answer_text_identical": true,
+      "completion_tokens": [
+        252,
+        252
+      ],
+      "finish_reason": [
+        "stop",
+        "stop"
+      ],
+      "model_identical": true,
+      "strategy": [
+        "v1",
+        "v1"
+      ],
+      "answer_head": "The provided passages do not contain the install command for either repository.\n\nRegarding what each repository displays:\n*   **wannanbigpig/dsh-usage-stats** is a local usage center for the DeepSeek ",
+      "checks": [
+        "retrieval_top10_identical",
+        "evidence_blocks_identical",
+        "prompt_messages_identical",
+        "prompt_tokens_identical",
+        "budget_identical",
+        "answer_text_identical",
+        "model_identical"
+      ],
+      "ok": true
+    }
+  ],
+  "all_ok": true
+}

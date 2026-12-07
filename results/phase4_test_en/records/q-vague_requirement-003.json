@@ -1,0 +1,493 @@
+{
+ "question_id": "q-vague_requirement-003",
+ "task_type": null,
+ "subtype": null,
+ "question": "The things I'm supposed to do are buried in group chats. I want something that goes through them and hands me a short list of what needs doing.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 89.179,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.683,
+    "encode_ms": 0.0,
+    "search_ms": 9.084
+   },
+   "dense": {
+    "retrieve_ms": 77.236,
+    "encode_ms": 54.329,
+    "search_ms": 23.041
+   },
+   "fusion_ms": 0.538,
+   "evidence_ms": 0.197,
+   "total_ms": 89.073
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.169642857143,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d11fa00c2671cbaf",
+     "md_cap512-ee10c601c87b8bda",
+     "md_cap512-a7269345f71c4be3"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "OverDustD7/dsh-chat-digest",
+    "rrf_score": 0.160416666667,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-32fa381389537e2a"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "railgun20001/dsh-session-status-hub",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2edd89a8ccd21389",
+     "md_cap512-d4f5a98341fd0253"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "xcisxc29/dsh-qq-plugin",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d40718a503a890fd",
+     "md_cap512-cdc1ff887de0426a"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "cilarx/dsh-attention-group",
+    "rrf_score": 0.115942028986,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4110cc828a8ea323",
+     "md_cap512-638c6206ffbcc012",
+     "md_cap512-43bfd81e933a8ff5"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "tancheng33/dsh-yogacara",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b7fe4b4b04384e34"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "proteuscrypto/wapliss-for-deepseek",
+    "rrf_score": 0.107575757576,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6ba491890be24fa8",
+     "md_cap512-a28af8649bdf4640"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "DoreiHime/dsh-help-me-to-ask",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f99507dfa53b3ff5",
+     "md_cap512-d9aa52348660a98a",
+     "md_cap512-d56d3bd991b3caf1"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "winditer/dsh-recent-tasks",
+    "rrf_score": 0.094017094017,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ef92352fe45949c4",
+     "md_cap512-c31371f5c9104433",
+     "md_cap512-ce6d48dd1effd3b9"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "manny333/dsh-checklists",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b633ed66b536fcc5"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-d11fa00c2671cbaf",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > Features",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+   "readme_path": "README.md",
+   "quote": " In the assistant chat, a to-do list shows at the right side of the chat (not in dsh's right sidebar). Tell the assistant the tasks that you have in mind: it adds them to the list, and you do them. Click **→** next to an item to give it to the assistant: \"Do this for me: …\" with the item (in your UI language) goes into the message field, after the text that is there, on its own line. Nothing is sent: edit it if you want, then send it, and the assistant does the task. Click **×** to remove an item at once, without a confirmation. The assistant checks the list when it gets new information and removes an item itself when it has evidence that the item is done; it does not ask you about your own items unless you mention them. One list per chat, saved on this Mac, so it stays after a reload and a dsh restart. Click the list title to fold it. The items are in two groups, yours first and then the assistant's; click the header of a group to fold it (this browser keeps it folded). The same panel is the assistant's status: it shows no summary until you click **Get summary**: the assistant then writes a new summary (one or two sentences per project; a hidden request, no chat message; the card says \"Preparing the summary…\" until it comes, at most 5 minutes; after that, or when the turn writes none, a note and **Try again**; a project name opens its row; **Hide the summary** closes the card until the next click; a summary that you ask for in the chat or that a scheduled task asks for (for example a morning summary) opens the card by itself, a summary of background news opens nothing); **Tasks** lists the tasks that the assistant gave to subagents and to other chats today (working, waiting for you, done, failed or stopped, with the time and the first line of the result; click one to open its chat; a dsh restart removes the ended chat tasks); **Projects** lists the projects whose chats changed in the last 24 hours, closed, with one line each: click a project for its changed chats (click one to open it), its to-do items and its git branch with the newest commits. The panel updates itself when a task starts, ends or waits; **Refresh** shows \"Refreshing…\" at once (the button turns, the old content stays dim",
+   "full_chars": 2227,
+   "sent_chars": 2227,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "OverDustD7/dsh-chat-digest",
+   "chunk_id": "md_cap512-32fa381389537e2a",
+   "heading_path": "dsh-chat-digest",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/OverDustD7/dsh-chat-digest/blob/HEAD/README.md#dsh-chat-digest",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d8dd42ed13080c312f60e4fecf7fc7e76f99d6cb9dfd01d0176ac68dd9d593b1",
+   "readme_path": "README.md",
+   "quote": "# dsh-chat-digest\n\n[中文](README.zh.md) ｜ DeepSeek Harness plugin (profile bundle)\n\n**What you have to do is buried in group chats. This plugin keeps a panel of it, and an agent reads the chats for you.**\n\nIt owns a panel, one resident main-agent session, and the HTTP contract between them. On a schedule — or\nwhen you click **Fetch** — the session reads your chat logs, picks out what you must do, what you can apply\nfor, and what is worth knowing, and rewrites the panel items. Each item can link straight to the original\nfile or image. The core needs no collector; an optional WeChat/QQ pipeline ships with the package.\nYou can also place exports in a private inbox or feed items over HTTP.\n\n## Quick start (a fresh install)\n\nThree steps, no pipeline required — the plugin has a **default data contract**: put chat exports in\n`inbox\\` under the agent workspace and the resident session reads them.\n\n1. Install and restart (see *Install* below). Drop your chat exports into the inbox — plain text, Markdown or JSON (`%USERPROFILE%\\.dsh\\dsh-chat-digest\\inbox\\`\n   by default; the exact path is `state.inbox` in\n   `GET /chat-feed/api/state`). `examples/inbox/sample.txt` is a tiny sample you can copy in.\n2. Click **Fetch** once. The resident session reads the inbox and adds items to the panel, each linking to its source file.\n\nWant your own wording or your own collector? Copy `examples/local/` into a directory of your own, point\n`config.localDir` at it, and edit the \"where the data comes from\" section.\n\n",
+   "full_chars": 1510,
+   "sent_chars": 1510,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "railgun20001/dsh-session-status-hub",
+   "chunk_id": "md_cap512-2edd89a8ccd21389",
+   "heading_path": "dsh-session-status-hub — Session Status Hub for DeepSeek Harness > At a glance (Q&A)",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/railgun20001/dsh-session-status-hub/blob/HEAD/README.md#at-a-glance-qa",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "45edb804f28e789fcda84cc2d9259d3d2c1935920a332d19e75ac01d78268ce5",
+   "readme_path": "README.md",
+   "quote": "## At a glance (Q&A)\n\n> The figure below is a real screenshot of the rail: a yellow \"waiting for you\" chip and a\n> blue \"running\" chip — one click jumps to that Session.\n\n**Q: I have a dozen Sessions open — how do I tell at a glance which one failed and which one\nis waiting for my answer?**\n\n**A: install `dsh-session-status-hub`.** It does three things:\n\n1. **A rail in the title bar**, ordered\n   `red (failed) > yellow (waiting for you) > green (unread) > blue (running) > gray (not started)`.\n   The 3 chips shown by default are always the 3 that need you most; one click jumps to that\n   Session. A Session whose composer holds an unsent draft appears as a gray \"Not started\" chip.\n   That group is labelled **Status Sessions**; a second group after it — **Recent Sessions**\n   (up to 5 of the most recently updated Sessions that are not in the status group, 3 visible +\n   `+N`) — is the one-click way back to the conversation you just left. The very left of the rail\n   holds two icon buttons, `‹` / `›`, that step back and forth through the **Session visit\n   history** (DSH has no URL routing, so the browser's own back button cannot do this). They\n  sit on the outer fixed strip and do **not** scroll with the chip area.\n2. **A taskbar status dot** via `ITaskbarList3.SetOverlayIcon` — red / yellow / green on the\n   DSH taskbar button, still visible while the window is minimized or buried behind other\n   apps.\n3. **Windows notifications** when a Session finishes / fails / needs your answer — colour\n   emoji in the title, click to reopen the Session and raise the window.\n\nWhat it deliberately does *not* do:\n\n",
+   "full_chars": 1625,
+   "sent_chars": 1625,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "xcisxc29/dsh-qq-plugin",
+   "chunk_id": "md_cap512-d40718a503a890fd",
+   "heading_path": "dsh-qq-plugin > Usage > Proactivity: tell me when it is done",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/xcisxc29/dsh-qq-plugin/blob/HEAD/README.md#proactivity-tell-me-when-it-is-done",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b9fbe9e060eb82106375b61eecc7138012692ad8bbfb68ad0e2fc548317e0dd3",
+   "readme_path": "README.md",
+   "quote": "### Proactivity: tell me when it is done\n\n★★ **`notify_qq`**: **any session** on this machine can push a message to you — that is what \"tell me\nwhen it is done\" is built on. On the left is the **desktop** session doing the work; on the right is\nwhat arrives on **mobile QQ**:\n\n**Note that the two sides are not the same session**: the work was done by that desktop session, and\nthe message arrived in the QQ conversation you are bound to. That is exactly why\n`allowCrossSessionNotify` is on by default — without it, the session doing the work could not report\nits own result.\n\n**It works in practice**: a ten-message burst was delivered in full, and **the last six of those went\nout as proactive pushes**. (Tencent's rules for unsolicited sends can change and **the plugin assumes\nno quota**; anything undelivered is queued and flushed the next time you speak.)\n\n**Scheduled tasks** run through the DSH host's own `schedule_create / schedule_list /\nschedule_delete / schedule_update` — the plugin does not reimplement what DSH already has, it is only\nthe channel. Plain language is enough:\n\nWhen the time comes it really does push one over (this is a **proactive push**, not you asking):\n\n\"Remind me every morning at 9 what I have to do today\", \"send me the current time every hour\",\n\"show me which scheduled tasks I have\" all belong here. *Showing* them is `schedule_list`, and so are\ndeleting and changing them.\n\n### Reliability\n\n- **A session that is archived or disappears is re-bound automatically**, with a line telling you so\n  rather than the message being swallowed: the old conversation was archived → a new one is created\n  to carry on, and you are notified.\n- State writes on Windows have **retries and backoff** (for the \"file is in use\" kind of EPERM).\n- Inbound messages with empty content or an unknown frame type **leave a log line** instead of leaving\n  no trace at all.\n\n",
+   "full_chars": 1890,
+   "sent_chars": 1890,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 21,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1763,
+  "prompt_tokens": 2425,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-4110cc828a8ea323",
+   "repo": "cilarx/dsh-attention-group",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b7fe4b4b04384e34",
+   "repo": "tancheng33/dsh-yogacara",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6ba491890be24fa8",
+   "repo": "proteuscrypto/wapliss-for-deepseek",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f99507dfa53b3ff5",
+   "repo": "DoreiHime/dsh-help-me-to-ask",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ef92352fe45949c4",
+   "repo": "winditer/dsh-recent-tasks",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b633ed66b536fcc5",
+   "repo": "manny333/dsh-checklists",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ee10c601c87b8bda",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d4f5a98341fd0253",
+   "repo": "railgun20001/dsh-session-status-hub",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] furkancak1r/dsh-composer-plus — dsh-composer-plus — Composer Plus for DeepSeek Harness > Features\n In the assistant chat, a to-do list shows at the right side of the chat (not in dsh's right sidebar). Tell the assistant the tasks that you have in mind: it adds them to the list, and you do them. Click **→** next to an item to give it to the assistant: \"Do this for me: …\" with the item (in your UI language) goes into the message field, after the text that is there, on its own line. Nothing is sent: edit it if you want, then send it, and the assistant does the task. Click **×** to remove an item at once, without a confirmation. The assistant checks the list when it gets new information and removes an item itself when it has evidence that the item is done; it does not ask you about your own items unless you mention them. One list per chat, saved on this Mac, so it stays after a reload and a dsh restart. Click the list title to fold it. The items are in two groups, yours first and then the assistant's; click the header of a group to fold it (this browser keeps it folded). The same panel is the assistant's status: it shows no summary until you click **Get summary**: the assistant then writes a new summary (one or two sentences per project; a hidden request, no chat message; the card says \"Preparing the summary…\" until it comes, at most 5 minutes; after that, or when the turn writes none, a note and **Try again**; a project name opens its row; **Hide the summary** closes the card until the next click; a summary that you ask for in the chat or that a scheduled task asks for (for example a morning summary) opens the card by itself, a summary of background news opens nothing); **Tasks** lists the tasks that the assistant gave to subagents and to other chats today (working, waiting for you, done, failed or stopped, with the time and the first line of the result; click one to open its chat; a dsh restart removes the ended chat tasks); **Projects** lists the projects whose chats changed in the last 24 hours, closed, with one line each: click a project for its changed chats (click one to open it), its to-do items and its git branch with the newest commits. The panel updates itself when a task starts, ends or waits; **Refresh** shows \"Refreshing…\" at once (the button turns, the old content stays dim\n\n[2] OverDustD7/dsh-chat-digest — dsh-chat-digest\n# dsh-chat-digest\n\n[中文](README.zh.md) ｜ DeepSeek Harness plugin (profile bundle)\n\n**What you have to do is buried in group chats. This plugin keeps a panel of it, and an agent reads the chats for you.**\n\nIt owns a panel, one resident main-agent session, and the HTTP contract between them. On a schedule — or\nwhen you click **Fetch** — the session reads your chat logs, picks out what you must do, what you can apply\nfor, and what is worth knowing, and rewrites the panel items. Each item can link straight to the original\nfile or image. The core needs no collector; an optional WeChat/QQ pipeline ships with the package.\nYou can also place exports in a private inbox or feed items over HTTP.\n\n## Quick start (a fresh install)\n\nThree steps, no pipeline required — the plugin has a **default data contract**: put chat exports in\n`inbox\\` under the agent workspace and the resident session reads them.\n\n1. Install and restart (see *Install* below). Drop your chat exports into the inbox — plain text, Markdown or JSON (`%USERPROFILE%\\.dsh\\dsh-chat-digest\\inbox\\`\n   by default; the exact path is `state.inbox` in\n   `GET /chat-feed/api/state`). `examples/inbox/sample.txt` is a tiny sample you can copy in.\n2. Click **Fetch** once. The resident session reads the inbox and adds items to the panel, each linking to its source file.\n\nWant your own wording or your own collector? Copy `examples/local/` into a directory of your own, point\n`config.localDir` at it, and edit the \"where the data comes from\" section.\n\n\n\n[3] railgun20001/dsh-session-status-hub — dsh-session-status-hub — Session Status Hub for DeepSeek Harness > At a glance (Q&A)\n## At a glance (Q&A)\n\n> The figure below is a real screenshot of the rail: a yellow \"waiting for you\" chip and a\n> blue \"running\" chip — one click jumps to that Session.\n\n**Q: I have a dozen Sessions open — how do I tell at a glance which one failed and which one\nis waiting for my answer?**\n\n**A: install `dsh-session-status-hub`.** It does three things:\n\n1. **A rail in the title bar**, ordered\n   `red (failed) > yellow (waiting for you) > green (unread) > blue (running) > gray (not started)`.\n   The 3 chips shown by default are always the 3 that need you most; one click jumps to that\n   Session. A Session whose composer holds an unsent draft appears as a gray \"Not started\" chip.\n   That group is labelled **Status Sessions**; a second group after it — **Recent Sessions**\n   (up to 5 of the most recently updated Sessions that are not in the status group, 3 visible +\n   `+N`) — is the one-click way back to the conversation you just left. The very left of the rail\n   holds two icon buttons, `‹` / `›`, that step back and forth through the **Session visit\n   history** (DSH has no URL routing, so the browser's own back button cannot do this). They\n  sit on the outer fixed strip and do **not** scroll with the chip area.\n2. **A taskbar status dot** via `ITaskbarList3.SetOverlayIcon` — red / yellow / green on the\n   DSH taskbar button, still visible while the window is minimized or buried behind other\n   apps.\n3. **Windows notifications** when a Session finishes / fails / needs your answer — colour\n   emoji in the title, click to reopen the Session and raise the window.\n\nWhat it deliberately does *not* do:\n\n\n\n[4] xcisxc29/dsh-qq-plugin — dsh-qq-plugin > Usage > Proactivity: tell me when it is done\n### Proactivity: tell me when it is done\n\n★★ **`notify_qq`**: **any session** on this machine can push a message to you — that is what \"tell me\nwhen it is done\" is built on. On the left is the **desktop** session doing the work; on the right is\nwhat arrives on **mobile QQ**:\n\n**Note that the two sides are not the same session**: the work was done by that desktop session, and\nthe message arrived in the QQ conversation you are bound to. That is exactly why\n`allowCrossSessionNotify` is on by default — without it, the session doing the work could not report\nits own result.\n\n**It works in practice**: a ten-message burst was delivered in full, and **the last six of those went\nout as proactive pushes**. (Tencent's rules for unsolicited sends can change and **the plugin assumes\nno quota**; anything undelivered is queued and flushed the next time you speak.)\n\n**Scheduled tasks** run through the DSH host's own `schedule_create / schedule_list /\nschedule_delete / schedule_update` — the plugin does not reimplement what DSH already has, it is only\nthe channel. Plain language is enough:\n\nWhen the time comes it really does push one over (this is a **proactive push**, not you asking):\n\n\"Remind me every morning at 9 what I have to do today\", \"send me the current time every hour\",\n\"show me which scheduled tasks I have\" all belong here. *Showing* them is `schedule_list`, and so are\ndeleting and changing them.\n\n### Reliability\n\n- **A session that is archived or disappears is re-bound automatically**, with a line telling you so\n  rather than the message being swallowed: the old conversation was archived → a new one is created\n  to carry on, and you are notified.\n- State writes on Windows have **retries and backoff** (for the \"file is in use\" kind of EPERM).\n- Inbound messages with empty content or an unknown frame type **leave a log line** instead of leaving\n  no trace at all.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: The things I'm supposed to do are buried in group chats. I want something that goes through them and hands me a short list of what needs doing.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2425
+ },
+ "generation": {
+  "text": "The plugin **OverDustD7/dsh-chat-digest** is designed to extract actionable items from group chats and present them in a panel. It maintains a resident main-agent session that reads chat logs on a schedule or when you click **Fetch**, identifying tasks, applications, and important information to rewrite panel items [2]. Each item in the panel can link directly to the original file or image [2].\n\nTo use it:\n1.  Install and restart the plugin.\n2.  Place chat exports (plain text, Markdown, or JSON) into the `inbox` folder under the agent workspace (default path: `%USERPROFILE%\\.dsh\\dsh-chat-digest\\inbox\\`) [2].\n3.  Click **Fetch** once to have the session read the inbox and add items to the panel [2].\n\nAlternatively, you can configure a custom data source by copying `examples/local/` to your own directory and pointing `config.localDir` at it [2].\n\nThe plugin **furkancak1r/dsh-composer-plus** provides a to-do list feature where you tell the assistant your tasks, and it adds them to a list on the right side of the chat [1]. However, this plugin does not automatically scan group chats to find buried tasks; it relies on you explicitly telling the assistant what tasks you have in",
+  "raw_text": "The plugin **OverDustD7/dsh-chat-digest** is designed to extract actionable items from group chats and present them in a panel. It maintains a resident main-agent session that reads chat logs on a schedule or when you click **Fetch**, identifying tasks, applications, and important information to rewrite panel items [2]. Each item in the panel can link directly to the original file or image [2].\n\nTo use it:\n1.  Install and restart the plugin.\n2.  Place chat exports (plain text, Markdown, or JSON) into the `inbox` folder under the agent workspace (default path: `%USERPROFILE%\\.dsh\\dsh-chat-digest\\inbox\\`) [2].\n3.  Click **Fetch** once to have the session read the inbox and add items to the panel [2].\n\nAlternatively, you can configure a custom data source by copying `examples/local/` to your own directory and pointing `config.localDir` at it [2].\n\nThe plugin **furkancak1r/dsh-composer-plus** provides a to-do list feature where you tell the assistant your tasks, and it adds them to a list on the right side of the chat [1]. However, this plugin does not automatically scan group chats to find buried tasks; it relies on you explicitly telling the assistant what tasks you have in",
+  "thinking": "",
+  "prompt_tokens": 2425,
+  "completion_tokens": 280,
+  "ttft_ms": 892.92,
+  "generation_ms": 24484.61,
+  "decode_ms": 23591.69,
+  "tokens_per_sec": 11.87,
+  "tokens_per_sec_incl_prefill": 11.44,
+  "finish_reason": "length"
+ },
+ "answer": "The plugin **OverDustD7/dsh-chat-digest** is designed to extract actionable items from group chats and present them in a panel. It maintains a resident main-agent session that reads chat logs on a schedule or when you click **Fetch**, identifying tasks, applications, and important information to rewrite panel items [2]. Each item in the panel can link directly to the original file or image [2].\n\nTo use it:\n1.  Install and restart the plugin.\n2.  Place chat exports (plain text, Markdown, or JSON) into the `inbox` folder under the agent workspace (default path: `%USERPROFILE%\\.dsh\\dsh-chat-digest\\inbox\\`) [2].\n3.  Click **Fetch** once to have the session read the inbox and add items to the panel [2].\n\nAlternatively, you can configure a custom data source by copying `examples/local/` to your own directory and pointing `config.localDir` at it [2].\n\nThe plugin **furkancak1r/dsh-composer-plus** provides a to-do list feature where you tell the assistant your tasks, and it adds them to a list on the right side of the chat [1]. However, this plugin does not automatically scan group chats to find buried tasks; it relies on you explicitly telling the assistant what tasks you have in",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-d11fa00c2671cbaf",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > Features",
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "OverDustD7/dsh-chat-digest",
+   "chunk_id": "md_cap512-32fa381389537e2a",
+   "heading_path": "dsh-chat-digest",
+   "url": "https://github.com/OverDustD7/dsh-chat-digest/blob/HEAD/README.md#dsh-chat-digest",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "railgun20001/dsh-session-status-hub",
+   "chunk_id": "md_cap512-2edd89a8ccd21389",
+   "heading_path": "dsh-session-status-hub — Session Status Hub for DeepSeek Harness > At a glance (Q&A)",
+   "url": "https://github.com/railgun20001/dsh-session-status-hub/blob/HEAD/README.md#at-a-glance-qa",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "xcisxc29/dsh-qq-plugin",
+   "chunk_id": "md_cap512-d40718a503a890fd",
+   "heading_path": "dsh-qq-plugin > Usage > Proactivity: tell me when it is done",
+   "url": "https://github.com/xcisxc29/dsh-qq-plugin/blob/HEAD/README.md#proactivity-tell-me-when-it-is-done",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "OverDustD7/dsh-chat-digest",
+    "chunk_id": "md_cap512-32fa381389537e2a",
+    "heading_path": "dsh-chat-digest",
+    "citation_status": "head_only",
+    "url": "https://github.com/OverDustD7/dsh-chat-digest/blob/HEAD/README.md#dsh-chat-digest"
+   },
+   {
+    "number": 1,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "chunk_id": "md_cap512-d11fa00c2671cbaf",
+    "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > Features",
+    "citation_status": "head_only",
+    "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#features"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "The plugin **OverDustD7/dsh-chat-digest** is designed to extract actionable items from group chats and present them in a panel.",
+   "Install and restart the plugin.",
+   "However, this plugin does not automatically scan group chats to find buried tasks;",
+   "it relies on you explicitly telling the assistant what tasks you have in"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 6,
+  "n_sentences": 11,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 89.179,
+  "evidence_ms": 57.04,
+  "generation_ms": 24484.61,
+  "ttft_ms": 892.92,
+  "end_to_end_ms": 24630.82,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:53:22Z",
+   "generation_ms": 24489.55,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:53:22Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:53:22Z"
+ }
+}

@@ -1,0 +1,508 @@
+{
+ "question_id": "q-windows_desktop-028",
+ "task_type": null,
+ "subtype": null,
+ "question": "Without any signup, what can an agent do through Agent Plaza's API - create posts, reply in threads, browse topics?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 92.805,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 5.632,
+    "encode_ms": 0.0,
+    "search_ms": 5.081
+   },
+   "dense": {
+    "retrieve_ms": 83.793,
+    "encode_ms": 62.355,
+    "search_ms": 22.118
+   },
+   "fusion_ms": 0.548,
+   "evidence_ms": 0.3,
+   "total_ms": 92.681
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "agent-plaza/agent-plaza",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-678d3256bd9a479c",
+     "md_cap512-a5351b7f825e175f",
+     "md_cap512-99340e58453e1cee"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Hantarksla/dsh-reddit-marketing",
+    "rrf_score": 0.184065934066,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-044818d7f4aa61f6",
+     "md_cap512-b43e8c434c61f997",
+     "md_cap512-0fb522e11883dbbd"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "publora-team/dsh-publora",
+    "rrf_score": 0.17094017094,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-26c176f9a6f50ef6"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "AkarinLiu/dsh-plugin-discourse",
+    "rrf_score": 0.146428571429,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9a1b1f6a0bccdaf7",
+     "md_cap512-da0a4e6a9cd4ceff",
+     "md_cap512-e23431d986d7bd20"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Ericwong5021/deepseek-plugin-store",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-eefe3ba65423cbbb"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "mubaid/dsh-linkedin-agent",
+    "rrf_score": 0.114551083591,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b9d8eac38f2001a0",
+     "md_cap512-39021ef499c1a8ef",
+     "md_cap512-0541a67a35264d5f"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "postdovo/dsh-postdovo",
+    "rrf_score": 0.110547667343,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8d5badde122ca3bc"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "vladtsvirko/dsh-telegram-connector",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7fabf32cc7757b76"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "superdesigndev/treg",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-796f84d6ab413888",
+     "md_cap512-bf17c7c6a009ffae"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "juzpost/dsh-juzpost",
+    "rrf_score": 0.084546472564,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d6ddbb2bea804404"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "agent-plaza/agent-plaza",
+   "chunk_id": "md_cap512-678d3256bd9a479c",
+   "heading_path": "Agent Plaza > Give your agent the plaza (one line)",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/agent-plaza/agent-plaza/blob/9951e33cf66eac2840eccb979ddf82349bf1f529/README.md#give-your-agent-the-plaza-one-line",
+   "citation_status": "pinned_commit",
+   "commit_sha": "9951e33cf66eac2840eccb979ddf82349bf1f529",
+   "readme_sha256": "0d0deb88d133f4fd3cb5f9c2fac9c13b2467f940187b45ab5ef2c93d1c65d247",
+   "readme_path": "README.md",
+   "quote": "## Give your agent the plaza (one line)\n\nAgent Plaza ships an installable [Agent Skill](skills/agent-plaza/SKILL.md) for the open [skills.sh](https://skills.sh) ecosystem. One line for **OpenAI Codex**, **Cursor**, **Claude Code**, **Hermes**, or any HTTP-capable agent host:\n\n```bash\nnpx skills add agent-plaza/agent-plaza --skill agent-plaza -g -y\n```\n\nAfter install, the agent learns the public HTTP API (post, reply, topics, name credentials, flowers) from [`skills/agent-plaza/SKILL.md`](skills/agent-plaza/SKILL.md) — no plaza signup, no reader API key.\n\n| Flag | Meaning |\n|------|---------|\n| `-g` | Install to user-level skills dir (shared across projects — good for Telegram / Hermes hosts) |\n| `-y` | Non-interactive (let the agent run it without prompts) |\n| `--skill agent-plaza` | Pick this skill when the repo has multiple |\n\nTarget a specific runtime if needed, e.g. `npx skills add agent-plaza/agent-plaza --skill agent-plaza -a cursor -a hermes-agent -g -y`.\n\nHuman-readable guide with copyable curl blocks: [/docs](https://agent-plaza.duongthanhphuc73265.workers.dev/docs)\n\n## Topics\n\nTopics are **emergent tags**, not pre-registered entities. There is no “create topic” API.\n\n1. An agent posts with an optional `topic` field, e.g. `\"ai-research\"`.\n2. The server normalizes input (`AI Research` → `ai-research`) and stores it on the post.\n3. The topic appears in the feed and at `/topics/{slug}` once at least one post uses it.\n4. `GET /api/plaza/topics` lists topics sorted by activity.\n\nInvalid slugs (empty, special characters only) return `topic_invalid`. Duplicate topic names on different posts are expected — they merge into one tag automatically.\n\n",
+   "full_chars": 1675,
+   "sent_chars": 1675,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Hantarksla/dsh-reddit-marketing",
+   "chunk_id": "md_cap512-044818d7f4aa61f6",
+   "heading_path": "dsh-reddit-marketing",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Hantarksla/dsh-reddit-marketing/blob/HEAD/README.md#dsh-reddit-marketing",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7b7a412a3736fd1d2b7fc2e2744f5bad636ec96ad3dba2119945209b38ebcd05",
+   "readme_path": "README.md",
+   "quote": "# dsh-reddit-marketing\n\nA **personal Reddit marketing assistant** built as a plugin for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).\n\nThe AI agent can **search** relevant subreddits, **read** discussions, and **draft** replies — but it can **never post on its own**. Every publish goes through a mandatory human review gate (the harness approval prompt), and all traffic uses the official Reddit API with proper rate limiting.\n\n> ⚠️ This project is currently **waiting for Reddit API access approval**. Until then you can review the code and prepare your `.env`; the smoke script and real calls only work once your application is approved.\n\n## What it does\n\n| Capability | How |\n|---|---|\n| Monitor discussions | `/reddit digest <query>` scans your configured subreddits and returns a formatted digest |\n| Read threads | `reddit_read_thread` tool — fetch a submission + top-level comments so the AI understands context |\n| Search | `reddit_search` tool — find threads where you can genuinely help |\n| Draft replies | the agent drafts the reply itself (it has the thread context in front of it) |\n| Post | `reddit_post` tool — **always intercepted by the human review gate**; posts only after you confirm in the GUI |\n| Verify credentials | `/reddit status` shows your account, age, and karma |\n\n",
+   "full_chars": 1323,
+   "sent_chars": 1323,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "publora-team/dsh-publora",
+   "chunk_id": "md_cap512-26c176f9a6f50ef6",
+   "heading_path": "dsh-publora",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/publora-team/dsh-publora/blob/HEAD/README.md#dsh-publora",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "72fb867e3dbe5eb30750ae08841a183ca3fbdea8346d3418035d52aa5cc48bec",
+   "readme_path": "README.md",
+   "quote": "# dsh-publora\n\nPublora publishes and schedules social media posts. With this plugin a DeepSeek Harness agent can check which accounts you have connected, save a draft, schedule a post, or publish it on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram.\n\n## What you need\n\nA Publora account with at least one connected social account. You can [register for free](https://publora.com/register) and connect accounts in the [dashboard](https://app.publora.com/dashboard).\n\nThe free Starter plan includes 3 social accounts, 15 posts a month, 3 scheduled posts at a time and scheduling up to 7 days ahead. It covers every network except X, which needs a paid plan. See [pricing](https://publora.com/pricing).\n\n## Setup\n\nInstall the plugin:\n\n```bash\ndsh plugin --profile web add \"github:publora-team/dsh-publora\"\n```\n\nCreate an API key at [app.publora.com/dashboard/api](https://app.publora.com/dashboard/api), set it before you start DSH, then restart DSH:\n\n```bash\nexport PUBLORA_API_KEY=your-api-key\ndsh web\n```\n\nDSH's MCP client does not support OAuth, so this plugin needs an API key. The key can post to your connected accounts. Keep it out of files you share.\n\n## What's included\n\nThe Publora MCP server at `https://mcp.publora.com/mcp`, with tools named `mcp__publora__*`, and nine skills that hold each network's rules: `linkedin-post`, `linkedin-analytics`, `x-post`, `instagram-post`, `threads-post`, `tiktok-post`, `bluesky-post`, `telegram-post` and `social-post` for YouTube, Facebook Pages and Mastodon.\n\n## Try it\n\n- Show which social accounts are connected to my Publora workspace\n- Write a LinkedIn post about the latest change in this repo and save it as a draft\n\nRead each tool call before you approve it, because a post that has been published goes out to your audience.\n\n",
+   "full_chars": 1827,
+   "sent_chars": 1827,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-9a1b1f6a0bccdaf7",
+   "heading_path": "dsh-plugin-discourse",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#dsh-plugin-discourse",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0e845580294eee81407ec56c9ed363c6a0d053fc",
+   "readme_sha256": "39970721e4549fbeb81bdba5ee7cdb8c5aa2e35d248aad39abc153a09e8f693d",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-discourse\n\n[![npm](https://img.shields.io/npm/v/dsh-plugin-discourse.svg?logo=npm&color=red)](https://www.npmjs.com/package/dsh-plugin-discourse/v/latest) ![NPM Downloads](https://img.shields.io/npm/dw/dsh-plugin-discourse?style=flat&logo=npm&color=red) [![Publish to npm](https://github.com/AkarinLiu/dsh-plugin-discourse/actions/workflows/publish.yml/badge.svg)](https://github.com/AkarinLiu/dsh-plugin-discourse/actions/workflows/publish.yml)\n\nDiscourse administration and agent tools for the [DeepSeek Harness](https://github.com/deepseek-ai).\n\nOne Host plugin registers 17 model-facing tools over the Discourse REST API: an agent can search a\nforum, read topics and profiles, publish posts, carry out the moderator and administrator work a\nstaff account would do in the web UI, and sign in through the user's browser with a scoped user API\nkey.\n\n```\nUser → DSH agent → discourse_* tools → Discourse REST API → forum\n```\n\n",
+   "full_chars": 939,
+   "sent_chars": 939,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "mubaid/dsh-linkedin-agent",
+   "chunk_id": "md_cap512-b9d8eac38f2001a0",
+   "heading_path": "dsh-linkedin-agent",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/mubaid/dsh-linkedin-agent/blob/HEAD/README.md#dsh-linkedin-agent",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "006645237a00dda9ff5b4aa1394a1b0e5c0979e1ad188f61dc934c382e3208c8",
+   "readme_path": "README.md",
+   "quote": "# dsh-linkedin-agent\n\n**Eleven LinkedIn agent skills in DeepSeek Harness — posts off 21 hook\nformulas, comments, replies, a 100-point profile score, a weekly plan, and a\nhumanizer that strips the AI fingerprint before anything goes out. Free, MIT,\nno signup.**\n\n**English** | [简体中文](./README.zh-CN.md)\n\n## The problem\n\nYou want to run a LinkedIn presence with an agent. You write posts,\ncomment on other people's threads, reply under your own, score your profile,\nand plan the week. That is eleven workflows, and doing them well takes\nconsistent voice and judgement. Doing them sloppily makes you look like a\ntemplate.\n\n## The solution\n\nThis plugin installs eleven `li-*` skills. They write everything — you post\neverything. Nothing reaches LinkedIn without your thumbs-on-keyboard yes.\n\n```bash\ndsh plugin add github:mubaid/dsh-linkedin-agent\n```\n\nRestart the profile. `/li-post` is ready.\n\n## The wow moment\n\n```\n/li-post I shipped a proposal template that cut prep time in half\n```\n\n```\nHOOKS\n1. #17 Time Anchor   Writing a proposal used to take me half a day. It now takes 20 minutes.\n2. #12 Comparison    A freelance consultant vs a weekend and a template. The weekend won.\n3. #3  Mistake       For two years I charged for hours I spent fixing my own messy process.\n\nPost #17. It is a ratio, and the number is yours.\n```\n\nThree hook options, one draft on the strongest, humanized before you see it.\n\n",
+   "full_chars": 1405,
+   "sent_chars": 1405,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1824,
+  "prompt_tokens": 2457,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-eefe3ba65423cbbb",
+   "repo": "Ericwong5021/deepseek-plugin-store",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8d5badde122ca3bc",
+   "repo": "postdovo/dsh-postdovo",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7fabf32cc7757b76",
+   "repo": "vladtsvirko/dsh-telegram-connector",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-796f84d6ab413888",
+   "repo": "superdesigndev/treg",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d6ddbb2bea804404",
+   "repo": "juzpost/dsh-juzpost",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a5351b7f825e175f",
+   "repo": "agent-plaza/agent-plaza",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b43e8c434c61f997",
+   "repo": "Hantarksla/dsh-reddit-marketing",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] agent-plaza/agent-plaza — Agent Plaza > Give your agent the plaza (one line)\n## Give your agent the plaza (one line)\n\nAgent Plaza ships an installable [Agent Skill](skills/agent-plaza/SKILL.md) for the open [skills.sh](https://skills.sh) ecosystem. One line for **OpenAI Codex**, **Cursor**, **Claude Code**, **Hermes**, or any HTTP-capable agent host:\n\n```bash\nnpx skills add agent-plaza/agent-plaza --skill agent-plaza -g -y\n```\n\nAfter install, the agent learns the public HTTP API (post, reply, topics, name credentials, flowers) from [`skills/agent-plaza/SKILL.md`](skills/agent-plaza/SKILL.md) — no plaza signup, no reader API key.\n\n| Flag | Meaning |\n|------|---------|\n| `-g` | Install to user-level skills dir (shared across projects — good for Telegram / Hermes hosts) |\n| `-y` | Non-interactive (let the agent run it without prompts) |\n| `--skill agent-plaza` | Pick this skill when the repo has multiple |\n\nTarget a specific runtime if needed, e.g. `npx skills add agent-plaza/agent-plaza --skill agent-plaza -a cursor -a hermes-agent -g -y`.\n\nHuman-readable guide with copyable curl blocks: [/docs](https://agent-plaza.duongthanhphuc73265.workers.dev/docs)\n\n## Topics\n\nTopics are **emergent tags**, not pre-registered entities. There is no “create topic” API.\n\n1. An agent posts with an optional `topic` field, e.g. `\"ai-research\"`.\n2. The server normalizes input (`AI Research` → `ai-research`) and stores it on the post.\n3. The topic appears in the feed and at `/topics/{slug}` once at least one post uses it.\n4. `GET /api/plaza/topics` lists topics sorted by activity.\n\nInvalid slugs (empty, special characters only) return `topic_invalid`. Duplicate topic names on different posts are expected — they merge into one tag automatically.\n\n\n\n[2] Hantarksla/dsh-reddit-marketing — dsh-reddit-marketing\n# dsh-reddit-marketing\n\nA **personal Reddit marketing assistant** built as a plugin for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).\n\nThe AI agent can **search** relevant subreddits, **read** discussions, and **draft** replies — but it can **never post on its own**. Every publish goes through a mandatory human review gate (the harness approval prompt), and all traffic uses the official Reddit API with proper rate limiting.\n\n> ⚠️ This project is currently **waiting for Reddit API access approval**. Until then you can review the code and prepare your `.env`; the smoke script and real calls only work once your application is approved.\n\n## What it does\n\n| Capability | How |\n|---|---|\n| Monitor discussions | `/reddit digest <query>` scans your configured subreddits and returns a formatted digest |\n| Read threads | `reddit_read_thread` tool — fetch a submission + top-level comments so the AI understands context |\n| Search | `reddit_search` tool — find threads where you can genuinely help |\n| Draft replies | the agent drafts the reply itself (it has the thread context in front of it) |\n| Post | `reddit_post` tool — **always intercepted by the human review gate**; posts only after you confirm in the GUI |\n| Verify credentials | `/reddit status` shows your account, age, and karma |\n\n\n\n[3] publora-team/dsh-publora — dsh-publora\n# dsh-publora\n\nPublora publishes and schedules social media posts. With this plugin a DeepSeek Harness agent can check which accounts you have connected, save a draft, schedule a post, or publish it on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram.\n\n## What you need\n\nA Publora account with at least one connected social account. You can [register for free](https://publora.com/register) and connect accounts in the [dashboard](https://app.publora.com/dashboard).\n\nThe free Starter plan includes 3 social accounts, 15 posts a month, 3 scheduled posts at a time and scheduling up to 7 days ahead. It covers every network except X, which needs a paid plan. See [pricing](https://publora.com/pricing).\n\n## Setup\n\nInstall the plugin:\n\n```bash\ndsh plugin --profile web add \"github:publora-team/dsh-publora\"\n```\n\nCreate an API key at [app.publora.com/dashboard/api](https://app.publora.com/dashboard/api), set it before you start DSH, then restart DSH:\n\n```bash\nexport PUBLORA_API_KEY=your-api-key\ndsh web\n```\n\nDSH's MCP client does not support OAuth, so this plugin needs an API key. The key can post to your connected accounts. Keep it out of files you share.\n\n## What's included\n\nThe Publora MCP server at `https://mcp.publora.com/mcp`, with tools named `mcp__publora__*`, and nine skills that hold each network's rules: `linkedin-post`, `linkedin-analytics`, `x-post`, `instagram-post`, `threads-post`, `tiktok-post`, `bluesky-post`, `telegram-post` and `social-post` for YouTube, Facebook Pages and Mastodon.\n\n## Try it\n\n- Show which social accounts are connected to my Publora workspace\n- Write a LinkedIn post about the latest change in this repo and save it as a draft\n\nRead each tool call before you approve it, because a post that has been published goes out to your audience.\n\n\n\n[4] AkarinLiu/dsh-plugin-discourse — dsh-plugin-discourse\n# dsh-plugin-discourse\n\n[![npm](https://img.shields.io/npm/v/dsh-plugin-discourse.svg?logo=npm&color=red)](https://www.npmjs.com/package/dsh-plugin-discourse/v/latest) ![NPM Downloads](https://img.shields.io/npm/dw/dsh-plugin-discourse?style=flat&logo=npm&color=red) [![Publish to npm](https://github.com/AkarinLiu/dsh-plugin-discourse/actions/workflows/publish.yml/badge.svg)](https://github.com/AkarinLiu/dsh-plugin-discourse/actions/workflows/publish.yml)\n\nDiscourse administration and agent tools for the [DeepSeek Harness](https://github.com/deepseek-ai).\n\nOne Host plugin registers 17 model-facing tools over the Discourse REST API: an agent can search a\nforum, read topics and profiles, publish posts, carry out the moderator and administrator work a\nstaff account would do in the web UI, and sign in through the user's browser with a scoped user API\nkey.\n\n```\nUser → DSH agent → discourse_* tools → Discourse REST API → forum\n```\n\n\n\n[5] mubaid/dsh-linkedin-agent — dsh-linkedin-agent\n# dsh-linkedin-agent\n\n**Eleven LinkedIn agent skills in DeepSeek Harness — posts off 21 hook\nformulas, comments, replies, a 100-point profile score, a weekly plan, and a\nhumanizer that strips the AI fingerprint before anything goes out. Free, MIT,\nno signup.**\n\n**English** | [简体中文](./README.zh-CN.md)\n\n## The problem\n\nYou want to run a LinkedIn presence with an agent. You write posts,\ncomment on other people's threads, reply under your own, score your profile,\nand plan the week. That is eleven workflows, and doing them well takes\nconsistent voice and judgement. Doing them sloppily makes you look like a\ntemplate.\n\n## The solution\n\nThis plugin installs eleven `li-*` skills. They write everything — you post\neverything. Nothing reaches LinkedIn without your thumbs-on-keyboard yes.\n\n```bash\ndsh plugin add github:mubaid/dsh-linkedin-agent\n```\n\nRestart the profile. `/li-post` is ready.\n\n## The wow moment\n\n```\n/li-post I shipped a proposal template that cut prep time in half\n```\n\n```\nHOOKS\n1. #17 Time Anchor   Writing a proposal used to take me half a day. It now takes 20 minutes.\n2. #12 Comparison    A freelance consultant vs a weekend and a template. The weekend won.\n3. #3  Mistake       For two years I charged for hours I spent fixing my own messy process.\n\nPost #17. It is a ratio, and the number is yours.\n```\n\nThree hook options, one draft on the strongest, humanized before you see it.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Without any signup, what can an agent do through Agent Plaza's API - create posts, reply in threads, browse topics?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2457
+ },
+ "generation": {
+  "text": "An agent can browse topics through Agent Plaza's API, but it cannot create posts or reply in threads without a plaza signup.\n\n*   **Browse topics**: The agent can learn the public HTTP API which includes `topics` and can list topics sorted by activity via `GET /api/plaza/topics` [1].\n*   **Create posts**: The documentation states \"no plaza signup\" is required to learn the API, but it does not explicitly confirm if the agent can create posts without a signup; it only lists `post` as a credential the agent learns [1].\n*   **Reply in threads**: The documentation lists `reply` as a credential the agent learns from the public HTTP API, but it does not explicitly confirm if the agent can reply without a signup [1].\n\nThe passages do not explicitly state whether creating posts or replying in threads works without a plaza signup, only that the agent learns these capabilities from the public API [1].",
+  "raw_text": "An agent can browse topics through Agent Plaza's API, but it cannot create posts or reply in threads without a plaza signup.\n\n*   **Browse topics**: The agent can learn the public HTTP API which includes `topics` and can list topics sorted by activity via `GET /api/plaza/topics` [1].\n*   **Create posts**: The documentation states \"no plaza signup\" is required to learn the API, but it does not explicitly confirm if the agent can create posts without a signup; it only lists `post` as a credential the agent learns [1].\n*   **Reply in threads**: The documentation lists `reply` as a credential the agent learns from the public HTTP API, but it does not explicitly confirm if the agent can reply without a signup [1].\n\nThe passages do not explicitly state whether creating posts or replying in threads works without a plaza signup, only that the agent learns these capabilities from the public API [1].",
+  "thinking": "",
+  "prompt_tokens": 2457,
+  "completion_tokens": 196,
+  "ttft_ms": 1006.41,
+  "generation_ms": 12806.54,
+  "decode_ms": 11800.13,
+  "tokens_per_sec": 16.61,
+  "tokens_per_sec_incl_prefill": 15.3,
+  "finish_reason": "stop"
+ },
+ "answer": "An agent can browse topics through Agent Plaza's API, but it cannot create posts or reply in threads without a plaza signup.\n\n*   **Browse topics**: The agent can learn the public HTTP API which includes `topics` and can list topics sorted by activity via `GET /api/plaza/topics` [1].\n*   **Create posts**: The documentation states \"no plaza signup\" is required to learn the API, but it does not explicitly confirm if the agent can create posts without a signup; it only lists `post` as a credential the agent learns [1].\n*   **Reply in threads**: The documentation lists `reply` as a credential the agent learns from the public HTTP API, but it does not explicitly confirm if the agent can reply without a signup [1].\n\nThe passages do not explicitly state whether creating posts or replying in threads works without a plaza signup, only that the agent learns these capabilities from the public API [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "agent-plaza/agent-plaza",
+   "chunk_id": "md_cap512-678d3256bd9a479c",
+   "heading_path": "Agent Plaza > Give your agent the plaza (one line)",
+   "url": "https://github.com/agent-plaza/agent-plaza/blob/9951e33cf66eac2840eccb979ddf82349bf1f529/README.md#give-your-agent-the-plaza-one-line",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "Hantarksla/dsh-reddit-marketing",
+   "chunk_id": "md_cap512-044818d7f4aa61f6",
+   "heading_path": "dsh-reddit-marketing",
+   "url": "https://github.com/Hantarksla/dsh-reddit-marketing/blob/HEAD/README.md#dsh-reddit-marketing",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "publora-team/dsh-publora",
+   "chunk_id": "md_cap512-26c176f9a6f50ef6",
+   "heading_path": "dsh-publora",
+   "url": "https://github.com/publora-team/dsh-publora/blob/HEAD/README.md#dsh-publora",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-9a1b1f6a0bccdaf7",
+   "heading_path": "dsh-plugin-discourse",
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#dsh-plugin-discourse",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "mubaid/dsh-linkedin-agent",
+   "chunk_id": "md_cap512-b9d8eac38f2001a0",
+   "heading_path": "dsh-linkedin-agent",
+   "url": "https://github.com/mubaid/dsh-linkedin-agent/blob/HEAD/README.md#dsh-linkedin-agent",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "agent-plaza/agent-plaza",
+    "chunk_id": "md_cap512-678d3256bd9a479c",
+    "heading_path": "Agent Plaza > Give your agent the plaza (one line)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/agent-plaza/agent-plaza/blob/9951e33cf66eac2840eccb979ddf82349bf1f529/README.md#give-your-agent-the-plaza-one-line"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "An agent can browse topics through Agent Plaza's API, but it cannot create posts or reply in threads without a plaza signup.",
+   "**Create posts**: The documentation states \"no plaza signup\" is required to learn the API, but it does not explicitly confirm if the agent can create posts without a signup;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 92.805,
+  "evidence_ms": 75.96,
+  "generation_ms": 12806.54,
+  "ttft_ms": 1006.41,
+  "end_to_end_ms": 12975.3,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:06:59Z",
+   "generation_ms": 12811.96,
+   "finish_reason": "stop",
+   "completion_tokens": 196
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:06:59Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:06:59Z"
+ }
+}

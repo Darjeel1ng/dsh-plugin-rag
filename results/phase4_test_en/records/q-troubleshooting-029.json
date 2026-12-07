@@ -1,0 +1,545 @@
+{
+ "question_id": "q-troubleshooting-029",
+ "task_type": null,
+ "subtype": null,
+ "question": "Where does dsh-plugin-background-compaction admit that a precomputed summary can be thrown away and recomputed, and what does that cost in billed input?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 84.16,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.837,
+    "encode_ms": 0.0,
+    "search_ms": 9.07
+   },
+   "dense": {
+    "retrieve_ms": 73.127,
+    "encode_ms": 52.342,
+    "search_ms": 20.947
+   },
+   "fusion_ms": 0.367,
+   "evidence_ms": 0.191,
+   "total_ms": 84.084
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b800623c55fe9bc8",
+     "md_cap512-b3215d4e2dc2744f",
+     "md_cap512-96b890b51a96328d"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "RickT34/dsh-compaction-manager",
+    "rrf_score": 0.165384615385,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-32de4269db38978c",
+     "md_cap512-52cc4fc54015811e",
+     "md_cap512-b351846d5f87838f"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "2718labs/dsh-compaction-continuum",
+    "rrf_score": 0.142140468227,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d197234c736e1d78",
+     "md_cap512-a7e723ccab8012de",
+     "md_cap512-83e1cd7cf9cb8683"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "navid-kianfar/dsh-usage-info",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bd89f392f92e68a2"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "cty-09/dsh-compact-receipt",
+    "rrf_score": 0.107210626186,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1cfea02c67423d9e",
+     "md_cap512-5962e916a2ff3701",
+     "md_cap512-c2926e93063580e7"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "keliwang/dsh-followup-prompt",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a47b5f372fb74323"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "tingfeng-droid/dsh-tingfeng",
+    "rrf_score": 0.104364326376,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-713a970c48f6c3b8",
+     "md_cap512-c31e0f7f3b966b65"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Arun1016/dsh-cost",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-657d4b058539de86"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "jiuwu02/dsh-token-panorama",
+    "rrf_score": 0.099275362319,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-06115031cfac4618",
+     "md_cap512-925256fd4c56a36b",
+     "md_cap512-26cfa4ac50761529"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "DerekZhangbj/dsh-compaction-selective",
+    "rrf_score": 0.095488721805,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-89e5720e3ed8f327",
+     "md_cap512-1fdce4303a3912a3"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-b800623c55fe9bc8",
+   "heading_path": "dsh-plugin-background-compaction",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#dsh-plugin-background-compaction",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "be31d8db764d0869f217f167725afee08defaa43122a85232fd52958c82880a4",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-background-compaction\n\n**English** · [简体中文](README.zh-CN.md)\n\nZero-latency context compaction for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).\n\nStock compaction is **foreground**: the session hits the pressure threshold, and then you wait for\na summarizer call while staring at a spinner. This plugin moves that work **ahead of time** — once\nthe conversation crosses a watermark it starts a speculative summary in the background, holds the\nresult, and when the hard threshold is reached it serves the held summary instantly instead of\ncalling the model.\n\nMeasured on an identical 16-document / ~49 K-token task: the turn is frozen for **7 ms instead of\n16,095 ms**. Reproduce it yourself from [`benchmark/`](benchmark/); the full analysis is in\n[BENCHMARK.md](BENCHMARK.md).\n\n## Why this one\n\nEvery compaction strategy in the DSH ecosystem attacks a different thing. Here is what this one\ndoes that the others do not.\n\n### 1. It removes the stall entirely — 99.96% of it\n\n| | stock `compaction-basic` | this plugin |\n| --- | ---: | ---: |\n| turn frozen during compaction | **16,095 ms** | **7 ms** |\n| worst single block | 16.1 s | 7 ms |\n\nThat is a factor of ~2,300. The number is not an estimate: it is `compaction/end.time −\ncompaction/start.time` read out of the session event log, median of three runs. The base engine\nwrites `compaction/start` *before* it builds the summary input, so that interval is exactly the\ntime the turn is frozen.\n\n",
+   "full_chars": 1483,
+   "sent_chars": 1483,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-ab8af935de83b5b7",
+   "heading_path": "dsh-plugin-background-compaction > Why this one > 2. Pruning tool output does not solve this — and the data proves it",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#2-pruning-tool-output-does-not-solve-this-and-the-data-proves-it",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "be31d8db764d0869f217f167725afee08defaa43122a85232fd52958c82880a4",
+   "readme_path": "README.md",
+   "quote": "### 2. Pruning tool output does not solve this — and the data proves it\n\n`tool-result-pruner` is the usual first thing people enable, and it is genuinely useful. But it\nprunes the **payload**, and the payload is not the cost. With the pruner on, the stall went from\n16.1 s to 15.3 s — **a 5% improvement**, because the 15 seconds are one round trip to the model,\nnot the size of what you send it.\n\nThis plugin does not compete with the pruner; it **runs it** before committing, so both layers\nstack. Pruning makes the compaction cheaper; background precomputation makes it invisible.\n\n### 3. You keep a real summary, not a rule engine's output\n\nThe closest rival, [`@aiwayds/dsh-dcp`](https://github.com/fan56/dsh-dcp), is excellent — it is a\n`BasicCompactionEngine` subclass with the same trigger and commit path, swapping the LLM summarizer\nfor a deterministic rule-based one. It matches this plugin on latency (12 ms vs 7 ms — noise).\n\nWhat it cannot do is **decide what mattered**. A rule-based summarizer preserves identifiers, paths,\ncommands and error traces verbatim; the prose connecting them, the reason a decision was made, the\nhalf-finished line of reasoning that a later step depends on — that is model work. This plugin pays\na small token cost to keep it.\n\n| | deterministic compaction (`dsh-dcp`) | this plugin |\n| --- | --- | --- |\n| summary produced by | rules | the model |\n| can compress semantics | no | yes |\n| background token cost | zero | ~2% (cache-amortised) |\n| failure mode | drops meaning no rule preserves | falls back to foreground |\n\n",
+   "full_chars": 1566,
+   "sent_chars": 1566,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-d763de7d2581e7fa",
+   "heading_path": "dsh-plugin-background-compaction > Why this one > 4. Speculation costs about 2%, not 100%",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#4-speculation-costs-about-2-not-100",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "be31d8db764d0869f217f167725afee08defaa43122a85232fd52958c82880a4",
+   "readme_path": "README.md",
+   "quote": "### 4. Speculation costs about 2%, not 100%\n\nThe obvious objection to \"call the model twice\" is that it doubles the bill. It does not:\n\n| vs stock | delta |\n| --- | ---: |\n| billed input | **+2.2%** |\n| cached input | **+1.5%** |\n| output | **−4.0%** |\n\nThe background call and the eventual commit share one prompt prefix, so the speculative pass runs\nalmost entirely against an already-warm cache. That is the single hardest design constraint in the\nplugin — the pinned span exists to guarantee the two calls hash to the same cache entry — and the\nbenchmark exists to prove it holds in practice.\n\n### 5. It cannot corrupt your session\n\nEvery failure path degrades to a single stock `compaction-basic` pass, never to a damaged one:\ndrift, TTL expiry, a pruner rewriting the surface, a rejected commit, a foreground takeover,\n`auto: false`. The worst case is exactly stock behaviour. There is no state this plugin can leave\nbehind that the harness cannot read.\n\n",
+   "full_chars": 961,
+   "sent_chars": 961,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-37d19800884b9236",
+   "heading_path": "dsh-plugin-background-compaction > Why this one > The scoreboard",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#the-scoreboard",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "be31d8db764d0869f217f167725afee08defaa43122a85232fd52958c82880a4",
+   "readme_path": "README.md",
+   "quote": "### The scoreboard\n\nFour strategies, same harness, same model, same 36,000-token trigger point, three runs each,\nmedian shown.\n\n| arm | strategy | blocking | wall clock | billed in / out | facts kept |\n| --- | --- | ---: | ---: | ---: | :---: |\n| A | stock `compaction-basic` | **16.1 s** | 95.9 s | 150,978 / 1,024 | 3/3 |\n| B | `tool-result-pruner` + `compaction-basic` | **15.3 s** | 94.9 s | 158,196 / 1,021 | 3/3 |\n| C | [`dsh-dcp`](https://github.com/fan56/dsh-dcp) (zero-LLM) | **12 ms** | 118.4 s | 199,068 / 529 | 3/3 |\n| D | **this plugin** | **7 ms** | 90.4 s | 154,249 / 983 | 3/3 |\n\n",
+   "full_chars": 596,
+   "sent_chars": 596,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-5dad2e969d98a7b8",
+   "heading_path": "dsh-plugin-background-compaction > Why this one > When to choose something else",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#when-to-choose-something-else",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "be31d8db764d0869f217f167725afee08defaa43122a85232fd52958c82880a4",
+   "readme_path": "README.md",
+   "quote": "### When to choose something else\n\nHonesty is cheaper than a surprised user:\n\n- **Pure cost optimisation with a cheap model** → `dsh-dcp`. It is equally non-blocking and spends\n  zero background tokens.\n- **You do not have a second model call to spare** → `dsh-dcp` again, or just turn on\n  `tool-result-pruner` and accept a smaller saving.\n- **Fidelity is your hard requirement** → do not trust *any* compaction strategy, including this\n  one. All four arms kept every fact in this benchmark, which means the workload did not\n  discriminate; it does not mean compaction is lossless.\n\nEverything else — including the wasted-background-call trace, the threats to validity and how to\nre-run it — is in [BENCHMARK.md](BENCHMARK.md).\n\n",
+   "full_chars": 731,
+   "sent_chars": 731,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-310eda1915d7c793",
+   "heading_path": "dsh-plugin-background-compaction > Verification",
+   "repo_rank": 1,
+   "repo_slot": 8,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#verification",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "be31d8db764d0869f217f167725afee08defaa43122a85232fd52958c82880a4",
+   "readme_path": "README.md",
+   "quote": "## Verification\n\n```bash\npnpm exec tsc --noEmit     # 0 errors\nnode scripts/build.mjs     # ESM (lib/index.js) + .d.ts\nnode scripts/test.mjs      # 63 tests, 8 suites, 63 pass\n```\n\nEnd-to-end evidence inside a real `dsh --profile bc-headless` process is recorded in\n[SANDBOX-REPORT.md](SANDBOX-REPORT.md): `modelPolicies` and `headroomTokens: 0` resolve in\nlockstep with `BasicCompactionEngine`, precompute fires at the watermark, the held summary is\nserved at the threshold, and the base engine commits a `compaction/summary` transaction.\n\nCross-strategy evidence is in [BENCHMARK.md](BENCHMARK.md), reproducible from\n[`benchmark/`](benchmark/).\n\n",
+   "full_chars": 648,
+   "sent_chars": 648,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 12,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "Jisiyong-A/dsh-plugin-background-compaction"
+  ],
+  "expanded_from_readme": 9,
+  "unique_after_dedupe": 12,
+  "selected": 6,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 6,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "Jisiyong-A/dsh-plugin-background-compaction"
+  ],
+  "sent_tokens": 1676,
+  "prompt_tokens": 2409,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-878114c26e826a07",
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8e9e14268cf14ff4",
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-96b890b51a96328d",
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1774fde010eaeae8",
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c42f371ca0c5949f",
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b3215d4e2dc2744f",
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Jisiyong-A/dsh-plugin-background-compaction — dsh-plugin-background-compaction\n# dsh-plugin-background-compaction\n\n**English** · [简体中文](README.zh-CN.md)\n\nZero-latency context compaction for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).\n\nStock compaction is **foreground**: the session hits the pressure threshold, and then you wait for\na summarizer call while staring at a spinner. This plugin moves that work **ahead of time** — once\nthe conversation crosses a watermark it starts a speculative summary in the background, holds the\nresult, and when the hard threshold is reached it serves the held summary instantly instead of\ncalling the model.\n\nMeasured on an identical 16-document / ~49 K-token task: the turn is frozen for **7 ms instead of\n16,095 ms**. Reproduce it yourself from [`benchmark/`](benchmark/); the full analysis is in\n[BENCHMARK.md](BENCHMARK.md).\n\n## Why this one\n\nEvery compaction strategy in the DSH ecosystem attacks a different thing. Here is what this one\ndoes that the others do not.\n\n### 1. It removes the stall entirely — 99.96% of it\n\n| | stock `compaction-basic` | this plugin |\n| --- | ---: | ---: |\n| turn frozen during compaction | **16,095 ms** | **7 ms** |\n| worst single block | 16.1 s | 7 ms |\n\nThat is a factor of ~2,300. The number is not an estimate: it is `compaction/end.time −\ncompaction/start.time` read out of the session event log, median of three runs. The base engine\nwrites `compaction/start` *before* it builds the summary input, so that interval is exactly the\ntime the turn is frozen.\n\n\n\n[2] Jisiyong-A/dsh-plugin-background-compaction — dsh-plugin-background-compaction > Why this one > 2. Pruning tool output does not solve this — and the data proves it\n### 2. Pruning tool output does not solve this — and the data proves it\n\n`tool-result-pruner` is the usual first thing people enable, and it is genuinely useful. But it\nprunes the **payload**, and the payload is not the cost. With the pruner on, the stall went from\n16.1 s to 15.3 s — **a 5% improvement**, because the 15 seconds are one round trip to the model,\nnot the size of what you send it.\n\nThis plugin does not compete with the pruner; it **runs it** before committing, so both layers\nstack. Pruning makes the compaction cheaper; background precomputation makes it invisible.\n\n### 3. You keep a real summary, not a rule engine's output\n\nThe closest rival, [`@aiwayds/dsh-dcp`](https://github.com/fan56/dsh-dcp), is excellent — it is a\n`BasicCompactionEngine` subclass with the same trigger and commit path, swapping the LLM summarizer\nfor a deterministic rule-based one. It matches this plugin on latency (12 ms vs 7 ms — noise).\n\nWhat it cannot do is **decide what mattered**. A rule-based summarizer preserves identifiers, paths,\ncommands and error traces verbatim; the prose connecting them, the reason a decision was made, the\nhalf-finished line of reasoning that a later step depends on — that is model work. This plugin pays\na small token cost to keep it.\n\n| | deterministic compaction (`dsh-dcp`) | this plugin |\n| --- | --- | --- |\n| summary produced by | rules | the model |\n| can compress semantics | no | yes |\n| background token cost | zero | ~2% (cache-amortised) |\n| failure mode | drops meaning no rule preserves | falls back to foreground |\n\n\n\n[3] Jisiyong-A/dsh-plugin-background-compaction — dsh-plugin-background-compaction > Why this one > 4. Speculation costs about 2%, not 100%\n### 4. Speculation costs about 2%, not 100%\n\nThe obvious objection to \"call the model twice\" is that it doubles the bill. It does not:\n\n| vs stock | delta |\n| --- | ---: |\n| billed input | **+2.2%** |\n| cached input | **+1.5%** |\n| output | **−4.0%** |\n\nThe background call and the eventual commit share one prompt prefix, so the speculative pass runs\nalmost entirely against an already-warm cache. That is the single hardest design constraint in the\nplugin — the pinned span exists to guarantee the two calls hash to the same cache entry — and the\nbenchmark exists to prove it holds in practice.\n\n### 5. It cannot corrupt your session\n\nEvery failure path degrades to a single stock `compaction-basic` pass, never to a damaged one:\ndrift, TTL expiry, a pruner rewriting the surface, a rejected commit, a foreground takeover,\n`auto: false`. The worst case is exactly stock behaviour. There is no state this plugin can leave\nbehind that the harness cannot read.\n\n\n\n[4] Jisiyong-A/dsh-plugin-background-compaction — dsh-plugin-background-compaction > Why this one > The scoreboard\n### The scoreboard\n\nFour strategies, same harness, same model, same 36,000-token trigger point, three runs each,\nmedian shown.\n\n| arm | strategy | blocking | wall clock | billed in / out | facts kept |\n| --- | --- | ---: | ---: | ---: | :---: |\n| A | stock `compaction-basic` | **16.1 s** | 95.9 s | 150,978 / 1,024 | 3/3 |\n| B | `tool-result-pruner` + `compaction-basic` | **15.3 s** | 94.9 s | 158,196 / 1,021 | 3/3 |\n| C | [`dsh-dcp`](https://github.com/fan56/dsh-dcp) (zero-LLM) | **12 ms** | 118.4 s | 199,068 / 529 | 3/3 |\n| D | **this plugin** | **7 ms** | 90.4 s | 154,249 / 983 | 3/3 |\n\n\n\n[5] Jisiyong-A/dsh-plugin-background-compaction — dsh-plugin-background-compaction > Why this one > When to choose something else\n### When to choose something else\n\nHonesty is cheaper than a surprised user:\n\n- **Pure cost optimisation with a cheap model** → `dsh-dcp`. It is equally non-blocking and spends\n  zero background tokens.\n- **You do not have a second model call to spare** → `dsh-dcp` again, or just turn on\n  `tool-result-pruner` and accept a smaller saving.\n- **Fidelity is your hard requirement** → do not trust *any* compaction strategy, including this\n  one. All four arms kept every fact in this benchmark, which means the workload did not\n  discriminate; it does not mean compaction is lossless.\n\nEverything else — including the wasted-background-call trace, the threats to validity and how to\nre-run it — is in [BENCHMARK.md](BENCHMARK.md).\n\n\n\n[6] Jisiyong-A/dsh-plugin-background-compaction — dsh-plugin-background-compaction > Verification\n## Verification\n\n```bash\npnpm exec tsc --noEmit     # 0 errors\nnode scripts/build.mjs     # ESM (lib/index.js) + .d.ts\nnode scripts/test.mjs      # 63 tests, 8 suites, 63 pass\n```\n\nEnd-to-end evidence inside a real `dsh --profile bc-headless` process is recorded in\n[SANDBOX-REPORT.md](SANDBOX-REPORT.md): `modelPolicies` and `headroomTokens: 0` resolve in\nlockstep with `BasicCompactionEngine`, precompute fires at the watermark, the held summary is\nserved at the threshold, and the base engine commits a `compaction/summary` transaction.\n\nCross-strategy evidence is in [BENCHMARK.md](BENCHMARK.md), reproducible from\n[`benchmark/`](benchmark/).\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Where does dsh-plugin-background-compaction admit that a precomputed summary can be thrown away and recomputed, and what does that cost in billed input?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2409
+ },
+ "generation": {
+  "text": "The plugin admits that a precomputed summary can be thrown away and recomputed in the \"failure mode\" described as \"falls back to foreground\" [3]. This fallback occurs under conditions such as drift, TTL expiry, a pruner rewriting the surface, a rejected commit, or when `auto: false` is set [3].\n\nRegarding the cost in billed input, the plugin states that the speculative pass (which generates the precomputed summary) results in a **+2.2%** increase in billed input compared to the stock implementation [3]. The total billed input for the plugin is 154,249 tokens, whereas the stock `compaction-basic` is 150,978 tokens [4]. The plugin does not provide a specific cost figure for the *recomputation* step after the summary is discarded; it only states that the failure path degrades to a single stock `compaction-basic` pass [3].",
+  "raw_text": "The plugin admits that a precomputed summary can be thrown away and recomputed in the \"failure mode\" described as \"falls back to foreground\" [3]. This fallback occurs under conditions such as drift, TTL expiry, a pruner rewriting the surface, a rejected commit, or when `auto: false` is set [3].\n\nRegarding the cost in billed input, the plugin states that the speculative pass (which generates the precomputed summary) results in a **+2.2%** increase in billed input compared to the stock implementation [3]. The total billed input for the plugin is 154,249 tokens, whereas the stock `compaction-basic` is 150,978 tokens [4]. The plugin does not provide a specific cost figure for the *recomputation* step after the summary is discarded; it only states that the failure path degrades to a single stock `compaction-basic` pass [3].",
+  "thinking": "",
+  "prompt_tokens": 2409,
+  "completion_tokens": 195,
+  "ttft_ms": 1056.54,
+  "generation_ms": 18381.02,
+  "decode_ms": 17324.48,
+  "tokens_per_sec": 11.26,
+  "tokens_per_sec_incl_prefill": 10.61,
+  "finish_reason": "stop"
+ },
+ "answer": "The plugin admits that a precomputed summary can be thrown away and recomputed in the \"failure mode\" described as \"falls back to foreground\" [3]. This fallback occurs under conditions such as drift, TTL expiry, a pruner rewriting the surface, a rejected commit, or when `auto: false` is set [3].\n\nRegarding the cost in billed input, the plugin states that the speculative pass (which generates the precomputed summary) results in a **+2.2%** increase in billed input compared to the stock implementation [3]. The total billed input for the plugin is 154,249 tokens, whereas the stock `compaction-basic` is 150,978 tokens [4]. The plugin does not provide a specific cost figure for the *recomputation* step after the summary is discarded; it only states that the failure path degrades to a single stock `compaction-basic` pass [3].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-b800623c55fe9bc8",
+   "heading_path": "dsh-plugin-background-compaction",
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#dsh-plugin-background-compaction",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-ab8af935de83b5b7",
+   "heading_path": "dsh-plugin-background-compaction > Why this one > 2. Pruning tool output does not solve this — and the data proves it",
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#2-pruning-tool-output-does-not-solve-this-and-the-data-proves-it",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-d763de7d2581e7fa",
+   "heading_path": "dsh-plugin-background-compaction > Why this one > 4. Speculation costs about 2%, not 100%",
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#4-speculation-costs-about-2-not-100",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-37d19800884b9236",
+   "heading_path": "dsh-plugin-background-compaction > Why this one > The scoreboard",
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#the-scoreboard",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-5dad2e969d98a7b8",
+   "heading_path": "dsh-plugin-background-compaction > Why this one > When to choose something else",
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#when-to-choose-something-else",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+   "chunk_id": "md_cap512-310eda1915d7c793",
+   "heading_path": "dsh-plugin-background-compaction > Verification",
+   "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#verification",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+    "chunk_id": "md_cap512-d763de7d2581e7fa",
+    "heading_path": "dsh-plugin-background-compaction > Why this one > 4. Speculation costs about 2%, not 100%",
+    "citation_status": "head_only",
+    "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#4-speculation-costs-about-2-not-100"
+   },
+   {
+    "number": 4,
+    "repo": "Jisiyong-A/dsh-plugin-background-compaction",
+    "chunk_id": "md_cap512-37d19800884b9236",
+    "heading_path": "dsh-plugin-background-compaction > Why this one > The scoreboard",
+    "citation_status": "head_only",
+    "url": "https://github.com/Jisiyong-A/dsh-plugin-background-compaction/blob/HEAD/README.md#the-scoreboard"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "uncited_claims": [
+   "The plugin does not provide a specific cost figure for the *recomputation* step after the summary is discarded;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 84.16,
+  "evidence_ms": 79.0,
+  "generation_ms": 18381.02,
+  "ttft_ms": 1056.54,
+  "end_to_end_ms": 18544.18,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:51:26Z",
+   "generation_ms": 18388.3,
+   "finish_reason": "stop",
+   "completion_tokens": 195
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:51:26Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:51:26Z"
+ }
+}

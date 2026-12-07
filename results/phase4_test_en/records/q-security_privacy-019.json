@@ -1,0 +1,530 @@
+{
+ "question_id": "q-security_privacy-019",
+ "task_type": null,
+ "subtype": null,
+ "question": "Which plugin's profile block accepts `sources`, `extraPaths` and a `maxIndexEntries` cap that keeps the skill catalog from bloating the prompt?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 81.836,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.031,
+    "encode_ms": 0.0,
+    "search_ms": 7.068
+   },
+   "dense": {
+    "retrieve_ms": 72.407,
+    "encode_ms": 51.289,
+    "search_ms": 20.615
+   },
+   "fusion_ms": 0.372,
+   "evidence_ms": 0.289,
+   "total_ms": 81.718
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Jesse-njx/dsh-skillport",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-691ac028bbf1cebb",
+     "md_cap512-7fd19029dc18d41f"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "noteflowai/dsh-skills-anywhere",
+    "rrf_score": 0.171568627451,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b51b8923fed89317",
+     "md_cap512-c19a00adec9477fd",
+     "md_cap512-7fd7662ca92a1b2c"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "lihuu/dsh-lazy-skill",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6050d8775ce6ff7a",
+     "md_cap512-2e93dee572e917d7"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "frederico-kluser/dsh-orquestrator",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fa8d43c3a2e3760f",
+     "md_cap512-a8782c98c6f8f081",
+     "md_cap512-141a9bd856a10476"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "dsh-plugins/dsh-shell-select",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-04be9e9f8b755bf9"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "liaoyuqing/dsh_workspace_switch",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-26d3de0515864802",
+     "md_cap512-d1b5127f02f8d44b"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "geesepop01/ai4s",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-135e32b13516fc50"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Eclipse-NotFound/dsh-flow-queue",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c27dbd600e715abb"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "snnh/dsh-llm-service-lite",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-16e554a3253d2b55",
+     "md_cap512-b502bdb52154943d",
+     "md_cap512-aabffce1eee9ba82"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Asteroid-Code-Channel/dsh-workspace-atlas",
+    "rrf_score": 0.078289473684,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c62fbf86af6c01e5",
+     "md_cap512-d4c6628cb7127a62",
+     "md_cap512-c21004ea00cc3648"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Jesse-njx/dsh-skillport",
+   "chunk_id": "md_cap512-691ac028bbf1cebb",
+   "heading_path": "dsh-skillport > Config",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Jesse-njx/dsh-skillport/blob/HEAD/README.md#config",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "507afcc7987aa41ec80f33f77a2b68c7cd1e6e9f2063c03181172108afd8ddd1",
+   "readme_path": "README.md",
+   "quote": "## Config\n\nAll fields optional (profile patch or `cordis.patch.yml`):\n\n```yaml\nplugins:\n  dsh-skillport:\n    sources: [dsh, claude, agents, gemini]   # which discovery sets to scan\n    extraPaths: []                            # extra SKILL.md dirs (e.g. ~/skills, a shared drive)\n    convert:\n      cursorRules: true                       # .cursor/rules/*.mdc → skills\n      contextFiles: true                      # AGENTS.md / CLAUDE.md (skipped when DSH handles natively)\n      claudeCommands: true                    # .claude/commands/*.md → user-invokable skills\n    maxIndexEntries: 100                      # prompt-bloat cap: beyond this, skillport's model-invocable\n                                              # candidates become user-invocable only (find_skill surfaces them)\n    providerName: skillport                   # provider name in the skill registry\n```\n\n",
+   "full_chars": 880,
+   "sent_chars": 880,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "noteflowai/dsh-skills-anywhere",
+   "chunk_id": "md_cap512-b51b8923fed89317",
+   "heading_path": "dsh-skills-anywhere > Configuration",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/noteflowai/dsh-skills-anywhere/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "702f46fec5ef65277e00b9e821fb438744137c752620d41e3cbee4548263078c",
+   "readme_path": "README.md",
+   "quote": "| Field | Default | Meaning |\n|---|---|---|\n| `providerName` | `skills-anywhere` | Provider name on `ctx.skills` |\n| `agents` | `true` | Scan other agents' skill directories |\n| `excludeAgents` | `[]` | Agent ids to skip (see `agents` command) |\n| `sharedDirs` | `false` in dsh, `true` for the MCP server | Also scan `.agents/skills` and `~/.agents/skills`, which dsh's built-in provider already reads |\n| `extraProjectDirs` | `[]` | Additional project-relative skill directories |\n| `extraUserDirs` | `[]` | Additional absolute or `~/` skill directories |\n| `claudePlugins` | `true` | Scan Claude Code plugin marketplaces and cache |\n| `sources` | `[]` | Git sources: strings or `{ repo, ref?, path?, rank? }` |\n| `sourcesFiles` | `true` | Also read the user and project `sources.json` files |\n| `cacheDir` | `~/.dsh/skills-anywhere/cache` | Where sources are checked out |\n| `sync` | `true` | Clone and refresh git sources at all |\n| `syncOnStart` | `true` | Refresh when the plugin starts and on first use of a project |\n| `syncIntervalMs` | `21600000` | Background refresh interval; `0` disables |\n| `syncTimeoutMs` | `120000` | Per-git-command timeout |\n| `maxDepth` | `5` | Directory depth walked inside sources and marketplaces |\n| `dedupe` | `true` | Collapse symlinked and byte-identical duplicates |\n| `lenient` | `true` | Repair recoverable frontmatter instead of skipping |\n| `watch` | `true` | Watch local roots and refresh the catalog on change |\n| `excludeSkills` | `[]` | Skill names to hide (raw frontmatter name or the published name shown by `list`); editable at runtime from the web card |\n| `ranks` | `{ project: 250, user: 550, claudePlugins: 580, sources: 700 }` | Precedence per group |\n| `catalog.limit` | `50` | Skills from this provider listed in the model catalog; `0` = unlimited |\n| `catalog.pin` | `[]",
+   "full_chars": 1832,
+   "sent_chars": 1832,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "lihuu/dsh-lazy-skill",
+   "chunk_id": "md_cap512-6050d8775ce6ff7a",
+   "heading_path": "dsh-skill-bundle",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lihuu/dsh-lazy-skill/blob/HEAD/README.md#dsh-skill-bundle",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "8ea166658439cefe50fe7c4dfc4af68b2b116950c80c21259f07f6b27adac9ef",
+   "readme_path": "README.md",
+   "quote": "# dsh-skill-bundle\n\nA plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)\nthat groups related skills into **bundle boxes**. Each box has one **root**\nskill and any number of **sub-skills**; a box loads either by frontmatter\nmetadata (`loadSubskills`) or by letting the model decide from the body text.\n\nIt ships as a self-activating Harness **bundle**: installing the npm package\nadds a patch layer that inserts the plugin row, so no manual patching or\nsymlinking is needed.\n\n## Why it exists\n\nHarness already lets a model load skills on demand, which works well for a few\nunrelated skills. A **family of related skills** — a toolchain, a phased\nworkflow, a project with several sub-tasks — has a real cost under the naive\napproach:\n\n> Every installed skill contributes a model-invocable name and description to\n> the `<available_skills>` catalog on each relevant prompt. A group installed\n> as flat siblings therefore expands that catalog (and the prompt budget it\n> consumes) even when the current task never touches the group. A loaded skill\n> body only enters context after a tool or slash invocation, but the summaries\n> of every sibling are always present — wasting tokens, bloating the context\n> window, breaking KV-cache reuse, and slowing every turn.\n\nTwo symptoms follow:\n\n1. **Context pollution** — unrelated groups still consume prompt budget through\n   their catalog summaries.\n2. **Unnecessary questions** — with many sibling summaries in-context, the model\n   drifts into asking which piece to use instead of just working.\n\n`dsh-skill-bundle` makes loading **explicit and on-demand**:\n\n- A group (a **bundle box**) is exposed as one small root skill.\n- Its sub-skills are **not** catalogued up front. They load only when the box\n  is pulled in via `loadSubskills` — and then only the ones listed.\n- Nothing from the group is in context until you ask for it.\n\nYou can opt out per box: without `loadSubskills`, the box returns its short root\nbody and the model follows that text, fine for boxes you actually want\nalways-present.\n\n",
+   "full_chars": 2070,
+   "sent_chars": 2070,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "frederico-kluser/dsh-orquestrator",
+   "chunk_id": "md_cap512-fa8d43c3a2e3760f",
+   "heading_path": "dsh-orquestrator > The orchestration skill",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/frederico-kluser/dsh-orquestrator/blob/HEAD/README.md#the-orchestration-skill",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "68310043bff36ef9ac2c94d792b244e3b89c0cdeb7a6df87a16a1b6251223746",
+   "readme_path": "README.md",
+   "quote": "The skill text is embedded in `lib/index.js` at build time (`pnpm run gen:skill` renders\n`src/skill.generated.ts` from the Markdown, and the tests fail when the two differ), so the installed plugin\nnever reads it from disk; the file is only handed to DSH as the skill's path, so the transcript can open it.\nTo use the same text in another agent harness, link the folder into that harness's own skills directory (for\nClaude Code: `ln -s <clone>/skills/orchestrate-subagents ~/.claude/skills/orchestrate-subagents`). Do not link\nit under `~/.agents/skills`: DSH reads that directory too and would only log, on every catalog build, that the\nplugin's own registration outranks the copy.\n\n**It is an instruction, not an enforcement.** Unlike the model, effort and token cap, which the start guard\nimposes in code, the skill asks the model to work a certain way, and a model can ignore it, above all late in\na long conversation. It does not block any tool: the main agent can still read and edit files. If it\nmatters that the main agent never touches code, that is a job for the session's permission preset.\n\n",
+   "full_chars": 1103,
+   "sent_chars": 1103,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "liaoyuqing/dsh_workspace_switch",
+   "chunk_id": "md_cap512-26d3de0515864802",
+   "heading_path": "dsh-workspace-switch > Build",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/liaoyuqing/dsh_workspace_switch/blob/HEAD/README.md#build",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "30cd3fbcb4bc947920ca6a1912a081ce4cc0a887a25b17d610a099e83f9a518e",
+   "readme_path": "README.md",
+   "quote": "## Build\n\nThe browser half is a DSH client bundle and must be built; the repository\ntoolchain is required (the plugin vendors its copy of the client build preset at\n`scripts/tsdown.client.ts`, which resolves the harness sources from the checkout\nit sits in).\n\n```sh\n# from a deepseek-harness checkout\npnpm exec tsdown --config dsh_workspace_switch/tsdown.config.ts   # or, inside the plugin: pnpm build\npnpm exec tsc -p dsh_workspace_switch/tsconfig.typecheck.json     # typecheck the browser half\nnode --test \"tests/**/*.test.js\"                                  # unit tests\n```\n\n**`lib/` is committed.** The package's `main` and `./client` both point into it,\nand a clone has neither the harness sources nor a build toolchain, so a\nbuild-from-source install (`dsh plugin add github:…`) would otherwise install a\npackage with no entry points. Commit the rebuilt files with any change that\nalters them.\n\nA standalone clone cannot run the build: the vendored preset imports the harness\nsources (`../../packages/…`, `../../scripts/…`) that only exist inside a\ncheckout. Build inside the checkout, then commit `lib/` here.\n\n## Known limitations\n\n- **Skills are gated, not unloaded** — a disabled skill keeps its files on\n  disk; only its catalog entry and loading are removed for that workspace.\n- **A plugin needs declared tools** — the gate denies tools by name, so\n  switching a plugin off only removes what its entry names in `tools`.\n- **The dialog lists what the Host can address** — plugin rows come from the\n  profile's plugin manager (or the read-only inventory); a capability the\n  composition does not expose cannot be configured.\n\n## Licence\n\nMIT.\n",
+   "full_chars": 1658,
+   "sent_chars": 1658,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 21,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1902,
+  "prompt_tokens": 2554,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-04be9e9f8b755bf9",
+   "repo": "dsh-plugins/dsh-shell-select",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-135e32b13516fc50",
+   "repo": "geesepop01/ai4s",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c27dbd600e715abb",
+   "repo": "Eclipse-NotFound/dsh-flow-queue",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-16e554a3253d2b55",
+   "repo": "snnh/dsh-llm-service-lite",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c62fbf86af6c01e5",
+   "repo": "Asteroid-Code-Channel/dsh-workspace-atlas",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7fd19029dc18d41f",
+   "repo": "Jesse-njx/dsh-skillport",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c19a00adec9477fd",
+   "repo": "noteflowai/dsh-skills-anywhere",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Jesse-njx/dsh-skillport — dsh-skillport > Config\n## Config\n\nAll fields optional (profile patch or `cordis.patch.yml`):\n\n```yaml\nplugins:\n  dsh-skillport:\n    sources: [dsh, claude, agents, gemini]   # which discovery sets to scan\n    extraPaths: []                            # extra SKILL.md dirs (e.g. ~/skills, a shared drive)\n    convert:\n      cursorRules: true                       # .cursor/rules/*.mdc → skills\n      contextFiles: true                      # AGENTS.md / CLAUDE.md (skipped when DSH handles natively)\n      claudeCommands: true                    # .claude/commands/*.md → user-invokable skills\n    maxIndexEntries: 100                      # prompt-bloat cap: beyond this, skillport's model-invocable\n                                              # candidates become user-invocable only (find_skill surfaces them)\n    providerName: skillport                   # provider name in the skill registry\n```\n\n\n\n[2] noteflowai/dsh-skills-anywhere — dsh-skills-anywhere > Configuration\n| Field | Default | Meaning |\n|---|---|---|\n| `providerName` | `skills-anywhere` | Provider name on `ctx.skills` |\n| `agents` | `true` | Scan other agents' skill directories |\n| `excludeAgents` | `[]` | Agent ids to skip (see `agents` command) |\n| `sharedDirs` | `false` in dsh, `true` for the MCP server | Also scan `.agents/skills` and `~/.agents/skills`, which dsh's built-in provider already reads |\n| `extraProjectDirs` | `[]` | Additional project-relative skill directories |\n| `extraUserDirs` | `[]` | Additional absolute or `~/` skill directories |\n| `claudePlugins` | `true` | Scan Claude Code plugin marketplaces and cache |\n| `sources` | `[]` | Git sources: strings or `{ repo, ref?, path?, rank? }` |\n| `sourcesFiles` | `true` | Also read the user and project `sources.json` files |\n| `cacheDir` | `~/.dsh/skills-anywhere/cache` | Where sources are checked out |\n| `sync` | `true` | Clone and refresh git sources at all |\n| `syncOnStart` | `true` | Refresh when the plugin starts and on first use of a project |\n| `syncIntervalMs` | `21600000` | Background refresh interval; `0` disables |\n| `syncTimeoutMs` | `120000` | Per-git-command timeout |\n| `maxDepth` | `5` | Directory depth walked inside sources and marketplaces |\n| `dedupe` | `true` | Collapse symlinked and byte-identical duplicates |\n| `lenient` | `true` | Repair recoverable frontmatter instead of skipping |\n| `watch` | `true` | Watch local roots and refresh the catalog on change |\n| `excludeSkills` | `[]` | Skill names to hide (raw frontmatter name or the published name shown by `list`); editable at runtime from the web card |\n| `ranks` | `{ project: 250, user: 550, claudePlugins: 580, sources: 700 }` | Precedence per group |\n| `catalog.limit` | `50` | Skills from this provider listed in the model catalog; `0` = unlimited |\n| `catalog.pin` | `[]\n\n[3] lihuu/dsh-lazy-skill — dsh-skill-bundle\n# dsh-skill-bundle\n\nA plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)\nthat groups related skills into **bundle boxes**. Each box has one **root**\nskill and any number of **sub-skills**; a box loads either by frontmatter\nmetadata (`loadSubskills`) or by letting the model decide from the body text.\n\nIt ships as a self-activating Harness **bundle**: installing the npm package\nadds a patch layer that inserts the plugin row, so no manual patching or\nsymlinking is needed.\n\n## Why it exists\n\nHarness already lets a model load skills on demand, which works well for a few\nunrelated skills. A **family of related skills** — a toolchain, a phased\nworkflow, a project with several sub-tasks — has a real cost under the naive\napproach:\n\n> Every installed skill contributes a model-invocable name and description to\n> the `<available_skills>` catalog on each relevant prompt. A group installed\n> as flat siblings therefore expands that catalog (and the prompt budget it\n> consumes) even when the current task never touches the group. A loaded skill\n> body only enters context after a tool or slash invocation, but the summaries\n> of every sibling are always present — wasting tokens, bloating the context\n> window, breaking KV-cache reuse, and slowing every turn.\n\nTwo symptoms follow:\n\n1. **Context pollution** — unrelated groups still consume prompt budget through\n   their catalog summaries.\n2. **Unnecessary questions** — with many sibling summaries in-context, the model\n   drifts into asking which piece to use instead of just working.\n\n`dsh-skill-bundle` makes loading **explicit and on-demand**:\n\n- A group (a **bundle box**) is exposed as one small root skill.\n- Its sub-skills are **not** catalogued up front. They load only when the box\n  is pulled in via `loadSubskills` — and then only the ones listed.\n- Nothing from the group is in context until you ask for it.\n\nYou can opt out per box: without `loadSubskills`, the box returns its short root\nbody and the model follows that text, fine for boxes you actually want\nalways-present.\n\n\n\n[4] frederico-kluser/dsh-orquestrator — dsh-orquestrator > The orchestration skill\nThe skill text is embedded in `lib/index.js` at build time (`pnpm run gen:skill` renders\n`src/skill.generated.ts` from the Markdown, and the tests fail when the two differ), so the installed plugin\nnever reads it from disk; the file is only handed to DSH as the skill's path, so the transcript can open it.\nTo use the same text in another agent harness, link the folder into that harness's own skills directory (for\nClaude Code: `ln -s <clone>/skills/orchestrate-subagents ~/.claude/skills/orchestrate-subagents`). Do not link\nit under `~/.agents/skills`: DSH reads that directory too and would only log, on every catalog build, that the\nplugin's own registration outranks the copy.\n\n**It is an instruction, not an enforcement.** Unlike the model, effort and token cap, which the start guard\nimposes in code, the skill asks the model to work a certain way, and a model can ignore it, above all late in\na long conversation. It does not block any tool: the main agent can still read and edit files. If it\nmatters that the main agent never touches code, that is a job for the session's permission preset.\n\n\n\n[5] liaoyuqing/dsh_workspace_switch — dsh-workspace-switch > Build\n## Build\n\nThe browser half is a DSH client bundle and must be built; the repository\ntoolchain is required (the plugin vendors its copy of the client build preset at\n`scripts/tsdown.client.ts`, which resolves the harness sources from the checkout\nit sits in).\n\n```sh\n# from a deepseek-harness checkout\npnpm exec tsdown --config dsh_workspace_switch/tsdown.config.ts   # or, inside the plugin: pnpm build\npnpm exec tsc -p dsh_workspace_switch/tsconfig.typecheck.json     # typecheck the browser half\nnode --test \"tests/**/*.test.js\"                                  # unit tests\n```\n\n**`lib/` is committed.** The package's `main` and `./client` both point into it,\nand a clone has neither the harness sources nor a build toolchain, so a\nbuild-from-source install (`dsh plugin add github:…`) would otherwise install a\npackage with no entry points. Commit the rebuilt files with any change that\nalters them.\n\nA standalone clone cannot run the build: the vendored preset imports the harness\nsources (`../../packages/…`, `../../scripts/…`) that only exist inside a\ncheckout. Build inside the checkout, then commit `lib/` here.\n\n## Known limitations\n\n- **Skills are gated, not unloaded** — a disabled skill keeps its files on\n  disk; only its catalog entry and loading are removed for that workspace.\n- **A plugin needs declared tools** — the gate denies tools by name, so\n  switching a plugin off only removes what its entry names in `tools`.\n- **The dialog lists what the Host can address** — plugin rows come from the\n  profile's plugin manager (or the read-only inventory); a capability the\n  composition does not expose cannot be configured.\n\n## Licence\n\nMIT.\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Which plugin's profile block accepts `sources`, `extraPaths` and a `maxIndexEntries` cap that keeps the skill catalog from bloating the prompt?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2554
+ },
+ "generation": {
+  "text": "The `dsh-skillport` plugin's profile block accepts `sources`, `extraPaths`, and a `maxIndexEntries` cap to prevent prompt bloat [1].\n\n*   **`sources`**: Specifies which discovery sets to scan (e.g., `dsh`, `claude`, `agents`, `gemini`) [1].\n*   **`extraPaths`**: Defines extra SKILL.md directories to scan (e.g., `~/skills`, a shared drive) [1].\n*   **`maxIndexEntries`**: Acts as a prompt-bloat cap; if the number of index entries exceeds this value, skillport's model-invocable candidates become user-invocable only, and `find_skill` surfaces them [1].\n\nThe `dsh-skills-anywhere` plugin accepts `sources` and `extraUserDirs`/`extraProjectDirs` but does not define `extraPaths` or `maxIndexEntries` [2]. The `dsh-lazy-skill` plugin groups skills into bundles but does not define these specific configuration keys [3].",
+  "raw_text": "The `dsh-skillport` plugin's profile block accepts `sources`, `extraPaths`, and a `maxIndexEntries` cap to prevent prompt bloat [1].\n\n*   **`sources`**: Specifies which discovery sets to scan (e.g., `dsh`, `claude`, `agents`, `gemini`) [1].\n*   **`extraPaths`**: Defines extra SKILL.md directories to scan (e.g., `~/skills`, a shared drive) [1].\n*   **`maxIndexEntries`**: Acts as a prompt-bloat cap; if the number of index entries exceeds this value, skillport's model-invocable candidates become user-invocable only, and `find_skill` surfaces them [1].\n\nThe `dsh-skills-anywhere` plugin accepts `sources` and `extraUserDirs`/`extraProjectDirs` but does not define `extraPaths` or `maxIndexEntries` [2]. The `dsh-lazy-skill` plugin groups skills into bundles but does not define these specific configuration keys [3].",
+  "thinking": "",
+  "prompt_tokens": 2554,
+  "completion_tokens": 227,
+  "ttft_ms": 1263.62,
+  "generation_ms": 21887.52,
+  "decode_ms": 20623.91,
+  "tokens_per_sec": 11.01,
+  "tokens_per_sec_incl_prefill": 10.37,
+  "finish_reason": "stop"
+ },
+ "answer": "The `dsh-skillport` plugin's profile block accepts `sources`, `extraPaths`, and a `maxIndexEntries` cap to prevent prompt bloat [1].\n\n*   **`sources`**: Specifies which discovery sets to scan (e.g., `dsh`, `claude`, `agents`, `gemini`) [1].\n*   **`extraPaths`**: Defines extra SKILL.md directories to scan (e.g., `~/skills`, a shared drive) [1].\n*   **`maxIndexEntries`**: Acts as a prompt-bloat cap; if the number of index entries exceeds this value, skillport's model-invocable candidates become user-invocable only, and `find_skill` surfaces them [1].\n\nThe `dsh-skills-anywhere` plugin accepts `sources` and `extraUserDirs`/`extraProjectDirs` but does not define `extraPaths` or `maxIndexEntries` [2]. The `dsh-lazy-skill` plugin groups skills into bundles but does not define these specific configuration keys [3].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Jesse-njx/dsh-skillport",
+   "chunk_id": "md_cap512-691ac028bbf1cebb",
+   "heading_path": "dsh-skillport > Config",
+   "url": "https://github.com/Jesse-njx/dsh-skillport/blob/HEAD/README.md#config",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "noteflowai/dsh-skills-anywhere",
+   "chunk_id": "md_cap512-b51b8923fed89317",
+   "heading_path": "dsh-skills-anywhere > Configuration",
+   "url": "https://github.com/noteflowai/dsh-skills-anywhere/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "lihuu/dsh-lazy-skill",
+   "chunk_id": "md_cap512-6050d8775ce6ff7a",
+   "heading_path": "dsh-skill-bundle",
+   "url": "https://github.com/lihuu/dsh-lazy-skill/blob/HEAD/README.md#dsh-skill-bundle",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "frederico-kluser/dsh-orquestrator",
+   "chunk_id": "md_cap512-fa8d43c3a2e3760f",
+   "heading_path": "dsh-orquestrator > The orchestration skill",
+   "url": "https://github.com/frederico-kluser/dsh-orquestrator/blob/HEAD/README.md#the-orchestration-skill",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "liaoyuqing/dsh_workspace_switch",
+   "chunk_id": "md_cap512-26d3de0515864802",
+   "heading_path": "dsh-workspace-switch > Build",
+   "url": "https://github.com/liaoyuqing/dsh_workspace_switch/blob/HEAD/README.md#build",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Jesse-njx/dsh-skillport",
+    "chunk_id": "md_cap512-691ac028bbf1cebb",
+    "heading_path": "dsh-skillport > Config",
+    "citation_status": "head_only",
+    "url": "https://github.com/Jesse-njx/dsh-skillport/blob/HEAD/README.md#config"
+   },
+   {
+    "number": 2,
+    "repo": "noteflowai/dsh-skills-anywhere",
+    "chunk_id": "md_cap512-b51b8923fed89317",
+    "heading_path": "dsh-skills-anywhere > Configuration",
+    "citation_status": "head_only",
+    "url": "https://github.com/noteflowai/dsh-skills-anywhere/blob/HEAD/README.md#configuration"
+   },
+   {
+    "number": 3,
+    "repo": "lihuu/dsh-lazy-skill",
+    "chunk_id": "md_cap512-6050d8775ce6ff7a",
+    "heading_path": "dsh-skill-bundle",
+    "citation_status": "head_only",
+    "url": "https://github.com/lihuu/dsh-lazy-skill/blob/HEAD/README.md#dsh-skill-bundle"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "**`maxIndexEntries`**: Acts as a prompt-bloat cap;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "The `dsh-skills-anywhere` plugin accepts `sources` and `extraUserDirs`/`extraProjectDirs` but does not define `extraPaths` or `maxIndexEntries` [2].",
+    "identifiers": [
+     "extraPaths",
+     "maxIndexEntries"
+    ],
+    "cited_numbers": [
+     2
+    ]
+   }
+  ],
+  "n_markers": 6,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 81.836,
+  "evidence_ms": 63.79,
+  "generation_ms": 21887.52,
+  "ttft_ms": 1263.62,
+  "end_to_end_ms": 22033.15,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:39:33Z",
+   "generation_ms": 21893.22,
+   "finish_reason": "stop",
+   "completion_tokens": 227
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:39:33Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:39:33Z"
+ }
+}

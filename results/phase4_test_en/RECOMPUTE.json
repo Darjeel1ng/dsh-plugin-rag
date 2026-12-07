@@ -1,0 +1,231 @@
+{
+  "phase": "phase4_test_en",
+  "independent": {
+    "questions": 164,
+    "facts": 318,
+    "macro_f_ans": 0.65752,
+    "micro_f_ans": 0.63522,
+    "by_task_type": {
+      "plugin_discovery": 0.639785,
+      "documentation_qa": 0.680751
+    },
+    "unknown_ok": 0,
+    "unknown_total": 0,
+    "truncated": 73,
+    "illegal_citation_questions": 0
+  },
+  "checks": [
+    {
+      "check": "inputs_questions_164",
+      "ok": true,
+      "detail": 164
+    },
+    {
+      "check": "inputs_questions_unique",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "inputs_questions_match_eval_text",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "records_164",
+      "ok": true,
+      "detail": 164
+    },
+    {
+      "check": "records_ids_exactly_eval_ids",
+      "ok": true,
+      "detail": {
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "check": "categories_93_71",
+      "ok": true,
+      "detail": {
+        "plugin_discovery": 93,
+        "documentation_qa": 71
+      }
+    },
+    {
+      "check": "records_have_no_gold_fields",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "questions_input_is_answer_blind",
+      "ok": true,
+      "detail": [
+        "query_id",
+        "question"
+      ]
+    },
+    {
+      "check": "every_question_has_one_record",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "rubric_164",
+      "ok": true,
+      "detail": 164
+    },
+    {
+      "check": "rubric_ids_exactly_eval_ids",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "rubric_hash_matches_rubric_freeze",
+      "ok": true,
+      "detail": {
+        "file": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+        "rubric_freeze": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae"
+      }
+    },
+    {
+      "check": "config_freeze_written_before_rubric",
+      "ok": true,
+      "detail": "FREEZE.json was written before authoring; RUBRIC_FREEZE.json records the rubric hash and proves zero answers existed at that moment"
+    },
+    {
+      "check": "rubric_frozen_before_answers",
+      "ok": true,
+      "detail": {
+        "answers_before": 0,
+        "frozen_at": "2026-12-06T14:12:21Z"
+      }
+    },
+    {
+      "check": "rubric_freeze_timestamp_before_generation",
+      "ok": true,
+      "detail": {
+        "rubric_frozen_at": "2026-12-06T14:12:21Z",
+        "first_generation_start": "2026-12-06T14:12:55Z"
+      }
+    },
+    {
+      "check": "every_record_ok_with_answer",
+      "ok": true,
+      "detail": 164
+    },
+    {
+      "check": "no_failed_questions",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "per_question_config_v1_2600_280",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "records_carry_frozen_rubric_hash",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "records_carry_eval_hash",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "records_questions_hash",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "prompt_tokens_within_2600",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "generation_fields_consistent",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "citation_map_covers_every_block",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "no_illegal_citation_numbers",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "check": "adjudication_one_row_per_fact",
+      "ok": true,
+      "detail": {
+        "rows": 318,
+        "facts": 318
+      }
+    },
+    {
+      "check": "adjudication_one_row_per_unknown",
+      "ok": true,
+      "detail": {
+        "rows": 0,
+        "unknowns": 0
+      }
+    },
+    {
+      "check": "adjudication_keys_unique",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "adjudication_covers_rubric",
+      "ok": true,
+      "detail": {
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "check": "adjudication_sentences_traceable",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "adjudication_support_excerpts_traceable",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "adjudication_verdicts_consistent",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "adjudication_error_labels_valid",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "adjudication_no_problems",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "denominators_reconcile",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "stored_scores_match_recompute",
+      "ok": true,
+      "detail": true
+    }
+  ],
+  "passed": 36,
+  "failed": 0,
+  "all_checks_ok": true,
+  "model_modules_imported": [],
+  "model_free": true
+}

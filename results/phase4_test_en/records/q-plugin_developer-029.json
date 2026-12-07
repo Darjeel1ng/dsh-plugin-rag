@@ -1,0 +1,475 @@
+{
+ "question_id": "q-plugin_developer-029",
+ "task_type": null,
+ "subtype": null,
+ "question": "Can I treat the xc-compliance connector as a live legal database or as a certification answer, and does it run its own model over my queries?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 86.739,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.884,
+    "encode_ms": 0.0,
+    "search_ms": 8.053
+   },
+   "dense": {
+    "retrieve_ms": 75.597,
+    "encode_ms": 53.397,
+    "search_ms": 22.119
+   },
+   "fusion_ms": 0.567,
+   "evidence_ms": 0.332,
+   "total_ms": 86.593
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "outsmall/dsh-plugin-xc-compliance",
+    "rrf_score": 0.186363636364,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dc2d19e8f7494a77"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "qiubai-di/dsh-chatgpt-subscription",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-de825adfcd5bea7d"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "wxxb789/dsh-raven-research",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9309ccddfc67d4dc"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "HarmlessFunny/dsh-background-by-model",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2f86581b1b585867"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "qzz19970504/dsh-model-picker-control",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9451603a7bfed51d",
+     "md_cap512-c26373f3bf5843e8"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "clioo/dsh-claude-agent",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e6230a95848c5c44",
+     "md_cap512-a4b26dc4a40ec375"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Shaky77/KISS_Law-DSH",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6a38ba8c743f4c16"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "soffits/dsh-fallback-models",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-48103dfdea367aeb"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Xantares330/dsh-codex-consult",
+    "rrf_score": 0.085714285714,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e92d95f6da66e694",
+     "md_cap512-00d84c0b7600503f"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "luobosibing2/dsh-jev-plugin",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-71401e8aeb884974",
+     "md_cap512-c054509136ca2fcc"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "outsmall/dsh-plugin-xc-compliance",
+   "chunk_id": "md_cap512-dc2d19e8f7494a77",
+   "heading_path": "霄楚合规 AI 助手 · xc-compliance",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/outsmall/dsh-plugin-xc-compliance/blob/HEAD/README.md#霄楚合规-ai-助手-xc-compliance",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c714ca0c83f711fa8ec2a9ff55bb502b228bc311629f72ef128042ee0b765639",
+   "readme_path": "README.md",
+   "quote": "# 霄楚合规 AI 助手 · xc-compliance\n\nA read-only evidence connector bundle for DeepSeek Harness. For EU-bound manufacturers, exporters and importers. Connects two tools: `search_risk_cases` and `search_legal_sources`.\n\n## Scope\n\nThe service returns bounded historical official safety alerts and frozen official law/guidance excerpts. It is not a live legal database, certification service or product approval. Official case links remain available. No full corpus is distributed.\n\nOnly necessary generic product/risk keywords or exact public official-source URLs should be sent. Do not send confidential reports, customer identities or credentials. The service invokes no upstream model; inference uses the customer's own host/provider entitlements.\n\n## Integration\n\nThis configuration-only bundle uses the official `@deepseek-ai/dsh-mcp-client` fixed version. It has no lifecycle scripts or custom executable code. The remote endpoint is `https://agent.xiaochucompliance.com/agent-tools/mcp`.\n\nThe minimal source and third-party installation index are public. The index pins installation to commit `24436a61c0be7d23c76d475030fc2d523579608f`. On 2026-11-16, the official Cordis MCP plugin registered both tools, retrieved historical notification 0988/07 and a legal excerpt, then removed the tools and closed its connection on disposal. This check made no model calls. Full Harness profile/UI installation, model answers and follow-up acceptance remain pending. Public distribution is not official marketplace approval.\n\nIndex URL: https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/index.json\n\nIn Harness, enable the experimental custom plugin index, open Discover, add this HTTPS index, and verify the repository and pinned commit in the installation confirmation. The customer configures their own model account; this service does not collect model keys.\n\nThe ordinary DeepSeek chat app is a different product. See the official [Harness site](https://www.deepseek.com/harness/) and [plugin index documentation](https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market).\n\nProvided by xc-compliance.\n",
+   "full_chars": 2130,
+   "sent_chars": 2130,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "qiubai-di/dsh-chatgpt-subscription",
+   "chunk_id": "md_cap512-de825adfcd5bea7d",
+   "heading_path": "ChatGPT Subscription for DSH > Accounts, privacy and subscription limits",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/qiubai-di/dsh-chatgpt-subscription/blob/HEAD/README.md#accounts-privacy-and-subscription-limits",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a4f25f9228905d64b3f978a8059052d3789984b48fb252220f2882e4805987ef",
+   "readme_path": "README.md",
+   "quote": "## Accounts, privacy and subscription limits\n\nThe OAuth implementation is generic. The distributed package contains no real account, subscription grant, access token or refresh token. Each user creates their own authorization data by signing in. The plugin does not import an existing Pi or Codex login cache.\n\nAuthorization is stored in the dedicated data directory through DSH’s local credentials service. It is a local credentials file, not OS-keychain-encrypted storage. Do not publish, share or commit the data directory, credentials, authorization URLs or unredacted status output. The native Web profile and maintenance CLI share that store and its refresh lock.\n\nRequests consume your existing ChatGPT plan limits. Credits may also be consumed if you allow them in ChatGPT usage settings. This plugin does not provide a free or unlimited subscription and does not change your credits settings. An API cost estimate of zero is not a balance or an allowance check.\n\nPrompts, selected history and supplied content are sent to OpenAI. `store:false` does not mean zero data retention or enterprise Zero Data Retention (ZDR). Do not treat the integration or its offline checks as official certification or a complete legal-compliance assessment.\n\n## Technical contracts and verification\n\n- [0.2.0 offline verification, replay and cache limits](<docs/candidate-delivery.md>)\n- [Tool namespace contract](<docs/namespace-contract.md>)\n- [Durable tool-identity replay contract](<docs/durable-tool-identity.md>)\n- [Legal namespace fixture for BC interoperability](<test/fixtures/bc-namespace-contract.json>)\n- [Changelog](<CHANGELOG.md>)\n\nThe 0.1.8 fix rejects contradictory evidence for a single tool item before releasing an executable block. Replay, stable request prefixes and offline persistence checks do not prove real model compliance, cache hits, subscription savings or a server context window. BC and OptChat are not bundled or modified.\n\n## License\n\n[MIT](<LICENSE>).\n",
+   "full_chars": 1977,
+   "sent_chars": 1977,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "wxxb789/dsh-raven-research",
+   "chunk_id": "md_cap512-9309ccddfc67d4dc",
+   "heading_path": "dsh-raven-research > FAQ",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wxxb789/dsh-raven-research/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a275c6bc003a3cb9c46463ea77d206854396af6d35c590a93dab86256d769df0",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**Does Raven replace the Harness agent, or add another model?**\nNeither. Raven adds one task abstraction and one tool. The existing Harness agent does the research and writing\nwith its own tools and its own model.\n\n**Does `synthesize` run a new model workflow or choose among several models?**\nNo. The existing main agent identifies and submits Insight Candidates; Raven validates, persists, renders, and\npropagates their lineage. Structure Studio then uses those records to compare argument architectures without adding a\nsecond synthesis model loop. Alternate configured routes or subagents may increase private diversity, but the current\nmodel can generate, battle, and resolve Skeleton Candidates alone; Draft Variants remain wording candidates.\n\n**Do I need a vector database, an index, or an embedding pipeline?**\nNo. Raven has no connector store of its own. Web Sources are independently reopened through the Harness `web` capability. The agent inspects local files, llm-wiki pages, and MCP resources with ordinary Harness tools and records bounded Markdown plus explicit Original Resource and producer provenance.\n\n**Does Raven search the web itself, or does the agent?**\nBoth, on purpose. `action=discover` runs a batch of complementary queries through the same `ctx.web` search seam\nthat backs the Harness `web_search` tool, so the queries and their failures become part of the Task record instead\nof disappearing into the transcript. The agent keeps its own retrieval tools for everything else, and it is still\nthe agent that opens a Lead and records the excerpt — discovery never produces evidence.\n\n**Does it work inside an Agent Team?**\nWhen membership is successfully detected, yes: the Raven Task belongs to that Team rather than one member. Agent\nTeams is an experimental, unpublished Harness capability, so Raven consumes it optionally; without a detected\nmembership — including a failing probe — every Agent owns an independent Task book.\n\n**Does it work without web access?**\nYes. A grounded Task may use local files, llm-wiki pages, or MCP resources without web access when its Source Policy names those inputs and ordinary Harness tools produce Markdown. Web Claims remain unavailable without a web provider. Any Source lacking verified Markdown is deferred, and a grounding-required Task with zero valid Claims stays active rather than being labeled complete.\n\n**Does it work in PTC mode (`run_code`)?**\nYes — see [One Task book, two durability paths](#one-task-book-two-durability-paths).\n\n",
+   "full_chars": 2522,
+   "sent_chars": 2522,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "HarmlessFunny/dsh-background-by-model",
+   "chunk_id": "md_cap512-2f86581b1b585867",
+   "heading_path": "dsh-background-by-model > FAQ",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/HarmlessFunny/dsh-background-by-model/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ac0686cd239a0d6f21388475ad8b2fbfaafab84b61bcdfc05699af9b0775895f",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**Every model looks the same — why?**\nRule 1 probably has an empty match string, which makes it a pure fallback holding the whole list. Give it a match string, or add more specific rules above it.\n\n**`GLM-Flash` picked the wrong rule.**\nMatching is first-hit, not best-hit: put the more specific rule higher in the list, or reorder.\n\n**Where are my wallpapers?**\nIn `~/.dsh/.dsh-background-by-model-data/`, one `modelbg-<slot>` file per image plus `theme-config.json` and its `.bak` backup.\n\n**What is `theme-config.json.bak`, and can I delete it?**\nThe previous config as of the last **successful** save. Every save writes a temp file and renames it over the live one, keeping the then-current parseable file as the backup — so if the live file ever stops parsing (a crash, a pulled cable, a hand edit gone wrong), the plugin restores from it instead of falling back to the factory defaults. You can delete it; the cost is having nothing to restore the next time the live file really is broken.\n\n**I turned the rotation on and the background never changed.**\nThree things can hold it: the rule needs two or more images, the tab has to be visible, and only the rule the current model resolved to rotates.\n\n**Does rotating cost anything?**\nYes, which is why it is off by default: each image is stored at full fidelity and every switch repaints the whole interface. Two to five images is the sweet spot — boot only reads each rule's first image, so the cost is memory and disk rather than start-up time.\n\n**Why did the theme color stop working after I removed a rule's images?**\nThat was the old behaviour, and it is fixed: a rule now counts while it has **an image, or a theme color of its own**, so it still matches and still serves as the fallback while painting the interface alone.\n\n**I updated the plugin and the panel says my edits are not being saved.**\nThe browser half and the host half update separately, so a refreshed page can run the new client against DSH's process still running the previous node half, which cannot read the new config shape. The client holds its writes until you restart DSH.\n\n",
+   "full_chars": 2117,
+   "sent_chars": 2117,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 14,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 14,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1879,
+  "prompt_tokens": 2517,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-9451603a7bfed51d",
+   "repo": "qzz19970504/dsh-model-picker-control",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e6230a95848c5c44",
+   "repo": "clioo/dsh-claude-agent",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6a38ba8c743f4c16",
+   "repo": "Shaky77/KISS_Law-DSH",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-48103dfdea367aeb",
+   "repo": "soffits/dsh-fallback-models",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e92d95f6da66e694",
+   "repo": "Xantares330/dsh-codex-consult",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-71401e8aeb884974",
+   "repo": "luobosibing2/dsh-jev-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c26373f3bf5843e8",
+   "repo": "qzz19970504/dsh-model-picker-control",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a4b26dc4a40ec375",
+   "repo": "clioo/dsh-claude-agent",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] outsmall/dsh-plugin-xc-compliance — 霄楚合规 AI 助手 · xc-compliance\n# 霄楚合规 AI 助手 · xc-compliance\n\nA read-only evidence connector bundle for DeepSeek Harness. For EU-bound manufacturers, exporters and importers. Connects two tools: `search_risk_cases` and `search_legal_sources`.\n\n## Scope\n\nThe service returns bounded historical official safety alerts and frozen official law/guidance excerpts. It is not a live legal database, certification service or product approval. Official case links remain available. No full corpus is distributed.\n\nOnly necessary generic product/risk keywords or exact public official-source URLs should be sent. Do not send confidential reports, customer identities or credentials. The service invokes no upstream model; inference uses the customer's own host/provider entitlements.\n\n## Integration\n\nThis configuration-only bundle uses the official `@deepseek-ai/dsh-mcp-client` fixed version. It has no lifecycle scripts or custom executable code. The remote endpoint is `https://agent.xiaochucompliance.com/agent-tools/mcp`.\n\nThe minimal source and third-party installation index are public. The index pins installation to commit `24436a61c0be7d23c76d475030fc2d523579608f`. On 2026-11-16, the official Cordis MCP plugin registered both tools, retrieved historical notification 0988/07 and a legal excerpt, then removed the tools and closed its connection on disposal. This check made no model calls. Full Harness profile/UI installation, model answers and follow-up acceptance remain pending. Public distribution is not official marketplace approval.\n\nIndex URL: https://raw.githubusercontent.com/outsmall/dsh-plugin-xc-compliance/main/index.json\n\nIn Harness, enable the experimental custom plugin index, open Discover, add this HTTPS index, and verify the repository and pinned commit in the installation confirmation. The customer configures their own model account; this service does not collect model keys.\n\nThe ordinary DeepSeek chat app is a different product. See the official [Harness site](https://www.deepseek.com/harness/) and [plugin index documentation](https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market).\n\nProvided by xc-compliance.\n\n\n[2] qiubai-di/dsh-chatgpt-subscription — ChatGPT Subscription for DSH > Accounts, privacy and subscription limits\n## Accounts, privacy and subscription limits\n\nThe OAuth implementation is generic. The distributed package contains no real account, subscription grant, access token or refresh token. Each user creates their own authorization data by signing in. The plugin does not import an existing Pi or Codex login cache.\n\nAuthorization is stored in the dedicated data directory through DSH’s local credentials service. It is a local credentials file, not OS-keychain-encrypted storage. Do not publish, share or commit the data directory, credentials, authorization URLs or unredacted status output. The native Web profile and maintenance CLI share that store and its refresh lock.\n\nRequests consume your existing ChatGPT plan limits. Credits may also be consumed if you allow them in ChatGPT usage settings. This plugin does not provide a free or unlimited subscription and does not change your credits settings. An API cost estimate of zero is not a balance or an allowance check.\n\nPrompts, selected history and supplied content are sent to OpenAI. `store:false` does not mean zero data retention or enterprise Zero Data Retention (ZDR). Do not treat the integration or its offline checks as official certification or a complete legal-compliance assessment.\n\n## Technical contracts and verification\n\n- [0.2.0 offline verification, replay and cache limits](<docs/candidate-delivery.md>)\n- [Tool namespace contract](<docs/namespace-contract.md>)\n- [Durable tool-identity replay contract](<docs/durable-tool-identity.md>)\n- [Legal namespace fixture for BC interoperability](<test/fixtures/bc-namespace-contract.json>)\n- [Changelog](<CHANGELOG.md>)\n\nThe 0.1.8 fix rejects contradictory evidence for a single tool item before releasing an executable block. Replay, stable request prefixes and offline persistence checks do not prove real model compliance, cache hits, subscription savings or a server context window. BC and OptChat are not bundled or modified.\n\n## License\n\n[MIT](<LICENSE>).\n\n\n[3] wxxb789/dsh-raven-research — dsh-raven-research > FAQ\n## FAQ\n\n**Does Raven replace the Harness agent, or add another model?**\nNeither. Raven adds one task abstraction and one tool. The existing Harness agent does the research and writing\nwith its own tools and its own model.\n\n**Does `synthesize` run a new model workflow or choose among several models?**\nNo. The existing main agent identifies and submits Insight Candidates; Raven validates, persists, renders, and\npropagates their lineage. Structure Studio then uses those records to compare argument architectures without adding a\nsecond synthesis model loop. Alternate configured routes or subagents may increase private diversity, but the current\nmodel can generate, battle, and resolve Skeleton Candidates alone; Draft Variants remain wording candidates.\n\n**Do I need a vector database, an index, or an embedding pipeline?**\nNo. Raven has no connector store of its own. Web Sources are independently reopened through the Harness `web` capability. The agent inspects local files, llm-wiki pages, and MCP resources with ordinary Harness tools and records bounded Markdown plus explicit Original Resource and producer provenance.\n\n**Does Raven search the web itself, or does the agent?**\nBoth, on purpose. `action=discover` runs a batch of complementary queries through the same `ctx.web` search seam\nthat backs the Harness `web_search` tool, so the queries and their failures become part of the Task record instead\nof disappearing into the transcript. The agent keeps its own retrieval tools for everything else, and it is still\nthe agent that opens a Lead and records the excerpt — discovery never produces evidence.\n\n**Does it work inside an Agent Team?**\nWhen membership is successfully detected, yes: the Raven Task belongs to that Team rather than one member. Agent\nTeams is an experimental, unpublished Harness capability, so Raven consumes it optionally; without a detected\nmembership — including a failing probe — every Agent owns an independent Task book.\n\n**Does it work without web access?**\nYes. A grounded Task may use local files, llm-wiki pages, or MCP resources without web access when its Source Policy names those inputs and ordinary Harness tools produce Markdown. Web Claims remain unavailable without a web provider. Any Source lacking verified Markdown is deferred, and a grounding-required Task with zero valid Claims stays active rather than being labeled complete.\n\n**Does it work in PTC mode (`run_code`)?**\nYes — see [One Task book, two durability paths](#one-task-book-two-durability-paths).\n\n\n\n[4] HarmlessFunny/dsh-background-by-model — dsh-background-by-model > FAQ\n## FAQ\n\n**Every model looks the same — why?**\nRule 1 probably has an empty match string, which makes it a pure fallback holding the whole list. Give it a match string, or add more specific rules above it.\n\n**`GLM-Flash` picked the wrong rule.**\nMatching is first-hit, not best-hit: put the more specific rule higher in the list, or reorder.\n\n**Where are my wallpapers?**\nIn `~/.dsh/.dsh-background-by-model-data/`, one `modelbg-<slot>` file per image plus `theme-config.json` and its `.bak` backup.\n\n**What is `theme-config.json.bak`, and can I delete it?**\nThe previous config as of the last **successful** save. Every save writes a temp file and renames it over the live one, keeping the then-current parseable file as the backup — so if the live file ever stops parsing (a crash, a pulled cable, a hand edit gone wrong), the plugin restores from it instead of falling back to the factory defaults. You can delete it; the cost is having nothing to restore the next time the live file really is broken.\n\n**I turned the rotation on and the background never changed.**\nThree things can hold it: the rule needs two or more images, the tab has to be visible, and only the rule the current model resolved to rotates.\n\n**Does rotating cost anything?**\nYes, which is why it is off by default: each image is stored at full fidelity and every switch repaints the whole interface. Two to five images is the sweet spot — boot only reads each rule's first image, so the cost is memory and disk rather than start-up time.\n\n**Why did the theme color stop working after I removed a rule's images?**\nThat was the old behaviour, and it is fixed: a rule now counts while it has **an image, or a theme color of its own**, so it still matches and still serves as the fallback while painting the interface alone.\n\n**I updated the plugin and the panel says my edits are not being saved.**\nThe browser half and the host half update separately, so a refreshed page can run the new client against DSH's process still running the previous node half, which cannot read the new config shape. The client holds its writes until you restart DSH.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Can I treat the xc-compliance connector as a live legal database or as a certification answer, and does it run its own model over my queries?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2517
+ },
+ "generation": {
+  "text": "No, you cannot treat the xc-compliance connector as a live legal database or a certification answer, and it does not run its own model over your queries.\n\n*   **Not a live database or certification service:** The service returns bounded historical official safety alerts and frozen official law/guidance excerpts. It is explicitly not a live legal database, certification service, or product approval [1].\n*   **No upstream model inference:** The service invokes no upstream model; inference uses the customer's own host/provider entitlements [1].",
+  "raw_text": "No, you cannot treat the xc-compliance connector as a live legal database or a certification answer, and it does not run its own model over your queries.\n\n*   **Not a live database or certification service:** The service returns bounded historical official safety alerts and frozen official law/guidance excerpts. It is explicitly not a live legal database, certification service, or product approval [1].\n*   **No upstream model inference:** The service invokes no upstream model; inference uses the customer's own host/provider entitlements [1].",
+  "thinking": "",
+  "prompt_tokens": 2517,
+  "completion_tokens": 109,
+  "ttft_ms": 1131.2,
+  "generation_ms": 11491.37,
+  "decode_ms": 10360.18,
+  "tokens_per_sec": 10.52,
+  "tokens_per_sec_incl_prefill": 9.49,
+  "finish_reason": "stop"
+ },
+ "answer": "No, you cannot treat the xc-compliance connector as a live legal database or a certification answer, and it does not run its own model over your queries.\n\n*   **Not a live database or certification service:** The service returns bounded historical official safety alerts and frozen official law/guidance excerpts. It is explicitly not a live legal database, certification service, or product approval [1].\n*   **No upstream model inference:** The service invokes no upstream model; inference uses the customer's own host/provider entitlements [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "outsmall/dsh-plugin-xc-compliance",
+   "chunk_id": "md_cap512-dc2d19e8f7494a77",
+   "heading_path": "霄楚合规 AI 助手 · xc-compliance",
+   "url": "https://github.com/outsmall/dsh-plugin-xc-compliance/blob/HEAD/README.md#霄楚合规-ai-助手-xc-compliance",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "qiubai-di/dsh-chatgpt-subscription",
+   "chunk_id": "md_cap512-de825adfcd5bea7d",
+   "heading_path": "ChatGPT Subscription for DSH > Accounts, privacy and subscription limits",
+   "url": "https://github.com/qiubai-di/dsh-chatgpt-subscription/blob/HEAD/README.md#accounts-privacy-and-subscription-limits",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "wxxb789/dsh-raven-research",
+   "chunk_id": "md_cap512-9309ccddfc67d4dc",
+   "heading_path": "dsh-raven-research > FAQ",
+   "url": "https://github.com/wxxb789/dsh-raven-research/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "HarmlessFunny/dsh-background-by-model",
+   "chunk_id": "md_cap512-2f86581b1b585867",
+   "heading_path": "dsh-background-by-model > FAQ",
+   "url": "https://github.com/HarmlessFunny/dsh-background-by-model/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "outsmall/dsh-plugin-xc-compliance",
+    "chunk_id": "md_cap512-dc2d19e8f7494a77",
+    "heading_path": "霄楚合规 AI 助手 · xc-compliance",
+    "citation_status": "head_only",
+    "url": "https://github.com/outsmall/dsh-plugin-xc-compliance/blob/HEAD/README.md#霄楚合规-ai-助手-xc-compliance"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "No, you cannot treat the xc-compliance connector as a live legal database or a certification answer, and it does not run its own model over your queries.",
+   "**Not a live database or certification service:** The service returns bounded historical official safety alerts and frozen official law/guidance excerpts.",
+   "**No upstream model inference:** The service invokes no upstream model;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 86.739,
+  "evidence_ms": 70.6,
+  "generation_ms": 11491.37,
+  "ttft_ms": 1131.2,
+  "end_to_end_ms": 11648.71,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:34:35Z",
+   "generation_ms": 11497.15,
+   "finish_reason": "stop",
+   "completion_tokens": 109
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:34:35Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:34:35Z"
+ }
+}

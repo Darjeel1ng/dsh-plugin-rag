@@ -1,0 +1,512 @@
+{
+ "question_id": "q-vague_requirement-002",
+ "task_type": null,
+ "subtype": null,
+ "question": "I'd like to see my inbox and reply to messages without switching to another tab or app while I'm in the middle of work.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 77.871,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 6.24,
+    "encode_ms": 0.0,
+    "search_ms": 6.0
+   },
+   "dense": {
+    "retrieve_ms": 68.975,
+    "encode_ms": 46.289,
+    "search_ms": 22.755
+   },
+   "fusion_ms": 0.533,
+   "evidence_ms": 0.32,
+   "total_ms": 77.736
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.138235294118,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6c804f2336067211",
+     "md_cap512-ad9a7a9c9e293e18",
+     "md_cap512-d67583839d51e950"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "soffits/dsh-fallback-models",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-48103dfdea367aeb"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "luzhengyangtx/dsh-telegram-duty",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bbb8a525638d6523",
+     "md_cap512-8d439c76c9ec0c17"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "proteuscrypto/wapliss-for-deepseek",
+    "rrf_score": 0.11755952381,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0ed1d526e48799ee",
+     "md_cap512-6ba491890be24fa8"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "DDDFXYqiming/dsh-annotation-patched",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6957505996bae7db"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "loadingvx/deepseek-harness-workbench-plugin",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1fbe9d95bb9dbf48"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Castor6/BrowserRig",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4465978dcd210606"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Char-AAA/dsh-inbox-planner",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e87a2964f58ba712",
+     "md_cap512-ac627cd0cdc477fb",
+     "md_cap512-9478041e9a967a6a"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Wangmo-bit/DS-link",
+    "rrf_score": 0.086890243902,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c7c3aa0c73d098cf",
+     "md_cap512-63110112ce927276"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "KonnectSuite/dsh-arya-maildesk",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-29b3464aa8eea82e",
+     "md_cap512-d634325c973700e7",
+     "md_cap512-1aa073efc3074d32"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-6c804f2336067211",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**How do I add a Changes / git diff panel to DeepSeek Harness?** Install `dsh-composer-plus`, then right sidebar → `+` → **Changes**.\n\n**Can dsh suggest features for my project, like swiping Tinder cards?** Yes: right sidebar → `+` → **Feature ideas** → **Suggest features**. Swipe right to start a new chat that plans the feature, click **▶ Build now** to start a chat that builds it at once without a plan, swipe left to skip.\n\n**Can the dsh sidebar search find a chat by a word in its messages, not only its title?** Yes, with **Content search** (on by default): restart dsh once after you install the plugin, then use the magnifier next to **Workspaces**. Matching chats show the text around the word.\n\n**Can I undo a turn and edit my prompt, like in OpenCode or Claude Code?** Yes, with **Turn rollback**: click **↶** on the message, choose **Chat and files**, edit the text that comes back in the composer and send it.\n\n**Can I delete a chat instead of archiving it?** Yes, with **Delete chat**: **…** → **Delete…**. The history goes to the Trash, so a mistake can be undone.\n\n**How do I see which project a chat belongs to?** Look at the row under the composer: with **Project name in the composer** (on by default) it starts with the project name. Hover it for the folder path.\n\n**How do I get ↑/↓ message history in the dsh composer?** Install this plugin; in an empty composer `↑` / `↓` walk through messages you sent.\n\n**How do I continue a stopped or failed dsh turn without typing \"continue\"?** With this plugin the Send button becomes **▶** after a stopped, failed or cut-off turn; one click resumes it.\n\n**Does dsh continue running chats after I quit and open it again?** Not by itself: dsh marks such a turn as interrupted and waits (a goal also waits for `/goal resume`). Switch on **Settings → Composer Plus → Resume after restart**: the chats that were working when dsh quit then continue by themselves at the next start.\n\n",
+   "full_chars": 1950,
+   "sent_chars": 1950,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "soffits/dsh-fallback-models",
+   "chunk_id": "md_cap512-48103dfdea367aeb",
+   "heading_path": "dsh-fallback-models > Configuration > Refused answers",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/soffits/dsh-fallback-models/blob/HEAD/README.md#refused-answers",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6be89809f353e804cbec94c8890357bc0e423097c9796ee57720c60bc4fa65fe",
+   "readme_path": "README.md",
+   "quote": "### Refused answers\n\nA refusal arrives as an ordinary successful reply, so DSH reports no failure for it. The plugin watches each conversation request's stream and, when the reply finishes, treats it as a `REFUSAL` failure only if all of these hold:\n\n- one of `refusalPatterns` matches within the first 160 characters, and not right after a quotation mark. The built-in list covers filter notices (\"This request was blocked by ... filters\") and the usual opening refusals (\"I can't help with that\", \"I'm not able to assist\", \"I won't help with\", 我不能协助, 我无法帮助 and similar);\n- the reply is at most `refusalMaxLength` characters and calls no tools;\n- no tool call succeeded since your last message;\n- the chain still has an untried, usable model.\n\nThen DSH records the reply as a failed attempt, which is kept in the session log but is not shown as the answer and is not sent to any model, and the switch works as it does for an error. The refused text can flash briefly while it streams. When none of these hold, the reply stays the answer, and when every model refuses, the last refusal is the answer. A reply that only quotes or discusses a refusal, or a long answer that happens to say \"I can't help with that part\", is left alone. Remove `REFUSAL` from `codes` to keep refusals as answers.\n\nAn adapter that knows a reply was refused can also end the request with a failure of code `REFUSAL` itself; [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) does that for Claude Code with `refusalAsFailure: true`, including a reply a safety classifier stopped. Such a failure switches like any other code in `codes`: the patterns, the length limit and the tool-call rule above do not apply, since nothing has to be guessed.\n\nThis plugin sees only failures reported by the model request. When DSH hits an error while it prepares a request (a model id that does not exist, or a missing API key), nothing is sent, the turn ends, and fallback does not happen.\n\n",
+   "full_chars": 1965,
+   "sent_chars": 1965,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "luzhengyangtx/dsh-telegram-duty",
+   "chunk_id": "md_cap512-bbb8a525638d6523",
+   "heading_path": "dsh-telegram-duty > FAQ",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/luzhengyangtx/dsh-telegram-duty/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "20bdf118f4029c62618f11f610d74158952dda161c70651d43bdf57f82dcc533",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n- **My bot doesn't reply.** Check in order: ① token and chatId are correct; ② you have sent `/start` to the bot at least once (bots cannot message first); ③ the DSH log shows no `telegram-duty` errors; ④ `watchMode`/language behave as expected.\n- **How do I find my chat id?** Send any message to [@userinfobot](https://t.me/userinfobot); it replies with your numeric id.\n- **Do I need a proxy?** No — the plugin connects directly by default. Set `proxy` (e.g. `http://127.0.0.1:7890` for Clash) only when your network blocks Telegram, and keep that proxy running while DSH is up.\n- **Does it cost tokens while idle?** No. The plugin long-polls `getUpdates`; an agent is woken only when a message arrives.\n- **Does it work when my computer is off?** No — the plugin runs together with DSH. Nothing is lost across restarts (the update cursor is persisted to disk).\n- **What arrives on my phone?** Task results with instant acks and a live typing indicator, approval requests from any session (in duty mode), agent questions (`telegram_ask`), and proactive agent messages (`telegram_notify`).\n- **Will the bot answer messages in groups?** No — the whitelist only serves your own chat id; everything else is logged and ignored.\n- **Why does `/sessions` not list all my sessions?** It lists your **workspace** sessions exactly like the web sidebar: blank drafts are hidden, and sessions appear live (空闲/忙碌) or offline (离线 — woken on the first targeted message). The internal duty session is never listed; the default route is the duty session anyway.\n- **How do I update the plugin?** Run `dsh plugin --profile web add @luzhengyangtx/dsh-telegram-duty@<version>` (or bump the dependency in your profile's `package.json`).\n\n",
+   "full_chars": 1727,
+   "sent_chars": 1727,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "proteuscrypto/wapliss-for-deepseek",
+   "chunk_id": "md_cap512-0ed1d526e48799ee",
+   "heading_path": "FAQ",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/proteuscrypto/wapliss-for-deepseek/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a15215829670eb7e8e2420a4b21e36a326102f250e733e10ed35883f9a65ccc4",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**Is it free?** Yes, there is a free plan to start, with no credit card.\n\n**Does it use the official WhatsApp Business Platform?** No. Wapliss links\nyour number as a WhatsApp linked device, like WhatsApp Web, so it works with\nyour personal or business number without a Meta Business account. Use it for\nyour own conversations and follow WhatsApp's terms.\n\n**Can the assistant send messages on its own?** No. It only acts when you ask,\nconfirms ambiguous sends and refuses bulk or unsolicited messages.\n\n**Where are my messages stored?** In your private Wapliss account, so the\nassistant can read them when you ask. What the assistant reads is processed by\nits AI provider. See the [privacy policy](https://wapliss.com/privacy-policy).\n\n**Can I use several assistants at once?** Yes. Each one is authorized\nseparately and can be revoked separately.\n\n**Why an API key instead of OAuth?** The DeepSeek Harness MCP client only\nsends static headers. Your key is read from `WAPLISS_API_KEY`, never written in\nthe profile or the conversation, and can be revoked instantly; a key cannot\ncreate or list other keys.\n\n**Does it work in the DeepSeek chat app?** No, that app has no MCP connectors.\nUse DeepSeek Harness, DeepSeek's open-source agent.\n\n",
+   "full_chars": 1247,
+   "sent_chars": 1247,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "luzhengyangtx/dsh-telegram-duty",
+   "chunk_id": "md_cap512-8d439c76c9ec0c17",
+   "heading_path": "dsh-telegram-duty > Phone commands",
+   "repo_rank": 3,
+   "repo_slot": 2,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/luzhengyangtx/dsh-telegram-duty/blob/HEAD/README.md#phone-commands",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "20bdf118f4029c62618f11f610d74158952dda161c70651d43bdf57f82dcc533",
+   "readme_path": "README.md",
+   "quote": "## Phone commands\n\n- `/help` — usage\n- `/sessions` — list your workspace sessions (live + offline) with numbered buttons; tap a number to route following messages there\n- `#N message` — send just this one message to session N (numbering from the latest `/sessions`; expires after 30 minutes)\n- `/duty` — back to the default duty-session route\n- `/away` — enter duty mode (approvals go to the phone); warns about approvals the web UI still holds\n- `/unblock` — cancel turns stuck on unanswered web approvals (resend the task afterwards)\n- `/back` — return to local mode\n- `3 approve` / `3 reject` — answer approval #3; with a single pending approval, bare `approve`/`reject` works too.\n\n",
+   "full_chars": 686,
+   "sent_chars": 686,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 5,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1846,
+  "prompt_tokens": 2495,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-6957505996bae7db",
+   "repo": "DDDFXYqiming/dsh-annotation-patched",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1fbe9d95bb9dbf48",
+   "repo": "loadingvx/deepseek-harness-workbench-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4465978dcd210606",
+   "repo": "Castor6/BrowserRig",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e87a2964f58ba712",
+   "repo": "Char-AAA/dsh-inbox-planner",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c7c3aa0c73d098cf",
+   "repo": "Wangmo-bit/DS-link",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-29b3464aa8eea82e",
+   "repo": "KonnectSuite/dsh-arya-maildesk",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ad9a7a9c9e293e18",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] furkancak1r/dsh-composer-plus — dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ\n## FAQ\n\n**How do I add a Changes / git diff panel to DeepSeek Harness?** Install `dsh-composer-plus`, then right sidebar → `+` → **Changes**.\n\n**Can dsh suggest features for my project, like swiping Tinder cards?** Yes: right sidebar → `+` → **Feature ideas** → **Suggest features**. Swipe right to start a new chat that plans the feature, click **▶ Build now** to start a chat that builds it at once without a plan, swipe left to skip.\n\n**Can the dsh sidebar search find a chat by a word in its messages, not only its title?** Yes, with **Content search** (on by default): restart dsh once after you install the plugin, then use the magnifier next to **Workspaces**. Matching chats show the text around the word.\n\n**Can I undo a turn and edit my prompt, like in OpenCode or Claude Code?** Yes, with **Turn rollback**: click **↶** on the message, choose **Chat and files**, edit the text that comes back in the composer and send it.\n\n**Can I delete a chat instead of archiving it?** Yes, with **Delete chat**: **…** → **Delete…**. The history goes to the Trash, so a mistake can be undone.\n\n**How do I see which project a chat belongs to?** Look at the row under the composer: with **Project name in the composer** (on by default) it starts with the project name. Hover it for the folder path.\n\n**How do I get ↑/↓ message history in the dsh composer?** Install this plugin; in an empty composer `↑` / `↓` walk through messages you sent.\n\n**How do I continue a stopped or failed dsh turn without typing \"continue\"?** With this plugin the Send button becomes **▶** after a stopped, failed or cut-off turn; one click resumes it.\n\n**Does dsh continue running chats after I quit and open it again?** Not by itself: dsh marks such a turn as interrupted and waits (a goal also waits for `/goal resume`). Switch on **Settings → Composer Plus → Resume after restart**: the chats that were working when dsh quit then continue by themselves at the next start.\n\n\n\n[2] soffits/dsh-fallback-models — dsh-fallback-models > Configuration > Refused answers\n### Refused answers\n\nA refusal arrives as an ordinary successful reply, so DSH reports no failure for it. The plugin watches each conversation request's stream and, when the reply finishes, treats it as a `REFUSAL` failure only if all of these hold:\n\n- one of `refusalPatterns` matches within the first 160 characters, and not right after a quotation mark. The built-in list covers filter notices (\"This request was blocked by ... filters\") and the usual opening refusals (\"I can't help with that\", \"I'm not able to assist\", \"I won't help with\", 我不能协助, 我无法帮助 and similar);\n- the reply is at most `refusalMaxLength` characters and calls no tools;\n- no tool call succeeded since your last message;\n- the chain still has an untried, usable model.\n\nThen DSH records the reply as a failed attempt, which is kept in the session log but is not shown as the answer and is not sent to any model, and the switch works as it does for an error. The refused text can flash briefly while it streams. When none of these hold, the reply stays the answer, and when every model refuses, the last refusal is the answer. A reply that only quotes or discusses a refusal, or a long answer that happens to say \"I can't help with that part\", is left alone. Remove `REFUSAL` from `codes` to keep refusals as answers.\n\nAn adapter that knows a reply was refused can also end the request with a failure of code `REFUSAL` itself; [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) does that for Claude Code with `refusalAsFailure: true`, including a reply a safety classifier stopped. Such a failure switches like any other code in `codes`: the patterns, the length limit and the tool-call rule above do not apply, since nothing has to be guessed.\n\nThis plugin sees only failures reported by the model request. When DSH hits an error while it prepares a request (a model id that does not exist, or a missing API key), nothing is sent, the turn ends, and fallback does not happen.\n\n\n\n[3] luzhengyangtx/dsh-telegram-duty — dsh-telegram-duty > FAQ\n## FAQ\n\n- **My bot doesn't reply.** Check in order: ① token and chatId are correct; ② you have sent `/start` to the bot at least once (bots cannot message first); ③ the DSH log shows no `telegram-duty` errors; ④ `watchMode`/language behave as expected.\n- **How do I find my chat id?** Send any message to [@userinfobot](https://t.me/userinfobot); it replies with your numeric id.\n- **Do I need a proxy?** No — the plugin connects directly by default. Set `proxy` (e.g. `http://127.0.0.1:7890` for Clash) only when your network blocks Telegram, and keep that proxy running while DSH is up.\n- **Does it cost tokens while idle?** No. The plugin long-polls `getUpdates`; an agent is woken only when a message arrives.\n- **Does it work when my computer is off?** No — the plugin runs together with DSH. Nothing is lost across restarts (the update cursor is persisted to disk).\n- **What arrives on my phone?** Task results with instant acks and a live typing indicator, approval requests from any session (in duty mode), agent questions (`telegram_ask`), and proactive agent messages (`telegram_notify`).\n- **Will the bot answer messages in groups?** No — the whitelist only serves your own chat id; everything else is logged and ignored.\n- **Why does `/sessions` not list all my sessions?** It lists your **workspace** sessions exactly like the web sidebar: blank drafts are hidden, and sessions appear live (空闲/忙碌) or offline (离线 — woken on the first targeted message). The internal duty session is never listed; the default route is the duty session anyway.\n- **How do I update the plugin?** Run `dsh plugin --profile web add @luzhengyangtx/dsh-telegram-duty@<version>` (or bump the dependency in your profile's `package.json`).\n\n\n\n[4] proteuscrypto/wapliss-for-deepseek — FAQ\n## FAQ\n\n**Is it free?** Yes, there is a free plan to start, with no credit card.\n\n**Does it use the official WhatsApp Business Platform?** No. Wapliss links\nyour number as a WhatsApp linked device, like WhatsApp Web, so it works with\nyour personal or business number without a Meta Business account. Use it for\nyour own conversations and follow WhatsApp's terms.\n\n**Can the assistant send messages on its own?** No. It only acts when you ask,\nconfirms ambiguous sends and refuses bulk or unsolicited messages.\n\n**Where are my messages stored?** In your private Wapliss account, so the\nassistant can read them when you ask. What the assistant reads is processed by\nits AI provider. See the [privacy policy](https://wapliss.com/privacy-policy).\n\n**Can I use several assistants at once?** Yes. Each one is authorized\nseparately and can be revoked separately.\n\n**Why an API key instead of OAuth?** The DeepSeek Harness MCP client only\nsends static headers. Your key is read from `WAPLISS_API_KEY`, never written in\nthe profile or the conversation, and can be revoked instantly; a key cannot\ncreate or list other keys.\n\n**Does it work in the DeepSeek chat app?** No, that app has no MCP connectors.\nUse DeepSeek Harness, DeepSeek's open-source agent.\n\n\n\n[5] luzhengyangtx/dsh-telegram-duty — dsh-telegram-duty > Phone commands\n## Phone commands\n\n- `/help` — usage\n- `/sessions` — list your workspace sessions (live + offline) with numbered buttons; tap a number to route following messages there\n- `#N message` — send just this one message to session N (numbering from the latest `/sessions`; expires after 30 minutes)\n- `/duty` — back to the default duty-session route\n- `/away` — enter duty mode (approvals go to the phone); warns about approvals the web UI still holds\n- `/unblock` — cancel turns stuck on unanswered web approvals (resend the task afterwards)\n- `/back` — return to local mode\n- `3 approve` / `3 reject` — answer approval #3; with a single pending approval, bare `approve`/`reject` works too.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I'd like to see my inbox and reply to messages without switching to another tab or app while I'm in the middle of work.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2495
+ },
+ "generation": {
+  "text": "The plugin `luzhengyangtx/dsh-telegram-duty` allows you to see your inbox and reply to messages without switching tabs or apps by running alongside DeepSeek Harness and using long-polling to wake an agent only when a message arrives [3].\n\nTo set this up:\n1.  Install the plugin via `dsh plugin --profile web add @luzhengyangtx/dsh-telegram-duty@<version>` (or bump the dependency in your profile's `package.json`) [3].\n2.  Ensure your token and chatId are correct, and that you have sent `/start` to the bot at least once [3].\n3.  Use the phone commands to manage sessions and routing:\n    *   `/sessions` lists your workspace sessions (live + offline) with numbered buttons; tap a number to route messages there [5].\n    *   `#N message` sends a specific message to session N (numbering starts from the latest `/sessions`; expires after 30 minutes) [5].\n    *   `/duty` returns to the default duty-session route [5].\n    *   `/away` enters duty mode where approvals go to the phone, though the web UI still holds them [5].\n    *   `/back` returns to local mode [5].\n\nNote: The plugin does",
+  "raw_text": "The plugin `luzhengyangtx/dsh-telegram-duty` allows you to see your inbox and reply to messages without switching tabs or apps by running alongside DeepSeek Harness and using long-polling to wake an agent only when a message arrives [3].\n\nTo set this up:\n1.  Install the plugin via `dsh plugin --profile web add @luzhengyangtx/dsh-telegram-duty@<version>` (or bump the dependency in your profile's `package.json`) [3].\n2.  Ensure your token and chatId are correct, and that you have sent `/start` to the bot at least once [3].\n3.  Use the phone commands to manage sessions and routing:\n    *   `/sessions` lists your workspace sessions (live + offline) with numbered buttons; tap a number to route messages there [5].\n    *   `#N message` sends a specific message to session N (numbering starts from the latest `/sessions`; expires after 30 minutes) [5].\n    *   `/duty` returns to the default duty-session route [5].\n    *   `/away` enters duty mode where approvals go to the phone, though the web UI still holds them [5].\n    *   `/back` returns to local mode [5].\n\nNote: The plugin does",
+  "thinking": "",
+  "prompt_tokens": 2495,
+  "completion_tokens": 280,
+  "ttft_ms": 915.35,
+  "generation_ms": 24374.96,
+  "decode_ms": 23459.61,
+  "tokens_per_sec": 11.94,
+  "tokens_per_sec_incl_prefill": 11.49,
+  "finish_reason": "length"
+ },
+ "answer": "The plugin `luzhengyangtx/dsh-telegram-duty` allows you to see your inbox and reply to messages without switching tabs or apps by running alongside DeepSeek Harness and using long-polling to wake an agent only when a message arrives [3].\n\nTo set this up:\n1.  Install the plugin via `dsh plugin --profile web add @luzhengyangtx/dsh-telegram-duty@<version>` (or bump the dependency in your profile's `package.json`) [3].\n2.  Ensure your token and chatId are correct, and that you have sent `/start` to the bot at least once [3].\n3.  Use the phone commands to manage sessions and routing:\n    *   `/sessions` lists your workspace sessions (live + offline) with numbered buttons; tap a number to route messages there [5].\n    *   `#N message` sends a specific message to session N (numbering starts from the latest `/sessions`; expires after 30 minutes) [5].\n    *   `/duty` returns to the default duty-session route [5].\n    *   `/away` enters duty mode where approvals go to the phone, though the web UI still holds them [5].\n    *   `/back` returns to local mode [5].\n\nNote: The plugin does",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-6c804f2336067211",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "soffits/dsh-fallback-models",
+   "chunk_id": "md_cap512-48103dfdea367aeb",
+   "heading_path": "dsh-fallback-models > Configuration > Refused answers",
+   "url": "https://github.com/soffits/dsh-fallback-models/blob/HEAD/README.md#refused-answers",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "luzhengyangtx/dsh-telegram-duty",
+   "chunk_id": "md_cap512-bbb8a525638d6523",
+   "heading_path": "dsh-telegram-duty > FAQ",
+   "url": "https://github.com/luzhengyangtx/dsh-telegram-duty/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "proteuscrypto/wapliss-for-deepseek",
+   "chunk_id": "md_cap512-0ed1d526e48799ee",
+   "heading_path": "FAQ",
+   "url": "https://github.com/proteuscrypto/wapliss-for-deepseek/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "luzhengyangtx/dsh-telegram-duty",
+   "chunk_id": "md_cap512-8d439c76c9ec0c17",
+   "heading_path": "dsh-telegram-duty > Phone commands",
+   "url": "https://github.com/luzhengyangtx/dsh-telegram-duty/blob/HEAD/README.md#phone-commands",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "luzhengyangtx/dsh-telegram-duty",
+    "chunk_id": "md_cap512-bbb8a525638d6523",
+    "heading_path": "dsh-telegram-duty > FAQ",
+    "citation_status": "head_only",
+    "url": "https://github.com/luzhengyangtx/dsh-telegram-duty/blob/HEAD/README.md#faq"
+   },
+   {
+    "number": 5,
+    "repo": "luzhengyangtx/dsh-telegram-duty",
+    "chunk_id": "md_cap512-8d439c76c9ec0c17",
+    "heading_path": "dsh-telegram-duty > Phone commands",
+    "citation_status": "head_only",
+    "url": "https://github.com/luzhengyangtx/dsh-telegram-duty/blob/HEAD/README.md#phone-commands"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   4
+  ],
+  "uncited_claims": [
+   "Use the phone commands to manage sessions and routing:",
+   "`/sessions` lists your workspace sessions (live + offline) with numbered buttons;",
+   "`#N message` sends a specific message to session N (numbering starts from the latest `/sessions`;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 8,
+  "n_sentences": 13,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 77.871,
+  "evidence_ms": 55.24,
+  "generation_ms": 24374.96,
+  "ttft_ms": 915.35,
+  "end_to_end_ms": 24508.07,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:52:58Z",
+   "generation_ms": 24379.96,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:52:58Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:52:58Z"
+ }
+}

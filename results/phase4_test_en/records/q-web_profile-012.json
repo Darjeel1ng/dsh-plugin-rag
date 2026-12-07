@@ -1,0 +1,548 @@
+{
+ "question_id": "q-web_profile-012",
+ "task_type": null,
+ "subtype": null,
+ "question": "On Windows 11 I want native balloon popups when a session is created, starts, finishes or errors, including headless runs from outside the GUI, but only for two workspace prefixes I name.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 94.408,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.846,
+    "encode_ms": 0.0,
+    "search_ms": 10.094
+   },
+   "dense": {
+    "retrieve_ms": 81.506,
+    "encode_ms": 59.433,
+    "search_ms": 21.543
+   },
+   "fusion_ms": 0.377,
+   "evidence_ms": 0.207,
+   "total_ms": 94.321
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "hsiu1214/dsh-a2a-notify",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-63e382730c94dafb",
+     "md_cap512-36150596f6a4d8c8",
+     "md_cap512-95080d1b1ca653c3"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "LanFeng97/dsh-workspace-create-dialog",
+    "rrf_score": 0.147058823529,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-16b3937c7415b70c",
+     "md_cap512-41e154fa8c8391ef",
+     "md_cap512-20ccc6ae42ef4c06"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "KaguraSayuki/dsh-file-download",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2b4ed5193d1bdced"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "lone-wolf-akela/dsh-sandboxie-redirect",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5bfb336b0f53b0ca",
+     "md_cap512-341a88006afa69d9"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "4478sc/DSH_Monitor",
+    "rrf_score": 0.113333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-562e9a5009bca485",
+     "md_cap512-459765db87db1495",
+     "md_cap512-0d51017ccb012ab7"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "suleymanyaryev/dsh-notification-badge",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f66d97110435c377",
+     "md_cap512-b550908057d8b560"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "TCOTC/dsh-plugin-default-workspace",
+    "rrf_score": 0.106312292359,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a41ab487b2f84081",
+     "md_cap512-abdf2fd45b40d489",
+     "md_cap512-4f47ce97beeb6c6c"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "windwhiterain/dsh-llm-quota-retry",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a81a21bc092f3bac"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "lihongxu0221/dsh-workspace-ui",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-86d38b0b50ea5cf8",
+     "md_cap512-6dfce426772bdeb7",
+     "md_cap512-92eb4de9b6ab216f"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "pengpenglele/dsh-approval-notify",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d7ed97c19cf101f2"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "hsiu1214/dsh-a2a-notify",
+   "chunk_id": "md_cap512-63e382730c94dafb",
+   "heading_path": "dsh-a2a-notify",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/hsiu1214/dsh-a2a-notify/blob/HEAD/README.md#dsh-a2a-notify",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "828133491c818c7ef11531606e59a6efbae981098519a3264600111e1ad8851f",
+   "readme_path": "README.md",
+   "quote": "# dsh-a2a-notify\n\n[中文说明](README.zh.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) host plugin that raises **real Windows balloon notifications** when a session is created, starts running, finishes, or errors — **across every workspace**, including sessions created by headless runs, CLI one-shots, and external dispatchers (A2A).\n\nThe problem it solves: tasks dropped into a workspace you are not looking at (an A2A dispatcher, `dsh --print`, another agent) run to completion silently. The sidebar only shows sessions of the workspace you have open, and nothing tells you the rest. This plugin watches the session store itself, so nothing slips through.\n\n```\nWorkBuddy/A2A dispatch → headless session lands on disk\n                       → balloon: \"DSH new session (headless) / new session in scripts\"\n                       → balloon: \"DSH session finished\"\n```\n\n",
+   "full_chars": 899,
+   "sent_chars": 899,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "LanFeng97/dsh-workspace-create-dialog",
+   "chunk_id": "md_cap512-16b3937c7415b70c",
+   "heading_path": "dsh-workspace-create-dialog > Known limitations",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/LanFeng97/dsh-workspace-create-dialog/blob/HEAD/README.md#known-limitations",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b10bf5ac1f43a7c1408d996f7cb29dde1389f5c3ece31780e1de3221f824bedb",
+   "readme_path": "README.md",
+   "quote": "## Known limitations\n\n- **The native chooser is Windows-only.** On other platforms \"Choose folder…\" reports the failure; the name-only path is platform-independent and keeps working.\n- **It runs `powershell.exe` with a runtime `Add-Type`.** That pair (`-EncodedCommand` + `Add-Type`) is exactly what endpoint protection watches for, so a small number of machines may block it. The alternative is shipping a native dependency (koffi); this plugin chose zero dependencies.\n- **An open native chooser cannot be cancelled from the browser.** There is no per-request abort on this wire; closing the window is the cancel.\n- **\"Your name wins\" needs the client workspace service.** When the name differs from the folder name the plugin registers first and renames after; if the rename fails the workspace still exists, just titled after its folder (with a console warning).\n- **It depends on the 0.2.0-rc.2 `directoryFlow` contract.** If a future harness renames or changes it, the plugin goes **silently inert** — `ctx.slots.inject` waits for a declaration that never comes, and nothing errors. `dsh.engines.dsh` states the version requirement; it cannot remove the risk.\n\n## License\n\n[MIT](LICENSE) © 2026 LanFeng97\n",
+   "full_chars": 1211,
+   "sent_chars": 1211,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "KaguraSayuki/dsh-file-download",
+   "chunk_id": "md_cap512-2b4ed5193d1bdced",
+   "heading_path": "dsh-file-download",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/KaguraSayuki/dsh-file-download/blob/HEAD/README.md#dsh-file-download",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "43bd1c32781f5910ba7a2ecfa0cb3de9820a2656fca169143c27293a60b2991c",
+   "readme_path": "README.md",
+   "quote": "# dsh-file-download\n\n[English](README.md) | [简体中文](README.zh-CN.md)\n\nA file browser, download surface, and mode-gated upload for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) Web GUI: browse the machine that serves the agent — including everything outside the session workspace — download a file, download a folder as a ZIP, archive a multi-selection in one stream, and upload files with an overwrite prompt. It extends the official Sidebar through the official tab registry instead of patching DSH.\n\n## Why this exists\n\nDSH's native file actions are host-side: \"open in default app\" and \"reveal in file manager\" need a desktop on the machine that runs the agent. When the Web GUI is reached from another device — a phone, a tablet, a laptop over the LAN, or a headless cloud box behind a reverse proxy — that desktop either does not exist or is not the device showing the page. The file exists on the server, and the browser cannot save it.\n\nThe official Sidebar file tree is also confined to the session workspace, and it cannot hand a folder over at all. This plugin adds the missing read side: a browser that starts at the workspace but follows any absolute path the serving filesystem can read, plus downloads and folder archives.\n\n",
+   "full_chars": 1269,
+   "sent_chars": 1269,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "lone-wolf-akela/dsh-sandboxie-redirect",
+   "chunk_id": "md_cap512-5bfb336b0f53b0ca",
+   "heading_path": "dsh-sandboxie-redirect > What it does > The Copy-on-write preset",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lone-wolf-akela/dsh-sandboxie-redirect/blob/HEAD/README.md#the-copy-on-write-preset",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0177c494adc030324ebfe6b6d2f7e3ea0a1df1a8b588438cb2fe44fe4030462c",
+   "readme_path": "README.md",
+   "quote": "### The Copy-on-write preset\n\n| Location | Behavior |\n|---|---|\n| Writes, edits, deletions **inside** the workspace | Applied directly to the real disk |\n| Writes, edits **outside** the workspace | The command reports success, but the change lands in that workspace's box copy; the real disk is untouched |\n| Deletions **outside** the workspace | The real file survives; the copy records only a deletion marker |\n\nDSH's own file tools (read/write/edit) run outside the box and keep the workspace-write rule: writable inside the workspace, refused outside it. To read a file *as the sandbox sees it*, read it with a shell command — see [Read-side divergence](#read-side-divergence).\n\nUnder this preset the session's policy text gains a paragraph that tells the model how the mode behaves and what to watch for, so an agent does not have to infer it.\n\n### Sandbox name in the title bar\n\nUnder Copy-on-write the title bar shows the box name (for example `dsh_able_willow`; hover for the copy's root). It appears only when both hold: this session's preset is Copy-on-write, and this workspace really owns a box — so it shows up after the first command, and disappears when the preset changes or the box is cleaned.\n\n### Permission dropdown icon\n\nThe preset carries an icon (two overlapping sheets) in the dropdown and the bottom button, following the active theme. The preset's display name starts with `❐` for the same reason: the shipped dropdown takes icons from a closed id→icon map, so the name is the one surface that always renders.\n\n### The `sandbox_clear` tool\n\nIn-session, `sandbox_clear` inspects or discards this workspace's copy: `mode: \"inspect\"` reports (file count, size), `mode: \"clear\"` deletes the copy and its configuration. It works in every permission mode, and can only ever touch boxes Sandboxie attributes to *this* workspace. A diagnostic `mode: \"status\"` reports what the session projection registry holds for the calling session — it separates \"the fold never ran\" from \"the client never got it\", so it is the first thing to look at when the title-bar box name is missing (it only actually worked from 0.3.3 on).\n\n",
+   "full_chars": 2138,
+   "sent_chars": 2138,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "4478sc/DSH_Monitor",
+   "chunk_id": "md_cap512-562e9a5009bca485",
+   "heading_path": "dsh-approval-toast > English > Clicking a toast raises DSH and lands on the interaction",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/4478sc/DSH_Monitor/blob/3cf2330b461a5e27e83b302afc2d20ffb37c47af/README.md#clicking-a-toast-raises-dsh-and-lands-on-the-interaction",
+   "citation_status": "pinned_commit",
+   "commit_sha": "3cf2330b461a5e27e83b302afc2d20ffb37c47af",
+   "readme_sha256": "09458f89513fcdbcd9c4ae4e2a98a216eb8c868e56a12b16d4755960748a939f",
+   "readme_path": "README.md",
+   "quote": "### Clicking a toast raises DSH and lands on the interaction\n\nA click now does three things in order: the native host restores and raises the DSH window (Windows: `ShowWindowAsync(SW_RESTORE)` + `SetForegroundWindow`, falling back to `SwitchToThisWindow`; Linux: `xdotool windowactivate` / `wmctrl -i -a` when present), the browser half opens the session named by the toast registry — never by title — and approval toasts then focus the `[data-approval-key]` card (the only stable hook in the approval panel), scrolling the transcript as the fallback for question cards, which expose no DOM hook. If the session has nothing waiting any more, a \"reminder is stale\" toast says so instead of leaving you in an empty conversation. The order matters: Chromium throttles — and on Windows can suspend — a renderer whose window is minimized or occluded, so the 500 ms poll may not run at all. The native host therefore raises the window first, and the browser half re-polls the moment it becomes visible again (`visibilitychange` / `focus`), which is when the click is finally consumed. A click from a minimized window lands in one step instead of waking the app and needing a second click.\n\nOn Linux the raise only ever applies to **X11 / XWayland** windows, and two things must hold: `xdotool` (preferred) or `wmctrl` is installed, and the DSH window is visible to X11 at all. **A Wayland-native window is not**: when Electron runs with `--ozone-platform=wayland` (the default on Ubuntu 22.04+), X11 only sees the frame that `mutter-x11-frames` creates, `xdotool search --pid <dsh pid>` returns zero windows, and so does `wmctrl`. When either condition fails the click still opens the right session — only the raise is skipped (`raise_owner()` returns false, no error). If you want the raise on a Wayland desktop, start DSH with `--ozone-platform=x11` so it runs through XWayland.\n\n",
+   "full_chars": 1876,
+   "sent_chars": 1876,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "TCOTC/dsh-plugin-default-workspace",
+   "chunk_id": "md_cap512-a41ab487b2f84081",
+   "heading_path": "dsh-plugin-default-workspace",
+   "repo_rank": 7,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/TCOTC/dsh-plugin-default-workspace/blob/HEAD/README.md#dsh-plugin-default-workspace",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6b911c7d066e0b8e8b1f0ecf1756f130e7dc8878d3afaabb7815d6f87f6c774b",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-default-workspace\n\nA small DSH plugin that pins the **no-context fallback Workspace of new\nSessions** to one folder, chosen in the Settings dialog, and keeps the\nprovisional **New Session** row out of the Workspace list until its composer\nholds input.\n\n",
+   "full_chars": 266,
+   "sent_chars": 266,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 6,
+  "selected_repos": 6,
+  "dropped_duplicates": 0,
+  "dropped_budget": 6,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1785,
+  "prompt_tokens": 2493,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-f66d97110435c377",
+   "repo": "suleymanyaryev/dsh-notification-badge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a81a21bc092f3bac",
+   "repo": "windwhiterain/dsh-llm-quota-retry",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-86d38b0b50ea5cf8",
+   "repo": "lihongxu0221/dsh-workspace-ui",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d7ed97c19cf101f2",
+   "repo": "pengpenglele/dsh-approval-notify",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-36150596f6a4d8c8",
+   "repo": "hsiu1214/dsh-a2a-notify",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-41e154fa8c8391ef",
+   "repo": "LanFeng97/dsh-workspace-create-dialog",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] hsiu1214/dsh-a2a-notify — dsh-a2a-notify\n# dsh-a2a-notify\n\n[中文说明](README.zh.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) host plugin that raises **real Windows balloon notifications** when a session is created, starts running, finishes, or errors — **across every workspace**, including sessions created by headless runs, CLI one-shots, and external dispatchers (A2A).\n\nThe problem it solves: tasks dropped into a workspace you are not looking at (an A2A dispatcher, `dsh --print`, another agent) run to completion silently. The sidebar only shows sessions of the workspace you have open, and nothing tells you the rest. This plugin watches the session store itself, so nothing slips through.\n\n```\nWorkBuddy/A2A dispatch → headless session lands on disk\n                       → balloon: \"DSH new session (headless) / new session in scripts\"\n                       → balloon: \"DSH session finished\"\n```\n\n\n\n[2] LanFeng97/dsh-workspace-create-dialog — dsh-workspace-create-dialog > Known limitations\n## Known limitations\n\n- **The native chooser is Windows-only.** On other platforms \"Choose folder…\" reports the failure; the name-only path is platform-independent and keeps working.\n- **It runs `powershell.exe` with a runtime `Add-Type`.** That pair (`-EncodedCommand` + `Add-Type`) is exactly what endpoint protection watches for, so a small number of machines may block it. The alternative is shipping a native dependency (koffi); this plugin chose zero dependencies.\n- **An open native chooser cannot be cancelled from the browser.** There is no per-request abort on this wire; closing the window is the cancel.\n- **\"Your name wins\" needs the client workspace service.** When the name differs from the folder name the plugin registers first and renames after; if the rename fails the workspace still exists, just titled after its folder (with a console warning).\n- **It depends on the 0.2.0-rc.2 `directoryFlow` contract.** If a future harness renames or changes it, the plugin goes **silently inert** — `ctx.slots.inject` waits for a declaration that never comes, and nothing errors. `dsh.engines.dsh` states the version requirement; it cannot remove the risk.\n\n## License\n\n[MIT](LICENSE) © 2026 LanFeng97\n\n\n[3] KaguraSayuki/dsh-file-download — dsh-file-download\n# dsh-file-download\n\n[English](README.md) | [简体中文](README.zh-CN.md)\n\nA file browser, download surface, and mode-gated upload for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) Web GUI: browse the machine that serves the agent — including everything outside the session workspace — download a file, download a folder as a ZIP, archive a multi-selection in one stream, and upload files with an overwrite prompt. It extends the official Sidebar through the official tab registry instead of patching DSH.\n\n## Why this exists\n\nDSH's native file actions are host-side: \"open in default app\" and \"reveal in file manager\" need a desktop on the machine that runs the agent. When the Web GUI is reached from another device — a phone, a tablet, a laptop over the LAN, or a headless cloud box behind a reverse proxy — that desktop either does not exist or is not the device showing the page. The file exists on the server, and the browser cannot save it.\n\nThe official Sidebar file tree is also confined to the session workspace, and it cannot hand a folder over at all. This plugin adds the missing read side: a browser that starts at the workspace but follows any absolute path the serving filesystem can read, plus downloads and folder archives.\n\n\n\n[4] lone-wolf-akela/dsh-sandboxie-redirect — dsh-sandboxie-redirect > What it does > The Copy-on-write preset\n### The Copy-on-write preset\n\n| Location | Behavior |\n|---|---|\n| Writes, edits, deletions **inside** the workspace | Applied directly to the real disk |\n| Writes, edits **outside** the workspace | The command reports success, but the change lands in that workspace's box copy; the real disk is untouched |\n| Deletions **outside** the workspace | The real file survives; the copy records only a deletion marker |\n\nDSH's own file tools (read/write/edit) run outside the box and keep the workspace-write rule: writable inside the workspace, refused outside it. To read a file *as the sandbox sees it*, read it with a shell command — see [Read-side divergence](#read-side-divergence).\n\nUnder this preset the session's policy text gains a paragraph that tells the model how the mode behaves and what to watch for, so an agent does not have to infer it.\n\n### Sandbox name in the title bar\n\nUnder Copy-on-write the title bar shows the box name (for example `dsh_able_willow`; hover for the copy's root). It appears only when both hold: this session's preset is Copy-on-write, and this workspace really owns a box — so it shows up after the first command, and disappears when the preset changes or the box is cleaned.\n\n### Permission dropdown icon\n\nThe preset carries an icon (two overlapping sheets) in the dropdown and the bottom button, following the active theme. The preset's display name starts with `❐` for the same reason: the shipped dropdown takes icons from a closed id→icon map, so the name is the one surface that always renders.\n\n### The `sandbox_clear` tool\n\nIn-session, `sandbox_clear` inspects or discards this workspace's copy: `mode: \"inspect\"` reports (file count, size), `mode: \"clear\"` deletes the copy and its configuration. It works in every permission mode, and can only ever touch boxes Sandboxie attributes to *this* workspace. A diagnostic `mode: \"status\"` reports what the session projection registry holds for the calling session — it separates \"the fold never ran\" from \"the client never got it\", so it is the first thing to look at when the title-bar box name is missing (it only actually worked from 0.3.3 on).\n\n\n\n[5] 4478sc/DSH_Monitor — dsh-approval-toast > English > Clicking a toast raises DSH and lands on the interaction\n### Clicking a toast raises DSH and lands on the interaction\n\nA click now does three things in order: the native host restores and raises the DSH window (Windows: `ShowWindowAsync(SW_RESTORE)` + `SetForegroundWindow`, falling back to `SwitchToThisWindow`; Linux: `xdotool windowactivate` / `wmctrl -i -a` when present), the browser half opens the session named by the toast registry — never by title — and approval toasts then focus the `[data-approval-key]` card (the only stable hook in the approval panel), scrolling the transcript as the fallback for question cards, which expose no DOM hook. If the session has nothing waiting any more, a \"reminder is stale\" toast says so instead of leaving you in an empty conversation. The order matters: Chromium throttles — and on Windows can suspend — a renderer whose window is minimized or occluded, so the 500 ms poll may not run at all. The native host therefore raises the window first, and the browser half re-polls the moment it becomes visible again (`visibilitychange` / `focus`), which is when the click is finally consumed. A click from a minimized window lands in one step instead of waking the app and needing a second click.\n\nOn Linux the raise only ever applies to **X11 / XWayland** windows, and two things must hold: `xdotool` (preferred) or `wmctrl` is installed, and the DSH window is visible to X11 at all. **A Wayland-native window is not**: when Electron runs with `--ozone-platform=wayland` (the default on Ubuntu 22.04+), X11 only sees the frame that `mutter-x11-frames` creates, `xdotool search --pid <dsh pid>` returns zero windows, and so does `wmctrl`. When either condition fails the click still opens the right session — only the raise is skipped (`raise_owner()` returns false, no error). If you want the raise on a Wayland desktop, start DSH with `--ozone-platform=x11` so it runs through XWayland.\n\n\n\n[6] TCOTC/dsh-plugin-default-workspace — dsh-plugin-default-workspace\n# dsh-plugin-default-workspace\n\nA small DSH plugin that pins the **no-context fallback Workspace of new\nSessions** to one folder, chosen in the Settings dialog, and keeps the\nprovisional **New Session** row out of the Workspace list until its composer\nholds input.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: On Windows 11 I want native balloon popups when a session is created, starts, finishes or errors, including headless runs from outside the GUI, but only for two workspace prefixes I name.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2493
+ },
+ "generation": {
+  "text": "The `hsiou1214/dsh-a2a-notify` plugin provides native Windows balloon notifications for session lifecycle events (created, started, finished, errored) across every workspace, including headless runs, CLI one-shots, and external dispatchers [1]. However, there is no evidence in the passages that this plugin allows filtering notifications to only two specific workspace prefixes; it watches the session store for all workspaces without mentioning prefix-based filtering [1].\n\nThe `LanFeng97/dsh-workspace-create-dialog` plugin is for creating workspaces and does not provide session lifecycle notifications [2].",
+  "raw_text": "The `hsiou1214/dsh-a2a-notify` plugin provides native Windows balloon notifications for session lifecycle events (created, started, finished, errored) across every workspace, including headless runs, CLI one-shots, and external dispatchers [1]. However, there is no evidence in the passages that this plugin allows filtering notifications to only two specific workspace prefixes; it watches the session store for all workspaces without mentioning prefix-based filtering [1].\n\nThe `LanFeng97/dsh-workspace-create-dialog` plugin is for creating workspaces and does not provide session lifecycle notifications [2].",
+  "thinking": "",
+  "prompt_tokens": 2493,
+  "completion_tokens": 129,
+  "ttft_ms": 1039.28,
+  "generation_ms": 11861.13,
+  "decode_ms": 10821.85,
+  "tokens_per_sec": 11.92,
+  "tokens_per_sec_incl_prefill": 10.88,
+  "finish_reason": "stop"
+ },
+ "answer": "The `hsiou1214/dsh-a2a-notify` plugin provides native Windows balloon notifications for session lifecycle events (created, started, finished, errored) across every workspace, including headless runs, CLI one-shots, and external dispatchers [1]. However, there is no evidence in the passages that this plugin allows filtering notifications to only two specific workspace prefixes; it watches the session store for all workspaces without mentioning prefix-based filtering [1].\n\nThe `LanFeng97/dsh-workspace-create-dialog` plugin is for creating workspaces and does not provide session lifecycle notifications [2].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "hsiu1214/dsh-a2a-notify",
+   "chunk_id": "md_cap512-63e382730c94dafb",
+   "heading_path": "dsh-a2a-notify",
+   "url": "https://github.com/hsiu1214/dsh-a2a-notify/blob/HEAD/README.md#dsh-a2a-notify",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "LanFeng97/dsh-workspace-create-dialog",
+   "chunk_id": "md_cap512-16b3937c7415b70c",
+   "heading_path": "dsh-workspace-create-dialog > Known limitations",
+   "url": "https://github.com/LanFeng97/dsh-workspace-create-dialog/blob/HEAD/README.md#known-limitations",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "KaguraSayuki/dsh-file-download",
+   "chunk_id": "md_cap512-2b4ed5193d1bdced",
+   "heading_path": "dsh-file-download",
+   "url": "https://github.com/KaguraSayuki/dsh-file-download/blob/HEAD/README.md#dsh-file-download",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "lone-wolf-akela/dsh-sandboxie-redirect",
+   "chunk_id": "md_cap512-5bfb336b0f53b0ca",
+   "heading_path": "dsh-sandboxie-redirect > What it does > The Copy-on-write preset",
+   "url": "https://github.com/lone-wolf-akela/dsh-sandboxie-redirect/blob/HEAD/README.md#the-copy-on-write-preset",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "4478sc/DSH_Monitor",
+   "chunk_id": "md_cap512-562e9a5009bca485",
+   "heading_path": "dsh-approval-toast > English > Clicking a toast raises DSH and lands on the interaction",
+   "url": "https://github.com/4478sc/DSH_Monitor/blob/3cf2330b461a5e27e83b302afc2d20ffb37c47af/README.md#clicking-a-toast-raises-dsh-and-lands-on-the-interaction",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 6,
+   "repo": "TCOTC/dsh-plugin-default-workspace",
+   "chunk_id": "md_cap512-a41ab487b2f84081",
+   "heading_path": "dsh-plugin-default-workspace",
+   "url": "https://github.com/TCOTC/dsh-plugin-default-workspace/blob/HEAD/README.md#dsh-plugin-default-workspace",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "hsiu1214/dsh-a2a-notify",
+    "chunk_id": "md_cap512-63e382730c94dafb",
+    "heading_path": "dsh-a2a-notify",
+    "citation_status": "head_only",
+    "url": "https://github.com/hsiu1214/dsh-a2a-notify/blob/HEAD/README.md#dsh-a2a-notify"
+   },
+   {
+    "number": 2,
+    "repo": "LanFeng97/dsh-workspace-create-dialog",
+    "chunk_id": "md_cap512-16b3937c7415b70c",
+    "heading_path": "dsh-workspace-create-dialog > Known limitations",
+    "citation_status": "head_only",
+    "url": "https://github.com/LanFeng97/dsh-workspace-create-dialog/blob/HEAD/README.md#known-limitations"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "uncited_claims": [
+   "However, there is no evidence in the passages that this plugin allows filtering notifications to only two specific workspace prefixes;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "The `hsiou1214/dsh-a2a-notify` plugin provides native Windows balloon notifications for session lifecycle events (created, started, finished, errored) across every workspace, including headless runs, CLI one-shots, and external dispatchers ",
+    "identifiers": [
+     "hsiou1214/dsh-a2a-notify"
+    ],
+    "cited_numbers": [
+     1
+    ]
+   }
+  ],
+  "n_markers": 3,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 94.408,
+  "evidence_ms": 54.22,
+  "generation_ms": 11861.13,
+  "ttft_ms": 1039.28,
+  "end_to_end_ms": 12009.76,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:02:39Z",
+   "generation_ms": 11865.89,
+   "finish_reason": "stop",
+   "completion_tokens": 129
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:02:39Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:02:39Z"
+ }
+}

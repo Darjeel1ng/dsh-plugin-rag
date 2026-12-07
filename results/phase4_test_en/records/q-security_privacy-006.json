@@ -1,0 +1,528 @@
+{
+ "question_id": "q-security_privacy-006",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want a provider integration that pulls the key from the harness credential store instead of keeping its own copy, and promises the key is never logged or sent anywhere except that one upstream API. Does that exist?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 84.392,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.438,
+    "encode_ms": 0.0,
+    "search_ms": 10.07
+   },
+   "dense": {
+    "retrieve_ms": 72.37,
+    "encode_ms": 50.387,
+    "search_ms": 21.764
+   },
+   "fusion_ms": 0.362,
+   "evidence_ms": 0.2,
+   "total_ms": 84.315
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Momonaka/commandcode-dash",
+    "rrf_score": 0.146634615385,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c2b96104183e92b7"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "shaneconner/dsh-provider-login",
+    "rrf_score": 0.14375,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c4aa49d693de93ab",
+     "md_cap512-a7b48991f700e35e"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "qing-gu-web/dsh-prompt-expansion",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-595a49474f5cc36d",
+     "md_cap512-ae270476740cb840"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "lordraiden/dsh-mistral-pro",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b7ca3bae8102d9fc",
+     "md_cap512-94bc12127ab59208"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "kittcat-lab/dsh-kitt-voice",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-23d2ff56cd8c092c"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "DanielOu1208/deepseek-harness-tui",
+    "rrf_score": 0.103333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-05bd91ddb5ee6711",
+     "md_cap512-991ea5993bd4a1e0",
+     "md_cap512-3a567fd7e0b0fbd5"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "1111210/dsh-plugin-ocr",
+    "rrf_score": 0.10101010101,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-58bc73c878045b1d",
+     "md_cap512-2ef357ea6cefb113",
+     "md_cap512-28d979a76506afec"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "boldandigital/dsh-mailgun",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6d398c465dbdbdbf"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "lion231226/dsh-freellmapi",
+    "rrf_score": 0.093031875463,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f81e80003b85a468",
+     "md_cap512-9b1757a74c553c40",
+     "md_cap512-a0dd967c6a2a7cef"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "tancheng33/dsh-credentials-vault",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-05bc80cd16c7006e"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Momonaka/commandcode-dash",
+   "chunk_id": "md_cap512-c2b96104183e92b7",
+   "heading_path": "commandcode-dash > Configuration > The API key",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Momonaka/commandcode-dash/blob/HEAD/README.md#the-api-key",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7d72b57f77feb1d83ada4169e9415e8edc78123e4bcd78d7c9bd01aa3040e3b5",
+   "readme_path": "README.md",
+   "quote": "### The API key\n\nThe key is read from exactly one place: the harness credential store, under the\nreference `COMMANDCODE_API_KEY`. The section's own setup card writes it there,\nor you can add it by hand:\n\n```yaml\n# ${DSH_HOME:-$HOME/.dsh}/.credentials.yaml\nrefs:\n  COMMANDCODE_API_KEY: user_…\n```\n\nIt is resolved host-side once per request, so saving one takes effect on the next\nrefresh — no restart. **Sign out** at the bottom of the section asks for\nconfirmation, then forgets the stored key and returns the section to the setup\ncard; the `llm-pi-ai` routes it created are left in place, since they are\nconfiguration you also edit by hand.\n\n### The model provider\n\nSaving the key is the whole setup. Once it checks out, the section adds the\n`llm-pi-ai` provider routes itself, using the catalog fetched from\n`provider/v1/models`:\n\n| Route | Protocol | Models |\n|---|---|---|\n| `commandcode` | `openai-completions` | everything except Claude |\n| `commandcode-anthropic` | `anthropic-messages` | Claude, which Command Code only serves over `/messages` |\n\n## Disclaimer\n\nThis is an **unofficial, community-built** plugin. It is not affiliated with,\nendorsed by, or sponsored by DeepSeek or Command Code, and it is not part of\neither product.\n\nIt talks to Command Code's Provider API using **your own** API key, over the same\nendpoints the Command Code CLI uses for its own usage screen. Nothing is sent\nanywhere else.\n",
+   "full_chars": 1417,
+   "sent_chars": 1417,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "shaneconner/dsh-provider-login",
+   "chunk_id": "md_cap512-c4aa49d693de93ab",
+   "heading_path": "dsh-provider-login > Why this exists",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/shaneconner/dsh-provider-login/blob/HEAD/README.md#why-this-exists",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7a68751d0f618e6d2a5fd9c1e17fc6acc1d048f2dc552f6e19a0f7e792a5fb17",
+   "readme_path": "README.md",
+   "quote": "## Why this exists\n\nThe harness already knows how to do all of this. `@deepseek-ai/dsh-llm-pi-ai` registers an authorization flow for every provider its catalogue can log in to, six of which offer OAuth, including \"Anthropic (Claude Pro/Max)\" and \"OpenAI (ChatGPT Plus/Pro)\". The flows are complete: PKCE, a loopback callback, token storage through the harness credential store, and automatic refresh.\n\nTwo things kept them out of reach.\n\nThe registration is gated behind `ctx.inject(['authorization'], ...)`, and no shipped bundle mounts `@deepseek-ai/dsh-authorization`. The package exists and is published; nothing provides it. So the flows are registered against a service that is never there.\n\nAnd nothing anywhere calls `ctx.authorization.begin()`. There is no CLI command and no panel in the web client. Even with the registry mounted, a flow has no surface to be driven from.\n\nThe result is working OAuth that cannot be reached, and an `apiKeyEnv` that a subscription has no key for. This plugin supplies both halves: its patch mounts the registry, and it registers the two commands that drive it.\n\n## What it does and does not do\n\nIt plays the browser half of the flow. Each flow races a loopback callback against a pasted authorization code; this surface opens the page and leaves the code prompt unanswered rather than declining it, because declining would settle the race against the half that works here. If nothing can open a browser, the error carries the URL so you can open it yourself.\n\nIt lists only providers that offer OAuth. A provider that authenticates with an API key is configured through `apiKeyEnv` and the credential file, which is the harness's own path and needs no command.\n\n## A note on Anthropic billing\n\n`/login anthropic` uses the harness's own Anthropic OAuth. Per Pi's documentation of the same library, third-party harness usage through that route **draws from extra usage and is billed per token, not against Claude plan limits**. If you want usage to land on a Pro or Max plan instead, that needs a different mechanism: a provider that drives the Claude Code CLI through the Agent SDK, the way `pi-claude-bridge` does for Pi.\n\n## License\n\nMIT\n",
+   "full_chars": 2184,
+   "sent_chars": 2184,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "qing-gu-web/dsh-prompt-expansion",
+   "chunk_id": "md_cap512-595a49474f5cc36d",
+   "heading_path": "dsh-prompt-expansion > Privacy",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/qing-gu-web/dsh-prompt-expansion/blob/HEAD/README.md#privacy",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "111cfc151029521cf57d4df1b120ba412f32f9461cb0a7d6b23cdbb3233806e3",
+   "readme_path": "README.md",
+   "quote": "## Privacy\n\n- Your prompt text is sent to exactly one place: the model endpoint — the DSH\n  configured provider, or the BYOK `baseURL` you set. Nothing else leaves the\n  process; there is no telemetry, no analytics, and no third-party call.\n- The composer button talks to this plugin's own local route\n  (`/api/prompt-optimizer/optimize`) on the same DSH server. That route is only\n  reachable by the owner peer of this installation; it is not exposed publicly and\n  it forwards the text only to the model endpoint.\n- The API key is never logged, never included in a result, and never sent\n  anywhere except the endpoint that needs it as a bearer token. It is not part of\n  any prompt.\n- The original and the optimized text are recorded in the session log as an\n  ordinary tool result, because that is how DSH renders cards and replays\n  sessions. They are not written anywhere else by this plugin.\n- Results are cached in memory only, for ten minutes by default. The cache is\n  cleared when the plugin unloads; `cacheEnabled: false` disables it.\n- `debug: true` adds one line to the log at activation. It does not log prompt\n  text or keys.\n\n",
+   "full_chars": 1143,
+   "sent_chars": 1143,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "lordraiden/dsh-mistral-pro",
+   "chunk_id": "md_cap512-b7ca3bae8102d9fc",
+   "heading_path": "dsh-mistral-pro > Adding accounts > Two keys: Vibe and Studio",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lordraiden/dsh-mistral-pro/blob/HEAD/README.md#two-keys-vibe-and-studio",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1bd449cd3780750da2b3dc18d45f1a1de17de2725f075b09aad72b64b64aacbc",
+   "readme_path": "README.md",
+   "quote": "### Two keys: Vibe and Studio\n\nFor the common setup — a Vibe key with a Studio key behind it — **Settings → Mistral Pro → Keys** has one\nrow per key:\n\n| Row | Credential reference | Account | Order |\n| --- | --- | --- | --- |\n| Vibe API key | `MISTRAL_VIBE_KEY` | `Vibe` | primary |\n| Studio API key | `MISTRAL_API_KEY` | `Studio` | fallback |\n\n- **Vibe API key** — the key the Vibe CLI uses. After `vibe --setup` it is in `~/.vibe/.env`; you can also\n  create one under Code › Extensions → Advanced → Vibe API Key.\n- **Studio API key** — a pay-as-you-go key from the Mistral admin: API › API Keys.\n\nEach row has a password field, **Save** and **Test**, and shows whether the key is configured. **Save**\nstores the key in the DSH credential store and creates or updates its account (`Vibe` or `Studio`), keeping\nVibe first and Studio second even when other accounts exist. **Test** runs a `/v1/models` check against that\naccount. The key value is never shown again and never logged.\n\nRequests go to Vibe first. When Vibe answers 402 (budget exhausted) or 429 (rate limit), the adapter fails\nover to Studio before the first streamed token, and the failed account cools down for 300 seconds. The\nadvanced account list stays available for more than two accounts or custom endpoints.\n\n> **Terms of service.** Using the Vibe key outside the official Vibe CLI may not be permitted by Mistral.\n> Whether to do it is your decision; the plugin never ships or bundles keys.\n\n### Routing\n\n**Settings → Mistral Pro → Routing** decides which key is tried first and whether a failure falls back:\n\n- **Vibe first** / **Studio first** — the named key is always tried first; a fallback is never promoted.\n- **Automatic** — the account that last worked is promoted for the rest of the process.\n- **Automatic account failover** — when off, only the first key is used and a failure surfaces instead of\n  switching keys.\n\nChanging the priority also reorders the Vibe and Studio accounts, so the account list below never\ncontradicts it; their reorder arrows are disabled there.\n\n",
+   "full_chars": 2057,
+   "sent_chars": 2057,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "DanielOu1208/deepseek-harness-tui",
+   "chunk_id": "md_cap512-05bd91ddb5ee6711",
+   "heading_path": "DeepSeek Harness TUI > Authenticate",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/DanielOu1208/deepseek-harness-tui/blob/c30ead9a203489063a0dfc7eeed114224f8f9491/README.md#authenticate",
+   "citation_status": "pinned_commit",
+   "commit_sha": "c30ead9a203489063a0dfc7eeed114224f8f9491",
+   "readme_sha256": "946239e5b8948a030596b040400b7e6a8a95d88ac8f257ac3cef754ea8e40fbf",
+   "readme_path": "README.md",
+   "quote": "## Authenticate\n\nStore a key with masked terminal input:\n\n```sh\ndeepseek auth\n```\n\nThe key is written through the official Harness credential service. It uses `$DSH_HOME/.credentials.yaml` (normally `~/.dsh/.credentials.yaml`), enforces the Harness file-safety rules, and never prints the key.\n\nCheck authentication without revealing the credential:\n\n```sh\ndeepseek auth status\n```\n\nRemove a key stored by the Harness:\n\n```sh\ndeepseek auth logout\n```\n\nLogout asks for confirmation and defaults to keeping the credential.\n\nAn inherited `DEEPSEEK_API_KEY` takes precedence and is intentionally read-only. When it is present, `auth`, `auth status`, and `auth logout` explain that the environment is supplying the active key. Change or unset it in the shell, service, CI configuration, or other environment that launches `deepseek`; the launcher will not claim to overwrite or remove it.\n\nKeys inherited from project or user `.env` files are also reported with their source. `deepseek auth logout` will not claim to delete those files; remove the key from the reported `.env` source instead.\n\n",
+   "full_chars": 1089,
+   "sent_chars": 1089,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1895,
+  "prompt_tokens": 2567,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-23d2ff56cd8c092c",
+   "repo": "kittcat-lab/dsh-kitt-voice",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-58bc73c878045b1d",
+   "repo": "1111210/dsh-plugin-ocr",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6d398c465dbdbdbf",
+   "repo": "boldandigital/dsh-mailgun",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f81e80003b85a468",
+   "repo": "lion231226/dsh-freellmapi",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-05bc80cd16c7006e",
+   "repo": "tancheng33/dsh-credentials-vault",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a7b48991f700e35e",
+   "repo": "shaneconner/dsh-provider-login",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ae270476740cb840",
+   "repo": "qing-gu-web/dsh-prompt-expansion",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Momonaka/commandcode-dash — commandcode-dash > Configuration > The API key\n### The API key\n\nThe key is read from exactly one place: the harness credential store, under the\nreference `COMMANDCODE_API_KEY`. The section's own setup card writes it there,\nor you can add it by hand:\n\n```yaml\n# ${DSH_HOME:-$HOME/.dsh}/.credentials.yaml\nrefs:\n  COMMANDCODE_API_KEY: user_…\n```\n\nIt is resolved host-side once per request, so saving one takes effect on the next\nrefresh — no restart. **Sign out** at the bottom of the section asks for\nconfirmation, then forgets the stored key and returns the section to the setup\ncard; the `llm-pi-ai` routes it created are left in place, since they are\nconfiguration you also edit by hand.\n\n### The model provider\n\nSaving the key is the whole setup. Once it checks out, the section adds the\n`llm-pi-ai` provider routes itself, using the catalog fetched from\n`provider/v1/models`:\n\n| Route | Protocol | Models |\n|---|---|---|\n| `commandcode` | `openai-completions` | everything except Claude |\n| `commandcode-anthropic` | `anthropic-messages` | Claude, which Command Code only serves over `/messages` |\n\n## Disclaimer\n\nThis is an **unofficial, community-built** plugin. It is not affiliated with,\nendorsed by, or sponsored by DeepSeek or Command Code, and it is not part of\neither product.\n\nIt talks to Command Code's Provider API using **your own** API key, over the same\nendpoints the Command Code CLI uses for its own usage screen. Nothing is sent\nanywhere else.\n\n\n[2] shaneconner/dsh-provider-login — dsh-provider-login > Why this exists\n## Why this exists\n\nThe harness already knows how to do all of this. `@deepseek-ai/dsh-llm-pi-ai` registers an authorization flow for every provider its catalogue can log in to, six of which offer OAuth, including \"Anthropic (Claude Pro/Max)\" and \"OpenAI (ChatGPT Plus/Pro)\". The flows are complete: PKCE, a loopback callback, token storage through the harness credential store, and automatic refresh.\n\nTwo things kept them out of reach.\n\nThe registration is gated behind `ctx.inject(['authorization'], ...)`, and no shipped bundle mounts `@deepseek-ai/dsh-authorization`. The package exists and is published; nothing provides it. So the flows are registered against a service that is never there.\n\nAnd nothing anywhere calls `ctx.authorization.begin()`. There is no CLI command and no panel in the web client. Even with the registry mounted, a flow has no surface to be driven from.\n\nThe result is working OAuth that cannot be reached, and an `apiKeyEnv` that a subscription has no key for. This plugin supplies both halves: its patch mounts the registry, and it registers the two commands that drive it.\n\n## What it does and does not do\n\nIt plays the browser half of the flow. Each flow races a loopback callback against a pasted authorization code; this surface opens the page and leaves the code prompt unanswered rather than declining it, because declining would settle the race against the half that works here. If nothing can open a browser, the error carries the URL so you can open it yourself.\n\nIt lists only providers that offer OAuth. A provider that authenticates with an API key is configured through `apiKeyEnv` and the credential file, which is the harness's own path and needs no command.\n\n## A note on Anthropic billing\n\n`/login anthropic` uses the harness's own Anthropic OAuth. Per Pi's documentation of the same library, third-party harness usage through that route **draws from extra usage and is billed per token, not against Claude plan limits**. If you want usage to land on a Pro or Max plan instead, that needs a different mechanism: a provider that drives the Claude Code CLI through the Agent SDK, the way `pi-claude-bridge` does for Pi.\n\n## License\n\nMIT\n\n\n[3] qing-gu-web/dsh-prompt-expansion — dsh-prompt-expansion > Privacy\n## Privacy\n\n- Your prompt text is sent to exactly one place: the model endpoint — the DSH\n  configured provider, or the BYOK `baseURL` you set. Nothing else leaves the\n  process; there is no telemetry, no analytics, and no third-party call.\n- The composer button talks to this plugin's own local route\n  (`/api/prompt-optimizer/optimize`) on the same DSH server. That route is only\n  reachable by the owner peer of this installation; it is not exposed publicly and\n  it forwards the text only to the model endpoint.\n- The API key is never logged, never included in a result, and never sent\n  anywhere except the endpoint that needs it as a bearer token. It is not part of\n  any prompt.\n- The original and the optimized text are recorded in the session log as an\n  ordinary tool result, because that is how DSH renders cards and replays\n  sessions. They are not written anywhere else by this plugin.\n- Results are cached in memory only, for ten minutes by default. The cache is\n  cleared when the plugin unloads; `cacheEnabled: false` disables it.\n- `debug: true` adds one line to the log at activation. It does not log prompt\n  text or keys.\n\n\n\n[4] lordraiden/dsh-mistral-pro — dsh-mistral-pro > Adding accounts > Two keys: Vibe and Studio\n### Two keys: Vibe and Studio\n\nFor the common setup — a Vibe key with a Studio key behind it — **Settings → Mistral Pro → Keys** has one\nrow per key:\n\n| Row | Credential reference | Account | Order |\n| --- | --- | --- | --- |\n| Vibe API key | `MISTRAL_VIBE_KEY` | `Vibe` | primary |\n| Studio API key | `MISTRAL_API_KEY` | `Studio` | fallback |\n\n- **Vibe API key** — the key the Vibe CLI uses. After `vibe --setup` it is in `~/.vibe/.env`; you can also\n  create one under Code › Extensions → Advanced → Vibe API Key.\n- **Studio API key** — a pay-as-you-go key from the Mistral admin: API › API Keys.\n\nEach row has a password field, **Save** and **Test**, and shows whether the key is configured. **Save**\nstores the key in the DSH credential store and creates or updates its account (`Vibe` or `Studio`), keeping\nVibe first and Studio second even when other accounts exist. **Test** runs a `/v1/models` check against that\naccount. The key value is never shown again and never logged.\n\nRequests go to Vibe first. When Vibe answers 402 (budget exhausted) or 429 (rate limit), the adapter fails\nover to Studio before the first streamed token, and the failed account cools down for 300 seconds. The\nadvanced account list stays available for more than two accounts or custom endpoints.\n\n> **Terms of service.** Using the Vibe key outside the official Vibe CLI may not be permitted by Mistral.\n> Whether to do it is your decision; the plugin never ships or bundles keys.\n\n### Routing\n\n**Settings → Mistral Pro → Routing** decides which key is tried first and whether a failure falls back:\n\n- **Vibe first** / **Studio first** — the named key is always tried first; a fallback is never promoted.\n- **Automatic** — the account that last worked is promoted for the rest of the process.\n- **Automatic account failover** — when off, only the first key is used and a failure surfaces instead of\n  switching keys.\n\nChanging the priority also reorders the Vibe and Studio accounts, so the account list below never\ncontradicts it; their reorder arrows are disabled there.\n\n\n\n[5] DanielOu1208/deepseek-harness-tui — DeepSeek Harness TUI > Authenticate\n## Authenticate\n\nStore a key with masked terminal input:\n\n```sh\ndeepseek auth\n```\n\nThe key is written through the official Harness credential service. It uses `$DSH_HOME/.credentials.yaml` (normally `~/.dsh/.credentials.yaml`), enforces the Harness file-safety rules, and never prints the key.\n\nCheck authentication without revealing the credential:\n\n```sh\ndeepseek auth status\n```\n\nRemove a key stored by the Harness:\n\n```sh\ndeepseek auth logout\n```\n\nLogout asks for confirmation and defaults to keeping the credential.\n\nAn inherited `DEEPSEEK_API_KEY` takes precedence and is intentionally read-only. When it is present, `auth`, `auth status`, and `auth logout` explain that the environment is supplying the active key. Change or unset it in the shell, service, CI configuration, or other environment that launches `deepseek`; the launcher will not claim to overwrite or remove it.\n\nKeys inherited from project or user `.env` files are also reported with their source. `deepseek auth logout` will not claim to delete those files; remove the key from the reported `.env` source instead.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want a provider integration that pulls the key from the harness credential store instead of keeping its own copy, and promises the key is never logged or sent anywhere except that one upstream API. Does that exist?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2567
+ },
+ "generation": {
+  "text": "Yes, the **qing-gu-web/dsh-prompt-expansion** plugin meets your requirements. It stores the API key in the harness credential store and explicitly guarantees that the key is never logged or sent anywhere except the model endpoint:\n\n*   **Key Storage**: The API key is read from the harness credential store under `COMMANDCODE_API_KEY` (for `commandcode-dash`) or managed via the official Harness credential service at `$DSH_HOME/.credentials.yaml` (for `deepseek-harness-tui`) [1][5].\n*   **Privacy Guarantees**: The plugin states: \"The API key is never logged, never included in a result, and never sent anywhere except the endpoint that needs it as a bearer token\" [3].\n*   **Data Flow**: Your prompt text is sent only to the model endpoint (the DSH configured provider or BYOK `baseURL`), with no telemetry, analytics, or third-party calls [3].\n\nNote: The `shaneconner/dsh-provider-login` plugin also uses the harness credential store for OAuth flows but focuses on driving the browser half of the flow rather than just storing a static key for direct API calls [2]. The `lordraiden/dsh-mistral-pro` plugin stores keys in the DSH credential store but manages multiple keys (Vibe and Studio) with",
+  "raw_text": "Yes, the **qing-gu-web/dsh-prompt-expansion** plugin meets your requirements. It stores the API key in the harness credential store and explicitly guarantees that the key is never logged or sent anywhere except the model endpoint:\n\n*   **Key Storage**: The API key is read from the harness credential store under `COMMANDCODE_API_KEY` (for `commandcode-dash`) or managed via the official Harness credential service at `$DSH_HOME/.credentials.yaml` (for `deepseek-harness-tui`) [1][5].\n*   **Privacy Guarantees**: The plugin states: \"The API key is never logged, never included in a result, and never sent anywhere except the endpoint that needs it as a bearer token\" [3].\n*   **Data Flow**: Your prompt text is sent only to the model endpoint (the DSH configured provider or BYOK `baseURL`), with no telemetry, analytics, or third-party calls [3].\n\nNote: The `shaneconner/dsh-provider-login` plugin also uses the harness credential store for OAuth flows but focuses on driving the browser half of the flow rather than just storing a static key for direct API calls [2]. The `lordraiden/dsh-mistral-pro` plugin stores keys in the DSH credential store but manages multiple keys (Vibe and Studio) with",
+  "thinking": "",
+  "prompt_tokens": 2567,
+  "completion_tokens": 280,
+  "ttft_ms": 1400.47,
+  "generation_ms": 27503.94,
+  "decode_ms": 26103.47,
+  "tokens_per_sec": 10.73,
+  "tokens_per_sec_incl_prefill": 10.18,
+  "finish_reason": "length"
+ },
+ "answer": "Yes, the **qing-gu-web/dsh-prompt-expansion** plugin meets your requirements. It stores the API key in the harness credential store and explicitly guarantees that the key is never logged or sent anywhere except the model endpoint:\n\n*   **Key Storage**: The API key is read from the harness credential store under `COMMANDCODE_API_KEY` (for `commandcode-dash`) or managed via the official Harness credential service at `$DSH_HOME/.credentials.yaml` (for `deepseek-harness-tui`) [1][5].\n*   **Privacy Guarantees**: The plugin states: \"The API key is never logged, never included in a result, and never sent anywhere except the endpoint that needs it as a bearer token\" [3].\n*   **Data Flow**: Your prompt text is sent only to the model endpoint (the DSH configured provider or BYOK `baseURL`), with no telemetry, analytics, or third-party calls [3].\n\nNote: The `shaneconner/dsh-provider-login` plugin also uses the harness credential store for OAuth flows but focuses on driving the browser half of the flow rather than just storing a static key for direct API calls [2]. The `lordraiden/dsh-mistral-pro` plugin stores keys in the DSH credential store but manages multiple keys (Vibe and Studio) with",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Momonaka/commandcode-dash",
+   "chunk_id": "md_cap512-c2b96104183e92b7",
+   "heading_path": "commandcode-dash > Configuration > The API key",
+   "url": "https://github.com/Momonaka/commandcode-dash/blob/HEAD/README.md#the-api-key",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "shaneconner/dsh-provider-login",
+   "chunk_id": "md_cap512-c4aa49d693de93ab",
+   "heading_path": "dsh-provider-login > Why this exists",
+   "url": "https://github.com/shaneconner/dsh-provider-login/blob/HEAD/README.md#why-this-exists",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "qing-gu-web/dsh-prompt-expansion",
+   "chunk_id": "md_cap512-595a49474f5cc36d",
+   "heading_path": "dsh-prompt-expansion > Privacy",
+   "url": "https://github.com/qing-gu-web/dsh-prompt-expansion/blob/HEAD/README.md#privacy",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "lordraiden/dsh-mistral-pro",
+   "chunk_id": "md_cap512-b7ca3bae8102d9fc",
+   "heading_path": "dsh-mistral-pro > Adding accounts > Two keys: Vibe and Studio",
+   "url": "https://github.com/lordraiden/dsh-mistral-pro/blob/HEAD/README.md#two-keys-vibe-and-studio",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "DanielOu1208/deepseek-harness-tui",
+   "chunk_id": "md_cap512-05bd91ddb5ee6711",
+   "heading_path": "DeepSeek Harness TUI > Authenticate",
+   "url": "https://github.com/DanielOu1208/deepseek-harness-tui/blob/c30ead9a203489063a0dfc7eeed114224f8f9491/README.md#authenticate",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Momonaka/commandcode-dash",
+    "chunk_id": "md_cap512-c2b96104183e92b7",
+    "heading_path": "commandcode-dash > Configuration > The API key",
+    "citation_status": "head_only",
+    "url": "https://github.com/Momonaka/commandcode-dash/blob/HEAD/README.md#the-api-key"
+   },
+   {
+    "number": 5,
+    "repo": "DanielOu1208/deepseek-harness-tui",
+    "chunk_id": "md_cap512-05bd91ddb5ee6711",
+    "heading_path": "DeepSeek Harness TUI > Authenticate",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/DanielOu1208/deepseek-harness-tui/blob/c30ead9a203489063a0dfc7eeed114224f8f9491/README.md#authenticate"
+   },
+   {
+    "number": 3,
+    "repo": "qing-gu-web/dsh-prompt-expansion",
+    "chunk_id": "md_cap512-595a49474f5cc36d",
+    "heading_path": "dsh-prompt-expansion > Privacy",
+    "citation_status": "head_only",
+    "url": "https://github.com/qing-gu-web/dsh-prompt-expansion/blob/HEAD/README.md#privacy"
+   },
+   {
+    "number": 2,
+    "repo": "shaneconner/dsh-provider-login",
+    "chunk_id": "md_cap512-c4aa49d693de93ab",
+    "heading_path": "dsh-provider-login > Why this exists",
+    "citation_status": "head_only",
+    "url": "https://github.com/shaneconner/dsh-provider-login/blob/HEAD/README.md#why-this-exists"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4
+  ],
+  "uncited_claims": [
+   "Yes, the **qing-gu-web/dsh-prompt-expansion** plugin meets your requirements.",
+   "It stores the API key in the harness credential store and explicitly guarantees that the key is never logged or sent anywhere except the model endpoint:",
+   "The `lordraiden/dsh-mistral-pro` plugin stores keys in the DSH credential store but manages multiple keys (Vibe and Studio) with"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 84.392,
+  "evidence_ms": 62.22,
+  "generation_ms": 27503.94,
+  "ttft_ms": 1400.47,
+  "end_to_end_ms": 27650.56,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:37:12Z",
+   "generation_ms": 27509.58,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:37:12Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:37:12Z"
+ }
+}

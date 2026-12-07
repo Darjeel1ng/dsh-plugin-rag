@@ -1,0 +1,528 @@
+{
+ "question_id": "q-vague_requirement-026",
+ "task_type": null,
+ "subtype": null,
+ "question": "What exactly does dsh-mobile-responsive fix on a phone-sized screen, and what happens to the sidebar when I open it?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 93.132,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.7,
+    "encode_ms": 0.0,
+    "search_ms": 11.08
+   },
+   "dense": {
+    "retrieve_ms": 79.368,
+    "encode_ms": 58.338,
+    "search_ms": 20.43
+   },
+   "fusion_ms": 0.582,
+   "evidence_ms": 0.34,
+   "total_ms": 92.985
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "anaqi-blvl/dsh-plugin-mobile-responsive",
+    "rrf_score": 0.213286713287,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-11845390ab51c29c",
+     "md_cap512-7f6e8d033134af73"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "TecFancy/dsh-mobile",
+    "rrf_score": 0.153409090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d8418b55507d5aca",
+     "md_cap512-ef64f05c048112c4"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "charysrinathsc/dsh-agentbox",
+    "rrf_score": 0.143867924528,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c2634c19aa63c37c"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "AcidGr/dsh-web-mobile-fix",
+    "rrf_score": 0.138640429338,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-628f814cab60773f",
+     "md_cap512-e21814244a8fddf7"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "clackken-vni/dsh-responsive",
+    "rrf_score": 0.131578947368,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a1ec0b1b03d8150f"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "AliceLJY/dsh-thumb",
+    "rrf_score": 0.127551020408,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ea44cbca0c775a49",
+     "md_cap512-e4797c7708bbfb01",
+     "md_cap512-3e952d40969e65d7"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "SolarCrown57/dsh-mobile-ui",
+    "rrf_score": 0.107954545455,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8a8b904a8c5bd9ea"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "omdsh-plugins/omdsh-remctrl",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-39e43bfd138727c6",
+     "md_cap512-a52af0a953664b97"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "kinocode-jp/dsh-mobile",
+    "rrf_score": 0.098258706468,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-91d0ffedd4b32376",
+     "md_cap512-bd85ce9e12d1093c",
+     "md_cap512-7a52c00d7afaafd0"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "xcisxc29/dsh-qq-plugin",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-aa2d1a12ea2235a7",
+     "md_cap512-d40718a503a890fd",
+     "md_cap512-2777c06bed776a79"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "anaqi-blvl/dsh-plugin-mobile-responsive",
+   "chunk_id": "md_cap512-11845390ab51c29c",
+   "heading_path": "dsh-mobile-responsive",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/anaqi-blvl/dsh-plugin-mobile-responsive/blob/2c522cb94da4f1940e04c45d92fef22c3d051b24/README.md#dsh-mobile-responsive",
+   "citation_status": "pinned_commit",
+   "commit_sha": "2c522cb94da4f1940e04c45d92fef22c3d051b24",
+   "readme_sha256": "52aa220b060ce5abbe9cd9be76c03bf055fd4b476e126590a020f77c7d710701",
+   "readme_path": "README.md",
+   "quote": "# dsh-mobile-responsive\n\nA mobile-responsive layout layer for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web GUI, shipped as a client plugin (`dsh.client`, platform `web`).\n\n## What it fixes\n\nThe built-in three-column shell (`@deepseek-ai/dsh-client-ui-layout`) is already partially responsive: below 1024px the sidebar auto-collapses to a 56px rail, and the details panel closes itself when the viewport cannot fit the columns. At phone widths (≤640px) three problems remain, solved here with a pure CSS layer:\n\n",
+   "full_chars": 542,
+   "sent_chars": 542,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "TecFancy/dsh-mobile",
+   "chunk_id": "md_cap512-d8418b55507d5aca",
+   "heading_path": "dsh-mobile",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/TecFancy/dsh-mobile/blob/HEAD/README.md#dsh-mobile",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a2aabee5c5723ceb796b38b21372e7424f3f90ebb2e530de2a55c8849839f5c8",
+   "readme_path": "README.md",
+   "quote": "# dsh-mobile\n\n**English** | [简体中文](README.zh.md)\n\n**A mobile adapter for the DeepSeek Harness (DSH) web shell.** The stock\nshell is desktop-first: below 1024px the sidebar only collapses to a rail, and\non phones the expanded drawer squeezes the main column to ~110px, composer\nbuttons overlap, and the settings dialog shrinks to a sliver. `dsh-mobile`\nadds the missing phone tier (< 768px) as a client plugin — no shell fork, no\ndesktop changes.\n\n## Features\n\n- **Overlay sidebar drawer** — opening the sidebar on a phone floats it over\n  the content with a scrim instead of squeezing the main column to 110px;\n  tapping outside closes it.\n- **Overlay details panel** — the tool-details panel opens as a right-side\n  overlay and never squeezes the conversation.\n- **Non-overlapping composer** — the mode buttons and the model selector wrap\n  onto separate rows instead of covering each other.\n- **Re-flowed settings dialog** — the dialog stacks vertically with a\n  horizontally scrollable tab bar; the content column gets full width.\n- **Zero desktop regression** — every rule hangs under a narrow-viewport\n  marker; viewports ≥ 1024px behave exactly like the stock shell.\n\n## Screenshots\n\nVerified on Ubuntu 24.04 (x86_64) with DSH `0.1.0-rc.6`, iPhone-15 viewport\n(390×844). Screenshots show the English UI.\n\n**New-session screen on a phone** (hero + composer with a workspace\nselected, laid out for the narrow viewport):\n\n**Sidebar drawer: before (stock shell) vs after**\n\n| Before — content squeezed to 110px              | After — overlay drawer + scrim                |\n| ----------------------------------------------- | --------------------------------------------- |\n| ![before](assets/screenshots/before-drawer.png) | ![after](assets/screenshots/after-drawer.png) |\n\n**Settings dialog on a phone** (vertical layout, full-width content):\n\n**Desktop ≥ 1024px — untouched**:\n\n",
+   "full_chars": 1883,
+   "sent_chars": 1883,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "charysrinathsc/dsh-agentbox",
+   "chunk_id": "md_cap512-c2634c19aa63c37c",
+   "heading_path": "dsh-agentbox",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/charysrinathsc/dsh-agentbox/blob/567c3af069c326d3685c312f80932d61ad269a2f/README.md#dsh-agentbox",
+   "citation_status": "pinned_commit",
+   "commit_sha": "567c3af069c326d3685c312f80932d61ad269a2f",
+   "readme_sha256": "136f172b3cc94e6814e1e533cc55ba6a4fe12d7764660937e981c6fb6fe0511a",
+   "readme_path": "README.md",
+   "quote": "# dsh-agentbox\n\nMobile and small-screen fixes for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) web shell, packaged as a **plugin** rather than a patch — so it survives DSH updates.\n\nBorn from running DSH as an always-on agent box driven mostly from a phone. DSH's web shell is desktop-first: its entire stylesheet contains exactly **one** media query (`prefers-reduced-motion`) and **no responsive breakpoints**, so at phone widths it renders the desktop three-column layout unreflowed.\n\n## What it does\n\nEverything ships behind a toggle and defaults to on.\n\n| Toggle | Effect |\n|---|---|\n| `mobileCss` | ≤640px only: reclaims the 56px rail, lets the open sidebar **overlay** the chat instead of squashing it, makes tapping a session auto-collapse the sidebar, and stops the transcript bleeding through the composer. |\n| `usageDockCompact` | Keeps the usage indicator to one line. |\n| `usageDockTerse` | Rewrites the dock to glyphs (`↓319M ·↑937K ·⚡100%`), dropping the noisy metrics. |\n| `enterNewline` | On mobile, **Enter breaks the line** and the send button sends — the mobile convention. Stock DSH sends on Enter and only Shift+Enter breaks the line, which is two awkward taps on a phone keyboard. |\n\nPlus small correctness fixes: the composer gets an opaque background so the transcript can't paint through the band around it, and the dock is set to wrap rather than clip.\n\n## Install\n\n```sh\n# into a profile — `dsh plugin` forwards to pnpm in the profile directory\ndsh plugin --profile web add github:charysrinathsc/dsh-agentbox\n\n# then sign the profile\ndsh restart\n```\n\nThe package carries a `dsh.bundle.patch`, so it is composed into the profile automatically. To disable a feature, override it in the profile's `cordis.patch.yml`:\n\n```yaml\n- id: dsh-agentbox\n  config:\n    enterNewline: false\n```\n\n## Requirements\n\n- DSH with a web profile\n- A browser at ≤640px for the mobile work; the rest applies at any width\n\n",
+   "full_chars": 1958,
+   "sent_chars": 1958,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "AcidGr/dsh-web-mobile-fix",
+   "chunk_id": "md_cap512-628f814cab60773f",
+   "heading_path": "dsh-web-mobile-fix > Install > Method 3: Manual install (no pnpm / offline)",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/AcidGr/dsh-web-mobile-fix/blob/bba4d83bfb1aac90c209fb5602428cbb9bb3fcc7/README.md#method-3-manual-install-no-pnpm-offline",
+   "citation_status": "pinned_commit",
+   "commit_sha": "bba4d83bfb1aac90c209fb5602428cbb9bb3fcc7",
+   "readme_sha256": "8518197571578429ad207d0dee53d1bebc1823121e81f2085d9e231d3b1eb764",
+   "readme_path": "README.md",
+   "quote": "### Method 3: Manual install (no pnpm / offline)\n\n```sh\nPROFILE=\"$DSH_HOME/profiles/web\"                 # adjust DSH_HOME and profile name\nmkdir -p \"$PROFILE/plugins\" \"$PROFILE/node_modules/@dsh-profile\"\ncp -r dsh-web-mobile-fix \"$PROFILE/plugins/mobile-fix\"\nln -sfn ../../plugins/mobile-fix \"$PROFILE/node_modules/@dsh-profile/mobile-fix\"\n# append to $PROFILE/cordis.patch.yml:\n#   - insert:\n#       - id: mobile-fix\n#         name: '@dsh-profile/mobile-fix'\n```\n\n## Verify\n\nOpen the Web UI on a phone or resize your browser to mobile width (≤700px):\n- Click the whale logo to open the sidebar: it will smoothly open as an overlay drawer without squeezing your conversation content, and taps outside will collapse it;\n- The composer bar tools and the send button stay on a single row without wrapping or layering;\n- The settings modal displays as a full-screen vertical layout with scrollable tabs.\n\n## Rollback\n\n- Bundle install: `dsh plugin --profile web remove dsh-web-mobile-fix`\n- Manual install: delete the `mobile-fix` insert block from `cordis.patch.yml` (the plugin dir can stay or go)\n\nNo product source is modified; upgrades do not overwrite it.\n\n## License\n\nMIT\n",
+   "full_chars": 1176,
+   "sent_chars": 1176,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "clackken-vni/dsh-responsive",
+   "chunk_id": "md_cap512-a1ec0b1b03d8150f",
+   "heading_path": "dsh-responsive",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/clackken-vni/dsh-responsive/blob/1a8469e73695da529f8d52a3658e129595b85bd7/README.md#dsh-responsive",
+   "citation_status": "pinned_commit",
+   "commit_sha": "1a8469e73695da529f8d52a3658e129595b85bd7",
+   "readme_sha256": "e74d0e31cecbd1298614f1af51d0bfde1827f2b2be0dd50431bcb02d7263dfaf",
+   "readme_path": "README.md",
+   "quote": "# dsh-responsive\n\nResponsive optimization for the DeepSeek Harness web UI on mobile / tablet. When you open the web UI from a phone or tablet, the three-column desktop shell (sidebar | chat | details) is tuned into a clean single-column chat view — the desktop layout is left completely untouched.\n\n## What it does\n\n| Breakpoint | Behaviour |\n|---|---|\n| **≤ 640px** (phones) | Force one full-width chat column; hide sidebar + details rails; disable backdrop-blur (GPU); bump inputs to 16px (stops iOS auto-zoom); snappier collapse animation |\n| **641–1024px** (tablets) | Keep the compact sidebar rail, auto-close details, center fills the rest |\n| Desktop (>1024px) | **no change** — exact DSH desktop layout |\n\nAlso honours `prefers-reduced-motion`.\n\n## Install\n\n```sh\ndsh plugin --profile web add github:clackken-vni/dsh-responsive\n# then restart `dsh web`\n```\n\n> The `@deepseek-ai/*` externals are provided by the DSH runtime (module table), so this package declares **no** `peerDependencies` — matching the community plugin pattern and installing cleanly on the machine.\n\n## How it works\n\n- Purely **client-side CSS injection** (this package's `./client` entry). The host half is a no-op.\n- Targets the shell's stable data attributes: `[data-sidebar-collapsed]`, `[data-shell-overlay]`.\n- Scoped entirely to `@media` queries → desktop never affected.\n- CSS injected with canonical DSH `<style data-plugin data-plugin-css>` markers so the loader cleans it up on unload.\n\n## Dev workflow\n\n- Change `lib/client.js` → **hard-refresh** the browser (served byte-identical from disk).\n- Change host half or `cordis.patch.yml` → **restart** `dsh web`.\n\n## License\n\nMIT\n",
+   "full_chars": 1667,
+   "sent_chars": 1667,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 20,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 20,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1851,
+  "prompt_tokens": 2485,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-ea44cbca0c775a49",
+   "repo": "AliceLJY/dsh-thumb",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8a8b904a8c5bd9ea",
+   "repo": "SolarCrown57/dsh-mobile-ui",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-39e43bfd138727c6",
+   "repo": "omdsh-plugins/omdsh-remctrl",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-91d0ffedd4b32376",
+   "repo": "kinocode-jp/dsh-mobile",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-aa2d1a12ea2235a7",
+   "repo": "xcisxc29/dsh-qq-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7f6e8d033134af73",
+   "repo": "anaqi-blvl/dsh-plugin-mobile-responsive",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ef64f05c048112c4",
+   "repo": "TecFancy/dsh-mobile",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] anaqi-blvl/dsh-plugin-mobile-responsive — dsh-mobile-responsive\n# dsh-mobile-responsive\n\nA mobile-responsive layout layer for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web GUI, shipped as a client plugin (`dsh.client`, platform `web`).\n\n## What it fixes\n\nThe built-in three-column shell (`@deepseek-ai/dsh-client-ui-layout`) is already partially responsive: below 1024px the sidebar auto-collapses to a 56px rail, and the details panel closes itself when the viewport cannot fit the columns. At phone widths (≤640px) three problems remain, solved here with a pure CSS layer:\n\n\n\n[2] TecFancy/dsh-mobile — dsh-mobile\n# dsh-mobile\n\n**English** | [简体中文](README.zh.md)\n\n**A mobile adapter for the DeepSeek Harness (DSH) web shell.** The stock\nshell is desktop-first: below 1024px the sidebar only collapses to a rail, and\non phones the expanded drawer squeezes the main column to ~110px, composer\nbuttons overlap, and the settings dialog shrinks to a sliver. `dsh-mobile`\nadds the missing phone tier (< 768px) as a client plugin — no shell fork, no\ndesktop changes.\n\n## Features\n\n- **Overlay sidebar drawer** — opening the sidebar on a phone floats it over\n  the content with a scrim instead of squeezing the main column to 110px;\n  tapping outside closes it.\n- **Overlay details panel** — the tool-details panel opens as a right-side\n  overlay and never squeezes the conversation.\n- **Non-overlapping composer** — the mode buttons and the model selector wrap\n  onto separate rows instead of covering each other.\n- **Re-flowed settings dialog** — the dialog stacks vertically with a\n  horizontally scrollable tab bar; the content column gets full width.\n- **Zero desktop regression** — every rule hangs under a narrow-viewport\n  marker; viewports ≥ 1024px behave exactly like the stock shell.\n\n## Screenshots\n\nVerified on Ubuntu 24.04 (x86_64) with DSH `0.1.0-rc.6`, iPhone-15 viewport\n(390×844). Screenshots show the English UI.\n\n**New-session screen on a phone** (hero + composer with a workspace\nselected, laid out for the narrow viewport):\n\n**Sidebar drawer: before (stock shell) vs after**\n\n| Before — content squeezed to 110px              | After — overlay drawer + scrim                |\n| ----------------------------------------------- | --------------------------------------------- |\n| ![before](assets/screenshots/before-drawer.png) | ![after](assets/screenshots/after-drawer.png) |\n\n**Settings dialog on a phone** (vertical layout, full-width content):\n\n**Desktop ≥ 1024px — untouched**:\n\n\n\n[3] charysrinathsc/dsh-agentbox — dsh-agentbox\n# dsh-agentbox\n\nMobile and small-screen fixes for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) web shell, packaged as a **plugin** rather than a patch — so it survives DSH updates.\n\nBorn from running DSH as an always-on agent box driven mostly from a phone. DSH's web shell is desktop-first: its entire stylesheet contains exactly **one** media query (`prefers-reduced-motion`) and **no responsive breakpoints**, so at phone widths it renders the desktop three-column layout unreflowed.\n\n## What it does\n\nEverything ships behind a toggle and defaults to on.\n\n| Toggle | Effect |\n|---|---|\n| `mobileCss` | ≤640px only: reclaims the 56px rail, lets the open sidebar **overlay** the chat instead of squashing it, makes tapping a session auto-collapse the sidebar, and stops the transcript bleeding through the composer. |\n| `usageDockCompact` | Keeps the usage indicator to one line. |\n| `usageDockTerse` | Rewrites the dock to glyphs (`↓319M ·↑937K ·⚡100%`), dropping the noisy metrics. |\n| `enterNewline` | On mobile, **Enter breaks the line** and the send button sends — the mobile convention. Stock DSH sends on Enter and only Shift+Enter breaks the line, which is two awkward taps on a phone keyboard. |\n\nPlus small correctness fixes: the composer gets an opaque background so the transcript can't paint through the band around it, and the dock is set to wrap rather than clip.\n\n## Install\n\n```sh\n# into a profile — `dsh plugin` forwards to pnpm in the profile directory\ndsh plugin --profile web add github:charysrinathsc/dsh-agentbox\n\n# then sign the profile\ndsh restart\n```\n\nThe package carries a `dsh.bundle.patch`, so it is composed into the profile automatically. To disable a feature, override it in the profile's `cordis.patch.yml`:\n\n```yaml\n- id: dsh-agentbox\n  config:\n    enterNewline: false\n```\n\n## Requirements\n\n- DSH with a web profile\n- A browser at ≤640px for the mobile work; the rest applies at any width\n\n\n\n[4] AcidGr/dsh-web-mobile-fix — dsh-web-mobile-fix > Install > Method 3: Manual install (no pnpm / offline)\n### Method 3: Manual install (no pnpm / offline)\n\n```sh\nPROFILE=\"$DSH_HOME/profiles/web\"                 # adjust DSH_HOME and profile name\nmkdir -p \"$PROFILE/plugins\" \"$PROFILE/node_modules/@dsh-profile\"\ncp -r dsh-web-mobile-fix \"$PROFILE/plugins/mobile-fix\"\nln -sfn ../../plugins/mobile-fix \"$PROFILE/node_modules/@dsh-profile/mobile-fix\"\n# append to $PROFILE/cordis.patch.yml:\n#   - insert:\n#       - id: mobile-fix\n#         name: '@dsh-profile/mobile-fix'\n```\n\n## Verify\n\nOpen the Web UI on a phone or resize your browser to mobile width (≤700px):\n- Click the whale logo to open the sidebar: it will smoothly open as an overlay drawer without squeezing your conversation content, and taps outside will collapse it;\n- The composer bar tools and the send button stay on a single row without wrapping or layering;\n- The settings modal displays as a full-screen vertical layout with scrollable tabs.\n\n## Rollback\n\n- Bundle install: `dsh plugin --profile web remove dsh-web-mobile-fix`\n- Manual install: delete the `mobile-fix` insert block from `cordis.patch.yml` (the plugin dir can stay or go)\n\nNo product source is modified; upgrades do not overwrite it.\n\n## License\n\nMIT\n\n\n[5] clackken-vni/dsh-responsive — dsh-responsive\n# dsh-responsive\n\nResponsive optimization for the DeepSeek Harness web UI on mobile / tablet. When you open the web UI from a phone or tablet, the three-column desktop shell (sidebar | chat | details) is tuned into a clean single-column chat view — the desktop layout is left completely untouched.\n\n## What it does\n\n| Breakpoint | Behaviour |\n|---|---|\n| **≤ 640px** (phones) | Force one full-width chat column; hide sidebar + details rails; disable backdrop-blur (GPU); bump inputs to 16px (stops iOS auto-zoom); snappier collapse animation |\n| **641–1024px** (tablets) | Keep the compact sidebar rail, auto-close details, center fills the rest |\n| Desktop (>1024px) | **no change** — exact DSH desktop layout |\n\nAlso honours `prefers-reduced-motion`.\n\n## Install\n\n```sh\ndsh plugin --profile web add github:clackken-vni/dsh-responsive\n# then restart `dsh web`\n```\n\n> The `@deepseek-ai/*` externals are provided by the DSH runtime (module table), so this package declares **no** `peerDependencies` — matching the community plugin pattern and installing cleanly on the machine.\n\n## How it works\n\n- Purely **client-side CSS injection** (this package's `./client` entry). The host half is a no-op.\n- Targets the shell's stable data attributes: `[data-sidebar-collapsed]`, `[data-shell-overlay]`.\n- Scoped entirely to `@media` queries → desktop never affected.\n- CSS injected with canonical DSH `<style data-plugin data-plugin-css>` markers so the loader cleans it up on unload.\n\n## Dev workflow\n\n- Change `lib/client.js` → **hard-refresh** the browser (served byte-identical from disk).\n- Change host half or `cordis.patch.yml` → **restart** `dsh web`.\n\n## License\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What exactly does dsh-mobile-responsive fix on a phone-sized screen, and what happens to the sidebar when I open it?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2485
+ },
+ "generation": {
+  "text": "The `dsh-mobile-responsive` plugin fixes three specific problems on phone widths (≤640px) that remain after the built-in shell's auto-collapse: the sidebar rail is too narrow at 56px, the details panel closes itself prematurely, and the layout lacks a pure CSS responsive layer [1]. When you open the sidebar on a phone-sized screen with this plugin, it overlays the chat content instead of squeezing the main column, and tapping outside the sidebar closes it [1].\n\nIn contrast, the `dsh-agentbox` plugin also overlays the chat when the sidebar is opened on screens ≤640px, but it additionally reclaims the 56px rail and stops the transcript from bleeding through the composer [3]. The `dsh-mobile` plugin uses an overlay drawer with a scrim on phones (< 768px), which also prevents the main column from being squeezed and allows tapping outside to close the drawer [2]. The `dsh-responsive` plugin hides the sidebar and details rails entirely on phones (≤640px), resulting in a single full-width chat column [5].",
+  "raw_text": "The `dsh-mobile-responsive` plugin fixes three specific problems on phone widths (≤640px) that remain after the built-in shell's auto-collapse: the sidebar rail is too narrow at 56px, the details panel closes itself prematurely, and the layout lacks a pure CSS responsive layer [1]. When you open the sidebar on a phone-sized screen with this plugin, it overlays the chat content instead of squeezing the main column, and tapping outside the sidebar closes it [1].\n\nIn contrast, the `dsh-agentbox` plugin also overlays the chat when the sidebar is opened on screens ≤640px, but it additionally reclaims the 56px rail and stops the transcript from bleeding through the composer [3]. The `dsh-mobile` plugin uses an overlay drawer with a scrim on phones (< 768px), which also prevents the main column from being squeezed and allows tapping outside to close the drawer [2]. The `dsh-responsive` plugin hides the sidebar and details rails entirely on phones (≤640px), resulting in a single full-width chat column [5].",
+  "thinking": "",
+  "prompt_tokens": 2485,
+  "completion_tokens": 230,
+  "ttft_ms": 922.39,
+  "generation_ms": 20812.76,
+  "decode_ms": 19890.37,
+  "tokens_per_sec": 11.56,
+  "tokens_per_sec_incl_prefill": 11.05,
+  "finish_reason": "stop"
+ },
+ "answer": "The `dsh-mobile-responsive` plugin fixes three specific problems on phone widths (≤640px) that remain after the built-in shell's auto-collapse: the sidebar rail is too narrow at 56px, the details panel closes itself prematurely, and the layout lacks a pure CSS responsive layer [1]. When you open the sidebar on a phone-sized screen with this plugin, it overlays the chat content instead of squeezing the main column, and tapping outside the sidebar closes it [1].\n\nIn contrast, the `dsh-agentbox` plugin also overlays the chat when the sidebar is opened on screens ≤640px, but it additionally reclaims the 56px rail and stops the transcript from bleeding through the composer [3]. The `dsh-mobile` plugin uses an overlay drawer with a scrim on phones (< 768px), which also prevents the main column from being squeezed and allows tapping outside to close the drawer [2]. The `dsh-responsive` plugin hides the sidebar and details rails entirely on phones (≤640px), resulting in a single full-width chat column [5].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "anaqi-blvl/dsh-plugin-mobile-responsive",
+   "chunk_id": "md_cap512-11845390ab51c29c",
+   "heading_path": "dsh-mobile-responsive",
+   "url": "https://github.com/anaqi-blvl/dsh-plugin-mobile-responsive/blob/2c522cb94da4f1940e04c45d92fef22c3d051b24/README.md#dsh-mobile-responsive",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "TecFancy/dsh-mobile",
+   "chunk_id": "md_cap512-d8418b55507d5aca",
+   "heading_path": "dsh-mobile",
+   "url": "https://github.com/TecFancy/dsh-mobile/blob/HEAD/README.md#dsh-mobile",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "charysrinathsc/dsh-agentbox",
+   "chunk_id": "md_cap512-c2634c19aa63c37c",
+   "heading_path": "dsh-agentbox",
+   "url": "https://github.com/charysrinathsc/dsh-agentbox/blob/567c3af069c326d3685c312f80932d61ad269a2f/README.md#dsh-agentbox",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "AcidGr/dsh-web-mobile-fix",
+   "chunk_id": "md_cap512-628f814cab60773f",
+   "heading_path": "dsh-web-mobile-fix > Install > Method 3: Manual install (no pnpm / offline)",
+   "url": "https://github.com/AcidGr/dsh-web-mobile-fix/blob/bba4d83bfb1aac90c209fb5602428cbb9bb3fcc7/README.md#method-3-manual-install-no-pnpm-offline",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "clackken-vni/dsh-responsive",
+   "chunk_id": "md_cap512-a1ec0b1b03d8150f",
+   "heading_path": "dsh-responsive",
+   "url": "https://github.com/clackken-vni/dsh-responsive/blob/1a8469e73695da529f8d52a3658e129595b85bd7/README.md#dsh-responsive",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "anaqi-blvl/dsh-plugin-mobile-responsive",
+    "chunk_id": "md_cap512-11845390ab51c29c",
+    "heading_path": "dsh-mobile-responsive",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/anaqi-blvl/dsh-plugin-mobile-responsive/blob/2c522cb94da4f1940e04c45d92fef22c3d051b24/README.md#dsh-mobile-responsive"
+   },
+   {
+    "number": 3,
+    "repo": "charysrinathsc/dsh-agentbox",
+    "chunk_id": "md_cap512-c2634c19aa63c37c",
+    "heading_path": "dsh-agentbox",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/charysrinathsc/dsh-agentbox/blob/567c3af069c326d3685c312f80932d61ad269a2f/README.md#dsh-agentbox"
+   },
+   {
+    "number": 2,
+    "repo": "TecFancy/dsh-mobile",
+    "chunk_id": "md_cap512-d8418b55507d5aca",
+    "heading_path": "dsh-mobile",
+    "citation_status": "head_only",
+    "url": "https://github.com/TecFancy/dsh-mobile/blob/HEAD/README.md#dsh-mobile"
+   },
+   {
+    "number": 5,
+    "repo": "clackken-vni/dsh-responsive",
+    "chunk_id": "md_cap512-a1ec0b1b03d8150f",
+    "heading_path": "dsh-responsive",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/clackken-vni/dsh-responsive/blob/1a8469e73695da529f8d52a3658e129595b85bd7/README.md#dsh-responsive"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4
+  ],
+  "uncited_claims": [],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 93.132,
+  "evidence_ms": 55.75,
+  "generation_ms": 20812.76,
+  "ttft_ms": 922.39,
+  "end_to_end_ms": 20961.64,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:58:50Z",
+   "generation_ms": 20818.03,
+   "finish_reason": "stop",
+   "completion_tokens": 230
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:58:50Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:58:50Z"
+ }
+}

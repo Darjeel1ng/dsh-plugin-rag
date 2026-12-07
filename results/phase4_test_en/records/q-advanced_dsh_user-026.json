@@ -1,0 +1,507 @@
+{
+ "question_id": "q-advanced_dsh_user-026",
+ "task_type": null,
+ "subtype": null,
+ "question": "Which four coding harnesses does dsh-kernel-mesh bundle, and what subagent types does each of those kernels expose?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 103.138,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.71,
+    "encode_ms": 0.0,
+    "search_ms": 7.997
+   },
+   "dense": {
+    "retrieve_ms": 91.76,
+    "encode_ms": 70.481,
+    "search_ms": 21.779
+   },
+   "fusion_ms": 0.536,
+   "evidence_ms": 0.325,
+   "total_ms": 102.979
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "oppnc/dsh-kernel-mesh",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bec4f1a7cd137c4a",
+     "md_cap512-67301f437c624511",
+     "md_cap512-c69a473ad48ddb8f"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "loyalchiiina/dsh-agent-team-auto-orchestrator",
+    "rrf_score": 0.130952380952,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-39d879e1886df054"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "beihzb/dsh-notebook",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5266c850d2936b40",
+     "md_cap512-fd5e0b4544e7499f",
+     "md_cap512-a107cf237a954040"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Hercules-debug/dsh-flock",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-88c07b895d5bea4a"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "goecho/dsh-generation",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-99b8a26ce8f08e90"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Magica-Chen/dsh-preset-codex-claude",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5f9ffaedb88a111d"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "JohnXu22786/hooks-adapter",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d31cf76b1cf813e3"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "HunterXing/jev-judge",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-954f2362345c3304",
+     "md_cap512-c8ba5b0454e9138a"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "emiltsoi/dsh-fleet-mesh",
+    "rrf_score": 0.084685598377,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1afad09d903117c6",
+     "md_cap512-8d9d4d927abae3ee",
+     "md_cap512-a6c2df4bb42a4d8b"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "LinYanZhi/dsh-mesh",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e59954ba5b793c69",
+     "md_cap512-9fda95f92b0bfff6",
+     "md_cap512-aa064ee9eac98c63"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-c69a473ad48ddb8f",
+   "heading_path": "(preamble)",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "013b637163c48991c15b0341f582536e2870067ae32e0be3bbda7d3708869a2e",
+   "readme_path": "README.md",
+   "quote": "English | [中文](README.zh.md)\n\n# dsh-kernel-mesh\n\nDSH runs on one simple idea: **everything is a plugin**. Models, tools, subagents — plug them together however you like.\n\nSo we did exactly that: we turned four coding harnesses — **Kimi Code**, **Grok Build**, **OpenAI Codex**, and **MiniMax Mini-Agent** — into DSH plugins, bundled in this one package.\n\nThe payoff is simple: switch to a Kimi / Grok / Codex / MiniMax model inside DSH, and it's **no different** from opening each one's own CLI. Every model stays in the environment it knows best — main agent or subagent, it feels like coming home.\n\n",
+   "full_chars": 601,
+   "sent_chars": 601,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-67301f437c624511",
+   "heading_path": "dsh-kernel-mesh > What's inside",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#whats-inside",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "013b637163c48991c15b0341f582536e2870067ae32e0be3bbda7d3708869a2e",
+   "readme_path": "README.md",
+   "quote": "## What's inside\n\n- **L1 kernel routes** — `kimi-kernel` / `grok-kernel` / `codex-kernel` / `minimax-kernel`, registered as DSH model routes your main agent can switch to.\n- **L2 subagent recipes** — `kimi-agent` / `kimi-explore` / `kimi-plan`, `grok-agent` / `grok-explore` / `grok-plan`, `codex-agent` / `codex-explore` / `codex-worker` (each kernel's own subagent types; minimax has none upstream). Each recipe carries the vendor's own subagent prompt and tool whitelist, so a kernel subagent sees and uses exactly what that harness's subagent would — independent of the parent's preset.\n- **Three kernel tools** — `kernel_status`, `kernel_run`, `kernel_switch`.\n- **Four agent presets** — `codex-kernel`, `grok-kernel`, `kimi-kernel`, and `minimax-kernel` ship in this package's `presets/` directory. Copy them into the official user-preset root (`~/.dsh/.agent-presets/`) to make them appear in the preset picker (the official DSH CLI owns the shipped preset root, so a bundle cannot register extra roots).\n- **Vendor search tools, offered only when opted in** — `kimi_search` / `kimi_fetch` appear only if `dsh-kernel-kimi` is installed **and** a Moonshot credential exists; `grok_search` / `grok_fetch` appear only if `dsh-kernel-grok` is installed **and** a Grok OAuth credential exists. They stay separate tools (different corpora). Official `web_search` is DeepSeek's own search and is not a wrapper.\n\n",
+   "full_chars": 1412,
+   "sent_chars": 1412,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-047ca0e1afef62eb",
+   "heading_path": "dsh-kernel-mesh > Kernel matrix",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#kernel-matrix",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "013b637163c48991c15b0341f582536e2870067ae32e0be3bbda7d3708869a2e",
+   "readme_path": "README.md",
+   "quote": "## Kernel matrix\n\n| Kernel | Wire | Endpoint |\n| --- | --- | --- |\n| `kimi-kernel` | Anthropic Messages | `https://api.kimi.com/coding/v1/messages` (kimi-cli **1.49.0**: `max_tokens` clamped to remaining context; catalog includes `k3`) |\n| `grok-kernel` | Responses (proxy) | `https://cli-chat-proxy.grok.com/v1/responses` |\n| `codex-kernel` | Responses (custom) | your codex `base_url` + `/responses` |\n| `minimax-kernel` | Anthropic Messages (CN) | `https://api.minimaxi.com/anthropic/v1/messages` |\n\n### System prompts\n\nEach kernel plugin registers the vendor's upstream system prompt (tool names and\nruntime placeholders adapted to the DSH tool surface) as the agent's sole\nsystem-prompt section (`complete: true` + `suppressRuntimeContext()`), so a\nsession on a kernel sees ONLY that harness's prompt — not DSH's.\n\n",
+   "full_chars": 820,
+   "sent_chars": 820,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-d91be8bc7531293b",
+   "heading_path": "dsh-kernel-mesh > Kernel matrix > Fallback routes (opt-in)",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#fallback-routes-opt-in",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "013b637163c48991c15b0341f582536e2870067ae32e0be3bbda7d3708869a2e",
+   "readme_path": "README.md",
+   "quote": "### Fallback routes (opt-in)\n\nThe vendors have no fallback of their own, so by default each kernel uses its\nofficial API. If a kernel's own API is out of quota, set\n`DSH_KERNEL_USE_FALLBACK=1` to route the kernels through your existing\nsubscriptions instead:\n\n| Kernel | Fallback route | Model |\n| --- | --- | --- |\n| `kimi-kernel` | ollama | `kimi-k2.7-code` |\n| `grok-kernel` | ollama | `gpt-oss:120b` |\n| `codex-kernel` | opencode-go | `gpt-5.6-luna` |\n| `minimax-kernel` | ollama | `minimax-m3` |\n\nKeys are read from `~/.dsh/.credentials.yaml` (`OLLAMA_API_KEY`,\n`MY_OPENCODE_GO_API_KEY`). Leave `DSH_KERNEL_USE_FALLBACK` unset (or `0`) for\nthe official kernel APIs.\n\n",
+   "full_chars": 672,
+   "sent_chars": 672,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-bec4f1a7cd137c4a",
+   "heading_path": "dsh-kernel-mesh > Install",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "013b637163c48991c15b0341f582536e2870067ae32e0be3bbda7d3708869a2e",
+   "readme_path": "README.md",
+   "quote": "## Install\n\nInstall the bundle into your profile with the official plugin command. npm is preferred (prebuilt, no `allowBuilds`):\n\n```sh\ndsh plugin --profile web add dsh-kernel-mesh\n```\n\nGitHub also works, because this package ships `lib/` in the repository:\n\n```sh\ndsh plugin --profile web add github:oppnc/dsh-kernel-mesh\n```\n\n`dsh plugin` forwards to pnpm and reconciles `dsh.profile.bundles` automatically — this package declares `\"dsh\": { \"bundle\": { \"patch\": \"./cordis.patch.yml\" } }`, so it joins the profile's layer stack. Restart the profile afterwards:\n\n```sh\ndsh web\n```\n\nInstall the kernel surface plugins the presets reference (each is a plain plugin, installed as an inactive dependency and resolved by name from the preset rows):\n\n```sh\ndsh plugin --profile web add dsh-kernel-kimi dsh-kernel-grok dsh-kernel-codex dsh-kernel-minimax\n```\n\nInstall the four kernel agent presets by copying them from the installed mesh package into the official user-preset root:\n\n```sh\ndsh_home=\"${DSH_HOME:-$HOME/.dsh}\"\ncp -r \"$dsh_home/profiles/web/node_modules/dsh-kernel-mesh/presets/.\" \"$dsh_home/.agent-presets/\"\n```\n\nThen start a new session and pick the `codex-kernel`, `grok-kernel`, `kimi-kernel`, or `minimax-kernel` preset in the Web UI.\n\n## Usage\n\n```sh\nkernel_status                          # which kernels, L2 types, transports are registered\nkernel_run(kernel, type, task)         # fan a task out to a foreign kernel\nkernel_switch('kimi')                  # set the default model route for future sessions\n```\n\n| Kernel | `type` values |\n| --- | --- |\n| `kimi` | `coder`, `explore`, `plan` |\n| `grok` | `general`, `explore`, `plan` |\n| `codex` | `explore`, `worker` |\n| `minimax` | (none — no subagent tool upstream) |\n\n",
+   "full_chars": 1735,
+   "sent_chars": 1735,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-0df2c8c3c70ebd7e",
+   "heading_path": "dsh-kernel-mesh > Screenshots",
+   "repo_rank": 1,
+   "repo_slot": 5,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#screenshots",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "013b637163c48991c15b0341f582536e2870067ae32e0be3bbda7d3708869a2e",
+   "readme_path": "README.md",
+   "quote": "## Screenshots\n\nThe whole family on GitHub — every README has a one-tap language switch:\n\n<table>\n  <tr>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n</table>\n\nFull-size images live in [`docs/screenshots/`](docs/screenshots/).\n\n## License\n\nMIT — see [LICENSE](LICENSE).\n",
+   "full_chars": 332,
+   "sent_chars": 332,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 6,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "oppnc/dsh-kernel-mesh"
+  ],
+  "expanded_from_readme": 3,
+  "unique_after_dedupe": 6,
+  "selected": 6,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "oppnc/dsh-kernel-mesh"
+  ],
+  "sent_tokens": 1607,
+  "prompt_tokens": 2276,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] oppnc/dsh-kernel-mesh — (preamble)\nEnglish | [中文](README.zh.md)\n\n# dsh-kernel-mesh\n\nDSH runs on one simple idea: **everything is a plugin**. Models, tools, subagents — plug them together however you like.\n\nSo we did exactly that: we turned four coding harnesses — **Kimi Code**, **Grok Build**, **OpenAI Codex**, and **MiniMax Mini-Agent** — into DSH plugins, bundled in this one package.\n\nThe payoff is simple: switch to a Kimi / Grok / Codex / MiniMax model inside DSH, and it's **no different** from opening each one's own CLI. Every model stays in the environment it knows best — main agent or subagent, it feels like coming home.\n\n\n\n[2] oppnc/dsh-kernel-mesh — dsh-kernel-mesh > What's inside\n## What's inside\n\n- **L1 kernel routes** — `kimi-kernel` / `grok-kernel` / `codex-kernel` / `minimax-kernel`, registered as DSH model routes your main agent can switch to.\n- **L2 subagent recipes** — `kimi-agent` / `kimi-explore` / `kimi-plan`, `grok-agent` / `grok-explore` / `grok-plan`, `codex-agent` / `codex-explore` / `codex-worker` (each kernel's own subagent types; minimax has none upstream). Each recipe carries the vendor's own subagent prompt and tool whitelist, so a kernel subagent sees and uses exactly what that harness's subagent would — independent of the parent's preset.\n- **Three kernel tools** — `kernel_status`, `kernel_run`, `kernel_switch`.\n- **Four agent presets** — `codex-kernel`, `grok-kernel`, `kimi-kernel`, and `minimax-kernel` ship in this package's `presets/` directory. Copy them into the official user-preset root (`~/.dsh/.agent-presets/`) to make them appear in the preset picker (the official DSH CLI owns the shipped preset root, so a bundle cannot register extra roots).\n- **Vendor search tools, offered only when opted in** — `kimi_search` / `kimi_fetch` appear only if `dsh-kernel-kimi` is installed **and** a Moonshot credential exists; `grok_search` / `grok_fetch` appear only if `dsh-kernel-grok` is installed **and** a Grok OAuth credential exists. They stay separate tools (different corpora). Official `web_search` is DeepSeek's own search and is not a wrapper.\n\n\n\n[3] oppnc/dsh-kernel-mesh — dsh-kernel-mesh > Kernel matrix\n## Kernel matrix\n\n| Kernel | Wire | Endpoint |\n| --- | --- | --- |\n| `kimi-kernel` | Anthropic Messages | `https://api.kimi.com/coding/v1/messages` (kimi-cli **1.49.0**: `max_tokens` clamped to remaining context; catalog includes `k3`) |\n| `grok-kernel` | Responses (proxy) | `https://cli-chat-proxy.grok.com/v1/responses` |\n| `codex-kernel` | Responses (custom) | your codex `base_url` + `/responses` |\n| `minimax-kernel` | Anthropic Messages (CN) | `https://api.minimaxi.com/anthropic/v1/messages` |\n\n### System prompts\n\nEach kernel plugin registers the vendor's upstream system prompt (tool names and\nruntime placeholders adapted to the DSH tool surface) as the agent's sole\nsystem-prompt section (`complete: true` + `suppressRuntimeContext()`), so a\nsession on a kernel sees ONLY that harness's prompt — not DSH's.\n\n\n\n[4] oppnc/dsh-kernel-mesh — dsh-kernel-mesh > Kernel matrix > Fallback routes (opt-in)\n### Fallback routes (opt-in)\n\nThe vendors have no fallback of their own, so by default each kernel uses its\nofficial API. If a kernel's own API is out of quota, set\n`DSH_KERNEL_USE_FALLBACK=1` to route the kernels through your existing\nsubscriptions instead:\n\n| Kernel | Fallback route | Model |\n| --- | --- | --- |\n| `kimi-kernel` | ollama | `kimi-k2.7-code` |\n| `grok-kernel` | ollama | `gpt-oss:120b` |\n| `codex-kernel` | opencode-go | `gpt-5.6-luna` |\n| `minimax-kernel` | ollama | `minimax-m3` |\n\nKeys are read from `~/.dsh/.credentials.yaml` (`OLLAMA_API_KEY`,\n`MY_OPENCODE_GO_API_KEY`). Leave `DSH_KERNEL_USE_FALLBACK` unset (or `0`) for\nthe official kernel APIs.\n\n\n\n[5] oppnc/dsh-kernel-mesh — dsh-kernel-mesh > Install\n## Install\n\nInstall the bundle into your profile with the official plugin command. npm is preferred (prebuilt, no `allowBuilds`):\n\n```sh\ndsh plugin --profile web add dsh-kernel-mesh\n```\n\nGitHub also works, because this package ships `lib/` in the repository:\n\n```sh\ndsh plugin --profile web add github:oppnc/dsh-kernel-mesh\n```\n\n`dsh plugin` forwards to pnpm and reconciles `dsh.profile.bundles` automatically — this package declares `\"dsh\": { \"bundle\": { \"patch\": \"./cordis.patch.yml\" } }`, so it joins the profile's layer stack. Restart the profile afterwards:\n\n```sh\ndsh web\n```\n\nInstall the kernel surface plugins the presets reference (each is a plain plugin, installed as an inactive dependency and resolved by name from the preset rows):\n\n```sh\ndsh plugin --profile web add dsh-kernel-kimi dsh-kernel-grok dsh-kernel-codex dsh-kernel-minimax\n```\n\nInstall the four kernel agent presets by copying them from the installed mesh package into the official user-preset root:\n\n```sh\ndsh_home=\"${DSH_HOME:-$HOME/.dsh}\"\ncp -r \"$dsh_home/profiles/web/node_modules/dsh-kernel-mesh/presets/.\" \"$dsh_home/.agent-presets/\"\n```\n\nThen start a new session and pick the `codex-kernel`, `grok-kernel`, `kimi-kernel`, or `minimax-kernel` preset in the Web UI.\n\n## Usage\n\n```sh\nkernel_status                          # which kernels, L2 types, transports are registered\nkernel_run(kernel, type, task)         # fan a task out to a foreign kernel\nkernel_switch('kimi')                  # set the default model route for future sessions\n```\n\n| Kernel | `type` values |\n| --- | --- |\n| `kimi` | `coder`, `explore`, `plan` |\n| `grok` | `general`, `explore`, `plan` |\n| `codex` | `explore`, `worker` |\n| `minimax` | (none — no subagent tool upstream) |\n\n\n\n[6] oppnc/dsh-kernel-mesh — dsh-kernel-mesh > Screenshots\n## Screenshots\n\nThe whole family on GitHub — every README has a one-tap language switch:\n\n<table>\n  <tr>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n</table>\n\nFull-size images live in [`docs/screenshots/`](docs/screenshots/).\n\n## License\n\nMIT — see [LICENSE](LICENSE).\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Which four coding harnesses does dsh-kernel-mesh bundle, and what subagent types does each of those kernels expose?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2276
+ },
+ "generation": {
+  "text": "The `dsh-kernel-mesh` package bundles four coding harnesses: **Kimi Code**, **Grok Build**, **OpenAI Codex**, and **MiniMax Mini-Agent** [1].\n\nThe subagent types exposed by each kernel are as follows:\n*   **Kimi**: `coder`, `explore`, `plan` [5]\n*   **Grok**: `general`, `explore`, `plan` [5]\n*   **Codex**: `explore`, `worker` [5]\n*   **MiniMax**: None (no subagent types upstream) [5]",
+  "raw_text": "The `dsh-kernel-mesh` package bundles four coding harnesses: **Kimi Code**, **Grok Build**, **OpenAI Codex**, and **MiniMax Mini-Agent** [1].\n\nThe subagent types exposed by each kernel are as follows:\n*   **Kimi**: `coder`, `explore`, `plan` [5]\n*   **Grok**: `general`, `explore`, `plan` [5]\n*   **Codex**: `explore`, `worker` [5]\n*   **MiniMax**: None (no subagent types upstream) [5]",
+  "thinking": "",
+  "prompt_tokens": 2276,
+  "completion_tokens": 131,
+  "ttft_ms": 933.73,
+  "generation_ms": 10254.82,
+  "decode_ms": 9321.09,
+  "tokens_per_sec": 14.05,
+  "tokens_per_sec_incl_prefill": 12.77,
+  "finish_reason": "stop"
+ },
+ "answer": "The `dsh-kernel-mesh` package bundles four coding harnesses: **Kimi Code**, **Grok Build**, **OpenAI Codex**, and **MiniMax Mini-Agent** [1].\n\nThe subagent types exposed by each kernel are as follows:\n*   **Kimi**: `coder`, `explore`, `plan` [5]\n*   **Grok**: `general`, `explore`, `plan` [5]\n*   **Codex**: `explore`, `worker` [5]\n*   **MiniMax**: None (no subagent types upstream) [5]",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-c69a473ad48ddb8f",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-67301f437c624511",
+   "heading_path": "dsh-kernel-mesh > What's inside",
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#whats-inside",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-047ca0e1afef62eb",
+   "heading_path": "dsh-kernel-mesh > Kernel matrix",
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#kernel-matrix",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-d91be8bc7531293b",
+   "heading_path": "dsh-kernel-mesh > Kernel matrix > Fallback routes (opt-in)",
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#fallback-routes-opt-in",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-bec4f1a7cd137c4a",
+   "heading_path": "dsh-kernel-mesh > Install",
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#install",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "oppnc/dsh-kernel-mesh",
+   "chunk_id": "md_cap512-0df2c8c3c70ebd7e",
+   "heading_path": "dsh-kernel-mesh > Screenshots",
+   "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#screenshots",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "oppnc/dsh-kernel-mesh",
+    "chunk_id": "md_cap512-c69a473ad48ddb8f",
+    "heading_path": "(preamble)",
+    "citation_status": "head_only",
+    "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md"
+   },
+   {
+    "number": 5,
+    "repo": "oppnc/dsh-kernel-mesh",
+    "chunk_id": "md_cap512-bec4f1a7cd137c4a",
+    "heading_path": "dsh-kernel-mesh > Install",
+    "citation_status": "head_only",
+    "url": "https://github.com/oppnc/dsh-kernel-mesh/blob/HEAD/README.md#install"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   6
+  ],
+  "uncited_claims": [
+   "The subagent types exposed by each kernel are as follows:"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 103.138,
+  "evidence_ms": 22.86,
+  "generation_ms": 10254.82,
+  "ttft_ms": 933.73,
+  "end_to_end_ms": 10380.81,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:16:05Z",
+   "generation_ms": 10259.12,
+   "finish_reason": "stop",
+   "completion_tokens": 131
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:16:05Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:16:05Z"
+ }
+}

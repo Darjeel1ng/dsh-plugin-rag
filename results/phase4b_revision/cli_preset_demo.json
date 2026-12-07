@@ -1,0 +1,482 @@
+{
+  "phase": "4A",
+  "question": "How do I install nmindz/stupid-comments, and what does the 'stupid-comments check --json' command do?",
+  "question_language": "en",
+  "retrieval": {
+    "config": {
+      "weights": {
+        "bm25": 1.5,
+        "dense": 1.0
+      },
+      "rrf_k": 10,
+      "candidate_depth": 100,
+      "final_depth": 10,
+      "evidence_budget_per_repo": 3,
+      "selection": {
+        "weights": {
+          "bm25": 1.5,
+          "dense": 1.0
+        },
+        "rrf_k": 10,
+        "label": "bm25_x1.5",
+        "source": "HYBRID_SELECTION.json"
+      }
+    },
+    "timings": {
+      "bm25": {
+        "retrieve_ms": 8.994,
+        "encode_ms": 0.0,
+        "search_ms": 9.57
+      },
+      "dense": {
+        "retrieve_ms": 205.817,
+        "encode_ms": 183.553,
+        "search_ms": 22.382
+      },
+      "fusion_ms": 0.391,
+      "evidence_ms": 0.186,
+      "total_ms": 217.735
+    },
+    "retrieval_ms": 217.82,
+    "repos": [
+      {
+        "rank": 1,
+        "repo": "nmindz/stupid-comments",
+        "rrf_score": 0.227272727273,
+        "found_by": [
+          "bm25",
+          "dense"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-a65f739b72fd4c5f",
+          "md_cap512-1a5fb1f337fe32e3",
+          "md_cap512-de15c618119b4565"
+        ]
+      },
+      {
+        "rank": 2,
+        "repo": "furkancak1r/dsh-composer-plus",
+        "rrf_score": 0.137770897833,
+        "found_by": [
+          "bm25",
+          "dense"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-8307e19976cea13b",
+          "md_cap512-9cd6df21145d56c3",
+          "md_cap512-23a7a3da4f90b95f"
+        ]
+      },
+      {
+        "rank": 3,
+        "repo": "HanphoneJan/dsh-a2a",
+        "rrf_score": 0.125,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-a1dac89e1977a347"
+        ]
+      },
+      {
+        "rank": 4,
+        "repo": "TYEclipse/dsh-geodesy",
+        "rrf_score": 0.115384615385,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-40a7a6038f4f9083"
+        ]
+      },
+      {
+        "rank": 5,
+        "repo": "WJDdidi-1/dsh-plugin-toolkit",
+        "rrf_score": 0.107142857143,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-6333b226810dcf95",
+          "md_cap512-13045ca00d00fc06"
+        ]
+      },
+      {
+        "rank": 6,
+        "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+        "rrf_score": 0.1,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-6f59eeaf1ccbacaf",
+          "md_cap512-1f4f9cad665a0ca1"
+        ]
+      },
+      {
+        "rank": 7,
+        "repo": "7dgroup-ai/dsh-skill-7d-code-reviewer",
+        "rrf_score": 0.09375,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-b5aaab38dab45416",
+          "md_cap512-9c4584484061ab1f",
+          "md_cap512-608c8b66bb795c84"
+        ]
+      },
+      {
+        "rank": 8,
+        "repo": "btspoony/dsh-supervision",
+        "rrf_score": 0.088235294118,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-d399c811423426e7"
+        ]
+      },
+      {
+        "rank": 9,
+        "repo": "HusuSama/dsh-review-comments",
+        "rrf_score": 0.083333333333,
+        "found_by": [
+          "dense"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-2d8b14a5431cccb5",
+          "md_cap512-7637517789ea3d02",
+          "md_cap512-47ae7bab2d7be086"
+        ]
+      },
+      {
+        "rank": 10,
+        "repo": "dev-bravelo/dsh-hf-spaces",
+        "rrf_score": 0.083333333333,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-d21f0d74b6769050"
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "cite": 1,
+      "repo": "nmindz/stupid-comments",
+      "chunk_id": "md_cap512-69ce407184ddcfe8",
+      "heading_path": "stupid-comments",
+      "repo_rank": 1,
+      "repo_slot": 0,
+      "focused": true,
+      "origin": "expanded_readme",
+      "selection_score": null,
+      "url": "https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#stupid-comments",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "5adcc9b873a76501f8bb1891b73d64bb67d54552020339ac6b2e19b131457a8c",
+      "readme_path": "README.md",
+      "quote": "# stupid-comments\n\n**Runtime enforcement for your code comment policy.** A Rust CLI that parses what an LLM is about to write, checks it against *your* policy, and refuses the write when it violates. It ships as a plugin for [Claude Code](https://claude.com/claude-code), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [Pi](https://github.com/earendil-works/pi/tree/main/packages/coding-agent), and Pi's [oh-my-pi](https://github.com/can1357/oh-my-pi) fork (the `omp` TUI and [omp-web](https://github.com/ddallabenetta/omp-web)), off the same binary and the same rules.\n\n## The problem\n\nEvery model tier, at every reasoning level, eventually forgets your comment policy and starts writing `// Increment the counter` above `counter++`. That is an attention problem, and no amount of restating the rule in `CLAUDE.md` fixes it — the instruction is simply too far back in the context by the time the code gets written.\n\nSo this moves enforcement out of the prompt and into the runtime, re-injecting your policy text verbatim at the exact moment it matters.\n\nThe policy is never baked in. It is yours, it is prose, and it lives where you already keep it.\n\n",
+      "full_chars": 1174,
+      "sent_chars": 1174,
+      "truncated": false
+    },
+    {
+      "cite": 2,
+      "repo": "nmindz/stupid-comments",
+      "chunk_id": "md_cap512-de15c618119b4565",
+      "heading_path": "stupid-comments > Quick start",
+      "repo_rank": 1,
+      "repo_slot": 1,
+      "focused": true,
+      "origin": "retrieved",
+      "selection_score": null,
+      "url": "https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#quick-start",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "5adcc9b873a76501f8bb1891b73d64bb67d54552020339ac6b2e19b131457a8c",
+      "readme_path": "README.md",
+      "quote": "## Quick start\n\n```sh\ngit clone https://github.com/nmindz/stupid-comments && cd stupid-comments\nmake install\n```\n\nThen register the plugin with whichever harness you run. Inside Claude Code:\n\n```\n/plugin marketplace add nmindz/stupid-comments\n/plugin install stupid-comments@stupid-comments\n```\n\nOr, for DeepSeek Harness:\n\n```sh\ndsh plugin --profile tui add github:nmindz/stupid-comments\n```\n\nOr, for Pi:\n\n```sh\npi install git:github.com/nmindz/stupid-comments\n```\n\nOr, for oh-my-pi, which covers both the `omp` TUI and omp-web. omp's plugin installer runs [Bun](https://bun.sh), so `bun` must be on `PATH`:\n\n```sh\nomp plugin install github:nmindz/stupid-comments\n```\n\nFinally, add a `# Comments Policy` section to your agent memory — `~/.claude/CLAUDE.md`, `~/.dsh/AGENTS.md`, `~/.pi/agent/AGENTS.md`, or `~/.omp/agent/AGENTS.md` — in your own words, and confirm it was picked up:\n\n```sh\nstupid-comments policy\n```\n\nWithout that section and without a config file, the plugin stays completely silent. There is no default policy, because a default policy would be someone else's taste.\n\n## Table of contents\n\n- [How it works](#how-it-works)\n- [Installation](#installation)\n- [AI agent instructions](#ai-agent-instructions)\n- [Configuration](#configuration)\n- [Rules](#rules)\n- [CLI usage](#cli-usage)\n- [Slash commands](#slash-commands)\n- [Semantic judging](#semantic-judging)\n- [Escaping it](#escaping-it)\n- [Detecting evasion](#detecting-evasion)\n- [Languages](#languages)\n- [Development](#development)\n- [Known limits](#known-limits)\n- [Contributing](#contributing)\n- [License](#license)\n\n",
+      "full_chars": 1591,
+      "sent_chars": 1591,
+      "truncated": false
+    },
+    {
+      "cite": 3,
+      "repo": "nmindz/stupid-comments",
+      "chunk_id": "md_cap512-fc41a21dbc520e80",
+      "heading_path": "stupid-comments > How it works",
+      "repo_rank": 1,
+      "repo_slot": 2,
+      "focused": true,
+      "origin": "expanded_readme",
+      "selection_score": null,
+      "url": "https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#how-it-works",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "5adcc9b873a76501f8bb1891b73d64bb67d54552020339ac6b2e19b131457a8c",
+      "readme_path": "README.md",
+      "quote": "## How it works\n\nYour policy is read from the `# Comments Policy` section of your agent memory (any heading level, case-insensitive). That text is quoted verbatim in every rejection, never paraphrased. If no such section and no config file exist, the plugin does nothing at all and says nothing at all.\n\n**Memory is searched in a fixed order,** and the first file carrying the section wins: `$CLAUDE_CONFIG_DIR/CLAUDE.md` (default `~/.claude/CLAUDE.md`), then `$DSH_HOME/AGENTS.md` (default `~/.dsh/AGENTS.md`), then Pi's agent dir (`$PI_CODING_AGENT_DIR`, default `~/.pi/agent`), then omp's (`$PI_CODING_AGENT_DIR`, default `~/.omp/agent`), then `$AGENTS_HOME/AGENTS.md` (default `~/.agents/AGENTS.md`), then the nearest `CLAUDE.md` and `AGENTS.md` at or above the starting directory — the session's working directory for the plugins, the first path given to `check`. In Pi's agent dir the file read is the one Pi itself loads: the first of `AGENTS.override.md`, `AGENTS.md`, and `CLAUDE.md` that exists. The order is fixed rather than harness-derived on purpose: a machine running more than one must not get a different policy depending on which agent asked.\n\n**Enforcement is layered.** The pre-write gate catches Write/Edit/MultiEdit early, reconstructing the post-edit file in memory so rules see whole-file context while reporting only the lines the edit introduced. The stop gate is the real guarantee: it diffs the working tree and analyzes added lines only, which makes it indifferent to *how* the file was written — heredoc, `sed`, or a subagent all land in the same net.\n\n**Every harness runs the same engine.** Claude Code wires those gates through `PreToolUse`, `Stop`, and `SubagentStop`; DSH wires them through `tools/pre-execute`, `agent/turn-stopping`, and `subagent/end`; Pi wires them through `tool_call` and `agent_before_settle`; oh-my-pi runs the same extension, through `tool_call` and `session_stop`. Each adapter builds the identical JSON payload and hands it to the same binary, so a rule only ever exists in one place.\n\n",
+      "full_chars": 2047,
+      "sent_chars": 2047,
+      "truncated": false
+    },
+    {
+      "cite": 4,
+      "repo": "nmindz/stupid-comments",
+      "chunk_id": "md_cap512-996c790f0e9d4a39",
+      "heading_path": "stupid-comments > How it works",
+      "repo_rank": 1,
+      "repo_slot": 3,
+      "focused": true,
+      "origin": "expanded_readme",
+      "selection_score": null,
+      "url": "https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#how-it-works",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "5adcc9b873a76501f8bb1891b73d64bb67d54552020339ac6b2e19b131457a8c",
+      "readme_path": "README.md",
+      "quote": "**Nothing is judged until it is classified.** Every comment is sorted into `directive`, `license-header`, `doc-comment`, or `prose`, and only `prose` faces the ratio and redundancy rules. Lint pragmas, `go:build` lines, shebangs, SPDX headers, and JSDoc are structurally exempt rather than merely tolerated — and a pragma placed above a comment block never launders the block beneath it.\n\n**Deletion is not compliance.** A gate you can satisfy by removing the comment trains the model to write none at all, which inverts a policy that asks for *just enough* commenting. So findings name the offending span, demand a rewrite, and say outright that removing it does not count. Bulk deletion is legitimate on a legacy codebase, but only under `/stupid-comments:fix`, where a human is present and there is nothing to game.\n\n## Installation\n\nTwo pieces, installed separately and on purpose. The plugin never downloads or executes anything on your behalf — a marketplace plugin that silently fetches a remote binary is exactly the supply-chain pattern worth distrusting.\n\nRequires a Rust toolchain. Get one from <https://rustup.rs> if you have none.\n\n",
+      "full_chars": 1145,
+      "sent_chars": 1145,
+      "truncated": false
+    },
+    {
+      "cite": 5,
+      "repo": "nmindz/stupid-comments",
+      "chunk_id": "md_cap512-d9dbb2585c1de689",
+      "heading_path": "stupid-comments > Installation > 1. The CLI",
+      "repo_rank": 1,
+      "repo_slot": 4,
+      "focused": true,
+      "origin": "expanded_readme",
+      "selection_score": null,
+      "url": "https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#1-the-cli",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "5adcc9b873a76501f8bb1891b73d64bb67d54552020339ac6b2e19b131457a8c",
+      "readme_path": "README.md",
+      "quote": "### 1. The CLI\n\n**From a clone (recommended):**\n\n```sh\nmake install                        # installs to ~/.local/bin\nmake install ROOT=$HOME/.cargo      # or wherever your PATH points\n```\n\n`make install` runs the cargo command below, then reports what `command -v` actually resolves to and its version.\n\n**With cargo directly:**\n\n```sh\n# from a clone\ncargo install --path crates/stupid-comments --root ~/.local --force\n\n# or straight from git, without cloning\ncargo install --root ~/.local --git https://github.com/nmindz/stupid-comments stupid-comments\n```\n\nDrop `--root ~/.local` to use cargo's own default of `~/.cargo/bin`.\n\n> [!IMPORTANT]\n> Pick whichever directory is already on your `PATH`. The plugin decides whether to enforce by looking the binary up on `PATH`, so installing somewhere the shell cannot resolve leaves enforcement **permanently inert**. Confirm with `command -v stupid-comments`, not by checking that the file exists.\n\nVerify with `stupid-comments --version`.\n\n",
+      "full_chars": 988,
+      "sent_chars": 988,
+      "truncated": false
+    },
+    {
+      "cite": 6,
+      "repo": "nmindz/stupid-comments",
+      "chunk_id": "md_cap512-1bca84a95edc2899",
+      "heading_path": "stupid-comments > Rules",
+      "repo_rank": 1,
+      "repo_slot": 10,
+      "focused": true,
+      "origin": "expanded_readme",
+      "selection_score": null,
+      "url": "https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#rules",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "5adcc9b873a76501f8bb1891b73d64bb67d54552020339ac6b2e19b131457a8c",
+      "readme_path": "README.md",
+      "quote": "## Rules\n\n| Rule | Default severity | Fires when |\n| --- | --- | --- |\n| `banned-pattern` | block | A comment matches one of your `bannedPatterns` |\n| `prose-comment-too-long` | block | A prose block exceeds `maxProseCommentLines` |\n| `doc-comment-too-long` | warn | A doc comment exceeds `maxDocCommentLines` |\n| `comment-ratio` | block | Prose comments cover more than `maxCommentRatio` of the file |\n| `redundant-comment` | warn | A comment restates the code directly below it |\n| `semantic` | warn | The judge decides a comment has not earned its place |\n| `comments-removed` | warn | A file that had prose comments now has none |\n\nSeverities are ceilings, not floors: under `\"mode\": \"shadow\"` or `\"warn\"` every finding is downgraded, and findings recovered from a file whose grammar failed are always warn-only.\n\n",
+      "full_chars": 818,
+      "sent_chars": 818,
+      "truncated": false
+    }
+  ],
+  "evidence_stats": {
+    "strategy": "v1",
+    "candidates": 23,
+    "selection_policy": "named_repositories",
+    "named_repositories": [
+      "nmindz/stupid-comments"
+    ],
+    "expanded_from_readme": 20,
+    "unique_after_dedupe": 23,
+    "selected": 6,
+    "selected_repos": 1,
+    "dropped_duplicates": 0,
+    "dropped_budget": 10,
+    "truncated_blocks": 0,
+    "focused_repos": [
+      "nmindz/stupid-comments"
+    ],
+    "sent_tokens": 1956,
+    "prompt_tokens": 2589,
+    "prompt_budget": 2600,
+    "block_cap": 16
+  },
+  "selection_strategy": "v1",
+  "dropped": [
+    {
+      "chunk_id": "md_cap512-3d9747e27f6496ca",
+      "repo": "nmindz/stupid-comments",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "md_cap512-54ba4236f9e3870f",
+      "repo": "nmindz/stupid-comments",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "md_cap512-a65f739b72fd4c5f",
+      "repo": "nmindz/stupid-comments",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "md_cap512-27e6670899ef0056",
+      "repo": "nmindz/stupid-comments",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "md_cap512-dc095b99c6b17651",
+      "repo": "nmindz/stupid-comments",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "md_cap512-1a5fb1f337fe32e3",
+      "repo": "nmindz/stupid-comments",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "md_cap512-e59d36fa268ee1e1",
+      "repo": "nmindz/stupid-comments",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "md_cap512-0067e0a04a9432c7",
+      "repo": "nmindz/stupid-comments",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "md_cap512-8a262340d751e7ea",
+      "repo": "nmindz/stupid-comments",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "md_cap512-6c913cca50fa26bb",
+      "repo": "nmindz/stupid-comments",
+      "reason": "context_budget"
+    }
+  ],
+  "budget": {
+    "max_context_tokens": 2944,
+    "max_new_tokens": 280,
+    "prompt_safety_margin": 64,
+    "prompt_budget": 2600,
+    "max_chunk_tokens": 900,
+    "max_blocks": 12,
+    "max_blocks_named": 16,
+    "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+  },
+  "prompt": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+      },
+      {
+        "role": "user",
+        "content": "Reference passages:\n\n[1] nmindz/stupid-comments — stupid-comments\n# stupid-comments\n\n**Runtime enforcement for your code comment policy.** A Rust CLI that parses what an LLM is about to write, checks it against *your* policy, and refuses the write when it violates. It ships as a plugin for [Claude Code](https://claude.com/claude-code), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [Pi](https://github.com/earendil-works/pi/tree/main/packages/coding-agent), and Pi's [oh-my-pi](https://github.com/can1357/oh-my-pi) fork (the `omp` TUI and [omp-web](https://github.com/ddallabenetta/omp-web)), off the same binary and the same rules.\n\n## The problem\n\nEvery model tier, at every reasoning level, eventually forgets your comment policy and starts writing `// Increment the counter` above `counter++`. That is an attention problem, and no amount of restating the rule in `CLAUDE.md` fixes it — the instruction is simply too far back in the context by the time the code gets written.\n\nSo this moves enforcement out of the prompt and into the runtime, re-injecting your policy text verbatim at the exact moment it matters.\n\nThe policy is never baked in. It is yours, it is prose, and it lives where you already keep it.\n\n\n\n[2] nmindz/stupid-comments — stupid-comments > Quick start\n## Quick start\n\n```sh\ngit clone https://github.com/nmindz/stupid-comments && cd stupid-comments\nmake install\n```\n\nThen register the plugin with whichever harness you run. Inside Claude Code:\n\n```\n/plugin marketplace add nmindz/stupid-comments\n/plugin install stupid-comments@stupid-comments\n```\n\nOr, for DeepSeek Harness:\n\n```sh\ndsh plugin --profile tui add github:nmindz/stupid-comments\n```\n\nOr, for Pi:\n\n```sh\npi install git:github.com/nmindz/stupid-comments\n```\n\nOr, for oh-my-pi, which covers both the `omp` TUI and omp-web. omp's plugin installer runs [Bun](https://bun.sh), so `bun` must be on `PATH`:\n\n```sh\nomp plugin install github:nmindz/stupid-comments\n```\n\nFinally, add a `# Comments Policy` section to your agent memory — `~/.claude/CLAUDE.md`, `~/.dsh/AGENTS.md`, `~/.pi/agent/AGENTS.md`, or `~/.omp/agent/AGENTS.md` — in your own words, and confirm it was picked up:\n\n```sh\nstupid-comments policy\n```\n\nWithout that section and without a config file, the plugin stays completely silent. There is no default policy, because a default policy would be someone else's taste.\n\n## Table of contents\n\n- [How it works](#how-it-works)\n- [Installation](#installation)\n- [AI agent instructions](#ai-agent-instructions)\n- [Configuration](#configuration)\n- [Rules](#rules)\n- [CLI usage](#cli-usage)\n- [Slash commands](#slash-commands)\n- [Semantic judging](#semantic-judging)\n- [Escaping it](#escaping-it)\n- [Detecting evasion](#detecting-evasion)\n- [Languages](#languages)\n- [Development](#development)\n- [Known limits](#known-limits)\n- [Contributing](#contributing)\n- [License](#license)\n\n\n\n[3] nmindz/stupid-comments — stupid-comments > How it works\n## How it works\n\nYour policy is read from the `# Comments Policy` section of your agent memory (any heading level, case-insensitive). That text is quoted verbatim in every rejection, never paraphrased. If no such section and no config file exist, the plugin does nothing at all and says nothing at all.\n\n**Memory is searched in a fixed order,** and the first file carrying the section wins: `$CLAUDE_CONFIG_DIR/CLAUDE.md` (default `~/.claude/CLAUDE.md`), then `$DSH_HOME/AGENTS.md` (default `~/.dsh/AGENTS.md`), then Pi's agent dir (`$PI_CODING_AGENT_DIR`, default `~/.pi/agent`), then omp's (`$PI_CODING_AGENT_DIR`, default `~/.omp/agent`), then `$AGENTS_HOME/AGENTS.md` (default `~/.agents/AGENTS.md`), then the nearest `CLAUDE.md` and `AGENTS.md` at or above the starting directory — the session's working directory for the plugins, the first path given to `check`. In Pi's agent dir the file read is the one Pi itself loads: the first of `AGENTS.override.md`, `AGENTS.md`, and `CLAUDE.md` that exists. The order is fixed rather than harness-derived on purpose: a machine running more than one must not get a different policy depending on which agent asked.\n\n**Enforcement is layered.** The pre-write gate catches Write/Edit/MultiEdit early, reconstructing the post-edit file in memory so rules see whole-file context while reporting only the lines the edit introduced. The stop gate is the real guarantee: it diffs the working tree and analyzes added lines only, which makes it indifferent to *how* the file was written — heredoc, `sed`, or a subagent all land in the same net.\n\n**Every harness runs the same engine.** Claude Code wires those gates through `PreToolUse`, `Stop`, and `SubagentStop`; DSH wires them through `tools/pre-execute`, `agent/turn-stopping`, and `subagent/end`; Pi wires them through `tool_call` and `agent_before_settle`; oh-my-pi runs the same extension, through `tool_call` and `session_stop`. Each adapter builds the identical JSON payload and hands it to the same binary, so a rule only ever exists in one place.\n\n\n\n[4] nmindz/stupid-comments — stupid-comments > How it works\n**Nothing is judged until it is classified.** Every comment is sorted into `directive`, `license-header`, `doc-comment`, or `prose`, and only `prose` faces the ratio and redundancy rules. Lint pragmas, `go:build` lines, shebangs, SPDX headers, and JSDoc are structurally exempt rather than merely tolerated — and a pragma placed above a comment block never launders the block beneath it.\n\n**Deletion is not compliance.** A gate you can satisfy by removing the comment trains the model to write none at all, which inverts a policy that asks for *just enough* commenting. So findings name the offending span, demand a rewrite, and say outright that removing it does not count. Bulk deletion is legitimate on a legacy codebase, but only under `/stupid-comments:fix`, where a human is present and there is nothing to game.\n\n## Installation\n\nTwo pieces, installed separately and on purpose. The plugin never downloads or executes anything on your behalf — a marketplace plugin that silently fetches a remote binary is exactly the supply-chain pattern worth distrusting.\n\nRequires a Rust toolchain. Get one from <https://rustup.rs> if you have none.\n\n\n\n[5] nmindz/stupid-comments — stupid-comments > Installation > 1. The CLI\n### 1. The CLI\n\n**From a clone (recommended):**\n\n```sh\nmake install                        # installs to ~/.local/bin\nmake install ROOT=$HOME/.cargo      # or wherever your PATH points\n```\n\n`make install` runs the cargo command below, then reports what `command -v` actually resolves to and its version.\n\n**With cargo directly:**\n\n```sh\n# from a clone\ncargo install --path crates/stupid-comments --root ~/.local --force\n\n# or straight from git, without cloning\ncargo install --root ~/.local --git https://github.com/nmindz/stupid-comments stupid-comments\n```\n\nDrop `--root ~/.local` to use cargo's own default of `~/.cargo/bin`.\n\n> [!IMPORTANT]\n> Pick whichever directory is already on your `PATH`. The plugin decides whether to enforce by looking the binary up on `PATH`, so installing somewhere the shell cannot resolve leaves enforcement **permanently inert**. Confirm with `command -v stupid-comments`, not by checking that the file exists.\n\nVerify with `stupid-comments --version`.\n\n\n\n[6] nmindz/stupid-comments — stupid-comments > Rules\n## Rules\n\n| Rule | Default severity | Fires when |\n| --- | --- | --- |\n| `banned-pattern` | block | A comment matches one of your `bannedPatterns` |\n| `prose-comment-too-long` | block | A prose block exceeds `maxProseCommentLines` |\n| `doc-comment-too-long` | warn | A doc comment exceeds `maxDocCommentLines` |\n| `comment-ratio` | block | Prose comments cover more than `maxCommentRatio` of the file |\n| `redundant-comment` | warn | A comment restates the code directly below it |\n| `semantic` | warn | The judge decides a comment has not earned its place |\n| `comments-removed` | warn | A file that had prose comments now has none |\n\nSeverities are ceilings, not floors: under `\"mode\": \"shadow\"` or `\"warn\"` every finding is downgraded, and findings recovered from a file whose grammar failed are always warn-only.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: How do I install nmindz/stupid-comments, and what does the 'stupid-comments check --json' command do?\n\nAnswer with inline [n] citations:"
+      }
+    ],
+    "chars": 10511
+  },
+  "generation": {
+    "text": "To install `nmindz/stupid-comments`, you must have a Rust toolchain and run `make install` from a cloned repository, which installs the binary to `~/.local/bin` (or a custom `ROOT` directory) [2][5]. The plugin enforces policies by running a binary that must be resolvable on your `PATH`; if the binary cannot be found, enforcement remains inert [5].\n\nThe command `stupid-comments check --json` is not documented in the provided passages. The passages only describe the `stupid-comments policy` command for confirming the agent memory section was picked up [2] and `stupid-comments --version` for verifying the binary version [5]. They do not define the behavior or output format of a `check` command with a `--json` flag.",
+    "raw_text": "To install `nmindz/stupid-comments`, you must have a Rust toolchain and run `make install` from a cloned repository, which installs the binary to `~/.local/bin` (or a custom `ROOT` directory) [2][5]. The plugin enforces policies by running a binary that must be resolvable on your `PATH`; if the binary cannot be found, enforcement remains inert [5].\n\nThe command `stupid-comments check --json` is not documented in the provided passages. The passages only describe the `stupid-comments policy` command for confirming the agent memory section was picked up [2] and `stupid-comments --version` for verifying the binary version [5]. They do not define the behavior or output format of a `check` command with a `--json` flag.",
+    "thinking": "",
+    "prompt_tokens": 2589,
+    "completion_tokens": 168,
+    "ttft_ms": 1115.65,
+    "generation_ms": 11118.89,
+    "decode_ms": 10003.24,
+    "tokens_per_sec": 16.79,
+    "tokens_per_sec_incl_prefill": 15.11,
+    "finish_reason": "stop"
+  },
+  "checks": {
+    "citations": [
+      {
+        "number": 2,
+        "repo": "nmindz/stupid-comments",
+        "chunk_id": "md_cap512-de15c618119b4565",
+        "heading_path": "stupid-comments > Quick start",
+        "citation_status": "head_only",
+        "url": "https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#quick-start"
+      },
+      {
+        "number": 5,
+        "repo": "nmindz/stupid-comments",
+        "chunk_id": "md_cap512-d9dbb2585c1de689",
+        "heading_path": "stupid-comments > Installation > 1. The CLI",
+        "citation_status": "head_only",
+        "url": "https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#1-the-cli"
+      }
+    ],
+    "invalid_numbers": [],
+    "uncited_numbers": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "uncited_claims": [
+      "The plugin enforces policies by running a binary that must be resolvable on your `PATH`;",
+      "The command `stupid-comments check --json` is not documented in the provided passages.",
+      "They do not define the behavior or output format of a `check` command with a `--json` flag."
+    ],
+    "attribution_conflicts": [],
+    "shared_claims_single_source": [],
+    "unverified_identifiers": [],
+    "n_markers": 5,
+    "n_sentences": 6,
+    "cites_evidence": true,
+    "gap_statement": true
+  },
+  "final_answer": "To install `nmindz/stupid-comments`, you must have a Rust toolchain and run `make install` from a cloned repository, which installs the binary to `~/.local/bin` (or a custom `ROOT` directory) [2][5]. The plugin enforces policies by running a binary that must be resolvable on your `PATH`; if the binary cannot be found, enforcement remains inert [5].\n\nThe command `stupid-comments check --json` is not documented in the provided passages. The passages only describe the `stupid-comments policy` command for confirming the agent memory section was picked up [2] and `stupid-comments --version` for verifying the binary version [5]. They do not define the behavior or output format of a `check` command with a `--json` flag.\nSources\n[1] nmindz/stupid-comments — stupid-comments\n    https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#stupid-comments\n    citation_status=head_only  readme_sha256=5adcc9b873a7\n    \"# stupid-comments  **Runtime enforcement for your code comment policy.** A Rust CLI that parses what an LLM is about to write, checks it against *your* policy, and refuses the write when it violates. It ships as a plugin for [Claude Code](https://claude.com/cl …\"\n[2] nmindz/stupid-comments — stupid-comments > Quick start\n    https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#quick-start\n    citation_status=head_only  readme_sha256=5adcc9b873a7\n    \"## Quick start  ```sh git clone https://github.com/nmindz/stupid-comments && cd stupid-comments make install ```  Then register the plugin with whichever harness you run. Inside Claude Code:  ``` /plugin marketplace add nmindz/stupid-comments /plugin install s …\"\n[3] nmindz/stupid-comments — stupid-comments > How it works\n    https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#how-it-works\n    citation_status=head_only  readme_sha256=5adcc9b873a7\n    \"## How it works  Your policy is read from the `# Comments Policy` section of your agent memory (any heading level, case-insensitive). That text is quoted verbatim in every rejection, never paraphrased. If no such section and no config file exist, the plugin do …\"\n[4] nmindz/stupid-comments — stupid-comments > How it works\n    https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#how-it-works\n    citation_status=head_only  readme_sha256=5adcc9b873a7\n    \"**Nothing is judged until it is classified.** Every comment is sorted into `directive`, `license-header`, `doc-comment`, or `prose`, and only `prose` faces the ratio and redundancy rules. Lint pragmas, `go:build` lines, shebangs, SPDX headers, and JSDoc are st …\"\n[5] nmindz/stupid-comments — stupid-comments > Installation > 1. The CLI\n    https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#1-the-cli\n    citation_status=head_only  readme_sha256=5adcc9b873a7\n    \"### 1. The CLI  **From a clone (recommended):**  ```sh make install                        # installs to ~/.local/bin make install ROOT=$HOME/.cargo      # or wherever your PATH points ```  `make install` runs the cargo command below, then reports what `comman …\"\n[6] nmindz/stupid-comments — stupid-comments > Rules\n    https://github.com/nmindz/stupid-comments/blob/HEAD/README.md#rules\n    citation_status=head_only  readme_sha256=5adcc9b873a7\n    \"## Rules  | Rule | Default severity | Fires when | | --- | --- | --- | | `banned-pattern` | block | A comment matches one of your `bannedPatterns` | | `prose-comment-too-long` | block | A prose block exceeds `maxProseCommentLines` | | `doc-comment-too-long` |  …\"\nCitation check\n  resolved: [2] nmindz/stupid-comments, [5] nmindz/stupid-comments\n  passages never cited: [1, 3, 4, 6]\n  sentences without a citation: 3 / 6",
+  "timings": {
+    "retrieval_ms": 217.82,
+    "evidence_ms": 455.35,
+    "encoder_park_ms": 132.69,
+    "encoder_restore_ms": 127.1,
+    "vram_free_gb_after_park": 2.0,
+    "generation_ms": 11118.89,
+    "ttft_ms": 1115.65,
+    "end_to_end_ms": 12057.12
+  },
+  "model": {
+    "backend": "transformers",
+    "model": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "params_b": 4.206,
+    "dtype": "bfloat16",
+    "quantization": "none (bf16)",
+    "device": "NVIDIA GeForce RTX 5070",
+    "capability": "12.0",
+    "torch": "2.13.0+cu130",
+    "torch_cuda": "13.0",
+    "vram_free_gb_after_load": 0.43,
+    "vram_total_gb": 12.79,
+    "enable_thinking": false,
+    "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "loaded_offline": true,
+    "load_tokenizer_s": 0.6,
+    "load_model_s": 5.02,
+    "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "question_id": "q1",
+  "question_meta": {},
+  "load": {
+    "retriever_load_ms": 15440.6,
+    "model_load_ms": 5617.56,
+    "warmup": {
+      "ms": 16494.51,
+      "text": "READY",
+      "vram_free_gb_after_load": 1.95,
+      "note": "CUDA kernel warm-up + KV cache allocation; excluded from per-question latency"
+    },
+    "cold_start_included_in_timings": false
+  }
+}

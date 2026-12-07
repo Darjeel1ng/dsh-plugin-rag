@@ -1,0 +1,512 @@
+{
+ "question_id": "q-beginner-019",
+ "task_type": null,
+ "subtype": null,
+ "question": "Is there something that can `inspect <session-id>` for a seq gap and then `repair` it after writing a `.bak` file, without touching the session unless I pass `--apply`?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 90.314,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.825,
+    "encode_ms": 0.0,
+    "search_ms": 9.06
+   },
+   "dense": {
+    "retrieve_ms": 77.79,
+    "encode_ms": 56.368,
+    "search_ms": 21.139
+   },
+   "fusion_ms": 0.626,
+   "evidence_ms": 0.198,
+   "total_ms": 90.193
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "xiaoshenming/dsh-session-surgeon",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-377fca27d2261592",
+     "md_cap512-dd9b544c20e7f951",
+     "md_cap512-cc4b2608d2fcde8a"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "jsoncode/dsh-session-log-repair",
+    "rrf_score": 0.190476190476,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8eb7503c1748d14b",
+     "md_cap512-51ff9d31133650c9",
+     "md_cap512-e1de673fc3e9320c"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "Coprexist/dsh-session-recovery",
+    "rrf_score": 0.171428571429,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-787788e97ff369de",
+     "md_cap512-9ea5a4f6f4145a36",
+     "md_cap512-e9bdddde6d49b39f"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "chenzheshushi-commits/dsh-evolve",
+    "rrf_score": 0.166666666667,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bf58ff5325f937aa"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "stansz/dsh-session-delete",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-df5fd737233b208e",
+     "md_cap512-dc5f1b6377e54470"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "chunqing286/dsh-guard-degen",
+    "rrf_score": 0.095238095238,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5a7c13c1075018f2",
+     "md_cap512-a1d2269cd08d1287",
+     "md_cap512-772b799597dfdf3b"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "plumbkit/dsh-plumb-identity",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a3bef58dee2b616f"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "StabCut/dsh-edit-regenerate",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b469309b79125252"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9cd6df21145d56c3",
+     "md_cap512-23a7a3da4f90b95f",
+     "md_cap512-6c804f2336067211"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "WJDdidi-1/dsh-plugin-toolkit",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-df71af8ee7e92a15",
+     "md_cap512-a6179d4760fdca1c",
+     "md_cap512-2d84d49f4c1c5fd8"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "xiaoshenming/dsh-session-surgeon",
+   "chunk_id": "md_cap512-377fca27d2261592",
+   "heading_path": "dsh-session-surgeon > CLI",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/xiaoshenming/dsh-session-surgeon/blob/HEAD/README.md#cli",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e0103efc80e2127d9ed0d2c655baf95943d91388515b5a30ed8a5adc2c3090aa",
+   "readme_path": "README.md",
+   "quote": "## CLI\n\nNo `dsh web` required after the plugin (or this repo) is on disk:\n\n```bash\nnpx --yes github:xiaoshenming/dsh-session-surgeon scan\nnpx --yes github:xiaoshenming/dsh-session-surgeon inspect <session-id>\nnpx --yes github:xiaoshenming/dsh-session-surgeon repair <session-id>          # dry-run\nnpx --yes github:xiaoshenming/dsh-session-surgeon repair <session-id> --apply  # writes .bak.<utc> first\n```\n\nOr from a clone: `node bin/dsh-session-surgeon.mjs scan`.\n\nAgent tools after install: `session_scan` / `session_inspect` / `session_repair` (`apply` defaults to false).\n\n## Commands\n\n| command | meaning |\n|---|---|\n| `scan [root]` | list sessions + header health + orphan `.tmp` |\n| `inspect <id>` | decode every zstd frame, expand packed rows, report seq gaps / missing ids / dangling tool/call / steps after a closed turn |\n| `repair <id>` | default `--dry-run`; `--apply` rewrites after `.bak.<utc>` |\n| `compact <id> --keep-last-turns N` | drop earlier turns, renumber seqs from 0 and turns/steps from 1, shift the seq references that stay inside the slice; refuses (writes nothing) when a reference would point at a dropped event, or when the session has an inherited seed prefix |\n| `export <id>` | JSONL dump; redacts secrets unless `--no-redact` |\n| `index [root]` | session / parent / goal / health table |\n\n`--format text` prints a human table. Exit 0 on success, 2 on usage error, 1 on not-found / refuse.\n\n## What this is not\n\nNot a marketplace, not a token heatmap, not a memory plugin, not a Codex task store.\n\nDSH has **session id + optional same-session goal id**, not a Codex-style resumable task id. Copying the session ID is the closest everyday equivalent. See [docs/LEARNING-TASKS.md](./docs/LEARNING-TASKS.md).\n\n",
+   "full_chars": 1742,
+   "sent_chars": 1742,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "jsoncode/dsh-session-log-repair",
+   "chunk_id": "md_cap512-8eb7503c1748d14b",
+   "heading_path": "dsh-session-log-repair",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/jsoncode/dsh-session-log-repair/blob/HEAD/README.md#dsh-session-log-repair",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9151371d99dfd76644e2dc80db70b8ce249bfd8bc8f9a11131dda2f121f194d1",
+   "readme_path": "README.md",
+   "quote": "# dsh-session-log-repair\n\n<p align=\"center\">\n  \n</p>\n\n**dsh-session-log-repair** is a DeepSeek Harness (DSH) plugin that repairs session\nlogs whose **committed region has a `seq` collision** or a **torn trailing\nrecord** — the failures behind the Web GUI's `历史加载失败` / `failed to observe\nsession … corrupt session log: seq gap in committed region …` and `corrupt\nZstandard session log: complete frame contains a torn JSONL record`.\n\n- **One-click repair** — a footer button opens a dialog that scans every stored\n  session and repairs the corrupt ones, with per-session and repair-all actions\n- **Safe by construction** — refuses sessions that are live in this process,\n  re-checks the file (size + mtime) before publishing, backs up the original,\n  publishes atomically, then re-loads through the host backend\n- **Four surfaces** — Web GUI dialog, three model tools, the\n  `/dsh-session-log-repair` command, and a fenced HTTP route\n- **Ships its own skill** — installing the plugin registers the\n  `dsh-session-log-repair` skill (diagnosis doctrine + an offline script\n  toolkit that works even when DSH will not boot)\n- **Bilingual UI** — follows the host interface language (中文 / English)\n- **No build step** — the host half is plain ESM, the browser half is a\n  hand-written `__ModuleLoader__` bundle\n\n[中文文档](README.zh.md)\n\n",
+   "full_chars": 1327,
+   "sent_chars": 1327,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "Coprexist/dsh-session-recovery",
+   "chunk_id": "md_cap512-787788e97ff369de",
+   "heading_path": "dsh-session-recovery > 📦 Install as a dsh plugin",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Coprexist/dsh-session-recovery/blob/4f8b877fdc23e982c4e0d452e447b44bdd78b36e/README.md#install-as-a-dsh-plugin",
+   "citation_status": "pinned_commit",
+   "commit_sha": "4f8b877fdc23e982c4e0d452e447b44bdd78b36e",
+   "readme_sha256": "853aff985deaaac9dcb90ae1a6d4de594863447a3c47b7460367a4d04d949189",
+   "readme_path": "README.md",
+   "quote": "## 📦 Install as a dsh plugin\n\n> **Note**: primarily a recovery toolkit (scripts + manual); it also installs as a dsh plugin that adds the **`/session-repair` command to the web UI**.\n\nFrom a directory containing this repo (local install, no publish needed):\n\n```bash\ndsh plugin --profile web add file:/path/to/dsh-session-recovery\nsystemctl restart dsh-web\n```\n\nThen type in **any** session in the web UI:\n\n```\n/session-repair --dry-run              # analyze the current session (writes nothing)\n/session-repair <session-id-or-path>   # repair → writes .repaired + a backup\n/session-repair --apply <id>           # also replace the original file\n```\n\nBy default only a new `.repaired` file plus a backup are written; `--apply` overwrites the original (refused for the live session hosting the command — run it from another session). Restart `dsh-web` after applying.\n\nRequires **Node 24+** (`node:sqlite`, `node:zlib`).\n\n## 📖 Background\n\nDeepSeek Harness stores its data under `~/.dsh`:\n\n```\n~/.dsh/\n├── sessions/<workspace-encoded>/<session-id>/session.jsonl.zstd   # conversation log\n├── memory/memory.db                                               # dsh-mneme memory\n└── storages/workspace.json                                        # workspace registry\n```\n\nThe session log is a **concatenated stream of zstd frames — one frame per JSONL line** ([source](https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/session/session-persistence-jsonl)). That per-line framing is exactly what makes partial recovery possible: even if some frames are overwritten, the intact frames around them still decode independently.\n\n",
+   "full_chars": 1636,
+   "sent_chars": 1636,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "chenzheshushi-commits/dsh-evolve",
+   "chunk_id": "md_cap512-bf58ff5325f937aa",
+   "heading_path": "dsh-evolve > What's new in v0.5.2 > Repairing session logs written by v0.5.1 and earlier",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/chenzheshushi-commits/dsh-evolve/blob/3dc657a53f7073fd43f0e72f00e06d30badb5445/README.md#repairing-session-logs-written-by-v051-and-earlier",
+   "citation_status": "pinned_commit",
+   "commit_sha": "3dc657a53f7073fd43f0e72f00e06d30badb5445",
+   "readme_sha256": "bec4706342302eea5aaa0f23f4ded15d255aae6d386cafa7d1ec0517496c1418",
+   "readme_path": "README.md",
+   "quote": "### Repairing session logs written by v0.5.1 and earlier\n\n`scripts/repair-session-logs.mjs` rewrites the offending events in place. Stop the harness first, then:\n\n```bash\n# see what would change, without writing\nnode scripts/repair-session-logs.mjs --all ~/.dsh/sessions --dry\n\n# repair in place (each modified log is backed up to <file>.bak.<timestamp>)\nnode scripts/repair-session-logs.mjs --all ~/.dsh/sessions\n```\n\nRequires **Node ≥ 22** — it needs the zstd support in `node:zlib` that Node 20 lacks. Use the same runtime your harness runs on (e.g. `~/.local/node22/bin/node`).\n\nIt is safe to re-run: repairs are idempotent, event count and `seq` numbering are preserved exactly (a session log's `seq` is dense, so nothing is ever deleted — only rewritten), and the concatenated-zstd-frame container layout is kept intact. The script self-verifies its own product and refuses to write if anything is off.\n\nBesides the missing `summary`, it also repairs two unrelated refusals in the same pass, in case your logs have them: unknown historical event types written by other plugins (rewritten to a known no-op type, original payload preserved as text — note that DSH `0.1.5-rc.2` no longer accepts these even when marked `ignorable`), and `subagent/descriptor` events still on version 2.\n\n",
+   "full_chars": 1290,
+   "sent_chars": 1290,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "StabCut/dsh-edit-regenerate",
+   "chunk_id": "md_cap512-b469309b79125252",
+   "heading_path": "dsh-plugin-edit-regenerate > Troubleshooting",
+   "repo_rank": 8,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/StabCut/dsh-edit-regenerate/blob/HEAD/README.md#troubleshooting",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "343c116c31b2538e15c9ced5a0f08b094a54615e7cd87823678fbe8ac8203e12",
+   "readme_path": "README.md",
+   "quote": "## Troubleshooting\n\n**A forked conversation fails to reload after restarting DSH** (`SessionFormatUnsupportedError: ... unknown to this harness and not marked ignorable`)\n\nA fork copies the parent session's event log verbatim. If the parent contains events written by other plugins that this harness build does not recognize and that are not marked `ignorable` in their envelope — e.g. the `session/distill-review-request` event written by `@loserfox/distill` before its #5 fix — the forked log refuses to load after a restart (the parent session itself is affected the same way). The plugin releases that wrote those events have since stopped writing them, but logs that already contain them need a one-time migration: mark the offending events `ignorable: true`.\n\nRun the bundled repair script (stop DSH first):\n\n```bash\nnode scripts/repair-session-logs.mjs\n```\n\nIt discovers every `session.jsonl.zstd` under `$DSH_HOME/sessions` (default `~/.dsh/sessions`), marks the legacy events ignorable while preserving the rest of the log byte-for-byte, and backs each file up to `<file>.bak`. Pass explicit log paths for a targeted run, or `--dry-run` for a preview of what would change.\n\n## License\n\nMIT\n",
+   "full_chars": 1199,
+   "sent_chars": 1199,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 23,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 23,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1826,
+  "prompt_tokens": 2513,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-df5fd737233b208e",
+   "repo": "stansz/dsh-session-delete",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5a7c13c1075018f2",
+   "repo": "chunqing286/dsh-guard-degen",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a3bef58dee2b616f",
+   "repo": "plumbkit/dsh-plumb-identity",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9cd6df21145d56c3",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-df71af8ee7e92a15",
+   "repo": "WJDdidi-1/dsh-plugin-toolkit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-dd9b544c20e7f951",
+   "repo": "xiaoshenming/dsh-session-surgeon",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-51ff9d31133650c9",
+   "repo": "jsoncode/dsh-session-log-repair",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] xiaoshenming/dsh-session-surgeon — dsh-session-surgeon > CLI\n## CLI\n\nNo `dsh web` required after the plugin (or this repo) is on disk:\n\n```bash\nnpx --yes github:xiaoshenming/dsh-session-surgeon scan\nnpx --yes github:xiaoshenming/dsh-session-surgeon inspect <session-id>\nnpx --yes github:xiaoshenming/dsh-session-surgeon repair <session-id>          # dry-run\nnpx --yes github:xiaoshenming/dsh-session-surgeon repair <session-id> --apply  # writes .bak.<utc> first\n```\n\nOr from a clone: `node bin/dsh-session-surgeon.mjs scan`.\n\nAgent tools after install: `session_scan` / `session_inspect` / `session_repair` (`apply` defaults to false).\n\n## Commands\n\n| command | meaning |\n|---|---|\n| `scan [root]` | list sessions + header health + orphan `.tmp` |\n| `inspect <id>` | decode every zstd frame, expand packed rows, report seq gaps / missing ids / dangling tool/call / steps after a closed turn |\n| `repair <id>` | default `--dry-run`; `--apply` rewrites after `.bak.<utc>` |\n| `compact <id> --keep-last-turns N` | drop earlier turns, renumber seqs from 0 and turns/steps from 1, shift the seq references that stay inside the slice; refuses (writes nothing) when a reference would point at a dropped event, or when the session has an inherited seed prefix |\n| `export <id>` | JSONL dump; redacts secrets unless `--no-redact` |\n| `index [root]` | session / parent / goal / health table |\n\n`--format text` prints a human table. Exit 0 on success, 2 on usage error, 1 on not-found / refuse.\n\n## What this is not\n\nNot a marketplace, not a token heatmap, not a memory plugin, not a Codex task store.\n\nDSH has **session id + optional same-session goal id**, not a Codex-style resumable task id. Copying the session ID is the closest everyday equivalent. See [docs/LEARNING-TASKS.md](./docs/LEARNING-TASKS.md).\n\n\n\n[2] jsoncode/dsh-session-log-repair — dsh-session-log-repair\n# dsh-session-log-repair\n\n<p align=\"center\">\n  \n</p>\n\n**dsh-session-log-repair** is a DeepSeek Harness (DSH) plugin that repairs session\nlogs whose **committed region has a `seq` collision** or a **torn trailing\nrecord** — the failures behind the Web GUI's `历史加载失败` / `failed to observe\nsession … corrupt session log: seq gap in committed region …` and `corrupt\nZstandard session log: complete frame contains a torn JSONL record`.\n\n- **One-click repair** — a footer button opens a dialog that scans every stored\n  session and repairs the corrupt ones, with per-session and repair-all actions\n- **Safe by construction** — refuses sessions that are live in this process,\n  re-checks the file (size + mtime) before publishing, backs up the original,\n  publishes atomically, then re-loads through the host backend\n- **Four surfaces** — Web GUI dialog, three model tools, the\n  `/dsh-session-log-repair` command, and a fenced HTTP route\n- **Ships its own skill** — installing the plugin registers the\n  `dsh-session-log-repair` skill (diagnosis doctrine + an offline script\n  toolkit that works even when DSH will not boot)\n- **Bilingual UI** — follows the host interface language (中文 / English)\n- **No build step** — the host half is plain ESM, the browser half is a\n  hand-written `__ModuleLoader__` bundle\n\n[中文文档](README.zh.md)\n\n\n\n[3] Coprexist/dsh-session-recovery — dsh-session-recovery > 📦 Install as a dsh plugin\n## 📦 Install as a dsh plugin\n\n> **Note**: primarily a recovery toolkit (scripts + manual); it also installs as a dsh plugin that adds the **`/session-repair` command to the web UI**.\n\nFrom a directory containing this repo (local install, no publish needed):\n\n```bash\ndsh plugin --profile web add file:/path/to/dsh-session-recovery\nsystemctl restart dsh-web\n```\n\nThen type in **any** session in the web UI:\n\n```\n/session-repair --dry-run              # analyze the current session (writes nothing)\n/session-repair <session-id-or-path>   # repair → writes .repaired + a backup\n/session-repair --apply <id>           # also replace the original file\n```\n\nBy default only a new `.repaired` file plus a backup are written; `--apply` overwrites the original (refused for the live session hosting the command — run it from another session). Restart `dsh-web` after applying.\n\nRequires **Node 24+** (`node:sqlite`, `node:zlib`).\n\n## 📖 Background\n\nDeepSeek Harness stores its data under `~/.dsh`:\n\n```\n~/.dsh/\n├── sessions/<workspace-encoded>/<session-id>/session.jsonl.zstd   # conversation log\n├── memory/memory.db                                               # dsh-mneme memory\n└── storages/workspace.json                                        # workspace registry\n```\n\nThe session log is a **concatenated stream of zstd frames — one frame per JSONL line** ([source](https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/session/session-persistence-jsonl)). That per-line framing is exactly what makes partial recovery possible: even if some frames are overwritten, the intact frames around them still decode independently.\n\n\n\n[4] chenzheshushi-commits/dsh-evolve — dsh-evolve > What's new in v0.5.2 > Repairing session logs written by v0.5.1 and earlier\n### Repairing session logs written by v0.5.1 and earlier\n\n`scripts/repair-session-logs.mjs` rewrites the offending events in place. Stop the harness first, then:\n\n```bash\n# see what would change, without writing\nnode scripts/repair-session-logs.mjs --all ~/.dsh/sessions --dry\n\n# repair in place (each modified log is backed up to <file>.bak.<timestamp>)\nnode scripts/repair-session-logs.mjs --all ~/.dsh/sessions\n```\n\nRequires **Node ≥ 22** — it needs the zstd support in `node:zlib` that Node 20 lacks. Use the same runtime your harness runs on (e.g. `~/.local/node22/bin/node`).\n\nIt is safe to re-run: repairs are idempotent, event count and `seq` numbering are preserved exactly (a session log's `seq` is dense, so nothing is ever deleted — only rewritten), and the concatenated-zstd-frame container layout is kept intact. The script self-verifies its own product and refuses to write if anything is off.\n\nBesides the missing `summary`, it also repairs two unrelated refusals in the same pass, in case your logs have them: unknown historical event types written by other plugins (rewritten to a known no-op type, original payload preserved as text — note that DSH `0.1.5-rc.2` no longer accepts these even when marked `ignorable`), and `subagent/descriptor` events still on version 2.\n\n\n\n[5] StabCut/dsh-edit-regenerate — dsh-plugin-edit-regenerate > Troubleshooting\n## Troubleshooting\n\n**A forked conversation fails to reload after restarting DSH** (`SessionFormatUnsupportedError: ... unknown to this harness and not marked ignorable`)\n\nA fork copies the parent session's event log verbatim. If the parent contains events written by other plugins that this harness build does not recognize and that are not marked `ignorable` in their envelope — e.g. the `session/distill-review-request` event written by `@loserfox/distill` before its #5 fix — the forked log refuses to load after a restart (the parent session itself is affected the same way). The plugin releases that wrote those events have since stopped writing them, but logs that already contain them need a one-time migration: mark the offending events `ignorable: true`.\n\nRun the bundled repair script (stop DSH first):\n\n```bash\nnode scripts/repair-session-logs.mjs\n```\n\nIt discovers every `session.jsonl.zstd` under `$DSH_HOME/sessions` (default `~/.dsh/sessions`), marks the legacy events ignorable while preserving the rest of the log byte-for-byte, and backs each file up to `<file>.bak`. Pass explicit log paths for a targeted run, or `--dry-run` for a preview of what would change.\n\n## License\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Is there something that can `inspect <session-id>` for a seq gap and then `repair` it after writing a `.bak` file, without touching the session unless I pass `--apply`?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2513
+ },
+ "generation": {
+  "text": "Yes, **xiaoshenming/dsh-session-surgeon** provides the `inspect` command to identify seq gaps and the `repair` command to fix them while writing a backup file before applying changes.\n\n*   **Inspect**: The `inspect <session-id>` command decodes frames and reports seq gaps, missing IDs, and dangling records [1].\n*   **Repair**: The `repair <session-id>` command defaults to a dry-run (writing nothing) and writes a `.bak.<utc>` file first before rewriting the session if `--apply` is passed [1].\n*   **Workflow**: You can run `npx --yes github:xiaoshenming/dsh-session-surgeon inspect <session-id>` to find the issue, then run `npx --yes github:xiaoshenming/dsh-session-surgeon repair <session-id>` to see the changes without modifying the original session. To apply the fix, you must pass `--apply` [1].\n\nOther repositories mentioned also offer repair capabilities but with different interfaces or requirements:\n*   **jsoncode/dsh-session-log-repair** offers a \"One-click repair\" via a Web GUI dialog and model tools, but the description does not explicitly detail a CLI `inspect` command or the specific `--apply` flag behavior for writing a `.bak` file in the same manner as",
+  "raw_text": "Yes, **xiaoshenming/dsh-session-surgeon** provides the `inspect` command to identify seq gaps and the `repair` command to fix them while writing a backup file before applying changes.\n\n*   **Inspect**: The `inspect <session-id>` command decodes frames and reports seq gaps, missing IDs, and dangling records [1].\n*   **Repair**: The `repair <session-id>` command defaults to a dry-run (writing nothing) and writes a `.bak.<utc>` file first before rewriting the session if `--apply` is passed [1].\n*   **Workflow**: You can run `npx --yes github:xiaoshenming/dsh-session-surgeon inspect <session-id>` to find the issue, then run `npx --yes github:xiaoshenming/dsh-session-surgeon repair <session-id>` to see the changes without modifying the original session. To apply the fix, you must pass `--apply` [1].\n\nOther repositories mentioned also offer repair capabilities but with different interfaces or requirements:\n*   **jsoncode/dsh-session-log-repair** offers a \"One-click repair\" via a Web GUI dialog and model tools, but the description does not explicitly detail a CLI `inspect` command or the specific `--apply` flag behavior for writing a `.bak` file in the same manner as",
+  "thinking": "",
+  "prompt_tokens": 2513,
+  "completion_tokens": 280,
+  "ttft_ms": 1134.75,
+  "generation_ms": 24763.15,
+  "decode_ms": 23628.4,
+  "tokens_per_sec": 11.85,
+  "tokens_per_sec_incl_prefill": 11.31,
+  "finish_reason": "length"
+ },
+ "answer": "Yes, **xiaoshenming/dsh-session-surgeon** provides the `inspect` command to identify seq gaps and the `repair` command to fix them while writing a backup file before applying changes.\n\n*   **Inspect**: The `inspect <session-id>` command decodes frames and reports seq gaps, missing IDs, and dangling records [1].\n*   **Repair**: The `repair <session-id>` command defaults to a dry-run (writing nothing) and writes a `.bak.<utc>` file first before rewriting the session if `--apply` is passed [1].\n*   **Workflow**: You can run `npx --yes github:xiaoshenming/dsh-session-surgeon inspect <session-id>` to find the issue, then run `npx --yes github:xiaoshenming/dsh-session-surgeon repair <session-id>` to see the changes without modifying the original session. To apply the fix, you must pass `--apply` [1].\n\nOther repositories mentioned also offer repair capabilities but with different interfaces or requirements:\n*   **jsoncode/dsh-session-log-repair** offers a \"One-click repair\" via a Web GUI dialog and model tools, but the description does not explicitly detail a CLI `inspect` command or the specific `--apply` flag behavior for writing a `.bak` file in the same manner as",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "xiaoshenming/dsh-session-surgeon",
+   "chunk_id": "md_cap512-377fca27d2261592",
+   "heading_path": "dsh-session-surgeon > CLI",
+   "url": "https://github.com/xiaoshenming/dsh-session-surgeon/blob/HEAD/README.md#cli",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "jsoncode/dsh-session-log-repair",
+   "chunk_id": "md_cap512-8eb7503c1748d14b",
+   "heading_path": "dsh-session-log-repair",
+   "url": "https://github.com/jsoncode/dsh-session-log-repair/blob/HEAD/README.md#dsh-session-log-repair",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "Coprexist/dsh-session-recovery",
+   "chunk_id": "md_cap512-787788e97ff369de",
+   "heading_path": "dsh-session-recovery > 📦 Install as a dsh plugin",
+   "url": "https://github.com/Coprexist/dsh-session-recovery/blob/4f8b877fdc23e982c4e0d452e447b44bdd78b36e/README.md#install-as-a-dsh-plugin",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "chenzheshushi-commits/dsh-evolve",
+   "chunk_id": "md_cap512-bf58ff5325f937aa",
+   "heading_path": "dsh-evolve > What's new in v0.5.2 > Repairing session logs written by v0.5.1 and earlier",
+   "url": "https://github.com/chenzheshushi-commits/dsh-evolve/blob/3dc657a53f7073fd43f0e72f00e06d30badb5445/README.md#repairing-session-logs-written-by-v051-and-earlier",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "StabCut/dsh-edit-regenerate",
+   "chunk_id": "md_cap512-b469309b79125252",
+   "heading_path": "dsh-plugin-edit-regenerate > Troubleshooting",
+   "url": "https://github.com/StabCut/dsh-edit-regenerate/blob/HEAD/README.md#troubleshooting",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "xiaoshenming/dsh-session-surgeon",
+    "chunk_id": "md_cap512-377fca27d2261592",
+    "heading_path": "dsh-session-surgeon > CLI",
+    "citation_status": "head_only",
+    "url": "https://github.com/xiaoshenming/dsh-session-surgeon/blob/HEAD/README.md#cli"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "Yes, **xiaoshenming/dsh-session-surgeon** provides the `inspect` command to identify seq gaps and the `repair` command to fix them while writing a backup file before applying changes.",
+   "**Workflow**: You can run `npx --yes github:xiaoshenming/dsh-session-surgeon inspect <session-id>` to find the issue, then run `npx --yes github:xiaoshenming/dsh-session-surgeon repair <session-id>` to see the changes without modifying the ",
+   "Other repositories mentioned also offer repair capabilities but with different interfaces or requirements:",
+   "**jsoncode/dsh-session-log-repair** offers a \"One-click repair\" via a Web GUI dialog and model tools, but the description does not explicitly detail a CLI `inspect` command or the specific `--apply` flag behavior for writing a `.bak` file i"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 90.314,
+  "evidence_ms": 85.28,
+  "generation_ms": 24763.15,
+  "ttft_ms": 1134.75,
+  "end_to_end_ms": 24938.75,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:18:48Z",
+   "generation_ms": 24768.77,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:18:48Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:18:48Z"
+ }
+}

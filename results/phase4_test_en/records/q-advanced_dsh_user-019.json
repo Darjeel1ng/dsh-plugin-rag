@@ -1,0 +1,541 @@
+{
+ "question_id": "q-advanced_dsh_user-019",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want to cap the diff text sent to the model and the commits per history page — are `maxDiffChars` and `maxLogEntries` overrides in `cordis.patch.yml`, and what are their defaults?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 97.936,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.632,
+    "encode_ms": 0.0,
+    "search_ms": 10.077
+   },
+   "dense": {
+    "retrieve_ms": 84.455,
+    "encode_ms": 61.391,
+    "search_ms": 22.784
+   },
+   "fusion_ms": 0.442,
+   "evidence_ms": 0.281,
+   "total_ms": 97.806
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Wanghaoyihaoyi/dsh-git",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a88008fa366d117f",
+     "md_cap512-9dd62699f84dea60"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "mojiexuan/dsh-git",
+    "rrf_score": 0.208333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-156ca48d83258035"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "alanhaskey/dsh-gitmate",
+    "rrf_score": 0.151923076923,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-21fc2dc057b09134"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "qingyou002/dsh-git-commit",
+    "rrf_score": 0.131778058008,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c27ae9b44d3ca364",
+     "md_cap512-c2dc1fc13fe4aaf6"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Strepsiades2/dsh-book-reader",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8531c9f93861778e"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "studyzy/dsh-suggest-prompt",
+    "rrf_score": 0.101731601732,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ceea0b0e1d2fd48d",
+     "md_cap512-3a1dff4e3bc26703"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "vitas/dsh-codex-review",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-04c964ab05dd0f9b"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "William20100221/dsh-context-graph",
+    "rrf_score": 0.097037037037,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fccf34819399ad81",
+     "md_cap512-cbe8445744a8cc63"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "vilicvane/dsh-plugin-web-notify",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-56496c5e421cc58f"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "s3yf1337/dsh-easyvision",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-abcb047e2aa89590"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Wanghaoyihaoyi/dsh-git",
+   "chunk_id": "md_cap512-a88008fa366d117f",
+   "heading_path": "@wanghaoyihaoyi/dsh-git > Configuration",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Wanghaoyihaoyi/dsh-git/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "57e40e0a1889119dcfc375ad7b5319a3bc3232dbb393e845f5fe2c284a81fb0c",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nOptional overrides in your profile `cordis.patch.yml`:\n\n```yaml\n- id: git\n  config:\n    maxDiffChars: 4000     # cap on the diff text sent to the model (default 4000)\n    maxLogEntries: 2000    # max commits per page for the history graph (default 2000; scroll to load more)\n    provider: deepseek     # optional — pin the provider (defaults to the deployment model)\n    model: deepseek-chat   # optional — pin the model\n    reasoningEffort: off   # 'off' (default) disables thinking; 'high'/'max'/'default' passthrough\n    registryUrl: https://registry.npmjs.org  # optional — npm registry base for update checks (default npmjs.org)\n```\n\n",
+   "full_chars": 657,
+   "sent_chars": 657,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "alanhaskey/dsh-gitmate",
+   "chunk_id": "md_cap512-21fc2dc057b09134",
+   "heading_path": "GitMate > Configuration",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/alanhaskey/dsh-gitmate/blob/fd0b69db44dbbe371c214c841f59325f447173ac/README.md#configuration",
+   "citation_status": "pinned_commit",
+   "commit_sha": "fd0b69db44dbbe371c214c841f59325f447173ac",
+   "readme_sha256": "b4e9c01cf37f5d0773ea4e703a15c9aea58a6e9fce9685aeeef4e51b3a4088d1",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nSettings live in this plugin's own row in `cordis.patch.yml`, so they survive upgrades and stay visible on the Plugins page. Everything below is a button or a checkbox; there is nothing to type unless you want custom instructions.\n\n| Key | Default | Meaning |\n| --- | --- | --- |\n| `messageLanguage` | `auto` | Language of generated text: `auto` (follow the repository), `en`, `zh`. When unset or `auto`, the panel's own messages read as Chinese. |\n| `messageStyle` | `conventional` | `conventional` (`feat: …`) or `plain`. |\n| `messageTemplate` | — | Extra instructions, appended last so they override the defaults. |\n| `signoff` | `false` | Add a `Signed-off-by` trailer. |\n| `defaultBranch` | `main` | Branch created by *Initialise*. |\n| `maxPromptBytes` | `24000` | Diff text handed to the model per change set. |\n| `maxDiffBytes` | `80000` | Patch text a tool returns before truncating. |\n| `commandTimeoutMs` | `60000` | Per git command; network commands get four times this. |\n\n## Safety\n\n",
+   "full_chars": 1014,
+   "sent_chars": 1014,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "qingyou002/dsh-git-commit",
+   "chunk_id": "md_cap512-c27ae9b44d3ca364",
+   "heading_path": "dsh-git-commit > Configuration",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/qingyou002/dsh-git-commit/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "39133a37c92649806bb3ebde8657830989661011fe912f847f2242b96066bc86",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nEvery option is optional; defaults shown.\n\n| Option | Default | Meaning |\n| --- | --- | --- |\n| `timeoutMs` | `90000` | Deadline for the summarizing model call, in milliseconds. |\n| `maxDiffChars` | `48000` | The staged diff is truncated beyond this many characters — head plus tail with a marked gap — before it is sent. |\n| `maxTokens` | `2048` | Token ceiling for the summarizing call. |\n| `maxTitleChars` | `100` | Hard cap on the first line; a longer title is cut and suffixed with `...`. |\n| `maxBullets` | `12` | Maximum number of bullet lines kept from the reply. |\n\nOverride them in your profile patch layer:\n\n```yaml\n# ~/.dsh/profiles/web/cordis.patch.yml\n- id: dsh-git-commit\n  config:\n    timeoutMs: 60000\n```\n\n## Requirements\n\n- A DeepSeek Harness build providing `@deepseek-ai/dsh-commands`, `@deepseek-ai/dsh-llm` and `@deepseek-ai/dsh-util-values` — declared as `peerDependencies`, tested against `0.1.5-rc.3`.\n- Node.js ≥ 20.\n- `git` on `PATH`. The plugin shells out to the `git` binary and says so plainly when it is missing.\n- A model route configured in the session for AI-written messages; without one the local fallback still commits.\n\n",
+   "full_chars": 1176,
+   "sent_chars": 1176,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Strepsiades2/dsh-book-reader",
+   "chunk_id": "md_cap512-8531c9f93861778e",
+   "heading_path": "dsh-book-reader > Model tools",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Strepsiades2/dsh-book-reader/blob/HEAD/README.md#model-tools",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7704968e4381d74bbc4fd8f77fe61c797e0a08810966a48943cc461b47fea51b",
+   "readme_path": "README.md",
+   "quote": "## Model tools\n\n| Tool | Use it for | Cost |\n| --- | --- | --- |\n| `pdf_info` | Page count, printed↔physical page offset, outline/TOC | text, ~free |\n| `pdf_search` | Finding a phrase, theorem number, or figure caption. Tolerates quotes/LaTeX, hyphen and math-notation splits, with keyword fallbacks; body pages first; optional `pages` range | text, ~free |\n| `pdf_read_pages` | Reading chosen pages as text, optionally with page images | text ~free; images ~350–1024 tokens/page |\n\nExample prompts:\n\n> “What does chapter 5 of this book cover?” → `pdf_info` + `pdf_read_pages`\n> “Find where ‘singular value’ appears.” → `pdf_search`\n> “Search only chapter 7 (printed pp. 270–295) for ‘SVD’.” → `pdf_search` with `pages:\"270-295\"`\n> “Show me the formula in theorem 5.6.” → `pdf_read_pages` with images\n\nThe model decides when text is enough and when an image is worth it.\n\n## Configuration\n\nEvery key is optional and the defaults are safe. Common ones:\n\n- `rememberView` (default `true`) — remember page/zoom per book.\n- `maxPagesPerCall` (default `4`) — page cap per read call.\n- `defaultScale` (default `2.5`) — image render scale (~180 DPI).\n- `autoShare` (default `true`) — the AI position hint.\n\nThe full list with defaults is in [`cordis.patch.yml`](cordis.patch.yml).\n\n",
+   "full_chars": 1275,
+   "sent_chars": 1275,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "studyzy/dsh-suggest-prompt",
+   "chunk_id": "md_cap512-ceea0b0e1d2fd48d",
+   "heading_path": "dsh-suggest-prompt > Configuration > Configure the suggestion model in the WebUI (day-to-day)",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/studyzy/dsh-suggest-prompt/blob/HEAD/README.md#configure-the-suggestion-model-in-the-webui-day-to-day",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1fbf4c9d018df49a2ce10db22c32fb74c634f833425a6bb966e2f98a44a6df41",
+   "readme_path": "README.md",
+   "quote": "> The screenshot shows the pre-move Settings → Built-in plugins tab and is out of date (see [CHANGELOG.md](CHANGELOG.md): the Plugins-page form still needs a fresh screenshot).\n\n### Patch-layer fields (defaults ship with the bundle, overridable)\n\nThe following are provided with defaults by the bundle's own `cordis.patch.yml` and **normally need no changes**; to customize, override the same entry's `config` via `- insert:` in your profile patch layer (`~/.dsh/profiles/web/cordis.patch.yml`). `provider` / `model` / `acceptKey` are editable from the WebUI form on the Plugins page; the rest are **not** in the WebUI form:\n\n| Field | Meaning | Default |\n|---|---|---|\n| `maxInputBytes` | Maximum UTF-8 bytes in the final framed user prompt | `4096` |\n| `maxOutputTokens` | Suggestion output-token cap | `512` |\n| `timeoutMs` | End-to-end auxiliary request deadline (ms) | `60000` |\n| `maxRecentTurns` | Transcript tail keeps at most this many recent completed turns | `1` (only the last turn's user input + assistant final answer) |\n| `maxTranscriptChars` | Transcript character budget | `12000` |\n| `maxSuggestionChars` | Visible-character cap for the suggestion | `240` |\n| `provider` / `model` | Each independently overrides the matching member of the main request route; omitted members inherit the main route | inherited (also editable from the WebUI) |\n| `acceptKey` | Composer shortcut that adopts a displayed suggestion | `Tab` (recordable in the UI as `Alt+Slash`, `Ctrl+Enter`, ...) |\n\n> **On `maxOutputTokens`**: suggestion generation disables thinking by default (`reasoningEffort: off`), so reasoning does not consume the output budget; but a model that cannot turn thinking off (some pi-ai routes) falls back to a retry where thinking still spends budget — a small `maxOutputTokens` then ends the stream with `max-tokens` before any suggestion text is produced. Leave a generous budget (e.g. `512`) for such models.\n\n",
+   "full_chars": 1933,
+   "sent_chars": 1933,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 14,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 13,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 1,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1695,
+  "prompt_tokens": 2365,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-156ca48d83258035",
+   "repo": "mojiexuan/dsh-git",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-a88008fa366d117f"
+  },
+  {
+   "chunk_id": "md_cap512-04c964ab05dd0f9b",
+   "repo": "vitas/dsh-codex-review",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-fccf34819399ad81",
+   "repo": "William20100221/dsh-context-graph",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-56496c5e421cc58f",
+   "repo": "vilicvane/dsh-plugin-web-notify",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-abcb047e2aa89590",
+   "repo": "s3yf1337/dsh-easyvision",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9dd62699f84dea60",
+   "repo": "Wanghaoyihaoyi/dsh-git",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c2dc1fc13fe4aaf6",
+   "repo": "qingyou002/dsh-git-commit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3a1dff4e3bc26703",
+   "repo": "studyzy/dsh-suggest-prompt",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Wanghaoyihaoyi/dsh-git — @wanghaoyihaoyi/dsh-git > Configuration\n## Configuration\n\nOptional overrides in your profile `cordis.patch.yml`:\n\n```yaml\n- id: git\n  config:\n    maxDiffChars: 4000     # cap on the diff text sent to the model (default 4000)\n    maxLogEntries: 2000    # max commits per page for the history graph (default 2000; scroll to load more)\n    provider: deepseek     # optional — pin the provider (defaults to the deployment model)\n    model: deepseek-chat   # optional — pin the model\n    reasoningEffort: off   # 'off' (default) disables thinking; 'high'/'max'/'default' passthrough\n    registryUrl: https://registry.npmjs.org  # optional — npm registry base for update checks (default npmjs.org)\n```\n\n\n\n[2] alanhaskey/dsh-gitmate — GitMate > Configuration\n## Configuration\n\nSettings live in this plugin's own row in `cordis.patch.yml`, so they survive upgrades and stay visible on the Plugins page. Everything below is a button or a checkbox; there is nothing to type unless you want custom instructions.\n\n| Key | Default | Meaning |\n| --- | --- | --- |\n| `messageLanguage` | `auto` | Language of generated text: `auto` (follow the repository), `en`, `zh`. When unset or `auto`, the panel's own messages read as Chinese. |\n| `messageStyle` | `conventional` | `conventional` (`feat: …`) or `plain`. |\n| `messageTemplate` | — | Extra instructions, appended last so they override the defaults. |\n| `signoff` | `false` | Add a `Signed-off-by` trailer. |\n| `defaultBranch` | `main` | Branch created by *Initialise*. |\n| `maxPromptBytes` | `24000` | Diff text handed to the model per change set. |\n| `maxDiffBytes` | `80000` | Patch text a tool returns before truncating. |\n| `commandTimeoutMs` | `60000` | Per git command; network commands get four times this. |\n\n## Safety\n\n\n\n[3] qingyou002/dsh-git-commit — dsh-git-commit > Configuration\n## Configuration\n\nEvery option is optional; defaults shown.\n\n| Option | Default | Meaning |\n| --- | --- | --- |\n| `timeoutMs` | `90000` | Deadline for the summarizing model call, in milliseconds. |\n| `maxDiffChars` | `48000` | The staged diff is truncated beyond this many characters — head plus tail with a marked gap — before it is sent. |\n| `maxTokens` | `2048` | Token ceiling for the summarizing call. |\n| `maxTitleChars` | `100` | Hard cap on the first line; a longer title is cut and suffixed with `...`. |\n| `maxBullets` | `12` | Maximum number of bullet lines kept from the reply. |\n\nOverride them in your profile patch layer:\n\n```yaml\n# ~/.dsh/profiles/web/cordis.patch.yml\n- id: dsh-git-commit\n  config:\n    timeoutMs: 60000\n```\n\n## Requirements\n\n- A DeepSeek Harness build providing `@deepseek-ai/dsh-commands`, `@deepseek-ai/dsh-llm` and `@deepseek-ai/dsh-util-values` — declared as `peerDependencies`, tested against `0.1.5-rc.3`.\n- Node.js ≥ 20.\n- `git` on `PATH`. The plugin shells out to the `git` binary and says so plainly when it is missing.\n- A model route configured in the session for AI-written messages; without one the local fallback still commits.\n\n\n\n[4] Strepsiades2/dsh-book-reader — dsh-book-reader > Model tools\n## Model tools\n\n| Tool | Use it for | Cost |\n| --- | --- | --- |\n| `pdf_info` | Page count, printed↔physical page offset, outline/TOC | text, ~free |\n| `pdf_search` | Finding a phrase, theorem number, or figure caption. Tolerates quotes/LaTeX, hyphen and math-notation splits, with keyword fallbacks; body pages first; optional `pages` range | text, ~free |\n| `pdf_read_pages` | Reading chosen pages as text, optionally with page images | text ~free; images ~350–1024 tokens/page |\n\nExample prompts:\n\n> “What does chapter 5 of this book cover?” → `pdf_info` + `pdf_read_pages`\n> “Find where ‘singular value’ appears.” → `pdf_search`\n> “Search only chapter 7 (printed pp. 270–295) for ‘SVD’.” → `pdf_search` with `pages:\"270-295\"`\n> “Show me the formula in theorem 5.6.” → `pdf_read_pages` with images\n\nThe model decides when text is enough and when an image is worth it.\n\n## Configuration\n\nEvery key is optional and the defaults are safe. Common ones:\n\n- `rememberView` (default `true`) — remember page/zoom per book.\n- `maxPagesPerCall` (default `4`) — page cap per read call.\n- `defaultScale` (default `2.5`) — image render scale (~180 DPI).\n- `autoShare` (default `true`) — the AI position hint.\n\nThe full list with defaults is in [`cordis.patch.yml`](cordis.patch.yml).\n\n\n\n[5] studyzy/dsh-suggest-prompt — dsh-suggest-prompt > Configuration > Configure the suggestion model in the WebUI (day-to-day)\n> The screenshot shows the pre-move Settings → Built-in plugins tab and is out of date (see [CHANGELOG.md](CHANGELOG.md): the Plugins-page form still needs a fresh screenshot).\n\n### Patch-layer fields (defaults ship with the bundle, overridable)\n\nThe following are provided with defaults by the bundle's own `cordis.patch.yml` and **normally need no changes**; to customize, override the same entry's `config` via `- insert:` in your profile patch layer (`~/.dsh/profiles/web/cordis.patch.yml`). `provider` / `model` / `acceptKey` are editable from the WebUI form on the Plugins page; the rest are **not** in the WebUI form:\n\n| Field | Meaning | Default |\n|---|---|---|\n| `maxInputBytes` | Maximum UTF-8 bytes in the final framed user prompt | `4096` |\n| `maxOutputTokens` | Suggestion output-token cap | `512` |\n| `timeoutMs` | End-to-end auxiliary request deadline (ms) | `60000` |\n| `maxRecentTurns` | Transcript tail keeps at most this many recent completed turns | `1` (only the last turn's user input + assistant final answer) |\n| `maxTranscriptChars` | Transcript character budget | `12000` |\n| `maxSuggestionChars` | Visible-character cap for the suggestion | `240` |\n| `provider` / `model` | Each independently overrides the matching member of the main request route; omitted members inherit the main route | inherited (also editable from the WebUI) |\n| `acceptKey` | Composer shortcut that adopts a displayed suggestion | `Tab` (recordable in the UI as `Alt+Slash`, `Ctrl+Enter`, ...) |\n\n> **On `maxOutputTokens`**: suggestion generation disables thinking by default (`reasoningEffort: off`), so reasoning does not consume the output budget; but a model that cannot turn thinking off (some pi-ai routes) falls back to a retry where thinking still spends budget — a small `maxOutputTokens` then ends the stream with `max-tokens` before any suggestion text is produced. Leave a generous budget (e.g. `512`) for such models.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want to cap the diff text sent to the model and the commits per history page — are `maxDiffChars` and `maxLogEntries` overrides in `cordis.patch.yml`, and what are their defaults?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2365
+ },
+ "generation": {
+  "text": "Yes, `maxDiffChars` and `maxLogEntries` are overrides in `cordis.patch.yml` for the `wanghaoyihaoyi/dsh-git` repository.\n\nFor `wanghaoyihaoyi/dsh-git`:\n- `maxDiffChars`: Default is `4000` [1].\n- `maxLogEntries`: Default is `2000` [1].\n\nThe provided passages do not mention `maxDiffChars` or `maxLogEntries` for the `alanhaskey/dsh-gitmate` repository, only `maxPromptBytes` and `maxDiffBytes` [2]. The `qingyou002/dsh-git-commit` repository uses `maxDiffChars` with a default of `48000`, but it does not define `maxLogEntries` [3].",
+  "raw_text": "Yes, `maxDiffChars` and `maxLogEntries` are overrides in `cordis.patch.yml` for the `wanghaoyihaoyi/dsh-git` repository.\n\nFor `wanghaoyihaoyi/dsh-git`:\n- `maxDiffChars`: Default is `4000` [1].\n- `maxLogEntries`: Default is `2000` [1].\n\nThe provided passages do not mention `maxDiffChars` or `maxLogEntries` for the `alanhaskey/dsh-gitmate` repository, only `maxPromptBytes` and `maxDiffBytes` [2]. The `qingyou002/dsh-git-commit` repository uses `maxDiffChars` with a default of `48000`, but it does not define `maxLogEntries` [3].",
+  "thinking": "",
+  "prompt_tokens": 2365,
+  "completion_tokens": 176,
+  "ttft_ms": 1038.5,
+  "generation_ms": 12547.13,
+  "decode_ms": 11508.63,
+  "tokens_per_sec": 15.29,
+  "tokens_per_sec_incl_prefill": 14.03,
+  "finish_reason": "stop"
+ },
+ "answer": "Yes, `maxDiffChars` and `maxLogEntries` are overrides in `cordis.patch.yml` for the `wanghaoyihaoyi/dsh-git` repository.\n\nFor `wanghaoyihaoyi/dsh-git`:\n- `maxDiffChars`: Default is `4000` [1].\n- `maxLogEntries`: Default is `2000` [1].\n\nThe provided passages do not mention `maxDiffChars` or `maxLogEntries` for the `alanhaskey/dsh-gitmate` repository, only `maxPromptBytes` and `maxDiffBytes` [2]. The `qingyou002/dsh-git-commit` repository uses `maxDiffChars` with a default of `48000`, but it does not define `maxLogEntries` [3].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Wanghaoyihaoyi/dsh-git",
+   "chunk_id": "md_cap512-a88008fa366d117f",
+   "heading_path": "@wanghaoyihaoyi/dsh-git > Configuration",
+   "url": "https://github.com/Wanghaoyihaoyi/dsh-git/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "alanhaskey/dsh-gitmate",
+   "chunk_id": "md_cap512-21fc2dc057b09134",
+   "heading_path": "GitMate > Configuration",
+   "url": "https://github.com/alanhaskey/dsh-gitmate/blob/fd0b69db44dbbe371c214c841f59325f447173ac/README.md#configuration",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "qingyou002/dsh-git-commit",
+   "chunk_id": "md_cap512-c27ae9b44d3ca364",
+   "heading_path": "dsh-git-commit > Configuration",
+   "url": "https://github.com/qingyou002/dsh-git-commit/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "Strepsiades2/dsh-book-reader",
+   "chunk_id": "md_cap512-8531c9f93861778e",
+   "heading_path": "dsh-book-reader > Model tools",
+   "url": "https://github.com/Strepsiades2/dsh-book-reader/blob/HEAD/README.md#model-tools",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "studyzy/dsh-suggest-prompt",
+   "chunk_id": "md_cap512-ceea0b0e1d2fd48d",
+   "heading_path": "dsh-suggest-prompt > Configuration > Configure the suggestion model in the WebUI (day-to-day)",
+   "url": "https://github.com/studyzy/dsh-suggest-prompt/blob/HEAD/README.md#configure-the-suggestion-model-in-the-webui-day-to-day",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Wanghaoyihaoyi/dsh-git",
+    "chunk_id": "md_cap512-a88008fa366d117f",
+    "heading_path": "@wanghaoyihaoyi/dsh-git > Configuration",
+    "citation_status": "head_only",
+    "url": "https://github.com/Wanghaoyihaoyi/dsh-git/blob/HEAD/README.md#configuration"
+   },
+   {
+    "number": 2,
+    "repo": "alanhaskey/dsh-gitmate",
+    "chunk_id": "md_cap512-21fc2dc057b09134",
+    "heading_path": "GitMate > Configuration",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/alanhaskey/dsh-gitmate/blob/fd0b69db44dbbe371c214c841f59325f447173ac/README.md#configuration"
+   },
+   {
+    "number": 3,
+    "repo": "qingyou002/dsh-git-commit",
+    "chunk_id": "md_cap512-c27ae9b44d3ca364",
+    "heading_path": "dsh-git-commit > Configuration",
+    "citation_status": "head_only",
+    "url": "https://github.com/qingyou002/dsh-git-commit/blob/HEAD/README.md#configuration"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "Yes, `maxDiffChars` and `maxLogEntries` are overrides in `cordis.patch.yml` for the `wanghaoyihaoyi/dsh-git` repository."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "The provided passages do not mention `maxDiffChars` or `maxLogEntries` for the `alanhaskey/dsh-gitmate` repository, only `maxPromptBytes` and `maxDiffBytes` [2].",
+    "identifiers": [
+     "maxDiffChars",
+     "maxLogEntries"
+    ],
+    "cited_numbers": [
+     2
+    ]
+   },
+   {
+    "sentence": "The `qingyou002/dsh-git-commit` repository uses `maxDiffChars` with a default of `48000`, but it does not define `maxLogEntries` [3].",
+    "identifiers": [
+     "maxLogEntries"
+    ],
+    "cited_numbers": [
+     3
+    ]
+   }
+  ],
+  "n_markers": 4,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 97.936,
+  "evidence_ms": 52.91,
+  "generation_ms": 12547.13,
+  "ttft_ms": 1038.5,
+  "end_to_end_ms": 12697.98,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:15:27Z",
+   "generation_ms": 12551.86,
+   "finish_reason": "stop",
+   "completion_tokens": 176
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:15:27Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:15:27Z"
+ }
+}

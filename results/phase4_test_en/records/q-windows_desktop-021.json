@@ -1,0 +1,450 @@
+{
+ "question_id": "q-windows_desktop-021",
+ "task_type": null,
+ "subtype": null,
+ "question": "Do I need to add the research-core peer as well when installing dsh-dataset-card, and how do I confirm the row is really in my profile?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 87.045,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.847,
+    "encode_ms": 0.0,
+    "search_ms": 11.063
+   },
+   "dense": {
+    "retrieve_ms": 73.349,
+    "encode_ms": 51.359,
+    "search_ms": 21.772
+   },
+   "fusion_ms": 0.414,
+   "evidence_ms": 0.203,
+   "total_ms": 86.949
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "PerryLink/dsh-dataset-card",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3a4d812aef2a04f5",
+     "md_cap512-3e70c7ca56c13dbb",
+     "md_cap512-a2820d3e9ccd85ea"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Noob-stupid/dsh-connection-card-host",
+    "rrf_score": 0.146634615385,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2d4949c244fa9f82",
+     "md_cap512-56a45772bd41031d",
+     "md_cap512-656b2c8314ea600b"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "d-ouyang/dsh-plugin-stack-curator",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-58c0c6d8ab016af7"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "luzhengyangtx/dsh-telegram-duty",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bbb8a525638d6523"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Relvato/dsh-plugin-relvato",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-04224ea9044b4032"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "xiamubumu/dsh-context-reclaim",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-045d15e1bcfb5cc6",
+     "md_cap512-71d127d94acac1a9"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2bca9f37c5c1e70f",
+     "md_cap512-23a7a3da4f90b95f",
+     "md_cap512-6c804f2336067211"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "suis077/dsh-companion",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5923e5d0c5f332f2",
+     "md_cap512-5046924b3087e9e7",
+     "md_cap512-827bba14707b406d"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "wxxb789/dsh-raven-research",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b666b53fca346f55",
+     "md_cap512-a0a97cd7805b86b6"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Henta111/dsh-more-models-thinking-level",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-edf9aff87c2885ab"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "PerryLink/dsh-dataset-card",
+   "chunk_id": "md_cap512-a2820d3e9ccd85ea",
+   "heading_path": "dsh-dataset-card",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/PerryLink/dsh-dataset-card/blob/HEAD/README.md#dsh-dataset-card",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0b6cb2d66df20b86ac74325cbcd7cefb59c87eff9dfefff1566e000166f7d0a7",
+   "readme_path": "README.md",
+   "quote": "# dsh-dataset-card\n\n**Publish the dataset with a Datasheet — and know where the personal data is before you do.**\n\n*Profiles CSV/TSV/JSON/JSONL with a row cap, flags PII-like columns by name and redacted value patterns, refuses to store raw rows as evidence, and exports a Datasheet-style card with missing-section warnings.*\n\nEnglish · [简体中文](README-zh.md)\n\n## What it does\n\n- **`dataset_inspect`** — bounded read of `.csv`/`.tsv`/`.json`/`.jsonl`: column names, inferred types, missingness, sampled cardinality, and PII findings from column names and value patterns (email, phone, national ID, IPv4, name/address/DOB/IP columns). License and ethics statements are inputs; their absence becomes an issue.\n- **`dataset_pii`** — groups the redacted findings by kind and risk and gives the next action (de-identify, restrict, record consent).\n- **`dataset_card`** — Datasheet-style card: Motivation, Composition (column table), Collection, Preprocessing, Uses, Distribution, Maintenance; missing sections are listed and become SARIF warnings.\n\n## Privacy design (deliberate)\n\n- **Raw values never enter the output.** PII evidence is redacted at the pattern level (`***@***.***`, `1**********`, `*****************`).\n- **Raw rows never enter the evidence store.** The REP evidence is the *analysis JSON*; the dataset is represented by a sha256 artifact only.\n- **The scan is a sample, not an audit.** A clean scan is not proof of anonymity; k-anonymity, linkage and free-text fields are out of scope.\n\n## What it does not do\n\n- **No re-identification or linkage testing.**\n- **No image/PDF/text-corpus datasets** — tabular only.\n- **No Excel/Parquet.** Convert to CSV first.\n- **No statistical disclosure control** (generalisation, noise, k-anonymity).\n- **No licence enforcement.** It records what you declare.\n\n",
+   "full_chars": 1810,
+   "sent_chars": 1810,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "PerryLink/dsh-dataset-card",
+   "chunk_id": "md_cap512-3e70c7ca56c13dbb",
+   "heading_path": "dsh-dataset-card > Checks",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/PerryLink/dsh-dataset-card/blob/HEAD/README.md#checks",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0b6cb2d66df20b86ac74325cbcd7cefb59c87eff9dfefff1566e000166f7d0a7",
+   "readme_path": "README.md",
+   "quote": "## Checks\n\n| Code | Severity | Meaning |\n|---|---|---|\n| `no_license` | warning | no license declared |\n| `pii_without_ethics` | error | PII-like columns but no ethics/consent statement |\n| `duplicate_columns` | warning | duplicate header names |\n| `scan_truncated` | info | row cap reached (profile is a sample) |\n| `no_rows` | warning | header but no data rows |\n| `no_columns` | error | nothing parsed |\n\n## Tools\n\n### `dataset_inspect`\n\n`{ path, label?, license?, ethics?, persist? }` → `{ ok, inspection, evidenceId?, recordPath? }`.\n\n### `dataset_pii`\n\n`{ inspection }` → `{ ok, summary: { risk, byKind, findings, recommendations } }`.\n\n### `dataset_card`\n\n`{ inspection, title?, description?, creators?, license?, ethics?, doi?, motivation?, composition?, collection?, preprocessing?, uses?, distribution?, maintenance? }` → `{ ok, card, markdown, sarif }`.\n\n### Error codes\n\n`INVALID_INPUT` · `NOT_FOUND` · `PATH_ESCAPE` · `NOT_A_FILE` · `TOO_LARGE` · `UNSUPPORTED_FORMAT` · `PARSE_ERROR` · `STORE_ERROR`\n\n",
+   "full_chars": 1014,
+   "sent_chars": 1014,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "PerryLink/dsh-dataset-card",
+   "chunk_id": "md_cap512-3a4d812aef2a04f5",
+   "heading_path": "dsh-dataset-card > Compatibility & install",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/PerryLink/dsh-dataset-card/blob/HEAD/README.md#compatibility-install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0b6cb2d66df20b86ac74325cbcd7cefb59c87eff9dfefff1566e000166f7d0a7",
+   "readme_path": "README.md",
+   "quote": "## Compatibility & install\n\n| | |\n|---|---|\n| DeepSeek Harness | **`dsh-v0.2.1-rc.5`** (verified 2026-11-08); peer `>=0.2.1-0 <0.3.0 \\|\\| >=0.2.2-0 <0.3.0` |\n| Node | `^22.19.0 \\|\\| >=24.9.0` (tested `24.22.1`), ESM only |\n| Peers | `@perrylink/dsh-research-core ^0.1.0`, `@deepseek-ai/cordis ^4.0.5-alpha.1`, `@deepseek-ai/dsh-tools`, `@deepseek-ai/schemastery ^3.18.5-alpha.1` |\n| Runtime dependencies | **zero** |\n\n```sh\ndsh plugin --profile <name> add @perrylink/dsh-research-core dsh-dataset-card\ndsh --profile <name> --dump-config | grep dsh-dataset-card\n```\n\n## Configuration\n\n| Key | Default | Meaning |\n|---|---|---|\n| `enabled` | `true` | `false` mounts nothing |\n| `root` | `.dataset-card` | store/record root |\n| `workspaceRoot` | `process.cwd()` | dataset paths must resolve inside it |\n| `maxBytes` | `20971520` | file cap (fails, never truncates) |\n| `maxRows` | `10000` | rows scanned for the profile |\n| `persist` | `true` | store the analysis (not rows) as REP evidence |\n\n## Security boundaries\n\n- Read-only on the dataset; writes only under `root`.\n- `realpath` containment; unsupported extensions rejected before reading.\n- The evidence snapshot is the analysis JSON; a test asserts the record text does not contain fixture PII.\n- Values are only ever used for pattern matching; they are not logged.\n\n",
+   "full_chars": 1322,
+   "sent_chars": 1322,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "PerryLink/dsh-dataset-card",
+   "chunk_id": "md_cap512-b6a878837732df4d",
+   "heading_path": "dsh-dataset-card > Evaluation",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/PerryLink/dsh-dataset-card/blob/HEAD/README.md#evaluation",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0b6cb2d66df20b86ac74325cbcd7cefb59c87eff9dfefff1566e000166f7d0a7",
+   "readme_path": "README.md",
+   "quote": "## Evaluation\n\n**13 tests**: quoted CSV parsing (embedded commas, escaped quotes, newlines), type inference, column profiling and missingness, PII detection by column name and value pattern with a no-leak assertion, missing-license and PII-without-ethics issues, JSON/TSV parsing, row-cap truncation, runtime (record validity, analysis-only evidence, sha256 data artifact), traversal/unsupported/oversize/parse-error/shape rejection, malformed-inspection tool guards, tool schemas, inspect→pii→card end to end, failure branches, package contract.\n\nNo benchmark is claimed: this is a rule-based profiler; its correctness is the redaction and the checks, both pinned by fixtures.\n\n## Known limitations (v0.1)\n\n- PII detection is pattern-based; names in free-text columns, addresses without keywords and linked quasi-identifiers can be missed.\n- Cardinality is sampled over the scan window, not the full dataset.\n- CSV parsing assumes one header row and no type metadata.\n- The card never verifies the claims you write into it.\n\n## License\n\nApache-2.0. No third-party runtime code.\n",
+   "full_chars": 1079,
+   "sent_chars": 1079,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 4,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "PerryLink/dsh-dataset-card"
+  ],
+  "expanded_from_readme": 1,
+  "unique_after_dedupe": 4,
+  "selected": 4,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "PerryLink/dsh-dataset-card"
+  ],
+  "sent_tokens": 1448,
+  "prompt_tokens": 2064,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] PerryLink/dsh-dataset-card — dsh-dataset-card\n# dsh-dataset-card\n\n**Publish the dataset with a Datasheet — and know where the personal data is before you do.**\n\n*Profiles CSV/TSV/JSON/JSONL with a row cap, flags PII-like columns by name and redacted value patterns, refuses to store raw rows as evidence, and exports a Datasheet-style card with missing-section warnings.*\n\nEnglish · [简体中文](README-zh.md)\n\n## What it does\n\n- **`dataset_inspect`** — bounded read of `.csv`/`.tsv`/`.json`/`.jsonl`: column names, inferred types, missingness, sampled cardinality, and PII findings from column names and value patterns (email, phone, national ID, IPv4, name/address/DOB/IP columns). License and ethics statements are inputs; their absence becomes an issue.\n- **`dataset_pii`** — groups the redacted findings by kind and risk and gives the next action (de-identify, restrict, record consent).\n- **`dataset_card`** — Datasheet-style card: Motivation, Composition (column table), Collection, Preprocessing, Uses, Distribution, Maintenance; missing sections are listed and become SARIF warnings.\n\n## Privacy design (deliberate)\n\n- **Raw values never enter the output.** PII evidence is redacted at the pattern level (`***@***.***`, `1**********`, `*****************`).\n- **Raw rows never enter the evidence store.** The REP evidence is the *analysis JSON*; the dataset is represented by a sha256 artifact only.\n- **The scan is a sample, not an audit.** A clean scan is not proof of anonymity; k-anonymity, linkage and free-text fields are out of scope.\n\n## What it does not do\n\n- **No re-identification or linkage testing.**\n- **No image/PDF/text-corpus datasets** — tabular only.\n- **No Excel/Parquet.** Convert to CSV first.\n- **No statistical disclosure control** (generalisation, noise, k-anonymity).\n- **No licence enforcement.** It records what you declare.\n\n\n\n[2] PerryLink/dsh-dataset-card — dsh-dataset-card > Checks\n## Checks\n\n| Code | Severity | Meaning |\n|---|---|---|\n| `no_license` | warning | no license declared |\n| `pii_without_ethics` | error | PII-like columns but no ethics/consent statement |\n| `duplicate_columns` | warning | duplicate header names |\n| `scan_truncated` | info | row cap reached (profile is a sample) |\n| `no_rows` | warning | header but no data rows |\n| `no_columns` | error | nothing parsed |\n\n## Tools\n\n### `dataset_inspect`\n\n`{ path, label?, license?, ethics?, persist? }` → `{ ok, inspection, evidenceId?, recordPath? }`.\n\n### `dataset_pii`\n\n`{ inspection }` → `{ ok, summary: { risk, byKind, findings, recommendations } }`.\n\n### `dataset_card`\n\n`{ inspection, title?, description?, creators?, license?, ethics?, doi?, motivation?, composition?, collection?, preprocessing?, uses?, distribution?, maintenance? }` → `{ ok, card, markdown, sarif }`.\n\n### Error codes\n\n`INVALID_INPUT` · `NOT_FOUND` · `PATH_ESCAPE` · `NOT_A_FILE` · `TOO_LARGE` · `UNSUPPORTED_FORMAT` · `PARSE_ERROR` · `STORE_ERROR`\n\n\n\n[3] PerryLink/dsh-dataset-card — dsh-dataset-card > Compatibility & install\n## Compatibility & install\n\n| | |\n|---|---|\n| DeepSeek Harness | **`dsh-v0.2.1-rc.5`** (verified 2026-11-08); peer `>=0.2.1-0 <0.3.0 \\|\\| >=0.2.2-0 <0.3.0` |\n| Node | `^22.19.0 \\|\\| >=24.9.0` (tested `24.22.1`), ESM only |\n| Peers | `@perrylink/dsh-research-core ^0.1.0`, `@deepseek-ai/cordis ^4.0.5-alpha.1`, `@deepseek-ai/dsh-tools`, `@deepseek-ai/schemastery ^3.18.5-alpha.1` |\n| Runtime dependencies | **zero** |\n\n```sh\ndsh plugin --profile <name> add @perrylink/dsh-research-core dsh-dataset-card\ndsh --profile <name> --dump-config | grep dsh-dataset-card\n```\n\n## Configuration\n\n| Key | Default | Meaning |\n|---|---|---|\n| `enabled` | `true` | `false` mounts nothing |\n| `root` | `.dataset-card` | store/record root |\n| `workspaceRoot` | `process.cwd()` | dataset paths must resolve inside it |\n| `maxBytes` | `20971520` | file cap (fails, never truncates) |\n| `maxRows` | `10000` | rows scanned for the profile |\n| `persist` | `true` | store the analysis (not rows) as REP evidence |\n\n## Security boundaries\n\n- Read-only on the dataset; writes only under `root`.\n- `realpath` containment; unsupported extensions rejected before reading.\n- The evidence snapshot is the analysis JSON; a test asserts the record text does not contain fixture PII.\n- Values are only ever used for pattern matching; they are not logged.\n\n\n\n[4] PerryLink/dsh-dataset-card — dsh-dataset-card > Evaluation\n## Evaluation\n\n**13 tests**: quoted CSV parsing (embedded commas, escaped quotes, newlines), type inference, column profiling and missingness, PII detection by column name and value pattern with a no-leak assertion, missing-license and PII-without-ethics issues, JSON/TSV parsing, row-cap truncation, runtime (record validity, analysis-only evidence, sha256 data artifact), traversal/unsupported/oversize/parse-error/shape rejection, malformed-inspection tool guards, tool schemas, inspect→pii→card end to end, failure branches, package contract.\n\nNo benchmark is claimed: this is a rule-based profiler; its correctness is the redaction and the checks, both pinned by fixtures.\n\n## Known limitations (v0.1)\n\n- PII detection is pattern-based; names in free-text columns, addresses without keywords and linked quasi-identifiers can be missed.\n- Cardinality is sampled over the scan window, not the full dataset.\n- CSV parsing assumes one header row and no type metadata.\n- The card never verifies the claims you write into it.\n\n## License\n\nApache-2.0. No third-party runtime code.\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Do I need to add the research-core peer as well when installing dsh-dataset-card, and how do I confirm the row is really in my profile?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2064
+ },
+ "generation": {
+  "text": "Yes, you must add the research-core peer when installing `dsh-dataset-card`. The installation command requires specifying `@perrylink/dsh-research-core` as a peer dependency: `dsh plugin --profile <name> add @perrylink/dsh-research-core dsh-dataset-card` [3].\n\nTo confirm the row is in your profile, you can check the configuration dump for the plugin settings, specifically the `maxRows` limit which defaults to `10000` [3]. The `dataset_inspect` tool performs a bounded read up to this row cap; if the `scan_truncated` warning appears, it indicates the row cap was reached [2]. The evidence for the profile is stored as an analysis JSON (not raw rows) under the `root` directory (default `.dataset-card`), and the tool asserts that the record text does not contain fixture PII, ensuring only pattern-matched findings are logged [3].",
+  "raw_text": "Yes, you must add the research-core peer when installing `dsh-dataset-card`. The installation command requires specifying `@perrylink/dsh-research-core` as a peer dependency: `dsh plugin --profile <name> add @perrylink/dsh-research-core dsh-dataset-card` [3].\n\nTo confirm the row is in your profile, you can check the configuration dump for the plugin settings, specifically the `maxRows` limit which defaults to `10000` [3]. The `dataset_inspect` tool performs a bounded read up to this row cap; if the `scan_truncated` warning appears, it indicates the row cap was reached [2]. The evidence for the profile is stored as an analysis JSON (not raw rows) under the `root` directory (default `.dataset-card`), and the tool asserts that the record text does not contain fixture PII, ensuring only pattern-matched findings are logged [3].",
+  "thinking": "",
+  "prompt_tokens": 2064,
+  "completion_tokens": 201,
+  "ttft_ms": 882.13,
+  "generation_ms": 13655.13,
+  "decode_ms": 12773.0,
+  "tokens_per_sec": 15.74,
+  "tokens_per_sec_incl_prefill": 14.72,
+  "finish_reason": "stop"
+ },
+ "answer": "Yes, you must add the research-core peer when installing `dsh-dataset-card`. The installation command requires specifying `@perrylink/dsh-research-core` as a peer dependency: `dsh plugin --profile <name> add @perrylink/dsh-research-core dsh-dataset-card` [3].\n\nTo confirm the row is in your profile, you can check the configuration dump for the plugin settings, specifically the `maxRows` limit which defaults to `10000` [3]. The `dataset_inspect` tool performs a bounded read up to this row cap; if the `scan_truncated` warning appears, it indicates the row cap was reached [2]. The evidence for the profile is stored as an analysis JSON (not raw rows) under the `root` directory (default `.dataset-card`), and the tool asserts that the record text does not contain fixture PII, ensuring only pattern-matched findings are logged [3].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "PerryLink/dsh-dataset-card",
+   "chunk_id": "md_cap512-a2820d3e9ccd85ea",
+   "heading_path": "dsh-dataset-card",
+   "url": "https://github.com/PerryLink/dsh-dataset-card/blob/HEAD/README.md#dsh-dataset-card",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "PerryLink/dsh-dataset-card",
+   "chunk_id": "md_cap512-3e70c7ca56c13dbb",
+   "heading_path": "dsh-dataset-card > Checks",
+   "url": "https://github.com/PerryLink/dsh-dataset-card/blob/HEAD/README.md#checks",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "PerryLink/dsh-dataset-card",
+   "chunk_id": "md_cap512-3a4d812aef2a04f5",
+   "heading_path": "dsh-dataset-card > Compatibility & install",
+   "url": "https://github.com/PerryLink/dsh-dataset-card/blob/HEAD/README.md#compatibility-install",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "PerryLink/dsh-dataset-card",
+   "chunk_id": "md_cap512-b6a878837732df4d",
+   "heading_path": "dsh-dataset-card > Evaluation",
+   "url": "https://github.com/PerryLink/dsh-dataset-card/blob/HEAD/README.md#evaluation",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "PerryLink/dsh-dataset-card",
+    "chunk_id": "md_cap512-3a4d812aef2a04f5",
+    "heading_path": "dsh-dataset-card > Compatibility & install",
+    "citation_status": "head_only",
+    "url": "https://github.com/PerryLink/dsh-dataset-card/blob/HEAD/README.md#compatibility-install"
+   },
+   {
+    "number": 2,
+    "repo": "PerryLink/dsh-dataset-card",
+    "chunk_id": "md_cap512-3e70c7ca56c13dbb",
+    "heading_path": "dsh-dataset-card > Checks",
+    "citation_status": "head_only",
+    "url": "https://github.com/PerryLink/dsh-dataset-card/blob/HEAD/README.md#checks"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   4
+  ],
+  "uncited_claims": [
+   "Yes, you must add the research-core peer when installing `dsh-dataset-card`.",
+   "The `dataset_inspect` tool performs a bounded read up to this row cap;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 87.045,
+  "evidence_ms": 19.66,
+  "generation_ms": 13655.13,
+  "ttft_ms": 882.13,
+  "end_to_end_ms": 13761.83,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:06:09Z",
+   "generation_ms": 13659.82,
+   "finish_reason": "stop",
+   "completion_tokens": 201
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:06:09Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:06:09Z"
+ }
+}

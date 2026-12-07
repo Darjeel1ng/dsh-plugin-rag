@@ -1,0 +1,439 @@
+{
+ "question_id": "q-windows_desktop-029",
+ "task_type": null,
+ "subtype": null,
+ "question": "What are dsh-pages' limits - when I switch pages do the native plugins behind them keep running, and what happens to my settings if storage fails?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 89.795,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.029,
+    "encode_ms": 0.0,
+    "search_ms": 10.0
+   },
+   "dense": {
+    "retrieve_ms": 76.94,
+    "encode_ms": 55.234,
+    "search_ms": 21.047
+   },
+   "fusion_ms": 0.386,
+   "evidence_ms": 0.203,
+   "total_ms": 89.723
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "lybx-leyw/dsh-pages",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3b5cf83ecda8ff84",
+     "md_cap512-28d7132e421f4edb"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2bca9f37c5c1e70f",
+     "md_cap512-2cf583e7508ffc15",
+     "md_cap512-d67583839d51e950"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "SyaJask/dsh-2sidebar",
+    "rrf_score": 0.117781155015,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7cfd4496adce94a5"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "xiaohai-78/dsh-modes",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ec4a020409012f06",
+     "md_cap512-045cc32a9d4246bd"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "DevTarlow/dsh-response-chime",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f50b20c332f9f49f",
+     "md_cap512-9f757e25b7016302"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "xiamubumu/dsh-composer-launcher",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3b095ed065c8b719"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "CleverC2200/dsh-agent-manage",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9b565438f981f765"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "justhalfbit/dsh-plugin-memory",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1700b5d57a5620bd",
+     "md_cap512-33751bd6ae08b8ea",
+     "md_cap512-d95630cdaaa2d0ff"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Hantarksla/dsh-reddit-marketing",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b43e8c434c61f997"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Fafaisa6305/dsh-gamemode",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-16b3eb79b9f1df40"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "lybx-leyw/dsh-pages",
+   "chunk_id": "md_cap512-3b5cf83ecda8ff84",
+   "heading_path": "dsh-pages",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lybx-leyw/dsh-pages/blob/HEAD/README.md#dsh-pages",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3ea00a8f83a577c93361b02f32e1d0636748fa51fd6c0f3d072a4775f93873c2",
+   "readme_path": "README.md",
+   "quote": "# dsh-pages\n\nScoped npm package: `@lybx-leyw/dsh-pages`. The repository and plugin id stay `dsh-pages`.\n\nEnglish | [中文](<https://github.com/lybx-leyw/dsh-pages/blob/chore/initial-import/README-ZH.md>)\n\nA persistent page rail for DeepSeek Harness, with **DSH workbench** and **Page manager** built in. Add your own pages without replacing or remounting the native workbench.\n\n## Install\n\nRequires Node.js **22.19+ in the 22.x line, or 24+**, and a DSH web host. This is a DSH plugin, not a standalone web application.\n\nRun in your target DSH profile directory:\n\n```sh\nnpm install @lybx-leyw/dsh-pages\n```\n\nAppend `@lybx-leyw/dsh-pages` to that profile's `dsh.profile.bundles`. Keep the host bundles and any existing plugins; for example:\n\n```json\n{\n  \"dsh\": {\n    \"profile\": {\n      \"bundles\": [\"@deepseek-ai/dsh-base\", \"@deepseek-ai/dsh-web-app\", \"@lybx-leyw/dsh-pages\"]\n    }\n  }\n}\n```\n\nRestart the target DSH host and refresh its web page after installation.\n\n",
+   "full_chars": 962,
+   "sent_chars": 962,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "lybx-leyw/dsh-pages",
+   "chunk_id": "md_cap512-d67b8428ad35ab7f",
+   "heading_path": "dsh-pages > Manage pages",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/lybx-leyw/dsh-pages/blob/HEAD/README.md#manage-pages",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3ea00a8f83a577c93361b02f32e1d0636748fa51fd6c0f3d072a4775f93873c2",
+   "readme_path": "README.md",
+   "quote": "## Manage pages\n\nOpen **Page manager** to arrange navigation:\n\n- **Top:** normal entries at the top of the rail.\n- **Recycle:** collapsed pages, reachable through **…** whenever the group is nonempty.\n- **Bottom:** entries at the bottom of the rail.\n- Change groups, reorder, open, or recycle pages—including the manager itself.\n- Pin a recycled page to append a shortcut after **…** in the top group. It stays in the recycle menu; unpinning removes only the shortcut.\n- Dock the persistent rail on the **left, top, bottom, or right**; default left. The choice applies immediately and persists across reloads.\n- Adjust navigation size from **40–96px**, default **64px**: width on the sides, height at the top/bottom. Icons, buttons, spacing, and padding scale together. Horizontal rails place the top group at the start and the bottom group at the end; overflow scrolls along the rail.\n- Both the native workbench and external pages reserve space on the chosen edge. The More menu opens inward and stays within the viewport on scroll and resize.\n\nChanges apply immediately. Arrangement and width are saved locally for the same browser and origin; they do not sync across devices or tabs.\n\n",
+   "full_chars": 1189,
+   "sent_chars": 1189,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "lybx-leyw/dsh-pages",
+   "chunk_id": "md_cap512-88f4899492b48206",
+   "heading_path": "dsh-pages > Add a page",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/lybx-leyw/dsh-pages/blob/HEAD/README.md#add-a-page",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3ea00a8f83a577c93361b02f32e1d0636748fa51fd6c0f3d072a4775f93873c2",
+   "readme_path": "README.md",
+   "quote": "## Add a page\n\nA contributing client plugin must inject `pages` and `slots`. Register navigation metadata and content using the same id, and own both registrations through effects:\n\n```jsx\nexport const inject = ['pages', 'slots'];\n\nexport function apply(ctx) {\n  ctx.effect(() => ctx.pages.registerPage({\n    id: 'notes', label: 'Notes', region: 'top', order: 10,\n  }));\n\n  ctx.effect(() => ctx.slots.inject('page.content', () =>\n    ctx.slots.register({ name: 'page.content', key: 'notes' }, NotesPage)\n  ));\n}\n```\n\n`NotesPage` is your React component. Live ids must be unique. Removing the active page returns to the workbench; saved preferences never recreate uninstalled pages. The example uses the default content-slot name.\n\nA product bundle may instead install the shell programmatically with `apply` or `applyWithConfig` from `@lybx-leyw/dsh-pages/client`. Inject `slots` and `locale` in the installing plugin; do not inject the `pages` service it creates. Use one installation method, not both. The `./client` conditional export keeps the DSH host's `default` entry on the self-registering loader bundle, while standard ESM `import` selects the importable module.\n\n",
+   "full_chars": 1174,
+   "sent_chars": 1174,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "lybx-leyw/dsh-pages",
+   "chunk_id": "md_cap512-28d7132e421f4edb",
+   "heading_path": "dsh-pages > Current-page rail action",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lybx-leyw/dsh-pages/blob/HEAD/README.md#current-page-rail-action",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3ea00a8f83a577c93361b02f32e1d0636748fa51fd6c0f3d072a4775f93873c2",
+   "readme_path": "README.md",
+   "quote": "## Current-page rail action\n\nThe keyed `page.rail-action` slot replaces the top **P /** marker. Its key is the active page id (including `home` and `pages`); components receive `pageId`, `railWidth`, and `railPosition`. Render an icon or your own accessible button with page-specific handlers. The shell adds no button wrapper or click behavior.\n\n```jsx\nctx.effect(() => ctx.slots.inject('page.rail-action', () =>\n  ctx.slots.register({ name: 'page.rail-action', key: 'notes' }, NotesAction)\n));\nctx.effect(() => {\n  const previous = ctx.pages.getSnapshot().railPlaceholderIcon;\n  ctx.pages.setRailPlaceholderIcon(ProductIcon);\n  return () => ctx.pages.setRailPlaceholderIcon(previous);\n});\n```\n\nFallback: active-page slot contribution → user/product `railPlaceholderIcon` component → **P /**. A registered component returning null intentionally stays empty. Switching pages unmounts the old component and cleans up its React effects; registrations remain owned by their plugin effects. Icons are not persisted to localStorage. Code-based installation also accepts `railPlaceholderIcon` and `railActionSlot` (a distinct `page.*` slot). Native DSH slot protocols remain unchanged.\n\n## Limits\n\n- Native settings remain with DSH. No native-slot export, replacement settings page, or automatic floating-window conversion.\n- Covered native UI stays mounted. Switching pages does not stop native plugins, background tasks, or global shortcuts.\n- Plugins share the document and services; this is not a sandbox.\n- Compatibility depends on host slot contracts, overlay layering, root geometry, and browser CSS support. Arbitrary third-party combinations are not verified.\n- Storage failure leaves controls usable in memory, but preferences may not survive reload.\n\n## Links\n\n- [Design and lifecycle boundaries](<https://github.com/lybx-leyw/dsh-pages/blob/chore/initial-import/DESIGN.md>)\n- [Release checklist](<https://github.com/lybx-leyw/dsh-pages/blob/chore/initial-import/VERSIONING.md>)\n- [Issues](<https://github.com/lybx-leyw/dsh-pages/issues>)\n\n## License\n\n[MIT](<https://github.com/lybx-leyw/dsh-pages/blob/chore/initial-import/LICENSE>)\n",
+   "full_chars": 2139,
+   "sent_chars": 2139,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 4,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "lybx-leyw/dsh-pages"
+  ],
+  "expanded_from_readme": 2,
+  "unique_after_dedupe": 4,
+  "selected": 4,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "lybx-leyw/dsh-pages"
+  ],
+  "sent_tokens": 1344,
+  "prompt_tokens": 1959,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] lybx-leyw/dsh-pages — dsh-pages\n# dsh-pages\n\nScoped npm package: `@lybx-leyw/dsh-pages`. The repository and plugin id stay `dsh-pages`.\n\nEnglish | [中文](<https://github.com/lybx-leyw/dsh-pages/blob/chore/initial-import/README-ZH.md>)\n\nA persistent page rail for DeepSeek Harness, with **DSH workbench** and **Page manager** built in. Add your own pages without replacing or remounting the native workbench.\n\n## Install\n\nRequires Node.js **22.19+ in the 22.x line, or 24+**, and a DSH web host. This is a DSH plugin, not a standalone web application.\n\nRun in your target DSH profile directory:\n\n```sh\nnpm install @lybx-leyw/dsh-pages\n```\n\nAppend `@lybx-leyw/dsh-pages` to that profile's `dsh.profile.bundles`. Keep the host bundles and any existing plugins; for example:\n\n```json\n{\n  \"dsh\": {\n    \"profile\": {\n      \"bundles\": [\"@deepseek-ai/dsh-base\", \"@deepseek-ai/dsh-web-app\", \"@lybx-leyw/dsh-pages\"]\n    }\n  }\n}\n```\n\nRestart the target DSH host and refresh its web page after installation.\n\n\n\n[2] lybx-leyw/dsh-pages — dsh-pages > Manage pages\n## Manage pages\n\nOpen **Page manager** to arrange navigation:\n\n- **Top:** normal entries at the top of the rail.\n- **Recycle:** collapsed pages, reachable through **…** whenever the group is nonempty.\n- **Bottom:** entries at the bottom of the rail.\n- Change groups, reorder, open, or recycle pages—including the manager itself.\n- Pin a recycled page to append a shortcut after **…** in the top group. It stays in the recycle menu; unpinning removes only the shortcut.\n- Dock the persistent rail on the **left, top, bottom, or right**; default left. The choice applies immediately and persists across reloads.\n- Adjust navigation size from **40–96px**, default **64px**: width on the sides, height at the top/bottom. Icons, buttons, spacing, and padding scale together. Horizontal rails place the top group at the start and the bottom group at the end; overflow scrolls along the rail.\n- Both the native workbench and external pages reserve space on the chosen edge. The More menu opens inward and stays within the viewport on scroll and resize.\n\nChanges apply immediately. Arrangement and width are saved locally for the same browser and origin; they do not sync across devices or tabs.\n\n\n\n[3] lybx-leyw/dsh-pages — dsh-pages > Add a page\n## Add a page\n\nA contributing client plugin must inject `pages` and `slots`. Register navigation metadata and content using the same id, and own both registrations through effects:\n\n```jsx\nexport const inject = ['pages', 'slots'];\n\nexport function apply(ctx) {\n  ctx.effect(() => ctx.pages.registerPage({\n    id: 'notes', label: 'Notes', region: 'top', order: 10,\n  }));\n\n  ctx.effect(() => ctx.slots.inject('page.content', () =>\n    ctx.slots.register({ name: 'page.content', key: 'notes' }, NotesPage)\n  ));\n}\n```\n\n`NotesPage` is your React component. Live ids must be unique. Removing the active page returns to the workbench; saved preferences never recreate uninstalled pages. The example uses the default content-slot name.\n\nA product bundle may instead install the shell programmatically with `apply` or `applyWithConfig` from `@lybx-leyw/dsh-pages/client`. Inject `slots` and `locale` in the installing plugin; do not inject the `pages` service it creates. Use one installation method, not both. The `./client` conditional export keeps the DSH host's `default` entry on the self-registering loader bundle, while standard ESM `import` selects the importable module.\n\n\n\n[4] lybx-leyw/dsh-pages — dsh-pages > Current-page rail action\n## Current-page rail action\n\nThe keyed `page.rail-action` slot replaces the top **P /** marker. Its key is the active page id (including `home` and `pages`); components receive `pageId`, `railWidth`, and `railPosition`. Render an icon or your own accessible button with page-specific handlers. The shell adds no button wrapper or click behavior.\n\n```jsx\nctx.effect(() => ctx.slots.inject('page.rail-action', () =>\n  ctx.slots.register({ name: 'page.rail-action', key: 'notes' }, NotesAction)\n));\nctx.effect(() => {\n  const previous = ctx.pages.getSnapshot().railPlaceholderIcon;\n  ctx.pages.setRailPlaceholderIcon(ProductIcon);\n  return () => ctx.pages.setRailPlaceholderIcon(previous);\n});\n```\n\nFallback: active-page slot contribution → user/product `railPlaceholderIcon` component → **P /**. A registered component returning null intentionally stays empty. Switching pages unmounts the old component and cleans up its React effects; registrations remain owned by their plugin effects. Icons are not persisted to localStorage. Code-based installation also accepts `railPlaceholderIcon` and `railActionSlot` (a distinct `page.*` slot). Native DSH slot protocols remain unchanged.\n\n## Limits\n\n- Native settings remain with DSH. No native-slot export, replacement settings page, or automatic floating-window conversion.\n- Covered native UI stays mounted. Switching pages does not stop native plugins, background tasks, or global shortcuts.\n- Plugins share the document and services; this is not a sandbox.\n- Compatibility depends on host slot contracts, overlay layering, root geometry, and browser CSS support. Arbitrary third-party combinations are not verified.\n- Storage failure leaves controls usable in memory, but preferences may not survive reload.\n\n## Links\n\n- [Design and lifecycle boundaries](<https://github.com/lybx-leyw/dsh-pages/blob/chore/initial-import/DESIGN.md>)\n- [Release checklist](<https://github.com/lybx-leyw/dsh-pages/blob/chore/initial-import/VERSIONING.md>)\n- [Issues](<https://github.com/lybx-leyw/dsh-pages/issues>)\n\n## License\n\n[MIT](<https://github.com/lybx-leyw/dsh-pages/blob/chore/initial-import/LICENSE>)\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What are dsh-pages' limits - when I switch pages do the native plugins behind them keep running, and what happens to my settings if storage fails?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 1959
+ },
+ "generation": {
+  "text": "When you switch pages in dsh-pages, native plugins, background tasks, and global shortcuts continue to run; switching pages does not stop them [4]. If storage fails, controls remain usable in memory, but preferences may not survive a reload [4].",
+  "raw_text": "When you switch pages in dsh-pages, native plugins, background tasks, and global shortcuts continue to run; switching pages does not stop them [4]. If storage fails, controls remain usable in memory, but preferences may not survive a reload [4].",
+  "thinking": "",
+  "prompt_tokens": 1959,
+  "completion_tokens": 52,
+  "ttft_ms": 786.47,
+  "generation_ms": 4049.0,
+  "decode_ms": 3262.53,
+  "tokens_per_sec": 15.94,
+  "tokens_per_sec_incl_prefill": 12.84,
+  "finish_reason": "stop"
+ },
+ "answer": "When you switch pages in dsh-pages, native plugins, background tasks, and global shortcuts continue to run; switching pages does not stop them [4]. If storage fails, controls remain usable in memory, but preferences may not survive a reload [4].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "lybx-leyw/dsh-pages",
+   "chunk_id": "md_cap512-3b5cf83ecda8ff84",
+   "heading_path": "dsh-pages",
+   "url": "https://github.com/lybx-leyw/dsh-pages/blob/HEAD/README.md#dsh-pages",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "lybx-leyw/dsh-pages",
+   "chunk_id": "md_cap512-d67b8428ad35ab7f",
+   "heading_path": "dsh-pages > Manage pages",
+   "url": "https://github.com/lybx-leyw/dsh-pages/blob/HEAD/README.md#manage-pages",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "lybx-leyw/dsh-pages",
+   "chunk_id": "md_cap512-88f4899492b48206",
+   "heading_path": "dsh-pages > Add a page",
+   "url": "https://github.com/lybx-leyw/dsh-pages/blob/HEAD/README.md#add-a-page",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "lybx-leyw/dsh-pages",
+   "chunk_id": "md_cap512-28d7132e421f4edb",
+   "heading_path": "dsh-pages > Current-page rail action",
+   "url": "https://github.com/lybx-leyw/dsh-pages/blob/HEAD/README.md#current-page-rail-action",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "lybx-leyw/dsh-pages",
+    "chunk_id": "md_cap512-28d7132e421f4edb",
+    "heading_path": "dsh-pages > Current-page rail action",
+    "citation_status": "head_only",
+    "url": "https://github.com/lybx-leyw/dsh-pages/blob/HEAD/README.md#current-page-rail-action"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3
+  ],
+  "uncited_claims": [
+   "When you switch pages in dsh-pages, native plugins, background tasks, and global shortcuts continue to run;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 3,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 89.795,
+  "evidence_ms": 18.99,
+  "generation_ms": 4049.0,
+  "ttft_ms": 786.47,
+  "end_to_end_ms": 4157.79,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:07:03Z",
+   "generation_ms": 4053.09,
+   "finish_reason": "stop",
+   "completion_tokens": 52
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:07:03Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:07:03Z"
+ }
+}

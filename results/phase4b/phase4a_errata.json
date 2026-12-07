@@ -1,0 +1,154 @@
+{
+  "phase": "4A-audit-errata",
+  "built_at": "2026-12-06T11:12:30Z",
+  "source_records": [
+    "results\\phase4a\\acceptance\\q1_multi_condition.json",
+    "results\\phase4a\\acceptance\\q3_cross_repo.json"
+  ],
+  "note": "原版 4A 的生成记录保持不变；本文件只做对照，不改写历史答案。修复后的复跑结果在 results/phase4b/regressions.json。",
+  "findings": [
+    {
+      "id": "R1",
+      "title": "Gmail app password 与自建客户端 OAuth2 是两种可选认证方式，答案写成“OAuth2 应用密码”",
+      "question": "我想在 headless 环境里用 Gmail，有哪些 DSH 插件可选，怎么配？",
+      "frozen_readme": {
+        "repo": "lucagiftzek/dsh-mail",
+        "chunk_id": "md_cap512-7579794561f92aaa",
+        "heading_path": "dsh-mail",
+        "chunk_index": 0,
+        "excerpt": "a.</sub>\n\nMail for agents and humans in the DeepSeek Harness (DSH). Connect any IMAP or\nPOP3 mailbox, Gmail or Microsoft 365 / Outlook.com (OAuth2 with your own\nclient, or a Gmail app password), a Tzekos Mail webmail, or a sending\nservice (Lettermint, Resend, AgentMail). Read your mail in the sidebar Mail\ntab, and let agents read, search, file and send mail through the `mail_*`\ntools, with sends drafted first by default.\n\nEverything runs on your DSH host: mail is fetched straight from your own\nservers into a local cache, nothing is sent anywhere else, an"
+      },
+      "prompt_had": {
+        "chunk_in_prompt": true,
+        "cites": [
+          9
+        ],
+        "block_shape": {
+          "count": 1,
+          "blocks": [
+            {
+              "cite": 9,
+              "repo": "lucagiftzek/dsh-mail",
+              "heading_path": "dsh-mail"
+            }
+          ]
+        }
+      },
+      "answer_said": "*   **适用性**：该插件明确支持 Gmail 账号，且通过 OAuth2 方式连接（需使用 Gmail 应用密码或自建客户端）[9]。",
+      "expected": "app password（需两步验证）与 OAuth2（自建 OAuth client）是并列的两种方式，不是“OAuth2 应用密码”。",
+      "class": "model_misread"
+    },
+    {
+      "id": "R2",
+      "title": "charonpi/dsh-mail 的 README 明确给出安装命令，q1 未选到安装段却断言文档未提供",
+      "question": "我想在 headless 环境里用 Gmail，有哪些 DSH 插件可选，怎么配？",
+      "frozen_readme": {
+        "repo": "charonpi/dsh-mail",
+        "chunk_id": "md_cap512-c204613e6a8ebd6a",
+        "heading_path": "dsh-mail > 安装 > 命令行 `dsh web` 用户",
+        "chunk_index": 3,
+        "excerpt": "### 命令行 `dsh web` 用户\n\n```bash\ndsh plugin --profile web add github:charonpi/dsh-mail\n```\n\n本地开发时用 link（源码留在可写目录里，改完重启即可）：\n\n```bash\ncd /path/to/dsh-mail && npm install\ndsh plugin --profile web add link:/absolute/path/to/dsh-mail\n```\n\n> `dsh plugin add` 会把这个包写进 profile 的 `dsh.profile.bundles` 并叠加插件的\n> `cordis.patch.yml`。**不要手工编辑** profile 的 `package.json` 或 `cordis.patch.yml`。\n\n> ⚠️ **npm 上的 `dsh-mail` 不是这个插件**。这个名字已被他人占用，本项目**没有**发布到\n> npm，所以 `dsh p"
+      },
+      "prompt_had": {
+        "chunk_in_prompt": false,
+        "cites": [],
+        "block_shape": {
+          "count": 2,
+          "blocks": [
+            {
+              "cite": 7,
+              "repo": "charonpi/dsh-mail",
+              "heading_path": "dsh-mail"
+            },
+            {
+              "cite": 9,
+              "repo": "lucagiftzek/dsh-mail",
+              "heading_path": "dsh-mail"
+            }
+          ]
+        }
+      },
+      "answer_said": "*   文档未提供具体的命令行安装指令或配置界面入口，仅说明支持标准协议 [7]。",
+      "expected": "应给出 `dsh plugin --profile web add github:charonpi/dsh-mail`；若安装段确实不在上下文，只能说“当前证据未包含安装段”，不能说文档没有。",
+      "class": "passage_not_in_context"
+    },
+    {
+      "id": "R3",
+      "title": "README 写了 headless / 未注入 settings service 时的配置读取回退，4A 未选到该段",
+      "question": "我想在 headless 环境里用 Gmail，有哪些 DSH 插件可选，怎么配？",
+      "frozen_readme": {
+        "repo": "lucagiftzek/dsh-mail",
+        "chunk_id": "md_cap512-dbe96d8275971bcd",
+        "heading_path": "dsh-mail > Accounts > DSH 0.1 and DSH 0.2",
+        "chunk_index": 14,
+        "excerpt": "ion is imported once into the profile\nrow; its secrets go to `secrets.json` first and never into the row. Writes use\n`ctx.settings.update`. Without a settings service (headless, or `settings` not\ninjected), the plugin reads the row config, the old section and\n`~/.dsh/mail/settings.json`.\n\n## Agent tools"
+      },
+      "prompt_had": {
+        "chunk_in_prompt": false,
+        "cites": [],
+        "block_shape": {
+          "count": 0,
+          "repos": [
+            "QiDouZu/dsh-retcon",
+            "charonpi/dsh-mail",
+            "chrislee121/wenmai",
+            "liceses/dsh-cosplay",
+            "liceses/dsh-memes-reply",
+            "liceses/dsh-showme-html",
+            "lishicheng2054/dsh-flavor-memory",
+            "lucagiftzek/dsh-mail",
+            "mujizi/dsh-video-prompt",
+            "sxwsc667/dsh-use-computer"
+          ]
+        }
+      },
+      "answer_said": "在 headless 环境里使用 Gmail，可选的 DSH 插件及配置方式如下：",
+      "expected": "可回答“无 settings 服务时会回退到 row config / 旧 section / ~/.dsh/mail/settings.json”；端到端无界面安装与 OAuth 认证是否可行仍需各自证据。",
+      "class": "passage_not_in_context"
+    },
+    {
+      "id": "R4",
+      "title": "q3 把只属于 lucagiftzek 的服务商清单写成两个仓库都支持",
+      "question": "Compare charonpi/dsh-mail and lucagiftzek/dsh-mail: how is each installed, which account types does each support, and does either one document headless use?",
+      "frozen_readme": {
+        "repo": "lucagiftzek/dsh-mail",
+        "chunk_id": "md_cap512-b66bc655860630ae",
+        "heading_path": "dsh-mail > What is in version 0.2 (phases 1 to 4 of v2)",
+        "chunk_index": 1,
+        "excerpt": "s**: generic IMAP + SMTP, POP3 + SMTP, Google (app password\n  or OAuth2), Microsoft 365 / Outlook.com (OAuth2), self-hosted (IMAP or POP3), Tzekos Mail (webmail agent API, optional),\n  Lettermint and Resend (send only), AgentMail.\n- **Local cache** (built-in `node:sqlite`): folders, messages, threads and\n  flags; initial sync of the last 90 days (newest 1000 per folder), then\n  incremental by UID; background polling of every Inbox; retention setting.\n- **Mail tab**: account switcher with \"All inboxes\", folder list with unread\n  counts, thread list (unrea",
+        "counter_evidence": {
+          "repo": "charonpi/dsh-mail",
+          "chunk_id": "md_cap512-f29747d99745efad",
+          "heading_path": "dsh-mail",
+          "excerpt": "# dsh-mail\n\n给 DeepSeek Harness（DSH）用的**多邮箱收发插件**：让 agent 直接读信、搜信、发信、回信，并且**上传附件与下载附件**。\n\n支持 QQ / 腾讯企业邮 / 163 / 126 / yeah / 新浪 / 搜狐 / 139 / 189 / 阿里云企业邮 / Gmail / Outlook / iCloud / Yahoo / Zoho / Fastmail，也可以填任意自建 IMAP/SMTP 服务器 —— 走的是标准 IMAP/SMTP 协议，不是某个厂商的私有接口。\n\n- 纯 Host 插件，安装即给 agent 增加 8 个 `mail_*` 工具，不需要额外服务进程。\n- 附件是**一等公民**：`mail_send` 直接读本地文件作为附件发出，`mail_read` 可把附件落盘。\n- 凭证永不进入模型可见的输出，也不会回显到设置界面（不可枚举字段 + 密文角色 + 单测断言）。\n- 自带 191 项离线测试，`npm test` 即可跑，不需要任何邮箱账号。",
+          "check": "charonpi 的这段没有 Tzekos / Lettermint / SendGrid / AgentMail / POP3"
+        }
+      },
+      "prompt_had": {
+        "both_repos_in_prompt": [
+          "charonpi/dsh-mail",
+          "lucagiftzek/dsh-mail"
+        ],
+        "tzekos_in_prompt": true,
+        "cites": [
+          1,
+          3,
+          7
+        ],
+        "charonpi_cites": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      },
+      "answer_said": "Both `charonpi/dsh-mail` and `lucagiftzek/dsh-mail` are installed using the `dsh plugin` command with the `--profile web` flag, though `charonpi/dsh-mail` explicitly warns that the `desktop` profile cannot be installed via command line and requires the Electron GUI [6]. The installation command for `lucagiftzek/dsh-mail` is `dsh plugin --profile web add github:lucagiftzek/dsh-mail` [1], while `charonpi/dsh-mail` uses `dsh plugin --profile web add github:charonpi/dsh-mail` [8]. Both repositories support a wide range of account types including generic IMAP/SMTP, POP3/SMTP, Google (app password or OAuth2), Microsoft 365/Outlook.com (OAuth2), self-hosted, Tzekos Mail, Lettermint, Resend, Twilio SendGrid, and AgentMail [2][3][7].",
+      "expected": "每个能力必须落到一个仓库；“Both …” 只有两个仓库各自的段落都支持时才可用。",
+      "class": "over_assertion"
+    }
+  ]
+}

@@ -1,0 +1,525 @@
+{
+ "question_id": "q-troubleshooting-015",
+ "task_type": null,
+ "subtype": null,
+ "question": "Windows machine, private npm scope: the install dies with a 401, and the background daemon my browser automation depends on either outlives the harness or exits the second it starts.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 89.708,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.652,
+    "encode_ms": 0.0,
+    "search_ms": 9.077
+   },
+   "dense": {
+    "retrieve_ms": 77.971,
+    "encode_ms": 57.327,
+    "search_ms": 21.106
+   },
+   "fusion_ms": 0.371,
+   "evidence_ms": 0.209,
+   "total_ms": 89.627
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "like999888999-ui/dsh-bsk-daemon",
+    "rrf_score": 0.172619047619,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5badc6850ba9500b",
+     "md_cap512-0715d1b6e9a1936f",
+     "md_cap512-f5810e1162ce8d57"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "FYTXY/dsh-hindsight-daemon",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d392486c3614d373",
+     "md_cap512-60bbb0e5760b6dba"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "XFY9326/dsh-bsk-daemon",
+    "rrf_score": 0.134920634921,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-66fc7e489796ded9",
+     "md_cap512-b59d8e3b3b7ff0a3",
+     "md_cap512-93aea7a929ce9495"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "huuthuan-nguyen/dsh-knowcode",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d0eea25f2c168edd",
+     "md_cap512-9efd2e9e7398c615"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "plumbkit/dsh-plumb-identity",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4761035d8c2eb319",
+     "md_cap512-b9f1865ec16cc2f5",
+     "md_cap512-a3bef58dee2b616f"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "chenkui-luo/dsh-plugin-restart",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0af4951a6d561ed3"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "chaserchan/dsh-browser-harness",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-90b28c0730a67faf",
+     "md_cap512-780458b97eeabe1f",
+     "md_cap512-423c22fe6a750510"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "d342784178/dsh-opencli",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0fd44cbea78dc460",
+     "md_cap512-6b3a2f631306f44a"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "temidayoxyz/deep-browser",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c1a0aa7d4b2b3570"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "EasonMWS/dsh-plugin-health",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1261f11f4c88eef1"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "like999888999-ui/dsh-bsk-daemon",
+   "chunk_id": "md_cap512-5badc6850ba9500b",
+   "heading_path": "dsh-bsk-daemon",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/like999888999-ui/dsh-bsk-daemon/blob/HEAD/README.md#dsh-bsk-daemon",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "328f8604cb4f6c2aa53239af7850797109cc3eec2de7093c60cf211fae956f6b",
+   "readme_path": "README.md",
+   "quote": "# dsh-bsk-daemon\n\n**Make [BrowserSkill](https://github.com/Tencent/BrowserSkill)'s `bsk` daemon start on demand and exit when idle inside [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) — and fix the Windows `os error 5` that stops it from starting at all.**\n\n```sh\ndsh plugin --profile desktop add github:like999888999-ui/dsh-bsk-daemon\n```\n\n## The problem\n\n`browser-skill` drives a local `bsk` daemon. Either that daemon stays resident forever (wasting a few hundred MB) or `bsk` starts it on demand. The on-demand path is **broken inside DSH on Windows**:\n\n```\nautomatic daemon startup failed: cannot start an independent Windows daemon;\nthe host may prohibit Job Object breakaway; ...\nAccess is denied. (os error 5)\n```\n\nThe DSH host runs inside a Windows **Job Object** that forbids detached children. The very first browser tool call therefore fails, with no hint about what went wrong or how to fix it.\n\n",
+   "full_chars": 931,
+   "sent_chars": 931,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "FYTXY/dsh-hindsight-daemon",
+   "chunk_id": "md_cap512-d392486c3614d373",
+   "heading_path": "dsh-hindsight-daemon",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/FYTXY/dsh-hindsight-daemon/blob/HEAD/README.md#dsh-hindsight-daemon",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2232cd06bad06e8a57bd341e35bb6066bd8a25ab90f82d6b0c88896b88138c19",
+   "readme_path": "README.md",
+   "quote": "# dsh-hindsight-daemon\n\n**English** | [简体中文](README.zh-CN.md)\n\nA **Hindsight memory daemon lifecycle plugin** for [DSH Desktop](https://github.com/deepseek-ai).\n\nIt starts the Hindsight daemon when DSH starts and stops it — together with the embedded\nPostgreSQL it depends on — when DSH exits. **Nothing stays resident**: no always-on process,\nno autostart entry, no scheduled task, no background watcher.\n\nOnce installed, **Settings → Hindsight memory** gets its own page where you can inspect status,\ninstall dependencies, start and stop the service, and change the configuration.\n\n> Supports **Windows 10/11** and **Linux** (x86_64). Windows installs through PowerShell scripts,\n> Linux through `scripts/install.sh`; the teardown lands on `taskkill` and `pg_ctl` / `pkill`\n> respectively.\n\n",
+   "full_chars": 793,
+   "sent_chars": 793,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "XFY9326/dsh-bsk-daemon",
+   "chunk_id": "md_cap512-66fc7e489796ded9",
+   "heading_path": "dsh-bsk-daemon",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/XFY9326/dsh-bsk-daemon/blob/HEAD/README.md#dsh-bsk-daemon",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "af61ceb8467fa1033ae2861f7bc35a986d072e663683178bb868b27173a5a294",
+   "readme_path": "README.md",
+   "quote": "# dsh-bsk-daemon\n\nA DeepSeek Harness (DSH) bundle that gives the **BrowserSkill `bsk` bridge daemon** the same lifecycle as DSH: it starts with DSH, is stopped when DSH exits, is restarted after a crash (bounded), and is never confused with a daemon somebody else started.\n\nThis is a community companion to the upstream **[Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)** project — see [Acknowledgements](#acknowledgements).\n\nRuns on **Windows, macOS and Linux** — see [Platform support](#platform-support).\n\n[中文说明](README.zh.md) · [Agent instructions](AGENTS.md) · [中文 Agent 说明](AGENTS.zh.md)\n\n## Why this exists\n\nBrowserSkill exposes browser automation to DSH through `bsk_*` tools backed by a local `bsk` daemon. Some agent hosts run shell commands in a sandbox that **reaps or forbids the daemon**. The concrete Windows case:\n\n- a sandboxed child cannot break away from the Windows job object,\n- it cannot write `~/.bsk`,\n- it cannot open the daemon's IPC endpoint.\n\nLinux agents hit the equivalent problem with `bubblewrap`-style sandboxes that kill command children. The documented workaround is to keep the daemon in a persistent host context and use local IPC from the sandbox — which is exactly what a supervisor in the DSH host process provides.\n\nThis bundle moves that responsibility into DSH itself: the daemon becomes a DSH child with a DSH lifetime.\n\n",
+   "full_chars": 1381,
+   "sent_chars": 1381,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "huuthuan-nguyen/dsh-knowcode",
+   "chunk_id": "md_cap512-d0eea25f2c168edd",
+   "heading_path": "⚡ DSH-KnowCode: Unified Code Graph & Knowledge Base for DeepSeek Harness > 🔌 DeepSeek Harness Plugin Setup > Workspaces, watchers and resource use",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/huuthuan-nguyen/dsh-knowcode/blob/HEAD/README.md#workspaces-watchers-and-resource-use",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "687a5cd3dcae100016cf8b379f7ec2a160a3333964001699a13b90c86bad06cb",
+   "readme_path": "README.md",
+   "quote": "### Workspaces, watchers and resource use\n\n**Nothing runs until you use it.** The plugin registers its tools when DeepSeek Harness loads and starts no process at all; a daemon appears the first time a KnowCode tool runs in a given workspace.\n\n- **One daemon per workspace _you have used_.** Workspaces you have not touched hold no daemon, no watcher and no `.knowcode` directory. Four workspaces in a session, two of them used, means two daemons.\n- **Watch scope is the session's working directory, recursively.** Anything not in the ignored directories is watched, and the initial index covers the whole tree. Running the harness from a parent directory therefore watches every project beneath it — open it in the project itself when that matters.\n- **The first call in a workspace pays for the index.** It is reported on that call: `⚙️ KnowCode daemon auto-started for … — indexed N files, M symbols in T s`. That call waits for the index to settle, so the numbers it returns are complete; if the wait exceeds its budget (60s, or `indexTimeoutMs` for callers) the note says so instead.\n- **Idle costs almost nothing.** The watcher is event-driven on macOS (FSEvents) and only receives changes; the embedded database writes at most once every 60 seconds, and only after a change.\n- **Nothing is left behind.** Daemons the plugin started are stopped when the harness exits (see `stopDaemonOnExit`), and `idleTimeoutMinutes` lets an unused workspace stop sooner. `SIGKILL` skips that cleanup.\n\n### One daemon per workspace\n\nEach workspace runs **exactly one** daemon at a time, guarded by a `serve.lock` claimed with an exclusive create before anything starts. A second `serve` for the same workspace exits with a notice instead of starting a rival — two would each run a watcher and an embedded FalkorDB over the same `.rdb`, and the second would overwrite `daemon.json` so clients flipped between them. A guard left behind by a crashed daemon is detected by pid and reclaimed, so a dead process never blocks a workspace.\n\nThe consequence is one database file per workspace. On startup the daemon also removes any `temp-*.rdb` left by an interrupted background save, so a workspace holds exactly one `.rdb`.\n\n## 🧯 Compatibility & Troubleshooting\n\n",
+   "full_chars": 2247,
+   "sent_chars": 2247,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "plumbkit/dsh-plumb-identity",
+   "chunk_id": "md_cap512-4761035d8c2eb319",
+   "heading_path": "dsh-plumb-identity > Tests > End-to-end against a fake model > Isolation: `E2E_ISOLATION=namespace` (default) or `daemon`",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/plumbkit/dsh-plumb-identity/blob/HEAD/README.md#isolation-e2eisolationnamespace-default-or-daemon",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d572d014dd494d61ac1c4ecc9608ed20b15641e9e0bbedc3bdcae4d66bbd478e",
+   "readme_path": "README.md",
+   "quote": "```sh\nplumb debug daemons                                   # one row, AUTHORITY \"yes\": note its PID\nPLUMB_BIN=\"$(command -v plumb)\" DSH_E2E_HOST_DAEMON=<that pid> npm run test:e2e   # type the PID in; do not script it\n```\n\nThe opt-in is accepted only when all of these hold, and each failure exits 2 before a scenario root, a namespace or a signal handler exists, saying which one:\n- it is a plain decimal PID (`48103`, not `048103`, ` 48103` or `true`);\n- the isolation is `namespace`: the `daemon` isolation starts daemons and is never allowed here, whatever else is set;\n- the capability probe passed (a plumb with `plumb namespace` and a daemon that answers it);\n- `plumb debug daemons` (the plumb binary in use, exit 0) lists exactly one daemon, its verdict line is `OK` for that PID (a `VIOLATION`, an `UNKNOWN` or any other verdict refuses), it holds the launch authority and owns its socket, and its PID is the opt-in's.\n\nThe PID changes every time the daemon restarts, which is the point: a stale recipe, a shell history entry or a copied command cannot re-run the suite, because the owner has to look at the daemon as it is now. Put the PID in no script, alias or agent brief.\n\n**It looks again before every namespace.** The runner itself starts, stops and signals no daemon, but a `plumb serve` a scenario launches can autostart one if the owner's daemon dies. So before each scenario creates its namespace the runner repeats the `plumb debug daemons` check; if there is no longer exactly one authority daemon with the named PID (it restarted, it was replaced, a second appeared, the listing cannot be read), the scenario is refused, the run releases whatever it holds, prints `e2e: STOPPED: <why>` and exits 1. A daemon replaced mid-run therefore never has a namespace written into it, beyond the window between the check and the `namespace create` that follows it.\n\n",
+   "full_chars": 1880,
+   "sent_chars": 1880,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 21,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1750,
+  "prompt_tokens": 2468,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-0af4951a6d561ed3",
+   "repo": "chenkui-luo/dsh-plugin-restart",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-90b28c0730a67faf",
+   "repo": "chaserchan/dsh-browser-harness",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0fd44cbea78dc460",
+   "repo": "d342784178/dsh-opencli",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c1a0aa7d4b2b3570",
+   "repo": "temidayoxyz/deep-browser",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1261f11f4c88eef1",
+   "repo": "EasonMWS/dsh-plugin-health",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0715d1b6e9a1936f",
+   "repo": "like999888999-ui/dsh-bsk-daemon",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-60bbb0e5760b6dba",
+   "repo": "FYTXY/dsh-hindsight-daemon",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] like999888999-ui/dsh-bsk-daemon — dsh-bsk-daemon\n# dsh-bsk-daemon\n\n**Make [BrowserSkill](https://github.com/Tencent/BrowserSkill)'s `bsk` daemon start on demand and exit when idle inside [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) — and fix the Windows `os error 5` that stops it from starting at all.**\n\n```sh\ndsh plugin --profile desktop add github:like999888999-ui/dsh-bsk-daemon\n```\n\n## The problem\n\n`browser-skill` drives a local `bsk` daemon. Either that daemon stays resident forever (wasting a few hundred MB) or `bsk` starts it on demand. The on-demand path is **broken inside DSH on Windows**:\n\n```\nautomatic daemon startup failed: cannot start an independent Windows daemon;\nthe host may prohibit Job Object breakaway; ...\nAccess is denied. (os error 5)\n```\n\nThe DSH host runs inside a Windows **Job Object** that forbids detached children. The very first browser tool call therefore fails, with no hint about what went wrong or how to fix it.\n\n\n\n[2] FYTXY/dsh-hindsight-daemon — dsh-hindsight-daemon\n# dsh-hindsight-daemon\n\n**English** | [简体中文](README.zh-CN.md)\n\nA **Hindsight memory daemon lifecycle plugin** for [DSH Desktop](https://github.com/deepseek-ai).\n\nIt starts the Hindsight daemon when DSH starts and stops it — together with the embedded\nPostgreSQL it depends on — when DSH exits. **Nothing stays resident**: no always-on process,\nno autostart entry, no scheduled task, no background watcher.\n\nOnce installed, **Settings → Hindsight memory** gets its own page where you can inspect status,\ninstall dependencies, start and stop the service, and change the configuration.\n\n> Supports **Windows 10/11** and **Linux** (x86_64). Windows installs through PowerShell scripts,\n> Linux through `scripts/install.sh`; the teardown lands on `taskkill` and `pg_ctl` / `pkill`\n> respectively.\n\n\n\n[3] XFY9326/dsh-bsk-daemon — dsh-bsk-daemon\n# dsh-bsk-daemon\n\nA DeepSeek Harness (DSH) bundle that gives the **BrowserSkill `bsk` bridge daemon** the same lifecycle as DSH: it starts with DSH, is stopped when DSH exits, is restarted after a crash (bounded), and is never confused with a daemon somebody else started.\n\nThis is a community companion to the upstream **[Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)** project — see [Acknowledgements](#acknowledgements).\n\nRuns on **Windows, macOS and Linux** — see [Platform support](#platform-support).\n\n[中文说明](README.zh.md) · [Agent instructions](AGENTS.md) · [中文 Agent 说明](AGENTS.zh.md)\n\n## Why this exists\n\nBrowserSkill exposes browser automation to DSH through `bsk_*` tools backed by a local `bsk` daemon. Some agent hosts run shell commands in a sandbox that **reaps or forbids the daemon**. The concrete Windows case:\n\n- a sandboxed child cannot break away from the Windows job object,\n- it cannot write `~/.bsk`,\n- it cannot open the daemon's IPC endpoint.\n\nLinux agents hit the equivalent problem with `bubblewrap`-style sandboxes that kill command children. The documented workaround is to keep the daemon in a persistent host context and use local IPC from the sandbox — which is exactly what a supervisor in the DSH host process provides.\n\nThis bundle moves that responsibility into DSH itself: the daemon becomes a DSH child with a DSH lifetime.\n\n\n\n[4] huuthuan-nguyen/dsh-knowcode — ⚡ DSH-KnowCode: Unified Code Graph & Knowledge Base for DeepSeek Harness > 🔌 DeepSeek Harness Plugin Setup > Workspaces, watchers and resource use\n### Workspaces, watchers and resource use\n\n**Nothing runs until you use it.** The plugin registers its tools when DeepSeek Harness loads and starts no process at all; a daemon appears the first time a KnowCode tool runs in a given workspace.\n\n- **One daemon per workspace _you have used_.** Workspaces you have not touched hold no daemon, no watcher and no `.knowcode` directory. Four workspaces in a session, two of them used, means two daemons.\n- **Watch scope is the session's working directory, recursively.** Anything not in the ignored directories is watched, and the initial index covers the whole tree. Running the harness from a parent directory therefore watches every project beneath it — open it in the project itself when that matters.\n- **The first call in a workspace pays for the index.** It is reported on that call: `⚙️ KnowCode daemon auto-started for … — indexed N files, M symbols in T s`. That call waits for the index to settle, so the numbers it returns are complete; if the wait exceeds its budget (60s, or `indexTimeoutMs` for callers) the note says so instead.\n- **Idle costs almost nothing.** The watcher is event-driven on macOS (FSEvents) and only receives changes; the embedded database writes at most once every 60 seconds, and only after a change.\n- **Nothing is left behind.** Daemons the plugin started are stopped when the harness exits (see `stopDaemonOnExit`), and `idleTimeoutMinutes` lets an unused workspace stop sooner. `SIGKILL` skips that cleanup.\n\n### One daemon per workspace\n\nEach workspace runs **exactly one** daemon at a time, guarded by a `serve.lock` claimed with an exclusive create before anything starts. A second `serve` for the same workspace exits with a notice instead of starting a rival — two would each run a watcher and an embedded FalkorDB over the same `.rdb`, and the second would overwrite `daemon.json` so clients flipped between them. A guard left behind by a crashed daemon is detected by pid and reclaimed, so a dead process never blocks a workspace.\n\nThe consequence is one database file per workspace. On startup the daemon also removes any `temp-*.rdb` left by an interrupted background save, so a workspace holds exactly one `.rdb`.\n\n## 🧯 Compatibility & Troubleshooting\n\n\n\n[5] plumbkit/dsh-plumb-identity — dsh-plumb-identity > Tests > End-to-end against a fake model > Isolation: `E2E_ISOLATION=namespace` (default) or `daemon`\n```sh\nplumb debug daemons                                   # one row, AUTHORITY \"yes\": note its PID\nPLUMB_BIN=\"$(command -v plumb)\" DSH_E2E_HOST_DAEMON=<that pid> npm run test:e2e   # type the PID in; do not script it\n```\n\nThe opt-in is accepted only when all of these hold, and each failure exits 2 before a scenario root, a namespace or a signal handler exists, saying which one:\n- it is a plain decimal PID (`48103`, not `048103`, ` 48103` or `true`);\n- the isolation is `namespace`: the `daemon` isolation starts daemons and is never allowed here, whatever else is set;\n- the capability probe passed (a plumb with `plumb namespace` and a daemon that answers it);\n- `plumb debug daemons` (the plumb binary in use, exit 0) lists exactly one daemon, its verdict line is `OK` for that PID (a `VIOLATION`, an `UNKNOWN` or any other verdict refuses), it holds the launch authority and owns its socket, and its PID is the opt-in's.\n\nThe PID changes every time the daemon restarts, which is the point: a stale recipe, a shell history entry or a copied command cannot re-run the suite, because the owner has to look at the daemon as it is now. Put the PID in no script, alias or agent brief.\n\n**It looks again before every namespace.** The runner itself starts, stops and signals no daemon, but a `plumb serve` a scenario launches can autostart one if the owner's daemon dies. So before each scenario creates its namespace the runner repeats the `plumb debug daemons` check; if there is no longer exactly one authority daemon with the named PID (it restarted, it was replaced, a second appeared, the listing cannot be read), the scenario is refused, the run releases whatever it holds, prints `e2e: STOPPED: <why>` and exits 1. A daemon replaced mid-run therefore never has a namespace written into it, beyond the window between the check and the `namespace create` that follows it.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Windows machine, private npm scope: the install dies with a 401, and the background daemon my browser automation depends on either outlives the harness or exits the second it starts.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2468
+ },
+ "generation": {
+  "text": "The provided passages do not contain information regarding a 401 error during installation for a private npm scope, nor do they describe a background daemon that either outlives the harness or exits immediately upon startup.\n\nPassage [1] describes the `like999888999-ui/dsh-bsk-daemon` plugin, which fixes a Windows `os error 5` preventing the `bsk` daemon from starting on demand, but it does not address 401 authentication errors or issues where the daemon persists beyond the harness lifecycle.\n\nPassage [3] describes the `XFY9326/dsh-bsk-daemon` plugin, which ensures the `bsk` daemon has the same lifecycle as DSH (starting with DSH and stopping when DSH exits), but it does not address 401 authentication errors or issues where the daemon persists beyond the harness lifecycle.\n\nPassage [2] describes the `FYTXY/dsh-hindsight-daemon` plugin, which starts and stops the Hindsight daemon together with DSH, ensuring nothing stays resident, but it does not address 401 authentication errors or issues where the daemon persists beyond the harness lifecycle.\n\nPassage [4] describes the `huuthuan-nguyen/dsh-knowcode` plugin, which starts a daemon only when a tool is used",
+  "raw_text": "The provided passages do not contain information regarding a 401 error during installation for a private npm scope, nor do they describe a background daemon that either outlives the harness or exits immediately upon startup.\n\nPassage [1] describes the `like999888999-ui/dsh-bsk-daemon` plugin, which fixes a Windows `os error 5` preventing the `bsk` daemon from starting on demand, but it does not address 401 authentication errors or issues where the daemon persists beyond the harness lifecycle.\n\nPassage [3] describes the `XFY9326/dsh-bsk-daemon` plugin, which ensures the `bsk` daemon has the same lifecycle as DSH (starting with DSH and stopping when DSH exits), but it does not address 401 authentication errors or issues where the daemon persists beyond the harness lifecycle.\n\nPassage [2] describes the `FYTXY/dsh-hindsight-daemon` plugin, which starts and stops the Hindsight daemon together with DSH, ensuring nothing stays resident, but it does not address 401 authentication errors or issues where the daemon persists beyond the harness lifecycle.\n\nPassage [4] describes the `huuthuan-nguyen/dsh-knowcode` plugin, which starts a daemon only when a tool is used",
+  "thinking": "",
+  "prompt_tokens": 2468,
+  "completion_tokens": 280,
+  "ttft_ms": 1051.37,
+  "generation_ms": 24840.81,
+  "decode_ms": 23789.45,
+  "tokens_per_sec": 11.77,
+  "tokens_per_sec_incl_prefill": 11.27,
+  "finish_reason": "length"
+ },
+ "answer": "The provided passages do not contain information regarding a 401 error during installation for a private npm scope, nor do they describe a background daemon that either outlives the harness or exits immediately upon startup.\n\nPassage [1] describes the `like999888999-ui/dsh-bsk-daemon` plugin, which fixes a Windows `os error 5` preventing the `bsk` daemon from starting on demand, but it does not address 401 authentication errors or issues where the daemon persists beyond the harness lifecycle.\n\nPassage [3] describes the `XFY9326/dsh-bsk-daemon` plugin, which ensures the `bsk` daemon has the same lifecycle as DSH (starting with DSH and stopping when DSH exits), but it does not address 401 authentication errors or issues where the daemon persists beyond the harness lifecycle.\n\nPassage [2] describes the `FYTXY/dsh-hindsight-daemon` plugin, which starts and stops the Hindsight daemon together with DSH, ensuring nothing stays resident, but it does not address 401 authentication errors or issues where the daemon persists beyond the harness lifecycle.\n\nPassage [4] describes the `huuthuan-nguyen/dsh-knowcode` plugin, which starts a daemon only when a tool is used",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "like999888999-ui/dsh-bsk-daemon",
+   "chunk_id": "md_cap512-5badc6850ba9500b",
+   "heading_path": "dsh-bsk-daemon",
+   "url": "https://github.com/like999888999-ui/dsh-bsk-daemon/blob/HEAD/README.md#dsh-bsk-daemon",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "FYTXY/dsh-hindsight-daemon",
+   "chunk_id": "md_cap512-d392486c3614d373",
+   "heading_path": "dsh-hindsight-daemon",
+   "url": "https://github.com/FYTXY/dsh-hindsight-daemon/blob/HEAD/README.md#dsh-hindsight-daemon",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "XFY9326/dsh-bsk-daemon",
+   "chunk_id": "md_cap512-66fc7e489796ded9",
+   "heading_path": "dsh-bsk-daemon",
+   "url": "https://github.com/XFY9326/dsh-bsk-daemon/blob/HEAD/README.md#dsh-bsk-daemon",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "huuthuan-nguyen/dsh-knowcode",
+   "chunk_id": "md_cap512-d0eea25f2c168edd",
+   "heading_path": "⚡ DSH-KnowCode: Unified Code Graph & Knowledge Base for DeepSeek Harness > 🔌 DeepSeek Harness Plugin Setup > Workspaces, watchers and resource use",
+   "url": "https://github.com/huuthuan-nguyen/dsh-knowcode/blob/HEAD/README.md#workspaces-watchers-and-resource-use",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "plumbkit/dsh-plumb-identity",
+   "chunk_id": "md_cap512-4761035d8c2eb319",
+   "heading_path": "dsh-plumb-identity > Tests > End-to-end against a fake model > Isolation: `E2E_ISOLATION=namespace` (default) or `daemon`",
+   "url": "https://github.com/plumbkit/dsh-plumb-identity/blob/HEAD/README.md#isolation-e2eisolationnamespace-default-or-daemon",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "like999888999-ui/dsh-bsk-daemon",
+    "chunk_id": "md_cap512-5badc6850ba9500b",
+    "heading_path": "dsh-bsk-daemon",
+    "citation_status": "head_only",
+    "url": "https://github.com/like999888999-ui/dsh-bsk-daemon/blob/HEAD/README.md#dsh-bsk-daemon"
+   },
+   {
+    "number": 3,
+    "repo": "XFY9326/dsh-bsk-daemon",
+    "chunk_id": "md_cap512-66fc7e489796ded9",
+    "heading_path": "dsh-bsk-daemon",
+    "citation_status": "head_only",
+    "url": "https://github.com/XFY9326/dsh-bsk-daemon/blob/HEAD/README.md#dsh-bsk-daemon"
+   },
+   {
+    "number": 2,
+    "repo": "FYTXY/dsh-hindsight-daemon",
+    "chunk_id": "md_cap512-d392486c3614d373",
+    "heading_path": "dsh-hindsight-daemon",
+    "citation_status": "head_only",
+    "url": "https://github.com/FYTXY/dsh-hindsight-daemon/blob/HEAD/README.md#dsh-hindsight-daemon"
+   },
+   {
+    "number": 4,
+    "repo": "huuthuan-nguyen/dsh-knowcode",
+    "chunk_id": "md_cap512-d0eea25f2c168edd",
+    "heading_path": "⚡ DSH-KnowCode: Unified Code Graph & Knowledge Base for DeepSeek Harness > 🔌 DeepSeek Harness Plugin Setup > Workspaces, watchers and resource use",
+    "citation_status": "head_only",
+    "url": "https://github.com/huuthuan-nguyen/dsh-knowcode/blob/HEAD/README.md#workspaces-watchers-and-resource-use"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   5
+  ],
+  "uncited_claims": [
+   "The provided passages do not contain information regarding a 401 error during installation for a private npm scope, nor do they describe a background daemon that either outlives the harness or exits immediately upon startup."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 89.708,
+  "evidence_ms": 55.23,
+  "generation_ms": 24840.81,
+  "ttft_ms": 1051.37,
+  "end_to_end_ms": 24985.75,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:50:57Z",
+   "generation_ms": 24845.95,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:50:57Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:50:57Z"
+ }
+}

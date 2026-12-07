@@ -1,0 +1,570 @@
+{
+  "phase": "4A",
+  "question": "Which DSH plugin lets an agent send email, and what are its install commands?",
+  "question_language": "en",
+  "retrieval": {
+    "config": {
+      "weights": {
+        "bm25": 1.5,
+        "dense": 1.0
+      },
+      "rrf_k": 10,
+      "candidate_depth": 100,
+      "final_depth": 10,
+      "evidence_budget_per_repo": 3,
+      "selection": {
+        "weights": {
+          "bm25": 1.5,
+          "dense": 1.0
+        },
+        "rrf_k": 10,
+        "label": "bm25_x1.5",
+        "source": "HYBRID_SELECTION.json"
+      }
+    },
+    "timings": {
+      "bm25": {
+        "retrieve_ms": 13.342,
+        "encode_ms": 0.0,
+        "search_ms": 13.472
+      },
+      "dense": {
+        "retrieve_ms": 180.64,
+        "encode_ms": 156.626,
+        "search_ms": 23.997
+      },
+      "fusion_ms": 0.686,
+      "evidence_ms": 0.356,
+      "total_ms": 198.004
+    },
+    "retrieval_ms": 198.13,
+    "repos": [
+      {
+        "rank": 1,
+        "repo": "boldandigital/dsh-mailgun",
+        "rrf_score": 0.136363636364,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-b7f003c9b1945ada",
+          "md_cap512-f06ea189cb36e34f",
+          "md_cap512-3230956bee8e8a81"
+        ]
+      },
+      {
+        "rank": 2,
+        "repo": "HarryHeYu/dsh-sessionflow",
+        "rrf_score": 0.125,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-a24e78db4ca2e98b"
+        ]
+      },
+      {
+        "rank": 3,
+        "repo": "ice-ai-lab/dsh-plugin-pi-ui",
+        "rrf_score": 0.115384615385,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-a4a7861785c9b986"
+        ]
+      },
+      {
+        "rank": 4,
+        "repo": "omdsh-plugins/omdsh-document",
+        "rrf_score": 0.107142857143,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-f965b3e0ee5cc10a"
+        ]
+      },
+      {
+        "rank": 5,
+        "repo": "ruihe774/dsh-agent-attribution",
+        "rrf_score": 0.1,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-d89618aee96c54f8"
+        ]
+      },
+      {
+        "rank": 6,
+        "repo": "DomenCai/dsh-harness-call",
+        "rrf_score": 0.09375,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-11f8f6f8d043a260"
+        ]
+      },
+      {
+        "rank": 7,
+        "repo": "LaynePeng/dsh-email",
+        "rrf_score": 0.090909090909,
+        "found_by": [
+          "dense"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-27bd947b898050f9",
+          "md_cap512-0be59d1090687494",
+          "md_cap512-f58d405cc3ced9e2"
+        ]
+      },
+      {
+        "rank": 8,
+        "repo": "allmodels-io/dsh-speech",
+        "rrf_score": 0.088235294118,
+        "found_by": [
+          "bm25"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-c00b6fe2f8350666"
+        ]
+      },
+      {
+        "rank": 9,
+        "repo": "agentmail-to/dsh-agentmail",
+        "rrf_score": 0.086335403727,
+        "found_by": [
+          "bm25",
+          "dense"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-78d4859f4e9e2ba1",
+          "md_cap512-5a0fdbe1ddba1340"
+        ]
+      },
+      {
+        "rank": 10,
+        "repo": "charonpi/dsh-mail",
+        "rrf_score": 0.083333333333,
+        "found_by": [
+          "dense"
+        ],
+        "evidence_chunk_ids": [
+          "md_cap512-f29747d99745efad",
+          "md_cap512-c204613e6a8ebd6a",
+          "md_cap512-273bdcf51c062722"
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "cite": 1,
+      "repo": "boldandigital/dsh-mailgun",
+      "chunk_id": "md_cap512-b7f003c9b1945ada",
+      "heading_path": "dsh-mailgun",
+      "repo_rank": 1,
+      "repo_slot": 1,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/boldandigital/dsh-mailgun/blob/HEAD/README.md#dsh-mailgun",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "fedf333b91e8134861586a679ee0bfc87ed3a5b0540b41a0489257c2da3a0fc8",
+      "readme_path": "README.md",
+      "quote": "# dsh-mailgun\n\nMailgun HTTP API tools for DeepSeek Harness: send a message with per-message\nopen and click tracking, read the delivery and engagement events, list the\nsending domains and read the domain counters.\n\nThis plugin is **send-and-track only**. Reading mailboxes is the job of the\n`dsh-email` plugin, which owns IMAP and SMTP. Mailgun has no mailbox server of\nits own, so there is nothing here to read — and the separation keeps a\nsend-only sending service out of the account list that `dsh-email` manages.\n\n",
+      "full_chars": 517,
+      "sent_chars": 517,
+      "truncated": false
+    },
+    {
+      "cite": 2,
+      "repo": "HarryHeYu/dsh-sessionflow",
+      "chunk_id": "md_cap512-a24e78db4ca2e98b",
+      "heading_path": "dsh-sessionflow > Continuation, not native resume",
+      "repo_rank": 2,
+      "repo_slot": 1,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/HarryHeYu/dsh-sessionflow/blob/HEAD/README.md#continuation-not-native-resume",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "fe3ca1c10b8a8a4b79f9abd59bab1bd8e585f90988cf1369221611abe1198982",
+      "readme_path": "README.md",
+      "quote": "## Continuation, not native resume\n\nThese are two different things, and this plugin only does the first. Worth\nknowing before you expect the second:\n\n| | What it is | Status |\n|---|---|---|\n| **Native resume** | Hand an agent back its *own* earlier session, so it continues with full native state (`claude --resume`, `codex resume`). | **Not verified.** The plugin can report the command and the core records it, but no scenario here has launched another agent's session — that spends your credentials and writes into your real environment. |\n| **Cross-agent continuation** | Compile *other* agents' work — goal, files, commands, open items, provenance — into a context package or bundle, and hand it to whatever agent you are in now. | **Verified.** See [verification status](#verification-status). |\n\nThe second row is the point: it is what lets work cross an agent boundary at\nall, including when the next agent has no way to resume the previous one.\n\n",
+      "full_chars": 955,
+      "sent_chars": 955,
+      "truncated": false
+    },
+    {
+      "cite": 3,
+      "repo": "ice-ai-lab/dsh-plugin-pi-ui",
+      "chunk_id": "md_cap512-a4a7861785c9b986",
+      "heading_path": "dsh-plugin-pi-ui > Model experience",
+      "repo_rank": 3,
+      "repo_slot": 1,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/ice-ai-lab/dsh-plugin-pi-ui/blob/HEAD/README.md#model-experience",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "25148ad1064902dcad8121e435eb4880d85a99f283f8622667b46ba455216bf2",
+      "readme_path": "README.md",
+      "quote": "## Model experience\n\nThe plugin registers no tools and no commands, so a model sees only what the\nharness already gives it. What this package changes about that:\n\n- A temporary session's working directory is\n  `<DSH_HOME>/scratch/<YYYYMMDD-HHmmss>-<4 hex>/`, created at send time. The\n  ordinary sandbox policy scopes the session there exactly as it scopes any\n  other session.\n- The session list, the picker, the draft composer, and the explorer are all\n  UI-only surfaces; none of them writes to a session log, and none of them\n  reaches a model.\n- The node half's three routes are HTTP, not tools, and are never offered to a\n  model.\n\n**Safety note.** The scratch root lives inside the harness home, which also\nholds credentials. A session rooted under it is scoped by the ordinary sandbox\npolicy like any other, but if your policy lets a session read outside its\nworking directory, a temporary session can read its ancestors under\n`<DSH_HOME>`. Point `DSH_HOME` elsewhere, or prefer explicit working\ndirectories, if that matters to you.\n\n<a id=\"known-limitations-and-deferred-work\"></a>\n",
+      "full_chars": 1091,
+      "sent_chars": 1091,
+      "truncated": false
+    },
+    {
+      "cite": 4,
+      "repo": "omdsh-plugins/omdsh-document",
+      "chunk_id": "md_cap512-f965b3e0ee5cc10a",
+      "heading_path": "omdsh-document > Where the files go",
+      "repo_rank": 4,
+      "repo_slot": 1,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/omdsh-plugins/omdsh-document/blob/HEAD/README.md#where-the-files-go",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "e0a8149ba1341ca5c2674030c44065b8a6f7ac7f42046e61d078468b8a441712",
+      "readme_path": "README.md",
+      "quote": "## Where the files go\n\n`$DSH_HOME/document/<id>/` holds the extracted text under the document's own name\nwith `.md` appended, `meta.json`, and — unless `keepOriginal` is off — the\noriginal bytes under `original/`. The text is a file on purpose: it is the half\nof this plugin an agent can reach on its own.\n\nEntries are swept after `retentionDays` (30 by default). The rail's cross\ndeletes the file then and there — a person saying \"not this one\" should not\nleave a document on disk for a month — while a file that has already been SENT\nis kept, which is what lets `@` offer it again later in the conversation.\n\n## Install\n\n```sh\nnpx @omdsh-plugins/omdsh-plughub add omdsh-document\n```\n\nOr from a checkout, which is what an unpublished build wants:\n\n```sh\npnpm install && pnpm run build\ndsh plugin --profile web add \"$PWD\"\n```\n\nRemove it the same way:\n\n```sh\ndsh plugin --profile web remove @omdsh-plugins/omdsh-document\n```\n\n`commandUi` and `inputTriggers` are the two optional companions, both reached\nthrough restricted fibers. Without `commandUi` there is no menu row; without\n`inputTriggers` there is no divided menu, no renamed plus and no `@` group. The\ndrop, the paste and the rail work exactly as before either way, because delivery\ngoes through the host rather than through anything the composer owns. A `remove`\nleaves `$DSH_HOME/document/` behind; delete it by hand if you want the documents\ngone.\n\n## Commands\n\n```sh\npnpm install\npnpm run build        # tsdown bundles the host and browser halves\npnpm run typecheck\npnpm run test\npnpm run harness:local <path-to-harness-checkout>\npnpm run harness:npm\npnpm run check:harness-pin\n```\n\n## Known limitations\n\n",
+      "full_chars": 1667,
+      "sent_chars": 1667,
+      "truncated": false
+    },
+    {
+      "cite": 5,
+      "repo": "ruihe774/dsh-agent-attribution",
+      "chunk_id": "md_cap512-d89618aee96c54f8",
+      "heading_path": "dsh-agent-attribution > Configuration",
+      "repo_rank": 5,
+      "repo_slot": 1,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/ruihe774/dsh-agent-attribution/blob/HEAD/README.md#configuration",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "adb4b72c590cd6bd64ac994adaa8c9e9c79c4a190cecdeecb7b0ef7667d6410a",
+      "readme_path": "README.md",
+      "quote": "## Configuration\n\nThe plugin row is `agent-attribution` in `cordis.patch.yml`. Override its `config` in your profile patch:\n\n```yaml\n- id: agent-attribution\n  config:\n    pr: ''\n    commit: 'Co-Authored-By: {model} <{email}>'\n```\n\n| Key | Default | Meaning |\n| --- | --- | --- |\n| `commit` | `Co-Authored-By: {model} <{email}>` | Commit attribution. Omit for the default, `''` to drop the line, or any text (multi-line is kept verbatim). |\n| `pr` | `Generated with DeepSeek Harness ({model})` | Pull request attribution. Same rules as `commit`. |\n| `email` | `noreply@deepseek.com` | Value of the `{email}` placeholder. |\n| `modelNames` | `{}` | Display-name overrides keyed by model id (exact match, then longest prefix). |\n\nPlaceholders in `commit` and `pr`: `{model}` (display name), `{modelId}` and `{email}`.\n\nIf both `commit` and `pr` are `''`, the section is omitted entirely, which is what Claude Code does too. Claude Code's `sessionUrl` is not implemented.\n\n",
+      "full_chars": 968,
+      "sent_chars": 968,
+      "truncated": false
+    },
+    {
+      "cite": 6,
+      "repo": "DomenCai/dsh-harness-call",
+      "chunk_id": "md_cap512-11f8f6f8d043a260",
+      "heading_path": "dsh-harness-call > Take over an existing Claude / Codex session",
+      "repo_rank": 6,
+      "repo_slot": 1,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/DomenCai/dsh-harness-call/blob/d2e5122b67733cc16c607d8a1b1fbf1f97146604/README.md#take-over-an-existing-claude-codex-session",
+      "citation_status": "pinned_commit",
+      "commit_sha": "d2e5122b67733cc16c607d8a1b1fbf1f97146604",
+      "readme_sha256": "5e33e1d2ee1a3fdbb79323f320446fc97d6aeaf3be1494a03510a5b53c49aa03",
+      "readme_path": "README.md",
+      "quote": "## Take over an existing Claude / Codex session\n\n1. Type `/` in the composer and choose `resume-claude` or `resume-codex`.\n2. Pick a disk session associated with the current cwd.\n3. Add what you want to do next, then press Enter to send.\n\nThe plugin inserts a recall chip and renders a separate native DSH cross-session recall context when you send. Your direct prompt stays short and readable. Only the recent conversation is injected by default; the current agent can page through older messages and tool-call summaries with `harness_session_context`. Tool output and reasoning are never replayed.\n\nThis is a **context handoff**, not `claude --resume` or `codex exec resume`: it neither launches the external CLI nor lets that session continue executing. The current DSH agent takes over with its own tools and policy.\n\n",
+      "full_chars": 822,
+      "sent_chars": 822,
+      "truncated": false
+    },
+    {
+      "cite": 7,
+      "repo": "LaynePeng/dsh-email",
+      "chunk_id": "md_cap512-27bd947b898050f9",
+      "heading_path": "dsh-email —— 让 AI 真正把邮件发出去 > 安装 > 安装命令",
+      "repo_rank": 7,
+      "repo_slot": 1,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/LaynePeng/dsh-email/blob/HEAD/README.md#安装命令",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "5a4ca0fb397040257dc24a1c83077eb48cbc0a95ca898279598de0d0681a1d3a",
+      "readme_path": "README.md",
+      "quote": "### 安装命令\n\n```sh\ndsh plugin --profile desktop add github:LaynePeng/dsh-email\n```\n\n仓库地址：https://github.com/LaynePeng/dsh-email\n\n**如果终端里没有 `dsh` 命令**（DSH 桌面版默认不写进 PATH），用完整路径：\n\n```sh\n# macOS\n\"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh\" \\\n  plugin --profile desktop add github:LaynePeng/dsh-email\n\n# Windows（PowerShell）\n& \"$env:LOCALAPPDATA\\Programs\\DeepSeek Harness\\resources\\runtime\\cli\\bin\\dsh.cmd\" `\n  plugin --profile desktop add github:LaynePeng/dsh-email\n```\n\n装完 pnpm 会把仓库克隆到 profile 的 `node_modules` 下（实体目录，不是软链）。\n\n### 升级\n\n```sh\ndsh plugin --profile desktop add github:LaynePeng/dsh-email\n```\n\n重复执行同一条命令即可拉到最新提交——`add` 对已存在的依赖就是更新。\n然后重启 DSH（或到「设置 → 插件」把「邮件助手」停用再启用）。\n\n> **注意**：`github:` 安装装的是**某个提交的快照**，不会跟着仓库实时变化。\n> 更新了插件代码并推到 GitHub 后，必须再跑一次上面的命令才会生效。\n\n### 卸载\n\n```sh\ndsh plugin --profile desktop remove @laynepeng/dsh-email\n```\n\n卸载只移除插件本身。OAuth 令牌与发信审计留在 `$DSH_HOME/email-data/`，\n要彻底清除需手动删（`oauth.json` 里存着 refresh_token）。\n\n",
+      "full_chars": 962,
+      "sent_chars": 962,
+      "truncated": false
+    },
+    {
+      "cite": 8,
+      "repo": "allmodels-io/dsh-speech",
+      "chunk_id": "md_cap512-c00b6fe2f8350666",
+      "heading_path": "(preamble)",
+      "repo_rank": 8,
+      "repo_slot": 1,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/allmodels-io/dsh-speech/blob/91c4f32fe0f170ee626e6294ab2f5df44ca9e3ef/README.md",
+      "citation_status": "pinned_commit",
+      "commit_sha": "91c4f32fe0f170ee626e6294ab2f5df44ca9e3ef",
+      "readme_sha256": "2e8e3240c2faea3c449e695232cfdcaaa381800ff5513c3e4ed5abdfe176c93f",
+      "readme_path": "README.md",
+      "quote": "<p align=\"center\">\n  \n</p>\n\n# @allmodels/dsh-speech\n\n**The speech plugin DeepSeek Harness deserves.**\n\nTalk to your coding agent, see your words appear in real time, and hear a concise spoken summary when the work is done. Powered by [AllModels.io](https://allmodels.io/).\n\n## Demo\n\nhttps://github.com/user-attachments/assets/a727afab-777d-487d-a145-175f5e570eca\n\n## Install\n\n```sh\ndsh plugin --profile web add @allmodels/dsh-speech\n```\n\nRestart DeepSeek Harness, then open **Settings → Speech**.\n\n## Connect AllModels\n\nEnter your email address and AllModels will send you a sign-in code. New accounts get **$1 free credit**, which should last for plenty of hours of transcription and spoken summaries.\n\nAlready have an AllModels API key? You can use that instead.\n\n## Talk to your agent\n\nClick the microphone next to Send and start talking. Your transcript appears as you speak, ready to edit or send.\n\n<p align=\"center\">\n  \n</p>\n\n## Hear the summary\n\nWhen the agent finishes, the plugin turns its final message into a short spoken summary. Enable autoplay to hear it immediately, or play it whenever you want.\n\n## Settings\n\n### Recognition\n\n<p align=\"center\">\n  \n</p>\n\n### Spoken summaries\n\n<p align=\"center\">\n  \n</p>\n\n## Compatibility\n\n- DeepSeek Harness web profile `0.1.5-rc.2`\n- Node.js `^22.19.0 || >=24.0.0`\n- Local DeepSeek Harness web client\n\n## Contributing\n\nDevelopment, testing, release, and compatibility-monitoring notes are in [CONTRIBUTING.md](./CONTRIBUTING.md).\n\n## License\n\nMIT\n",
+      "full_chars": 1498,
+      "sent_chars": 1498,
+      "truncated": false
+    },
+    {
+      "cite": 9,
+      "repo": "agentmail-to/dsh-agentmail",
+      "chunk_id": "md_cap512-78d4859f4e9e2ba1",
+      "heading_path": "(preamble)",
+      "repo_rank": 9,
+      "repo_slot": 1,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/agentmail-to/dsh-agentmail/blob/ea3b03dac5d71d836aa1f9c267b1563bbfb75bff/README.md",
+      "citation_status": "pinned_commit",
+      "commit_sha": "ea3b03dac5d71d836aa1f9c267b1563bbfb75bff",
+      "readme_sha256": "7e48faa6c598a0f1911d51a4b09ab2f049436f881aeaea4e8caa4d616f465cb4",
+      "readme_path": "README.md",
+      "quote": "<p align=\"center\">\n  \n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/dsh-agentmail\"></a>\n  <a href=\"tests\"></a>\n  <a href=\"https://github.com/topics/dsh-plugin\"></a>\n  <a href=\"LICENSE\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#two-ways-to-install\">Install</a> ·\n  <a href=\"#tools\">Tools</a> ·\n  <a href=\"#how-thread-binding-works\">Thread binding</a> ·\n  <a href=\"#follow-ups-why-not-schedule_create\">Follow-ups</a> ·\n  <a href=\"#security\">Security</a> ·\n  <a href=\"#configuration\">Config</a>\n</p>\n\n## Two ways to install\n\n### The 5-minute on-ramp: the built-in MCP client\n\nThe harness ships `@deepseek-ai/dsh-mcp-client`, and AgentMail runs an MCP server. Zero code:\n\n```yaml\n- id: mcp-agentmail\n  name: '@deepseek-ai/dsh-mcp-client'\n  config:\n    serverName: agentmail\n    transport: streamable-http\n    url: https://mcp.agentmail.to/mcp\n    headers:\n      Authorization: !!js '`Bearer ${process.env.AGENTMAIL_API_KEY}`'\n```\n\nThat gives you `mcp__agentmail__send_message` and friends today. It does **not** give you the\nfour things below.\n\n### This plugin\n\n```sh\nexport AGENTMAIL_API_KEY=...\ndsh plugin --profile demo add dsh-agentmail   # or: add github:agentmail-to/dsh-agentmail#<sha>\ndsh --profile demo\n```\n\n| Capability | MCP client | This plugin |\n|---|---|---|\n| Send, read and search tools | yes | yes |\n| Inbound mail reaches the agent | no | yes |\n| Bounces reported back, so a failed send isn't assumed delivered | no | yes |\n| Approval gate and recipient allowlist on outbound | no | yes |\n| Follow-ups that survive the conversation ending | no | yes |\n| Inbox identity and untrusted-content rules in the system prompt | no | yes |\n\n### Local development\n\n```sh\nnpm install && npm run build\ndsh web --patch ./cordis.patch.yml\n```\n\n",
+      "full_chars": 1764,
+      "sent_chars": 1764,
+      "truncated": false
+    },
+    {
+      "cite": 10,
+      "repo": "charonpi/dsh-mail",
+      "chunk_id": "md_cap512-f29747d99745efad",
+      "heading_path": "dsh-mail",
+      "repo_rank": 10,
+      "repo_slot": 1,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#dsh-mail",
+      "citation_status": "pinned_commit",
+      "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+      "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+      "readme_path": "README.md",
+      "quote": "# dsh-mail\n\n给 DeepSeek Harness（DSH）用的**多邮箱收发插件**：让 agent 直接读信、搜信、发信、回信，并且**上传附件与下载附件**。\n\n支持 QQ / 腾讯企业邮 / 163 / 126 / yeah / 新浪 / 搜狐 / 139 / 189 / 阿里云企业邮 / Gmail / Outlook / iCloud / Yahoo / Zoho / Fastmail，也可以填任意自建 IMAP/SMTP 服务器 —— 走的是标准 IMAP/SMTP 协议，不是某个厂商的私有接口。\n\n- 纯 Host 插件，安装即给 agent 增加 8 个 `mail_*` 工具，不需要额外服务进程。\n- 附件是**一等公民**：`mail_send` 直接读本地文件作为附件发出，`mail_read` 可把附件落盘。\n- 凭证永不进入模型可见的输出，也不会回显到设置界面（不可枚举字段 + 密文角色 + 单测断言）。\n- 自带 191 项离线测试，`npm test` 即可跑，不需要任何邮箱账号。\n\n",
+      "full_chars": 470,
+      "sent_chars": 470,
+      "truncated": false
+    },
+    {
+      "cite": 11,
+      "repo": "boldandigital/dsh-mailgun",
+      "chunk_id": "md_cap512-f06ea189cb36e34f",
+      "heading_path": "dsh-mailgun > Tools",
+      "repo_rank": 1,
+      "repo_slot": 2,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/boldandigital/dsh-mailgun/blob/HEAD/README.md#tools",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "fedf333b91e8134861586a679ee0bfc87ed3a5b0540b41a0489257c2da3a0fc8",
+      "readme_path": "README.md",
+      "quote": "## Tools\n\n| Tool | What it does |\n|---|---|\n| `mailgun_send` | Send one message. `o:tracking`, `o:tracking-opens` and `o:tracking-clicks` are set on the send itself, so the dashboard toggle does not matter. Returns the Mailgun message id. |\n| `mailgun_events` | The event feed: delivered, opened, clicked, failed, complained, unsubscribed. Filter by event name and recipient. |\n| `mailgun_domains` | The sending domains on the account with their state. |\n| `mailgun_stats` | The aggregate counters for the domain: sent, delivered, opened, clicked, failed. |\n\nEvery tool takes an optional `account` (id or label) to choose which\nconfigured Mailgun account to use; it defaults to the default account.\n\n`mailgun_send` takes `to`, `subject`, `text` or `html`, plus optional `cc`,\n`bcc`, `from`, `domain`, `tag`, `tracking` (default true) and `testMode`\n(validate without delivering).\n\n## Why the HTTP API rather than SMTP\n\nOver plain SMTP, Mailgun cannot set the per-message tracking flags — the\n`o:tracking*` options exist only on the HTTP API's `POST /v3/{domain}/messages`\ncall. SMTP sends therefore arrive with no open or click tracking at all, and\nthe dashboard-side tracking endpoints do not help either. The HTTP API is the\nonly path that gives you both the send and its engagement counters.\n\nThis is also why the plugin does not reuse `dsh-email` for Mailgun: that\nplugin requires every account to carry an IMAP endpoint, which a send-only\nsending service does not have.\n\n",
+      "full_chars": 1476,
+      "sent_chars": 1476,
+      "truncated": false
+    },
+    {
+      "cite": 12,
+      "repo": "LaynePeng/dsh-email",
+      "chunk_id": "md_cap512-0be59d1090687494",
+      "heading_path": "dsh-email —— 让 AI 真正把邮件发出去 > 能做什么",
+      "repo_rank": 7,
+      "repo_slot": 2,
+      "focused": false,
+      "origin": "retrieved",
+      "url": "https://github.com/LaynePeng/dsh-email/blob/HEAD/README.md#能做什么",
+      "citation_status": "head_only",
+      "commit_sha": null,
+      "readme_sha256": "5a4ca0fb397040257dc24a1c83077eb48cbc0a95ca898279598de0d0681a1d3a",
+      "readme_path": "README.md",
+      "quote": "卡：收件人/抄送/密送、主题、正文、附件、HTML 预览（sandbox iframe），并区分草稿/发送中/已发送/失败 |\n| 自检 | `email_account(action=status, probe=true)` 真实登录一次（不发信） |\n\n**它不是**：群发工具、营销邮件系统、邮件客户端替代品；没有删除/移动/标记已读的能力，也不保存已发送副本到服务器（Graph 会保存到「已发送」，SMTP 不会）。\n\n<a id=\"install\"></a>\n## 安装\n\n### 前置条件\n\n| 项 | 要求 |\n|---|---|\n| DSH | `>= 0.2.0-rc.2`（桌面版 0.2.2 已验证） |\n| Node.js | `>= 22.13.0`（随 DSH 桌面版自带，不用单独装） |\n| 网络 | 能访问 `login.microsoftonline.com`（授权）与 `smtp.office365.com:587` 或 `graph.microsoft.com:443`（发信） |\n\n> **不需要**安装 nodemailer / imapflow 等依赖，也不需要 Python。插件零运行时依赖。\n\n",
+      "full_chars": 526,
+      "sent_chars": 526,
+      "truncated": false
+    }
+  ],
+  "evidence_stats": {
+    "candidates": 17,
+    "selection_policy": "round_robin_repos",
+    "named_repositories": [],
+    "expanded_from_readme": 0,
+    "unique_after_dedupe": 17,
+    "selected": 12,
+    "selected_repos": 10,
+    "dropped_duplicates": 0,
+    "dropped_budget": 0,
+    "truncated_blocks": 0,
+    "focused_repos": [],
+    "sent_tokens": 3721,
+    "prompt_tokens": 4508,
+    "prompt_budget": 7228,
+    "block_cap": 12
+  },
+  "dropped": [],
+  "budget": {
+    "max_context_tokens": 8192,
+    "max_new_tokens": 900,
+    "prompt_safety_margin": 64,
+    "prompt_budget": 7228,
+    "max_chunk_tokens": 900,
+    "max_blocks": 12,
+    "max_blocks_named": 16
+  },
+  "prompt": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+      },
+      {
+        "role": "user",
+        "content": "Reference passages:\n\n[1] boldandigital/dsh-mailgun — dsh-mailgun\n# dsh-mailgun\n\nMailgun HTTP API tools for DeepSeek Harness: send a message with per-message\nopen and click tracking, read the delivery and engagement events, list the\nsending domains and read the domain counters.\n\nThis plugin is **send-and-track only**. Reading mailboxes is the job of the\n`dsh-email` plugin, which owns IMAP and SMTP. Mailgun has no mailbox server of\nits own, so there is nothing here to read — and the separation keeps a\nsend-only sending service out of the account list that `dsh-email` manages.\n\n\n\n[2] HarryHeYu/dsh-sessionflow — dsh-sessionflow > Continuation, not native resume\n## Continuation, not native resume\n\nThese are two different things, and this plugin only does the first. Worth\nknowing before you expect the second:\n\n| | What it is | Status |\n|---|---|---|\n| **Native resume** | Hand an agent back its *own* earlier session, so it continues with full native state (`claude --resume`, `codex resume`). | **Not verified.** The plugin can report the command and the core records it, but no scenario here has launched another agent's session — that spends your credentials and writes into your real environment. |\n| **Cross-agent continuation** | Compile *other* agents' work — goal, files, commands, open items, provenance — into a context package or bundle, and hand it to whatever agent you are in now. | **Verified.** See [verification status](#verification-status). |\n\nThe second row is the point: it is what lets work cross an agent boundary at\nall, including when the next agent has no way to resume the previous one.\n\n\n\n[3] ice-ai-lab/dsh-plugin-pi-ui — dsh-plugin-pi-ui > Model experience\n## Model experience\n\nThe plugin registers no tools and no commands, so a model sees only what the\nharness already gives it. What this package changes about that:\n\n- A temporary session's working directory is\n  `<DSH_HOME>/scratch/<YYYYMMDD-HHmmss>-<4 hex>/`, created at send time. The\n  ordinary sandbox policy scopes the session there exactly as it scopes any\n  other session.\n- The session list, the picker, the draft composer, and the explorer are all\n  UI-only surfaces; none of them writes to a session log, and none of them\n  reaches a model.\n- The node half's three routes are HTTP, not tools, and are never offered to a\n  model.\n\n**Safety note.** The scratch root lives inside the harness home, which also\nholds credentials. A session rooted under it is scoped by the ordinary sandbox\npolicy like any other, but if your policy lets a session read outside its\nworking directory, a temporary session can read its ancestors under\n`<DSH_HOME>`. Point `DSH_HOME` elsewhere, or prefer explicit working\ndirectories, if that matters to you.\n\n<a id=\"known-limitations-and-deferred-work\"></a>\n\n\n[4] omdsh-plugins/omdsh-document — omdsh-document > Where the files go\n## Where the files go\n\n`$DSH_HOME/document/<id>/` holds the extracted text under the document's own name\nwith `.md` appended, `meta.json`, and — unless `keepOriginal` is off — the\noriginal bytes under `original/`. The text is a file on purpose: it is the half\nof this plugin an agent can reach on its own.\n\nEntries are swept after `retentionDays` (30 by default). The rail's cross\ndeletes the file then and there — a person saying \"not this one\" should not\nleave a document on disk for a month — while a file that has already been SENT\nis kept, which is what lets `@` offer it again later in the conversation.\n\n## Install\n\n```sh\nnpx @omdsh-plugins/omdsh-plughub add omdsh-document\n```\n\nOr from a checkout, which is what an unpublished build wants:\n\n```sh\npnpm install && pnpm run build\ndsh plugin --profile web add \"$PWD\"\n```\n\nRemove it the same way:\n\n```sh\ndsh plugin --profile web remove @omdsh-plugins/omdsh-document\n```\n\n`commandUi` and `inputTriggers` are the two optional companions, both reached\nthrough restricted fibers. Without `commandUi` there is no menu row; without\n`inputTriggers` there is no divided menu, no renamed plus and no `@` group. The\ndrop, the paste and the rail work exactly as before either way, because delivery\ngoes through the host rather than through anything the composer owns. A `remove`\nleaves `$DSH_HOME/document/` behind; delete it by hand if you want the documents\ngone.\n\n## Commands\n\n```sh\npnpm install\npnpm run build        # tsdown bundles the host and browser halves\npnpm run typecheck\npnpm run test\npnpm run harness:local <path-to-harness-checkout>\npnpm run harness:npm\npnpm run check:harness-pin\n```\n\n## Known limitations\n\n\n\n[5] ruihe774/dsh-agent-attribution — dsh-agent-attribution > Configuration\n## Configuration\n\nThe plugin row is `agent-attribution` in `cordis.patch.yml`. Override its `config` in your profile patch:\n\n```yaml\n- id: agent-attribution\n  config:\n    pr: ''\n    commit: 'Co-Authored-By: {model} <{email}>'\n```\n\n| Key | Default | Meaning |\n| --- | --- | --- |\n| `commit` | `Co-Authored-By: {model} <{email}>` | Commit attribution. Omit for the default, `''` to drop the line, or any text (multi-line is kept verbatim). |\n| `pr` | `Generated with DeepSeek Harness ({model})` | Pull request attribution. Same rules as `commit`. |\n| `email` | `noreply@deepseek.com` | Value of the `{email}` placeholder. |\n| `modelNames` | `{}` | Display-name overrides keyed by model id (exact match, then longest prefix). |\n\nPlaceholders in `commit` and `pr`: `{model}` (display name), `{modelId}` and `{email}`.\n\nIf both `commit` and `pr` are `''`, the section is omitted entirely, which is what Claude Code does too. Claude Code's `sessionUrl` is not implemented.\n\n\n\n[6] DomenCai/dsh-harness-call — dsh-harness-call > Take over an existing Claude / Codex session\n## Take over an existing Claude / Codex session\n\n1. Type `/` in the composer and choose `resume-claude` or `resume-codex`.\n2. Pick a disk session associated with the current cwd.\n3. Add what you want to do next, then press Enter to send.\n\nThe plugin inserts a recall chip and renders a separate native DSH cross-session recall context when you send. Your direct prompt stays short and readable. Only the recent conversation is injected by default; the current agent can page through older messages and tool-call summaries with `harness_session_context`. Tool output and reasoning are never replayed.\n\nThis is a **context handoff**, not `claude --resume` or `codex exec resume`: it neither launches the external CLI nor lets that session continue executing. The current DSH agent takes over with its own tools and policy.\n\n\n\n[7] LaynePeng/dsh-email — dsh-email —— 让 AI 真正把邮件发出去 > 安装 > 安装命令\n### 安装命令\n\n```sh\ndsh plugin --profile desktop add github:LaynePeng/dsh-email\n```\n\n仓库地址：https://github.com/LaynePeng/dsh-email\n\n**如果终端里没有 `dsh` 命令**（DSH 桌面版默认不写进 PATH），用完整路径：\n\n```sh\n# macOS\n\"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh\" \\\n  plugin --profile desktop add github:LaynePeng/dsh-email\n\n# Windows（PowerShell）\n& \"$env:LOCALAPPDATA\\Programs\\DeepSeek Harness\\resources\\runtime\\cli\\bin\\dsh.cmd\" `\n  plugin --profile desktop add github:LaynePeng/dsh-email\n```\n\n装完 pnpm 会把仓库克隆到 profile 的 `node_modules` 下（实体目录，不是软链）。\n\n### 升级\n\n```sh\ndsh plugin --profile desktop add github:LaynePeng/dsh-email\n```\n\n重复执行同一条命令即可拉到最新提交——`add` 对已存在的依赖就是更新。\n然后重启 DSH（或到「设置 → 插件」把「邮件助手」停用再启用）。\n\n> **注意**：`github:` 安装装的是**某个提交的快照**，不会跟着仓库实时变化。\n> 更新了插件代码并推到 GitHub 后，必须再跑一次上面的命令才会生效。\n\n### 卸载\n\n```sh\ndsh plugin --profile desktop remove @laynepeng/dsh-email\n```\n\n卸载只移除插件本身。OAuth 令牌与发信审计留在 `$DSH_HOME/email-data/`，\n要彻底清除需手动删（`oauth.json` 里存着 refresh_token）。\n\n\n\n[8] allmodels-io/dsh-speech — (preamble)\n<p align=\"center\">\n  \n</p>\n\n# @allmodels/dsh-speech\n\n**The speech plugin DeepSeek Harness deserves.**\n\nTalk to your coding agent, see your words appear in real time, and hear a concise spoken summary when the work is done. Powered by [AllModels.io](https://allmodels.io/).\n\n## Demo\n\nhttps://github.com/user-attachments/assets/a727afab-777d-487d-a145-175f5e570eca\n\n## Install\n\n```sh\ndsh plugin --profile web add @allmodels/dsh-speech\n```\n\nRestart DeepSeek Harness, then open **Settings → Speech**.\n\n## Connect AllModels\n\nEnter your email address and AllModels will send you a sign-in code. New accounts get **$1 free credit**, which should last for plenty of hours of transcription and spoken summaries.\n\nAlready have an AllModels API key? You can use that instead.\n\n## Talk to your agent\n\nClick the microphone next to Send and start talking. Your transcript appears as you speak, ready to edit or send.\n\n<p align=\"center\">\n  \n</p>\n\n## Hear the summary\n\nWhen the agent finishes, the plugin turns its final message into a short spoken summary. Enable autoplay to hear it immediately, or play it whenever you want.\n\n## Settings\n\n### Recognition\n\n<p align=\"center\">\n  \n</p>\n\n### Spoken summaries\n\n<p align=\"center\">\n  \n</p>\n\n## Compatibility\n\n- DeepSeek Harness web profile `0.1.5-rc.2`\n- Node.js `^22.19.0 || >=24.0.0`\n- Local DeepSeek Harness web client\n\n## Contributing\n\nDevelopment, testing, release, and compatibility-monitoring notes are in [CONTRIBUTING.md](./CONTRIBUTING.md).\n\n## License\n\nMIT\n\n\n[9] agentmail-to/dsh-agentmail — (preamble)\n<p align=\"center\">\n  \n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/dsh-agentmail\"></a>\n  <a href=\"tests\"></a>\n  <a href=\"https://github.com/topics/dsh-plugin\"></a>\n  <a href=\"LICENSE\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#two-ways-to-install\">Install</a> ·\n  <a href=\"#tools\">Tools</a> ·\n  <a href=\"#how-thread-binding-works\">Thread binding</a> ·\n  <a href=\"#follow-ups-why-not-schedule_create\">Follow-ups</a> ·\n  <a href=\"#security\">Security</a> ·\n  <a href=\"#configuration\">Config</a>\n</p>\n\n## Two ways to install\n\n### The 5-minute on-ramp: the built-in MCP client\n\nThe harness ships `@deepseek-ai/dsh-mcp-client`, and AgentMail runs an MCP server. Zero code:\n\n```yaml\n- id: mcp-agentmail\n  name: '@deepseek-ai/dsh-mcp-client'\n  config:\n    serverName: agentmail\n    transport: streamable-http\n    url: https://mcp.agentmail.to/mcp\n    headers:\n      Authorization: !!js '`Bearer ${process.env.AGENTMAIL_API_KEY}`'\n```\n\nThat gives you `mcp__agentmail__send_message` and friends today. It does **not** give you the\nfour things below.\n\n### This plugin\n\n```sh\nexport AGENTMAIL_API_KEY=...\ndsh plugin --profile demo add dsh-agentmail   # or: add github:agentmail-to/dsh-agentmail#<sha>\ndsh --profile demo\n```\n\n| Capability | MCP client | This plugin |\n|---|---|---|\n| Send, read and search tools | yes | yes |\n| Inbound mail reaches the agent | no | yes |\n| Bounces reported back, so a failed send isn't assumed delivered | no | yes |\n| Approval gate and recipient allowlist on outbound | no | yes |\n| Follow-ups that survive the conversation ending | no | yes |\n| Inbox identity and untrusted-content rules in the system prompt | no | yes |\n\n### Local development\n\n```sh\nnpm install && npm run build\ndsh web --patch ./cordis.patch.yml\n```\n\n\n\n[10] charonpi/dsh-mail — dsh-mail\n# dsh-mail\n\n给 DeepSeek Harness（DSH）用的**多邮箱收发插件**：让 agent 直接读信、搜信、发信、回信，并且**上传附件与下载附件**。\n\n支持 QQ / 腾讯企业邮 / 163 / 126 / yeah / 新浪 / 搜狐 / 139 / 189 / 阿里云企业邮 / Gmail / Outlook / iCloud / Yahoo / Zoho / Fastmail，也可以填任意自建 IMAP/SMTP 服务器 —— 走的是标准 IMAP/SMTP 协议，不是某个厂商的私有接口。\n\n- 纯 Host 插件，安装即给 agent 增加 8 个 `mail_*` 工具，不需要额外服务进程。\n- 附件是**一等公民**：`mail_send` 直接读本地文件作为附件发出，`mail_read` 可把附件落盘。\n- 凭证永不进入模型可见的输出，也不会回显到设置界面（不可枚举字段 + 密文角色 + 单测断言）。\n- 自带 191 项离线测试，`npm test` 即可跑，不需要任何邮箱账号。\n\n\n\n[11] boldandigital/dsh-mailgun — dsh-mailgun > Tools\n## Tools\n\n| Tool | What it does |\n|---|---|\n| `mailgun_send` | Send one message. `o:tracking`, `o:tracking-opens` and `o:tracking-clicks` are set on the send itself, so the dashboard toggle does not matter. Returns the Mailgun message id. |\n| `mailgun_events` | The event feed: delivered, opened, clicked, failed, complained, unsubscribed. Filter by event name and recipient. |\n| `mailgun_domains` | The sending domains on the account with their state. |\n| `mailgun_stats` | The aggregate counters for the domain: sent, delivered, opened, clicked, failed. |\n\nEvery tool takes an optional `account` (id or label) to choose which\nconfigured Mailgun account to use; it defaults to the default account.\n\n`mailgun_send` takes `to`, `subject`, `text` or `html`, plus optional `cc`,\n`bcc`, `from`, `domain`, `tag`, `tracking` (default true) and `testMode`\n(validate without delivering).\n\n## Why the HTTP API rather than SMTP\n\nOver plain SMTP, Mailgun cannot set the per-message tracking flags — the\n`o:tracking*` options exist only on the HTTP API's `POST /v3/{domain}/messages`\ncall. SMTP sends therefore arrive with no open or click tracking at all, and\nthe dashboard-side tracking endpoints do not help either. The HTTP API is the\nonly path that gives you both the send and its engagement counters.\n\nThis is also why the plugin does not reuse `dsh-email` for Mailgun: that\nplugin requires every account to carry an IMAP endpoint, which a send-only\nsending service does not have.\n\n\n\n[12] LaynePeng/dsh-email — dsh-email —— 让 AI 真正把邮件发出去 > 能做什么\n卡：收件人/抄送/密送、主题、正文、附件、HTML 预览（sandbox iframe），并区分草稿/发送中/已发送/失败 |\n| 自检 | `email_account(action=status, probe=true)` 真实登录一次（不发信） |\n\n**它不是**：群发工具、营销邮件系统、邮件客户端替代品；没有删除/移动/标记已读的能力，也不保存已发送副本到服务器（Graph 会保存到「已发送」，SMTP 不会）。\n\n<a id=\"install\"></a>\n## 安装\n\n### 前置条件\n\n| 项 | 要求 |\n|---|---|\n| DSH | `>= 0.2.0-rc.2`（桌面版 0.2.2 已验证） |\n| Node.js | `>= 22.13.0`（随 DSH 桌面版自带，不用单独装） |\n| 网络 | 能访问 `login.microsoftonline.com`（授权）与 `smtp.office365.com:587` 或 `graph.microsoft.com:443`（发信） |\n\n> **不需要**安装 nodemailer / imapflow 等依赖，也不需要 Python。插件零运行时依赖。\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Which DSH plugin lets an agent send email, and what are its install commands?\n\nAnswer with inline [n] citations:"
+      }
+    ],
+    "chars": 15838
+  },
+  "generation": {
+    "text": "Two DSH plugins allow an agent to send email: `LaynePeng/dsh-email` and `boldandigital/dsh-mailgun`.\n\n**LaynePeng/dsh-email**\n*   **Capability**: This is a Host plugin that allows the agent to send, read, search, reply, upload, and download attachments using standard IMAP/SMTP protocols [10]. It is not a bulk mailing tool or a marketing system [12].\n*   **Install Command**:\n    ```sh\n    dsh plugin --profile desktop add github:LaynePeng/dsh-email\n    ```\n    If the `dsh` command is not in PATH, use the full path:\n    ```sh\n    # macOS\n    \"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh\" \\\n      plugin --profile desktop add github:LaynePeng/dsh-email\n\n    # Windows (PowerShell)\n    & \"$env:LOCALAPPDATA\\Programs\\DeepSeek Harness\\resources\\runtime\\cli\\bin\\dsh.cmd\" `\n      plugin --profile desktop add github:LaynePeng/dsh-email\n    ```\n    To upgrade, repeat the `add` command [7]. To uninstall, run:\n    ```sh\n    dsh plugin --profile desktop remove @laynepeng/dsh-email\n    ```\n\n**boldandigital/dsh-mailgun**\n*   **Capability**: This plugin is **send-and-track only**. It sends messages with per-message open and click tracking and reads delivery/engagement events. It does not read mailboxes; reading mailboxes is the job of the `dsh-email` plugin [1].\n*   **Install Command**: The passages do not provide specific install commands for `boldandigital/dsh-mailgun`. They only describe its tools (`mailgun_send`, `mailgun_events`, etc.) and explain that it uses the HTTP API rather than SMTP because SMTP cannot set per-message tracking flags [11].",
+    "raw_text": "Two DSH plugins allow an agent to send email: `LaynePeng/dsh-email` and `boldandigital/dsh-mailgun`.\n\n**LaynePeng/dsh-email**\n*   **Capability**: This is a Host plugin that allows the agent to send, read, search, reply, upload, and download attachments using standard IMAP/SMTP protocols [10]. It is not a bulk mailing tool or a marketing system [12].\n*   **Install Command**:\n    ```sh\n    dsh plugin --profile desktop add github:LaynePeng/dsh-email\n    ```\n    If the `dsh` command is not in PATH, use the full path:\n    ```sh\n    # macOS\n    \"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh\" \\\n      plugin --profile desktop add github:LaynePeng/dsh-email\n\n    # Windows (PowerShell)\n    & \"$env:LOCALAPPDATA\\Programs\\DeepSeek Harness\\resources\\runtime\\cli\\bin\\dsh.cmd\" `\n      plugin --profile desktop add github:LaynePeng/dsh-email\n    ```\n    To upgrade, repeat the `add` command [7]. To uninstall, run:\n    ```sh\n    dsh plugin --profile desktop remove @laynepeng/dsh-email\n    ```\n\n**boldandigital/dsh-mailgun**\n*   **Capability**: This plugin is **send-and-track only**. It sends messages with per-message open and click tracking and reads delivery/engagement events. It does not read mailboxes; reading mailboxes is the job of the `dsh-email` plugin [1].\n*   **Install Command**: The passages do not provide specific install commands for `boldandigital/dsh-mailgun`. They only describe its tools (`mailgun_send`, `mailgun_events`, etc.) and explain that it uses the HTTP API rather than SMTP because SMTP cannot set per-message tracking flags [11].",
+    "thinking": "",
+    "prompt_tokens": 4508,
+    "completion_tokens": 411,
+    "ttft_ms": 6214.77,
+    "generation_ms": 30497.92,
+    "decode_ms": 24283.15,
+    "tokens_per_sec": 16.93,
+    "tokens_per_sec_incl_prefill": 13.48,
+    "finish_reason": "stop"
+  },
+  "checks": {
+    "citations": [
+      {
+        "number": 10,
+        "repo": "charonpi/dsh-mail",
+        "chunk_id": "md_cap512-f29747d99745efad",
+        "heading_path": "dsh-mail",
+        "citation_status": "pinned_commit",
+        "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#dsh-mail"
+      },
+      {
+        "number": 12,
+        "repo": "LaynePeng/dsh-email",
+        "chunk_id": "md_cap512-0be59d1090687494",
+        "heading_path": "dsh-email —— 让 AI 真正把邮件发出去 > 能做什么",
+        "citation_status": "head_only",
+        "url": "https://github.com/LaynePeng/dsh-email/blob/HEAD/README.md#能做什么"
+      },
+      {
+        "number": 7,
+        "repo": "LaynePeng/dsh-email",
+        "chunk_id": "md_cap512-27bd947b898050f9",
+        "heading_path": "dsh-email —— 让 AI 真正把邮件发出去 > 安装 > 安装命令",
+        "citation_status": "head_only",
+        "url": "https://github.com/LaynePeng/dsh-email/blob/HEAD/README.md#安装命令"
+      },
+      {
+        "number": 1,
+        "repo": "boldandigital/dsh-mailgun",
+        "chunk_id": "md_cap512-b7f003c9b1945ada",
+        "heading_path": "dsh-mailgun",
+        "citation_status": "head_only",
+        "url": "https://github.com/boldandigital/dsh-mailgun/blob/HEAD/README.md#dsh-mailgun"
+      },
+      {
+        "number": 11,
+        "repo": "boldandigital/dsh-mailgun",
+        "chunk_id": "md_cap512-f06ea189cb36e34f",
+        "heading_path": "dsh-mailgun > Tools",
+        "citation_status": "head_only",
+        "url": "https://github.com/boldandigital/dsh-mailgun/blob/HEAD/README.md#tools"
+      }
+    ],
+    "invalid_numbers": [],
+    "uncited_numbers": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "uncited_claims": [
+      "Two DSH plugins allow an agent to send email: `LaynePeng/dsh-email` and `boldandigital/dsh-mailgun`.",
+      "dsh plugin --profile desktop add github:LaynePeng/dsh-email",
+      "If the `dsh` command is not in PATH, use the full path:",
+      "plugin --profile desktop add github:LaynePeng/dsh-email",
+      "& \"$env:LOCALAPPDATA\\Programs\\DeepSeek Harness\\resources\\runtime\\cli\\bin\\dsh.cmd\" `",
+      "plugin --profile desktop add github:LaynePeng/dsh-email",
+      "dsh plugin --profile desktop remove @laynepeng/dsh-email",
+      "**Capability**: This plugin is **send-and-track only**.",
+      "It sends messages with per-message open and click tracking and reads delivery/engagement events.",
+      "**Install Command**: The passages do not provide specific install commands for `boldandigital/dsh-mailgun`."
+    ],
+    "attribution_conflicts": [
+      {
+        "sentence": "reading mailboxes is the job of the `dsh-email` plugin [1].",
+        "named_repos": [
+          "LaynePeng/dsh-email"
+        ],
+        "cited_repos": [
+          "boldandigital/dsh-mailgun"
+        ]
+      }
+    ],
+    "shared_claims_single_source": [],
+    "unverified_identifiers": [],
+    "n_markers": 5,
+    "n_sentences": 27,
+    "cites_evidence": true,
+    "gap_statement": false
+  },
+  "final_answer": "Two DSH plugins allow an agent to send email: `LaynePeng/dsh-email` and `boldandigital/dsh-mailgun`.\n\n**LaynePeng/dsh-email**\n*   **Capability**: This is a Host plugin that allows the agent to send, read, search, reply, upload, and download attachments using standard IMAP/SMTP protocols [10]. It is not a bulk mailing tool or a marketing system [12].\n*   **Install Command**:\n    ```sh\n    dsh plugin --profile desktop add github:LaynePeng/dsh-email\n    ```\n    If the `dsh` command is not in PATH, use the full path:\n    ```sh\n    # macOS\n    \"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh\" \\\n      plugin --profile desktop add github:LaynePeng/dsh-email\n\n    # Windows (PowerShell)\n    & \"$env:LOCALAPPDATA\\Programs\\DeepSeek Harness\\resources\\runtime\\cli\\bin\\dsh.cmd\" `\n      plugin --profile desktop add github:LaynePeng/dsh-email\n    ```\n    To upgrade, repeat the `add` command [7]. To uninstall, run:\n    ```sh\n    dsh plugin --profile desktop remove @laynepeng/dsh-email\n    ```\n\n**boldandigital/dsh-mailgun**\n*   **Capability**: This plugin is **send-and-track only**. It sends messages with per-message open and click tracking and reads delivery/engagement events. It does not read mailboxes; reading mailboxes is the job of the `dsh-email` plugin [1].\n*   **Install Command**: The passages do not provide specific install commands for `boldandigital/dsh-mailgun`. They only describe its tools (`mailgun_send`, `mailgun_events`, etc.) and explain that it uses the HTTP API rather than SMTP because SMTP cannot set per-message tracking flags [11].\nSources\n[1] boldandigital/dsh-mailgun — dsh-mailgun\n    https://github.com/boldandigital/dsh-mailgun/blob/HEAD/README.md#dsh-mailgun\n    citation_status=head_only  readme_sha256=fedf333b91e8\n    \"# dsh-mailgun  Mailgun HTTP API tools for DeepSeek Harness: send a message with per-message open and click tracking, read the delivery and engagement events, list the sending domains and read the domain counters.  This plugin is **send-and-track only**. Readin …\"\n[2] HarryHeYu/dsh-sessionflow — dsh-sessionflow > Continuation, not native resume\n    https://github.com/HarryHeYu/dsh-sessionflow/blob/HEAD/README.md#continuation-not-native-resume\n    citation_status=head_only  readme_sha256=fe3ca1c10b8a\n    \"## Continuation, not native resume  These are two different things, and this plugin only does the first. Worth knowing before you expect the second:  | | What it is | Status | |---|---|---| | **Native resume** | Hand an agent back its *own* earlier session, so …\"\n[3] ice-ai-lab/dsh-plugin-pi-ui — dsh-plugin-pi-ui > Model experience\n    https://github.com/ice-ai-lab/dsh-plugin-pi-ui/blob/HEAD/README.md#model-experience\n    citation_status=head_only  readme_sha256=25148ad10649\n    \"## Model experience  The plugin registers no tools and no commands, so a model sees only what the harness already gives it. What this package changes about that:  - A temporary session's working directory is   `<DSH_HOME>/scratch/<YYYYMMDD-HHmmss>-<4 hex>/`, c …\"\n[4] omdsh-plugins/omdsh-document — omdsh-document > Where the files go\n    https://github.com/omdsh-plugins/omdsh-document/blob/HEAD/README.md#where-the-files-go\n    citation_status=head_only  readme_sha256=e0a8149ba134\n    \"## Where the files go  `$DSH_HOME/document/<id>/` holds the extracted text under the document's own name with `.md` appended, `meta.json`, and — unless `keepOriginal` is off — the original bytes under `original/`. The text is a file on purpose: it is the half  …\"\n[5] ruihe774/dsh-agent-attribution — dsh-agent-attribution > Configuration\n    https://github.com/ruihe774/dsh-agent-attribution/blob/HEAD/README.md#configuration\n    citation_status=head_only  readme_sha256=adb4b72c590c\n    \"## Configuration  The plugin row is `agent-attribution` in `cordis.patch.yml`. Override its `config` in your profile patch:  ```yaml - id: agent-attribution   config:     pr: ''     commit: 'Co-Authored-By: {model} <{email}>' ```  | Key | Default | Meaning | | …\"\n[6] DomenCai/dsh-harness-call — dsh-harness-call > Take over an existing Claude / Codex session\n    https://github.com/DomenCai/dsh-harness-call/blob/d2e5122b67733cc16c607d8a1b1fbf1f97146604/README.md#take-over-an-existing-claude-codex-session\n    citation_status=pinned_commit  commit=d2e5122b6773  readme_sha256=5e33e1d2ee1a\n    \"## Take over an existing Claude / Codex session  1. Type `/` in the composer and choose `resume-claude` or `resume-codex`. 2. Pick a disk session associated with the current cwd. 3. Add what you want to do next, then press Enter to send.  The plugin inserts a  …\"\n[7] LaynePeng/dsh-email — dsh-email —— 让 AI 真正把邮件发出去 > 安装 > 安装命令\n    https://github.com/LaynePeng/dsh-email/blob/HEAD/README.md#安装命令\n    citation_status=head_only  readme_sha256=5a4ca0fb3970\n    \"### 安装命令  ```sh dsh plugin --profile desktop add github:LaynePeng/dsh-email ```  仓库地址：https://github.com/LaynePeng/dsh-email  **如果终端里没有 `dsh` 命令**（DSH 桌面版默认不写进 PATH），用完整路径：  ```sh # macOS \"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/d …\"\n[8] allmodels-io/dsh-speech — (preamble)\n    https://github.com/allmodels-io/dsh-speech/blob/91c4f32fe0f170ee626e6294ab2f5df44ca9e3ef/README.md\n    citation_status=pinned_commit  commit=91c4f32fe0f1  readme_sha256=2e8e3240c2fa\n    \"<p align=\"center\">    </p>  # @allmodels/dsh-speech  **The speech plugin DeepSeek Harness deserves.**  Talk to your coding agent, see your words appear in real time, and hear a concise spoken summary when the work is done. Powered by [AllModels.io](https://all …\"\n[9] agentmail-to/dsh-agentmail — (preamble)\n    https://github.com/agentmail-to/dsh-agentmail/blob/ea3b03dac5d71d836aa1f9c267b1563bbfb75bff/README.md\n    citation_status=pinned_commit  commit=ea3b03dac5d7  readme_sha256=7e48faa6c598\n    \"<p align=\"center\">    </p>  <p align=\"center\">   <a href=\"https://www.npmjs.com/package/dsh-agentmail\"></a>   <a href=\"tests\"></a>   <a href=\"https://github.com/topics/dsh-plugin\"></a>   <a href=\"LICENSE\"></a> </p>  <p align=\"center\">   <a href=\"#two-ways-to-i …\"\n[10] charonpi/dsh-mail — dsh-mail\n    https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#dsh-mail\n    citation_status=pinned_commit  commit=37f7fdaa02cf  readme_sha256=3c2dadfac4f9\n    \"# dsh-mail  给 DeepSeek Harness（DSH）用的**多邮箱收发插件**：让 agent 直接读信、搜信、发信、回信，并且**上传附件与下载附件**。  支持 QQ / 腾讯企业邮 / 163 / 126 / yeah / 新浪 / 搜狐 / 139 / 189 / 阿里云企业邮 / Gmail / Outlook / iCloud / Yahoo / Zoho / Fastmail，也可以填任意自建 IMAP/SMTP 服务器 —— 走的是标准 IMAP/SMTP 协议，不是某个厂商的私有 …\"\n[11] boldandigital/dsh-mailgun — dsh-mailgun > Tools\n    https://github.com/boldandigital/dsh-mailgun/blob/HEAD/README.md#tools\n    citation_status=head_only  readme_sha256=fedf333b91e8\n    \"## Tools  | Tool | What it does | |---|---| | `mailgun_send` | Send one message. `o:tracking`, `o:tracking-opens` and `o:tracking-clicks` are set on the send itself, so the dashboard toggle does not matter. Returns the Mailgun message id. | | `mailgun_events`  …\"\n[12] LaynePeng/dsh-email — dsh-email —— 让 AI 真正把邮件发出去 > 能做什么\n    https://github.com/LaynePeng/dsh-email/blob/HEAD/README.md#能做什么\n    citation_status=head_only  readme_sha256=5a4ca0fb3970\n    \"卡：收件人/抄送/密送、主题、正文、附件、HTML 预览（sandbox iframe），并区分草稿/发送中/已发送/失败 | | 自检 | `email_account(action=status, probe=true)` 真实登录一次（不发信） |  **它不是**：群发工具、营销邮件系统、邮件客户端替代品；没有删除/移动/标记已读的能力，也不保存已发送副本到服务器（Graph 会保存到「已发送」，SMTP 不会）。  <a id=\"install\"></a> ## 安装  ### 前置条件  | 项 | 要 …\"\nCitation check\n  resolved: [10] charonpi/dsh-mail, [12] LaynePeng/dsh-email, [7] LaynePeng/dsh-email, [1] boldandigital/dsh-mailgun, [11] boldandigital/dsh-mailgun\n  passages never cited: [2, 3, 4, 5, 6, 8, 9]\n  sentences without a citation: 10 / 27\n  cross-repository attribution conflicts: 1",
+  "timings": {
+    "retrieval_ms": 198.13,
+    "evidence_ms": 427.05,
+    "encoder_park_ms": 157.85,
+    "encoder_restore_ms": 121.07,
+    "vram_free_gb_after_park": 2.08,
+    "generation_ms": 30497.92,
+    "ttft_ms": 6214.77,
+    "end_to_end_ms": 31410.29
+  },
+  "model": {
+    "backend": "transformers",
+    "model": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "params_b": 4.206,
+    "dtype": "bfloat16",
+    "quantization": "none (bf16)",
+    "device": "NVIDIA GeForce RTX 5070",
+    "capability": "12.0",
+    "torch": "2.13.0+cu130",
+    "torch_cuda": "13.0",
+    "vram_free_gb_after_load": 0.0,
+    "vram_total_gb": 12.79,
+    "enable_thinking": false,
+    "load_tokenizer_s": 0.73,
+    "load_model_s": 4.44,
+    "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "question_id": "q1",
+  "question_meta": {},
+  "load": {
+    "retriever_load_ms": 15972.28,
+    "model_load_ms": 5166.3,
+    "warmup": {
+      "ms": 16354.0,
+      "text": "READY",
+      "vram_free_gb_after_load": 2.06,
+      "note": "CUDA kernel warm-up + KV cache allocation; excluded from per-question latency"
+    },
+    "cold_start_included_in_timings": false
+  }
+}

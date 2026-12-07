@@ -1,0 +1,448 @@
+{
+ "question_id": "q-troubleshooting-033",
+ "task_type": null,
+ "subtype": null,
+ "question": "In dsh-doudizhu, which fields control the opponents' model and reasoning effort, and can I override them when wiring the extension into another profile?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 95.539,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.725,
+    "encode_ms": 0.0,
+    "search_ms": 9.072
+   },
+   "dense": {
+    "retrieve_ms": 83.85,
+    "encode_ms": 62.3,
+    "search_ms": 21.152
+   },
+   "fusion_ms": 0.597,
+   "evidence_ms": 0.333,
+   "total_ms": 95.405
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "tongji-1/dsh-doudizhu",
+    "rrf_score": 0.160173160173,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e7499e26a3cb22c3",
+     "md_cap512-31cb5d0e825393c4",
+     "md_cap512-04e008bd81618276"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "hasan-aghayev/dsh-task-orchestrator",
+    "rrf_score": 0.134482758621,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1ea1bfb8fad8ac14",
+     "md_cap512-b1e09e1e2a5ebec5"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "SkyCui/dsh-feishu-control",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9501023cc99ea8c7"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "dat-lequoc/dsh-kiro",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1196a61039a812b8",
+     "md_cap512-0ba0b0ce61465fa4",
+     "md_cap512-378ade3832bd47ab"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "linziyanleo/dsh-custom-provider",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2844f1b78479230f",
+     "md_cap512-2079ee208f960420"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "131CDA1/dsh-better-api",
+    "rrf_score": 0.102813852814,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-01355db6e2d811dd",
+     "md_cap512-6cd0f2a1241a8bad"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "ds-hu/dsh-auto-task-center",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-afcd348acc43ed17"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "hytime/dsh-thinking-effort",
+    "rrf_score": 0.091093117409,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6d986d87d5cfcd33",
+     "md_cap512-fe0c32e5ffc3339c",
+     "md_cap512-dcda4554c3d5fdb3"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "lengxiaoyu6/dsh-model-extended",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d53ba6462d7b07df",
+     "md_cap512-d415889e9366f462",
+     "md_cap512-811b203e68c9caea"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Cyrillico/dsh-subagent-settings-plugin",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b3b687ce757b7029",
+     "md_cap512-0189a14ff3093a5e"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "tongji-1/dsh-doudizhu",
+   "chunk_id": "md_cap512-31cb5d0e825393c4",
+   "heading_path": "dsh-doudizhu",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/tongji-1/dsh-doudizhu/blob/HEAD/README.md#dsh-doudizhu",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "19ee979dc7a52cabd4918b1f8563f32b3dedf1433175a5fb3d065ff774d03ed8",
+   "readme_path": "README.md",
+   "quote": "# dsh-doudizhu\n\n**Your agent is thinking. Deal you in.**\n\nPlay a hand of three-seat Dou Dizhu (斗地主) in a floating window while DeepSeek\nHarness is thinking — against two opponents that reason with DeepSeek.\n\n`dsh-doudizhu` adds a **斗地主** action beside the active conversation title and opens a movable,\nresizable, minimizable window through the supported `shell.overlay` slot. The\nactive agent keeps running underneath it, and so does the card game: a hand\ncarries on while the window is minimized or closed entirely.\n\n## Product preview\n\n*A three-seat Dou Dizhu table running alongside an active Harness task, with model-driven opponents, work reminders, and live agent status.*\n\n> Entertainment only. Game tokens are local numbers with no monetary value. There are\n> no deposits, withdrawals, purchases, accounts, or multiplayer wagering.\n\n## What works\n\n",
+   "full_chars": 857,
+   "sent_chars": 857,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "tongji-1/dsh-doudizhu",
+   "chunk_id": "md_cap512-cae9a760fffc50fc",
+   "heading_path": "dsh-doudizhu > What works",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/tongji-1/dsh-doudizhu/blob/HEAD/README.md#what-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "19ee979dc7a52cabd4918b1f8563f32b3dedf1433175a5fb3d065ff774d03ed8",
+   "readme_path": "README.md",
+   "quote": "- Three seats: you plus two bots. The first hand randomly chooses who decides\n  first; after that, the player who actually went out in the previous hand gets\n  first choice to accept or decline the landlord. Once somebody accepts, later\n  players may rob in order and the first claimant may counter-rob. Every\n  successful rob doubles the multiplier; if everyone declines, the cards are\n  redealt and first choice rotates.\n- Full combination rules: singles, pairs, triples with single or paired wings,\n  straights, pair straights, planes with or without wings, four-with-two, bombs,\n  and the rocket\n- Correct trick flow — two passes return the lead to the trick's owner\n- A continuous 300-token table: every seat starts at 100, winnings transfer\n  directly between players, balances carry across hands, and an all-in bust\n  ends the match without ever creating negative tokens\n- **Model opponents**: each bot turn is a real DeepSeek call routed through the\n  harness's own `llm` service, using the credentials and provider you already\n  configured. No API key lives in the browser.\n- A local heuristic bot that takes over instantly whenever the model is off,\n  slow, unreachable, or answers with something unusable\n- Click or drag across cards to select them, with an exact legality message and\n  previous/next hints that cycle through every legal play\n- Quick table talk with immediate personality-matched replies from both\n  opponents, plus contextual reactions to landlord grabs, bombs, short hands,\n  victories, and busts; model speech rides along with the normal move call and\n  does not add another model request\n- A compact work reminder follows the current Harness task: it reports active\n  work, raises approvals, plan reviews, and questions above the game, announces\n  completion, and provides one-click return to the conversation\n- Floating window: drag by the title bar, resize from the corner, minimize to a\n  corner pill, or close it — the hand keeps playing either way\n- The conversation-header action shows a dot when the table is waiting on your move\n- A hand ends on a dedicated settlement screen, with the outcome, actual token\n  transfer, and final seat ranking kept clear of the cards underneath\n- Table state, window geometry, game tokens, and recent dialogue survive a page reload\n- Live **Agent 思考中 / Agent 空闲**",
+   "full_chars": 2336,
+   "sent_chars": 2336,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "tongji-1/dsh-doudizhu",
+   "chunk_id": "md_cap512-e7499e26a3cb22c3",
+   "heading_path": "dsh-doudizhu > What works",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/tongji-1/dsh-doudizhu/blob/HEAD/README.md#what-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "19ee979dc7a52cabd4918b1f8563f32b3dedf1433175a5fb3d065ff774d03ed8",
+   "readme_path": "README.md",
+   "quote": " status\n- Simplified Chinese and English UI\n\n## How the model opponents work\n\nThe browser owns the rules. For each bot turn it enumerates every legal play,\ntrims the list to something readable, and posts a redacted view of the table —\nthe deciding seat's own cards, public card counts and token balances, recent\ntable dialogue, the play to beat, and the numbered candidates — to a loopback\nroute the host half registers.\n\nThe host renders the prompt, calls `ctx.llm.stream()`, and returns a single\ncandidate index. It never accepts a prompt from the browser, so the route cannot\nbe used as a general-purpose model proxy, and it is fenced to loopback origins.\n\nThe bundled profile runs the opponents on `deepseek-v4-pro` with\n`reasoningEffort: high`. Its 512-token output budget leaves room for the small\nstructured answer while limiting wait time, and its timeout is 15 seconds.\n\nA bot turn that fails for any reason falls back to the local policy, and the\ntable stops calling the model after three consecutive failures until you toggle\nthe setting or reset the table. Turn **对手由 DeepSeek 驱动** off in the window's\nsettings to play entirely offline and spend no tokens at all.\n\n### Host configuration\n\nThe bundled configuration is shown below. Every field can still be overridden\nwhen the plugin is wired into another profile.\n\n```yaml\n- id: dsh-doudizhu\n  name: dsh-doudizhu\n  config:\n    provider: deepseek-official\n    model: deepseek-v4-pro\n    reasoningEffort: high  # off | high | max\n    maxTokens: 512\n    temperature: 0.7\n    timeoutMs: 15000\n```\n\n",
+   "full_chars": 1556,
+   "sent_chars": 1556,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "tongji-1/dsh-doudizhu",
+   "chunk_id": "md_cap512-04e008bd81618276",
+   "heading_path": "dsh-doudizhu > Install",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/tongji-1/dsh-doudizhu/blob/HEAD/README.md#install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "19ee979dc7a52cabd4918b1f8563f32b3dedf1433175a5fb3d065ff774d03ed8",
+   "readme_path": "README.md",
+   "quote": "## Install\n\n```sh\ndsh plugin --profile web add github:tongji-1/dsh-doudizhu\n```\n\npnpm 10+ blocks the package's `prepare` build on first install; add the exact\nkey pnpm prints to `allowBuilds` in `$DSH_HOME/profiles/web/pnpm-workspace.yaml`,\nthen re-run:\n\n```sh\ndsh plugin --profile web install\ndsh --profile web\n```\n\nPin a release with `dsh plugin --profile web add github:tongji-1/dsh-doudizhu#v0.5.0`.\n\nFor a local checkout:\n\n```sh\ngit clone https://github.com/tongji-1/dsh-doudizhu.git\ncd dsh-doudizhu\npnpm install\npnpm check\ndsh plugin --profile web add \"$PWD\"\ndsh --profile web\n```\n\n## Development\n\n```sh\npnpm install\npnpm check\n```\n\nThe package has three halves:\n\n- `lib/index.js`: the host plugin — one loopback route that turns a bot turn\n  into a model call. Requires `webServer` and `llm`.\n- `lib/client.js`: a browser bundle registering `conversation.session.header.actions` and\n  `shell.overlay`\n- `lib/engine.js`: the rules engine, independent of React and of the model,\n  exported as `dsh-doudizhu/engine`\n\nThe engine never reads an opponent's hidden cards, and neither does the prompt:\na bot sees only its own hand, the public board, and how many cards everyone else\nis holding.\n\n## Why this is a separate repository\n\nDeepSeek Harness is currently in developer preview and its contribution guide\nsays external pull requests are not accepted yet. The official ecosystem path is\nan independent plugin repository tagged with the GitHub topic\n[`dsh-plugin`](https://github.com/topics/dsh-plugin).\n\n## License\n\nMIT\n",
+   "full_chars": 1525,
+   "sent_chars": 1525,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 4,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "tongji-1/dsh-doudizhu"
+  ],
+  "expanded_from_readme": 1,
+  "unique_after_dedupe": 4,
+  "selected": 4,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "tongji-1/dsh-doudizhu"
+  ],
+  "sent_tokens": 1516,
+  "prompt_tokens": 2149,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] tongji-1/dsh-doudizhu — dsh-doudizhu\n# dsh-doudizhu\n\n**Your agent is thinking. Deal you in.**\n\nPlay a hand of three-seat Dou Dizhu (斗地主) in a floating window while DeepSeek\nHarness is thinking — against two opponents that reason with DeepSeek.\n\n`dsh-doudizhu` adds a **斗地主** action beside the active conversation title and opens a movable,\nresizable, minimizable window through the supported `shell.overlay` slot. The\nactive agent keeps running underneath it, and so does the card game: a hand\ncarries on while the window is minimized or closed entirely.\n\n## Product preview\n\n*A three-seat Dou Dizhu table running alongside an active Harness task, with model-driven opponents, work reminders, and live agent status.*\n\n> Entertainment only. Game tokens are local numbers with no monetary value. There are\n> no deposits, withdrawals, purchases, accounts, or multiplayer wagering.\n\n## What works\n\n\n\n[2] tongji-1/dsh-doudizhu — dsh-doudizhu > What works\n- Three seats: you plus two bots. The first hand randomly chooses who decides\n  first; after that, the player who actually went out in the previous hand gets\n  first choice to accept or decline the landlord. Once somebody accepts, later\n  players may rob in order and the first claimant may counter-rob. Every\n  successful rob doubles the multiplier; if everyone declines, the cards are\n  redealt and first choice rotates.\n- Full combination rules: singles, pairs, triples with single or paired wings,\n  straights, pair straights, planes with or without wings, four-with-two, bombs,\n  and the rocket\n- Correct trick flow — two passes return the lead to the trick's owner\n- A continuous 300-token table: every seat starts at 100, winnings transfer\n  directly between players, balances carry across hands, and an all-in bust\n  ends the match without ever creating negative tokens\n- **Model opponents**: each bot turn is a real DeepSeek call routed through the\n  harness's own `llm` service, using the credentials and provider you already\n  configured. No API key lives in the browser.\n- A local heuristic bot that takes over instantly whenever the model is off,\n  slow, unreachable, or answers with something unusable\n- Click or drag across cards to select them, with an exact legality message and\n  previous/next hints that cycle through every legal play\n- Quick table talk with immediate personality-matched replies from both\n  opponents, plus contextual reactions to landlord grabs, bombs, short hands,\n  victories, and busts; model speech rides along with the normal move call and\n  does not add another model request\n- A compact work reminder follows the current Harness task: it reports active\n  work, raises approvals, plan reviews, and questions above the game, announces\n  completion, and provides one-click return to the conversation\n- Floating window: drag by the title bar, resize from the corner, minimize to a\n  corner pill, or close it — the hand keeps playing either way\n- The conversation-header action shows a dot when the table is waiting on your move\n- A hand ends on a dedicated settlement screen, with the outcome, actual token\n  transfer, and final seat ranking kept clear of the cards underneath\n- Table state, window geometry, game tokens, and recent dialogue survive a page reload\n- Live **Agent 思考中 / Agent 空闲**\n\n[3] tongji-1/dsh-doudizhu — dsh-doudizhu > What works\n status\n- Simplified Chinese and English UI\n\n## How the model opponents work\n\nThe browser owns the rules. For each bot turn it enumerates every legal play,\ntrims the list to something readable, and posts a redacted view of the table —\nthe deciding seat's own cards, public card counts and token balances, recent\ntable dialogue, the play to beat, and the numbered candidates — to a loopback\nroute the host half registers.\n\nThe host renders the prompt, calls `ctx.llm.stream()`, and returns a single\ncandidate index. It never accepts a prompt from the browser, so the route cannot\nbe used as a general-purpose model proxy, and it is fenced to loopback origins.\n\nThe bundled profile runs the opponents on `deepseek-v4-pro` with\n`reasoningEffort: high`. Its 512-token output budget leaves room for the small\nstructured answer while limiting wait time, and its timeout is 15 seconds.\n\nA bot turn that fails for any reason falls back to the local policy, and the\ntable stops calling the model after three consecutive failures until you toggle\nthe setting or reset the table. Turn **对手由 DeepSeek 驱动** off in the window's\nsettings to play entirely offline and spend no tokens at all.\n\n### Host configuration\n\nThe bundled configuration is shown below. Every field can still be overridden\nwhen the plugin is wired into another profile.\n\n```yaml\n- id: dsh-doudizhu\n  name: dsh-doudizhu\n  config:\n    provider: deepseek-official\n    model: deepseek-v4-pro\n    reasoningEffort: high  # off | high | max\n    maxTokens: 512\n    temperature: 0.7\n    timeoutMs: 15000\n```\n\n\n\n[4] tongji-1/dsh-doudizhu — dsh-doudizhu > Install\n## Install\n\n```sh\ndsh plugin --profile web add github:tongji-1/dsh-doudizhu\n```\n\npnpm 10+ blocks the package's `prepare` build on first install; add the exact\nkey pnpm prints to `allowBuilds` in `$DSH_HOME/profiles/web/pnpm-workspace.yaml`,\nthen re-run:\n\n```sh\ndsh plugin --profile web install\ndsh --profile web\n```\n\nPin a release with `dsh plugin --profile web add github:tongji-1/dsh-doudizhu#v0.5.0`.\n\nFor a local checkout:\n\n```sh\ngit clone https://github.com/tongji-1/dsh-doudizhu.git\ncd dsh-doudizhu\npnpm install\npnpm check\ndsh plugin --profile web add \"$PWD\"\ndsh --profile web\n```\n\n## Development\n\n```sh\npnpm install\npnpm check\n```\n\nThe package has three halves:\n\n- `lib/index.js`: the host plugin — one loopback route that turns a bot turn\n  into a model call. Requires `webServer` and `llm`.\n- `lib/client.js`: a browser bundle registering `conversation.session.header.actions` and\n  `shell.overlay`\n- `lib/engine.js`: the rules engine, independent of React and of the model,\n  exported as `dsh-doudizhu/engine`\n\nThe engine never reads an opponent's hidden cards, and neither does the prompt:\na bot sees only its own hand, the public board, and how many cards everyone else\nis holding.\n\n## Why this is a separate repository\n\nDeepSeek Harness is currently in developer preview and its contribution guide\nsays external pull requests are not accepted yet. The official ecosystem path is\nan independent plugin repository tagged with the GitHub topic\n[`dsh-plugin`](https://github.com/topics/dsh-plugin).\n\n## License\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: In dsh-doudizhu, which fields control the opponents' model and reasoning effort, and can I override them when wiring the extension into another profile?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2149
+ },
+ "generation": {
+  "text": "In `tongji-1/dsh-doudizhu`, the fields controlling the opponents' model and reasoning effort are `provider`, `model`, `reasoningEffort`, `maxTokens`, `temperature`, and `timeoutMs`. These fields are defined in the bundled profile configuration shown below:\n\n```yaml\n- id: dsh-doudizhu\n  name: dsh-doudizhu\n  config:\n    provider: deepseek-official\n    model: deepseek-v4-pro\n    reasoningEffort: high  # off | high | max\n    maxTokens: 512\n    temperature: 0.7\n    timeoutMs: 15000\n```\n\nYes, you can override these fields when wiring the extension into another profile, as the documentation states: \"Every field can still be overridden when the plugin is wired into another profile\" [3].",
+  "raw_text": "In `tongji-1/dsh-doudizhu`, the fields controlling the opponents' model and reasoning effort are `provider`, `model`, `reasoningEffort`, `maxTokens`, `temperature`, and `timeoutMs`. These fields are defined in the bundled profile configuration shown below:\n\n```yaml\n- id: dsh-doudizhu\n  name: dsh-doudizhu\n  config:\n    provider: deepseek-official\n    model: deepseek-v4-pro\n    reasoningEffort: high  # off | high | max\n    maxTokens: 512\n    temperature: 0.7\n    timeoutMs: 15000\n```\n\nYes, you can override these fields when wiring the extension into another profile, as the documentation states: \"Every field can still be overridden when the plugin is wired into another profile\" [3].",
+  "thinking": "",
+  "prompt_tokens": 2149,
+  "completion_tokens": 190,
+  "ttft_ms": 819.48,
+  "generation_ms": 16596.47,
+  "decode_ms": 15776.99,
+  "tokens_per_sec": 12.04,
+  "tokens_per_sec_incl_prefill": 11.45,
+  "finish_reason": "stop"
+ },
+ "answer": "In `tongji-1/dsh-doudizhu`, the fields controlling the opponents' model and reasoning effort are `provider`, `model`, `reasoningEffort`, `maxTokens`, `temperature`, and `timeoutMs`. These fields are defined in the bundled profile configuration shown below:\n\n```yaml\n- id: dsh-doudizhu\n  name: dsh-doudizhu\n  config:\n    provider: deepseek-official\n    model: deepseek-v4-pro\n    reasoningEffort: high  # off | high | max\n    maxTokens: 512\n    temperature: 0.7\n    timeoutMs: 15000\n```\n\nYes, you can override these fields when wiring the extension into another profile, as the documentation states: \"Every field can still be overridden when the plugin is wired into another profile\" [3].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "tongji-1/dsh-doudizhu",
+   "chunk_id": "md_cap512-31cb5d0e825393c4",
+   "heading_path": "dsh-doudizhu",
+   "url": "https://github.com/tongji-1/dsh-doudizhu/blob/HEAD/README.md#dsh-doudizhu",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "tongji-1/dsh-doudizhu",
+   "chunk_id": "md_cap512-cae9a760fffc50fc",
+   "heading_path": "dsh-doudizhu > What works",
+   "url": "https://github.com/tongji-1/dsh-doudizhu/blob/HEAD/README.md#what-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "tongji-1/dsh-doudizhu",
+   "chunk_id": "md_cap512-e7499e26a3cb22c3",
+   "heading_path": "dsh-doudizhu > What works",
+   "url": "https://github.com/tongji-1/dsh-doudizhu/blob/HEAD/README.md#what-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "tongji-1/dsh-doudizhu",
+   "chunk_id": "md_cap512-04e008bd81618276",
+   "heading_path": "dsh-doudizhu > Install",
+   "url": "https://github.com/tongji-1/dsh-doudizhu/blob/HEAD/README.md#install",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "tongji-1/dsh-doudizhu",
+    "chunk_id": "md_cap512-e7499e26a3cb22c3",
+    "heading_path": "dsh-doudizhu > What works",
+    "citation_status": "head_only",
+    "url": "https://github.com/tongji-1/dsh-doudizhu/blob/HEAD/README.md#what-works"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   4
+  ],
+  "uncited_claims": [
+   "In `tongji-1/dsh-doudizhu`, the fields controlling the opponents' model and reasoning effort are `provider`, `model`, `reasoningEffort`, `maxTokens`, `temperature`, and `timeoutMs`.",
+   "These fields are defined in the bundled profile configuration shown below:",
+   "reasoningEffort: high  # off | high | max"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 1,
+  "n_sentences": 14,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 95.539,
+  "evidence_ms": 18.27,
+  "generation_ms": 16596.47,
+  "ttft_ms": 819.48,
+  "end_to_end_ms": 16710.28,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:52:10Z",
+   "generation_ms": 16601.2,
+   "finish_reason": "stop",
+   "completion_tokens": 190
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:52:10Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:52:10Z"
+ }
+}

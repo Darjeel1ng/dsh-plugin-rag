@@ -1,0 +1,70 @@
+{
+  "bench_version": "phase3c-query-entry/v1",
+  "generated_at": "2026-12-06T03:26:47Z",
+  "entry_point": "scripts/query_hybrid.py (HybridSearcher + content_store lookup)",
+  "hybrid_selection": {
+    "weights": {
+      "bm25": 1.5,
+      "dense": 1.0
+    },
+    "rrf_k": 10,
+    "label": "bm25_x1.5",
+    "source": "HYBRID_SELECTION.json"
+  },
+  "hardware": {
+    "torch": "2.13.0+cu130",
+    "torch_cuda_build": "13.0",
+    "cuda_available": true,
+    "torch_path": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.deps\\torch_cu130\\torch\\__init__.py",
+    "device_name": "NVIDIA GeForce RTX 5070",
+    "capability": "12.0",
+    "total_memory_gb": 12.79,
+    "multi_processor_count": 48
+  },
+  "cpu_cores": 16,
+  "prepare_seconds_cold": 46.662,
+  "cold_first_query": {
+    "to_citable_ms": 16092.907,
+    "search_and_fuse_ms": 16086.709,
+    "query_encode_ms": 16044.472,
+    "note": "first query in the process; includes CUDA kernel warm-up"
+  },
+  "passes": 3,
+  "queries_per_pass": 171,
+  "search_and_fuse": {
+    "n": 513,
+    "mean_ms": 104.11,
+    "p50_ms": 103.51,
+    "p90_ms": 113.078,
+    "p95_ms": 116.401,
+    "p99_ms": 123.45,
+    "max_ms": 158.744
+  },
+  "evidence_text": {
+    "n": 513,
+    "mean_ms": 2.053,
+    "p50_ms": 1.529,
+    "p90_ms": 3.911,
+    "p95_ms": 4.392,
+    "p99_ms": 5.587,
+    "max_ms": 6.384
+  },
+  "to_citable": {
+    "n": 513,
+    "mean_ms": 106.163,
+    "p50_ms": 105.404,
+    "p90_ms": 116.282,
+    "p95_ms": 118.889,
+    "p99_ms": 126.458,
+    "max_ms": 162.428
+  },
+  "stages_p50": {
+    "query_encode": 66.078,
+    "bm25_search": 11.016,
+    "dense_search": 23.128,
+    "rrf_fusion": 0.478,
+    "evidence_selection": 0.246
+  },
+  "mean_evidence_chunks": 21.1,
+  "note": "all timings are warm except cold_first_query; indexes and model are loaded once"
+}

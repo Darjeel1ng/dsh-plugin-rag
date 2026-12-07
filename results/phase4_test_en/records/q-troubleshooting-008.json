@@ -1,0 +1,549 @@
+{
+ "question_id": "q-troubleshooting-008",
+ "task_type": null,
+ "subtype": null,
+ "question": "Parallel subagents editing the same checkout keep colliding. Can each child get its own branch and working directory under a per-repo folder, while still sharing the repository's object store?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 82.448,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.608,
+    "encode_ms": 0.0,
+    "search_ms": 9.076
+   },
+   "dense": {
+    "retrieve_ms": 71.012,
+    "encode_ms": 50.353,
+    "search_ms": 20.734
+   },
+   "fusion_ms": 0.541,
+   "evidence_ms": 0.194,
+   "total_ms": 82.38
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Luck9Star/dsh-worktrees",
+    "rrf_score": 0.190909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-999f711f84d1e026",
+     "md_cap512-063017e4b44ec4dd",
+     "md_cap512-085dceac4a6943b7"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Letter2025/dsh-task-worktree",
+    "rrf_score": 0.157142857143,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-71b4f54d24838422",
+     "md_cap512-07bed521c901f425"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "kangtsang/dsh-worktree-space",
+    "rrf_score": 0.157051282051,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cf1405d4a777d3d8",
+     "md_cap512-ce9208004fffc7df",
+     "md_cap512-f94811e910b06ba8"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "nightosong/gord-dsh-worktree",
+    "rrf_score": 0.155594405594,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cd32920cafd65ba1",
+     "md_cap512-20e3056a2cfbec20"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "shenkonghui/dsh-worktree-manager",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0af394f2cda7c766",
+     "md_cap512-3af0aebb3835dcd2",
+     "md_cap512-00460ec7d78294cb"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "CSY656/dsh-worktree",
+    "rrf_score": 0.123737373737,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b468c0199301a802",
+     "md_cap512-f807f6f0bf9ed910"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "plastic-labs/dsh-honcho",
+    "rrf_score": 0.107083333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a54b800907ba6094",
+     "md_cap512-d6be51ff27c140d7"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.09843937575,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2fad5fd9df4c1618",
+     "md_cap512-b9d0a31759275999",
+     "md_cap512-6fd74861d2b8bf0f"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "DazzzleKK/dsh-code-git-workbench",
+    "rrf_score": 0.09706959707,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-83e83acf1f44ea70"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Jason-skd/dsh-session-fork",
+    "rrf_score": 0.096153846154,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-23b7a7616bdcf4d7",
+     "md_cap512-194dc52d1abcb5dc",
+     "md_cap512-b1d1c82eebf82899"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Luck9Star/dsh-worktrees",
+   "chunk_id": "md_cap512-999f711f84d1e026",
+   "heading_path": "dsh-worktrees > Why",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Luck9Star/dsh-worktrees/blob/HEAD/README.md#why",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d47945fb086856169975d49af86c4ed42c0d816adc65d8734bb96101c55de4cc",
+   "readme_path": "README.md",
+   "quote": "## Why\n\nDispatch several write-task subagents in parallel and they stomp on each\nother: everyone edits the same working directory, every file is a race.\nThe classical fix is git worktrees — this plugin operationalizes them for\nagent work:\n\n- `worktree_create(\"api-types\")` → a fresh checkout at\n  `~/.dsh/worktrees/<repo>/<session>/api-types`, branch\n  `dsh-wt/<session>/<api-types>`.\n- Delegate agents there with `cwd` (via\n  [dsh-plugin-subagents](https://github.com/Luck9Star/dsh-plugin-subagents))\n  — or work there yourself.\n- `worktree_merge(id)` → uncommitted work is auto-committed, then the branch\n  merges into `dsh-wt/integration/<session>` — strictly one merge at a time,\n  so integrations can't conflict with each other mid-flight.\n\n",
+   "full_chars": 746,
+   "sent_chars": 746,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Letter2025/dsh-task-worktree",
+   "chunk_id": "md_cap512-71b4f54d24838422",
+   "heading_path": "dsh-task-worktree",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Letter2025/dsh-task-worktree/blob/HEAD/README.md#dsh-task-worktree",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9a00ca111cdccdd1404153da30cc15ddcc71ba942c6a6235c8de97f71f6e8e09",
+   "readme_path": "README.md",
+   "quote": "# dsh-task-worktree\n\n**Complete Git worktree support for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).**\n\nA community plugin that gives DSH the **task-scoped worktree workflow** of Qoder / Codex / Claude Code: each task gets its own isolated `git worktree` checkout on its own branch, recorded in a per-repo manifest so it **survives sessions and restarts**. The main workspace stays untouched; conversations that use a worktree are marked with a **branch badge** on the session header (no workspace entry is created), and the changes can be **brought back** (Move to local) or **committed directly** on the worktree branch — always under explicit human control.\n\nIt follows the design of Qoder's `Worktree` execution environment, Codex's `codex worktree create --permanent`, and Claude Code's `--worktree` sessions, adapted to DSH's session/workspace model.\n\n",
+   "full_chars": 883,
+   "sent_chars": 883,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "kangtsang/dsh-worktree-space",
+   "chunk_id": "md_cap512-cf1405d4a777d3d8",
+   "heading_path": "Worktree Space (English) > 📂 Layout of a task",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/kangtsang/dsh-worktree-space/blob/HEAD/README.md#layout-of-a-task",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b85e9273abf84d454c3ad89405565b785630a9f3919ad2b7447c1b6e03195262",
+   "readme_path": "README.md",
+   "quote": "```text\n~/workspace/                            the root workspace: projects hang off this level, and the Worktree Space container root lives here too\n├── repo-x/                             project x's main Workspace (a repository itself)\n│   └── .worktree-space/                the plugin's own directory in this source root; each entry appears only once it is used\n│       ├── deploy/                     the workspace's own deploy scripts, copied whole into each task space\n│       ├── tasks/repo-x/task-x.json    the task index: which task lives where, and which sessions worked in it\n│       ├── tasks-archive/repo-x/       finished tasks' indexes, ten per project\n│       └── .gitignore                  written only when this source root is itself a repository: ignores tasks/ and tasks-archive/, not deploy/\n├── project1/                           project 1's main Workspace (several repositories)\n│   ├── repo-a/\n│   └── repo-b/\n├── deep-path/project2/                 project 2's main Workspace, filed under a deeper directory\n│   ├── repo-c/\n│   └── repo-d/\n└── worktree-space/                     the container root: the plugin's own zone\n    ├── repo-x/                         the project layer, named after the source Workspace directory\n    │   └── task-x/                     the task space — also the session's working directory\n    │       ├── .worktree-space/        the plugin's own directory: everything it writes lives here\n    │       │   ├── worktree-space.json   the task's record: branch, base, project, repositories, delivery choice, created\n    │       │   ├── worktree-space.md     rendered from that record — branch, base and conventions\n    │       │   └── deploy/               the deploy root: a copy of the source root's .worktree-space/deploy/, state file included\n    │       └── repo-x/                 a worktree on <branch prefix>task-x\n    ├── project1/\n    │   ├── hotfix/\n    │   │   ├── repo-a/                 both on a worktree named <branch prefix>hotfix\n    │   │   └── repo-b/\n    │   └── task-a/\n    │       ├── repo-a/\n    │       └── repo-b/\n    ├── project2/                       filed under a deeper directory, and still the same container\n   ",
+   "full_chars": 2199,
+   "sent_chars": 2199,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "nightosong/gord-dsh-worktree",
+   "chunk_id": "md_cap512-cd32920cafd65ba1",
+   "heading_path": "gord-dsh-worktree > Where worktrees live",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/nightosong/gord-dsh-worktree/blob/HEAD/README.md#where-worktrees-live",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "efcbbda67e05de8551ce6d9f9a2113436a280160f72a5a4579d8e858dfe0c075",
+   "readme_path": "README.md",
+   "quote": "## Where worktrees live\n\nNew worktrees get an independent `worktree/<code>` branch from HEAD, including detached HEAD.\nBranches checked out elsewhere are refused. Existing shared-branch worktrees are left untouched; switch\neach to its own branch before parallel development. Deletion safety includes ignored files such as\n`.env`, which require explicit consent to discard.\n\nA worktree is created inside its own project, at `<project>/.dsh/worktrees/<code>`: the directory really\nbeing inside the project is what lets each sidebar nest it under that project. It still never pollutes the\nproject's `git status` or its diffs, because the plugin adds `/.dsh/worktrees/` to that repository's own\n`.git/info/exclude`. A different parent can be configured (`defaultParent`).\n\nWorktrees made by an earlier release, which lived in the shared `$DSH_HOME/worktree/`, keep working: **Move\ninto project** in *Settings → Worktrees*, or `worktree_relocate` from the agent, moves them in and leaves a\nsymlink at each old path so anything pointed there still resolves.\n\n",
+   "full_chars": 1053,
+   "sent_chars": 1053,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "shenkonghui/dsh-worktree-manager",
+   "chunk_id": "md_cap512-0af394f2cda7c766",
+   "heading_path": "dsh-worktree-manager",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/shenkonghui/dsh-worktree-manager/blob/HEAD/README.md#dsh-worktree-manager",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ea421af64f4550177ef339bf94bf41091917c0ff5226c8a7c10b3032c210545b",
+   "readme_path": "README.md",
+   "quote": "# dsh-worktree-manager\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that adds git worktree management to the task start window — list, create, and select worktrees for development.\n\n## Why\n\nGit worktrees let you have multiple working directories connected to the same repository, each on a different branch. This is useful when you want to:\n\n- Work on a feature branch without stashing changes on `main`\n- Run tests on one branch while developing on another\n- Keep a clean `main` checkout for reference while developing\n\nThe dsh task start window has a workspace picker for selecting a directory to work in, but it doesn't know about git worktrees. This plugin bridges that gap by:\n\n1. Adding a \"Git Worktree\" button to the workspace picker area\n2. Scanning all registered dsh workspaces and grouping those inside a git repository by their shared repository root\n3. Providing a dropdown that lists worktrees grouped by repository, with per-repo collapsible sections and a cross-repo search filter\n4. Allowing creation of new worktrees (new branch) with a target-repo selector\n5. Auto-registering selected/created worktrees as dsh workspaces and switching to them\n\n## Architecture\n\nThe plugin follows the dsh dual-half plugin pattern:\n\n",
+   "full_chars": 1268,
+   "sent_chars": 1268,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "CSY656/dsh-worktree",
+   "chunk_id": "md_cap512-b468c0199301a802",
+   "heading_path": "dsh-worktree > Automatic subagent isolation",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/CSY656/dsh-worktree/blob/a4bd869ace4682b56cf4ad69e53c41d79e00f818/README.md#automatic-subagent-isolation",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a4bd869ace4682b56cf4ad69e53c41d79e00f818",
+   "readme_sha256": "cc4878c5e1a14661d327e6a1a8fb7d113ed4d4df941cd0fb2122390dc05bbdd8",
+   "readme_path": "README.md",
+   "quote": "## Automatic subagent isolation\n\nThe one-line integration — `subagent(..., worktree: true)` creating a worktree per child run with automatic cleanup — needs a small upstream capability in `dsh-subagent`/`dsh-tool-subagent` (an optional `cwd` on `SubagentStartRequest`). See [UPSTREAM-PR.md](./UPSTREAM-PR.md) for the exact changes and their in-tree implementation; until the upstream accepts them, use `ctx.worktree.acquire()` in your own plugins or the `/worktree` commands manually.\n\n## Known limitations\n\n- **In-process isolation only** — child-session cwd overrides are stamped by in-process backends; out-of-process backends (acp, claude-code, codex, dsh-sdk) ignore them.\n- **No cross-process sharing** — one DSH instance owns its worktrees.\n- **No merge strategy** — merging kept worktrees is the delegating agent's job (`git merge worktree-<flatSlug>`).\n\n## Contributing to the ecosystem\n\n- Tagged with the `dsh-plugin` topic — [browse other plugins](https://github.com/topics/dsh-plugin).\n- Tests run with `pnpm install && pnpm test` (real temporary git repositories, no network).\n- The behavior ported here comes from [CsyCode](https://github.com/you/csycode) chapter 14's worktree isolation.\n\n## License\n\nMIT\n",
+   "full_chars": 1220,
+   "sent_chars": 1220,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 24,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 24,
+  "selected": 6,
+  "selected_repos": 6,
+  "dropped_duplicates": 0,
+  "dropped_budget": 6,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1762,
+  "prompt_tokens": 2438,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-a54b800907ba6094",
+   "repo": "plastic-labs/dsh-honcho",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2fad5fd9df4c1618",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-83e83acf1f44ea70",
+   "repo": "DazzzleKK/dsh-code-git-workbench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-23b7a7616bdcf4d7",
+   "repo": "Jason-skd/dsh-session-fork",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-063017e4b44ec4dd",
+   "repo": "Luck9Star/dsh-worktrees",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-07bed521c901f425",
+   "repo": "Letter2025/dsh-task-worktree",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Luck9Star/dsh-worktrees — dsh-worktrees > Why\n## Why\n\nDispatch several write-task subagents in parallel and they stomp on each\nother: everyone edits the same working directory, every file is a race.\nThe classical fix is git worktrees — this plugin operationalizes them for\nagent work:\n\n- `worktree_create(\"api-types\")` → a fresh checkout at\n  `~/.dsh/worktrees/<repo>/<session>/api-types`, branch\n  `dsh-wt/<session>/<api-types>`.\n- Delegate agents there with `cwd` (via\n  [dsh-plugin-subagents](https://github.com/Luck9Star/dsh-plugin-subagents))\n  — or work there yourself.\n- `worktree_merge(id)` → uncommitted work is auto-committed, then the branch\n  merges into `dsh-wt/integration/<session>` — strictly one merge at a time,\n  so integrations can't conflict with each other mid-flight.\n\n\n\n[2] Letter2025/dsh-task-worktree — dsh-task-worktree\n# dsh-task-worktree\n\n**Complete Git worktree support for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).**\n\nA community plugin that gives DSH the **task-scoped worktree workflow** of Qoder / Codex / Claude Code: each task gets its own isolated `git worktree` checkout on its own branch, recorded in a per-repo manifest so it **survives sessions and restarts**. The main workspace stays untouched; conversations that use a worktree are marked with a **branch badge** on the session header (no workspace entry is created), and the changes can be **brought back** (Move to local) or **committed directly** on the worktree branch — always under explicit human control.\n\nIt follows the design of Qoder's `Worktree` execution environment, Codex's `codex worktree create --permanent`, and Claude Code's `--worktree` sessions, adapted to DSH's session/workspace model.\n\n\n\n[3] kangtsang/dsh-worktree-space — Worktree Space (English) > 📂 Layout of a task\n```text\n~/workspace/                            the root workspace: projects hang off this level, and the Worktree Space container root lives here too\n├── repo-x/                             project x's main Workspace (a repository itself)\n│   └── .worktree-space/                the plugin's own directory in this source root; each entry appears only once it is used\n│       ├── deploy/                     the workspace's own deploy scripts, copied whole into each task space\n│       ├── tasks/repo-x/task-x.json    the task index: which task lives where, and which sessions worked in it\n│       ├── tasks-archive/repo-x/       finished tasks' indexes, ten per project\n│       └── .gitignore                  written only when this source root is itself a repository: ignores tasks/ and tasks-archive/, not deploy/\n├── project1/                           project 1's main Workspace (several repositories)\n│   ├── repo-a/\n│   └── repo-b/\n├── deep-path/project2/                 project 2's main Workspace, filed under a deeper directory\n│   ├── repo-c/\n│   └── repo-d/\n└── worktree-space/                     the container root: the plugin's own zone\n    ├── repo-x/                         the project layer, named after the source Workspace directory\n    │   └── task-x/                     the task space — also the session's working directory\n    │       ├── .worktree-space/        the plugin's own directory: everything it writes lives here\n    │       │   ├── worktree-space.json   the task's record: branch, base, project, repositories, delivery choice, created\n    │       │   ├── worktree-space.md     rendered from that record — branch, base and conventions\n    │       │   └── deploy/               the deploy root: a copy of the source root's .worktree-space/deploy/, state file included\n    │       └── repo-x/                 a worktree on <branch prefix>task-x\n    ├── project1/\n    │   ├── hotfix/\n    │   │   ├── repo-a/                 both on a worktree named <branch prefix>hotfix\n    │   │   └── repo-b/\n    │   └── task-a/\n    │       ├── repo-a/\n    │       └── repo-b/\n    ├── project2/                       filed under a deeper directory, and still the same container\n   \n\n[4] nightosong/gord-dsh-worktree — gord-dsh-worktree > Where worktrees live\n## Where worktrees live\n\nNew worktrees get an independent `worktree/<code>` branch from HEAD, including detached HEAD.\nBranches checked out elsewhere are refused. Existing shared-branch worktrees are left untouched; switch\neach to its own branch before parallel development. Deletion safety includes ignored files such as\n`.env`, which require explicit consent to discard.\n\nA worktree is created inside its own project, at `<project>/.dsh/worktrees/<code>`: the directory really\nbeing inside the project is what lets each sidebar nest it under that project. It still never pollutes the\nproject's `git status` or its diffs, because the plugin adds `/.dsh/worktrees/` to that repository's own\n`.git/info/exclude`. A different parent can be configured (`defaultParent`).\n\nWorktrees made by an earlier release, which lived in the shared `$DSH_HOME/worktree/`, keep working: **Move\ninto project** in *Settings → Worktrees*, or `worktree_relocate` from the agent, moves them in and leaves a\nsymlink at each old path so anything pointed there still resolves.\n\n\n\n[5] shenkonghui/dsh-worktree-manager — dsh-worktree-manager\n# dsh-worktree-manager\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that adds git worktree management to the task start window — list, create, and select worktrees for development.\n\n## Why\n\nGit worktrees let you have multiple working directories connected to the same repository, each on a different branch. This is useful when you want to:\n\n- Work on a feature branch without stashing changes on `main`\n- Run tests on one branch while developing on another\n- Keep a clean `main` checkout for reference while developing\n\nThe dsh task start window has a workspace picker for selecting a directory to work in, but it doesn't know about git worktrees. This plugin bridges that gap by:\n\n1. Adding a \"Git Worktree\" button to the workspace picker area\n2. Scanning all registered dsh workspaces and grouping those inside a git repository by their shared repository root\n3. Providing a dropdown that lists worktrees grouped by repository, with per-repo collapsible sections and a cross-repo search filter\n4. Allowing creation of new worktrees (new branch) with a target-repo selector\n5. Auto-registering selected/created worktrees as dsh workspaces and switching to them\n\n## Architecture\n\nThe plugin follows the dsh dual-half plugin pattern:\n\n\n\n[6] CSY656/dsh-worktree — dsh-worktree > Automatic subagent isolation\n## Automatic subagent isolation\n\nThe one-line integration — `subagent(..., worktree: true)` creating a worktree per child run with automatic cleanup — needs a small upstream capability in `dsh-subagent`/`dsh-tool-subagent` (an optional `cwd` on `SubagentStartRequest`). See [UPSTREAM-PR.md](./UPSTREAM-PR.md) for the exact changes and their in-tree implementation; until the upstream accepts them, use `ctx.worktree.acquire()` in your own plugins or the `/worktree` commands manually.\n\n## Known limitations\n\n- **In-process isolation only** — child-session cwd overrides are stamped by in-process backends; out-of-process backends (acp, claude-code, codex, dsh-sdk) ignore them.\n- **No cross-process sharing** — one DSH instance owns its worktrees.\n- **No merge strategy** — merging kept worktrees is the delegating agent's job (`git merge worktree-<flatSlug>`).\n\n## Contributing to the ecosystem\n\n- Tagged with the `dsh-plugin` topic — [browse other plugins](https://github.com/topics/dsh-plugin).\n- Tests run with `pnpm install && pnpm test` (real temporary git repositories, no network).\n- The behavior ported here comes from [CsyCode](https://github.com/you/csycode) chapter 14's worktree isolation.\n\n## License\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Parallel subagents editing the same checkout keep colliding. Can each child get its own branch and working directory under a per-repo folder, while still sharing the repository's object store?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2438
+ },
+ "generation": {
+  "text": "Yes. Multiple write-task subagents can be dispatched in parallel to separate working directories under a per-repo folder, each on its own branch, while sharing the repository's object store.\n\n- **Luck9Star/dsh-worktrees** operationalizes `git worktrees` for agent work:\n  - `worktree_create(\"api-types\")` creates a fresh checkout at `~/.dsh/worktrees/<repo>/<session>/api-types` on branch `dsh-wt/<session>/<api-types>` [1].\n  - Agents are delegated there via `cwd` (using [dsh-plugin-subagents]) or worked on manually [1].\n  - `worktree_merge(id)` auto-commits uncommitted work and merges the branch into `dsh-wt/integration/<session>`; only one merge occurs at a time to prevent conflicts [1].\n\n- **CSY656/dsh-worktree** provides automatic subagent isolation:\n  - `subagent(..., worktree: true)` creates a worktree per child run with automatic cleanup [6].\n  - This requires an optional `cwd` on `SubagentStartRequest` in `dsh-subagent`/`dsh-tool-subagent`; until upstream changes are accepted, use `ctx.worktree.acquire()` or `/worktree` commands manually [6].",
+  "raw_text": "Yes. Multiple write-task subagents can be dispatched in parallel to separate working directories under a per-repo folder, each on its own branch, while sharing the repository's object store.\n\n- **Luck9Star/dsh-worktrees** operationalizes `git worktrees` for agent work:\n  - `worktree_create(\"api-types\")` creates a fresh checkout at `~/.dsh/worktrees/<repo>/<session>/api-types` on branch `dsh-wt/<session>/<api-types>` [1].\n  - Agents are delegated there via `cwd` (using [dsh-plugin-subagents]) or worked on manually [1].\n  - `worktree_merge(id)` auto-commits uncommitted work and merges the branch into `dsh-wt/integration/<session>`; only one merge occurs at a time to prevent conflicts [1].\n\n- **CSY656/dsh-worktree** provides automatic subagent isolation:\n  - `subagent(..., worktree: true)` creates a worktree per child run with automatic cleanup [6].\n  - This requires an optional `cwd` on `SubagentStartRequest` in `dsh-subagent`/`dsh-tool-subagent`; until upstream changes are accepted, use `ctx.worktree.acquire()` or `/worktree` commands manually [6].",
+  "thinking": "",
+  "prompt_tokens": 2438,
+  "completion_tokens": 280,
+  "ttft_ms": 1157.14,
+  "generation_ms": 29367.53,
+  "decode_ms": 28210.4,
+  "tokens_per_sec": 9.93,
+  "tokens_per_sec_incl_prefill": 9.53,
+  "finish_reason": "length"
+ },
+ "answer": "Yes. Multiple write-task subagents can be dispatched in parallel to separate working directories under a per-repo folder, each on its own branch, while sharing the repository's object store.\n\n- **Luck9Star/dsh-worktrees** operationalizes `git worktrees` for agent work:\n  - `worktree_create(\"api-types\")` creates a fresh checkout at `~/.dsh/worktrees/<repo>/<session>/api-types` on branch `dsh-wt/<session>/<api-types>` [1].\n  - Agents are delegated there via `cwd` (using [dsh-plugin-subagents]) or worked on manually [1].\n  - `worktree_merge(id)` auto-commits uncommitted work and merges the branch into `dsh-wt/integration/<session>`; only one merge occurs at a time to prevent conflicts [1].\n\n- **CSY656/dsh-worktree** provides automatic subagent isolation:\n  - `subagent(..., worktree: true)` creates a worktree per child run with automatic cleanup [6].\n  - This requires an optional `cwd` on `SubagentStartRequest` in `dsh-subagent`/`dsh-tool-subagent`; until upstream changes are accepted, use `ctx.worktree.acquire()` or `/worktree` commands manually [6].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Luck9Star/dsh-worktrees",
+   "chunk_id": "md_cap512-999f711f84d1e026",
+   "heading_path": "dsh-worktrees > Why",
+   "url": "https://github.com/Luck9Star/dsh-worktrees/blob/HEAD/README.md#why",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Letter2025/dsh-task-worktree",
+   "chunk_id": "md_cap512-71b4f54d24838422",
+   "heading_path": "dsh-task-worktree",
+   "url": "https://github.com/Letter2025/dsh-task-worktree/blob/HEAD/README.md#dsh-task-worktree",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "kangtsang/dsh-worktree-space",
+   "chunk_id": "md_cap512-cf1405d4a777d3d8",
+   "heading_path": "Worktree Space (English) > 📂 Layout of a task",
+   "url": "https://github.com/kangtsang/dsh-worktree-space/blob/HEAD/README.md#layout-of-a-task",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "nightosong/gord-dsh-worktree",
+   "chunk_id": "md_cap512-cd32920cafd65ba1",
+   "heading_path": "gord-dsh-worktree > Where worktrees live",
+   "url": "https://github.com/nightosong/gord-dsh-worktree/blob/HEAD/README.md#where-worktrees-live",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "shenkonghui/dsh-worktree-manager",
+   "chunk_id": "md_cap512-0af394f2cda7c766",
+   "heading_path": "dsh-worktree-manager",
+   "url": "https://github.com/shenkonghui/dsh-worktree-manager/blob/HEAD/README.md#dsh-worktree-manager",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "CSY656/dsh-worktree",
+   "chunk_id": "md_cap512-b468c0199301a802",
+   "heading_path": "dsh-worktree > Automatic subagent isolation",
+   "url": "https://github.com/CSY656/dsh-worktree/blob/a4bd869ace4682b56cf4ad69e53c41d79e00f818/README.md#automatic-subagent-isolation",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Luck9Star/dsh-worktrees",
+    "chunk_id": "md_cap512-999f711f84d1e026",
+    "heading_path": "dsh-worktrees > Why",
+    "citation_status": "head_only",
+    "url": "https://github.com/Luck9Star/dsh-worktrees/blob/HEAD/README.md#why"
+   },
+   {
+    "number": 6,
+    "repo": "CSY656/dsh-worktree",
+    "chunk_id": "md_cap512-b468c0199301a802",
+    "heading_path": "dsh-worktree > Automatic subagent isolation",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/CSY656/dsh-worktree/blob/a4bd869ace4682b56cf4ad69e53c41d79e00f818/README.md#automatic-subagent-isolation"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "Multiple write-task subagents can be dispatched in parallel to separate working directories under a per-repo folder, each on its own branch, while sharing the repository's object store.",
+   "**Luck9Star/dsh-worktrees** operationalizes `git worktrees` for agent work:",
+   "`worktree_merge(id)` auto-commits uncommitted work and merges the branch into `dsh-wt/integration/<session>`;",
+   "**CSY656/dsh-worktree** provides automatic subagent isolation:",
+   "This requires an optional `cwd` on `SubagentStartRequest` in `dsh-subagent`/`dsh-tool-subagent`;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 11,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 82.448,
+  "evidence_ms": 52.41,
+  "generation_ms": 29367.53,
+  "ttft_ms": 1157.14,
+  "end_to_end_ms": 29502.39,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:49:03Z",
+   "generation_ms": 29372.83,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:49:03Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:49:03Z"
+ }
+}

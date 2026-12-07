@@ -1,0 +1,472 @@
+{
+ "question_id": "q-devops_infra-034",
+ "task_type": null,
+ "subtype": null,
+ "question": "My tool registration keeps failing with `INVALID_REQUEST` saying the schema must be a JSON Schema of type object but got type null. What does dsh-code-lens do differently?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 98.997,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.786,
+    "encode_ms": 0.0,
+    "search_ms": 9.001
+   },
+   "dense": {
+    "retrieve_ms": 87.028,
+    "encode_ms": 65.444,
+    "search_ms": 22.181
+   },
+   "fusion_ms": 0.548,
+   "evidence_ms": 0.329,
+   "total_ms": 98.839
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "lisycotana/dsh-code-lens",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f4ac1c66e61dc9b4",
+     "md_cap512-2a6e8c7b4fad421a",
+     "md_cap512-542ebc03e99aa48d"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "linx2568/dsh-memory-curator",
+    "rrf_score": 0.175,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-50531b9833c15a68",
+     "md_cap512-d66aeb65b21a8598"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "BigBugy/dsh-tool-session-message",
+    "rrf_score": 0.129083245522,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e2888099f44e576a"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Rieko0328/dsh-fs-extra",
+    "rrf_score": 0.113636363636,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-82ce245355ebbf9b"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "dao-awa/dsh-computer-use-native",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7a14335a5824b4fe"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "tristan-mcinnis/dsh-browser-vision",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-228824fe47a9375f"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "SGorgeous/dsh-ithkuil",
+    "rrf_score": 0.095555555556,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-47e29940668c54b2"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "NBagent-dev/metaflywheel",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-67a889f4c14a501d",
+     "md_cap512-607a464e13ac88b8"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "royenheart/dsh-plugin-structured-output",
+    "rrf_score": 0.092572062084,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-04c8ae92fe706c52",
+     "md_cap512-902ad99c121abed7"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "omdsh-dev/dsh-tool-schema",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3b2fa05f35800dd9",
+     "md_cap512-29ec3810a53aeb14",
+     "md_cap512-857e3fc9e46c43c7"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-542ebc03e99aa48d",
+   "heading_path": "dsh-code-lens",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#dsh-code-lens",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1fc116cae8e3624dc409ad9363415444cf8f3e0fb9d4f1b56ef42b585f7c4107",
+   "readme_path": "README.md",
+   "quote": "# dsh-code-lens\n\nObservability for DeepSeek Harness **code-mode sub-dispatches** — the tool calls a\n`run_code` program makes that the model never sees.\n\n## The gap this fills\n\nIn code mode the model writes a TypeScript program that orchestrates tool calls.\nThe program receives every result in full. The model receives none of them —\nonly whatever the program finally returns. Both dispatch boundaries are still\nrecorded on the session log.\n\nThat produces a three-way split with no equivalent outside code mode:\n\n| | program | model | session log |\n|---|---|---|---|\n| sub-call arguments | ✅ | ❌ | ✅ |\n| sub-call results | ✅ | ❌ | ✅ |\n\ndsh is the only harness that draws this distinction, because it is the only one\nwhere a tool call can happen *inside a program the model wrote*. The data is\nrecorded and nothing surfaces it. This plugin does.\n\n",
+   "full_chars": 846,
+   "sent_chars": 846,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-2a6e8c7b4fad421a",
+   "heading_path": "dsh-code-lens > What it gives you",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#what-it-gives-you",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1fc116cae8e3624dc409ad9363415444cf8f3e0fb9d4f1b56ef42b585f7c4107",
+   "readme_path": "README.md",
+   "quote": "## What it gives you\n\n**A `codeLens` session projection** — whole-session totals, readable from the UI\nwithout touching the log:\n\n```json\n{ \"programs\": 1, \"dispatches\": 2, \"settled\": 2, \"errors\": 1, \"dispatchMs\": 340, \"hiddenBytes\": 1027 }\n```\n\n`hiddenBytes` is the payload the program consumed and the log preserved while the\nmodel saw none of it.\n\n**A `code_lens` tool** — lets the model audit its own program after the fact:\n\n```\nrun_code call_abc: 2 sub-calls, 1 errors, 340ms, 1027B hidden from context\n  call_abc:code:1  bash  ok     140ms  3B\n  call_abc:code:2  read  error  190ms  1024B\n```\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-code-lens\ndsh --profile web\n```\n\nDevelopment, without packaging — note the `file://` URL (a bare `G:/...` path is\nparsed as a URL scheme on Windows):\n\n```yaml\n# scratch/cordis.yml\n- insert:\n    - id: code-lens\n      name: 'file:///G:/dsh-plugins/dsh-code-lens/index.js'\n```\n\n```sh\ndsh --profile web --patch ./scratch/cordis.yml\n```\n\n",
+   "full_chars": 984,
+   "sent_chars": 984,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-8e1232dce63fd12c",
+   "heading_path": "dsh-code-lens > Design notes",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#design-notes",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1fc116cae8e3624dc409ad9363415444cf8f3e0fb9d4f1b56ef42b585f7c4107",
+   "readme_path": "README.md",
+   "quote": "## Design notes\n\n- **Zero dependencies.** The projection registry's runtime contract is\n  structural — it calls `schema.parse(value)` and nothing else — so the view\n  validator is hand-written rather than pinning a zod copy that could drift from\n  the host's.\n- **Never appends from the observer.** `session/event` listeners run inside the\n  publication window of the append that produced the event, and `Session.append()`\n  throws on reentry. This plugin only reads there.\n- **Both registries are optional.** `sessionProjections` and `tools` are acquired\n  through `ctx.inject`, so the plugin stays loadable in headless assemblies that\n  compose neither.\n- **Holes in sub-call numbering are normal.** A sub-call queued but abandoned by\n  run settlement logs *neither* event, so a start without a settle is a valid\n  terminal state, not a leak. `turn/end` drops the leftovers so persisted state\n  cannot grow forever.\n- **Pairing is by `subCallId`; timing comes from the event envelope `time`** —\n  neither event carries a duration.\n\n",
+   "full_chars": 1034,
+   "sent_chars": 1034,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-63898bd0c9b2dc9a",
+   "heading_path": "dsh-code-lens > Verified against",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#verified-against",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1fc116cae8e3624dc409ad9363415444cf8f3e0fb9d4f1b56ef42b585f7c4107",
+   "readme_path": "README.md",
+   "quote": "## Verified against\n\n`@deepseek-ai/dsh@0.1.0-rc.6`, Node 24, DeepSeek-V4 via the headless profile.\n\nReal session output — one `run_code` program reading eight files:\n\n```\nrun_code call_00_lMDLou1XAHEXiQYgKbUR9330: 9 sub-calls, 0 errors, 23ms, 1312B hidden from context\n  call_00_lMDLou1XAHEXiQYgKbUR9330:code:1  read  ok  6ms  164B\n  ...\n  call_00_lMDLou1XAHEXiQYgKbUR9330:code:8  read  ok  2ms  164B\n  call_00_lMDLou1XAHEXiQYgKbUR9330:code:9  code_lens  unsettled  —  0B\n```\n\nThe model reported only \"24 lines\" — those 1312 bytes never entered its context.\nThe trailing `unsettled` row is `code_lens` observing its own in-flight call,\nwhich is the documented terminal state for a start whose settle has not landed.\n\nTo reproduce, code mode must be on. The headless bundle already wires the tools\nrow to an environment variable, so no patch is needed:\n\n```sh\nDSH_TOOLS_MODE=code dsh --profile headless --patch ./scratch/cordis.yml \"…\"\n```\n\nUnit-level checks: `verify-integration.mjs` (projection fold through the real\n`SessionStore`/`SessionProjections`) and `verify-tool.mjs` (tool registration and\nexecution).\n\n",
+   "full_chars": 1113,
+   "sent_chars": 1113,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-f4ac1c66e61dc9b4",
+   "heading_path": "dsh-code-lens > Note for plugin authors",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#note-for-plugin-authors",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1fc116cae8e3624dc409ad9363415444cf8f3e0fb9d4f1b56ef42b585f7c4107",
+   "readme_path": "README.md",
+   "quote": "## Note for plugin authors\n\n`ctx.tools.register()` takes the **wire** schema — a complete JSON Schema object.\n`defineTool` accepts the author-facing shorthand (a bare property map) and\ncompiles it. Passing the shorthand straight to `register()` reaches the provider\nas `type: null` and the request is rejected:\n\n```\nINVALID_REQUEST: Invalid schema for function 'x':\nschema must be a JSON Schema of 'type: \"object\"', got 'type: null'.\n```\n\nThis plugin writes the object root explicitly, and validates its own argument,\nbecause `defineTool`'s compiled validator is what it gives up in exchange for\nstaying dependency-free. (A plain-JS plugin installed outside the harness tree\ncannot resolve `@deepseek-ai/dsh-tools` as a bare specifier.)\n\n## License\n\nMIT\n",
+   "full_chars": 754,
+   "sent_chars": 754,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 5,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "lisycotana/dsh-code-lens"
+  ],
+  "expanded_from_readme": 2,
+  "unique_after_dedupe": 5,
+  "selected": 5,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "lisycotana/dsh-code-lens"
+  ],
+  "sent_tokens": 1358,
+  "prompt_tokens": 2013,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] lisycotana/dsh-code-lens — dsh-code-lens\n# dsh-code-lens\n\nObservability for DeepSeek Harness **code-mode sub-dispatches** — the tool calls a\n`run_code` program makes that the model never sees.\n\n## The gap this fills\n\nIn code mode the model writes a TypeScript program that orchestrates tool calls.\nThe program receives every result in full. The model receives none of them —\nonly whatever the program finally returns. Both dispatch boundaries are still\nrecorded on the session log.\n\nThat produces a three-way split with no equivalent outside code mode:\n\n| | program | model | session log |\n|---|---|---|---|\n| sub-call arguments | ✅ | ❌ | ✅ |\n| sub-call results | ✅ | ❌ | ✅ |\n\ndsh is the only harness that draws this distinction, because it is the only one\nwhere a tool call can happen *inside a program the model wrote*. The data is\nrecorded and nothing surfaces it. This plugin does.\n\n\n\n[2] lisycotana/dsh-code-lens — dsh-code-lens > What it gives you\n## What it gives you\n\n**A `codeLens` session projection** — whole-session totals, readable from the UI\nwithout touching the log:\n\n```json\n{ \"programs\": 1, \"dispatches\": 2, \"settled\": 2, \"errors\": 1, \"dispatchMs\": 340, \"hiddenBytes\": 1027 }\n```\n\n`hiddenBytes` is the payload the program consumed and the log preserved while the\nmodel saw none of it.\n\n**A `code_lens` tool** — lets the model audit its own program after the fact:\n\n```\nrun_code call_abc: 2 sub-calls, 1 errors, 340ms, 1027B hidden from context\n  call_abc:code:1  bash  ok     140ms  3B\n  call_abc:code:2  read  error  190ms  1024B\n```\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-code-lens\ndsh --profile web\n```\n\nDevelopment, without packaging — note the `file://` URL (a bare `G:/...` path is\nparsed as a URL scheme on Windows):\n\n```yaml\n# scratch/cordis.yml\n- insert:\n    - id: code-lens\n      name: 'file:///G:/dsh-plugins/dsh-code-lens/index.js'\n```\n\n```sh\ndsh --profile web --patch ./scratch/cordis.yml\n```\n\n\n\n[3] lisycotana/dsh-code-lens — dsh-code-lens > Design notes\n## Design notes\n\n- **Zero dependencies.** The projection registry's runtime contract is\n  structural — it calls `schema.parse(value)` and nothing else — so the view\n  validator is hand-written rather than pinning a zod copy that could drift from\n  the host's.\n- **Never appends from the observer.** `session/event` listeners run inside the\n  publication window of the append that produced the event, and `Session.append()`\n  throws on reentry. This plugin only reads there.\n- **Both registries are optional.** `sessionProjections` and `tools` are acquired\n  through `ctx.inject`, so the plugin stays loadable in headless assemblies that\n  compose neither.\n- **Holes in sub-call numbering are normal.** A sub-call queued but abandoned by\n  run settlement logs *neither* event, so a start without a settle is a valid\n  terminal state, not a leak. `turn/end` drops the leftovers so persisted state\n  cannot grow forever.\n- **Pairing is by `subCallId`; timing comes from the event envelope `time`** —\n  neither event carries a duration.\n\n\n\n[4] lisycotana/dsh-code-lens — dsh-code-lens > Verified against\n## Verified against\n\n`@deepseek-ai/dsh@0.1.0-rc.6`, Node 24, DeepSeek-V4 via the headless profile.\n\nReal session output — one `run_code` program reading eight files:\n\n```\nrun_code call_00_lMDLou1XAHEXiQYgKbUR9330: 9 sub-calls, 0 errors, 23ms, 1312B hidden from context\n  call_00_lMDLou1XAHEXiQYgKbUR9330:code:1  read  ok  6ms  164B\n  ...\n  call_00_lMDLou1XAHEXiQYgKbUR9330:code:8  read  ok  2ms  164B\n  call_00_lMDLou1XAHEXiQYgKbUR9330:code:9  code_lens  unsettled  —  0B\n```\n\nThe model reported only \"24 lines\" — those 1312 bytes never entered its context.\nThe trailing `unsettled` row is `code_lens` observing its own in-flight call,\nwhich is the documented terminal state for a start whose settle has not landed.\n\nTo reproduce, code mode must be on. The headless bundle already wires the tools\nrow to an environment variable, so no patch is needed:\n\n```sh\nDSH_TOOLS_MODE=code dsh --profile headless --patch ./scratch/cordis.yml \"…\"\n```\n\nUnit-level checks: `verify-integration.mjs` (projection fold through the real\n`SessionStore`/`SessionProjections`) and `verify-tool.mjs` (tool registration and\nexecution).\n\n\n\n[5] lisycotana/dsh-code-lens — dsh-code-lens > Note for plugin authors\n## Note for plugin authors\n\n`ctx.tools.register()` takes the **wire** schema — a complete JSON Schema object.\n`defineTool` accepts the author-facing shorthand (a bare property map) and\ncompiles it. Passing the shorthand straight to `register()` reaches the provider\nas `type: null` and the request is rejected:\n\n```\nINVALID_REQUEST: Invalid schema for function 'x':\nschema must be a JSON Schema of 'type: \"object\"', got 'type: null'.\n```\n\nThis plugin writes the object root explicitly, and validates its own argument,\nbecause `defineTool`'s compiled validator is what it gives up in exchange for\nstaying dependency-free. (A plain-JS plugin installed outside the harness tree\ncannot resolve `@deepseek-ai/dsh-tools` as a bare specifier.)\n\n## License\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: My tool registration keeps failing with `INVALID_REQUEST` saying the schema must be a JSON Schema of type object but got type null. What does dsh-code-lens do differently?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2013
+ },
+ "generation": {
+  "text": "The `dsh-code-lens` plugin avoids this error by using `defineTool` to compile a shorthand into a proper JSON Schema before registering it, whereas passing the shorthand directly to `ctx.tools.register()` results in `type: null` and rejection [5].\n\nSpecifically:\n- `ctx.tools.register()` requires a complete JSON Schema object; passing a bare property map (shorthand) causes the request to be rejected with `INVALID_REQUEST: Invalid schema for function 'x': schema must be a JSON Schema of 'type: \"object\"', got 'type: null'` [5].\n- `defineTool` accepts the author-facing shorthand and compiles it into a valid schema, which is what the plugin uses to stay dependency-free [5].\n- The plugin writes the object root explicitly and validates its own argument because `defineTool`'s compiled validator is what it gives up in exchange for remaining dependency-free [5].\n- A plain-JS plugin installed outside the harness tree cannot resolve `@deepseek-ai/dsh-tools` as a bare specifier, which is why the plugin handles this internally [5].",
+  "raw_text": "The `dsh-code-lens` plugin avoids this error by using `defineTool` to compile a shorthand into a proper JSON Schema before registering it, whereas passing the shorthand directly to `ctx.tools.register()` results in `type: null` and rejection [5].\n\nSpecifically:\n- `ctx.tools.register()` requires a complete JSON Schema object; passing a bare property map (shorthand) causes the request to be rejected with `INVALID_REQUEST: Invalid schema for function 'x': schema must be a JSON Schema of 'type: \"object\"', got 'type: null'` [5].\n- `defineTool` accepts the author-facing shorthand and compiles it into a valid schema, which is what the plugin uses to stay dependency-free [5].\n- The plugin writes the object root explicitly and validates its own argument because `defineTool`'s compiled validator is what it gives up in exchange for remaining dependency-free [5].\n- A plain-JS plugin installed outside the harness tree cannot resolve `@deepseek-ai/dsh-tools` as a bare specifier, which is why the plugin handles this internally [5].",
+  "thinking": "",
+  "prompt_tokens": 2013,
+  "completion_tokens": 233,
+  "ttft_ms": 1005.41,
+  "generation_ms": 22789.82,
+  "decode_ms": 21784.41,
+  "tokens_per_sec": 10.7,
+  "tokens_per_sec_incl_prefill": 10.22,
+  "finish_reason": "stop"
+ },
+ "answer": "The `dsh-code-lens` plugin avoids this error by using `defineTool` to compile a shorthand into a proper JSON Schema before registering it, whereas passing the shorthand directly to `ctx.tools.register()` results in `type: null` and rejection [5].\n\nSpecifically:\n- `ctx.tools.register()` requires a complete JSON Schema object; passing a bare property map (shorthand) causes the request to be rejected with `INVALID_REQUEST: Invalid schema for function 'x': schema must be a JSON Schema of 'type: \"object\"', got 'type: null'` [5].\n- `defineTool` accepts the author-facing shorthand and compiles it into a valid schema, which is what the plugin uses to stay dependency-free [5].\n- The plugin writes the object root explicitly and validates its own argument because `defineTool`'s compiled validator is what it gives up in exchange for remaining dependency-free [5].\n- A plain-JS plugin installed outside the harness tree cannot resolve `@deepseek-ai/dsh-tools` as a bare specifier, which is why the plugin handles this internally [5].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-542ebc03e99aa48d",
+   "heading_path": "dsh-code-lens",
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#dsh-code-lens",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-2a6e8c7b4fad421a",
+   "heading_path": "dsh-code-lens > What it gives you",
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#what-it-gives-you",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-8e1232dce63fd12c",
+   "heading_path": "dsh-code-lens > Design notes",
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#design-notes",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-63898bd0c9b2dc9a",
+   "heading_path": "dsh-code-lens > Verified against",
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#verified-against",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-f4ac1c66e61dc9b4",
+   "heading_path": "dsh-code-lens > Note for plugin authors",
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#note-for-plugin-authors",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 5,
+    "repo": "lisycotana/dsh-code-lens",
+    "chunk_id": "md_cap512-f4ac1c66e61dc9b4",
+    "heading_path": "dsh-code-lens > Note for plugin authors",
+    "citation_status": "head_only",
+    "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#note-for-plugin-authors"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "`ctx.tools.register()` requires a complete JSON Schema object;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 98.997,
+  "evidence_ms": 20.21,
+  "generation_ms": 22789.82,
+  "ttft_ms": 1005.41,
+  "end_to_end_ms": 22909.03,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:28:16Z",
+   "generation_ms": 22794.76,
+   "finish_reason": "stop",
+   "completion_tokens": 233
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:28:16Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:28:16Z"
+ }
+}

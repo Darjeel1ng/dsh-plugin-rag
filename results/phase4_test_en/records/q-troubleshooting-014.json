@@ -1,0 +1,502 @@
+{
+ "question_id": "q-troubleshooting-014",
+ "task_type": null,
+ "subtype": null,
+ "question": "My terminal front-end still shows the agent as busy after a request has finished: its readiness check wants a terminal status, but the harness hook reports only HTTP events. I'm on Node 22.19 with an existing TUI profile.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 104.08,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 12.034,
+    "encode_ms": 0.0,
+    "search_ms": 11.08
+   },
+   "dense": {
+    "retrieve_ms": 88.917,
+    "encode_ms": 67.31,
+    "search_ms": 21.068
+   },
+   "fusion_ms": 0.389,
+   "evidence_ms": 0.207,
+   "total_ms": 103.992
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Alex-wangyang/dsh-orca-terminal-status",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c69ae596464b867a",
+     "md_cap512-3c7ad8228cb0013a",
+     "md_cap512-7bada63fca2dd0ec"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "DanielOu1208/deepseek-harness-tui",
+    "rrf_score": 0.177884615385,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f23414ab95dc6022",
+     "md_cap512-991ea5993bd4a1e0",
+     "md_cap512-0fd5d7d8e5cc466c"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "dsh-plugin-collection/dsh-herdr-site",
+    "rrf_score": 0.14347826087,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d56d25d8addf7abf",
+     "md_cap512-8aace217bf55a095"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "sjh9714/dsh-win32",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cb4a59d4898e10c0"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Umamed26/dsh-tui-status-rotator",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-75557212f72995a4",
+     "md_cap512-8f053043251f9834",
+     "md_cap512-9461c71d3c3b8203"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "gavinc-cn/touchstone-dsh",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dd29d92122e046cc",
+     "md_cap512-b5ad34c506d8ad4d"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "FUSU123fusu/dsh-tui-herdr",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9b46bc5941fadd82",
+     "md_cap512-443a209d68a3dc8f"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "william-jin-cmu/dsh-screen",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a7e6a712d48f8004"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Venshell/dsh-session-dm",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6fb071ad5208aacc"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "soffits/dsh-fallback-models",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-48103dfdea367aeb"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Alex-wangyang/dsh-orca-terminal-status",
+   "chunk_id": "md_cap512-c69ae596464b867a",
+   "heading_path": "DSH Orca Terminal Status",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Alex-wangyang/dsh-orca-terminal-status/blob/3f8a573432661e2a15c5597a749bfcd638d201c6/README.md#dsh-orca-terminal-status",
+   "citation_status": "pinned_commit",
+   "commit_sha": "3f8a573432661e2a15c5597a749bfcd638d201c6",
+   "readme_sha256": "575c267cfbd9a5f55b7999afdfe9797522399c1ba784aa6992acc507f8483aa1",
+   "readme_path": "README.md",
+   "quote": "# DSH Orca Terminal Status\n\nAn unofficial, independent DeepSeek Harness plugin that reports real DSH TUI\nreadiness and completion to Orca's existing terminal status channel. MIT licensed.\nNo modified Orca application is required.\n\n## Why\n\nWith Orca 1.4.220, DSH can finish a request while Orca still waits for `tui-idle`:\nDSH's Claude-compatible hooks report HTTP events, whereas that readiness check\nexpects terminal status. See [Orca issue #25257](https://github.com/stablyai/orca/issues/25257)\nand [the upstream PR](https://github.com/stablyai/orca/pull/26074).\n\nThis plugin listens directly to DSH lifecycle events; it does not translate an\nHTTP `Stop` into completion. `Stop` can still enqueue continuation work.\n\n- Reports startup readiness only after the TUI's actual child runtime finishes\n  activation and the single root agent is idle with an empty inbox.\n- Reports `working` for a running root and `done` for finalized idle, using\n  ordered OSC 9999 writes to the existing PTY.\n- Ignores subagents, ambiguous multiple roots, non-TTY SDK output, and terminals\n  without Orca's pane environment. Requires matching frontend/service ownership.\n- Leaves Orca's existing HTTP hooks in place for their existing purposes.\n\n",
+   "full_chars": 1226,
+   "sent_chars": 1226,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "DanielOu1208/deepseek-harness-tui",
+   "chunk_id": "md_cap512-f23414ab95dc6022",
+   "heading_path": "(preamble)",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/DanielOu1208/deepseek-harness-tui/blob/c30ead9a203489063a0dfc7eeed114224f8f9491/README.md",
+   "citation_status": "pinned_commit",
+   "commit_sha": "c30ead9a203489063a0dfc7eeed114224f8f9491",
+   "readme_sha256": "946239e5b8948a030596b040400b7e6a8a95d88ac8f257ac3cef754ea8e40fbf",
+   "readme_path": "README.md",
+   "quote": "<div align=\"center\">\n\n# DeepSeek Harness TUI\n\n**A focused, terminal-native interface for the official DeepSeek Harness.**\n\n<sub>Actual capture from the compiled TUI using an isolated Harness home. No model request or private session data was used.</sub>\n\n</div>\n\nA standalone terminal UI for the **official [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)**, rendered with [`@earendil-works/pi-tui`](https://www.npmjs.com/package/@earendil-works/pi-tui).\n\nThis package does not fork or replace the Harness. The official runtime still owns the agent loop, models, tools, permissions, sessions, checkpoints, compaction, goals, skills, MCP, subagents, profiles, and credentials. This package adds the `deepseek` launcher, a Cordis profile bundle, and the terminal interaction layer.\n\n> **Status:** experimental MVP pinned to DeepSeek Harness `0.1.0-rc.6`. Keep the launcher and profile bundle on matching versions while the Harness is prerelease software.\n\n## Highlights\n\n| | |\n|---|---|\n| **Official runtime** | Adds a terminal interaction layer without forking the Harness agent loop or persistence model. |\n| **Fast controls** | Switch plan/build mode, reasoning effort, transcript detail, and permissions without leaving the composer. |\n| **Durable workflows** | Resume, rename, fork, archive, inspect, export, and organize sessions by workspace. |\n| **Visible state** | See the active model, reasoning level, permission mode, work status, and approximate context occupancy. |\n\n## Requirements\n\n- Node.js 22.19 or newer\n- A DeepSeek API key\n- macOS, Linux, or Windows\n\n",
+   "full_chars": 1589,
+   "sent_chars": 1589,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "dsh-plugin-collection/dsh-herdr-site",
+   "chunk_id": "md_cap512-d56d25d8addf7abf",
+   "heading_path": "(preamble)",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/dsh-plugin-collection/dsh-herdr-site/blob/b5a5d927413ab42da749a5fc0aa01ecc1163fbbd/README.md",
+   "citation_status": "pinned_commit",
+   "commit_sha": "b5a5d927413ab42da749a5fc0aa01ecc1163fbbd",
+   "readme_sha256": "c3c2d88d05d9ef845802ec4b3f1124e0d77fb5d9fd2aab2547a433e4410e4102",
+   "readme_path": "README.md",
+   "quote": "<div align=\"center\">\n\n# dsh-herdr-site\n\nReports dsh/cc-tui agent state to [Herdr](https://herdr.dev).\n\n[English](./README.md) | 简体中文\n\n`v0.1.0` · `MIT` · `DSH profile plugin`\n\n</div>\n\n## What it does\n\nHerdr is a terminal workspace manager for AI coding agents. It only recognizes\nagents found by its built-in detectors (opencode, claude, codex, ...);\ndsh/cc-tui is not on that list, so a dsh pane shows up in Herdr as a plain\nterminal process — no state, no panel jump, no `--wait` support.\n\nThis plugin reports the dsh agent's state to Herdr over the official\ncustom-integration protocol (`pane report-agent` / `pane release-agent`):\n\n- `working` while a turn is running\n- `idle` when no driver is active\n- `blocked` when the model is parked on an `ask_user_question`, waiting for input\n\ndsh itself only reports running/idle, so the `blocked` state is the main reason\nto use this plugin: the moment the model waits on you shows up in Herdr instead\nof looking like it's busy. It is derived from the session event stream\n(`ask_user_question` `tool/call` / `tool/result`), keyed by `callId`, so\nreplayed or out-of-order events stay consistent.\n\nWith state reported this way, Herdr's panel jump and `--wait` also work for dsh\npanes. An optional `blockMessage` can be attached to the `blocked` report to\nshow why the agent is waiting.\n\n## Demo\n\nLifecycle recording (captured with [asciinema](https://asciinema.org)): the\npane shows `working` while a turn runs, flips to `blocked` when the model stops\non an `ask_user_question`, and recovers once the answer is given.\n\n## State mapping\n\n| dsh signal                                     | Herdr state |\n|------------------------------------------------|-------------|\n| `agent/status = running` (turn in progress)    | `working`   |\n| `agent/status = idle` (no active driver)       | `idle`      |\n| `ask_user_question` pending (model waits for input) | `blocked` |\n\n",
+   "full_chars": 1910,
+   "sent_chars": 1910,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "sjh9714/dsh-win32",
+   "chunk_id": "md_cap512-cb4a59d4898e10c0",
+   "heading_path": "dsh-win32 > Live verification of an installed stack",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sjh9714/dsh-win32/blob/HEAD/README.md#live-verification-of-an-installed-stack",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6dfeeed85e8a72923d5fa5e3d86530a236d777251396f8eba6040da952a562e9",
+   "readme_path": "README.md",
+   "quote": "`verify` creates its own Workspace Write policy and Windows ACL-confined PowerShell child. If you run it from an agent that is already inside another Workspace Write or Windows ACL sandbox, approve one unsandboxed/full-access execution for **this verify command only**; otherwise the nested restricted-token/ConPTY layers can stall before PowerShell launches. This does not bypass the acceptance boundary: the inner child under test remains confined, and the outside-write denial is still required to pass. Worker timeouts report only a fixed, path-free progress checkpoint so nested-launch stalls can be distinguished without exposing terminal output or environment values.\n\nThe boundary is deliberate: this composes the installed official components and invokes the real persistent tool, but it does not start the complete stock Minimal host/preset, run the plugin installer, execute hook bridges, or make a model request. A pass must therefore be read as component-chain acceptance, not as an end-to-end stock-session or hook-enforcement claim.\n\nTools run under a non-driving synthetic agent with a real temporary DSH session. The verifier does not instantiate DSH's private agent-loop inbox; any attempt to use that inbox fails the check instead of returning fabricated state.\n\nThe repository CI installs `@deepseek-ai/dsh@latest` from scratch and runs this acceptance on real Windows. Pushes, pull requests, and manual runs cover npm and strict pnpm layouts on Node 22.19 and 24. A weekly upstream watch retains both installers on Node 22.19, so a new DSH publication is checked even when dsh-win32 itself has not changed.\n\nThe pnpm lane preserves a strict 24-hour publication cooldown and an explicit build-script allowlist. It can select an older eligible release than npm. Read the installed DSH version in each result; a pass is not evidence for a release that the package manager has not installed.\n\n## Doctor and safe repair\n\n```powershell\nnpx dsh-win32 doctor\nnpx dsh-win32 doctor --json\nnpx dsh-win32 fix\n```\n\n`doctor` verifies the published DSH Windows package contract and checks local Windows failures. Its JSON output follows the `dsh-doctor/v1` envelope. Use `verify` when you need live evidence from the installed stack rather than registry metadata.\n\n`fix` only repairs installed koffi versions that are known broken or fail a real runtime load. It verifies the load again after repair.\n\n",
+   "full_chars": 2408,
+   "sent_chars": 2408,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1698,
+  "prompt_tokens": 2346,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-75557212f72995a4",
+   "repo": "Umamed26/dsh-tui-status-rotator",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-dd29d92122e046cc",
+   "repo": "gavinc-cn/touchstone-dsh",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9b46bc5941fadd82",
+   "repo": "FUSU123fusu/dsh-tui-herdr",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a7e6a712d48f8004",
+   "repo": "william-jin-cmu/dsh-screen",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6fb071ad5208aacc",
+   "repo": "Venshell/dsh-session-dm",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-48103dfdea367aeb",
+   "repo": "soffits/dsh-fallback-models",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3c7ad8228cb0013a",
+   "repo": "Alex-wangyang/dsh-orca-terminal-status",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-991ea5993bd4a1e0",
+   "repo": "DanielOu1208/deepseek-harness-tui",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Alex-wangyang/dsh-orca-terminal-status — DSH Orca Terminal Status\n# DSH Orca Terminal Status\n\nAn unofficial, independent DeepSeek Harness plugin that reports real DSH TUI\nreadiness and completion to Orca's existing terminal status channel. MIT licensed.\nNo modified Orca application is required.\n\n## Why\n\nWith Orca 1.4.220, DSH can finish a request while Orca still waits for `tui-idle`:\nDSH's Claude-compatible hooks report HTTP events, whereas that readiness check\nexpects terminal status. See [Orca issue #25257](https://github.com/stablyai/orca/issues/25257)\nand [the upstream PR](https://github.com/stablyai/orca/pull/26074).\n\nThis plugin listens directly to DSH lifecycle events; it does not translate an\nHTTP `Stop` into completion. `Stop` can still enqueue continuation work.\n\n- Reports startup readiness only after the TUI's actual child runtime finishes\n  activation and the single root agent is idle with an empty inbox.\n- Reports `working` for a running root and `done` for finalized idle, using\n  ordered OSC 9999 writes to the existing PTY.\n- Ignores subagents, ambiguous multiple roots, non-TTY SDK output, and terminals\n  without Orca's pane environment. Requires matching frontend/service ownership.\n- Leaves Orca's existing HTTP hooks in place for their existing purposes.\n\n\n\n[2] DanielOu1208/deepseek-harness-tui — (preamble)\n<div align=\"center\">\n\n# DeepSeek Harness TUI\n\n**A focused, terminal-native interface for the official DeepSeek Harness.**\n\n<sub>Actual capture from the compiled TUI using an isolated Harness home. No model request or private session data was used.</sub>\n\n</div>\n\nA standalone terminal UI for the **official [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)**, rendered with [`@earendil-works/pi-tui`](https://www.npmjs.com/package/@earendil-works/pi-tui).\n\nThis package does not fork or replace the Harness. The official runtime still owns the agent loop, models, tools, permissions, sessions, checkpoints, compaction, goals, skills, MCP, subagents, profiles, and credentials. This package adds the `deepseek` launcher, a Cordis profile bundle, and the terminal interaction layer.\n\n> **Status:** experimental MVP pinned to DeepSeek Harness `0.1.0-rc.6`. Keep the launcher and profile bundle on matching versions while the Harness is prerelease software.\n\n## Highlights\n\n| | |\n|---|---|\n| **Official runtime** | Adds a terminal interaction layer without forking the Harness agent loop or persistence model. |\n| **Fast controls** | Switch plan/build mode, reasoning effort, transcript detail, and permissions without leaving the composer. |\n| **Durable workflows** | Resume, rename, fork, archive, inspect, export, and organize sessions by workspace. |\n| **Visible state** | See the active model, reasoning level, permission mode, work status, and approximate context occupancy. |\n\n## Requirements\n\n- Node.js 22.19 or newer\n- A DeepSeek API key\n- macOS, Linux, or Windows\n\n\n\n[3] dsh-plugin-collection/dsh-herdr-site — (preamble)\n<div align=\"center\">\n\n# dsh-herdr-site\n\nReports dsh/cc-tui agent state to [Herdr](https://herdr.dev).\n\n[English](./README.md) | 简体中文\n\n`v0.1.0` · `MIT` · `DSH profile plugin`\n\n</div>\n\n## What it does\n\nHerdr is a terminal workspace manager for AI coding agents. It only recognizes\nagents found by its built-in detectors (opencode, claude, codex, ...);\ndsh/cc-tui is not on that list, so a dsh pane shows up in Herdr as a plain\nterminal process — no state, no panel jump, no `--wait` support.\n\nThis plugin reports the dsh agent's state to Herdr over the official\ncustom-integration protocol (`pane report-agent` / `pane release-agent`):\n\n- `working` while a turn is running\n- `idle` when no driver is active\n- `blocked` when the model is parked on an `ask_user_question`, waiting for input\n\ndsh itself only reports running/idle, so the `blocked` state is the main reason\nto use this plugin: the moment the model waits on you shows up in Herdr instead\nof looking like it's busy. It is derived from the session event stream\n(`ask_user_question` `tool/call` / `tool/result`), keyed by `callId`, so\nreplayed or out-of-order events stay consistent.\n\nWith state reported this way, Herdr's panel jump and `--wait` also work for dsh\npanes. An optional `blockMessage` can be attached to the `blocked` report to\nshow why the agent is waiting.\n\n## Demo\n\nLifecycle recording (captured with [asciinema](https://asciinema.org)): the\npane shows `working` while a turn runs, flips to `blocked` when the model stops\non an `ask_user_question`, and recovers once the answer is given.\n\n## State mapping\n\n| dsh signal                                     | Herdr state |\n|------------------------------------------------|-------------|\n| `agent/status = running` (turn in progress)    | `working`   |\n| `agent/status = idle` (no active driver)       | `idle`      |\n| `ask_user_question` pending (model waits for input) | `blocked` |\n\n\n\n[4] sjh9714/dsh-win32 — dsh-win32 > Live verification of an installed stack\n`verify` creates its own Workspace Write policy and Windows ACL-confined PowerShell child. If you run it from an agent that is already inside another Workspace Write or Windows ACL sandbox, approve one unsandboxed/full-access execution for **this verify command only**; otherwise the nested restricted-token/ConPTY layers can stall before PowerShell launches. This does not bypass the acceptance boundary: the inner child under test remains confined, and the outside-write denial is still required to pass. Worker timeouts report only a fixed, path-free progress checkpoint so nested-launch stalls can be distinguished without exposing terminal output or environment values.\n\nThe boundary is deliberate: this composes the installed official components and invokes the real persistent tool, but it does not start the complete stock Minimal host/preset, run the plugin installer, execute hook bridges, or make a model request. A pass must therefore be read as component-chain acceptance, not as an end-to-end stock-session or hook-enforcement claim.\n\nTools run under a non-driving synthetic agent with a real temporary DSH session. The verifier does not instantiate DSH's private agent-loop inbox; any attempt to use that inbox fails the check instead of returning fabricated state.\n\nThe repository CI installs `@deepseek-ai/dsh@latest` from scratch and runs this acceptance on real Windows. Pushes, pull requests, and manual runs cover npm and strict pnpm layouts on Node 22.19 and 24. A weekly upstream watch retains both installers on Node 22.19, so a new DSH publication is checked even when dsh-win32 itself has not changed.\n\nThe pnpm lane preserves a strict 24-hour publication cooldown and an explicit build-script allowlist. It can select an older eligible release than npm. Read the installed DSH version in each result; a pass is not evidence for a release that the package manager has not installed.\n\n## Doctor and safe repair\n\n```powershell\nnpx dsh-win32 doctor\nnpx dsh-win32 doctor --json\nnpx dsh-win32 fix\n```\n\n`doctor` verifies the published DSH Windows package contract and checks local Windows failures. Its JSON output follows the `dsh-doctor/v1` envelope. Use `verify` when you need live evidence from the installed stack rather than registry metadata.\n\n`fix` only repairs installed koffi versions that are known broken or fail a real runtime load. It verifies the load again after repair.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: My terminal front-end still shows the agent as busy after a request has finished: its readiness check wants a terminal status, but the harness hook reports only HTTP events. I'm on Node 22.19 with an existing TUI profile.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2346
+ },
+ "generation": {
+  "text": "The plugin `Alex-wangyang/dsh-orca-terminal-status` addresses the mismatch where DSH reports HTTP events while Orca expects terminal status for readiness checks. It listens directly to DSH lifecycle events and reports startup readiness only after the TUI's child runtime finishes activation and the root agent is idle with an empty inbox. It reports `working` for a running root and `done` for finalized idle using ordered OSC 9999 writes to the existing PTY. This plugin does not require a modified Orca application and leaves Orca's existing HTTP hooks in place [1].\n\nRegarding your Node version, `sjh9714/dsh-win32` confirms that Node 22.19 is a supported environment for DSH installations and verification, though that repository focuses on Windows verification rather than the specific TUI readiness issue [4]. The `DanielOu1208/deepseek-harness-tui` is a standalone terminal UI for the official DeepSeek Harness that adds a terminal interaction layer but does not resolve the Orca readiness check conflict described [2]. The `dsh-plugin-collection/dsh-herdr-site` plugin reports agent state to Herdr and distinguishes a `blocked` state when the model waits for user input, which is different from the Orca readiness issue [3].",
+  "raw_text": "The plugin `Alex-wangyang/dsh-orca-terminal-status` addresses the mismatch where DSH reports HTTP events while Orca expects terminal status for readiness checks. It listens directly to DSH lifecycle events and reports startup readiness only after the TUI's child runtime finishes activation and the root agent is idle with an empty inbox. It reports `working` for a running root and `done` for finalized idle using ordered OSC 9999 writes to the existing PTY. This plugin does not require a modified Orca application and leaves Orca's existing HTTP hooks in place [1].\n\nRegarding your Node version, `sjh9714/dsh-win32` confirms that Node 22.19 is a supported environment for DSH installations and verification, though that repository focuses on Windows verification rather than the specific TUI readiness issue [4]. The `DanielOu1208/deepseek-harness-tui` is a standalone terminal UI for the official DeepSeek Harness that adds a terminal interaction layer but does not resolve the Orca readiness check conflict described [2]. The `dsh-plugin-collection/dsh-herdr-site` plugin reports agent state to Herdr and distinguishes a `blocked` state when the model waits for user input, which is different from the Orca readiness issue [3].",
+  "thinking": "",
+  "prompt_tokens": 2346,
+  "completion_tokens": 273,
+  "ttft_ms": 1002.7,
+  "generation_ms": 23995.43,
+  "decode_ms": 22992.74,
+  "tokens_per_sec": 11.87,
+  "tokens_per_sec_incl_prefill": 11.38,
+  "finish_reason": "stop"
+ },
+ "answer": "The plugin `Alex-wangyang/dsh-orca-terminal-status` addresses the mismatch where DSH reports HTTP events while Orca expects terminal status for readiness checks. It listens directly to DSH lifecycle events and reports startup readiness only after the TUI's child runtime finishes activation and the root agent is idle with an empty inbox. It reports `working` for a running root and `done` for finalized idle using ordered OSC 9999 writes to the existing PTY. This plugin does not require a modified Orca application and leaves Orca's existing HTTP hooks in place [1].\n\nRegarding your Node version, `sjh9714/dsh-win32` confirms that Node 22.19 is a supported environment for DSH installations and verification, though that repository focuses on Windows verification rather than the specific TUI readiness issue [4]. The `DanielOu1208/deepseek-harness-tui` is a standalone terminal UI for the official DeepSeek Harness that adds a terminal interaction layer but does not resolve the Orca readiness check conflict described [2]. The `dsh-plugin-collection/dsh-herdr-site` plugin reports agent state to Herdr and distinguishes a `blocked` state when the model waits for user input, which is different from the Orca readiness issue [3].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Alex-wangyang/dsh-orca-terminal-status",
+   "chunk_id": "md_cap512-c69ae596464b867a",
+   "heading_path": "DSH Orca Terminal Status",
+   "url": "https://github.com/Alex-wangyang/dsh-orca-terminal-status/blob/3f8a573432661e2a15c5597a749bfcd638d201c6/README.md#dsh-orca-terminal-status",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "DanielOu1208/deepseek-harness-tui",
+   "chunk_id": "md_cap512-f23414ab95dc6022",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/DanielOu1208/deepseek-harness-tui/blob/c30ead9a203489063a0dfc7eeed114224f8f9491/README.md",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "dsh-plugin-collection/dsh-herdr-site",
+   "chunk_id": "md_cap512-d56d25d8addf7abf",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/dsh-plugin-collection/dsh-herdr-site/blob/b5a5d927413ab42da749a5fc0aa01ecc1163fbbd/README.md",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "sjh9714/dsh-win32",
+   "chunk_id": "md_cap512-cb4a59d4898e10c0",
+   "heading_path": "dsh-win32 > Live verification of an installed stack",
+   "url": "https://github.com/sjh9714/dsh-win32/blob/HEAD/README.md#live-verification-of-an-installed-stack",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Alex-wangyang/dsh-orca-terminal-status",
+    "chunk_id": "md_cap512-c69ae596464b867a",
+    "heading_path": "DSH Orca Terminal Status",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Alex-wangyang/dsh-orca-terminal-status/blob/3f8a573432661e2a15c5597a749bfcd638d201c6/README.md#dsh-orca-terminal-status"
+   },
+   {
+    "number": 4,
+    "repo": "sjh9714/dsh-win32",
+    "chunk_id": "md_cap512-cb4a59d4898e10c0",
+    "heading_path": "dsh-win32 > Live verification of an installed stack",
+    "citation_status": "head_only",
+    "url": "https://github.com/sjh9714/dsh-win32/blob/HEAD/README.md#live-verification-of-an-installed-stack"
+   },
+   {
+    "number": 2,
+    "repo": "DanielOu1208/deepseek-harness-tui",
+    "chunk_id": "md_cap512-f23414ab95dc6022",
+    "heading_path": "(preamble)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/DanielOu1208/deepseek-harness-tui/blob/c30ead9a203489063a0dfc7eeed114224f8f9491/README.md"
+   },
+   {
+    "number": 3,
+    "repo": "dsh-plugin-collection/dsh-herdr-site",
+    "chunk_id": "md_cap512-d56d25d8addf7abf",
+    "heading_path": "(preamble)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/dsh-plugin-collection/dsh-herdr-site/blob/b5a5d927413ab42da749a5fc0aa01ecc1163fbbd/README.md"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "The plugin `Alex-wangyang/dsh-orca-terminal-status` addresses the mismatch where DSH reports HTTP events while Orca expects terminal status for readiness checks.",
+   "It listens directly to DSH lifecycle events and reports startup readiness only after the TUI's child runtime finishes activation and the root agent is idle with an empty inbox.",
+   "It reports `working` for a running root and `done` for finalized idle using ordered OSC 9999 writes to the existing PTY."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 104.08,
+  "evidence_ms": 55.71,
+  "generation_ms": 23995.43,
+  "ttft_ms": 1002.7,
+  "end_to_end_ms": 24155.22,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:50:32Z",
+   "generation_ms": 24000.61,
+   "finish_reason": "stop",
+   "completion_tokens": 273
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:50:32Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:50:32Z"
+ }
+}

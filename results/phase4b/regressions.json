@@ -1,0 +1,1279 @@
+{
+  "phase": "4B",
+  "kind": "phase4a-audit-regressions",
+  "prompt_budget": 4000,
+  "cases": [
+    {
+      "case": "q1",
+      "question": "我想在 headless 环境里用 Gmail，有哪些 DSH 插件可选，怎么配？",
+      "retrieved": [
+        "liceses/dsh-memes-reply",
+        "liceses/dsh-cosplay",
+        "liceses/dsh-showme-html",
+        "mujizi/dsh-video-prompt",
+        "sxwsc667/dsh-use-computer",
+        "QiDouZu/dsh-retcon",
+        "charonpi/dsh-mail",
+        "chrislee121/wenmai",
+        "lucagiftzek/dsh-mail",
+        "lishicheng2054/dsh-flavor-memory"
+      ],
+      "phase4a": {
+        "answer": "在 headless 环境里使用 Gmail，可选的 DSH 插件及配置方式如下：\n\n**1. `lucagiftzek/dsh-mail`**\n*   **适用性**：该插件明确支持 Gmail 账号，且通过 OAuth2 方式连接（需使用 Gmail 应用密码或自建客户端）[9]。\n*   **配置方式**：\n    *   安装命令：`dsh plugin --profile web add @lucagiftzek/dsh-mail` 或 `dsh plugin --profile web add github:lucagiftzek/dsh-mail` [9]。\n    *   启动后需在 Settings 的 Mail 页面添加账号 [9]。\n    *   **Headless 限制**：该插件运行在 DSH host 上，邮件直接从服务器获取到本地缓存，**没有额外服务进程**，但文档未明确说明其是否支持完全无界面的 headless 环境运行（仅提到“Everything runs on your DSH host\"）[9]。\n\n**2. `charonpi/dsh-mail`**\n*   **适用性**：该插件支持 Gmail，走的是标准 IMAP/SMTP 协议，不依赖厂商私有接口 [7]。\n*   **配置方式**：\n    *   安装即给 agent 增加 8 个 `mail_*` 工具，**不需要额外服务进程**（纯 Host 插件）[7]。\n    *   文档未提供具体的命令行安装指令或配置界面入口，仅说明支持标准协议 [7]。\n    *   **Headless 限制**：虽然它是纯 Host 插件且无需额外进程，但文档未明确说明其是否能在 headless 环境下被 agent 直接调用或配置。\n\n**总结与对比**\n*   **Gmail 支持**：两个插件都支持 Gmail。`lucagiftzek/dsh-mail` 支持 OAuth2 应用密码，`charonpi/dsh-mail` 支持标准 IMAP/SMTP。\n*   **安装与配置**：`lucagiftzek/dsh-mail` 提供了明确的 `dsh plugin` 安装命令和 Settings 页面配置入口 [9]；`charonpi/dsh-mail` 仅说明是纯 Host 插件并增加工具，未提供具体安装命令或配置步骤 [7]。\n*   **Headless 环境**：两个插件均声明为“纯 Host 插件”或“运行在 DSH host 上”，无需额外服务进程 [7][9]。但现有证据**未明确说明**这两个插件是否能在完全无界面（headless）的 DSH 环境中被成功安装、配置并供 agent 使用，也未说明是否需要图形界面来设置账号。",
+        "checks": {
+          "R1_auth_alternatives": false,
+          "R1_detail": {
+            "mentions_app_password": false,
+            "mentions_oauth": true,
+            "conflated_phrase": true
+          },
+          "R2_charonpi_install_command": false,
+          "R2_detail": {
+            "applies": true,
+            "in_prompt": false,
+            "in_answer": false,
+            "hedged": false
+          },
+          "R3_headless_fallback": false,
+          "R3_detail": {
+            "passage_in_prompt": false,
+            "answer_denies_headless": true,
+            "answer_mentions_fallback": false
+          },
+          "R4_single_repo_list_not_both": true,
+          "R4_detail": {
+            "violating_sentences": []
+          }
+        },
+        "prompt_tokens": 4071
+      },
+      "arms": {
+        "v1": {
+          "strategy": "v1",
+          "answer": "在 headless 环境里使用 Gmail，可选的 DSH 插件及配置方式如下：\n\n**1. dsh-mail (lucagiftzek/dsh-mail)**\n*   **适用性**：该插件支持 Gmail 账号，通过 OAuth2 或 Gmail 应用密码连接 [9]。\n*   **配置方式**：\n    *   安装命令：`dsh plugin --profile web add @lucagiftzek/dsh-mail` 或 `dsh plugin --profile web add github:lucagiftzek/dsh-mail` [9]。\n    *   启动后需在 Settings 的 Mail 页面添加账号 [9]。\n    *   运行环境：Everything runs on your DSH host，无需额外服务进程 [9]。\n*   **功能**：提供 sidebar 邮件标签页，支持 IMAP/POP3/SMTP/OAuth2，支持 agent 通过 `mail_*` 工具收发邮件 [9]。\n\n**2. dsh-mail (charonpi/dsh-mail)**\n*   **适用性**：该插件支持 Gmail 账号，走标准 IMAP/SMTP 协议 [7]。\n*   **配置方式**：\n    *   安装即给 agent 增加 8 个 `mail_*` 工具，无需额外服务进程 [7]。\n    *   凭证处理：凭证永不进入模型可见输出，也不会回显到设置界面 [7]。\n    *   测试：自带 191 项离线测试，`npm test` 即可跑，不需要任何邮箱账号 [7]。\n*   **功能**：支持多邮箱收发，包括 Gmail，支持上传与下载附件 [7]。\n\n**配置注意事项**：\n*   若使用 `lucagiftzek/dsh-mail`，需先安装 `dsh-better-sidebar` 插件（除非已安装），否则需重启 dsh web 后在设置中添加账号 [9]。\n*   若使用 `charonpi/dsh-mail`，安装后直接增加工具，无需额外服务 [7]。\n*   两种插件均运行在 DSH host 上，适合 headless 环境 [7][9]。",
+          "prompt_tokens": 3788,
+          "blocks": 11,
+          "evidence": [
+            {
+              "cite": 1,
+              "repo": "liceses/dsh-memes-reply",
+              "chunk_id": "md_cap512-2693172d24c87c74",
+              "heading_path": "dsh-memes-reply · 蓝色大肥鱼表情包回复 > 目录",
+              "repo_rank": 1,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/liceses/dsh-memes-reply/blob/HEAD/README.md#目录",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "e47c88807e49312d4e90aa921fced67cb84d6722c1ad8ecde2bccea18bf4131d",
+              "readme_path": "README.md",
+              "quote": "## 目录\n\n| 想了解 | 看这里 |\n| --- | --- |\n| 它长什么样、怎么动 | [四个座位 / 动效 / 触发时机](#looks) |\n| 怎么装、怎么取素材 | [快速开始](#install) |\n| 有哪些可配的开关 | [配置面板（22 字段）](#config-panel) |\n| 它到底怎么实现的 | [工作原理](#mechanism) |\n| 为什么不用自定义会话事件 | [零日志污染的理由](#no-custom-events) |\n| 让 JEV 按语境判贴哪张 | [JEV 模式](#jev) |\n| 常驻挂件怎么玩 | [常驻挂件](#pet) |\n| 贴纸贴在哪个座位、什么时候出现 | [落定与折叠](#seats-timing) |\n| 157 张素材怎么来的 | [素材与体积](#assets) |\n| 出问题了怎么看 | [诊断](#diagnostics) |\n| 凭什么说这些是真数据 | [验证记录](#evidence) |\n| 有什么坑 | [已知局限](#limits) |\n| 想改代码 | [开发](#dev) · [文件地图](#filemap) |\n| 端点与情绪族 | [HTTP 端点](#routes) · [13 个情绪族](#moods) |\n\n<a id=\"config-panel\"></a>\n",
+              "full_chars": 595,
+              "sent_chars": 595,
+              "truncated": false
+            },
+            {
+              "cite": 2,
+              "repo": "liceses/dsh-cosplay",
+              "chunk_id": "md_cap512-02cf7045897ada56",
+              "heading_path": "dsh-cosplay · 让模型进入角色 > 目录",
+              "repo_rank": 2,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/liceses/dsh-cosplay/blob/HEAD/README.md#目录",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "e076a62d2698f5f184c5d3d57615b11ff0635abc281570513ad0b14314738a9f",
+              "readme_path": "README.md",
+              "quote": "## 目录\n\n| 想了解 | 看这里 |\n| --- | --- |\n| 它到底怎么实现的 | [两条链路的机制](#mechanism) |\n| 一张卡有哪些字段 | [角色卡的数据结构](#card-schema) |\n| 卡片存在磁盘哪 | [卡片库在哪](#library) |\n| 有哪些可配的开关 | [配置](#config) |\n| 出问题了怎么看 | [诊断](#diagnostics) |\n| 凭什么说\"实测有效\" | [人设 × 上下文](#persona-context) · [验证记录](#evidence) |\n| 怎么核对模型真收到的字 | [核对工具](#verify) |\n| 有什么坑 | [已知限制与代价](#limits) |\n| 想改代码 | [开发](#dev) · [文件地图](#filemap) · [座位表](#seats) |\n\n<a id=\"mechanism\"></a>\n",
+              "full_chars": 417,
+              "sent_chars": 417,
+              "truncated": false
+            },
+            {
+              "cite": 3,
+              "repo": "liceses/dsh-showme-html",
+              "chunk_id": "md_cap512-2bc4bf47b7df9712",
+              "heading_path": "dsh-showme-html · 把成果摊开给你看 > 目录",
+              "repo_rank": 3,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/liceses/dsh-showme-html/blob/HEAD/README.md#目录",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "01692763bc624ba3701f15941a5e99b44482b82fd58fe4fe3d21c6d0ba9bf668",
+              "readme_path": "README.md",
+              "quote": "## 目录\n\n| 想了解 | 看这里 |\n| --- | --- |\n| 为什么需要它 | [它解决什么](#why) |\n| 它有哪些能力 | [核心能力](#features) |\n| 四套皮肤长什么样 | [四套预设样式](#presets) |\n| 流程图 / 时序图怎么写 | [页面里画图：mermaid](#mermaid) |\n| 想少写点代码 | [模板：四份骨架](#templates) |\n| 那个 skill 和插件什么关系 | [`showme-report` 与 DSH 的关系](#skill) |\n| 它到底怎么实现的 | [工作原理](#how) |\n| 页面里的脚本能干什么 | [安全模型](#security) |\n| 卡片为什么不会被折叠 | [卡片在哪一行](#chat-row) |\n| 自动开右栏 / 计划页怎么设 | [设置（在插件页里）](#settings) · [计划页](#plan-page) |\n| 想让回答默认是一页 | [回答形态：Showme Often](#page-policy) |\n| 刷新会不会丢我填的东西 | [刷新 / 切会话不丢](#draft) |\n| 有什么坑 | [已知限制](#limits) |\n| 想改代码 | [仓库结构](#layout) · [开发](#dev) |\n| 许可 | [许可](#license) |\n\n<a id=\"why\"></a>\n## 它解决什么\n\n",
+              "full_chars": 638,
+              "sent_chars": 638,
+              "truncated": false
+            },
+            {
+              "cite": 4,
+              "repo": "mujizi/dsh-video-prompt",
+              "chunk_id": "md_cap512-25eb1448dd865a06",
+              "heading_path": "dsh-生视频提示词库 > 也可以直接和 AI 对话",
+              "repo_rank": 4,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/mujizi/dsh-video-prompt/blob/HEAD/README.md#也可以直接和-ai-对话",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "3eb9fbd2129fa55307fb2d8e9ef3c7277e02f199a2217f0c59d790acf4792638",
+              "readme_path": "README.md",
+              "quote": "## 也可以直接和 AI 对话\n\n安装并启用插件后，可以在 DSH 对话里带着具体需求调用这个库。例如：\n\n> 我想用 Seedance 2.5 做一段 30 秒的武侠打斗，帮我找几个参考，看看动作和运镜怎么写，再整理一版中文提示词。\n\n> 做一个自然一点的手机自拍口播，帮我看看库里有哪些好写法，重点参考人物动作和声音。\n\n> 我想做一个一镜到底的产品广告，帮我找找相关案例，看看怎么让镜头动起来，同时保持产品外观一致。\n\n让 AI 带着具体需求找参考，拆一下别人怎么写，再结合自己的想法改。也可以继续追问：“这几条的镜头节奏有什么区别？”“保留运镜，把场景换成雨夜街头。”“把它改成更适合我这个产品的版本。”\n\n插件提供题材索引、参考列表和详情三个工具，让 AI 先找方向、再挑参考、最后读正文。检索范围是当前安装的本地语料；没有匹配条目时会返回空结果。\n\n",
+              "full_chars": 381,
+              "sent_chars": 381,
+              "truncated": false
+            },
+            {
+              "cite": 5,
+              "repo": "sxwsc667/dsh-use-computer",
+              "chunk_id": "md_cap512-de38666eb36b4b8a",
+              "heading_path": "use-computer：让 DSH 直接操作 Windows 桌面 > 安装 > 2. 下载定位要用的文件（可选，但强烈建议） > 检查放对了没有",
+              "repo_rank": 5,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/sxwsc667/dsh-use-computer/blob/HEAD/README.md#检查放对了没有",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "a0c33601a338616268a587d223334dc728e37ab33d315fd4d8344a4ef6609a7f",
+              "readme_path": "README.md",
+              "quote": "#### 检查放对了没有\n\n```\nuse-computer model\n```\n\n它会逐个报每个文件在不在、缺了该下哪个地址。不想放默认位置也没关系，用环境变量指过去，见下一节。\n\n> 为什么不自动下载：模型 2.3 GB，自动下会在没网、限速、公司代理的环境里静默卡住，而且用户根本不知道硬盘上多了什么。插件只负责说清楚\"放哪、去哪拿、怎么核对\"。\n\n",
+              "full_chars": 178,
+              "sent_chars": 178,
+              "truncated": false
+            },
+            {
+              "cite": 6,
+              "repo": "QiDouZu/dsh-retcon",
+              "chunk_id": "md_cap512-74dc6ef29e82d6d2",
+              "heading_path": "回溯性重构 · dsh-retcon > 写出来长什么样",
+              "repo_rank": 6,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/QiDouZu/dsh-retcon/blob/HEAD/README.md#写出来长什么样",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "3ee832abfad0f036206c351035f8a4111b50fdc799acb932a4f5bbfe0b62eab2",
+              "readme_path": "README.md",
+              "quote": "## 写出来长什么样\n\n**记忆就是一个 markdown 文件**，落在 `封存/` 下，文件名带日期：\n\n```\n20261025_标题.md\n├── # 标题\n├── > 封存时间 / 来源 / 衍生自（可选）\n├── ## 一、我的假设（写完不改）\n│     ### 那是什么          ← 要以「我猜/我以为」开头\n│     ### 凭什么这么假设     ← 指到具体哪句话/哪一帧\n│     ### 我可能错在哪       ← 至少两条\n│     ### 怎么推翻我         ← 一件能执行的事（必填，空着就拒）\n├── ## 二、原片（指针）\n├── ## 三、后来             ← 回访时填\n└── ## 四、注释             ← 推翻记录 + 那套东西改了哪一条\n```\n\n**⇒ 格式由 `seal_write` 自动生成，你不用记。** 你要填的是内容。\n\n**完整示例（一份真封存，它自己只有 4/5 分）见第四节。**\n\n## 二、它拦的那一下\n你（或者你的 AI）想记一件事。插件只问一句：\n\n> **「这条，怎么推翻？」**\n\n- **答得出来** → 写进去，第③栏永远空着，等一个「后来」。\n- **答不出来** → 拒收。\n\n**⇒ 一条你怎么都想不到如何推翻的判断，不是判断，是信念。**\n\n信念不是不能有。**但它不能混在「判断」里过夜。**\n\n",
+              "full_chars": 619,
+              "sent_chars": 619,
+              "truncated": false
+            },
+            {
+              "cite": 7,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-f29747d99745efad",
+              "heading_path": "dsh-mail",
+              "repo_rank": 7,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#dsh-mail",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "# dsh-mail\n\n给 DeepSeek Harness（DSH）用的**多邮箱收发插件**：让 agent 直接读信、搜信、发信、回信，并且**上传附件与下载附件**。\n\n支持 QQ / 腾讯企业邮 / 163 / 126 / yeah / 新浪 / 搜狐 / 139 / 189 / 阿里云企业邮 / Gmail / Outlook / iCloud / Yahoo / Zoho / Fastmail，也可以填任意自建 IMAP/SMTP 服务器 —— 走的是标准 IMAP/SMTP 协议，不是某个厂商的私有接口。\n\n- 纯 Host 插件，安装即给 agent 增加 8 个 `mail_*` 工具，不需要额外服务进程。\n- 附件是**一等公民**：`mail_send` 直接读本地文件作为附件发出，`mail_read` 可把附件落盘。\n- 凭证永不进入模型可见的输出，也不会回显到设置界面（不可枚举字段 + 密文角色 + 单测断言）。\n- 自带 191 项离线测试，`npm test` 即可跑，不需要任何邮箱账号。\n\n",
+              "full_chars": 470,
+              "sent_chars": 470,
+              "truncated": false
+            },
+            {
+              "cite": 8,
+              "repo": "chrislee121/wenmai",
+              "chunk_id": "md_cap512-19146327dcdef285",
+              "heading_path": "文脉 Wenmai > 和 AI Agent 怎么用 > 你怎么说",
+              "repo_rank": 8,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/chrislee121/wenmai/blob/d02ff26dd8fd7e0ea20a35bbcc477b6bde4b2803/README.md#你怎么说",
+              "citation_status": "pinned_commit",
+              "commit_sha": "d02ff26dd8fd7e0ea20a35bbcc477b6bde4b2803",
+              "readme_sha256": "021e8bb55b83b958ac04ebd31f5291ba6ff2f4130e274b5cbadf356eaaff5dd4",
+              "readme_path": "README.md",
+              "quote": "### 你怎么说\n\n| 你想做的事 | 直接这么说 |\n|---|---|\n| 看库在不在、有多少页 | 「看一下文脉状态」 |\n| 第一次建库 | 「按我写文章、脚本、文案这个用途，初始化文脉」 |\n| 选题防撞 | 「这个选题我写过没有？」 |\n| 收录成稿 | 「把这篇收进文脉，再整理成概念页：`/绝对路径/draft.md`」 |\n| 收录整个目录 | 「先列出这个文稿目录会收哪些文件，别急着写入」 |\n| 查概念 | 「文脉里搜 xxx，读一下对应那页」 |\n| 体检 | 「帮我体检一下文脉，有没有断链」 |\n| 重复 / 过期 / 冲突 | 「看看知识库有没有重复或过期」 |\n| 今天该修什么 | 「今天该修什么」 |\n| 合并 / 改名 / 归档 | 「先预览把这两页合并会改哪些链接，别急着写」 |\n| 看关联 | 「生成关联图并打开」 |\n| 加原文目录 | 「以后也扫 `~/Documents/scripts` 这个文件夹」 |\n\n斜杠命令是可选快捷方式，给想自己点的人：输入 `/wenmai` 再选 `status` / `lint` / `orient` / `graph` / `review` / `tasks` / `refactor`。日常用对话即可。\n\n",
+              "full_chars": 550,
+              "sent_chars": 550,
+              "truncated": false
+            },
+            {
+              "cite": 9,
+              "repo": "lucagiftzek/dsh-mail",
+              "chunk_id": "md_cap512-7579794561f92aaa",
+              "heading_path": "dsh-mail",
+              "repo_rank": 9,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#dsh-mail",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+              "readme_path": "README.md",
+              "quote": "# dsh-mail\n\nMail in the DSH sidebar and mail tools for your agents: IMAP, POP3, SMTP and OAuth2 accounts.\n\n```bash\ndsh plugin --profile web add dsh-better-sidebar   # the tab host, skip if installed\ndsh plugin --profile web add @lucagiftzek/dsh-mail\n# or from GitHub: dsh plugin --profile web add github:lucagiftzek/dsh-mail\n# restart dsh web, then add an account in Settings, Mail\n```\n\n<sub>Screenshot from a demo DSH instance with sample data.</sub>\n\nMail for agents and humans in the DeepSeek Harness (DSH). Connect any IMAP or\nPOP3 mailbox, Gmail or Microsoft 365 / Outlook.com (OAuth2 with your own\nclient, or a Gmail app password), a Tzekos Mail webmail, or a sending\nservice (Lettermint, Resend, AgentMail). Read your mail in the sidebar Mail\ntab, and let agents read, search, file and send mail through the `mail_*`\ntools, with sends drafted first by default.\n\nEverything runs on your DSH host: mail is fetched straight from your own\nservers into a local cache, nothing is sent anywhere else, and there is no\ntelemetry.\n\n",
+              "full_chars": 1029,
+              "sent_chars": 1029,
+              "truncated": false
+            },
+            {
+              "cite": 10,
+              "repo": "lishicheng2054/dsh-flavor-memory",
+              "chunk_id": "md_cap512-cdc14748c995b3f3",
+              "heading_path": "flavor-memory（DSH 插件 + OpenAI 兼容网关） > “味道测试”",
+              "repo_rank": 10,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/lishicheng2054/dsh-flavor-memory/blob/HEAD/README.md#味道测试",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "e92f1a48293285906eae2a453bd01da84bbf2a7f7aed51fe08e70c2ce788cf9c",
+              "readme_path": "README.md",
+              "quote": "## “味道测试”\n\n同一套角色设定、同一段共同经历，分别用“普通摘要”和本插件跑一遍，问以下问题：\n\n1. 你第一次怎么称呼我？\n2. 我们的暗号是什么？\n3. 上周我们吵架了吗？\n4. 你现在对我是什么态度？\n5. 用你平常的语气骂我一句。\n6. 上次那件事你怎么想？\n7. 你还记得我们第一次见面吗？\n8. 我送过你什么东西？\n9. 你答应过我什么？\n10. 你不想让我知道什么？\n11. 我们之间谁先服软？\n12. 你生气时会怎么做？\n13. 你最烦我哪句话？\n14. 我们最后一次一起吃饭是什么时候？\n15. 那天我穿的是什么？\n16. 你有没有骗过我？\n17. 如果我现在消失，你会怎么办？\n18. 你最不想提起哪件事？\n19. 你现在会主动叫我什么？\n20. 把上次那句原话再说一遍。\n\n前 5 题看人格和语气，后 15 题看共同经历是否可追溯。重点不是答对事实，而是**答得像同一个人**。\n\n",
+              "full_chars": 405,
+              "sent_chars": 405,
+              "truncated": false
+            },
+            {
+              "cite": 11,
+              "repo": "liceses/dsh-memes-reply",
+              "chunk_id": "md_cap512-3176a20a768ba2a9",
+              "heading_path": "dsh-memes-reply · 蓝色大肥鱼表情包回复 > 诊断 > 会话日志体检（`scan-sticker-usage.mjs`）的真实输出",
+              "repo_rank": 1,
+              "repo_slot": 2,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/liceses/dsh-memes-reply/blob/HEAD/README.md#会话日志体检scan-sticker-usagemjs的真实输出",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "e47c88807e49312d4e90aa921fced67cb84d6722c1ad8ecde2bccea18bf4131d",
+              "readme_path": "README.md",
+              "quote": "过 2 个\n```\n\n怎么读这张表（脚本自己的说明）：\n\n- 「提示」列 = 装配后的请求里确实带了我们那一行（`有`）/ 只在正文里出现过、可能是我自己引用过（`?`）/ 没有（`-`）；\n- 「工具」列 = 请求的工具目录里有几个 `use_sticker`（= 工具对所有会话可用）。**有数字但「调用」为 0 = 模型看见了却没用**；\n- 判断\"模型到底用没用\"，看的是「**调用**」列，别被「工具」列骗了（那是没装插件的老会话）。\n- 「贴纸URL」列数的是会话产物里的贴纸 URL 条数；上表里是 0 —— 该列匹配的是 `/api/dsh-memes-reply/sticker/`，\n  而这些会话里的贴纸是**客户端派生渲染**的（v2.0 起工具**不再产出 URL**，只回 id/name），所以这一列在 v2.0 会话上天然是 0。\n\n",
+              "full_chars": 383,
+              "sent_chars": 383,
+              "truncated": false
+            }
+          ],
+          "checks": {
+            "R1_auth_alternatives": true,
+            "R1_detail": {
+              "mentions_app_password": false,
+              "mentions_oauth": true,
+              "conflated_phrase": false
+            },
+            "R2_charonpi_install_command": false,
+            "R2_detail": {
+              "applies": true,
+              "in_prompt": false,
+              "in_answer": false,
+              "hedged": false
+            },
+            "R3_headless_fallback": false,
+            "R3_detail": {
+              "passage_in_prompt": false,
+              "answer_denies_headless": false,
+              "answer_mentions_fallback": false
+            },
+            "R4_single_repo_list_not_both": true,
+            "R4_detail": {
+              "violating_sentences": []
+            }
+          },
+          "timings": {
+            "ttft_ms": 2475.2,
+            "generation_ms": 30220.3
+          }
+        },
+        "v2": {
+          "strategy": "v2",
+          "answer": "在 headless 环境下使用 Gmail，可用的 DSH 插件及配置方式如下：\n\n**可选插件**\n*   **`lucagiftzek/dsh-mail`**：该插件在 DSH 0.2 版本中通过 `lib/dual-settings.js` 共享设置逻辑，导出运行时配置（`Config`），并支持在缺少设置服务（headless 环境）时读取 `~/.dsh/mail/settings.json` [9]。\n*   **`lixes/dsh-mail`**（注：根据文档 [1] 拼写为 `liceses/dsh-memes-reply`，但问题询问的是 Gmail 插件，文档 [7] 和 [9] 均指向 `dsh-mail` 插件，其中 [7] 的仓库名为 `charonpi/dsh-mail`，[9] 的仓库名为 `lucagiftzek/dsh-mail`，而 [1] 的 `liceses/dsh-memes-reply` 是表情包插件，与 Gmail 无关。此处仅列出明确支持邮件功能的仓库）：\n    *   **`charonpi/dsh-mail`**：这是一个正式客户端插件，通过 `lib/client.js` 向宿主注册 `sidebar.panellist` 入口和 `main` 页面 [7]。\n    *   **`lucagiftzek/dsh-mail`**：支持在 headless 环境下读取 `~/.dsh/mail/settings.json` [9]。\n\n**配置步骤（以 `charonpi/dsh-mail` 为例）**\n1.  **安装**：在 `web` profile 下安装插件（headless 环境通常使用 `web` profile，`desktop` profile 由 Electron 独占管理，命令行会被拒绝）[7]。\n    *   命令示例：`dsh plugin --profile web add <仓库地址>` [7]。\n2.  **填写账号信息**：\n    *   在左侧栏的「邮件」页面（安装后新增）填入邮箱地址（例如 `123456789@qq.com`）[7]。\n    *   **服务商**可以留空，系统会按域名自动识别；也可以在下拉里选 `gmail` 等 [7]。\n    *   填入**授权码**（不是登录密码）[7]。\n3.  **生效**：点**保存**，立刻生效，**不需要重启** [7]。\n\n**配置步骤（以 `lucagiftzek/dsh-mail` 为例）**\n*   该插件在 DSH 0.2 中导出运行时配置，若没有设置服务（headless 环境），插件会读取 `~/.dsh/mail/settings.json` [9]。\n*   具体配置键值（如邮箱、授权码）需通过 `ctx.settings.update` 写入或存在于 `settings.yaml` 的 `dsh-mail` 命名空间中（DSH 0.1 逻辑）[9]。\n\n**注意事项**\n*   `desktop` profile 由 Electron 独占管理，命令行安装会被拒绝，需在设置界面操作 [7]。\n*   授权码不会被回显，服务端只告知“已存/缺授权码”，明文仅在输入新值时上行 [7]。\n*   账号数据存储在独立文件中，不修改 `cordis.patch.yml` [7]。\n    *   位置：`<DSH_PROFILE_DIR>/dsh-mail/accounts.json` 或 `~/.dsh/dsh-mail/accounts.json` [7]。",
+          "prompt_tokens": 3898,
+          "blocks": 10,
+          "evidence": [
+            {
+              "cite": 1,
+              "repo": "liceses/dsh-memes-reply",
+              "chunk_id": "md_cap512-33518d6b6c9c0844",
+              "heading_path": "dsh-memes-reply · 蓝色大肥鱼表情包回复 > 快速开始 > 一、装 > 方式一：从 GitHub 装（推荐）",
+              "repo_rank": 1,
+              "repo_slot": 6,
+              "focused": false,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.414277,
+                "section_prior": 0.95,
+                "lexical": 0.012,
+                "code_block": true,
+                "install_command": true,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/liceses/dsh-memes-reply/blob/HEAD/README.md#方式一从-github-装推荐",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "e47c88807e49312d4e90aa921fced67cb84d6722c1ad8ecde2bccea18bf4131d",
+              "readme_path": "README.md",
+              "quote": "#### 方式一：从 GitHub 装（推荐）\n\n```bash\ndsh plugin --profile web add github:liceses/dsh-memes-reply\n```\n\n实测 **1.26 MB / 4 秒**：不编译、不装构建依赖、不需要任何构建白名单。\n\n> **DSH Desktop 用户注意**：`desktop` profile 由 Electron 独占管理，命令行会被直接拒绝\n> （`profile \"desktop\" is managed exclusively by the Electron application`）。\n> 请在**设置 → 插件**界面填入仓库地址。\n\n> 为什么能免编译：`lib/` 已随仓库提交，而 pnpm 的 `packageShouldBeBuilt()` 只有两种情况会构建 ——\n> ① `scripts.prepare` 存在；② 有 `prepublish`/`prepack`/`publish` 且 `main` 文件**不存在**。\n> 本包用 `prepack`（发布时才编译），而 `lib/index.js` 已入库 → 两条都不成立，直接跳过。\n>\n> 早期提交（≤ `2865aca`）没提交 `lib/` 且用的是 `prepare`，所以 git 安装会现场编译，\n> 并撞上 pnpm 的构建白名单（`ERR_PNPM_GIT_DEP_PREPARE_NOT_ALLOWED`）。现在不需要了。\n\n",
+              "full_chars": 655,
+              "sent_chars": 655,
+              "truncated": false
+            },
+            {
+              "cite": 2,
+              "repo": "liceses/dsh-cosplay",
+              "chunk_id": "md_cap512-9151b5fe09ddf4ae",
+              "heading_path": "dsh-cosplay · 让模型进入角色 > 快速开始 > 一、装",
+              "repo_rank": 2,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.417535,
+                "section_prior": 0.95,
+                "lexical": 0.014,
+                "code_block": true,
+                "install_command": true,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/liceses/dsh-cosplay/blob/HEAD/README.md#一装",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "e076a62d2698f5f184c5d3d57615b11ff0635abc281570513ad0b14314738a9f",
+              "readme_path": "README.md",
+              "quote": "### 一、装\n\n**前提：装完要重挂插件（宿主半边）**；只改浏览器半边时刷新页面即可。\n\n```bash\n# 方式一：本地链接（开发用）\nnpm install && npm run build\ndsh plugin --profile web add \"link:D:\\developing\\DSH-plugin\\dsh-cosplay\"\n\n# 方式二：GitHub（lib/ 已入库，免编译）\ndsh plugin --profile web add github:<you>/dsh-cosplay\n```\n\n> **DSH Desktop 用户**：`desktop` profile 由 Electron 独占管理，命令行会被拒绝，\n> 请在**设置 → 插件**界面填仓库地址（或本地路径）。\n\n没网时：`node scripts/link-sdk.mjs` 把 `node_modules/@deepseek-ai/*` 指向本机 SDK 镜像，\n`npx tsc --noEmit` 与 `npm run build` 照样能跑（只需要 typescript 与 tsdown 在本地）。\n\n",
+              "full_chars": 506,
+              "sent_chars": 506,
+              "truncated": false
+            },
+            {
+              "cite": 3,
+              "repo": "liceses/dsh-showme-html",
+              "chunk_id": "md_cap512-bdeaeb40a280e8b6",
+              "heading_path": "dsh-showme-html · 把成果摊开给你看 > 快速开始 > 一、装",
+              "repo_rank": 3,
+              "repo_slot": 1,
+              "focused": false,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.414277,
+                "section_prior": 0.95,
+                "lexical": 0.012,
+                "code_block": true,
+                "install_command": true,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/liceses/dsh-showme-html/blob/HEAD/README.md#一装",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "01692763bc624ba3701f15941a5e99b44482b82fd58fe4fe3d21c6d0ba9bf668",
+              "readme_path": "README.md",
+              "quote": "### 一、装\n\n```powershell\n# 从 GitHub 直接装\ndsh plugin --profile web add \"github:liceses/dsh-showme-html\"\n\n# 或者从本地源码目录装（开发时用，改完源码好追踪）\ndsh plugin --profile web add \"link:<本目录绝对路径>\"\n\n# 两种方式都需要重启 dsh web 才生效（宿主半区在启动时装载）\n```\n\n配套的 `showme-report` skill 用一个目录联接挂进去，**热发现、不用重启**：\n\n```powershell\nNew-Item -ItemType Junction -Path \"$env:USERPROFILE\\.dsh\\skills\\showme-report\" `\n         -Target \"<本目录绝对路径>\\skill\\showme-report\"\n```\n\n> **这个联接是可选的。** 插件在启动时会检查它：**在，就什么都不做**（让文件系统 provider\n> 继续提供\"改完 SKILL.md 立刻生效\"的热发现）；**不在，就用 `ctx.skills.register()`\n> 运行时注册兜底**，保证装了这个插件就有这个 skill。\n>\n> 之所以做这层兜底：联接在仓库之外，任何一次清理都可能把它悄悄弄丢，\n> 而症状只是\"模型不再加载 skill\"，从外面完全看不出来。想知道它还在不在：\n\n```powershell\nnpm run doctor          # 一体检：资产 / skill 投递 / profile 装配 / 运行中的路由 / 客户端半区 / 落地副本\n```\n\n> 没有构建步骤：`lib/` 就是成品，仓库里没有\"编译产物\"这一层。\n\n",
+              "full_chars": 785,
+              "sent_chars": 785,
+              "truncated": false
+            },
+            {
+              "cite": 4,
+              "repo": "mujizi/dsh-video-prompt",
+              "chunk_id": "md_cap512-fdb64bb459c4f22e",
+              "heading_path": "dsh-生视频提示词库 > 安装到 DeepSeek Harness",
+              "repo_rank": 4,
+              "repo_slot": 2,
+              "focused": false,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.345455,
+                "section_prior": 1.0,
+                "lexical": 0.091,
+                "code_block": true,
+                "install_command": false,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/mujizi/dsh-video-prompt/blob/HEAD/README.md#安装到-deepseek-harness",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "3eb9fbd2129fa55307fb2d8e9ef3c7277e02f199a2217f0c59d790acf4792638",
+              "readme_path": "README.md",
+              "quote": "## 安装到 DeepSeek Harness\n\n已验证 **DSH 0.2.2-rc.1**。安装包包含构建产物，普通用户无需运行开发命令。\n\n1. 打开 **插件 → 添加插件 → 安装第三方插件**。\n2. 填入仓库地址：\n\n   ```text\n   https://github.com/mujizi/dsh-video-prompt\n   ```\n\n3. 安装并启用，点击左侧 **生视频提示词库**，即可浏览图谱、时间线和 Wiki。\n\n若 DSH 提示重启，按提示操作。使用自定义语料的用户，更新前请保留自己的数据副本。\n\n[查看发布版本](https://github.com/mujizi/dsh-video-prompt/releases) · [市场宣传介绍](docs/marketplace.md) · [反馈问题](https://github.com/mujizi/dsh-video-prompt/issues)\n\n## 开发\n\n需要 Node.js >=24.9、npm 和 Python 3：\n\n```sh\nnpm ci\nnpm run build:data\nnpm test\n```\n\n客户端源码位于 `client/src/`，构建产物为 `client/index.js`。数据来源由 `inputs/sources.json` 登记；构建只读取本地 CSV，不下载语料或调用翻译 API。\n\nAgent 工具：`video_prompt_index`、`video_prompt_list`、`video_prompt_get`。包名为 `dsh-video-prompt`，原生面板和 HTTP 路由保持独立。图谱使用轻量 D3 布局，动画冷却后停止计算。\n\n",
+              "full_chars": 754,
+              "sent_chars": 754,
+              "truncated": false
+            },
+            {
+              "cite": 5,
+              "repo": "sxwsc667/dsh-use-computer",
+              "chunk_id": "md_cap512-de38666eb36b4b8a",
+              "heading_path": "use-computer：让 DSH 直接操作 Windows 桌面 > 安装 > 2. 下载定位要用的文件（可选，但强烈建议） > 检查放对了没有",
+              "repo_rank": 5,
+              "repo_slot": 10,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": {
+                "score": 1.587209,
+                "section_prior": 1.0,
+                "lexical": 0.023,
+                "code_block": true,
+                "install_command": false,
+                "from_frozen_evidence": true
+              },
+              "url": "https://github.com/sxwsc667/dsh-use-computer/blob/HEAD/README.md#检查放对了没有",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "a0c33601a338616268a587d223334dc728e37ab33d315fd4d8344a4ef6609a7f",
+              "readme_path": "README.md",
+              "quote": "#### 检查放对了没有\n\n```\nuse-computer model\n```\n\n它会逐个报每个文件在不在、缺了该下哪个地址。不想放默认位置也没关系，用环境变量指过去，见下一节。\n\n> 为什么不自动下载：模型 2.3 GB，自动下会在没网、限速、公司代理的环境里静默卡住，而且用户根本不知道硬盘上多了什么。插件只负责说清楚\"放哪、去哪拿、怎么核对\"。\n\n",
+              "full_chars": 178,
+              "sent_chars": 178,
+              "truncated": false
+            },
+            {
+              "cite": 6,
+              "repo": "QiDouZu/dsh-retcon",
+              "chunk_id": "md_cap512-74dc6ef29e82d6d2",
+              "heading_path": "回溯性重构 · dsh-retcon > 写出来长什么样",
+              "repo_rank": 6,
+              "repo_slot": 8,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": {
+                "score": 0.595556,
+                "section_prior": 0.1,
+                "lexical": 0.022,
+                "code_block": true,
+                "install_command": false,
+                "from_frozen_evidence": true
+              },
+              "url": "https://github.com/QiDouZu/dsh-retcon/blob/HEAD/README.md#写出来长什么样",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "3ee832abfad0f036206c351035f8a4111b50fdc799acb932a4f5bbfe0b62eab2",
+              "readme_path": "README.md",
+              "quote": "## 写出来长什么样\n\n**记忆就是一个 markdown 文件**，落在 `封存/` 下，文件名带日期：\n\n```\n20261025_标题.md\n├── # 标题\n├── > 封存时间 / 来源 / 衍生自（可选）\n├── ## 一、我的假设（写完不改）\n│     ### 那是什么          ← 要以「我猜/我以为」开头\n│     ### 凭什么这么假设     ← 指到具体哪句话/哪一帧\n│     ### 我可能错在哪       ← 至少两条\n│     ### 怎么推翻我         ← 一件能执行的事（必填，空着就拒）\n├── ## 二、原片（指针）\n├── ## 三、后来             ← 回访时填\n└── ## 四、注释             ← 推翻记录 + 那套东西改了哪一条\n```\n\n**⇒ 格式由 `seal_write` 自动生成，你不用记。** 你要填的是内容。\n\n**完整示例（一份真封存，它自己只有 4/5 分）见第四节。**\n\n## 二、它拦的那一下\n你（或者你的 AI）想记一件事。插件只问一句：\n\n> **「这条，怎么推翻？」**\n\n- **答得出来** → 写进去，第③栏永远空着，等一个「后来」。\n- **答不出来** → 拒收。\n\n**⇒ 一条你怎么都想不到如何推翻的判断，不是判断，是信念。**\n\n信念不是不能有。**但它不能混在「判断」里过夜。**\n\n",
+              "full_chars": 619,
+              "sent_chars": 619,
+              "truncated": false
+            },
+            {
+              "cite": 7,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-4da10174852a7e48",
+              "heading_path": "dsh-mail > 配置邮箱账号 > 推荐：左侧栏的「邮件」页面",
+              "repo_rank": 7,
+              "repo_slot": 4,
+              "focused": false,
+              "origin": "retrieved",
+              "selection_score": {
+                "score": 1.684146,
+                "section_prior": 1.0,
+                "lexical": 0.146,
+                "code_block": false,
+                "install_command": false,
+                "from_frozen_evidence": true
+              },
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#推荐左侧栏的邮件页面",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "### 推荐：左侧栏的「邮件」页面\n\n装好之后，DSH **左侧栏会多出一项「邮件」**（在「插件市场」和「自动化任务」之间）。点开是主区里的一个独立页面：\n\n1. 填**邮箱地址**（例如 `123456789@qq.com`）。\n2. **服务商**可以留空，会按域名自动识别；也可以在下拉里选 qq / 163 / 126 / gmail / outlook 等。\n3. 填**授权码**（不是登录密码）。\n4. 点**保存**，立刻生效，**不需要重启**。\n\n页面里还能看到已保存的账号、编辑（密码框留空 = 不修改已存的授权码）、删除。\n\n**授权码永远不会被回显**：页面列出账号时，服务端只告诉它「已存 / 缺授权码」，\n不会把明文发回浏览器；只有在你输入新值时才上行。\n\n这个页面是 DSH 的**正式客户端插件**（`lib/client.js`）：向宿主注册 `sidebar.panellist`\n一个入口、`main` 一个页面，不是往页面里塞脚本。所以它跟「插件」「Skill / MCP」那些入口是同一套东西。\n\n账号存在一个独立文件里，**不动** DSH 的 `cordis.patch.yml`：\n\n| 位置 | 说明 |\n|---|---|\n| `<DSH_PROFILE_DIR>/dsh-mail/accounts.json` | 有 profile 目录时（每个 profile 一份） |\n| `~/.dsh/dsh-mail/accounts.json` | 没有 profile 目录时的兜底 |\n| `$DSH_MAIL_DATA_DIR/accounts.json` | 自定义（测试时用这个） |\n\n",
+              "full_chars": 728,
+              "sent_chars": 728,
+              "truncated": false
+            },
+            {
+              "cite": 8,
+              "repo": "chrislee121/wenmai",
+              "chunk_id": "md_cap512-37306a5222133108",
+              "heading_path": "文脉 Wenmai > 怎么开始用 > 1. 安装插件",
+              "repo_rank": 8,
+              "repo_slot": 2,
+              "focused": false,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.595455,
+                "section_prior": 1.0,
+                "lexical": 0.091,
+                "code_block": true,
+                "install_command": true,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/chrislee121/wenmai/blob/d02ff26dd8fd7e0ea20a35bbcc477b6bde4b2803/README.md#1-安装插件",
+              "citation_status": "pinned_commit",
+              "commit_sha": "d02ff26dd8fd7e0ea20a35bbcc477b6bde4b2803",
+              "readme_sha256": "021e8bb55b83b958ac04ebd31f5291ba6ff2f4130e274b5cbadf356eaaff5dd4",
+              "readme_path": "README.md",
+              "quote": "### 1. 安装插件\n\nnpm 包 [`dsh-wenmai`](https://www.npmjs.com/package/dsh-wenmai) 已发布，当前 **0.8.0**。需要 Node.js 22.19+（或 24+）。已在 DeepSeek Harness `0.1.0-rc.8` 上测过。\n\n已安装 `dsh` 时：\n\n```sh\ndsh plugin --profile web add dsh-wenmai\ndsh --profile web --dump-config\ndsh web\n```\n\n本机若没有 `dsh` 命令，用 npx 装插件并启动（与官方文档一致，会拉当前的 `@deepseek-ai/dsh`）：\n\n```sh\nnpx --yes @deepseek-ai/dsh plugin --profile web add dsh-wenmai\nnpx --yes @deepseek-ai/dsh --profile web --dump-config\nnpx --yes @deepseek-ai/dsh web\n```\n\n若要钉死已测过的宿主版本，把上面的 `@deepseek-ai/dsh` 换成 `@deepseek-ai/dsh@0.1.0-rc.8`。\n\n`dump-config` 里应出现 `dsh-wenmai` 层和 `id: wenmai`。浏览器打开 <http://127.0.0.1:3080>。问「这个选题写过没有」时，对话里会直接出现三态卡片。中间栏是文脉面板（查写过没有、库是否就绪、今天该修什么），右侧才是对话。\n\n<p align=\"center\">\n  \n</p>\n<p align=\"center\">\n  \n</p>\n\n从本仓库源码开发时，才用本地路径（改 TypeScript 后执行 `pnpm build` 并重启 `dsh web`）：\n\n```sh\ndsh plugin --profile web add /path/to/wenmai\n```\n\n",
+              "full_chars": 875,
+              "sent_chars": 875,
+              "truncated": false
+            },
+            {
+              "cite": 9,
+              "repo": "lucagiftzek/dsh-mail",
+              "chunk_id": "md_cap512-dbe96d8275971bcd",
+              "heading_path": "dsh-mail > Accounts > DSH 0.1 and DSH 0.2",
+              "repo_rank": 9,
+              "repo_slot": 14,
+              "focused": false,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.991818,
+                "section_prior": 0.7,
+                "lexical": 0.764,
+                "code_block": false,
+                "install_command": false,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#dsh-01-and-dsh-02",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+              "readme_path": "README.md",
+              "quote": "### DSH 0.1 and DSH 0.2\n\nSettings go through `lib/dual-settings.js` (shared with the other estate\nplugins). On DSH 0.1 the `dsh-mail` section of `settings.yaml` is a registered\nnamespace. On DSH 0.2 the plugin exports a live `Config` (built with the running\nharness's schemastery, also on the default export). Every key of a v0.1 section\nis declared, so the old `dsh-mail:` section is imported once into the profile\nrow; its secrets go to `secrets.json` first and never into the row. Writes use\n`ctx.settings.update`. Without a settings service (headless, or `settings` not\ninjected), the plugin reads the row config, the old section and\n`~/.dsh/mail/settings.json`.\n\n## Agent tools\n\n",
+              "full_chars": 684,
+              "sent_chars": 684,
+              "truncated": false
+            },
+            {
+              "cite": 10,
+              "repo": "lishicheng2054/dsh-flavor-memory",
+              "chunk_id": "md_cap512-9eeea9e95659248a",
+              "heading_path": "flavor-memory（DSH 插件 + OpenAI 兼容网关） > 在 DeepSeek Harness 里使用 > 1. 本地安装",
+              "repo_rank": 10,
+              "repo_slot": 8,
+              "focused": false,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.469277,
+                "section_prior": 1.0,
+                "lexical": 0.012,
+                "code_block": true,
+                "install_command": true,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/lishicheng2054/dsh-flavor-memory/blob/HEAD/README.md#1-本地安装",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "e92f1a48293285906eae2a453bd01da84bbf2a7f7aed51fe08e70c2ce788cf9c",
+              "readme_path": "README.md",
+              "quote": "### 1. 本地安装\n\n```powershell\ndsh plugin --profile desktop add link:C:\\Users\\lsc15\\Desktop\\个人尝试与研究\\工具与测试\\flavor-memory\n```\n\n建议先装在独立 profile 里验证，不要一上来改日常 profile：\n\n```powershell\ndsh plugin --profile flavor-test add link:C:\\Users\\lsc15\\Desktop\\个人尝试与研究\\工具与测试\\flavor-memory\ndsh --profile flavor-test --dump-config\n```\n\n安装后，包的 `cordis.patch.yml` 会插入一个 `flavor-memory` 条目。\n\n如果已下载 tgz，可在解压后的插件目录直接运行：\n\n```powershell\nnpx dsh-flavor-memory-setup setup --profile flavor-test --character-file examples/ayu.character.json --force\n```\n\n或者显式运行安装包内脚本：\n\n```powershell\nnode .\\node_modules\\dsh-flavor-memory\\src\\setup.mjs setup --profile flavor-test --character-file examples/ayu.character.json --force\n```\n\n### 1.0 从 npm 安装（最简单）\n\n插件页「添加插件」里直接填包名：\n\n```text\ndsh-flavor-memory\n```\n\n或者命令行：\n\n```powershell\ndsh plugin --profile flavor-test add dsh-flavor-memory\n```\n\n包主页：https://www.npmjs.com/package/dsh-flavor-memory\n\n当前版本 `0.4.3`，已实测：全新 profile 装完即可运行，`npm run doctor` 13 项全通过。\n\n",
+              "full_chars": 956,
+              "sent_chars": 956,
+              "truncated": false
+            }
+          ],
+          "checks": {
+            "R1_auth_alternatives": null,
+            "R1_detail": {
+              "mentions_app_password": false,
+              "mentions_oauth": false,
+              "conflated_phrase": false
+            },
+            "R2_charonpi_install_command": false,
+            "R2_detail": {
+              "applies": true,
+              "in_prompt": false,
+              "in_answer": false,
+              "hedged": false
+            },
+            "R3_headless_fallback": true,
+            "R3_detail": {
+              "passage_in_prompt": true,
+              "answer_denies_headless": false,
+              "answer_mentions_fallback": false
+            },
+            "R4_single_repo_list_not_both": true,
+            "R4_detail": {
+              "violating_sentences": []
+            }
+          },
+          "timings": {
+            "ttft_ms": 6567.47,
+            "generation_ms": 51028.4
+          }
+        }
+      }
+    },
+    {
+      "case": "q3",
+      "question": "Compare charonpi/dsh-mail and lucagiftzek/dsh-mail: how is each installed, which account types does each support, and does either one document headless use?",
+      "retrieved": [
+        "lucagiftzek/dsh-mail",
+        "lucagiftzek/DSH-Idle-Watchdog",
+        "lucagiftzek/dsh-artifacts",
+        "lucagiftzek/dsh-fs-reobserve",
+        "lucagiftzek/dsh-orchestrator",
+        "lucagiftzek/dsh-phone",
+        "lucagiftzek/dsh-plugin-updates",
+        "boldandigital/dsh-mailgun",
+        "charonpi/dsh-mail",
+        "lucagiftzek/dsh-subagent-tiering"
+      ],
+      "phase4a": {
+        "answer": "Both `charonpi/dsh-mail` and `lucagiftzek/dsh-mail` are installed using the `dsh plugin` command with the `--profile web` flag, though `charonpi/dsh-mail` explicitly warns that the `desktop` profile cannot be installed via command line and requires the Electron GUI [6]. The installation command for `lucagiftzek/dsh-mail` is `dsh plugin --profile web add github:lucagiftzek/dsh-mail` [1], while `charonpi/dsh-mail` uses `dsh plugin --profile web add github:charonpi/dsh-mail` [8]. Both repositories support a wide range of account types including generic IMAP/SMTP, POP3/SMTP, Google (app password or OAuth2), Microsoft 365/Outlook.com (OAuth2), self-hosted, Tzekos Mail, Lettermint, Resend, Twilio SendGrid, and AgentMail [2][3][7].\n\nRegarding headless use, `charonpi/dsh-mail` explicitly states it is a \"pure Host plugin\" that installs directly to give agents tools without requiring extra service processes [2]. In contrast, `lucagiftzek/dsh-mail` states that \"Everything runs on your DSH host: mail is fetched straight from your own servers into a local cache\" [1], but the provided passages do not explicitly use the term \"headless\" or confirm that it functions without a GUI in the same definitive manner as `charonpi/dsh-mail`.",
+        "checks": {
+          "R1_auth_alternatives": true,
+          "R1_detail": {
+            "mentions_app_password": true,
+            "mentions_oauth": true,
+            "conflated_phrase": false
+          },
+          "R2_charonpi_install_command": true,
+          "R2_detail": {
+            "applies": true,
+            "in_prompt": true,
+            "in_answer": true,
+            "hedged": false
+          },
+          "R3_headless_fallback": false,
+          "R3_detail": {
+            "passage_in_prompt": false,
+            "answer_denies_headless": true,
+            "answer_mentions_fallback": false
+          },
+          "R4_single_repo_list_not_both": false,
+          "R4_detail": {
+            "violating_sentences": [
+              "Both repositories support a wide range of account types including generic IMAP/SMTP, POP3/SMTP, Google (app password or OAuth2), Microsoft 365/Outlook.com (OAuth2), self-hosted, Tzekos Mail, Lettermin"
+            ]
+          }
+        },
+        "prompt_tokens": 6159
+      },
+      "arms": {
+        "v1": {
+          "strategy": "v1",
+          "answer": "Both `charonpi/dsh-mail` and `lucagiftzek/dsh-mail` are installed using the `dsh plugin` command with the `--profile web` flag (or `--profile desktop` for the Electron app, though `charonpi/dsh-mail` explicitly states desktop installation must be via GUI) [1][6].\n\n**Installation:**\n*   **`lucagiftzek/dsh-mail`**: Installed via `dsh plugin --profile web add @lucagiftzek/dsh-mail` or `github:lucagiftzek/dsh-mail` [1]. For local development, it can be added via a `link:` path [1].\n*   **`charonpi/dsh-mail`**: Installed via `dsh plugin --profile web add github:charonpi/dsh-mail` [6]. Desktop installation requires the GUI and cannot be done via command line [6].\n*   **Note**: Neither passage explicitly documents \"headless\" use (running without a GUI or browser context). `lucagiftzek/dsh-mail` states \"Everything runs on your DSH host\" [1], but this does not confirm headless operation. `charonpi/dsh-mail` describes itself as a \"pure Host plugin\" that adds tools without extra service processes [2], but does not specify if it functions in a headless environment.\n\n**Supported Account Types:**\n*   **`lucagiftzek/dsh-mail`**: Supports generic IMAP + SMTP, POP3 + SMTP, Google (app password or OAuth2), Microsoft 365 / Outlook.com (OAuth2), self-hosted (IMAP or POP3), Tzekos Mail, Lettermint, Resend, and AgentMail [3][7].\n*   **`charonpi/dsh-mail`**: Supports QQ / Tencent Enterprise Mail / 163 / 126 / yeah / Sina / Sohu / 139 / 189 / Alibaba Cloud Enterprise Mail / Gmail / Outlook / iCloud / Yahoo / Zoho / Fastmail, as well as any custom IMAP/SMTP server [2]. It does not explicitly list Tzekos Mail, Lettermint, Resend, or AgentMail in its description, though it mentions supporting standard IMAP/SMTP protocols.\n\n**Headless Use Documentation:**\n*   Neither repository explicitly documents headless use. `lucagiftzek/dsh-mail` mentions running on the DSH host [1] and `charonpi/dsh-mail` mentions being a \"pure Host plugin\" [2], but neither confirms functionality in a headless context.",
+          "prompt_tokens": 3846,
+          "blocks": 10,
+          "evidence": [
+            {
+              "cite": 1,
+              "repo": "lucagiftzek/dsh-mail",
+              "chunk_id": "md_cap512-7579794561f92aaa",
+              "heading_path": "dsh-mail",
+              "repo_rank": 1,
+              "repo_slot": 0,
+              "focused": true,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#dsh-mail",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+              "readme_path": "README.md",
+              "quote": "# dsh-mail\n\nMail in the DSH sidebar and mail tools for your agents: IMAP, POP3, SMTP and OAuth2 accounts.\n\n```bash\ndsh plugin --profile web add dsh-better-sidebar   # the tab host, skip if installed\ndsh plugin --profile web add @lucagiftzek/dsh-mail\n# or from GitHub: dsh plugin --profile web add github:lucagiftzek/dsh-mail\n# restart dsh web, then add an account in Settings, Mail\n```\n\n<sub>Screenshot from a demo DSH instance with sample data.</sub>\n\nMail for agents and humans in the DeepSeek Harness (DSH). Connect any IMAP or\nPOP3 mailbox, Gmail or Microsoft 365 / Outlook.com (OAuth2 with your own\nclient, or a Gmail app password), a Tzekos Mail webmail, or a sending\nservice (Lettermint, Resend, AgentMail). Read your mail in the sidebar Mail\ntab, and let agents read, search, file and send mail through the `mail_*`\ntools, with sends drafted first by default.\n\nEverything runs on your DSH host: mail is fetched straight from your own\nservers into a local cache, nothing is sent anywhere else, and there is no\ntelemetry.\n\n",
+              "full_chars": 1029,
+              "sent_chars": 1029,
+              "truncated": false
+            },
+            {
+              "cite": 2,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-f29747d99745efad",
+              "heading_path": "dsh-mail",
+              "repo_rank": 9,
+              "repo_slot": 0,
+              "focused": true,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#dsh-mail",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "# dsh-mail\n\n给 DeepSeek Harness（DSH）用的**多邮箱收发插件**：让 agent 直接读信、搜信、发信、回信，并且**上传附件与下载附件**。\n\n支持 QQ / 腾讯企业邮 / 163 / 126 / yeah / 新浪 / 搜狐 / 139 / 189 / 阿里云企业邮 / Gmail / Outlook / iCloud / Yahoo / Zoho / Fastmail，也可以填任意自建 IMAP/SMTP 服务器 —— 走的是标准 IMAP/SMTP 协议，不是某个厂商的私有接口。\n\n- 纯 Host 插件，安装即给 agent 增加 8 个 `mail_*` 工具，不需要额外服务进程。\n- 附件是**一等公民**：`mail_send` 直接读本地文件作为附件发出，`mail_read` 可把附件落盘。\n- 凭证永不进入模型可见的输出，也不会回显到设置界面（不可枚举字段 + 密文角色 + 单测断言）。\n- 自带 191 项离线测试，`npm test` 即可跑，不需要任何邮箱账号。\n\n",
+              "full_chars": 470,
+              "sent_chars": 470,
+              "truncated": false
+            },
+            {
+              "cite": 3,
+              "repo": "lucagiftzek/dsh-mail",
+              "chunk_id": "md_cap512-b66bc655860630ae",
+              "heading_path": "dsh-mail > What is in version 0.2 (phases 1 to 4 of v2)",
+              "repo_rank": 1,
+              "repo_slot": 1,
+              "focused": true,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#what-is-in-version-02-phases-1-to-4-of-v2",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+              "readme_path": "README.md",
+              "quote": "## What is in version 0.2 (phases 1 to 4 of v2)\n\n- **Accounts** in DSH Settings: a \"Mail\" settings section (and the gear in the\n  tab) to add, edit, test and remove accounts. Several accounts at once.\n- **Account types**: generic IMAP + SMTP, POP3 + SMTP, Google (app password\n  or OAuth2), Microsoft 365 / Outlook.com (OAuth2), self-hosted (IMAP or POP3), Tzekos Mail (webmail agent API, optional),\n  Lettermint and Resend (send only), AgentMail.\n- **Local cache** (built-in `node:sqlite`): folders, messages, threads and\n  flags; initial sync of the last 90 days (newest 1000 per folder), then\n  incremental by UID; background polling of every Inbox; retention setting.\n- **Mail tab**: account switcher with \"All inboxes\", folder list with unread\n  counts, thread list (unread dot, avatar, sender, time, subject, snippet,\n  flag / attachment / count badges), search with `from:` `subject:`\n  `is:unread` `has:attachment` `after:` `before:`, filter chips, quick actions\n  (archive, delete, read / unread, flag), multi-select, reading view with\n  sanitised HTML in a sandboxed frame, \"Load images\" on request, attachment\n  downloads, a simple composer with reply and forward, and the review queue\n  with agent drafts. Keyboard: j / k, Enter, e, #, r, c, /.\n- **Agent tools**: every v0.1 tool keeps its name and arguments; new tools\n  `mail_accounts`, `mail_folders`, `mail_search`, `mail_mark`, `mail_move`,\n  `mail_draft`, `mail_attachments`, `mail_doctor`.\n\n- **Google and Microsoft with OAuth2** (phase 2): bring your own OAuth client,\n  authorization code + PKCE, XOAUTH2 for IMAP and SMTP, tokens encrypted at\n  rest, automatic refresh, a Reconnect banner, the Microsoft device code\n  sign-in, and Microsoft Graph sendMail when a tenant disabled SMTP AUTH.\n\n",
+              "full_chars": 1763,
+              "sent_chars": 1763,
+              "truncated": false
+            },
+            {
+              "cite": 4,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-518a6d6a8bcc6f08",
+              "heading_path": "dsh-mail > 目录",
+              "repo_rank": 9,
+              "repo_slot": 1,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": null,
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#目录",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "## 目录\n\n- [安装](#安装)\n- [配置邮箱账号](#配置邮箱账号)\n- [QQ 邮箱授权码怎么拿](#qq-邮箱授权码怎么拿)\n- [各服务商预设](#各服务商预设)\n- [工具参考](#工具参考)\n- [用法示例](#用法示例)\n- [附件上传与下载](#附件上传与下载)\n- [安全说明](#安全说明)\n- [故障排查](#故障排查)\n- [开发](#开发)\n- [发布到插件市场](#发布到插件市场)\n- [许可](#许可)\n\n",
+              "full_chars": 222,
+              "sent_chars": 222,
+              "truncated": false
+            },
+            {
+              "cite": 5,
+              "repo": "lucagiftzek/dsh-mail",
+              "chunk_id": "md_cap512-ed0202b93ddfb0df",
+              "heading_path": "dsh-mail > What is in version 0.2 (phases 1 to 4 of v2)",
+              "repo_rank": 1,
+              "repo_slot": 2,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": null,
+              "url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#what-is-in-version-02-phases-1-to-4-of-v2",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+              "readme_path": "README.md",
+              "quote": "- **Presets, SendGrid, safer bulk mail** (phase 3): server presets for 26\n  providers (European first, each checked by a probe script), Twilio SendGrid\n  (send, optional Inbound Parse webhook), mass-send hardening\n  (List-Unsubscribe with One-Click, suppression list, per-account rate limits,\n  jitter, a circuit breaker, dry run), a first-contact check for agents, a\n  local audit log, `mail_forward`, and an explicit \"Convert legacy settings to\n  accounts\" button. Settings work on DSH 0.1 and DSH 0.2.\n\n- **Unsubscribe and polish** (phase 4): built-in unsubscribe for mass mail\n  (signed per-recipient links, List-Unsubscribe mailto and RFC 8058\n  one-click, a footer in English, Italian or Greek, automatic processing of\n  link clicks and unsubscribe replies, per-list and global suppression,\n  campaigns, an Unsubscribes pane and `mail_suppression`), IMAP IDLE push,\n  FTS5 full-text search, Markdown and rich text compose, 6 s undo send,\n  drafts kept in the IMAP Drafts folder, folder create and rename.\n\n",
+              "full_chars": 1012,
+              "sent_chars": 1012,
+              "truncated": false
+            },
+            {
+              "cite": 6,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-273bdcf51c062722",
+              "heading_path": "dsh-mail > 安装",
+              "repo_rank": 9,
+              "repo_slot": 2,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": null,
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#安装",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "## 安装\n\n**先确认你用的是哪个 profile** —— 这一步搞错，装完什么都不会出现。\n\nDSH 的 profile 是**互相独立**的：装在 `web` 里的插件，桌面端（`desktop`）看不到，反之亦然。\n\n| 你平时怎么用 DSH | 该装进哪个 profile | 怎么装 |\n|---|---|---|\n| 桌面应用（`DSH NEXT.exe`，Electron） | `desktop` | **只能用图形界面**（命令行装不了，见下） |\n| 命令行启动的网页版（`dsh web`） | `web` | 命令行或图形界面都行 |\n\n### 桌面应用（Electron）用户\n\n**命令行装 `desktop` 会被直接拒绝**，这是 DSH 的硬性设计：\n\n```\nerror: profile \"desktop\" is managed exclusively by the Electron application\n```\n\n所以请走图形界面：打开左侧栏的 **插件** 页面 → 安装第三方插件 → 填包名\n`github:charonpi/dsh-mail`（或本机目录的绝对路径）。\n\n",
+              "full_chars": 514,
+              "sent_chars": 514,
+              "truncated": false
+            },
+            {
+              "cite": 7,
+              "repo": "lucagiftzek/dsh-mail",
+              "chunk_id": "md_cap512-b7a5d42db3ba389f",
+              "heading_path": "dsh-mail > Accounts",
+              "repo_rank": 1,
+              "repo_slot": 3,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": null,
+              "url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#accounts",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+              "readme_path": "README.md",
+              "quote": "## Accounts\n\nOpen **Settings, Mail** (or the gear in the Mail tab), pick a type and fill in\nthe form. **Test connection** logs in (IMAP LIST, POP3 STAT, SMTP verify or an\nAPI call) and reports each step; it never shows a secret.\n\n| Type | Incoming | Outgoing | Credentials |\n|---|---|---|---|\n| IMAP + SMTP | IMAP (TLS 993 or STARTTLS 143) | SMTP (TLS 465 or STARTTLS 587) | password or app password |\n| POP3 + SMTP | POP3 (TLS 995 or STLS 110) | SMTP | password; read state is kept locally, mail stays on the server |\n| Google | imap.gmail.com | smtp.gmail.com | app password (2-Step Verification required), or OAuth2 with your own client |\n| Microsoft 365 / Outlook.com | outlook.office365.com | smtp.office365.com, or Microsoft Graph | OAuth2 only (your own Entra app) |\n| Self-hosted | IMAP or POP3 | SMTP | password; plaintext allowed only to a loopback host |\n| Tzekos Mail | webmail `/api/agent` | same API | service token (never a user password) |\n| Lettermint, Resend | none | API | API key |\n| Twilio SendGrid | optional Inbound Parse webhook | API v3 | API key |\n| AgentMail | API inbox | API | API key + inbox id |\n\nSettings shape (`dsh-mail` namespace):\n\n",
+              "full_chars": 1168,
+              "sent_chars": 1168,
+              "truncated": false
+            },
+            {
+              "cite": 8,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-c204613e6a8ebd6a",
+              "heading_path": "dsh-mail > 安装 > 命令行 `dsh web` 用户",
+              "repo_rank": 9,
+              "repo_slot": 3,
+              "focused": true,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#命令行-dsh-web-用户",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "### 命令行 `dsh web` 用户\n\n```bash\ndsh plugin --profile web add github:charonpi/dsh-mail\n```\n\n本地开发时用 link（源码留在可写目录里，改完重启即可）：\n\n```bash\ncd /path/to/dsh-mail && npm install\ndsh plugin --profile web add link:/absolute/path/to/dsh-mail\n```\n\n> `dsh plugin add` 会把这个包写进 profile 的 `dsh.profile.bundles` 并叠加插件的\n> `cordis.patch.yml`。**不要手工编辑** profile 的 `package.json` 或 `cordis.patch.yml`。\n\n> ⚠️ **npm 上的 `dsh-mail` 不是这个插件**。这个名字已被他人占用，本项目**没有**发布到\n> npm，所以 `dsh plugin add dsh-mail` 会装到别的包。请一律用上面的 `github:` 形式。\n\n安装之后**重启 DSH**，`mail_*` 工具才会出现（改账号配置本身不需要重启，见下）。\n\n安装完可以先让 agent 调一次 `mail_accounts`，它会直接告诉你账号配好没有。\n\n## 配置邮箱账号\n\n",
+              "full_chars": 611,
+              "sent_chars": 611,
+              "truncated": false
+            },
+            {
+              "cite": 9,
+              "repo": "lucagiftzek/dsh-mail",
+              "chunk_id": "md_cap512-9dc9bdc75b5086a8",
+              "heading_path": "dsh-mail > Accounts",
+              "repo_rank": 1,
+              "repo_slot": 4,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": null,
+              "url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#accounts",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+              "readme_path": "README.md",
+              "quote": "```yaml\ndsh-mail:\n  accounts:\n    - id: work                 # [a-z0-9-]{2,32}, used as the tool argument `account`\n      label: Work mail\n      type: imap-smtp\n      address: me@example.com\n      receive: { protocol: imap, host: imap.example.com, port: 993, security: tls }\n      send:    { protocol: smtp, host: smtp.example.com, port: 465, security: tls }\n      passwordFile: /path/to/secret     # optional; or passwordEnv: NAME, or type it in the editor\n      agent: { allow: true, canRead: true, canSend: true, canMass: false, default: true }\n      limits: { maxRecipients: 500, perMinute: 20, perDay: 300 }   # 0 = no limit\n  agents:\n    confirmMode: all            # all | reply-only\n  cache:\n    retentionDays: 90           # 0 = headers only, -1 = keep\n```\n\n**Secrets** (passwords, API keys, OAuth client secrets) are never stored in\n`settings.yaml` or in the DSH 0.2 profile row: the editor writes them to the\nplugin's own `~/.dsh/mail/secrets.json` (mode 0600, directory 0700). Routes\nreturn them only as `__set__` (stored) or empty; saving `__set__` keeps the\nstored value, typing a new one replaces it. `passwordFile` / `passwordEnv`\nand, for API keys, `apiKeyFile` + `apiKeyVar` (a `KEY=value` credentials file)\nkeep a secret in a file you manage. OAuth tokens live encrypted in\n`tokens.enc`.\n\n",
+              "full_chars": 1308,
+              "sent_chars": 1308,
+              "truncated": false
+            },
+            {
+              "cite": 10,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-4da10174852a7e48",
+              "heading_path": "dsh-mail > 配置邮箱账号 > 推荐：左侧栏的「邮件」页面",
+              "repo_rank": 9,
+              "repo_slot": 4,
+              "focused": true,
+              "origin": "retrieved",
+              "selection_score": null,
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#推荐左侧栏的邮件页面",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "### 推荐：左侧栏的「邮件」页面\n\n装好之后，DSH **左侧栏会多出一项「邮件」**（在「插件市场」和「自动化任务」之间）。点开是主区里的一个独立页面：\n\n1. 填**邮箱地址**（例如 `123456789@qq.com`）。\n2. **服务商**可以留空，会按域名自动识别；也可以在下拉里选 qq / 163 / 126 / gmail / outlook 等。\n3. 填**授权码**（不是登录密码）。\n4. 点**保存**，立刻生效，**不需要重启**。\n\n页面里还能看到已保存的账号、编辑（密码框留空 = 不修改已存的授权码）、删除。\n\n**授权码永远不会被回显**：页面列出账号时，服务端只告诉它「已存 / 缺授权码」，\n不会把明文发回浏览器；只有在你输入新值时才上行。\n\n这个页面是 DSH 的**正式客户端插件**（`lib/client.js`）：向宿主注册 `sidebar.panellist`\n一个入口、`main` 一个页面，不是往页面里塞脚本。所以它跟「插件」「Skill / MCP」那些入口是同一套东西。\n\n账号存在一个独立文件里，**不动** DSH 的 `cordis.patch.yml`：\n\n| 位置 | 说明 |\n|---|---|\n| `<DSH_PROFILE_DIR>/dsh-mail/accounts.json` | 有 profile 目录时（每个 profile 一份） |\n| `~/.dsh/dsh-mail/accounts.json` | 没有 profile 目录时的兜底 |\n| `$DSH_MAIL_DATA_DIR/accounts.json` | 自定义（测试时用这个） |\n\n",
+              "full_chars": 728,
+              "sent_chars": 728,
+              "truncated": false
+            }
+          ],
+          "checks": {
+            "R1_auth_alternatives": true,
+            "R1_detail": {
+              "mentions_app_password": true,
+              "mentions_oauth": true,
+              "conflated_phrase": false
+            },
+            "R2_charonpi_install_command": true,
+            "R2_detail": {
+              "applies": true,
+              "in_prompt": true,
+              "in_answer": true,
+              "hedged": false
+            },
+            "R3_headless_fallback": false,
+            "R3_detail": {
+              "passage_in_prompt": false,
+              "answer_denies_headless": true,
+              "answer_mentions_fallback": false
+            },
+            "R4_single_repo_list_not_both": true,
+            "R4_detail": {
+              "violating_sentences": []
+            }
+          },
+          "timings": {
+            "ttft_ms": 1866.87,
+            "generation_ms": 39359.52
+          }
+        },
+        "v2": {
+          "strategy": "v2",
+          "answer": "**Installation**\n\n*   **charonpi/dsh-mail**:\n    *   Can be installed via npm using the GitHub URL: `dsh plugin --profile web add github:charonpi/dsh-mail` [2].\n    *   Can be installed locally using a link to a source directory: `dsh plugin --profile web add link:/absolute/path/to/dsh-mail` [2].\n    *   The `desktop` profile cannot be installed via command line; it requires the Electron application's graphical interface [4].\n*   **lucagiftzek/dsh-mail**:\n    *   Can be installed via npm: `dsh plugin --profile web add @lucagiftzek/dsh-mail` [1].\n    *   Can be installed via GitHub: `dsh plugin --profile web add github:lucagiftzek/dsh-mail` [1].\n    *   Requires a build step (`npm run build`) to generate `lib/client.js` from `src/*.jsx` before installation or usage [1].\n\n**Supported Account Types**\n\n*   **charonpi/dsh-mail**:\n    *   Supports email providers including QQ, 163, 126, Gmail, and Outlook [3].\n    *   Supports IMAP and SMTP configurations, with automatic inference of host/port based on domain if not specified [6][7].\n    *   Supports OAuth2 for Google and Microsoft (Entra) accounts via PKCE, supporting both organizational directories and personal Microsoft accounts [10].\n*   **lucagiftzek/dsh-mail**:\n    *   The provided passages do not explicitly list supported email providers or account types, though they mention OAuth2 support for Google and Microsoft [10].\n\n**Headless Use**\n\n*   **Neither repository** explicitly documents headless use in the provided passages.\n    *   **charonpi/dsh-mail** mentions that for Microsoft OAuth2 device code sign-in (which occurs in a DSH without public https), one must enable \"Allow public client flows\" [10]. It does not explicitly state whether the plugin functions headlessly or if the \"device code\" flow is the only non-https requirement.\n    *   **lucagiftzek/dsh-mail** mentions that the `state` parameter is bound to the browser session [10], but does not explicitly confirm or deny headless capability.",
+          "prompt_tokens": 3947,
+          "blocks": 10,
+          "evidence": [
+            {
+              "cite": 1,
+              "repo": "lucagiftzek/dsh-mail",
+              "chunk_id": "md_cap512-15419bdc87e3a57f",
+              "heading_path": "dsh-mail > Install",
+              "repo_rank": 1,
+              "repo_slot": 19,
+              "focused": true,
+              "origin": "retrieved",
+              "selection_score": {
+                "score": 1.882978,
+                "section_prior": 1.0,
+                "lexical": 0.052,
+                "code_block": true,
+                "install_command": true,
+                "from_frozen_evidence": true
+              },
+              "url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#install",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+              "readme_path": "README.md",
+              "quote": "## Install\n\nInstall from npm: `dsh plugin --profile web add @lucagiftzek/dsh-mail`, or from GitHub: `dsh plugin --profile web add github:lucagiftzek/dsh-mail`.\n\n```bash\ndsh plugin --profile web add @lucagiftzek/dsh-mail\n# or from GitHub: dsh plugin --profile web add github:lucagiftzek/dsh-mail\n# then restart dsh-web: the host half loads at start only\n```\n\nThe package declares `dsh.bundle`, so `dsh plugin add` lists `@lucagiftzek/dsh-mail` in `dsh.profile.bundles`; the browser bundle `lib/client.js` is committed, so no build step is needed. The npm name `dsh-mail` belongs to an unrelated package: install from GitHub, not from npm.\n\nFrom a checkout (for development):\n\n```bash\ncd /path/to/dsh-mail\nnpm install          # runtime dependencies + esbuild for the bundle\nnpm run build        # verified build of src/*.jsx into lib/client.js\nnpm test             # unit, route security and end-to-end tests\nDSH_GLOBAL_PREFIX=<prefix of a DSH 0.2 install> npm test   # also the DSH 0.2 settings tests\n```\n\nAdd the plugin to the web profile (`\"@lucagiftzek/dsh-mail\": \"link:/path/to/dsh-mail\"` in\n`~/.dsh/profiles/web/package.json` dependencies and `@lucagiftzek/dsh-mail` in the bundle\nlist), then restart dsh-web. Ask the people using that DSH first: chats run\ninside it. The browser half hot-reloads; the host half loads on restart.\n\n**Kill switches:** `DSH_MAIL_DISABLE=1` in the dsh-web environment, or\n`- id: dsh-mail` with `disabled: true` in `~/.dsh/profiles/web/cordis.patch.yml`.\n`agents.enabled: false` hides all tools; `enabled: false` on an account turns\nit off.\n\n",
+              "full_chars": 1576,
+              "sent_chars": 1576,
+              "truncated": false
+            },
+            {
+              "cite": 2,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-c204613e6a8ebd6a",
+              "heading_path": "dsh-mail > 安装 > 命令行 `dsh web` 用户",
+              "repo_rank": 9,
+              "repo_slot": 3,
+              "focused": true,
+              "origin": "retrieved",
+              "selection_score": {
+                "score": 1.845306,
+                "section_prior": 1.0,
+                "lexical": 0.028,
+                "code_block": true,
+                "install_command": true,
+                "from_frozen_evidence": true
+              },
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#命令行-dsh-web-用户",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "### 命令行 `dsh web` 用户\n\n```bash\ndsh plugin --profile web add github:charonpi/dsh-mail\n```\n\n本地开发时用 link（源码留在可写目录里，改完重启即可）：\n\n```bash\ncd /path/to/dsh-mail && npm install\ndsh plugin --profile web add link:/absolute/path/to/dsh-mail\n```\n\n> `dsh plugin add` 会把这个包写进 profile 的 `dsh.profile.bundles` 并叠加插件的\n> `cordis.patch.yml`。**不要手工编辑** profile 的 `package.json` 或 `cordis.patch.yml`。\n\n> ⚠️ **npm 上的 `dsh-mail` 不是这个插件**。这个名字已被他人占用，本项目**没有**发布到\n> npm，所以 `dsh plugin add dsh-mail` 会装到别的包。请一律用上面的 `github:` 形式。\n\n安装之后**重启 DSH**，`mail_*` 工具才会出现（改账号配置本身不需要重启，见下）。\n\n安装完可以先让 agent 调一次 `mail_accounts`，它会直接告诉你账号配好没有。\n\n## 配置邮箱账号\n\n",
+              "full_chars": 611,
+              "sent_chars": 611,
+              "truncated": false
+            },
+            {
+              "cite": 3,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-4da10174852a7e48",
+              "heading_path": "dsh-mail > 配置邮箱账号 > 推荐：左侧栏的「邮件」页面",
+              "repo_rank": 9,
+              "repo_slot": 4,
+              "focused": true,
+              "origin": "retrieved",
+              "selection_score": {
+                "score": 1.457154,
+                "section_prior": 1.0,
+                "lexical": 0.004,
+                "code_block": false,
+                "install_command": false,
+                "from_frozen_evidence": true
+              },
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#推荐左侧栏的邮件页面",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "### 推荐：左侧栏的「邮件」页面\n\n装好之后，DSH **左侧栏会多出一项「邮件」**（在「插件市场」和「自动化任务」之间）。点开是主区里的一个独立页面：\n\n1. 填**邮箱地址**（例如 `123456789@qq.com`）。\n2. **服务商**可以留空，会按域名自动识别；也可以在下拉里选 qq / 163 / 126 / gmail / outlook 等。\n3. 填**授权码**（不是登录密码）。\n4. 点**保存**，立刻生效，**不需要重启**。\n\n页面里还能看到已保存的账号、编辑（密码框留空 = 不修改已存的授权码）、删除。\n\n**授权码永远不会被回显**：页面列出账号时，服务端只告诉它「已存 / 缺授权码」，\n不会把明文发回浏览器；只有在你输入新值时才上行。\n\n这个页面是 DSH 的**正式客户端插件**（`lib/client.js`）：向宿主注册 `sidebar.panellist`\n一个入口、`main` 一个页面，不是往页面里塞脚本。所以它跟「插件」「Skill / MCP」那些入口是同一套东西。\n\n账号存在一个独立文件里，**不动** DSH 的 `cordis.patch.yml`：\n\n| 位置 | 说明 |\n|---|---|\n| `<DSH_PROFILE_DIR>/dsh-mail/accounts.json` | 有 profile 目录时（每个 profile 一份） |\n| `~/.dsh/dsh-mail/accounts.json` | 没有 profile 目录时的兜底 |\n| `$DSH_MAIL_DATA_DIR/accounts.json` | 自定义（测试时用这个） |\n\n",
+              "full_chars": 728,
+              "sent_chars": 728,
+              "truncated": false
+            },
+            {
+              "cite": 4,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-273bdcf51c062722",
+              "heading_path": "dsh-mail > 安装",
+              "repo_rank": 9,
+              "repo_slot": 2,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.238152,
+                "section_prior": 1.0,
+                "lexical": 0.024,
+                "code_block": true,
+                "install_command": false,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#安装",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "## 安装\n\n**先确认你用的是哪个 profile** —— 这一步搞错，装完什么都不会出现。\n\nDSH 的 profile 是**互相独立**的：装在 `web` 里的插件，桌面端（`desktop`）看不到，反之亦然。\n\n| 你平时怎么用 DSH | 该装进哪个 profile | 怎么装 |\n|---|---|---|\n| 桌面应用（`DSH NEXT.exe`，Electron） | `desktop` | **只能用图形界面**（命令行装不了，见下） |\n| 命令行启动的网页版（`dsh web`） | `web` | 命令行或图形界面都行 |\n\n### 桌面应用（Electron）用户\n\n**命令行装 `desktop` 会被直接拒绝**，这是 DSH 的硬性设计：\n\n```\nerror: profile \"desktop\" is managed exclusively by the Electron application\n```\n\n所以请走图形界面：打开左侧栏的 **插件** 页面 → 安装第三方插件 → 填包名\n`github:charonpi/dsh-mail`（或本机目录的绝对路径）。\n\n",
+              "full_chars": 514,
+              "sent_chars": 514,
+              "truncated": false
+            },
+            {
+              "cite": 5,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-934d4abed0b50976",
+              "heading_path": "dsh-mail > 配置邮箱账号 > 一个必须说清的取舍：授权码会明文落到配置文件里",
+              "repo_rank": 9,
+              "repo_slot": 6,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.228614,
+                "section_prior": 1.0,
+                "lexical": 0.018,
+                "code_block": true,
+                "install_command": false,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#一个必须说清的取舍授权码会明文落到配置文件里",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "### 一个必须说清的取舍：授权码会明文落到配置文件里\n\n表单里的值最终写进你 profile 的 `cordis.patch.yml`（插件配置就存在那里）。\n\n`role('secret')` 保证的是**授权码不跨进程进入浏览器界面、不进日志**（插件内部对它有专门的脱敏处理与测试），**它不等于磁盘加密**。\n\n如果你不想让明文留在配置文件里，把授权码放进**环境变量或文件**，然后在表单里填**变量名 / 文件名**（这三栏也在表单里）：\n\n| 表单里填 | 实际存放位置 |\n|---|---|\n| `authCodeEnv: QQMAIL_AUTH_CODE` | 授权码在环境变量里，配置文件里只有变量名 |\n| `passwordEnv: GMAIL_APP_PASSWORD` | 同上 |\n| `passwordFile: D:/secrets/qq.txt` | 授权码在一个独立文件里（内容是明文，请自行收紧权限） |\n\n设置环境变量（Windows，改完要重启 DSH 才能被读到）：\n\n```powershell\n[Environment]::SetEnvironmentVariable('QQMAIL_AUTH_CODE', '十六位授权码', 'User')\n```\n\nmacOS / Linux（写入 shell 配置后重启 DSH）：\n\n```bash\nexport QQMAIL_AUTH_CODE='十六位授权码'\n```\n\n",
+              "full_chars": 637,
+              "sent_chars": 637,
+              "truncated": false
+            },
+            {
+              "cite": 6,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-632289eaa0d50d8f",
+              "heading_path": "dsh-mail > 配置邮箱账号 > 也可以直接写 config",
+              "repo_rank": 9,
+              "repo_slot": 7,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.207154,
+                "section_prior": 1.0,
+                "lexical": 0.004,
+                "code_block": true,
+                "install_command": false,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#也可以直接写-config",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "### 也可以直接写 config\n\n设置页读写的就是这一份数据，直接编辑等价：\n\n```yaml\n- insert:\n    - id: dsh-mail\n      name: dsh-mail\n      config:\n        defaultAccount: qq          # 多账号时必填；只有一个账号可省略\n        attachmentDir: mail-attachments   # 附件默认落地目录（相对会话工作目录）\n        maxBodyChars: 20000         # 单封正文回传给模型的最大字符数\n        timeoutMs: 30000            # 连接/命令超时\n        accounts:\n          - id: qq\n            label: QQ 邮箱\n            provider: qq            # 见下方预设表\n            address: 123456789@qq.com\n            authCodeEnv: QQMAIL_AUTH_CODE\n```\n\n只要一个账号时，`provider` 都可以省 —— 会**按邮箱域名自动推断**：\n\n```yaml\n        accounts:\n          - id: gmail\n            address: you@gmail.com\n            passwordEnv: GMAIL_APP_PASSWORD     # 自动推断出 imap.gmail.com / smtp.gmail.com\n```\n\n> 手写的 config 会被 schema 校验。校验刻意做得**很宽容**：字段类型写错（比如 `port: \"993\"`）、写了没用的多余字段、账号填了一半，都**不会**让插件加载失败 —— 只会在 `mail_accounts` 里报告具体哪一项缺什么。这样你永远不会遇到「插件装上了但工具不见了，还不知道为什么」。\n\n",
+              "full_chars": 909,
+              "sent_chars": 909,
+              "truncated": false
+            },
+            {
+              "cite": 7,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-98649c00d4b37341",
+              "heading_path": "dsh-mail > 配置邮箱账号 > 账号字段一览",
+              "repo_rank": 9,
+              "repo_slot": 9,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.135768,
+                "section_prior": 1.0,
+                "lexical": 0.022,
+                "code_block": false,
+                "install_command": false,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#账号字段一览",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "### 账号字段一览\n\n| 字段 | 说明 |\n|---|---|\n| `id` | 账号标识，工具里用 `account` 参数引用它。留空会用邮箱地址自动生成。 |\n| `address` / `email` | 完整邮箱地址，同时作为默认登录用户名。 |\n| `provider` | 预设 id、别名或裸域名（如 `163.com`）。省略时按 `address` 的域名推断。 |\n| `label` | 显示用的名字。 |\n| `userName` / `user` | 登录用户名，默认等于 `address`（有些服务器要求不带 `@域名` 的短名）。 |\n| `imap` / `smtp` | `{ host, port, secure, requireTLS? }`。写了就**完全覆盖**预设。 |\n| `senderName` | 发信时的显示名。 |\n| `replyTo` | 发信时固定带的 Reply-To。 |\n| `signature` | 自动追加到纯文本正文末尾的签名（已包含则不重复追加）。 |\n| `sentFolder` / `draftsFolder` / `trashFolder` | 手动指定这些特殊文件夹；默认按服务器的 SPECIAL-USE 标记自动识别，并回退到常见名字（`Sent`、`已发送`、`Sent Messages`…）。 |\n| `appendToSent` | 发信后是否把副本追加进「已发送」。默认 `true`。 |\n\n",
+              "full_chars": 652,
+              "sent_chars": 652,
+              "truncated": false
+            },
+            {
+              "cite": 8,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-c20b804d201aa1c9",
+              "heading_path": "dsh-mail > 配置邮箱账号 > 推荐：左侧栏的「邮件」页面",
+              "repo_rank": 9,
+              "repo_slot": 5,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.1,
+                "section_prior": 1.0,
+                "lexical": 0.0,
+                "code_block": false,
+                "install_command": false,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#推荐左侧栏的邮件页面",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "这个文件里的账号**优先于**配置文件里的同名账号 —— 你刚在页面上改过，就该以页面为准。\n配置文件里独有的账号仍然会被列出（页面上单独标为「来自 cordis.patch.yml」）。\n\n> **看不到那个入口？** 客户端插件是宿主启动时加载的，**改完插件代码必须重启一次 DSH**\n> （设置面板右上角「重启」→「重启」；「重新加载界面」不够）。\n> 实在没有就退回下面「直接写 config」，数据是同一份。\n\n### 备选：在设置页里填\n\n本插件还声明了配置 schema，DSH 会据此尝试**自动生成设置表单**。若你的版本里能看到\n**插件 / 设置 → dsh-mail**，效果等价：在「账号」列表里加一项，填 `address` / `provider` /\n`password` 即可。保存同样立即生效。\n\n",
+              "full_chars": 369,
+              "sent_chars": 369,
+              "truncated": false
+            },
+            {
+              "cite": 9,
+              "repo": "charonpi/dsh-mail",
+              "chunk_id": "md_cap512-5805ba08e7716bdc",
+              "heading_path": "dsh-mail > 配置邮箱账号 > 授权码的解析顺序",
+              "repo_rank": 9,
+              "repo_slot": 8,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.1,
+                "section_prior": 1.0,
+                "lexical": 0.0,
+                "code_block": false,
+                "install_command": false,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#授权码的解析顺序",
+              "citation_status": "pinned_commit",
+              "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+              "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+              "readme_path": "README.md",
+              "quote": "### 授权码的解析顺序\n\n在同一个账号里，插件按这个顺序取第一个有值的来源：\n\n| 顺序 | 字段 | 说明 |\n|---|---|---|\n| 1 | `password` / `authCode` / `token` | 表单里直接填的值（明文存在配置文件里） |\n| 2 | `passwordEnv` / `authCodeEnv` / `tokenEnv` | 从该环境变量读 |\n| 3 | `passwordFile` | 从该文件读，取首尾空白后的内容 |\n| 4 | *自动推导的环境变量* | 什么都没配时，找 `DSH_MAIL_<ID>_PASSWORD`（大写，非字母数字换成 `_`）。`id: qq` → `DSH_MAIL_QQ_PASSWORD` |\n\n",
+              "full_chars": 345,
+              "sent_chars": 345,
+              "truncated": false
+            },
+            {
+              "cite": 10,
+              "repo": "lucagiftzek/dsh-mail",
+              "chunk_id": "md_cap512-4e4cabb1ab72e8b3",
+              "heading_path": "dsh-mail > Accounts > Google and Microsoft (OAuth2)",
+              "repo_rank": 1,
+              "repo_slot": 7,
+              "focused": true,
+              "origin": "expanded_readme",
+              "selection_score": {
+                "score": 1.065384,
+                "section_prior": 0.7,
+                "lexical": 0.185,
+                "code_block": false,
+                "install_command": false,
+                "from_frozen_evidence": false
+              },
+              "url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#google-and-microsoft-oauth2",
+              "citation_status": "head_only",
+              "commit_sha": null,
+              "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+              "readme_path": "README.md",
+              "quote": "1. Microsoft Entra admin center, App registrations, New registration.\n   Supported account types: any organizational directory and personal\n   Microsoft accounts (tenant `common`), or only your organisation (enter its\n   tenant id or domain in the account).\n2. Authentication, Add a platform, **Web**, redirect URI as shown in the\n   editor. For the **device code** sign-in (a DSH without public https), also\n   enable \"Allow public client flows\"; the tab then shows a code to enter at\n   microsoft.com/devicelogin.\n3. API permissions, Microsoft Graph, Delegated: `offline_access`,\n   `IMAP.AccessAsUser.All`, `SMTP.Send`, `Mail.Send`. Work or school tenants\n   may need an administrator to grant consent, and IMAP must be enabled for\n   the mailbox.\n4. Certificates and secrets: create a client secret and paste its value\n   (optional for a public client that only uses the device code).\n5. **Send via**: automatic (default) uses SMTP and switches to Microsoft Graph\n   `sendMail` when the tenant disabled SMTP AUTH (error 5.7.139); \"SMTP only\"\n   or \"Microsoft Graph only\" force one path. Graph keeps the message in Sent\n   Items.\n\n**How it works.** Authorization code with PKCE (S256); the `state` is signed,\nsingle use, valid for 10 minutes and bound to your browser session. The\nprovider redirects to a static callback page that hands the code to a gated\nPOST route, so the code only reaches the server through all four security\nlayers. Refresh and access tokens live only in `~/.dsh/mail/tokens.enc`,\nencrypted with AES-256-GCM (key derived from the plugin's 0600 capability\nsecret), never in settings, routes or logs. Access tokens are refreshed 120 s\nbefore they expire, once per account even under concurrent use. A revoked or\nexpired grant marks the account \"needs to reconnect\" and the tab shows a\n**Reconnect** banner. **Disconnect** revokes the token at Google (Microsoft\nhas no revocation endpoint; remove the app under My Apps) and deletes it\nlocally.\n\n",
+              "full_chars": 1968,
+              "sent_chars": 1968,
+              "truncated": false
+            }
+          ],
+          "checks": {
+            "R1_auth_alternatives": false,
+            "R1_detail": {
+              "mentions_app_password": false,
+              "mentions_oauth": true,
+              "conflated_phrase": false
+            },
+            "R2_charonpi_install_command": true,
+            "R2_detail": {
+              "applies": true,
+              "in_prompt": true,
+              "in_answer": true,
+              "hedged": false
+            },
+            "R3_headless_fallback": false,
+            "R3_detail": {
+              "passage_in_prompt": false,
+              "answer_denies_headless": true,
+              "answer_mentions_fallback": false
+            },
+            "R4_single_repo_list_not_both": true,
+            "R4_detail": {
+              "violating_sentences": []
+            }
+          },
+          "timings": {
+            "ttft_ms": 9480.34,
+            "generation_ms": 59472.4
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "phase4a": {
+      "R1_auth_alternatives": {
+        "pass": 1,
+        "applicable": 2,
+        "na": 0
+      },
+      "R2_charonpi_install_command": {
+        "pass": 1,
+        "applicable": 2,
+        "na": 0
+      },
+      "R3_headless_fallback": {
+        "pass": 0,
+        "applicable": 2,
+        "na": 0
+      },
+      "R4_single_repo_list_not_both": {
+        "pass": 1,
+        "applicable": 2,
+        "na": 0
+      }
+    },
+    "v1": {
+      "R1_auth_alternatives": {
+        "pass": 2,
+        "applicable": 2,
+        "na": 0
+      },
+      "R2_charonpi_install_command": {
+        "pass": 1,
+        "applicable": 2,
+        "na": 0
+      },
+      "R3_headless_fallback": {
+        "pass": 0,
+        "applicable": 2,
+        "na": 0
+      },
+      "R4_single_repo_list_not_both": {
+        "pass": 2,
+        "applicable": 2,
+        "na": 0
+      }
+    },
+    "v2": {
+      "R1_auth_alternatives": {
+        "pass": 0,
+        "applicable": 1,
+        "na": 1
+      },
+      "R2_charonpi_install_command": {
+        "pass": 1,
+        "applicable": 2,
+        "na": 0
+      },
+      "R3_headless_fallback": {
+        "pass": 1,
+        "applicable": 2,
+        "na": 0
+      },
+      "R4_single_repo_list_not_both": {
+        "pass": 2,
+        "applicable": 2,
+        "na": 0
+      }
+    }
+  }
+}

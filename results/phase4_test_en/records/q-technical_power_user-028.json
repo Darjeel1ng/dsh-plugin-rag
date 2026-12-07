@@ -1,0 +1,490 @@
+{
+ "question_id": "q-technical_power_user-028",
+ "task_type": null,
+ "subtype": null,
+ "question": "The README for the deadline-guard plugin says it does not race by default, so what happens to a tool call that never checks its abort signal?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 99.08,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.197,
+    "encode_ms": 0.0,
+    "search_ms": 10.079
+   },
+   "dense": {
+    "retrieve_ms": 85.364,
+    "encode_ms": 63.379,
+    "search_ms": 22.264
+   },
+   "fusion_ms": 0.568,
+   "evidence_ms": 0.324,
+   "total_ms": 98.909
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "argszero/cordis-plugin-tool-deadline-guard",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a10d98f5488210b9",
+     "md_cap512-c248603201c948ea",
+     "md_cap512-5e11f5fef6c14c9b"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Q1hangL/dsh-ask-guard",
+    "rrf_score": 0.186813186813,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2d6488cb91dfdf23"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "ckanner/dsh-subagent-codex-pro",
+    "rrf_score": 0.143867924528,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ca964e60cbf2ba48",
+     "md_cap512-299df7b9dc0595f2",
+     "md_cap512-602be9e58b8b617a"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "catsenior507/dsh-tool-failure-journal",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d210f6d6fdd08633"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "baldovinmarques391-design/dsh-ban-wait",
+    "rrf_score": 0.102430555556,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-84b29ee22d43388c",
+     "md_cap512-d5d97e334d4a9915",
+     "md_cap512-2bc12462715abf14"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "troytse/dsh-plugin-codegraph-project",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3f5bd17390d8b259"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "NeutronStar714/dsh-budget-watcher",
+    "rrf_score": 0.098086124402,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-69401d97bd3a872e"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "lzt02276551/dsh-win32-bash",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c3149e59dec0310e"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "starsinc1708/dsh-tool-council",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1e92cc94e94044ad"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "argszero/cordis-plugin-turn-budget-guard",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-413dd5b9e935084c",
+     "md_cap512-41c24b5b13aa2866",
+     "md_cap512-ac5d224826013afe"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "argszero/cordis-plugin-tool-deadline-guard",
+   "chunk_id": "md_cap512-a10d98f5488210b9",
+   "heading_path": "@argszero/cordis-plugin-tool-deadline-guard > Honest limits",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/argszero/cordis-plugin-tool-deadline-guard/blob/2ba9b629ffc3c3507058efe185d80e58bb21a42b/README.md#honest-limits",
+   "citation_status": "pinned_commit",
+   "commit_sha": "2ba9b629ffc3c3507058efe185d80e58bb21a42b",
+   "readme_sha256": "4454b1f325f7051f11a0cb0920ecff5861afc249a515c9bdae17a70ce9b1064f",
+   "readme_path": "README.md",
+   "quote": "## Honest limits\n\n**It does not race by default, so it cannot free a tool that ignores its\nsignal.** `timeoutMs` is a *cooperative* contract: declaring it asserts that the\ntool forwards `exec.signal` to an implementation that reaches quiescence when the\nsignal aborts. A tool that never looks at its signal cannot be unblocked from\nthis seam — the wrapper awaits the tool's promise, and a promise that never\nsettles keeps the wrapper (and the turn) waiting. In `cooperative` mode an expiry\nis therefore converted into the structured error **after the call has settled**,\nwhich is what keeps the invariant that a committed `tool/result` corresponds to\nwork that has stopped, and never before. Measured on a fixture that ignores its\nsignal with a 60 ms budget (`probe-seam.mjs`): the call returned at 402 ms, and\nonly then did the wrapper report.\n\n**It cannot see *why* a call settled.** A tool that honors the signal returns an\nabort artifact; one that ignores it and finishes anyway returns its own late\nresult; both arrive here as \"the promise resolved after the timer fired\". The\ncore policy resolves that ambiguity by contract — the tool's author declared a\nbudget, so the tool promised to stop — and this plugin resolves it the same way\nfor a tool that declared nothing, which is a promise the *deployment* is making\non the tool's behalf. The consequence, stated plainly: a stubborn tool's late\nsuccessful result is replaced by the deadline failure. A tool whose late result\nmatters must be listed in `exempt`. The diagnostic claims only the timing\n(`\"x\" settled after 402ms, past its 40ms budget; its result was replaced`) and\nnever asserts that the tool observed the abort, because this seam cannot know\nthat.\n\n",
+   "full_chars": 1717,
+   "sent_chars": 1717,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Q1hangL/dsh-ask-guard",
+   "chunk_id": "md_cap512-2d6488cb91dfdf23",
+   "heading_path": "dsh-ask-guard",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Q1hangL/dsh-ask-guard/blob/HEAD/README.md#dsh-ask-guard",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "f9772e7589350bca4c51dc6e4191ab2443e7ecbfe13923c2c9e1d1e9a8e8500f",
+   "readme_path": "README.md",
+   "quote": "# dsh-ask-guard\n\nTimeout guard for `ask_user_question` in DeepSeek Harness: a lost or\nunanswered question resolves as a structured `ASK_TIMEOUT` instead of hanging\nthe turn forever.\n\n## The problem\n\nThe question card is delivered to the browser over a single push on the mux\nWebSocket. When the page is backgrounded, the laptop sleeps, or the connection\ndies half-open, the frame is lost, the client never notices (no heartbeat), and\nthe tool waits forever — observed hangs of 6+ hours, recoverable only by\npressing Stop. Upstream report:\n[deepseek-ai/deepseek-harness#1554](https://github.com/deepseek-ai/deepseek-harness/discussions/1554).\n\n## What this plugin does\n\nIt registers a `tools/execute` wrapper that arms a cooperative deadline on\nevery `ask_user_question` dispatch (the same mechanism as the official\n`dsh-tool-call-timeout-policy`, which only enforces budgets declared by tool\nplugins — `ask_user_question` declares none).\n\n- When the deadline wins, the waiting provider's abort handler fires: the web\n  provider broadcasts `question/resolved cancelled`, so the stuck composer\n  (if any) is cleaned up.\n- The wrapper then replaces the normalized abort with a structured error result\n  (`code: ASK_TIMEOUT`, `name: AskTimeoutError`) with a model-facing message, so\n  the agent can end the turn gracefully instead of blocking.\n- All other tools pass through untouched.\n\nThe timeout is **cooperative** (`@deepseek-ai/dsh-timeout` notifies via\n`exec.signal`; the web user-questions provider honors the signal, so it\nterminates for real).\n\n## Install\n\n```bash\ndsh plugin --profile web add dsh-ask-guard\n```\n\nRestart `dsh web`. The plugin is a `dsh.bundle` package, so its patch row is\nadded to the profile composition automatically on reconcile.\n\nInstall from a git checkout instead:\n\n```bash\ndsh plugin --profile web add github:Q1hangL/dsh-ask-guard\n```\n\n",
+   "full_chars": 1866,
+   "sent_chars": 1866,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "ckanner/dsh-subagent-codex-pro",
+   "chunk_id": "md_cap512-ca964e60cbf2ba48",
+   "heading_path": "dsh-subagent-codex-pro > Thread lifetime",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ckanner/dsh-subagent-codex-pro/blob/65ea375acbf76dddf79d8bc8297a708b694a7a5d/README.md#thread-lifetime",
+   "citation_status": "pinned_commit",
+   "commit_sha": "65ea375acbf76dddf79d8bc8297a708b694a7a5d",
+   "readme_sha256": "5a7a4ea58d9774f65f5bd51f0655177bed1b49aad4cfaf027ce2e7e778743be2",
+   "readme_path": "README.md",
+   "quote": "## Thread lifetime\n\nEvery delegation used to open an ephemeral thread — the app-server deletes it when the connection ends, so\nnothing was left to list or continue. `threadMode` chooses instead:\n\n```yaml\n- id: codex-pro\n  config:\n    threadMode: session       # ephemeral (default) | persistent | session\n    runTimeoutMs: 600000      # deadline for one delegation; 0 disables it\n```\n\nA call may name its own `timeout_ms`, which overrides the configured default for that one delegation — `0`\nmeaning no deadline at all. That is what makes the deadline usable from a prompt: a release smoke test needs tens\nof minutes, a quick lookup does not, and the model can say which this is because the value is a parameter rather\nthan a file.\n\n**A delegation that hangs is otherwise invisible.** The job stays `running`, the session waits, and nothing is\nlogged — which is exactly what a stalled model request looks like from the outside. `runTimeoutMs` is the\ndeadline for one whole delegation, and it covers **startup too**: `initialize`, `thread/start`/`thread/resume`,\n`thread/name/set`, and the turn all use one derived abort signal. When it passes, the run is cancelled, its\nprocess range is torn down under a separate bounded grace, and the result says\n`codex-pro: the delegation exceeded its 600000 ms deadline and was cancelled` instead of nothing at all. The\ndefault is ten minutes, generous against a task class whose own documentation says \"a minute or more\"; `0`\nrestores the old behaviour of waiting forever.\n\nThe timeout, a caller cancellation, a protocol failure, and an unexpected process exit are distinct failure\ncategories. Settlement happens once; teardown is idempotent. A failed resume that is being repaired by a fresh\nthread shares the original absolute deadline, so the retry cannot borrow a second full timeout.\n\n",
+   "full_chars": 1829,
+   "sent_chars": 1829,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "catsenior507/dsh-tool-failure-journal",
+   "chunk_id": "md_cap512-d210f6d6fdd08633",
+   "heading_path": "Failure Journal > Configure",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/catsenior507/dsh-tool-failure-journal/blob/8aa4fbfc243d4eee33510c2e51a6b5f55e65f640/README.md#configure",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8aa4fbfc243d4eee33510c2e51a6b5f55e65f640",
+   "readme_sha256": "9bbfb92a71aba16fe4a07212fc5aa5134c101f128376c61a91d83f52b067255c",
+   "readme_path": "README.md",
+   "quote": "## Configure\n\n`dsh plugin add` already inserted the plugin row. To change the defaults, edit\nthat row's `config` in the profile's `cordis.patch.yml`:\n\n```yaml\n- insert:\n    - id: tool-failure-journal\n      name: '@dsh-external/dsh-tool-failure-journal'\n      config:\n        maxBytes: 4194304\n        clusterThreshold: 3\n        excludeTools: ['todo_write']\n        recordSuccesses: false\n        exposeTool: true\n```\n\n`recordSuccesses: true` also journals successful calls — useful for \"what did the\ncommand actually do\". Note that success *tracking* for the `regression` signal\nruns regardless; the flag only controls what reaches the disk.\n\n## Design constraints worth stating\n\n- **The observer runs on every tool call in the process**, so it must never throw\n  and must never block. Every derived field reads through a total accessor, and\n  every write is a synchronous one-line append — microseconds, and it survives the\n  process dying mid-turn. An async queue would lose exactly the records this\n  plugin exists to keep.\n- **A store failure is counted, not hidden.** `selftest` reports records written,\n  dropped, and rotated, so a journal that stopped working says so.\n- **A tool call is never failed by this plugin.** Writing happens in a listener\n  the harness contains; the journal cannot break the tool it observes.\n\n",
+   "full_chars": 1329,
+   "sent_chars": 1329,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 18,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 18,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1601,
+  "prompt_tokens": 2236,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-84b29ee22d43388c",
+   "repo": "baldovinmarques391-design/dsh-ban-wait",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3f5bd17390d8b259",
+   "repo": "troytse/dsh-plugin-codegraph-project",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-69401d97bd3a872e",
+   "repo": "NeutronStar714/dsh-budget-watcher",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c3149e59dec0310e",
+   "repo": "lzt02276551/dsh-win32-bash",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1e92cc94e94044ad",
+   "repo": "starsinc1708/dsh-tool-council",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-413dd5b9e935084c",
+   "repo": "argszero/cordis-plugin-turn-budget-guard",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c248603201c948ea",
+   "repo": "argszero/cordis-plugin-tool-deadline-guard",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-299df7b9dc0595f2",
+   "repo": "ckanner/dsh-subagent-codex-pro",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] argszero/cordis-plugin-tool-deadline-guard — @argszero/cordis-plugin-tool-deadline-guard > Honest limits\n## Honest limits\n\n**It does not race by default, so it cannot free a tool that ignores its\nsignal.** `timeoutMs` is a *cooperative* contract: declaring it asserts that the\ntool forwards `exec.signal` to an implementation that reaches quiescence when the\nsignal aborts. A tool that never looks at its signal cannot be unblocked from\nthis seam — the wrapper awaits the tool's promise, and a promise that never\nsettles keeps the wrapper (and the turn) waiting. In `cooperative` mode an expiry\nis therefore converted into the structured error **after the call has settled**,\nwhich is what keeps the invariant that a committed `tool/result` corresponds to\nwork that has stopped, and never before. Measured on a fixture that ignores its\nsignal with a 60 ms budget (`probe-seam.mjs`): the call returned at 402 ms, and\nonly then did the wrapper report.\n\n**It cannot see *why* a call settled.** A tool that honors the signal returns an\nabort artifact; one that ignores it and finishes anyway returns its own late\nresult; both arrive here as \"the promise resolved after the timer fired\". The\ncore policy resolves that ambiguity by contract — the tool's author declared a\nbudget, so the tool promised to stop — and this plugin resolves it the same way\nfor a tool that declared nothing, which is a promise the *deployment* is making\non the tool's behalf. The consequence, stated plainly: a stubborn tool's late\nsuccessful result is replaced by the deadline failure. A tool whose late result\nmatters must be listed in `exempt`. The diagnostic claims only the timing\n(`\"x\" settled after 402ms, past its 40ms budget; its result was replaced`) and\nnever asserts that the tool observed the abort, because this seam cannot know\nthat.\n\n\n\n[2] Q1hangL/dsh-ask-guard — dsh-ask-guard\n# dsh-ask-guard\n\nTimeout guard for `ask_user_question` in DeepSeek Harness: a lost or\nunanswered question resolves as a structured `ASK_TIMEOUT` instead of hanging\nthe turn forever.\n\n## The problem\n\nThe question card is delivered to the browser over a single push on the mux\nWebSocket. When the page is backgrounded, the laptop sleeps, or the connection\ndies half-open, the frame is lost, the client never notices (no heartbeat), and\nthe tool waits forever — observed hangs of 6+ hours, recoverable only by\npressing Stop. Upstream report:\n[deepseek-ai/deepseek-harness#1554](https://github.com/deepseek-ai/deepseek-harness/discussions/1554).\n\n## What this plugin does\n\nIt registers a `tools/execute` wrapper that arms a cooperative deadline on\nevery `ask_user_question` dispatch (the same mechanism as the official\n`dsh-tool-call-timeout-policy`, which only enforces budgets declared by tool\nplugins — `ask_user_question` declares none).\n\n- When the deadline wins, the waiting provider's abort handler fires: the web\n  provider broadcasts `question/resolved cancelled`, so the stuck composer\n  (if any) is cleaned up.\n- The wrapper then replaces the normalized abort with a structured error result\n  (`code: ASK_TIMEOUT`, `name: AskTimeoutError`) with a model-facing message, so\n  the agent can end the turn gracefully instead of blocking.\n- All other tools pass through untouched.\n\nThe timeout is **cooperative** (`@deepseek-ai/dsh-timeout` notifies via\n`exec.signal`; the web user-questions provider honors the signal, so it\nterminates for real).\n\n## Install\n\n```bash\ndsh plugin --profile web add dsh-ask-guard\n```\n\nRestart `dsh web`. The plugin is a `dsh.bundle` package, so its patch row is\nadded to the profile composition automatically on reconcile.\n\nInstall from a git checkout instead:\n\n```bash\ndsh plugin --profile web add github:Q1hangL/dsh-ask-guard\n```\n\n\n\n[3] ckanner/dsh-subagent-codex-pro — dsh-subagent-codex-pro > Thread lifetime\n## Thread lifetime\n\nEvery delegation used to open an ephemeral thread — the app-server deletes it when the connection ends, so\nnothing was left to list or continue. `threadMode` chooses instead:\n\n```yaml\n- id: codex-pro\n  config:\n    threadMode: session       # ephemeral (default) | persistent | session\n    runTimeoutMs: 600000      # deadline for one delegation; 0 disables it\n```\n\nA call may name its own `timeout_ms`, which overrides the configured default for that one delegation — `0`\nmeaning no deadline at all. That is what makes the deadline usable from a prompt: a release smoke test needs tens\nof minutes, a quick lookup does not, and the model can say which this is because the value is a parameter rather\nthan a file.\n\n**A delegation that hangs is otherwise invisible.** The job stays `running`, the session waits, and nothing is\nlogged — which is exactly what a stalled model request looks like from the outside. `runTimeoutMs` is the\ndeadline for one whole delegation, and it covers **startup too**: `initialize`, `thread/start`/`thread/resume`,\n`thread/name/set`, and the turn all use one derived abort signal. When it passes, the run is cancelled, its\nprocess range is torn down under a separate bounded grace, and the result says\n`codex-pro: the delegation exceeded its 600000 ms deadline and was cancelled` instead of nothing at all. The\ndefault is ten minutes, generous against a task class whose own documentation says \"a minute or more\"; `0`\nrestores the old behaviour of waiting forever.\n\nThe timeout, a caller cancellation, a protocol failure, and an unexpected process exit are distinct failure\ncategories. Settlement happens once; teardown is idempotent. A failed resume that is being repaired by a fresh\nthread shares the original absolute deadline, so the retry cannot borrow a second full timeout.\n\n\n\n[4] catsenior507/dsh-tool-failure-journal — Failure Journal > Configure\n## Configure\n\n`dsh plugin add` already inserted the plugin row. To change the defaults, edit\nthat row's `config` in the profile's `cordis.patch.yml`:\n\n```yaml\n- insert:\n    - id: tool-failure-journal\n      name: '@dsh-external/dsh-tool-failure-journal'\n      config:\n        maxBytes: 4194304\n        clusterThreshold: 3\n        excludeTools: ['todo_write']\n        recordSuccesses: false\n        exposeTool: true\n```\n\n`recordSuccesses: true` also journals successful calls — useful for \"what did the\ncommand actually do\". Note that success *tracking* for the `regression` signal\nruns regardless; the flag only controls what reaches the disk.\n\n## Design constraints worth stating\n\n- **The observer runs on every tool call in the process**, so it must never throw\n  and must never block. Every derived field reads through a total accessor, and\n  every write is a synchronous one-line append — microseconds, and it survives the\n  process dying mid-turn. An async queue would lose exactly the records this\n  plugin exists to keep.\n- **A store failure is counted, not hidden.** `selftest` reports records written,\n  dropped, and rotated, so a journal that stopped working says so.\n- **A tool call is never failed by this plugin.** Writing happens in a listener\n  the harness contains; the journal cannot break the tool it observes.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: The README for the deadline-guard plugin says it does not race by default, so what happens to a tool call that never checks its abort signal?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2236
+ },
+ "generation": {
+  "text": "For the `argszero/cordis-plugin-tool-deadline-guard` plugin, a tool that never checks its abort signal cannot be unblocked from the deadline seam because the wrapper awaits the tool's promise, and a promise that never settles keeps the wrapper and the turn waiting. In `cooperative` mode, this results in the expiry being converted into the structured error **after the call has settled**, meaning the call returns only after the tool finishes (e.g., at 402 ms in a 60 ms budget test) rather than being terminated immediately. The plugin replaces the tool's late successful result with a deadline failure, but it cannot see why the call settled or assert that the tool observed the abort. [1]\n\nThe `Q1hangL/dsh-ask-guard` plugin also uses a cooperative deadline mechanism for `ask_user_question`. When the deadline wins, the waiting provider's abort handler fires, broadcasting `question/resolved cancelled` to clean up the stuck composer. The wrapper then replaces the normalized abort with a structured error result (`code: ASK_TIMEOUT`, `name: AskTimeoutError`) so the agent can end the turn gracefully instead of blocking. [2]",
+  "raw_text": "For the `argszero/cordis-plugin-tool-deadline-guard` plugin, a tool that never checks its abort signal cannot be unblocked from the deadline seam because the wrapper awaits the tool's promise, and a promise that never settles keeps the wrapper and the turn waiting. In `cooperative` mode, this results in the expiry being converted into the structured error **after the call has settled**, meaning the call returns only after the tool finishes (e.g., at 402 ms in a 60 ms budget test) rather than being terminated immediately. The plugin replaces the tool's late successful result with a deadline failure, but it cannot see why the call settled or assert that the tool observed the abort. [1]\n\nThe `Q1hangL/dsh-ask-guard` plugin also uses a cooperative deadline mechanism for `ask_user_question`. When the deadline wins, the waiting provider's abort handler fires, broadcasting `question/resolved cancelled` to clean up the stuck composer. The wrapper then replaces the normalized abort with a structured error result (`code: ASK_TIMEOUT`, `name: AskTimeoutError`) so the agent can end the turn gracefully instead of blocking. [2]",
+  "thinking": "",
+  "prompt_tokens": 2236,
+  "completion_tokens": 244,
+  "ttft_ms": 844.4,
+  "generation_ms": 22216.02,
+  "decode_ms": 21371.62,
+  "tokens_per_sec": 11.42,
+  "tokens_per_sec_incl_prefill": 10.98,
+  "finish_reason": "stop"
+ },
+ "answer": "For the `argszero/cordis-plugin-tool-deadline-guard` plugin, a tool that never checks its abort signal cannot be unblocked from the deadline seam because the wrapper awaits the tool's promise, and a promise that never settles keeps the wrapper and the turn waiting. In `cooperative` mode, this results in the expiry being converted into the structured error **after the call has settled**, meaning the call returns only after the tool finishes (e.g., at 402 ms in a 60 ms budget test) rather than being terminated immediately. The plugin replaces the tool's late successful result with a deadline failure, but it cannot see why the call settled or assert that the tool observed the abort. [1]\n\nThe `Q1hangL/dsh-ask-guard` plugin also uses a cooperative deadline mechanism for `ask_user_question`. When the deadline wins, the waiting provider's abort handler fires, broadcasting `question/resolved cancelled` to clean up the stuck composer. The wrapper then replaces the normalized abort with a structured error result (`code: ASK_TIMEOUT`, `name: AskTimeoutError`) so the agent can end the turn gracefully instead of blocking. [2]",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "argszero/cordis-plugin-tool-deadline-guard",
+   "chunk_id": "md_cap512-a10d98f5488210b9",
+   "heading_path": "@argszero/cordis-plugin-tool-deadline-guard > Honest limits",
+   "url": "https://github.com/argszero/cordis-plugin-tool-deadline-guard/blob/2ba9b629ffc3c3507058efe185d80e58bb21a42b/README.md#honest-limits",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "Q1hangL/dsh-ask-guard",
+   "chunk_id": "md_cap512-2d6488cb91dfdf23",
+   "heading_path": "dsh-ask-guard",
+   "url": "https://github.com/Q1hangL/dsh-ask-guard/blob/HEAD/README.md#dsh-ask-guard",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "ckanner/dsh-subagent-codex-pro",
+   "chunk_id": "md_cap512-ca964e60cbf2ba48",
+   "heading_path": "dsh-subagent-codex-pro > Thread lifetime",
+   "url": "https://github.com/ckanner/dsh-subagent-codex-pro/blob/65ea375acbf76dddf79d8bc8297a708b694a7a5d/README.md#thread-lifetime",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "catsenior507/dsh-tool-failure-journal",
+   "chunk_id": "md_cap512-d210f6d6fdd08633",
+   "heading_path": "Failure Journal > Configure",
+   "url": "https://github.com/catsenior507/dsh-tool-failure-journal/blob/8aa4fbfc243d4eee33510c2e51a6b5f55e65f640/README.md#configure",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "argszero/cordis-plugin-tool-deadline-guard",
+    "chunk_id": "md_cap512-a10d98f5488210b9",
+    "heading_path": "@argszero/cordis-plugin-tool-deadline-guard > Honest limits",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/argszero/cordis-plugin-tool-deadline-guard/blob/2ba9b629ffc3c3507058efe185d80e58bb21a42b/README.md#honest-limits"
+   },
+   {
+    "number": 2,
+    "repo": "Q1hangL/dsh-ask-guard",
+    "chunk_id": "md_cap512-2d6488cb91dfdf23",
+    "heading_path": "dsh-ask-guard",
+    "citation_status": "head_only",
+    "url": "https://github.com/Q1hangL/dsh-ask-guard/blob/HEAD/README.md#dsh-ask-guard"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "For the `argszero/cordis-plugin-tool-deadline-guard` plugin, a tool that never checks its abort signal cannot be unblocked from the deadline seam because the wrapper awaits the tool's promise, and a promise that never settles keeps the wrap",
+   "In `cooperative` mode, this results in the expiry being converted into the structured error **after the call has settled**, meaning the call returns only after the tool finishes (e.g., at 402 ms in a 60 ms budget test) rather than being ter",
+   "The `Q1hangL/dsh-ask-guard` plugin also uses a cooperative deadline mechanism for `ask_user_question`.",
+   "When the deadline wins, the waiting provider's abort handler fires, broadcasting `question/resolved cancelled` to clean up the stuck composer."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 99.08,
+  "evidence_ms": 55.58,
+  "generation_ms": 22216.02,
+  "ttft_ms": 844.4,
+  "end_to_end_ms": 22370.68,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:46:44Z",
+   "generation_ms": 22221.02,
+   "finish_reason": "stop",
+   "completion_tokens": 244
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:46:44Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:46:44Z"
+ }
+}

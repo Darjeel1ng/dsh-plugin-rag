@@ -1,0 +1,529 @@
+{
+ "question_id": "q-web_profile-015",
+ "task_type": null,
+ "subtype": null,
+ "question": "I schedule unattended agent runs that each need their own session and working directory, and those runs should get full file access with no approval prompt while my interactive runs stay sandboxed.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 91.105,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.508,
+    "encode_ms": 0.0,
+    "search_ms": 8.074
+   },
+   "dense": {
+    "retrieve_ms": 80.504,
+    "encode_ms": 58.156,
+    "search_ms": 22.23
+   },
+   "fusion_ms": 0.509,
+   "evidence_ms": 0.361,
+   "total_ms": 90.946
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "titanwings/dsh-automation",
+    "rrf_score": 0.215909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-989be7fe1c72d44f",
+     "md_cap512-c3ce7c53cbe370b1",
+     "md_cap512-2d040265f5d6bce6"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "GooDAnDReaDY/dsh-cron",
+    "rrf_score": 0.20303030303,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-28a40914e850a4b4",
+     "md_cap512-e5facd9173d01404"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "NanmiCoder/dsh-auto-mode",
+    "rrf_score": 0.145104895105,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-542dd79184ed0b6f",
+     "md_cap512-8631ab6c2ecc3ae5"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "JuuWaii/autodsh",
+    "rrf_score": 0.143956043956,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-78e9e3a72c648287",
+     "md_cap512-5703d74d819fe36b"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "MingTXin/dsh-remote-workstation",
+    "rrf_score": 0.141447368421,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7d937ba79f836495",
+     "md_cap512-e64e77865b867229",
+     "md_cap512-d257adf7b35a8c23"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "squirrel20/dsh-cron",
+    "rrf_score": 0.114583333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d6c6786545235ef1",
+     "md_cap512-64769c93a4cc06ac",
+     "md_cap512-c71b6367b36e72aa"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "khglobal/dsh-nocco",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f83ae2b0df4b5eee"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "soffits/dsh-cron-jobs",
+    "rrf_score": 0.10597826087,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cfd1f6c1668af8a3",
+     "md_cap512-326605e7c123843f",
+     "md_cap512-582232daaf005143"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "daerwen122/dsh-cpp-compiler",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b6ca755c4adee958",
+     "md_cap512-527c23f670c02437"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "geokkjer/dsh-selfup",
+    "rrf_score": 0.093841642229,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4e76278f73778359"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "titanwings/dsh-automation",
+   "chunk_id": "md_cap512-989be7fe1c72d44f",
+   "heading_path": "⏱️ dsh-automation > 🛡️ A schedule is not permission",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/titanwings/dsh-automation/blob/HEAD/README.md#a-schedule-is-not-permission",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "03255da9b5e20dd93f28c6638e4108b754e5186b945163dbc525915bccf16835",
+   "readme_path": "README.md",
+   "quote": "## 🛡️ A schedule is not permission\n\nUnattended coding needs a smaller trust boundary than an interactive chat. `dsh-automation` makes these constraints explicit:\n\n- **No inherited authority.** A run receives no source-chat history, inbox, grant, or past approval.\n- **Two permission modes only.** Rules may use `read-only` or `workspace-write`; unattended `danger-full-access` is not accepted.\n- **Fail closed.** Each fresh Session uses approval policy `never`. A tool that still requires interactive approval fails instead of waiting forever or silently escalating.\n- **Exact workspace scope.** Agent tools bind to the caller's canonical registered workspace; callers cannot supply an arbitrary target path.\n- **Explicit capability allowlist.** The fresh Agent admits a small coding-tool set. Interactive questions, plans, goals, nested Agents, runtime plugin mounting, terminal/background jobs, recursive automation management, and unknown third-party tools are denied by an Agent-scoped final guard.\n- **Loopback Web control.** The management RPC channel accepts loopback authority only.\n- **Traceable origin.** The task enters the Session with `source.kind = automation`, plus the automation/run identity and scheduled time. It never impersonates a human message.\n- **No blind retries.** Once an Agent may have produced side effects, the plugin does not automatically retry it.\n\nThese boundaries do not turn every third-party DSH tool into a sandbox. Foreground shell and network behavior still depends on the selected Agent preset, tool set, and DSH guards. Review a task with **Run now** before enabling unattended writes.\n\n<a id=\"technical-details\"></a>\n\n## 🔧 Technical details\n\n",
+   "full_chars": 1686,
+   "sent_chars": 1686,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "GooDAnDReaDY/dsh-cron",
+   "chunk_id": "md_cap512-28a40914e850a4b4",
+   "heading_path": "📦 @goodandready/dsh-cron > ✨ Features & Capabilities > 8. Session Integration & Permissions",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/GooDAnDReaDY/dsh-cron/blob/HEAD/README.md#8-session-integration-permissions",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "f9d7ffb7760cda2065c1c6385c13be4baab1e8f86762bf7a036694ca872061ce",
+   "readme_path": "README.md",
+   "quote": "### 8. Session Integration & Permissions\n* **Real Assistant Output & Terminal Status Extraction** — Isolates current turn session events, extracts the actual assistant message text (excluding previous turn history in persistent sessions), and validates terminal turn status (`turn/end` errors or interruptions) to guarantee accurate reporting, chaining, and structured action execution.\n* **Per-task permission presets & unattended approval** — `default`, `read-only`, `workspace-write`, or `danger-full-access` (aliased as `full`) are mapped directly to host `SandboxMode` and applied to the task's agent session before the prompt runs. For unattended background runs, approval policy is pinned to `never` via host `approval` service to eliminate interactive approval stalls.\n* **Session auto-archive** — isolated cron sessions are archived after each run (best-effort, via host `workspaceRegistry.archiveSession`) so they do not clutter the chat list.\n* **History → session navigation** — every LLM run records its session; open it straight from the run history entry.\n\n### 9. Quiet by Rule\nA task with output can carry a **silent rule** written in plain words (\"stay silent when no filesystem is above 80%\"). On a successful run a cheap model judges the output against that rule and the report is skipped when the verdict is to stay silent, with the reason recorded in the run history. It fails open: no rule, no model, a failed call or an unreadable answer all mean the report is delivered. `silentRuleModel` (plugin setting) picks the model used for the judgement.\n\n### 10. Failure Diagnosis\nAgent tasks can ask for a diagnosis: with `inspectOnFailure` set, a failed run (`error` or `timeout`) is read by a model together with the task prompt and truncated output, and the run history stores a short diagnosis plus a concrete prompt change. The history entry offers to load that suggestion into the edit form — nothing is applied automatically. The model is configurable with `inspectorModel`, and `{diagnosis}` is available in message templates. A broken or unavailable model call leaves the failed run exactly as it was.\n\n### 11. Notification Channels & Message Templates\nA finished run is delivered to every channel configured for the task — Telegram, dsh-kanban, Discord, Slack, ntfy, Bark, PushPlus, voice via `dsh-tts`, and Gitea issues:\n\n",
+   "full_chars": 2350,
+   "sent_chars": 2350,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "NanmiCoder/dsh-auto-mode",
+   "chunk_id": "md_cap512-542dd79184ed0b6f",
+   "heading_path": "Shell, sandbox, and deletion behavior",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/NanmiCoder/dsh-auto-mode/blob/HEAD/README.md#shell-sandbox-and-deletion-behavior",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0ef08b72b72887c740f442347e62f8cf40b3e4b85d628ced49cff9587c502f59",
+   "readme_path": "README.md",
+   "quote": "Routine npm, pnpm, yarn, bun, pip, and local Cargo installation runs inside the workspace sandbox without classifier traffic, just like builds and tests. The sandbox still confines filesystem writes; ephemeral runners such as `npx`, `bunx`, `pnpm dlx`, `yarn dlx`, and `npm exec` remain reviewed because they fetch and execute a package without first making it an ordinary project dependency. Sensitive reads, network transmission, and external side effects also remain reviewed.\n\nWhen the task clearly requires an outside write, the Agent may retry through the official `sandbox_permissions: danger-full-access` plus `justification` contract. For one exact new, narrow, reversible target, direct task intent can support a background one-shot grant without making the user repeat magic authorization words. Overwriting or deleting pre-existing data still requires a direct user message that precisely names the effect and target. The reviewer receives pre-execution `existedBefore` filesystem facts and can return one `allowed-once` only for the same Agent, tool call, mode, and justification; it never changes the standing Session permission.\n\nFull access is the explicitly unsandboxed, approval-free mode; this plugin cannot make it safe. Sandbox Auto is designed to avoid needing that standing authority: keep almost all work sandboxed and lend the smallest capability once when the business task genuinely requires it.\n\nOrdinary calls should omit `sandbox_permissions` and `justification`. A redundant `workspace-write` request is rejected before execution, with explicit retry guidance and a one-assembly tool schema projection that helps the model remove those fields. Standing permissions remain unchanged. Third-party `apply_patch` executors have no verified official sandbox contract, so they require manual approval; critical path mutations are still denied. Literal PowerShell assignments run normally, while command-valued right-hand sides receive the same assessment as the command itself.\n\n## Sub-agents, Workflow, and Goal\n\nOfficial in-process Subagents, Workflow `agent()` calls, Ralph `spawn` workers, and AgentTeams members inherit Sandbox Auto and the workspace boundary through their live `parentSession` chain. Their individual file and shell calls are still checked separately. Goal stays on the current Agent and therefore keeps the same authority.\n\nDelegated children use `approval: never` and cannot widen themselves to `danger-full-access`; they must report a blocked wider action to the parent. Out-of-process providers such as Codex, ACP, or dsh-sdk own their internal tool permissions and are outside this plugin's registry boundary.\n\n",
+   "full_chars": 2664,
+   "sent_chars": 2664,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "JuuWaii/autodsh",
+   "chunk_id": "md_cap512-78e9e3a72c648287",
+   "heading_path": "autodsh — Automation Task Plugin for DeepSeek Harness > Task Fields (viewable/editable in the panel)",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JuuWaii/autodsh/blob/HEAD/README.md#task-fields-viewableeditable-in-the-panel",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "cf87628d9411e972c5a9679c01f7c94b65233cfb01bb13b903cc867509c95be2",
+   "readme_path": "README.md",
+   "quote": "## Task Fields (viewable/editable in the panel)\n\nName, description, enable toggle, trigger (type and parameters), task content\n(prompt), key parameters (sensitive ones masked), working directory, agent\npreset, **permission preset**, run timeout, notification channels/timing,\nemail recipients, parent task, run statistics (last run time/duration/status/\nresult, totals, used plugins/skills), and run history.\n\nThe panel's **Edit Config** form supports:\n- name / description / task content\n- trigger switching (interval interval-ms, or cron expression)\n- notification channels (record / email / session) with timing and recipients\n- **permission preset** (default / `workspace-write` / `danger-full-access`)\n\n## Permission Management (Long-term Authorization)\n\nEach task can declare a permission preset (`permission` field, also available\nin the panel and `autodsh_task_create/update` tools):\n\n| Preset | Sandbox | Approval | Use case |\n| --- | --- | --- | --- |\n| `workspace-write` | workspace + allowed temp dirs | ask | Default; wider operations require approval |\n| `danger-full-access` | full file access | never | Unattended long-running tasks: full permissions, no approval prompts |\n\nThe preset is applied to the task agent at run time via `permissionPresets.set`\n(sandbox mode + approval policy). Unknown preset names only warn and do not\nblock the run.\n\n",
+   "full_chars": 1363,
+   "sent_chars": 1363,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "MingTXin/dsh-remote-workstation",
+   "chunk_id": "md_cap512-7d937ba79f836495",
+   "heading_path": "dsh-remote-workstation > Remote shell (optional)",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/MingTXin/dsh-remote-workstation/blob/HEAD/README.md#remote-shell-optional",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "871dd7eb8f8f37655f3c5cd3a1cb1d8ef6479749e7116b4f9db0179113f29dbd",
+   "readme_path": "README.md",
+   "quote": "Why it is not on by default: in the Windows desktop app the launcher replaces the `pwsh-sandbox` row\nwith its own ACL-confined executor, which this rewriting would bypass. Opting in is therefore a\ndeliberate trade — the agent gets a real remote shell, and remote commands stay behind the approval\nmodel instead of the host sandbox.\n\n",
+   "full_chars": 333,
+   "sent_chars": 333,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1755,
+  "prompt_tokens": 2453,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-d6c6786545235ef1",
+   "repo": "squirrel20/dsh-cron",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f83ae2b0df4b5eee",
+   "repo": "khglobal/dsh-nocco",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cfd1f6c1668af8a3",
+   "repo": "soffits/dsh-cron-jobs",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b6ca755c4adee958",
+   "repo": "daerwen122/dsh-cpp-compiler",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4e76278f73778359",
+   "repo": "geokkjer/dsh-selfup",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c3ce7c53cbe370b1",
+   "repo": "titanwings/dsh-automation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e5facd9173d01404",
+   "repo": "GooDAnDReaDY/dsh-cron",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] titanwings/dsh-automation — ⏱️ dsh-automation > 🛡️ A schedule is not permission\n## 🛡️ A schedule is not permission\n\nUnattended coding needs a smaller trust boundary than an interactive chat. `dsh-automation` makes these constraints explicit:\n\n- **No inherited authority.** A run receives no source-chat history, inbox, grant, or past approval.\n- **Two permission modes only.** Rules may use `read-only` or `workspace-write`; unattended `danger-full-access` is not accepted.\n- **Fail closed.** Each fresh Session uses approval policy `never`. A tool that still requires interactive approval fails instead of waiting forever or silently escalating.\n- **Exact workspace scope.** Agent tools bind to the caller's canonical registered workspace; callers cannot supply an arbitrary target path.\n- **Explicit capability allowlist.** The fresh Agent admits a small coding-tool set. Interactive questions, plans, goals, nested Agents, runtime plugin mounting, terminal/background jobs, recursive automation management, and unknown third-party tools are denied by an Agent-scoped final guard.\n- **Loopback Web control.** The management RPC channel accepts loopback authority only.\n- **Traceable origin.** The task enters the Session with `source.kind = automation`, plus the automation/run identity and scheduled time. It never impersonates a human message.\n- **No blind retries.** Once an Agent may have produced side effects, the plugin does not automatically retry it.\n\nThese boundaries do not turn every third-party DSH tool into a sandbox. Foreground shell and network behavior still depends on the selected Agent preset, tool set, and DSH guards. Review a task with **Run now** before enabling unattended writes.\n\n<a id=\"technical-details\"></a>\n\n## 🔧 Technical details\n\n\n\n[2] GooDAnDReaDY/dsh-cron — 📦 @goodandready/dsh-cron > ✨ Features & Capabilities > 8. Session Integration & Permissions\n### 8. Session Integration & Permissions\n* **Real Assistant Output & Terminal Status Extraction** — Isolates current turn session events, extracts the actual assistant message text (excluding previous turn history in persistent sessions), and validates terminal turn status (`turn/end` errors or interruptions) to guarantee accurate reporting, chaining, and structured action execution.\n* **Per-task permission presets & unattended approval** — `default`, `read-only`, `workspace-write`, or `danger-full-access` (aliased as `full`) are mapped directly to host `SandboxMode` and applied to the task's agent session before the prompt runs. For unattended background runs, approval policy is pinned to `never` via host `approval` service to eliminate interactive approval stalls.\n* **Session auto-archive** — isolated cron sessions are archived after each run (best-effort, via host `workspaceRegistry.archiveSession`) so they do not clutter the chat list.\n* **History → session navigation** — every LLM run records its session; open it straight from the run history entry.\n\n### 9. Quiet by Rule\nA task with output can carry a **silent rule** written in plain words (\"stay silent when no filesystem is above 80%\"). On a successful run a cheap model judges the output against that rule and the report is skipped when the verdict is to stay silent, with the reason recorded in the run history. It fails open: no rule, no model, a failed call or an unreadable answer all mean the report is delivered. `silentRuleModel` (plugin setting) picks the model used for the judgement.\n\n### 10. Failure Diagnosis\nAgent tasks can ask for a diagnosis: with `inspectOnFailure` set, a failed run (`error` or `timeout`) is read by a model together with the task prompt and truncated output, and the run history stores a short diagnosis plus a concrete prompt change. The history entry offers to load that suggestion into the edit form — nothing is applied automatically. The model is configurable with `inspectorModel`, and `{diagnosis}` is available in message templates. A broken or unavailable model call leaves the failed run exactly as it was.\n\n### 11. Notification Channels & Message Templates\nA finished run is delivered to every channel configured for the task — Telegram, dsh-kanban, Discord, Slack, ntfy, Bark, PushPlus, voice via `dsh-tts`, and Gitea issues:\n\n\n\n[3] NanmiCoder/dsh-auto-mode — Shell, sandbox, and deletion behavior\nRoutine npm, pnpm, yarn, bun, pip, and local Cargo installation runs inside the workspace sandbox without classifier traffic, just like builds and tests. The sandbox still confines filesystem writes; ephemeral runners such as `npx`, `bunx`, `pnpm dlx`, `yarn dlx`, and `npm exec` remain reviewed because they fetch and execute a package without first making it an ordinary project dependency. Sensitive reads, network transmission, and external side effects also remain reviewed.\n\nWhen the task clearly requires an outside write, the Agent may retry through the official `sandbox_permissions: danger-full-access` plus `justification` contract. For one exact new, narrow, reversible target, direct task intent can support a background one-shot grant without making the user repeat magic authorization words. Overwriting or deleting pre-existing data still requires a direct user message that precisely names the effect and target. The reviewer receives pre-execution `existedBefore` filesystem facts and can return one `allowed-once` only for the same Agent, tool call, mode, and justification; it never changes the standing Session permission.\n\nFull access is the explicitly unsandboxed, approval-free mode; this plugin cannot make it safe. Sandbox Auto is designed to avoid needing that standing authority: keep almost all work sandboxed and lend the smallest capability once when the business task genuinely requires it.\n\nOrdinary calls should omit `sandbox_permissions` and `justification`. A redundant `workspace-write` request is rejected before execution, with explicit retry guidance and a one-assembly tool schema projection that helps the model remove those fields. Standing permissions remain unchanged. Third-party `apply_patch` executors have no verified official sandbox contract, so they require manual approval; critical path mutations are still denied. Literal PowerShell assignments run normally, while command-valued right-hand sides receive the same assessment as the command itself.\n\n## Sub-agents, Workflow, and Goal\n\nOfficial in-process Subagents, Workflow `agent()` calls, Ralph `spawn` workers, and AgentTeams members inherit Sandbox Auto and the workspace boundary through their live `parentSession` chain. Their individual file and shell calls are still checked separately. Goal stays on the current Agent and therefore keeps the same authority.\n\nDelegated children use `approval: never` and cannot widen themselves to `danger-full-access`; they must report a blocked wider action to the parent. Out-of-process providers such as Codex, ACP, or dsh-sdk own their internal tool permissions and are outside this plugin's registry boundary.\n\n\n\n[4] JuuWaii/autodsh — autodsh — Automation Task Plugin for DeepSeek Harness > Task Fields (viewable/editable in the panel)\n## Task Fields (viewable/editable in the panel)\n\nName, description, enable toggle, trigger (type and parameters), task content\n(prompt), key parameters (sensitive ones masked), working directory, agent\npreset, **permission preset**, run timeout, notification channels/timing,\nemail recipients, parent task, run statistics (last run time/duration/status/\nresult, totals, used plugins/skills), and run history.\n\nThe panel's **Edit Config** form supports:\n- name / description / task content\n- trigger switching (interval interval-ms, or cron expression)\n- notification channels (record / email / session) with timing and recipients\n- **permission preset** (default / `workspace-write` / `danger-full-access`)\n\n## Permission Management (Long-term Authorization)\n\nEach task can declare a permission preset (`permission` field, also available\nin the panel and `autodsh_task_create/update` tools):\n\n| Preset | Sandbox | Approval | Use case |\n| --- | --- | --- | --- |\n| `workspace-write` | workspace + allowed temp dirs | ask | Default; wider operations require approval |\n| `danger-full-access` | full file access | never | Unattended long-running tasks: full permissions, no approval prompts |\n\nThe preset is applied to the task agent at run time via `permissionPresets.set`\n(sandbox mode + approval policy). Unknown preset names only warn and do not\nblock the run.\n\n\n\n[5] MingTXin/dsh-remote-workstation — dsh-remote-workstation > Remote shell (optional)\nWhy it is not on by default: in the Windows desktop app the launcher replaces the `pwsh-sandbox` row\nwith its own ACL-confined executor, which this rewriting would bypass. Opting in is therefore a\ndeliberate trade — the agent gets a real remote shell, and remote commands stay behind the approval\nmodel instead of the host sandbox.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I schedule unattended agent runs that each need their own session and working directory, and those runs should get full file access with no approval prompt while my interactive runs stay sandboxed.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2453
+ },
+ "generation": {
+  "text": "To achieve unattended runs with full file access and no approval prompts while keeping interactive runs sandboxed, you can use the `danger-full-access` permission preset.\n\n*   **Unattended Runs**: Set the `permission preset` to `danger-full-access`. This grants the task full file access and pins the approval policy to `never`, eliminating interactive approval stalls [4]. This mode is explicitly designed for unattended long-running tasks [4].\n*   **Interactive Runs**: Use the `workspace-write` preset (the default) or `read-only`. These modes require approval for wider operations and maintain a sandboxed environment [4].\n*   **Session Isolation**: Both repositories support creating a fresh Session for each run where the permission mode is applied before the prompt runs [2][4].\n*   **Working Directory**: Task fields include a configurable `working directory` that can be set per run [4].\n*   **Limitation**: The `danger-full-access` mode is explicitly unsandboxed and approval-free; it cannot be made safe by the plugin itself [3]. Additionally, overwriting or deleting pre-existing data still requires a direct user message that precisely names the effect and target, even in this mode [3].\n\nNote: The `dsh-automation` plugin explicitly rejects `danger-full-access` for unattended runs, enforcing only `read-only`",
+  "raw_text": "To achieve unattended runs with full file access and no approval prompts while keeping interactive runs sandboxed, you can use the `danger-full-access` permission preset.\n\n*   **Unattended Runs**: Set the `permission preset` to `danger-full-access`. This grants the task full file access and pins the approval policy to `never`, eliminating interactive approval stalls [4]. This mode is explicitly designed for unattended long-running tasks [4].\n*   **Interactive Runs**: Use the `workspace-write` preset (the default) or `read-only`. These modes require approval for wider operations and maintain a sandboxed environment [4].\n*   **Session Isolation**: Both repositories support creating a fresh Session for each run where the permission mode is applied before the prompt runs [2][4].\n*   **Working Directory**: Task fields include a configurable `working directory` that can be set per run [4].\n*   **Limitation**: The `danger-full-access` mode is explicitly unsandboxed and approval-free; it cannot be made safe by the plugin itself [3]. Additionally, overwriting or deleting pre-existing data still requires a direct user message that precisely names the effect and target, even in this mode [3].\n\nNote: The `dsh-automation` plugin explicitly rejects `danger-full-access` for unattended runs, enforcing only `read-only`",
+  "thinking": "",
+  "prompt_tokens": 2453,
+  "completion_tokens": 280,
+  "ttft_ms": 915.54,
+  "generation_ms": 24342.13,
+  "decode_ms": 23426.6,
+  "tokens_per_sec": 11.95,
+  "tokens_per_sec_incl_prefill": 11.5,
+  "finish_reason": "length"
+ },
+ "answer": "To achieve unattended runs with full file access and no approval prompts while keeping interactive runs sandboxed, you can use the `danger-full-access` permission preset.\n\n*   **Unattended Runs**: Set the `permission preset` to `danger-full-access`. This grants the task full file access and pins the approval policy to `never`, eliminating interactive approval stalls [4]. This mode is explicitly designed for unattended long-running tasks [4].\n*   **Interactive Runs**: Use the `workspace-write` preset (the default) or `read-only`. These modes require approval for wider operations and maintain a sandboxed environment [4].\n*   **Session Isolation**: Both repositories support creating a fresh Session for each run where the permission mode is applied before the prompt runs [2][4].\n*   **Working Directory**: Task fields include a configurable `working directory` that can be set per run [4].\n*   **Limitation**: The `danger-full-access` mode is explicitly unsandboxed and approval-free; it cannot be made safe by the plugin itself [3]. Additionally, overwriting or deleting pre-existing data still requires a direct user message that precisely names the effect and target, even in this mode [3].\n\nNote: The `dsh-automation` plugin explicitly rejects `danger-full-access` for unattended runs, enforcing only `read-only`",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "titanwings/dsh-automation",
+   "chunk_id": "md_cap512-989be7fe1c72d44f",
+   "heading_path": "⏱️ dsh-automation > 🛡️ A schedule is not permission",
+   "url": "https://github.com/titanwings/dsh-automation/blob/HEAD/README.md#a-schedule-is-not-permission",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "GooDAnDReaDY/dsh-cron",
+   "chunk_id": "md_cap512-28a40914e850a4b4",
+   "heading_path": "📦 @goodandready/dsh-cron > ✨ Features & Capabilities > 8. Session Integration & Permissions",
+   "url": "https://github.com/GooDAnDReaDY/dsh-cron/blob/HEAD/README.md#8-session-integration-permissions",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "NanmiCoder/dsh-auto-mode",
+   "chunk_id": "md_cap512-542dd79184ed0b6f",
+   "heading_path": "Shell, sandbox, and deletion behavior",
+   "url": "https://github.com/NanmiCoder/dsh-auto-mode/blob/HEAD/README.md#shell-sandbox-and-deletion-behavior",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "JuuWaii/autodsh",
+   "chunk_id": "md_cap512-78e9e3a72c648287",
+   "heading_path": "autodsh — Automation Task Plugin for DeepSeek Harness > Task Fields (viewable/editable in the panel)",
+   "url": "https://github.com/JuuWaii/autodsh/blob/HEAD/README.md#task-fields-viewableeditable-in-the-panel",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "MingTXin/dsh-remote-workstation",
+   "chunk_id": "md_cap512-7d937ba79f836495",
+   "heading_path": "dsh-remote-workstation > Remote shell (optional)",
+   "url": "https://github.com/MingTXin/dsh-remote-workstation/blob/HEAD/README.md#remote-shell-optional",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "JuuWaii/autodsh",
+    "chunk_id": "md_cap512-78e9e3a72c648287",
+    "heading_path": "autodsh — Automation Task Plugin for DeepSeek Harness > Task Fields (viewable/editable in the panel)",
+    "citation_status": "head_only",
+    "url": "https://github.com/JuuWaii/autodsh/blob/HEAD/README.md#task-fields-viewableeditable-in-the-panel"
+   },
+   {
+    "number": 2,
+    "repo": "GooDAnDReaDY/dsh-cron",
+    "chunk_id": "md_cap512-28a40914e850a4b4",
+    "heading_path": "📦 @goodandready/dsh-cron > ✨ Features & Capabilities > 8. Session Integration & Permissions",
+    "citation_status": "head_only",
+    "url": "https://github.com/GooDAnDReaDY/dsh-cron/blob/HEAD/README.md#8-session-integration-permissions"
+   },
+   {
+    "number": 3,
+    "repo": "NanmiCoder/dsh-auto-mode",
+    "chunk_id": "md_cap512-542dd79184ed0b6f",
+    "heading_path": "Shell, sandbox, and deletion behavior",
+    "citation_status": "head_only",
+    "url": "https://github.com/NanmiCoder/dsh-auto-mode/blob/HEAD/README.md#shell-sandbox-and-deletion-behavior"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   5
+  ],
+  "uncited_claims": [
+   "To achieve unattended runs with full file access and no approval prompts while keeping interactive runs sandboxed, you can use the `danger-full-access` permission preset.",
+   "**Unattended Runs**: Set the `permission preset` to `danger-full-access`.",
+   "**Interactive Runs**: Use the `workspace-write` preset (the default) or `read-only`.",
+   "**Limitation**: The `danger-full-access` mode is explicitly unsandboxed and approval-free;",
+   "Note: The `dsh-automation` plugin explicitly rejects `danger-full-access` for unattended runs, enforcing only `read-only`"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 8,
+  "n_sentences": 12,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 91.105,
+  "evidence_ms": 62.39,
+  "generation_ms": 24342.13,
+  "ttft_ms": 915.54,
+  "end_to_end_ms": 24495.63,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:03:23Z",
+   "generation_ms": 24347.81,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:03:23Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:03:23Z"
+ }
+}

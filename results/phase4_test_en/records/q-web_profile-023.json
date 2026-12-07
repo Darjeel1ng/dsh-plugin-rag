@@ -1,0 +1,378 @@
+{
+ "question_id": "q-web_profile-023",
+ "task_type": null,
+ "subtype": null,
+ "question": "Where does dsh-openrouter-monitor want the OpenRouter provisioning key, why can't I put it in DSH settings, and what happens if I just paste a normal inference key?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 89.352,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.287,
+    "encode_ms": 0.0,
+    "search_ms": 9.08
+   },
+   "dense": {
+    "retrieve_ms": 77.083,
+    "encode_ms": 56.412,
+    "search_ms": 21.093
+   },
+   "fusion_ms": 0.533,
+   "evidence_ms": 0.343,
+   "total_ms": 89.183
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Oliver0804/dsh-openrouter-monitor",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9c680a7dac4465d1",
+     "md_cap512-e97b85ad32d613de"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "CHplus0/dsh-shell-command",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9e911aa8d3381136"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "Danceiny/gotry",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bb8e69b27988db87"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "jackxu925/dsh-pwa",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e13910a2ec3b4205"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Ghoscro/dsh-ace",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2c7827b3f5003c1d"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "pricklywiggles/dsh-circuit-breaker",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cc224bf61d07a133",
+     "md_cap512-6ee8186abe2e2b5e",
+     "md_cap512-df44bd48cbb9af1b"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "bojansandhaus/jev-lcm-dsh-compaction",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-71b14e0513b97dd9",
+     "md_cap512-ad8ffd869dca032a"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "fan56/dsh-topics-memory",
+    "rrf_score": 0.085144927536,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-30bf897a735ec1b7"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "fancyui/dsh-openrouter-imagen-v2",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7f926930dc66f726"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "kissfirembx/dsh-skill-map",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7050a3ff8e848a0e"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Oliver0804/dsh-openrouter-monitor",
+   "chunk_id": "md_cap512-e97b85ad32d613de",
+   "heading_path": "dsh-openrouter-monitor",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Oliver0804/dsh-openrouter-monitor/blob/HEAD/README.md#dsh-openrouter-monitor",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b5666fa290aa1be52c25f6e7a0e2232f99056e63916d96389ac61bb2b56e8373",
+   "readme_path": "README.md",
+   "quote": "# dsh-openrouter-monitor\n\n[English](README.md) | [繁體中文](README.zh.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) Web plugin that puts\none line under the composer:\n\n```\n● 餘額 $12.40 · 今日 $0.85 · 本週 $3.20 · 4m\n              ⚠ 餘額不足\n```\n\n- **Live OpenRouter account balance** and today/week spend, summed across every key.\n- **Alert thresholds** — low balance, daily spend, per-key remaining — tint the row\n  orange and can fire browser notifications (edge-triggered, once per UTC day).\n- **Hover card**: account totals, balance & daily-spend trend charts, top keys with\n  remaining-limit bars, and a local setup box.\n- **Configured in DSH settings** under 「OpenRouter 監控」— interval, thresholds,\n  display currency with manual FX rate — all live-applied without a restart.\n\n## Install\n\n```bash\ndsh plugin --profile web add dsh-openrouter-monitor\n```\n\nRestart `dsh web`; confirm both halves:\n\n```bash\ndsh --profile web --dump-config | grep openrouter-monitor\n```\n\n",
+   "full_chars": 986,
+   "sent_chars": 986,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Oliver0804/dsh-openrouter-monitor",
+   "chunk_id": "md_cap512-9c680a7dac4465d1",
+   "heading_path": "dsh-openrouter-monitor > Setup",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Oliver0804/dsh-openrouter-monitor/blob/HEAD/README.md#setup",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b5666fa290aa1be52c25f6e7a0e2232f99056e63916d96389ac61bb2b56e8373",
+   "readme_path": "README.md",
+   "quote": "## Setup\n\n1. Hover the row → paste an **OpenRouter Provisioning/Management key**\n   (`sk-or-v1-…`, created on openrouter.ai/keys with provisioning enabled).\n   It is stored **in this browser only** (`localStorage`) and sent **only to\n   openrouter.ai** — never to the DSH host. This is deliberate: DSH's settings\n   wire redacts secret-role fields before they reach any browser, so the key\n   could not be usable from settings even if it were stored there.\n2. Tune interval / thresholds / currency in **DSH settings → OpenRouter 監控**.\n\nA plain inference key authenticates but gets HTTP 403 on `/keys` — the setup box\nlabels it insufficient. Without any key the row stays dim with a hint; poll\nfailures keep the last good numbers alongside a red dot.\n\n## Notes\n\n- Display conversion is by **manual rate only** (`fxRate`); USD passthrough needs\n  none. The host schema rejects non-USD currencies with `fxRate ≤ 0` at write time,\n  and unknown codes degrade to plain `$`.\n- Trend history keeps the latest 240 samples in `localStorage`; reloads continue\n  the chart rather than restarting it.\n- AI analysis of your bill needs no extra code here — paste the hover card's text\n  into any DSH session.\n\nMIT\n",
+   "full_chars": 1200,
+   "sent_chars": 1200,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 2,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "Oliver0804/dsh-openrouter-monitor"
+  ],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 2,
+  "selected": 2,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "Oliver0804/dsh-openrouter-monitor"
+  ],
+  "sent_tokens": 581,
+  "prompt_tokens": 1168,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Oliver0804/dsh-openrouter-monitor — dsh-openrouter-monitor\n# dsh-openrouter-monitor\n\n[English](README.md) | [繁體中文](README.zh.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) Web plugin that puts\none line under the composer:\n\n```\n● 餘額 $12.40 · 今日 $0.85 · 本週 $3.20 · 4m\n              ⚠ 餘額不足\n```\n\n- **Live OpenRouter account balance** and today/week spend, summed across every key.\n- **Alert thresholds** — low balance, daily spend, per-key remaining — tint the row\n  orange and can fire browser notifications (edge-triggered, once per UTC day).\n- **Hover card**: account totals, balance & daily-spend trend charts, top keys with\n  remaining-limit bars, and a local setup box.\n- **Configured in DSH settings** under 「OpenRouter 監控」— interval, thresholds,\n  display currency with manual FX rate — all live-applied without a restart.\n\n## Install\n\n```bash\ndsh plugin --profile web add dsh-openrouter-monitor\n```\n\nRestart `dsh web`; confirm both halves:\n\n```bash\ndsh --profile web --dump-config | grep openrouter-monitor\n```\n\n\n\n[2] Oliver0804/dsh-openrouter-monitor — dsh-openrouter-monitor > Setup\n## Setup\n\n1. Hover the row → paste an **OpenRouter Provisioning/Management key**\n   (`sk-or-v1-…`, created on openrouter.ai/keys with provisioning enabled).\n   It is stored **in this browser only** (`localStorage`) and sent **only to\n   openrouter.ai** — never to the DSH host. This is deliberate: DSH's settings\n   wire redacts secret-role fields before they reach any browser, so the key\n   could not be usable from settings even if it were stored there.\n2. Tune interval / thresholds / currency in **DSH settings → OpenRouter 監控**.\n\nA plain inference key authenticates but gets HTTP 403 on `/keys` — the setup box\nlabels it insufficient. Without any key the row stays dim with a hint; poll\nfailures keep the last good numbers alongside a red dot.\n\n## Notes\n\n- Display conversion is by **manual rate only** (`fxRate`); USD passthrough needs\n  none. The host schema rejects non-USD currencies with `fxRate ≤ 0` at write time,\n  and unknown codes degrade to plain `$`.\n- Trend history keeps the latest 240 samples in `localStorage`; reloads continue\n  the chart rather than restarting it.\n- AI analysis of your bill needs no extra code here — paste the hover card's text\n  into any DSH session.\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Where does dsh-openrouter-monitor want the OpenRouter provisioning key, why can't I put it in DSH settings, and what happens if I just paste a normal inference key?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 1168
+ },
+ "generation": {
+  "text": "dsh-openrouter-monitor requests the OpenRouter provisioning key via a **hover card** on the row, where you paste an **OpenRouter Provisioning/Management key** (`sk-or-v1-…` created with provisioning enabled) [2]. You cannot place this key in DSH settings because the key is stored **only in the browser** (`localStorage`) and sent **only to openrouter.ai**; DSH's settings wire redacts secret-role fields before they reach any browser, making the key unusable from settings [2]. If you paste a normal inference key, the setup box labels it **insufficient** because a plain inference key authenticates but gets **HTTP 403** on `/keys` [2].",
+  "raw_text": "dsh-openrouter-monitor requests the OpenRouter provisioning key via a **hover card** on the row, where you paste an **OpenRouter Provisioning/Management key** (`sk-or-v1-…` created with provisioning enabled) [2]. You cannot place this key in DSH settings because the key is stored **only in the browser** (`localStorage`) and sent **only to openrouter.ai**; DSH's settings wire redacts secret-role fields before they reach any browser, making the key unusable from settings [2]. If you paste a normal inference key, the setup box labels it **insufficient** because a plain inference key authenticates but gets **HTTP 403** on `/keys` [2].",
+  "thinking": "",
+  "prompt_tokens": 1168,
+  "completion_tokens": 149,
+  "ttft_ms": 723.53,
+  "generation_ms": 9234.58,
+  "decode_ms": 8511.05,
+  "tokens_per_sec": 17.51,
+  "tokens_per_sec_incl_prefill": 16.14,
+  "finish_reason": "stop"
+ },
+ "answer": "dsh-openrouter-monitor requests the OpenRouter provisioning key via a **hover card** on the row, where you paste an **OpenRouter Provisioning/Management key** (`sk-or-v1-…` created with provisioning enabled) [2]. You cannot place this key in DSH settings because the key is stored **only in the browser** (`localStorage`) and sent **only to openrouter.ai**; DSH's settings wire redacts secret-role fields before they reach any browser, making the key unusable from settings [2]. If you paste a normal inference key, the setup box labels it **insufficient** because a plain inference key authenticates but gets **HTTP 403** on `/keys` [2].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Oliver0804/dsh-openrouter-monitor",
+   "chunk_id": "md_cap512-e97b85ad32d613de",
+   "heading_path": "dsh-openrouter-monitor",
+   "url": "https://github.com/Oliver0804/dsh-openrouter-monitor/blob/HEAD/README.md#dsh-openrouter-monitor",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Oliver0804/dsh-openrouter-monitor",
+   "chunk_id": "md_cap512-9c680a7dac4465d1",
+   "heading_path": "dsh-openrouter-monitor > Setup",
+   "url": "https://github.com/Oliver0804/dsh-openrouter-monitor/blob/HEAD/README.md#setup",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "Oliver0804/dsh-openrouter-monitor",
+    "chunk_id": "md_cap512-9c680a7dac4465d1",
+    "heading_path": "dsh-openrouter-monitor > Setup",
+    "citation_status": "head_only",
+    "url": "https://github.com/Oliver0804/dsh-openrouter-monitor/blob/HEAD/README.md#setup"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1
+  ],
+  "uncited_claims": [
+   "You cannot place this key in DSH settings because the key is stored **only in the browser** (`localStorage`) and sent **only to openrouter.ai**;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 89.352,
+  "evidence_ms": 8.99,
+  "generation_ms": 9234.58,
+  "ttft_ms": 723.53,
+  "end_to_end_ms": 9332.92,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:04:15Z",
+   "generation_ms": 9237.82,
+   "finish_reason": "stop",
+   "completion_tokens": 149
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:04:15Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:04:15Z"
+ }
+}

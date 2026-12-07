@@ -1,0 +1,491 @@
+{
+ "question_id": "q-devops_infra-002",
+ "task_type": null,
+ "subtype": null,
+ "question": "Archiving old conversations only hides them, so I end up with a growing pile I cannot audit. I want to open that hidden set, see log paths and live/persisted status, un-hide the ones that still matter and permanently remove the rest.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 99.007,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.869,
+    "encode_ms": 0.0,
+    "search_ms": 9.999
+   },
+   "dense": {
+    "retrieve_ms": 85.768,
+    "encode_ms": 64.373,
+    "search_ms": 21.369
+   },
+   "fusion_ms": 0.603,
+   "evidence_ms": 0.212,
+   "total_ms": 98.915
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "trimine/dsh-purge-archived",
+    "rrf_score": 0.166666666667,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5dd05a25c61bb8bf",
+     "md_cap512-8c6d99f135a630f5",
+     "md_cap512-0b1d2b8bd6a74d5d"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "DreamStan/dsh-archive-session",
+    "rrf_score": 0.152757078987,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b1af86ca938010e7"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "joyboy-yy/dsh-archive-purge",
+    "rrf_score": 0.141025641026,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3269e91723a7b5b9",
+     "md_cap512-4eaecb75662ad186",
+     "md_cap512-c0fce686c5df3a48"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "loonylabs/dsh-model-chooser",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6baab044cdb9858f"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Joe-0202/dsh-archive-manager",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8a13ca489420f6a5"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "adamcjm/dsh-workspace-visibility",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4fc0fe771c120b91",
+     "md_cap512-803d3d0e0a239278",
+     "md_cap512-5739e0c9bc159715"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "aobakaolengmian/dsh-projects",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cee449f082a69222"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "leogottadothebest/dsh-plugin-archived-conversations",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fc0ea2fc312ce51e",
+     "md_cap512-25f07f28ad68c836"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "qianshe/dsh-assistant-optimization",
+    "rrf_score": 0.088333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6a972c4a34be4bc5",
+     "md_cap512-92bf34e1db231a75",
+     "md_cap512-32d0a89d95216438"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "DevTarlow/dsh-background-swapper",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-667c3169075fc5cb"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "trimine/dsh-purge-archived",
+   "chunk_id": "md_cap512-5dd05a25c61bb8bf",
+   "heading_path": "dsh-purge-archived",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/trimine/dsh-purge-archived/blob/HEAD/README.md#dsh-purge-archived",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e2531144e445c298f89bb318dfee853eebe9ff976afa351dd5be8ec3cae8b95e",
+   "readme_path": "README.md",
+   "quote": "# dsh-purge-archived\n\n[English](#english) | [中文](#中文)\n\n## English\n\n**Permanently delete archived conversations in DeepSeek Harness — the stored log, the projection cache, the archive mark, and the workspace membership.**\n\nDeepSeek Harness deliberately ships no Session deletion: `@deepseek-ai/dsh-session-persistence-jsonl` documents that \"logs accumulate under `root` until removed externally; the seam has no deletion API\", and `@deepseek-ai/dsh-client-ui-workspace` lists \"No Session deletion\" as a known limitation. Archiving only sets a mark; the log stays on disk forever. This plugin adds exactly that one missing operation.\n\n### Features\n\n- **Delete permanently…** — a red row at the end of an archived Session's `...` menu, with a confirmation dialog.\n- **Clean up archived chats** — a first-class sidebar panel (beside Plugins and Automation tasks) listing every archived conversation with its size, last activity, and title.\n- **Bulk delete** — select any rows, or delete everything in one go.\n- **Dangling-entry cleanup** — conversations whose log files were already deleted by hand still leave an archive mark and workspace membership behind. They are listed as **No log** and can be cleaned in one click.\n- Bilingual UI (English / 简体中文), theme-token styling, keyboard-accessible dialog.\n\n### What one purge removes\n\n| Artifact | Path |\n| --- | --- |\n| Stored log generation(s) | `<DSH_HOME>/sessions/<project>/<sessionId>/` |\n| Projection-cache checkpoint | `<DSH_HOME>/storages/session_projcache/sessions/<sessionId>.json` |\n| Archive mark | the registry's durable archive set |\n| Workspace membership | every Workspace's `sessionIds` |\n\nConnected Clients drop the row immediately through the ordinary `api-session/removed` notification.\n\n**Safety.** Only two kinds of entry are accepted: an id in the durable archive set, or an id with no stored log and no live Session (pure registry residue). An ordinary, still-stored, unarchived conversation is always refused. The HTTP routes accept only a same-origin, JSON-bodied `POST`.\n\n",
+   "full_chars": 2045,
+   "sent_chars": 2045,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "DreamStan/dsh-archive-session",
+   "chunk_id": "md_cap512-b1af86ca938010e7",
+   "heading_path": "@dsh-external/dsh-archive-session",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/DreamStan/dsh-archive-session/blob/e19ea6fe9f773f4bcd9887082bee0c113757dccb/README.md#dsh-externaldsh-archive-session",
+   "citation_status": "pinned_commit",
+   "commit_sha": "e19ea6fe9f773f4bcd9887082bee0c113757dccb",
+   "readme_sha256": "5e5ca63894bd1aab7828cf2620a5f3d9e45de8f28e0cf6827dd9a1bde373234e",
+   "readme_path": "README.md",
+   "quote": "# @dsh-external/dsh-archive-session\n\n[English](README.md) | [中文](README.zh.md)\n\nA DSH plugin for browsing archived sessions and safely deleting them.\n\nDSH officially supports archiving sessions, but it does not provide a way to view archived sessions, close them from memory, unarchive them, or delete them. This plugin fills that gap.\n\n## Features\n\n- **Browse archived sessions**\n  - Lists sessions in the registry-global archive set with title, session ID, workspace path, creation time, live/running/persisted status, and log path.\n- **Close in-memory sessions without restarting DSH**\n  - A finished conversation can still be held in memory by DSH. `archived_session_close` flushes and detaches an idle session so it becomes persisted-only immediately.\n- **Unarchive sessions**\n  - Removes a session from the archive set so it reappears in the sidebar/grouping surfaces and can be closed normally.\n- **Delete archived sessions**\n  - Physically removes the session log directory for JSONL backends after explicit confirmation.\n- **Settings UI**\n  - A dedicated **Archived Sessions** page under DSH Web Settings.\n- **Host HTTP API**\n  - Simple JSON endpoints for automation.\n\n## Agent Tools\n\n| Tool | Description |\n| --- | --- |\n| `archived_sessions_list` | List archived sessions that still resolve to a real session. |\n| `archived_session_close` | Close an idle in-memory archived session (flush + detach), no restart required. |\n| `archived_session_unarchive` | Remove a session from the archive set so it becomes visible again in the sidebar. |\n| `archived_session_delete` | Delete an archived session permanently. Requires `confirm: true`. |\n\n## Settings UI\n\nOpen DSH Web Settings and select **Archived Sessions**.\n\nEach row shows:\n\n- Title / session name\n- Session ID and workspace path (full value on hover)\n- Creation time\n- Full log path\n- Status badge: `Running`, `Open (idle)`, or `Persisted`\n\nAvailable actions per row:\n\n- **Close session** – turn an idle in-memory session into persisted-only\n- **Unarchive** – make the session visible again in the sidebar\n- **Delete** – permanently delete the session (enabled only after it is persisted-only)\n\n",
+   "full_chars": 2161,
+   "sent_chars": 2161,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "joyboy-yy/dsh-archive-purge",
+   "chunk_id": "md_cap512-3269e91723a7b5b9",
+   "heading_path": "dsh-archive-purge > Ghost rows, and the two layers that remove them",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/joyboy-yy/dsh-archive-purge/blob/HEAD/README.md#ghost-rows-and-the-two-layers-that-remove-them",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "651a36ed792ba0a242f162b1b3f84f77577f425223751f8c5e3ea6fe8472c6c7",
+   "readme_path": "README.md",
+   "quote": "## Ghost rows, and the two layers that remove them\n\nDSH's browser session list is **event-driven**: it only adds and removes entries in response to `api-session/added` / `api-session/removed`. A deleted session also leaves the archive set, so in the sidebar it goes from \"hidden\" to \"should be shown\" — and the cached row becomes a visible, clickable row that fails with `session/not-found` when opened.\n\nTwo layers remove it:\n\n- **Host side (authoritative).** After a successful delete and *before* the archive set is rewritten, the host emits `ctx.emit('api-session/removed', id)` — the remote event the session controller defines and forwards for exactly this fact. The client receives a `{ kind: 'remove', sessionId }` change and drops the row. Emitting before the registry write avoids a flash where the row is un-hidden and then disappears.\n- **Client side (self-healing fallback).** The inventory carries `persistedIds` — the session ids the host's persistence layer actually knows. The panel diffs the browser's cached ids against it, folds the remainder into the same hide rule, and shows the count under the title. The diff is recomputed on every read rather than accumulated, so one failed read cannot permanently hide a live session. Ids deleted within this page session are tracked separately as a union, since that needs no read to take effect.\n\n**If you deleted sessions before both layers existed**, those leftover rows need one page reload to disappear — the client re-fetches the list from the host on load. Deletions made afterwards do not leave them.\n\n",
+   "full_chars": 1572,
+   "sent_chars": 1572,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "loonylabs/dsh-model-chooser",
+   "chunk_id": "md_cap512-6baab044cdb9858f",
+   "heading_path": "🎛️ dsh-model-chooser > Features",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/loonylabs/dsh-model-chooser/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2dd5b7a4dd088fbdcd348d4fe84bc248ac35130ee34189bf4bc5227617ba4de1",
+   "readme_path": "README.md",
+   "quote": "- **🔍 Instant search** across model names and descriptions\n- **📊 Sortable table columns** — click `Name`, `Ctx` or `Price` to sort asc/desc; a third click returns to the provider-grouped view\n- **⭐ Favorites** — star models, toggle favorites-only from the table header; persisted in `localStorage`\n- **🙈 Hide & shrink** — a blacklist to make the picker smaller: hover a row and click **✕** to hide that model (or **✕** on a group header to hide a whole provider), then manage everything from the **⚙** button in the search bar — list what is hidden, un-hide single entries or click *show all*. Persisted in `localStorage`, so your trimmed list survives reloads; hidden settings never touch the DSH configuration document\n- **🏠 Local tag** — providers are flagged *local* by their real endpoint (baseURL from settings: loopback / RFC1918 / LAN hostnames), never by price guesswork; the **Local** box next to the search input filters to them\n- **▾ Collapsible provider groups** — collapse state is persisted per provider\n- **🔄 Auto model-list update** — while the picker is mounted, the provider/model directory is re-loaded automatically every 5 minutes (configurable), so locally added models show up without reopening the panel\n- **⟳ Manual refresh from the provider APIs** — the **⟳** button in the search row re-syncs **every** configured `llm-pi-ai` provider from its live `GET {baseURL}/models` and writes the merged model lists back to the configuration document (details [below](#refresh-button--in-the-picker)); while a pass runs the button shows `⟳ …` and is disabled, and a per-provider tooltip reports `+added / −removed` plus any error\n- **🔌 Live inventory for local gateways** — for routes that point at a local gateway the picker asks the gateway itself which models it currently serves (`GET /model-chooser/server-models`, 5 s per route); the **Live** toggle next to **Local** then hides configured entries the gateway does not actually serve, while unreachable routes keep their configured list\n- **💰 Model prices** from [models.dev](https://models.dev) (the same source OpenCode uses), shown as `$input/$output` per 1",
+   "full_chars": 2134,
+   "sent_chars": 2134,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1830,
+  "prompt_tokens": 2485,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-8a13ca489420f6a5",
+   "repo": "Joe-0202/dsh-archive-manager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4fc0fe771c120b91",
+   "repo": "adamcjm/dsh-workspace-visibility",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cee449f082a69222",
+   "repo": "aobakaolengmian/dsh-projects",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-fc0ea2fc312ce51e",
+   "repo": "leogottadothebest/dsh-plugin-archived-conversations",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6a972c4a34be4bc5",
+   "repo": "qianshe/dsh-assistant-optimization",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-667c3169075fc5cb",
+   "repo": "DevTarlow/dsh-background-swapper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8c6d99f135a630f5",
+   "repo": "trimine/dsh-purge-archived",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4eaecb75662ad186",
+   "repo": "joyboy-yy/dsh-archive-purge",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] trimine/dsh-purge-archived — dsh-purge-archived\n# dsh-purge-archived\n\n[English](#english) | [中文](#中文)\n\n## English\n\n**Permanently delete archived conversations in DeepSeek Harness — the stored log, the projection cache, the archive mark, and the workspace membership.**\n\nDeepSeek Harness deliberately ships no Session deletion: `@deepseek-ai/dsh-session-persistence-jsonl` documents that \"logs accumulate under `root` until removed externally; the seam has no deletion API\", and `@deepseek-ai/dsh-client-ui-workspace` lists \"No Session deletion\" as a known limitation. Archiving only sets a mark; the log stays on disk forever. This plugin adds exactly that one missing operation.\n\n### Features\n\n- **Delete permanently…** — a red row at the end of an archived Session's `...` menu, with a confirmation dialog.\n- **Clean up archived chats** — a first-class sidebar panel (beside Plugins and Automation tasks) listing every archived conversation with its size, last activity, and title.\n- **Bulk delete** — select any rows, or delete everything in one go.\n- **Dangling-entry cleanup** — conversations whose log files were already deleted by hand still leave an archive mark and workspace membership behind. They are listed as **No log** and can be cleaned in one click.\n- Bilingual UI (English / 简体中文), theme-token styling, keyboard-accessible dialog.\n\n### What one purge removes\n\n| Artifact | Path |\n| --- | --- |\n| Stored log generation(s) | `<DSH_HOME>/sessions/<project>/<sessionId>/` |\n| Projection-cache checkpoint | `<DSH_HOME>/storages/session_projcache/sessions/<sessionId>.json` |\n| Archive mark | the registry's durable archive set |\n| Workspace membership | every Workspace's `sessionIds` |\n\nConnected Clients drop the row immediately through the ordinary `api-session/removed` notification.\n\n**Safety.** Only two kinds of entry are accepted: an id in the durable archive set, or an id with no stored log and no live Session (pure registry residue). An ordinary, still-stored, unarchived conversation is always refused. The HTTP routes accept only a same-origin, JSON-bodied `POST`.\n\n\n\n[2] DreamStan/dsh-archive-session — @dsh-external/dsh-archive-session\n# @dsh-external/dsh-archive-session\n\n[English](README.md) | [中文](README.zh.md)\n\nA DSH plugin for browsing archived sessions and safely deleting them.\n\nDSH officially supports archiving sessions, but it does not provide a way to view archived sessions, close them from memory, unarchive them, or delete them. This plugin fills that gap.\n\n## Features\n\n- **Browse archived sessions**\n  - Lists sessions in the registry-global archive set with title, session ID, workspace path, creation time, live/running/persisted status, and log path.\n- **Close in-memory sessions without restarting DSH**\n  - A finished conversation can still be held in memory by DSH. `archived_session_close` flushes and detaches an idle session so it becomes persisted-only immediately.\n- **Unarchive sessions**\n  - Removes a session from the archive set so it reappears in the sidebar/grouping surfaces and can be closed normally.\n- **Delete archived sessions**\n  - Physically removes the session log directory for JSONL backends after explicit confirmation.\n- **Settings UI**\n  - A dedicated **Archived Sessions** page under DSH Web Settings.\n- **Host HTTP API**\n  - Simple JSON endpoints for automation.\n\n## Agent Tools\n\n| Tool | Description |\n| --- | --- |\n| `archived_sessions_list` | List archived sessions that still resolve to a real session. |\n| `archived_session_close` | Close an idle in-memory archived session (flush + detach), no restart required. |\n| `archived_session_unarchive` | Remove a session from the archive set so it becomes visible again in the sidebar. |\n| `archived_session_delete` | Delete an archived session permanently. Requires `confirm: true`. |\n\n## Settings UI\n\nOpen DSH Web Settings and select **Archived Sessions**.\n\nEach row shows:\n\n- Title / session name\n- Session ID and workspace path (full value on hover)\n- Creation time\n- Full log path\n- Status badge: `Running`, `Open (idle)`, or `Persisted`\n\nAvailable actions per row:\n\n- **Close session** – turn an idle in-memory session into persisted-only\n- **Unarchive** – make the session visible again in the sidebar\n- **Delete** – permanently delete the session (enabled only after it is persisted-only)\n\n\n\n[3] joyboy-yy/dsh-archive-purge — dsh-archive-purge > Ghost rows, and the two layers that remove them\n## Ghost rows, and the two layers that remove them\n\nDSH's browser session list is **event-driven**: it only adds and removes entries in response to `api-session/added` / `api-session/removed`. A deleted session also leaves the archive set, so in the sidebar it goes from \"hidden\" to \"should be shown\" — and the cached row becomes a visible, clickable row that fails with `session/not-found` when opened.\n\nTwo layers remove it:\n\n- **Host side (authoritative).** After a successful delete and *before* the archive set is rewritten, the host emits `ctx.emit('api-session/removed', id)` — the remote event the session controller defines and forwards for exactly this fact. The client receives a `{ kind: 'remove', sessionId }` change and drops the row. Emitting before the registry write avoids a flash where the row is un-hidden and then disappears.\n- **Client side (self-healing fallback).** The inventory carries `persistedIds` — the session ids the host's persistence layer actually knows. The panel diffs the browser's cached ids against it, folds the remainder into the same hide rule, and shows the count under the title. The diff is recomputed on every read rather than accumulated, so one failed read cannot permanently hide a live session. Ids deleted within this page session are tracked separately as a union, since that needs no read to take effect.\n\n**If you deleted sessions before both layers existed**, those leftover rows need one page reload to disappear — the client re-fetches the list from the host on load. Deletions made afterwards do not leave them.\n\n\n\n[4] loonylabs/dsh-model-chooser — 🎛️ dsh-model-chooser > Features\n- **🔍 Instant search** across model names and descriptions\n- **📊 Sortable table columns** — click `Name`, `Ctx` or `Price` to sort asc/desc; a third click returns to the provider-grouped view\n- **⭐ Favorites** — star models, toggle favorites-only from the table header; persisted in `localStorage`\n- **🙈 Hide & shrink** — a blacklist to make the picker smaller: hover a row and click **✕** to hide that model (or **✕** on a group header to hide a whole provider), then manage everything from the **⚙** button in the search bar — list what is hidden, un-hide single entries or click *show all*. Persisted in `localStorage`, so your trimmed list survives reloads; hidden settings never touch the DSH configuration document\n- **🏠 Local tag** — providers are flagged *local* by their real endpoint (baseURL from settings: loopback / RFC1918 / LAN hostnames), never by price guesswork; the **Local** box next to the search input filters to them\n- **▾ Collapsible provider groups** — collapse state is persisted per provider\n- **🔄 Auto model-list update** — while the picker is mounted, the provider/model directory is re-loaded automatically every 5 minutes (configurable), so locally added models show up without reopening the panel\n- **⟳ Manual refresh from the provider APIs** — the **⟳** button in the search row re-syncs **every** configured `llm-pi-ai` provider from its live `GET {baseURL}/models` and writes the merged model lists back to the configuration document (details [below](#refresh-button--in-the-picker)); while a pass runs the button shows `⟳ …` and is disabled, and a per-provider tooltip reports `+added / −removed` plus any error\n- **🔌 Live inventory for local gateways** — for routes that point at a local gateway the picker asks the gateway itself which models it currently serves (`GET /model-chooser/server-models`, 5 s per route); the **Live** toggle next to **Local** then hides configured entries the gateway does not actually serve, while unreachable routes keep their configured list\n- **💰 Model prices** from [models.dev](https://models.dev) (the same source OpenCode uses), shown as `$input/$output` per 1\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Archiving old conversations only hides them, so I end up with a growing pile I cannot audit. I want to open that hidden set, see log paths and live/persisted status, un-hide the ones that still matter and permanently remove the rest.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2485
+ },
+ "generation": {
+  "text": "To address your need to audit, un-hide, and permanently remove archived conversations, the following plugins offer specific capabilities:\n\n**1. View archived sessions with details (log paths, status)**\n*   **DreamStan/dsh-archive-session** provides a sidebar panel listing archived sessions with their title, session ID, workspace path, creation time, and **live/running/persisted status**, along with the **full log path** [2].\n*   **joyboy-yy/dsh-archive-purge** addresses the issue of \"ghost rows\" (visible but broken entries) caused by deleted sessions leaving archive marks. It explains that the client side uses `persistedIds` to diff against the host's actual persistence layer, hiding rows that no longer resolve to real sessions [3].\n\n**2. Un-hide (unarchive) sessions**\n*   **DreamStan/dsh-archive-session** includes an **Unarchive** action that removes a session from the archive set, making it visible again in the sidebar and allowing it to be closed normally [2].\n*   **joyboy-yy/dsh-archive-purge** does not explicitly describe an \"unarchive\" button but focuses on cleaning up \"ghost rows\" where the log is gone but the mark remains [3].\n\n**3. Permanently delete sessions**\n*   **DreamStan/dsh-archive-session",
+  "raw_text": "To address your need to audit, un-hide, and permanently remove archived conversations, the following plugins offer specific capabilities:\n\n**1. View archived sessions with details (log paths, status)**\n*   **DreamStan/dsh-archive-session** provides a sidebar panel listing archived sessions with their title, session ID, workspace path, creation time, and **live/running/persisted status**, along with the **full log path** [2].\n*   **joyboy-yy/dsh-archive-purge** addresses the issue of \"ghost rows\" (visible but broken entries) caused by deleted sessions leaving archive marks. It explains that the client side uses `persistedIds` to diff against the host's actual persistence layer, hiding rows that no longer resolve to real sessions [3].\n\n**2. Un-hide (unarchive) sessions**\n*   **DreamStan/dsh-archive-session** includes an **Unarchive** action that removes a session from the archive set, making it visible again in the sidebar and allowing it to be closed normally [2].\n*   **joyboy-yy/dsh-archive-purge** does not explicitly describe an \"unarchive\" button but focuses on cleaning up \"ghost rows\" where the log is gone but the mark remains [3].\n\n**3. Permanently delete sessions**\n*   **DreamStan/dsh-archive-session",
+  "thinking": "",
+  "prompt_tokens": 2485,
+  "completion_tokens": 280,
+  "ttft_ms": 1159.1,
+  "generation_ms": 28162.63,
+  "decode_ms": 27003.53,
+  "tokens_per_sec": 10.37,
+  "tokens_per_sec_incl_prefill": 9.94,
+  "finish_reason": "length"
+ },
+ "answer": "To address your need to audit, un-hide, and permanently remove archived conversations, the following plugins offer specific capabilities:\n\n**1. View archived sessions with details (log paths, status)**\n*   **DreamStan/dsh-archive-session** provides a sidebar panel listing archived sessions with their title, session ID, workspace path, creation time, and **live/running/persisted status**, along with the **full log path** [2].\n*   **joyboy-yy/dsh-archive-purge** addresses the issue of \"ghost rows\" (visible but broken entries) caused by deleted sessions leaving archive marks. It explains that the client side uses `persistedIds` to diff against the host's actual persistence layer, hiding rows that no longer resolve to real sessions [3].\n\n**2. Un-hide (unarchive) sessions**\n*   **DreamStan/dsh-archive-session** includes an **Unarchive** action that removes a session from the archive set, making it visible again in the sidebar and allowing it to be closed normally [2].\n*   **joyboy-yy/dsh-archive-purge** does not explicitly describe an \"unarchive\" button but focuses on cleaning up \"ghost rows\" where the log is gone but the mark remains [3].\n\n**3. Permanently delete sessions**\n*   **DreamStan/dsh-archive-session",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "trimine/dsh-purge-archived",
+   "chunk_id": "md_cap512-5dd05a25c61bb8bf",
+   "heading_path": "dsh-purge-archived",
+   "url": "https://github.com/trimine/dsh-purge-archived/blob/HEAD/README.md#dsh-purge-archived",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "DreamStan/dsh-archive-session",
+   "chunk_id": "md_cap512-b1af86ca938010e7",
+   "heading_path": "@dsh-external/dsh-archive-session",
+   "url": "https://github.com/DreamStan/dsh-archive-session/blob/e19ea6fe9f773f4bcd9887082bee0c113757dccb/README.md#dsh-externaldsh-archive-session",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "joyboy-yy/dsh-archive-purge",
+   "chunk_id": "md_cap512-3269e91723a7b5b9",
+   "heading_path": "dsh-archive-purge > Ghost rows, and the two layers that remove them",
+   "url": "https://github.com/joyboy-yy/dsh-archive-purge/blob/HEAD/README.md#ghost-rows-and-the-two-layers-that-remove-them",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "loonylabs/dsh-model-chooser",
+   "chunk_id": "md_cap512-6baab044cdb9858f",
+   "heading_path": "🎛️ dsh-model-chooser > Features",
+   "url": "https://github.com/loonylabs/dsh-model-chooser/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "DreamStan/dsh-archive-session",
+    "chunk_id": "md_cap512-b1af86ca938010e7",
+    "heading_path": "@dsh-external/dsh-archive-session",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/DreamStan/dsh-archive-session/blob/e19ea6fe9f773f4bcd9887082bee0c113757dccb/README.md#dsh-externaldsh-archive-session"
+   },
+   {
+    "number": 3,
+    "repo": "joyboy-yy/dsh-archive-purge",
+    "chunk_id": "md_cap512-3269e91723a7b5b9",
+    "heading_path": "dsh-archive-purge > Ghost rows, and the two layers that remove them",
+    "citation_status": "head_only",
+    "url": "https://github.com/joyboy-yy/dsh-archive-purge/blob/HEAD/README.md#ghost-rows-and-the-two-layers-that-remove-them"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   4
+  ],
+  "uncited_claims": [
+   "To address your need to audit, un-hide, and permanently remove archived conversations, the following plugins offer specific capabilities:",
+   "View archived sessions with details (log paths, status)**",
+   "**joyboy-yy/dsh-archive-purge** addresses the issue of \"ghost rows\" (visible but broken entries) caused by deleted sessions leaving archive marks.",
+   "Un-hide (unarchive) sessions**",
+   "Permanently delete sessions**"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 13,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 99.007,
+  "evidence_ms": 66.76,
+  "generation_ms": 28162.63,
+  "ttft_ms": 1159.1,
+  "end_to_end_ms": 28328.39,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:21:43Z",
+   "generation_ms": 28168.76,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:21:43Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:21:43Z"
+ }
+}

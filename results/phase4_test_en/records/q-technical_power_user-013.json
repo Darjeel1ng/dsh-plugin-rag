@@ -1,0 +1,549 @@
+{
+ "question_id": "q-technical_power_user-013",
+ "task_type": null,
+ "subtype": null,
+ "question": "Windows 10 desktop profile, Node 20 only, and I want a native toast in the corner whenever an approval prompt or a finished run needs me, with per-event delays I can tune and no external service.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 96.737,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 12.18,
+    "encode_ms": 0.0,
+    "search_ms": 12.084
+   },
+   "dense": {
+    "retrieve_ms": 81.121,
+    "encode_ms": 60.346,
+    "search_ms": 20.44
+   },
+   "fusion_ms": 0.617,
+   "evidence_ms": 0.213,
+   "total_ms": 96.633
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "JamesYasR/dsh-system-notify",
+    "rrf_score": 0.164935064935,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-32fd8c085cb28a44",
+     "md_cap512-0617c69d15cfdf38",
+     "md_cap512-5a05e4a065acbe14"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "FANLS05/dsh-desktop-notifications",
+    "rrf_score": 0.152631578947,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-23c95ad91b6abc75",
+     "md_cap512-f7ce94de84614301",
+     "md_cap512-206ce4cb3776c6af"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "pengpenglele/dsh-approval-notify",
+    "rrf_score": 0.148351648352,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d7ed97c19cf101f2",
+     "md_cap512-bc38886cf66e1987",
+     "md_cap512-a00b8fde84265e26"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "ltao0829/dsh-task-notify",
+    "rrf_score": 0.139492753623,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7f14c800165654b5",
+     "md_cap512-0f17d00dea4ca776",
+     "md_cap512-f1a750376597373a"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "4478sc/DSH_Monitor",
+    "rrf_score": 0.137770897833,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-33cf8e776490ab53",
+     "md_cap512-562e9a5009bca485",
+     "md_cap512-eb9254f0c1816424"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "nishit130/dsh-notification",
+    "rrf_score": 0.134252539913,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-77c65bbe4057fcdb",
+     "md_cap512-45ede0f56a1f9376",
+     "md_cap512-20ac4b973ffee2bd"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "nanshang328/dsh-desk-card",
+    "rrf_score": 0.116013071895,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-43813d039b6c9236"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "u-fw/dsh-notify",
+    "rrf_score": 0.11524822695,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a5660dc9376cb770",
+     "md_cap512-68d737defd886626",
+     "md_cap512-423ddd1fef70fe36"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "knownothing114/dsh-notify",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-99af176e5cbe4348"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "sakuraboy9128-cmd/dsh-approval-notify",
+    "rrf_score": 0.10625,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a5569b8fd1440607",
+     "md_cap512-333a6412488a1b81",
+     "md_cap512-fac1ebf0d08960ab"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "JamesYasR/dsh-system-notify",
+   "chunk_id": "md_cap512-32fd8c085cb28a44",
+   "heading_path": "dsh-system-notify > Features",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JamesYasR/dsh-system-notify/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c9317fcc9285f7f65fcf3b5a19d73dd5d38b0d2809a201b23fb674bd63a5af2c",
+   "readme_path": "README.md",
+   "quote": "## Features\n\n- **11 notification events** — turn complete/error/blocked/max-tokens/aborted, input needed, approval needed, goal complete/blocked, subagent finished, workflow finished.\n- **Four styles** — privacy (event only), simple, standard, detailed.\n- **Interactive approvals** — approve or reject a tool call directly on the toast; the outcome is returned to DSH.\n- **Interactive questions** — choose a listed option from the toast, pick from a checklist for multi-select, or type a custom answer in an input dialog.\n- **Custom sounds per event** — upload a WAV/OGG from the settings page (stored beside the config); separate files for normal and error events, plus the two bundled sounds.\n- **Sound** — system sound, two bundled original chimes, or your own file; separate normal/error sounds; volume on Ubuntu.\n- **Delivery modes** — toast + sound, toast only, or sound only.\n- **Quiet hours** — suppress normal notifications overnight, optionally still notify on critical errors.\n- **Rate control** — minimum task duration, per-event cooldown, optional subagent-session filtering.\n- **Click to focus** — on Windows the toast uses DSH Desktop's official `dsh://open` deep link; on Ubuntu it can focus a window via `wmctrl`/`xdotool`, then falls back to opening a link. The whole click action can be disabled.\n- **Agent tool (opt-in)** — `send_desktop_notification` lets the model send an explicit notification when you asked to be pinged.\n- **Bilingual UI** — Chinese/English settings page; notification text follows the system locale or can be forced to Chinese/English.\n- **Zero runtime dependencies** — Node built-ins and the OS notification stack.\n\n",
+   "full_chars": 1660,
+   "sent_chars": 1660,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "FANLS05/dsh-desktop-notifications",
+   "chunk_id": "md_cap512-23c95ad91b6abc75",
+   "heading_path": "dsh-desktop-notifications",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/FANLS05/dsh-desktop-notifications/blob/c53b2c5ba0aeb99071d25e8cd387c9e0b7041685/README.md#dsh-desktop-notifications",
+   "citation_status": "pinned_commit",
+   "commit_sha": "c53b2c5ba0aeb99071d25e8cd387c9e0b7041685",
+   "readme_sha256": "b045855a4667cfca2d8c37f200c509b5e03aeef4d4825834c88497f6bce09f63",
+   "readme_path": "README.md",
+   "quote": "# dsh-desktop-notifications\n\n**Windows toast notifications for [DeepSeek Harness](https://github.com/deepseek-ai) (dsh)** — get a native\nnotification in the bottom-right corner when DSH needs you (approval request, question) or finishes work\n(run completed, error, sign-in required).\n\nEvery toast is **led by the conversation name**, so when several sessions are running you can tell at a\nglance which one is calling you. Approval and question toasts fire **instantly, with no delay**, and the\ntext is **markdown-free** (`**`, `` ` ``, `~~` never leak into a notification).\n\n```\n小明的课表整理                                  <- line 1: conversation name (always)\n需要你确认权限 · pwsh · 删除 Downloads 下的文件    <- line 2: what is happening\n```\n\n`dsh-plugin` · Windows-only host plugin · no dependencies · no build step · MIT\n\n",
+   "full_chars": 811,
+   "sent_chars": 811,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "pengpenglele/dsh-approval-notify",
+   "chunk_id": "md_cap512-d7ed97c19cf101f2",
+   "heading_path": "dsh-win-approval-notify",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/pengpenglele/dsh-approval-notify/blob/HEAD/README.md#dsh-win-approval-notify",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c2a416ebb2fd044bc416a3ebc56e1d5f992a2539bde8c858f24bb99c6d634714",
+   "readme_path": "README.md",
+   "quote": "# dsh-win-approval-notify\n\n[中文文档](./README.zh.md) · English\n\nA DeepSeek Harness (DSH) desktop plugin: sends a **native Windows toast notification** when DSH **needs your approval**, is **waiting for your answer / review**, or **finishes a turn** — with the full reason in the notification. Every switch is graphical, on DSH's **Plugins** page, and applies on save — no restart.\n\n- Delivery channel: WinRT toast through Windows PowerShell 5.1; the source shows as **DeepSeek Harness** (AUMID `com.deepseek.dsh`) and lands in the Windows notification center.\n- The \"session\" field shows the **session title** (the workspace folder name when there is no title), never the session id.\n- It only listens to session events; it does not register the `approval/request` / `user-questions/request` waterfalls, so it never takes part in approving or answering.\n- Every scenario can be turned off independently; the approval scenarios also support a tool-name allowlist.\n- **Background tasks (subagents, e.g. dsh-mnemon's memory housekeeping) are not announced by default**; enable them on the settings page if needed.\n\n## Requirements\n\n- Windows 10/11 with `C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe` present (the WinRT toast projection is only available in PowerShell 5.1).\n- **DSH desktop**, profile `desktop`, runtime `0.2.x` (developed on `0.2.1-rc.3`).\n- In Windows **Settings → System → Notifications**, allow \"DeepSeek Harness\" and turn off Focus Assist / Do Not Disturb (on Windows 11 also clear \"turn on do not disturb automatically when using full screen\").\n\n## Install\n\n",
+   "full_chars": 1587,
+   "sent_chars": 1587,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "ltao0829/dsh-task-notify",
+   "chunk_id": "md_cap512-7f14c800165654b5",
+   "heading_path": "dsh-task-notify > Features",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ltao0829/dsh-task-notify/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2174eead47b22f05d5b7bad43b25c8888a4b70b780368c6f465a393cdae82eac",
+   "readme_path": "README.md",
+   "quote": "## Features\n\n- **Turn completion** — fires when an agent turn (thinking or tool use) finishes.\n- **Background job** — fires when a background command or subagent job settles (`completed`, `failed`, `killed`).\n- **Review needed** — fires when a running task waits for approval, plan review, or a question answer.\n- **Failure** — fires when an agent turn errors or a background job fails / is killed.\n- **Three channels** — OS-level browser notification, in-page toast, optional two-tone beep.\n- **Per-event config** — every trigger and channel can be toggled independently.\n- **Customizable** — title/body templates, sound style and volume, toast corner and duration, quiet hours, per-session mute.\n\n## Requirements\n\n| Requirement | Notes |\n| --- | --- |\n| **DeepSeek Harness** | `0.2.0-rc.2` or newer `0.2.x` — the compatibility gate reads `peerDependencies`, and every DSH peer is pinned to `^0.2.0-rc.2` |\n| **Node.js** | `>=22.0.0` (CI runs Node 22 and 24; the shipped desktop runtime embeds Node 24) |\n| **pnpm** | Needed only when installing through the `dsh plugin` CLI. The desktop app installs with the pnpm it bundles |\n\n",
+   "full_chars": 1130,
+   "sent_chars": 1130,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "4478sc/DSH_Monitor",
+   "chunk_id": "md_cap512-33cf8e776490ab53",
+   "heading_path": "dsh-approval-toast",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/4478sc/DSH_Monitor/blob/3cf2330b461a5e27e83b302afc2d20ffb37c47af/README.md#dsh-approval-toast",
+   "citation_status": "pinned_commit",
+   "commit_sha": "3cf2330b461a5e27e83b302afc2d20ffb37c47af",
+   "readme_sha256": "09458f89513fcdbcd9c4ae4e2a98a216eb8c868e56a12b16d4755960748a939f",
+   "readme_path": "README.md",
+   "quote": "# dsh-approval-toast\n\n**审批台账 + 桌面浮窗通知 + 会话内授权记忆，一个 DSH 插件。**\n\n> Records every operation that needed approval (tool, reason, risk, decision, outcome), can reject high-risk ones, and — separately — pops bottom-right desktop toasts when a task finishes, fails, asks a question, or waits for approval. Clicking a toast restores the DSH window and jumps straight to the session (and to the pending card, when there is one). One install, one settings surface, one ledger.\n\n**Current version `0.7.20`** | Windows (WPF) + Linux (GTK3) | 104 cases / 11 files\n\n这个仓库由两个独立插件合并而来，用于二次开发：\n\n| 原插件 | 仓库 | 合并后去哪了 |\n|---|---|---|\n| 审批台账 @deepwhale-cn/dsh-approval-ledger | [feely0208/dsh-approval-ledger](https://github.com/feely0208/dsh-approval-ledger) | `lib/ledger/`（记录、风险分级、两个查询工具、审计面板） |\n| 桌面浮窗 dsh-attention-toast | [4478sc/DSH_AttentionPlugins_Desktop](https://github.com/4478sc/DSH_AttentionPlugins_Desktop) | `lib/attention/` + `lib/client.js` + `lib/typert.host.js` |\n\n合并前它们已经是**只读联动**关系（浮窗插件读台账插件写的 JSONL）；合并后这条通路变成进程内共享，不再需要装两个包。\n\n",
+   "full_chars": 1026,
+   "sent_chars": 1026,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "knownothing114/dsh-notify",
+   "chunk_id": "md_cap512-99af176e5cbe4348",
+   "heading_path": "dsh-notify",
+   "repo_rank": 9,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/knownothing114/dsh-notify/blob/HEAD/README.md#dsh-notify",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "528645af1700a570df8b7749930e794313d05cfb190ad33dd3fab82e331defb3",
+   "readme_path": "README.md",
+   "quote": "# dsh-notify\n\n[English](README.md) | [简体中文](docs/README.zh-CN.md) | [日本語](docs/README.ja.md)\n\n**A [dsh](https://github.com/deepseek-ai/deepseek-harness) plugin that raises a desktop notification whenever dsh needs your attention.**\n\ndsh itself gives no cue when it needs the human in the loop: a permission confirmation is pending, an `ask_user_question` prompt or a plan review is waiting for your answer, a turn/session has finished, a goal completed or got blocked, the agent hit an error, or a workflow run ended. When the terminal or the browser tab is in the background, all of these are easy to miss. This plugin listens to the dsh host event bus and fires a native desktop notification at exactly those moments — system notification (macOS / Linux), a popup (Windows), a terminal bell, or your own command.\n\nThe plugin is a **pure observer**: every listener is passive. In particular, the `approval/request` listener only reminds you and **never decides for you** — it always forwards the request through `next()`, so the approval chain behaves exactly as if the plugin were not installed.\n\n",
+   "full_chars": 1099,
+   "sent_chars": 1099,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 26,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 26,
+  "selected": 6,
+  "selected_repos": 6,
+  "dropped_duplicates": 0,
+  "dropped_budget": 6,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1910,
+  "prompt_tokens": 2589,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-77c65bbe4057fcdb",
+   "repo": "nishit130/dsh-notification",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-43813d039b6c9236",
+   "repo": "nanshang328/dsh-desk-card",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a5660dc9376cb770",
+   "repo": "u-fw/dsh-notify",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a5569b8fd1440607",
+   "repo": "sakuraboy9128-cmd/dsh-approval-notify",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0617c69d15cfdf38",
+   "repo": "JamesYasR/dsh-system-notify",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f7ce94de84614301",
+   "repo": "FANLS05/dsh-desktop-notifications",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] JamesYasR/dsh-system-notify — dsh-system-notify > Features\n## Features\n\n- **11 notification events** — turn complete/error/blocked/max-tokens/aborted, input needed, approval needed, goal complete/blocked, subagent finished, workflow finished.\n- **Four styles** — privacy (event only), simple, standard, detailed.\n- **Interactive approvals** — approve or reject a tool call directly on the toast; the outcome is returned to DSH.\n- **Interactive questions** — choose a listed option from the toast, pick from a checklist for multi-select, or type a custom answer in an input dialog.\n- **Custom sounds per event** — upload a WAV/OGG from the settings page (stored beside the config); separate files for normal and error events, plus the two bundled sounds.\n- **Sound** — system sound, two bundled original chimes, or your own file; separate normal/error sounds; volume on Ubuntu.\n- **Delivery modes** — toast + sound, toast only, or sound only.\n- **Quiet hours** — suppress normal notifications overnight, optionally still notify on critical errors.\n- **Rate control** — minimum task duration, per-event cooldown, optional subagent-session filtering.\n- **Click to focus** — on Windows the toast uses DSH Desktop's official `dsh://open` deep link; on Ubuntu it can focus a window via `wmctrl`/`xdotool`, then falls back to opening a link. The whole click action can be disabled.\n- **Agent tool (opt-in)** — `send_desktop_notification` lets the model send an explicit notification when you asked to be pinged.\n- **Bilingual UI** — Chinese/English settings page; notification text follows the system locale or can be forced to Chinese/English.\n- **Zero runtime dependencies** — Node built-ins and the OS notification stack.\n\n\n\n[2] FANLS05/dsh-desktop-notifications — dsh-desktop-notifications\n# dsh-desktop-notifications\n\n**Windows toast notifications for [DeepSeek Harness](https://github.com/deepseek-ai) (dsh)** — get a native\nnotification in the bottom-right corner when DSH needs you (approval request, question) or finishes work\n(run completed, error, sign-in required).\n\nEvery toast is **led by the conversation name**, so when several sessions are running you can tell at a\nglance which one is calling you. Approval and question toasts fire **instantly, with no delay**, and the\ntext is **markdown-free** (`**`, `` ` ``, `~~` never leak into a notification).\n\n```\n小明的课表整理                                  <- line 1: conversation name (always)\n需要你确认权限 · pwsh · 删除 Downloads 下的文件    <- line 2: what is happening\n```\n\n`dsh-plugin` · Windows-only host plugin · no dependencies · no build step · MIT\n\n\n\n[3] pengpenglele/dsh-approval-notify — dsh-win-approval-notify\n# dsh-win-approval-notify\n\n[中文文档](./README.zh.md) · English\n\nA DeepSeek Harness (DSH) desktop plugin: sends a **native Windows toast notification** when DSH **needs your approval**, is **waiting for your answer / review**, or **finishes a turn** — with the full reason in the notification. Every switch is graphical, on DSH's **Plugins** page, and applies on save — no restart.\n\n- Delivery channel: WinRT toast through Windows PowerShell 5.1; the source shows as **DeepSeek Harness** (AUMID `com.deepseek.dsh`) and lands in the Windows notification center.\n- The \"session\" field shows the **session title** (the workspace folder name when there is no title), never the session id.\n- It only listens to session events; it does not register the `approval/request` / `user-questions/request` waterfalls, so it never takes part in approving or answering.\n- Every scenario can be turned off independently; the approval scenarios also support a tool-name allowlist.\n- **Background tasks (subagents, e.g. dsh-mnemon's memory housekeeping) are not announced by default**; enable them on the settings page if needed.\n\n## Requirements\n\n- Windows 10/11 with `C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe` present (the WinRT toast projection is only available in PowerShell 5.1).\n- **DSH desktop**, profile `desktop`, runtime `0.2.x` (developed on `0.2.1-rc.3`).\n- In Windows **Settings → System → Notifications**, allow \"DeepSeek Harness\" and turn off Focus Assist / Do Not Disturb (on Windows 11 also clear \"turn on do not disturb automatically when using full screen\").\n\n## Install\n\n\n\n[4] ltao0829/dsh-task-notify — dsh-task-notify > Features\n## Features\n\n- **Turn completion** — fires when an agent turn (thinking or tool use) finishes.\n- **Background job** — fires when a background command or subagent job settles (`completed`, `failed`, `killed`).\n- **Review needed** — fires when a running task waits for approval, plan review, or a question answer.\n- **Failure** — fires when an agent turn errors or a background job fails / is killed.\n- **Three channels** — OS-level browser notification, in-page toast, optional two-tone beep.\n- **Per-event config** — every trigger and channel can be toggled independently.\n- **Customizable** — title/body templates, sound style and volume, toast corner and duration, quiet hours, per-session mute.\n\n## Requirements\n\n| Requirement | Notes |\n| --- | --- |\n| **DeepSeek Harness** | `0.2.0-rc.2` or newer `0.2.x` — the compatibility gate reads `peerDependencies`, and every DSH peer is pinned to `^0.2.0-rc.2` |\n| **Node.js** | `>=22.0.0` (CI runs Node 22 and 24; the shipped desktop runtime embeds Node 24) |\n| **pnpm** | Needed only when installing through the `dsh plugin` CLI. The desktop app installs with the pnpm it bundles |\n\n\n\n[5] 4478sc/DSH_Monitor — dsh-approval-toast\n# dsh-approval-toast\n\n**审批台账 + 桌面浮窗通知 + 会话内授权记忆，一个 DSH 插件。**\n\n> Records every operation that needed approval (tool, reason, risk, decision, outcome), can reject high-risk ones, and — separately — pops bottom-right desktop toasts when a task finishes, fails, asks a question, or waits for approval. Clicking a toast restores the DSH window and jumps straight to the session (and to the pending card, when there is one). One install, one settings surface, one ledger.\n\n**Current version `0.7.20`** | Windows (WPF) + Linux (GTK3) | 104 cases / 11 files\n\n这个仓库由两个独立插件合并而来，用于二次开发：\n\n| 原插件 | 仓库 | 合并后去哪了 |\n|---|---|---|\n| 审批台账 @deepwhale-cn/dsh-approval-ledger | [feely0208/dsh-approval-ledger](https://github.com/feely0208/dsh-approval-ledger) | `lib/ledger/`（记录、风险分级、两个查询工具、审计面板） |\n| 桌面浮窗 dsh-attention-toast | [4478sc/DSH_AttentionPlugins_Desktop](https://github.com/4478sc/DSH_AttentionPlugins_Desktop) | `lib/attention/` + `lib/client.js` + `lib/typert.host.js` |\n\n合并前它们已经是**只读联动**关系（浮窗插件读台账插件写的 JSONL）；合并后这条通路变成进程内共享，不再需要装两个包。\n\n\n\n[6] knownothing114/dsh-notify — dsh-notify\n# dsh-notify\n\n[English](README.md) | [简体中文](docs/README.zh-CN.md) | [日本語](docs/README.ja.md)\n\n**A [dsh](https://github.com/deepseek-ai/deepseek-harness) plugin that raises a desktop notification whenever dsh needs your attention.**\n\ndsh itself gives no cue when it needs the human in the loop: a permission confirmation is pending, an `ask_user_question` prompt or a plan review is waiting for your answer, a turn/session has finished, a goal completed or got blocked, the agent hit an error, or a workflow run ended. When the terminal or the browser tab is in the background, all of these are easy to miss. This plugin listens to the dsh host event bus and fires a native desktop notification at exactly those moments — system notification (macOS / Linux), a popup (Windows), a terminal bell, or your own command.\n\nThe plugin is a **pure observer**: every listener is passive. In particular, the `approval/request` listener only reminds you and **never decides for you** — it always forwards the request through `next()`, so the approval chain behaves exactly as if the plugin were not installed.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Windows 10 desktop profile, Node 20 only, and I want a native toast in the corner whenever an approval prompt or a finished run needs me, with per-event delays I can tune and no external service.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2589
+ },
+ "generation": {
+  "text": "To achieve native toast notifications on Windows 10 with per-event delays and no external service, you must use **pengpenglele/dsh-win-approval-notify** (repo: `pengpenglele/dsh-win-approval-notify`), as it is the only plugin in the provided evidence that explicitly supports Windows 10 native toasts, per-event configuration, and has no external runtime dependencies.\n\n**Why `pengpenglele/dsh-win-approval-notify` fits your requirements:**\n*   **Native Windows Toast:** It delivers notifications via WinRT toast through Windows PowerShell 5.1 [3].\n*   **Per-Event Delays/Config:** It supports \"Rate control\" including per-event cooldown, which allows tuning delays [1].\n*   **No External Service:** It has \"Zero runtime dependencies\" (Node built-ins and OS stack) [1].\n*   **Approval & Finished Run Support:** It fires for \"needs your approval,\" \"waiting for your answer,\" and \"finishes a turn\" [3].\n*   **Windows 10 Compatibility:** It requires Windows 10/11 and PowerShell 5.1 [3].\n\n**Why other options do not fit:**\n*   **FANLS05/dsh-desktop-notifications:** While it provides Windows toasts, the evidence",
+  "raw_text": "To achieve native toast notifications on Windows 10 with per-event delays and no external service, you must use **pengpenglele/dsh-win-approval-notify** (repo: `pengpenglele/dsh-win-approval-notify`), as it is the only plugin in the provided evidence that explicitly supports Windows 10 native toasts, per-event configuration, and has no external runtime dependencies.\n\n**Why `pengpenglele/dsh-win-approval-notify` fits your requirements:**\n*   **Native Windows Toast:** It delivers notifications via WinRT toast through Windows PowerShell 5.1 [3].\n*   **Per-Event Delays/Config:** It supports \"Rate control\" including per-event cooldown, which allows tuning delays [1].\n*   **No External Service:** It has \"Zero runtime dependencies\" (Node built-ins and OS stack) [1].\n*   **Approval & Finished Run Support:** It fires for \"needs your approval,\" \"waiting for your answer,\" and \"finishes a turn\" [3].\n*   **Windows 10 Compatibility:** It requires Windows 10/11 and PowerShell 5.1 [3].\n\n**Why other options do not fit:**\n*   **FANLS05/dsh-desktop-notifications:** While it provides Windows toasts, the evidence",
+  "thinking": "",
+  "prompt_tokens": 2589,
+  "completion_tokens": 280,
+  "ttft_ms": 1252.63,
+  "generation_ms": 25934.17,
+  "decode_ms": 24681.53,
+  "tokens_per_sec": 11.34,
+  "tokens_per_sec_incl_prefill": 10.8,
+  "finish_reason": "length"
+ },
+ "answer": "To achieve native toast notifications on Windows 10 with per-event delays and no external service, you must use **pengpenglele/dsh-win-approval-notify** (repo: `pengpenglele/dsh-win-approval-notify`), as it is the only plugin in the provided evidence that explicitly supports Windows 10 native toasts, per-event configuration, and has no external runtime dependencies.\n\n**Why `pengpenglele/dsh-win-approval-notify` fits your requirements:**\n*   **Native Windows Toast:** It delivers notifications via WinRT toast through Windows PowerShell 5.1 [3].\n*   **Per-Event Delays/Config:** It supports \"Rate control\" including per-event cooldown, which allows tuning delays [1].\n*   **No External Service:** It has \"Zero runtime dependencies\" (Node built-ins and OS stack) [1].\n*   **Approval & Finished Run Support:** It fires for \"needs your approval,\" \"waiting for your answer,\" and \"finishes a turn\" [3].\n*   **Windows 10 Compatibility:** It requires Windows 10/11 and PowerShell 5.1 [3].\n\n**Why other options do not fit:**\n*   **FANLS05/dsh-desktop-notifications:** While it provides Windows toasts, the evidence",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "JamesYasR/dsh-system-notify",
+   "chunk_id": "md_cap512-32fd8c085cb28a44",
+   "heading_path": "dsh-system-notify > Features",
+   "url": "https://github.com/JamesYasR/dsh-system-notify/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "FANLS05/dsh-desktop-notifications",
+   "chunk_id": "md_cap512-23c95ad91b6abc75",
+   "heading_path": "dsh-desktop-notifications",
+   "url": "https://github.com/FANLS05/dsh-desktop-notifications/blob/c53b2c5ba0aeb99071d25e8cd387c9e0b7041685/README.md#dsh-desktop-notifications",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "pengpenglele/dsh-approval-notify",
+   "chunk_id": "md_cap512-d7ed97c19cf101f2",
+   "heading_path": "dsh-win-approval-notify",
+   "url": "https://github.com/pengpenglele/dsh-approval-notify/blob/HEAD/README.md#dsh-win-approval-notify",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "ltao0829/dsh-task-notify",
+   "chunk_id": "md_cap512-7f14c800165654b5",
+   "heading_path": "dsh-task-notify > Features",
+   "url": "https://github.com/ltao0829/dsh-task-notify/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "4478sc/DSH_Monitor",
+   "chunk_id": "md_cap512-33cf8e776490ab53",
+   "heading_path": "dsh-approval-toast",
+   "url": "https://github.com/4478sc/DSH_Monitor/blob/3cf2330b461a5e27e83b302afc2d20ffb37c47af/README.md#dsh-approval-toast",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 6,
+   "repo": "knownothing114/dsh-notify",
+   "chunk_id": "md_cap512-99af176e5cbe4348",
+   "heading_path": "dsh-notify",
+   "url": "https://github.com/knownothing114/dsh-notify/blob/HEAD/README.md#dsh-notify",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "pengpenglele/dsh-approval-notify",
+    "chunk_id": "md_cap512-d7ed97c19cf101f2",
+    "heading_path": "dsh-win-approval-notify",
+    "citation_status": "head_only",
+    "url": "https://github.com/pengpenglele/dsh-approval-notify/blob/HEAD/README.md#dsh-win-approval-notify"
+   },
+   {
+    "number": 1,
+    "repo": "JamesYasR/dsh-system-notify",
+    "chunk_id": "md_cap512-32fd8c085cb28a44",
+    "heading_path": "dsh-system-notify > Features",
+    "citation_status": "head_only",
+    "url": "https://github.com/JamesYasR/dsh-system-notify/blob/HEAD/README.md#features"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   4,
+   5,
+   6
+  ],
+  "uncited_claims": [
+   "To achieve native toast notifications on Windows 10 with per-event delays and no external service, you must use **pengpenglele/dsh-win-approval-notify** (repo: `pengpenglele/dsh-win-approval-notify`), as it is the only plugin in the provide",
+   "**Why `pengpenglele/dsh-win-approval-notify` fits your requirements:**",
+   "**FANLS05/dsh-desktop-notifications:** While it provides Windows toasts, the evidence"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 9,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 96.737,
+  "evidence_ms": 62.59,
+  "generation_ms": 25934.17,
+  "ttft_ms": 1252.63,
+  "end_to_end_ms": 26093.5,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:43:56Z",
+   "generation_ms": 25940.2,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:43:56Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:43:56Z"
+ }
+}

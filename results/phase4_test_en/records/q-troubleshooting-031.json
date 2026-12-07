@@ -1,0 +1,495 @@
+{
+ "question_id": "q-troubleshooting-031",
+ "task_type": null,
+ "subtype": null,
+ "question": "In Leppy Loop, what are the defaults for `--max-iterations` and `--worker-timeout`, and do those flags belong to the web slash command or only to the separate CLI composition?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 98.07,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.756,
+    "encode_ms": 0.0,
+    "search_ms": 9.0
+   },
+   "dense": {
+    "retrieve_ms": 86.686,
+    "encode_ms": 65.365,
+    "search_ms": 20.502
+   },
+   "fusion_ms": 0.419,
+   "evidence_ms": 0.204,
+   "total_ms": 97.979
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "aleleppy/leppy-loop-deepseek",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-371c8449f23bef41",
+     "md_cap512-034bda3882d6f44d",
+     "md_cap512-45d700b636f2749c"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "panando/dsh-pua",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b0b5c479811d9e53",
+     "md_cap512-cb7cf38f1f7e3c14"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "vilicvane/dsh-plugin-turn-memory",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9d6aae7562e94ef2"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "vitas/dsh-codex-review",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-04c964ab05dd0f9b"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "sluminositys/dsh-nested-followups",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f45f1764aabf8985"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "sliverp/DeepSeek-harness-weixin",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-97e2fd27b1171125"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "dushaobindoudou/dsh-recovery",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d4fe20eba69621e7",
+     "md_cap512-7a94d5c8f18db806"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Linxiushen/dsh-workflow-isolate",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f0d1ef3a90aa2f94",
+     "md_cap512-01938b59d1145a52"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "wjh-ux/dsh-wechat-media",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4d31b6e8e8df01a2"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "omdsh-plugins/omdsh-remdev",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-303c2755138bdd4e"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "aleleppy/leppy-loop-deepseek",
+   "chunk_id": "md_cap512-371c8449f23bef41",
+   "heading_path": "Leppy Loop for DeepSeek Harness > CLI startup options",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/aleleppy/leppy-loop-deepseek/blob/f87915467e7c4936abea0f0f0b6897d11ed6e727/README.md#cli-startup-options",
+   "citation_status": "pinned_commit",
+   "commit_sha": "f87915467e7c4936abea0f0f0b6897d11ed6e727",
+   "readme_sha256": "1271c5fdfb74ee5302b8e479959637c3423c86ac9d5aa4c561ca5fb5632d1f3a",
+   "readme_path": "README.md",
+   "quote": "## CLI startup options\n\nThese technical arguments are for the separately exported CLI startup composition, not the human Web slash interface.\n\n| Option | Default |\n|---|---:|\n| `--sync-max-seconds` | 120 |\n| `--worker-timeout` | 30 minutes |\n| `--max-iterations` | 64 |\n| `--worker-output-limit-kb` | 192 KiB |\n| `--worker-transcript-limit-kb` | 8192 KiB |\n| `--fetch` / `--no-fetch` | fetch once |\n| `--task-match <literal>` | first open line |\n| `--recover-existing-wip` | disabled |\n| `--provider`, `--model`, `--effort` | Harness current selection |\n| `--fallback-model` | none |\n| `--artifacts-dir` | `<git-common-dir>/leppy-loop/runs` |\n\nModels are strictly checked against `ctx.llm.listModels(provider)`. Effort is checked against the exact model metadata returned by `ctx.llm.resolveModelInfo`. Runtime outcomes without an AI disposition receive up to three fresh recovery workers; an explicitly configured fallback is preferred for the first classified availability retry.\n\n",
+   "full_chars": 983,
+   "sent_chars": 983,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "panando/dsh-pua",
+   "chunk_id": "md_cap512-b0b5c479811d9e53",
+   "heading_path": "DSH PUA > Configuration",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/panando/dsh-pua/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "444dcd6efa60fca156426225f725c768554ee30b33474bc1abf393353b1f76cc",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\n**Change global defaults only in plugin settings. Chat controls and commands affect only the current conversation.**\n\nUnchanged options follow global defaults; editing one option overrides just that one. \"Restore all\" at the top of the panel returns to inheritance.\n\nThe panel is grouped into three sections:\n\n| Section | What you can adjust | Notes |\n| --- | --- | --- |\n| **Basics** | PUA switch, UI language, subagents | UI language `Auto` follows the host, or pin Chinese / English; subagents off by default, and when enabled they inherit the parent session's effective config |\n| **Flavor & role** | Flavor, persona mode | Choose `Auto` to route by task characteristics, or lock one flavor; personas include P7 / P9 / P10 / Pro |\n| **Reminders & verification** | Correction reminders, integrity guard, feedback reminders, Loop defaults | Collapsed by default. Covers terminal review, failure escalation, and quality prompts; integrity guard off by default; Loop takes a verification command, timeout, and iteration cap (0 = unlimited) |\n\nSubagent enablement also depends on the parent conversation's PUA switch. `fidelity` can be `lean` (minimal), `balanced` (default, loads rule slices on demand), or `full` (full original prompt, higher context usage). Commands no longer change global settings.\n\n### Continue until verification passes\n\nIn the chat PUA panel, under \"Start or cancel a Loop\", enter a task, verification command, and iteration limit, then start it. For example, ask the agent to fix failing tests, verify with `npm test`, and stop after at most 10 iterations.\n\nYou can also enter:\n\n```text\n/pua loop \"Fix the failing tests and add regression coverage\" --verify \"npm test\" --max-iterations 10\n```\n\nEnter `/pua-cancel-loop` or `/pua cancel-loop` to stop. Disabling PUA for the current session also cancels its Loop, but does not undo operations already performed.\n\nSet a verification command and iteration limit when using a Loop. Without a verification command, completion relies on the model's report.\n\n",
+   "full_chars": 2043,
+   "sent_chars": 2043,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "vilicvane/dsh-plugin-turn-memory",
+   "chunk_id": "md_cap512-9d6aae7562e94ef2",
+   "heading_path": "dsh-plugin-turn-memory > Configuration > Completed-turn and whole-session compaction",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/vilicvane/dsh-plugin-turn-memory/blob/HEAD/README.md#completed-turn-and-whole-session-compaction",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "f4d03fab07d91d0ecddac784c0e21fef28fc2c8f083d320b5577c4864b6fa41c",
+   "readme_path": "README.md",
+   "quote": "Each session segment first uses the parent's provider/model through `fork`. If it stops without an authoritative finish, continuation workers use the same main model through fresh `spawn`, with the assigned canonical source and accepted host-owned revision embedded in the prompt. A provider error, timeout, max-token stop, or missing finish consumes the budget only when that worker produced no accepted revision. Turn, session, and thought-hint prompt files are read for each new request, so prompt edits do not require a Web restart.\n\nWhen thought hints are enabled, each root-session `assistant/chunk` reasoning `block-end` at or above `minimumChars` immediately starts an independent `ctx.llm.stream()` call. The model sees only the fixed `prompts/thought-hints.md` system prompt followed by one user message containing the raw reasoning block. Several blocks may run concurrently. At durable `turn/end`, compression waits for the calls that belong to assistant messages actually present on that turn's current surface; a cold resume regenerates missing calls from those durable reasoning blocks. Failed or empty hints are omitted and never block compression because the parent fork still inherits the complete original reasoning. Hints are advisory recall indexes only, are never persisted as transcript nodes, and every original assistant node carrying reasoning must still be rewritten before landing.\n\n",
+   "full_chars": 1411,
+   "sent_chars": 1411,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "vitas/dsh-codex-review",
+   "chunk_id": "md_cap512-04c964ab05dd0f9b",
+   "heading_path": "dsh-codex-review > Configuration",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/vitas/dsh-codex-review/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ff16c3aa00da0dcade2480e4c3871b71704a494a1f4c46c03eb8fb5b7f22a810",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nTwo writers touch this row. In the Web UI, open **Plugins → dsh-codex-review**:\nthe card picks the route and the reviewer model (its list is the running\ncomposition's own model catalog, so subscription models a route plugin\nregistered appear there too), the memory mode, the reasoning effort, and the\ncommand name. The same fields belong in your profile's `cordis.patch.yml` (see\n[`cordis.patch.yml`](cordis.patch.yml) for the shipped defaults and the commented\nrationale):\n\n| field | default | meaning |\n| --- | --- | --- |\n| `backend` | `spawn` | subagent backend: `spawn` (fresh in-process child), `fork` (inherits this conversation), or a plugin-provided one such as `codex` |\n| `provider` | `openai-codex` | LLM route the reviewer is pinned to |\n| `model` | `gpt-5.6-sol` | model id on that route |\n| `conversation` | `shared` | `shared` keeps one reviewer session per chat that remembers earlier reviews; `fresh` starts a one-shot reviewer per call |\n| `reasoningEffort` | `null` | one of `off`…`max`, or `null` to let the route decide |\n| `childMaxDepth` | `null` | `0` forbids the reviewer from delegating further; `null` sends nothing (safe for backends without the `depthLimit` capability) |\n| `persona` | `null` | per-child persona text, if the backend supports it |\n| `command` | `review` | the slash command name |\n| `instruction`, `diffCommand`, `statusCommand` | see patch | what the reviewer is told and what it runs first |\n| `maxOutputChars` | `40000` | cap on the review text handed back |\n\n**A patch's `config` replaces the row's config wholesale — it is not deep\nmerged.** When you override one field, restate the ones you want to keep.\n\n",
+   "full_chars": 1677,
+   "sent_chars": 1677,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "sluminositys/dsh-nested-followups",
+   "chunk_id": "md_cap512-f45f1764aabf8985",
+   "heading_path": "dsh-nested-followups > Install > Official Desktop",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sluminositys/dsh-nested-followups/blob/HEAD/README.md#official-desktop",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "161d91c56ad3248cf6f778c17c483b245be5c60701cb7f131c1649b863b58123",
+   "readme_path": "README.md",
+   "quote": "### Official Desktop\n\nDesktop uses the same Web UI, so the plugin does not need a separate canvas or\nan Electron extension. Its plugins belong to the **`desktop` profile**, not\n`web`; installing into one does not enable it in the other.\n\n1. Launch a supported DSH Desktop version once. Use **Manage dsh Command… → Install**\n   in its application menu to install the bundled CLI.\n2. **Fully quit Desktop** (closing its window may only hide it).\n3. Run the following command using Desktop's bundled `dsh`:\n\n   ```sh\n   dsh plugin --profile desktop add dsh-nested-followups@0.2.3\n   ```\n\n4. Reopen Desktop and select **Tree View** in a conversation. For a built local\n   checkout, substitute `.` for the package name and run from that checkout.\n\nTo use the historical-session repair, build `main` first, fully quit Desktop,\nthen run `dsh plugin --profile desktop add .` from the checkout using Desktop's\nbundled CLI. Reopen Desktop afterwards. This does not rewrite session logs.\n\nDo not use npm's `dsh` or `pnpm dlx` for the `desktop` profile: only the bundled\ncommand can manage it. Existing global installations can shadow that command;\ncheck `dsh --version` and your shell's command path first. npm installation in\nDesktop uses its bundled runtime; only source builds need separate Node and pnpm.\nSee the [official Desktop instructions](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.1-rc.5/apps/desktop/README.md#bundled-command-runtime).\n\n",
+   "full_chars": 1457,
+   "sent_chars": 1457,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 15,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 15,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1814,
+  "prompt_tokens": 2482,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-97e2fd27b1171125",
+   "repo": "sliverp/DeepSeek-harness-weixin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d4fe20eba69621e7",
+   "repo": "dushaobindoudou/dsh-recovery",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f0d1ef3a90aa2f94",
+   "repo": "Linxiushen/dsh-workflow-isolate",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4d31b6e8e8df01a2",
+   "repo": "wjh-ux/dsh-wechat-media",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-303c2755138bdd4e",
+   "repo": "omdsh-plugins/omdsh-remdev",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-034bda3882d6f44d",
+   "repo": "aleleppy/leppy-loop-deepseek",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cb7cf38f1f7e3c14",
+   "repo": "panando/dsh-pua",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] aleleppy/leppy-loop-deepseek — Leppy Loop for DeepSeek Harness > CLI startup options\n## CLI startup options\n\nThese technical arguments are for the separately exported CLI startup composition, not the human Web slash interface.\n\n| Option | Default |\n|---|---:|\n| `--sync-max-seconds` | 120 |\n| `--worker-timeout` | 30 minutes |\n| `--max-iterations` | 64 |\n| `--worker-output-limit-kb` | 192 KiB |\n| `--worker-transcript-limit-kb` | 8192 KiB |\n| `--fetch` / `--no-fetch` | fetch once |\n| `--task-match <literal>` | first open line |\n| `--recover-existing-wip` | disabled |\n| `--provider`, `--model`, `--effort` | Harness current selection |\n| `--fallback-model` | none |\n| `--artifacts-dir` | `<git-common-dir>/leppy-loop/runs` |\n\nModels are strictly checked against `ctx.llm.listModels(provider)`. Effort is checked against the exact model metadata returned by `ctx.llm.resolveModelInfo`. Runtime outcomes without an AI disposition receive up to three fresh recovery workers; an explicitly configured fallback is preferred for the first classified availability retry.\n\n\n\n[2] panando/dsh-pua — DSH PUA > Configuration\n## Configuration\n\n**Change global defaults only in plugin settings. Chat controls and commands affect only the current conversation.**\n\nUnchanged options follow global defaults; editing one option overrides just that one. \"Restore all\" at the top of the panel returns to inheritance.\n\nThe panel is grouped into three sections:\n\n| Section | What you can adjust | Notes |\n| --- | --- | --- |\n| **Basics** | PUA switch, UI language, subagents | UI language `Auto` follows the host, or pin Chinese / English; subagents off by default, and when enabled they inherit the parent session's effective config |\n| **Flavor & role** | Flavor, persona mode | Choose `Auto` to route by task characteristics, or lock one flavor; personas include P7 / P9 / P10 / Pro |\n| **Reminders & verification** | Correction reminders, integrity guard, feedback reminders, Loop defaults | Collapsed by default. Covers terminal review, failure escalation, and quality prompts; integrity guard off by default; Loop takes a verification command, timeout, and iteration cap (0 = unlimited) |\n\nSubagent enablement also depends on the parent conversation's PUA switch. `fidelity` can be `lean` (minimal), `balanced` (default, loads rule slices on demand), or `full` (full original prompt, higher context usage). Commands no longer change global settings.\n\n### Continue until verification passes\n\nIn the chat PUA panel, under \"Start or cancel a Loop\", enter a task, verification command, and iteration limit, then start it. For example, ask the agent to fix failing tests, verify with `npm test`, and stop after at most 10 iterations.\n\nYou can also enter:\n\n```text\n/pua loop \"Fix the failing tests and add regression coverage\" --verify \"npm test\" --max-iterations 10\n```\n\nEnter `/pua-cancel-loop` or `/pua cancel-loop` to stop. Disabling PUA for the current session also cancels its Loop, but does not undo operations already performed.\n\nSet a verification command and iteration limit when using a Loop. Without a verification command, completion relies on the model's report.\n\n\n\n[3] vilicvane/dsh-plugin-turn-memory — dsh-plugin-turn-memory > Configuration > Completed-turn and whole-session compaction\nEach session segment first uses the parent's provider/model through `fork`. If it stops without an authoritative finish, continuation workers use the same main model through fresh `spawn`, with the assigned canonical source and accepted host-owned revision embedded in the prompt. A provider error, timeout, max-token stop, or missing finish consumes the budget only when that worker produced no accepted revision. Turn, session, and thought-hint prompt files are read for each new request, so prompt edits do not require a Web restart.\n\nWhen thought hints are enabled, each root-session `assistant/chunk` reasoning `block-end` at or above `minimumChars` immediately starts an independent `ctx.llm.stream()` call. The model sees only the fixed `prompts/thought-hints.md` system prompt followed by one user message containing the raw reasoning block. Several blocks may run concurrently. At durable `turn/end`, compression waits for the calls that belong to assistant messages actually present on that turn's current surface; a cold resume regenerates missing calls from those durable reasoning blocks. Failed or empty hints are omitted and never block compression because the parent fork still inherits the complete original reasoning. Hints are advisory recall indexes only, are never persisted as transcript nodes, and every original assistant node carrying reasoning must still be rewritten before landing.\n\n\n\n[4] vitas/dsh-codex-review — dsh-codex-review > Configuration\n## Configuration\n\nTwo writers touch this row. In the Web UI, open **Plugins → dsh-codex-review**:\nthe card picks the route and the reviewer model (its list is the running\ncomposition's own model catalog, so subscription models a route plugin\nregistered appear there too), the memory mode, the reasoning effort, and the\ncommand name. The same fields belong in your profile's `cordis.patch.yml` (see\n[`cordis.patch.yml`](cordis.patch.yml) for the shipped defaults and the commented\nrationale):\n\n| field | default | meaning |\n| --- | --- | --- |\n| `backend` | `spawn` | subagent backend: `spawn` (fresh in-process child), `fork` (inherits this conversation), or a plugin-provided one such as `codex` |\n| `provider` | `openai-codex` | LLM route the reviewer is pinned to |\n| `model` | `gpt-5.6-sol` | model id on that route |\n| `conversation` | `shared` | `shared` keeps one reviewer session per chat that remembers earlier reviews; `fresh` starts a one-shot reviewer per call |\n| `reasoningEffort` | `null` | one of `off`…`max`, or `null` to let the route decide |\n| `childMaxDepth` | `null` | `0` forbids the reviewer from delegating further; `null` sends nothing (safe for backends without the `depthLimit` capability) |\n| `persona` | `null` | per-child persona text, if the backend supports it |\n| `command` | `review` | the slash command name |\n| `instruction`, `diffCommand`, `statusCommand` | see patch | what the reviewer is told and what it runs first |\n| `maxOutputChars` | `40000` | cap on the review text handed back |\n\n**A patch's `config` replaces the row's config wholesale — it is not deep\nmerged.** When you override one field, restate the ones you want to keep.\n\n\n\n[5] sluminositys/dsh-nested-followups — dsh-nested-followups > Install > Official Desktop\n### Official Desktop\n\nDesktop uses the same Web UI, so the plugin does not need a separate canvas or\nan Electron extension. Its plugins belong to the **`desktop` profile**, not\n`web`; installing into one does not enable it in the other.\n\n1. Launch a supported DSH Desktop version once. Use **Manage dsh Command… → Install**\n   in its application menu to install the bundled CLI.\n2. **Fully quit Desktop** (closing its window may only hide it).\n3. Run the following command using Desktop's bundled `dsh`:\n\n   ```sh\n   dsh plugin --profile desktop add dsh-nested-followups@0.2.3\n   ```\n\n4. Reopen Desktop and select **Tree View** in a conversation. For a built local\n   checkout, substitute `.` for the package name and run from that checkout.\n\nTo use the historical-session repair, build `main` first, fully quit Desktop,\nthen run `dsh plugin --profile desktop add .` from the checkout using Desktop's\nbundled CLI. Reopen Desktop afterwards. This does not rewrite session logs.\n\nDo not use npm's `dsh` or `pnpm dlx` for the `desktop` profile: only the bundled\ncommand can manage it. Existing global installations can shadow that command;\ncheck `dsh --version` and your shell's command path first. npm installation in\nDesktop uses its bundled runtime; only source builds need separate Node and pnpm.\nSee the [official Desktop instructions](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.1-rc.5/apps/desktop/README.md#bundled-command-runtime).\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: In Leppy Loop, what are the defaults for `--max-iterations` and `--worker-timeout`, and do those flags belong to the web slash command or only to the separate CLI composition?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2482
+ },
+ "generation": {
+  "text": "In the `aleleppy/leppy-loop-deepseek` repository, the default value for `--max-iterations` is `64` and for `--worker-timeout` is `30 minutes` [1]. These flags belong to the separately exported CLI startup composition, not the human Web slash interface [1].",
+  "raw_text": "In the `aleleppy/leppy-loop-deepseek` repository, the default value for `--max-iterations` is `64` and for `--worker-timeout` is `30 minutes` [1]. These flags belong to the separately exported CLI startup composition, not the human Web slash interface [1].",
+  "thinking": "",
+  "prompt_tokens": 2482,
+  "completion_tokens": 69,
+  "ttft_ms": 910.55,
+  "generation_ms": 5394.23,
+  "decode_ms": 4483.68,
+  "tokens_per_sec": 15.39,
+  "tokens_per_sec_incl_prefill": 12.79,
+  "finish_reason": "stop"
+ },
+ "answer": "In the `aleleppy/leppy-loop-deepseek` repository, the default value for `--max-iterations` is `64` and for `--worker-timeout` is `30 minutes` [1]. These flags belong to the separately exported CLI startup composition, not the human Web slash interface [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "aleleppy/leppy-loop-deepseek",
+   "chunk_id": "md_cap512-371c8449f23bef41",
+   "heading_path": "Leppy Loop for DeepSeek Harness > CLI startup options",
+   "url": "https://github.com/aleleppy/leppy-loop-deepseek/blob/f87915467e7c4936abea0f0f0b6897d11ed6e727/README.md#cli-startup-options",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "panando/dsh-pua",
+   "chunk_id": "md_cap512-b0b5c479811d9e53",
+   "heading_path": "DSH PUA > Configuration",
+   "url": "https://github.com/panando/dsh-pua/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "vilicvane/dsh-plugin-turn-memory",
+   "chunk_id": "md_cap512-9d6aae7562e94ef2",
+   "heading_path": "dsh-plugin-turn-memory > Configuration > Completed-turn and whole-session compaction",
+   "url": "https://github.com/vilicvane/dsh-plugin-turn-memory/blob/HEAD/README.md#completed-turn-and-whole-session-compaction",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "vitas/dsh-codex-review",
+   "chunk_id": "md_cap512-04c964ab05dd0f9b",
+   "heading_path": "dsh-codex-review > Configuration",
+   "url": "https://github.com/vitas/dsh-codex-review/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "sluminositys/dsh-nested-followups",
+   "chunk_id": "md_cap512-f45f1764aabf8985",
+   "heading_path": "dsh-nested-followups > Install > Official Desktop",
+   "url": "https://github.com/sluminositys/dsh-nested-followups/blob/HEAD/README.md#official-desktop",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "aleleppy/leppy-loop-deepseek",
+    "chunk_id": "md_cap512-371c8449f23bef41",
+    "heading_path": "Leppy Loop for DeepSeek Harness > CLI startup options",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/aleleppy/leppy-loop-deepseek/blob/f87915467e7c4936abea0f0f0b6897d11ed6e727/README.md#cli-startup-options"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 2,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 98.07,
+  "evidence_ms": 54.86,
+  "generation_ms": 5394.23,
+  "ttft_ms": 910.55,
+  "end_to_end_ms": 5547.16,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:51:31Z",
+   "generation_ms": 5399.07,
+   "finish_reason": "stop",
+   "completion_tokens": 69
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:51:31Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:51:31Z"
+ }
+}

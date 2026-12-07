@@ -1,0 +1,480 @@
+{
+ "question_id": "q-troubleshooting-005",
+ "task_type": null,
+ "subtype": null,
+ "question": "When everything starts failing I can't tell whether I broke my prompts or the service is down. A small always-visible signal in the corner, plus a loud cue the moment the overall state flips, would settle it.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 86.254,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.654,
+    "encode_ms": 0.0,
+    "search_ms": 9.073
+   },
+   "dense": {
+    "retrieve_ms": 74.049,
+    "encode_ms": 51.381,
+    "search_ms": 22.146
+   },
+   "fusion_ms": 0.621,
+   "evidence_ms": 0.35,
+   "total_ms": 86.073
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "realcloudblue/dsh-deepseek-status-monitor",
+    "rrf_score": 0.183333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-af27ceee9c66f59b"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Relvato/dsh-plugin-relvato",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-04224ea9044b4032"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "MacilyDots/dsh-turn-chime",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d70613b4483c7ab1"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "112113-fookky/dsh-tool-pocket",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-13b31b227e8edea2"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Edge-Echo/dsh-netassist",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-109dcc68dc5e8ca3"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "CC19990113/dsh-plugin-codegraph",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-09c5a9aecda0106d"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "QYF1999/dsh-session-alerts",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-94151429c7641c72"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "moazzamak/dsh-train-dashboard",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-10499ef4c5047228"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "NoneadChina/dsh-nonead-ursim",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7932b31ff0ef9f6e"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "HuanLinOTO/dsh-plugin-codegraph",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-496c5641b0c9452c"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "realcloudblue/dsh-deepseek-status-monitor",
+   "chunk_id": "md_cap512-af27ceee9c66f59b",
+   "heading_path": "DeepSeek Status Monitor (dsh-deepseek-status-monitor)",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/realcloudblue/dsh-deepseek-status-monitor/blob/HEAD/README.md#deepseek-status-monitor-dsh-deepseek-status-monitor",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "61fd3ed4f5d16134e69f5ace38c171a5eae3e21adecf9d5a243dc0000cc5cc14",
+   "readme_path": "README.md",
+   "quote": "# DeepSeek Status Monitor (dsh-deepseek-status-monitor)\n\nA floating service-health bar in the top-right corner of the DeepSeek Harness (DSH) Web UI. It lets you check whether DeepSeek services are healthy without leaving the conversation, and plays a full-screen triple flash whenever the overall state flips between normal and an incident.\n\n> A community third-party plugin that reads the public DeepSeek status page at <https://status.deepseek.com/>. It is not affiliated with DeepSeek.\n> Author: 无尽云岚 · Version 1.0.0 · MIT License\n>\n> [中文说明](README.zh-CN.md)\n\n## Features\n\n- **Status pill**: Seven states at a glance — operational, degraded, partial outage, major outage, maintenance, unknown, and checking — each with a color-coded signal light.\n- **Expanded panel**: Overall status and an \"operational / total\" service count; active incidents and maintenance events (status, start time, affected service count); all components grouped by **API services** and **Chat services**; last update time and manual refresh; one-click access to the official status page.\n- **Full-screen triple flash**: When the overall state crosses between normal and an incident, the screen flashes three times in about 1.5 seconds (yellow / orange-red / red for incidents, green for recovery), with mouse click-through. Automatically skipped when the system \"reduce motion\" setting is on.\n- **Draggable position**: Drag the pill anywhere; its position is stored locally per browser origin and clamped to the viewport.\n- **No blank state when offline**: If the status service is temporarily unreachable, the last successful snapshot is kept and marked as stale instead of disappearing.\n- **Adaptive polling**: Every 10 minutes while healthy, every minute during an incident, and a 2-minute retry after a failure. The frontend also switches to once-a-minute cache reads during incidents.\n- **Light/dark themes and bilingual UI**: Follows Harness's current language and theme.\n- **Frosted-glass visuals**: The pill, panel, embedded cards, and footer share translucent layered styling that stays readable in light and dark modes.\n\n## Installation\n\nThis plugin is distributed as a DSH bundle and must be installed into a DSH profile.\n\n",
+   "full_chars": 2212,
+   "sent_chars": 2212,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Relvato/dsh-plugin-relvato",
+   "chunk_id": "md_cap512-04224ea9044b4032",
+   "heading_path": "What it adds",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Relvato/dsh-plugin-relvato/blob/HEAD/README.md#what-it-adds",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5ed8b6d5519f96a2364e2ed5078076543ef11924d8702856a93cf4bf1c91777f",
+   "readme_path": "README.md",
+   "quote": "## What it adds\n\nOne row, `relvato`, for `@deepseek-ai/dsh-mcp-client` ([cordis.patch.yml](cordis.patch.yml)):\n\n| Setting | Value |\n| --- | --- |\n| `serverName` | `relvato` |\n| `transport` | `streamable-http` |\n| `url` | `https://app.relvato.com/api/mcp` |\n| `headers` | `Authorization: Bearer $RELVATO_API_KEY`, only when the variable is set |\n\nWithout `RELVATO_API_KEY`, dsh still connects and lists Relvato's tools, but every call is refused until you add a key.\nTo change a setting, override the `relvato` row in your profile's `cordis.patch.yml`, restating every key it needs.\n\ndsh's MCP client sends headers and doesn't support OAuth sign-in, so this bundle uses an API key. In clients that do\n(Claude, ChatGPT, VS Code), you can sign in instead: see [Relvato/relvato-mcp](https://github.com/Relvato/relvato-mcp).\n\n## Things to ask\n\n- \"Set up monitoring for example.com and tell me what I need to do to connect it.\"\n- \"Run all the monitors on my site and tell me what broke.\" (A full run takes several minutes; the agent is told how long.)\n- \"Why did checkout fail on my shop last night, and how do I fix it?\"\n- \"How fast is my site for real visitors, and what's slowing it down?\"\n\nThe agent works under the same rules as the dashboard: it can't skip proving you own a site, approve file-integrity,\nscript or DNS changes, change who receives alerts, delete anything, or see secrets. Tools that change your site are\nmarked destructive.\n\n## Support\n\n- Questions and bug reports: [relvato.com/contact](https://www.relvato.com/contact), or open an issue here.\n- Service status: [relvato.com/status](https://www.relvato.com/status).\n\nThis package is MIT-licensed (see [LICENSE](LICENSE)). The Relvato service is proprietary and covered by its\n[terms](https://www.relvato.com/terms).\n",
+   "full_chars": 1784,
+   "sent_chars": 1784,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "MacilyDots/dsh-turn-chime",
+   "chunk_id": "md_cap512-d70613b4483c7ab1",
+   "heading_path": "dsh-turn-chime",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/MacilyDots/dsh-turn-chime/blob/HEAD/README.md#dsh-turn-chime",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2f5fa86ffa4696cc4658bc04f02ebd793189c7831b9e14caee789c640e2e07e1",
+   "readme_path": "README.md",
+   "quote": "# dsh-turn-chime\n\n[English](README.md) | [简体中文](README.zh-CN.md)\n\nPlays a chime when a conversation task **actually finishes**. The decision is made on the host side, the sound is emitted in the client, and the tone is synthesized on the fly with Web Audio — no audio files involved.\n\n## What it solves\n\nDeepSeek Harness's `api-session/status` only tells you whether the agent is busy right now. Using it directly as a completion signal runs into two problems:\n\n- **It can't tell \"finished\" from \"interrupted\".** When the user hits stop, a run exits with an error, or a hook blocks it, the status flips back to idle all the same.\n- **A single task can consist of multiple drivers.** Subagents feeding results back, goal rounds continuing the run — every driver that stops flips idle once, so one stretch of work chimes several times.\n\nThis plugin moves the decision to the host side, so it chimes exactly once, and only when a user-initiated task finishes normally.\n\n",
+   "full_chars": 967,
+   "sent_chars": 967,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "112113-fookky/dsh-tool-pocket",
+   "chunk_id": "md_cap512-13b31b227e8edea2",
+   "heading_path": "dsh-tool-pocket",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/112113-fookky/dsh-tool-pocket/blob/a5e30dab877f317ecd0256bc332a10c013392ed5/README.md#dsh-tool-pocket",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a5e30dab877f317ecd0256bc332a10c013392ed5",
+   "readme_sha256": "b1d87df963c8fa56a2b53c5057429f421a0768cd6a2c7933dc28f994ce9cbdaf",
+   "readme_path": "README.md",
+   "quote": "# dsh-tool-pocket\n\nKeep a token-heavy tool group installed in [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) but out of the model-facing tool schema until a turn actually needs it.\n\nA browser-automation plugin can ship 30+ tools and ~29 KB of JSON schema. That is roughly 8k tokens of tool definitions on **every** request, even when nobody is browsing. Installing and uninstalling on demand is slow (pnpm, approvals, half-finished states). This plugin keeps the package installed, hides its tool group behind a tiny meta tool, and opens it only when the conversation needs it.\n\n## What it does\n\n- On each agent, discovers global tools whose names match `prefixes` (default `ego_`), registers one small meta tool (`browser_tools`), and hides the group with a per-agent scope restriction.\n- When the user's message mentions browser work (\"网页\", \"截图\", \"表单\", “登录后”, …), the group opens **before the turn's tool set is resolved**, so the very first model step can use it.\n- Unless hold mode is on, the group locks again when the turn ends. `hold: true` keeps it open until `lock: true` (or the panel's **收起来** button).\n- A small panel in the bottom-right corner (`shell.overlay`) shows the current session's state: how many tools are locked, which are open, whether hold mode is on, and whether the restriction actually took effect.\n- If anything goes wrong — meta tool registration, restriction mount, core API drift — the group stays **visible** instead of being locked away. Failing open costs tokens; failing closed removes capability.\n\n## Install\n\nFrom the DSH plugin market (once listed) or:\n\n```sh\ndsh plugin add github:112113-fookky/dsh-tool-pocket\n```\n\nNo build step is required: the package is plain ESM plus a handwritten client bundle.\n\n",
+   "full_chars": 1765,
+   "sent_chars": 1765,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "QYF1999/dsh-session-alerts",
+   "chunk_id": "md_cap512-94151429c7641c72",
+   "heading_path": "dsh-session-alerts",
+   "repo_rank": 7,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/QYF1999/dsh-session-alerts/blob/HEAD/README.md#dsh-session-alerts",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1fffeae70258b5edfec04a128adf29a2de65ebe44f234786768bfb19e90cc5be",
+   "readme_path": "README.md",
+   "quote": "# dsh-session-alerts\n\nA DeepSeek Harness plugin that tells you when a session needs attention:\n\n- **numeric taskbar badge** for finished, unread sessions;\n- **red `!` badge** when a session fails;\n- **amber `?` badge** when the agent is waiting for your answer;\n- a short chime per state, and a Windows notification while the window is in the\n  background (the notification icon is the same drawn circle).\n\nThe in-app badges pop in the bottom-right corner and open the session when\nclicked.\n\n## Install\n\nFrom the Harness plugin market (add the index that lists it), or directly:\n\n```\nplugin_manager → install_bundle → dsh-session-alerts@1.0.0\n```\n\nThe bundle is a client-side row: it registers no tools and runs no host code.\n\n## Notes\n\n- Chrome draws the PWA taskbar badge itself and only accepts a number or a dot,\n  so the state glyphs appear in-app and in notifications rather than on the\n  taskbar icon.\n- Notification permission is requested once, on your first click in the app.\n\nMIT licensed.\n",
+   "full_chars": 1001,
+   "sent_chars": 1001,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 10,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 10,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 5,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1870,
+  "prompt_tokens": 2533,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-109dcc68dc5e8ca3",
+   "repo": "Edge-Echo/dsh-netassist",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-09c5a9aecda0106d",
+   "repo": "CC19990113/dsh-plugin-codegraph",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-10499ef4c5047228",
+   "repo": "moazzamak/dsh-train-dashboard",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7932b31ff0ef9f6e",
+   "repo": "NoneadChina/dsh-nonead-ursim",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-496c5641b0c9452c",
+   "repo": "HuanLinOTO/dsh-plugin-codegraph",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] realcloudblue/dsh-deepseek-status-monitor — DeepSeek Status Monitor (dsh-deepseek-status-monitor)\n# DeepSeek Status Monitor (dsh-deepseek-status-monitor)\n\nA floating service-health bar in the top-right corner of the DeepSeek Harness (DSH) Web UI. It lets you check whether DeepSeek services are healthy without leaving the conversation, and plays a full-screen triple flash whenever the overall state flips between normal and an incident.\n\n> A community third-party plugin that reads the public DeepSeek status page at <https://status.deepseek.com/>. It is not affiliated with DeepSeek.\n> Author: 无尽云岚 · Version 1.0.0 · MIT License\n>\n> [中文说明](README.zh-CN.md)\n\n## Features\n\n- **Status pill**: Seven states at a glance — operational, degraded, partial outage, major outage, maintenance, unknown, and checking — each with a color-coded signal light.\n- **Expanded panel**: Overall status and an \"operational / total\" service count; active incidents and maintenance events (status, start time, affected service count); all components grouped by **API services** and **Chat services**; last update time and manual refresh; one-click access to the official status page.\n- **Full-screen triple flash**: When the overall state crosses between normal and an incident, the screen flashes three times in about 1.5 seconds (yellow / orange-red / red for incidents, green for recovery), with mouse click-through. Automatically skipped when the system \"reduce motion\" setting is on.\n- **Draggable position**: Drag the pill anywhere; its position is stored locally per browser origin and clamped to the viewport.\n- **No blank state when offline**: If the status service is temporarily unreachable, the last successful snapshot is kept and marked as stale instead of disappearing.\n- **Adaptive polling**: Every 10 minutes while healthy, every minute during an incident, and a 2-minute retry after a failure. The frontend also switches to once-a-minute cache reads during incidents.\n- **Light/dark themes and bilingual UI**: Follows Harness's current language and theme.\n- **Frosted-glass visuals**: The pill, panel, embedded cards, and footer share translucent layered styling that stays readable in light and dark modes.\n\n## Installation\n\nThis plugin is distributed as a DSH bundle and must be installed into a DSH profile.\n\n\n\n[2] Relvato/dsh-plugin-relvato — What it adds\n## What it adds\n\nOne row, `relvato`, for `@deepseek-ai/dsh-mcp-client` ([cordis.patch.yml](cordis.patch.yml)):\n\n| Setting | Value |\n| --- | --- |\n| `serverName` | `relvato` |\n| `transport` | `streamable-http` |\n| `url` | `https://app.relvato.com/api/mcp` |\n| `headers` | `Authorization: Bearer $RELVATO_API_KEY`, only when the variable is set |\n\nWithout `RELVATO_API_KEY`, dsh still connects and lists Relvato's tools, but every call is refused until you add a key.\nTo change a setting, override the `relvato` row in your profile's `cordis.patch.yml`, restating every key it needs.\n\ndsh's MCP client sends headers and doesn't support OAuth sign-in, so this bundle uses an API key. In clients that do\n(Claude, ChatGPT, VS Code), you can sign in instead: see [Relvato/relvato-mcp](https://github.com/Relvato/relvato-mcp).\n\n## Things to ask\n\n- \"Set up monitoring for example.com and tell me what I need to do to connect it.\"\n- \"Run all the monitors on my site and tell me what broke.\" (A full run takes several minutes; the agent is told how long.)\n- \"Why did checkout fail on my shop last night, and how do I fix it?\"\n- \"How fast is my site for real visitors, and what's slowing it down?\"\n\nThe agent works under the same rules as the dashboard: it can't skip proving you own a site, approve file-integrity,\nscript or DNS changes, change who receives alerts, delete anything, or see secrets. Tools that change your site are\nmarked destructive.\n\n## Support\n\n- Questions and bug reports: [relvato.com/contact](https://www.relvato.com/contact), or open an issue here.\n- Service status: [relvato.com/status](https://www.relvato.com/status).\n\nThis package is MIT-licensed (see [LICENSE](LICENSE)). The Relvato service is proprietary and covered by its\n[terms](https://www.relvato.com/terms).\n\n\n[3] MacilyDots/dsh-turn-chime — dsh-turn-chime\n# dsh-turn-chime\n\n[English](README.md) | [简体中文](README.zh-CN.md)\n\nPlays a chime when a conversation task **actually finishes**. The decision is made on the host side, the sound is emitted in the client, and the tone is synthesized on the fly with Web Audio — no audio files involved.\n\n## What it solves\n\nDeepSeek Harness's `api-session/status` only tells you whether the agent is busy right now. Using it directly as a completion signal runs into two problems:\n\n- **It can't tell \"finished\" from \"interrupted\".** When the user hits stop, a run exits with an error, or a hook blocks it, the status flips back to idle all the same.\n- **A single task can consist of multiple drivers.** Subagents feeding results back, goal rounds continuing the run — every driver that stops flips idle once, so one stretch of work chimes several times.\n\nThis plugin moves the decision to the host side, so it chimes exactly once, and only when a user-initiated task finishes normally.\n\n\n\n[4] 112113-fookky/dsh-tool-pocket — dsh-tool-pocket\n# dsh-tool-pocket\n\nKeep a token-heavy tool group installed in [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) but out of the model-facing tool schema until a turn actually needs it.\n\nA browser-automation plugin can ship 30+ tools and ~29 KB of JSON schema. That is roughly 8k tokens of tool definitions on **every** request, even when nobody is browsing. Installing and uninstalling on demand is slow (pnpm, approvals, half-finished states). This plugin keeps the package installed, hides its tool group behind a tiny meta tool, and opens it only when the conversation needs it.\n\n## What it does\n\n- On each agent, discovers global tools whose names match `prefixes` (default `ego_`), registers one small meta tool (`browser_tools`), and hides the group with a per-agent scope restriction.\n- When the user's message mentions browser work (\"网页\", \"截图\", \"表单\", “登录后”, …), the group opens **before the turn's tool set is resolved**, so the very first model step can use it.\n- Unless hold mode is on, the group locks again when the turn ends. `hold: true` keeps it open until `lock: true` (or the panel's **收起来** button).\n- A small panel in the bottom-right corner (`shell.overlay`) shows the current session's state: how many tools are locked, which are open, whether hold mode is on, and whether the restriction actually took effect.\n- If anything goes wrong — meta tool registration, restriction mount, core API drift — the group stays **visible** instead of being locked away. Failing open costs tokens; failing closed removes capability.\n\n## Install\n\nFrom the DSH plugin market (once listed) or:\n\n```sh\ndsh plugin add github:112113-fookky/dsh-tool-pocket\n```\n\nNo build step is required: the package is plain ESM plus a handwritten client bundle.\n\n\n\n[5] QYF1999/dsh-session-alerts — dsh-session-alerts\n# dsh-session-alerts\n\nA DeepSeek Harness plugin that tells you when a session needs attention:\n\n- **numeric taskbar badge** for finished, unread sessions;\n- **red `!` badge** when a session fails;\n- **amber `?` badge** when the agent is waiting for your answer;\n- a short chime per state, and a Windows notification while the window is in the\n  background (the notification icon is the same drawn circle).\n\nThe in-app badges pop in the bottom-right corner and open the session when\nclicked.\n\n## Install\n\nFrom the Harness plugin market (add the index that lists it), or directly:\n\n```\nplugin_manager → install_bundle → dsh-session-alerts@1.0.0\n```\n\nThe bundle is a client-side row: it registers no tools and runs no host code.\n\n## Notes\n\n- Chrome draws the PWA taskbar badge itself and only accepts a number or a dot,\n  so the state glyphs appear in-app and in notifications rather than on the\n  taskbar icon.\n- Notification permission is requested once, on your first click in the app.\n\nMIT licensed.\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: When everything starts failing I can't tell whether I broke my prompts or the service is down. A small always-visible signal in the corner, plus a loud cue the moment the overall state flips, would settle it.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2533
+ },
+ "generation": {
+  "text": "The **realcloudblue/dsh-deepseek-status-monitor** plugin provides a floating status bar in the top-right corner of the DeepSeek Harness Web UI that displays seven states (operational, degraded, partial outage, major outage, maintenance, unknown, checking) with color-coded signals [1]. It plays a full-screen triple flash (yellow/orange-red/red for incidents, green for recovery) when the overall state flips between normal and an incident, which is automatically skipped if the system \"reduce motion\" setting is on [1].\n\n*   **Always-visible signal**: The status pill shows the current state and includes an expanded panel with overall status, service counts, active incidents, and last update time [1].\n*   **Loud cue on state flip**: A full-screen triple flash occurs when the state crosses between normal and an incident, lasting about 1.5 seconds [1].\n*   **Adaptive polling**: The plugin polls every 10 minutes while healthy, every minute during an incident, and retries for 2 minutes after a failure [1].\n*   **Offline behavior**: If the status service is unreachable, the last successful snapshot is kept and marked as stale instead of disappearing [1].\n\nThis plugin is a community third-party plugin distributed as a DSH bundle that must be installed into a DSH profile [1].",
+  "raw_text": "The **realcloudblue/dsh-deepseek-status-monitor** plugin provides a floating status bar in the top-right corner of the DeepSeek Harness Web UI that displays seven states (operational, degraded, partial outage, major outage, maintenance, unknown, checking) with color-coded signals [1]. It plays a full-screen triple flash (yellow/orange-red/red for incidents, green for recovery) when the overall state flips between normal and an incident, which is automatically skipped if the system \"reduce motion\" setting is on [1].\n\n*   **Always-visible signal**: The status pill shows the current state and includes an expanded panel with overall status, service counts, active incidents, and last update time [1].\n*   **Loud cue on state flip**: A full-screen triple flash occurs when the state crosses between normal and an incident, lasting about 1.5 seconds [1].\n*   **Adaptive polling**: The plugin polls every 10 minutes while healthy, every minute during an incident, and retries for 2 minutes after a failure [1].\n*   **Offline behavior**: If the status service is unreachable, the last successful snapshot is kept and marked as stale instead of disappearing [1].\n\nThis plugin is a community third-party plugin distributed as a DSH bundle that must be installed into a DSH profile [1].",
+  "thinking": "",
+  "prompt_tokens": 2533,
+  "completion_tokens": 279,
+  "ttft_ms": 937.91,
+  "generation_ms": 24784.67,
+  "decode_ms": 23846.76,
+  "tokens_per_sec": 11.7,
+  "tokens_per_sec_incl_prefill": 11.26,
+  "finish_reason": "stop"
+ },
+ "answer": "The **realcloudblue/dsh-deepseek-status-monitor** plugin provides a floating status bar in the top-right corner of the DeepSeek Harness Web UI that displays seven states (operational, degraded, partial outage, major outage, maintenance, unknown, checking) with color-coded signals [1]. It plays a full-screen triple flash (yellow/orange-red/red for incidents, green for recovery) when the overall state flips between normal and an incident, which is automatically skipped if the system \"reduce motion\" setting is on [1].\n\n*   **Always-visible signal**: The status pill shows the current state and includes an expanded panel with overall status, service counts, active incidents, and last update time [1].\n*   **Loud cue on state flip**: A full-screen triple flash occurs when the state crosses between normal and an incident, lasting about 1.5 seconds [1].\n*   **Adaptive polling**: The plugin polls every 10 minutes while healthy, every minute during an incident, and retries for 2 minutes after a failure [1].\n*   **Offline behavior**: If the status service is unreachable, the last successful snapshot is kept and marked as stale instead of disappearing [1].\n\nThis plugin is a community third-party plugin distributed as a DSH bundle that must be installed into a DSH profile [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "realcloudblue/dsh-deepseek-status-monitor",
+   "chunk_id": "md_cap512-af27ceee9c66f59b",
+   "heading_path": "DeepSeek Status Monitor (dsh-deepseek-status-monitor)",
+   "url": "https://github.com/realcloudblue/dsh-deepseek-status-monitor/blob/HEAD/README.md#deepseek-status-monitor-dsh-deepseek-status-monitor",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Relvato/dsh-plugin-relvato",
+   "chunk_id": "md_cap512-04224ea9044b4032",
+   "heading_path": "What it adds",
+   "url": "https://github.com/Relvato/dsh-plugin-relvato/blob/HEAD/README.md#what-it-adds",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "MacilyDots/dsh-turn-chime",
+   "chunk_id": "md_cap512-d70613b4483c7ab1",
+   "heading_path": "dsh-turn-chime",
+   "url": "https://github.com/MacilyDots/dsh-turn-chime/blob/HEAD/README.md#dsh-turn-chime",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "112113-fookky/dsh-tool-pocket",
+   "chunk_id": "md_cap512-13b31b227e8edea2",
+   "heading_path": "dsh-tool-pocket",
+   "url": "https://github.com/112113-fookky/dsh-tool-pocket/blob/a5e30dab877f317ecd0256bc332a10c013392ed5/README.md#dsh-tool-pocket",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "QYF1999/dsh-session-alerts",
+   "chunk_id": "md_cap512-94151429c7641c72",
+   "heading_path": "dsh-session-alerts",
+   "url": "https://github.com/QYF1999/dsh-session-alerts/blob/HEAD/README.md#dsh-session-alerts",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "realcloudblue/dsh-deepseek-status-monitor",
+    "chunk_id": "md_cap512-af27ceee9c66f59b",
+    "heading_path": "DeepSeek Status Monitor (dsh-deepseek-status-monitor)",
+    "citation_status": "head_only",
+    "url": "https://github.com/realcloudblue/dsh-deepseek-status-monitor/blob/HEAD/README.md#deepseek-status-monitor-dsh-deepseek-status-monitor"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 7,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 86.254,
+  "evidence_ms": 48.29,
+  "generation_ms": 24784.67,
+  "ttft_ms": 937.91,
+  "end_to_end_ms": 24919.21,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:48:34Z",
+   "generation_ms": 24790.14,
+   "finish_reason": "stop",
+   "completion_tokens": 279
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:48:34Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:48:34Z"
+ }
+}

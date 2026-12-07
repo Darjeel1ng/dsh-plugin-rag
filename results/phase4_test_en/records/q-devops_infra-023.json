@@ -1,0 +1,509 @@
+{
+ "question_id": "q-devops_infra-023",
+ "task_type": null,
+ "subtype": null,
+ "question": "For dsh-jira, where do I declare which project keys are visible in the ticket view, and does editing that config need a restart?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 87.907,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.491,
+    "encode_ms": 0.0,
+    "search_ms": 11.06
+   },
+   "dense": {
+    "retrieve_ms": 74.535,
+    "encode_ms": 52.383,
+    "search_ms": 22.401
+   },
+   "fusion_ms": 0.536,
+   "evidence_ms": 0.196,
+   "total_ms": 87.815
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "JianwuYang/dsh-ui-kanban",
+    "rrf_score": 0.160416666667,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-51bd6076d07dbfcc",
+     "md_cap512-9712423a8cfdb364",
+     "md_cap512-9e011d8456e15e53"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "ltsone9/dsh-filemenu",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4d0848baf1925374"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "pimili-app/dsh-jira",
+    "rrf_score": 0.13038277512,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7610c6e0b6780c53",
+     "md_cap512-f4346dbbe1a38f6f",
+     "md_cap512-c4cfb8a5a97a86ad"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "William20100221/dsh-clear-conversation",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2e4032098bca53b7"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Phocinae/dsh-batch-triage",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-70dcd4bc567889ba",
+     "md_cap512-8b2d7a48294e951a"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.108643457383,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9cd6df21145d56c3",
+     "md_cap512-6c804f2336067211",
+     "md_cap512-725229b6d4e49036"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "czpGhost/dsh-glm-web-search",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-05ea1111902b7bf8"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "railgun20001/dsh-session-status-hub",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2edd89a8ccd21389",
+     "md_cap512-d4f5a98341fd0253"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "liu3734/jira-tasks-dsh-plugin",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0ccd532e1907eef4",
+     "md_cap512-58a2f503b05672b9",
+     "md_cap512-2055eabf09192866"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "CleverC2200/dsh-agent-manage",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9b565438f981f765",
+     "md_cap512-82143b7d01f7d604"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-f4346dbbe1a38f6f",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness",
+   "repo_rank": 3,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#dsh-jira-tickets-jira-dans-le-harness",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "64a1e311c16202ebe27d0ea7daa1a55c863bbc8c554ac41f7866a796a8ff8165",
+   "readme_path": "README.md",
+   "quote": "# dsh-jira — tickets Jira dans le Harness\n\nPlugin hors-dépôt pour DeepSeek Harness : une vue « Tickets Jira » dans le\nHarness Web, avec les espaces visibles paramétrables dans le patch Cordis, un\nfiltre multi-espaces, un filtre par état, la recherche plein texte, le détail\nd'un ticket, et les écritures (créer, changer d'état, commenter).\n\nLes deux moitiés vivent dans ce paquet, sans build : `index.js` (hôte) porte le\nclient REST Jira, les routes HTTP et les préférences ; `client.js` (navigateur)\nenregistre l'icône de la barre latérale, le panneau principal et l'onglet de la\nbarre droite. Le jeton Jira ne quitte jamais le processus hôte.\n\n",
+   "full_chars": 646,
+   "sent_chars": 646,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-e710ea9bea89ab82",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness > Prérequis",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#prérequis",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "64a1e311c16202ebe27d0ea7daa1a55c863bbc8c554ac41f7866a796a8ff8165",
+   "readme_path": "README.md",
+   "quote": "## Prérequis\n\n- Harness ≥ `0.2.0-rc.1` (testé sur `0.2.1-rc.3`).\n- Un site Jira Cloud et un jeton API (https://id.atlassian.com/manage-profile/security/api-tokens).\n- Un fichier dotenv lisible par l'hôte, par défaut `~/.config/dsh-jira/jira.env` :\n\n```sh\nJIRA_BASE=https://mon-site.atlassian.net\nJIRA_EMAIL=moi@exemple.fr\nJIRA_API_TOKEN=xxxxxxxxxxxxxxxxxxxxx\n```\n\n`JIRA_BASE_URL` est accepté comme alias de `JIRA_BASE`. La même clé peut venir\nde `config` (voir plus bas) ou de l'environnement du processus hôte ; l'ordre de\nrésolution est `config` → environnement → fichier.\n\n",
+   "full_chars": 576,
+   "sent_chars": 576,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-9c5fa804ef833345",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness > Installation",
+   "repo_rank": 3,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#installation",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "64a1e311c16202ebe27d0ea7daa1a55c863bbc8c554ac41f7866a796a8ff8165",
+   "readme_path": "README.md",
+   "quote": "## Installation\n\nLe paquet s'installe depuis ce dépôt GitHub (`dsh` étant le CLI fourni par\nl'application, ou le CLI npm global) :\n\n```sh\n# Application de bureau (profil desktop) : quitter complètement l'application\n# avant l'installation, puis la relancer.\ndsh plugin --profile desktop add github:pimili-app/dsh-jira\n\n# Harness en ligne de commande (profil web)\ndsh plugin --profile web add github:pimili-app/dsh-jira\n```\n\nLe profil `desktop` est géré par l'application Electron : le CLI refuse\nl'installation tant que l'application est ouverte. Pour installer avec le CLI\nfourni par l'application, l'activer via le menu « Gérer la commande dsh » →\nInstaller.\n\nVérifier ensuite `~/.dsh/profiles/desktop/package.json` : `dsh.profile.bundles`\ndoit contenir `\"dsh-jira-plugin\"`. Un paquet présent seulement dans\n`dependencies` ne monte aucune couche, et le journal de démarrage affiche\n`patch: entry \"jira\" not found`.\n\n### Développement (lien local)\n\n```sh\ndsh plugin --profile web add link:~/dsh-plugins/dsh-jira\ndsh --profile web     # relancer le serveur Web\n```\n\nL'ajout d'un **bundle** (modification de `package.json`) demande un redémarrage\ndu serveur ; les patches, eux, sont rechargés à chaud. Recharger ensuite l'onglet\ndu navigateur pour reconstruire `window.__DSH_BOOT__`.\n\n",
+   "full_chars": 1284,
+   "sent_chars": 1284,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-7610c6e0b6780c53",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness > Configuration",
+   "repo_rank": 3,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "64a1e311c16202ebe27d0ea7daa1a55c863bbc8c554ac41f7866a796a8ff8165",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nTout passe par `cordis.patch.yml`, donc rechargé à chaud sur le profil `web` :\n\n```yaml\n- insert:\n    - id: jira\n      name: 'dsh-jira-plugin'\n      config:\n        spaces: [ABC, OPS]                    # espaces visibles, dans cet ordre\n        envFile: ~/.config/dsh-jira/jira.env    # défaut\n        # baseUrl / email / apiToken : surcharges, à éviter pour le jeton\n```\n\n| Clé | Défaut | Rôle |\n|---|---|---|\n| `spaces` | tous les projets du jeton | Clés de projet Jira proposées dans la vue (et seules autorisées côté API). |\n| `envFile` | `~/.config/dsh-jira/jira.env` | Fichier dotenv lu par l'hôte pour les clés manquantes. |\n| `baseUrl` / `email` / `apiToken` | — | Surchargent l'environnement et le fichier. |\n| `requireAuth` | `true` | Exige le garde-fou `connection` de DSH (Host/Origin + cookie de session) sur chaque requête de l'API. |\n\nUne clé inconnue dans `spaces` est ignorée avec un avertissement dans le journal\nde l'hôte. Une liste `spaces` vide ou absente = tous les projets visibles par le\njeton.\n\n",
+   "full_chars": 1039,
+   "sent_chars": 1039,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-c4cfb8a5a97a86ad",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness > Utilisation",
+   "repo_rank": 3,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#utilisation",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "64a1e311c16202ebe27d0ea7daa1a55c863bbc8c554ac41f7866a796a8ff8165",
+   "readme_path": "README.md",
+   "quote": "## Utilisation\n\n- **Icône « Jira »** dans la barre latérale : ouvre le panneau principal.\n- **Espaces** : puces multi-sélection, limitées à `config.spaces`.\n- **États** : puces multi-sélection, alimentées par les workflows réels des\n  espaces sélectionnés (`À faire`, `En cours`, `Revue en cours`, `Terminé`, et\n  `Discovery`/`Livraison`/… pour l'espace produit).\n- **Recherche** : plein texte Jira (`text ~ \"…\"`), 300 ms de debounce.\n- **Assignation** : « Mes tickets » (`assignee = currentUser()`) ou « Tous ».\n- **Ligne cliquée** : détail, description, commentaires, changement d'état\n  (transitions proposées par Jira) et ajout de commentaire.\n- **Nouveau ticket** : espace, type (types créables réels de l'espace),\n  résumé, description.\n- L'onglet de la barre latérale droite affiche la même vue, repliée en colonne ;\n  le bouton d'agrandissement en fait une vue plein écran.\n\nLes filtres sélectionnés sont enregistrés dans `.settings.json` (à côté de\n`index.js`) et rechargés à l'ouverture suivante.\n\n",
+   "full_chars": 1008,
+   "sent_chars": 1008,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-24e8ccdbf8897e50",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness > API HTTP",
+   "repo_rank": 3,
+   "repo_slot": 5,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#api-http",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "64a1e311c16202ebe27d0ea7daa1a55c863bbc8c554ac41f7866a796a8ff8165",
+   "readme_path": "README.md",
+   "quote": "## API HTTP\n\nRoutes servies par la moitié hôte, JSON, préfixe `/jira/api` :\n\n| Méthode | Route | Rôle |\n|---|---|---|\n| GET | `/meta` | Espaces, espaces visibles, états par espace, types créables, préférences, état des identifiants. |\n| GET | `/issues?spaces=&statuses=&assignee=&query=&max=` | Liste filtrée (max 100, `truncated` au-delà). |\n| GET | `/issues/<KEY>` | Détail, description en texte, commentaires. |\n| GET | `/issues/<KEY>/transitions` | Transitions autorisées. |\n| POST | `/issues/<KEY>/transition` | `{ id }` → nouveau statut. |\n| POST | `/issues/<KEY>/comment` | `{ body }` → commentaire créé. |\n| POST | `/issues` | `{ space, summary, description, type }` → ticket créé. |\n| POST | `/prefs` | `{ spaces, statuses, assignee, query }` → sélection enregistrée. |\n\nLes erreurs sont `{ ok: false, error: \"<message Jira>\" }` avec le code HTTP\ncorrespondant (`400` validation, `502` identifiants/Jira, `504` délai). Les\nécritures refusent une origine étrangère (hors même origine, `dsh-app://`).\n\n## Sécurité\n\n- Le jeton reste dans le processus hôte : la moitié navigateur ne reçoit que\n  `configured`, `baseUrl` et `email`.\n- Les écritures vérifient l'en-tête `Origin` ; les lectures ne renvoient aucun\n  en-tête CORS, donc une page tierce ne peut pas lire les réponses.\n- L'API est limitée aux espaces de `config.spaces` : une clé hors liste est\n  rejetée avant tout appel Jira.\n\n",
+   "full_chars": 1394,
+   "sent_chars": 1394,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 7,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "pimili-app/dsh-jira"
+  ],
+  "expanded_from_readme": 4,
+  "unique_after_dedupe": 7,
+  "selected": 6,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 1,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "pimili-app/dsh-jira"
+  ],
+  "sent_tokens": 1739,
+  "prompt_tokens": 2427,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-5432e33013c083bd",
+   "repo": "pimili-app/dsh-jira",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] pimili-app/dsh-jira — dsh-jira — tickets Jira dans le Harness\n# dsh-jira — tickets Jira dans le Harness\n\nPlugin hors-dépôt pour DeepSeek Harness : une vue « Tickets Jira » dans le\nHarness Web, avec les espaces visibles paramétrables dans le patch Cordis, un\nfiltre multi-espaces, un filtre par état, la recherche plein texte, le détail\nd'un ticket, et les écritures (créer, changer d'état, commenter).\n\nLes deux moitiés vivent dans ce paquet, sans build : `index.js` (hôte) porte le\nclient REST Jira, les routes HTTP et les préférences ; `client.js` (navigateur)\nenregistre l'icône de la barre latérale, le panneau principal et l'onglet de la\nbarre droite. Le jeton Jira ne quitte jamais le processus hôte.\n\n\n\n[2] pimili-app/dsh-jira — dsh-jira — tickets Jira dans le Harness > Prérequis\n## Prérequis\n\n- Harness ≥ `0.2.0-rc.1` (testé sur `0.2.1-rc.3`).\n- Un site Jira Cloud et un jeton API (https://id.atlassian.com/manage-profile/security/api-tokens).\n- Un fichier dotenv lisible par l'hôte, par défaut `~/.config/dsh-jira/jira.env` :\n\n```sh\nJIRA_BASE=https://mon-site.atlassian.net\nJIRA_EMAIL=moi@exemple.fr\nJIRA_API_TOKEN=xxxxxxxxxxxxxxxxxxxxx\n```\n\n`JIRA_BASE_URL` est accepté comme alias de `JIRA_BASE`. La même clé peut venir\nde `config` (voir plus bas) ou de l'environnement du processus hôte ; l'ordre de\nrésolution est `config` → environnement → fichier.\n\n\n\n[3] pimili-app/dsh-jira — dsh-jira — tickets Jira dans le Harness > Installation\n## Installation\n\nLe paquet s'installe depuis ce dépôt GitHub (`dsh` étant le CLI fourni par\nl'application, ou le CLI npm global) :\n\n```sh\n# Application de bureau (profil desktop) : quitter complètement l'application\n# avant l'installation, puis la relancer.\ndsh plugin --profile desktop add github:pimili-app/dsh-jira\n\n# Harness en ligne de commande (profil web)\ndsh plugin --profile web add github:pimili-app/dsh-jira\n```\n\nLe profil `desktop` est géré par l'application Electron : le CLI refuse\nl'installation tant que l'application est ouverte. Pour installer avec le CLI\nfourni par l'application, l'activer via le menu « Gérer la commande dsh » →\nInstaller.\n\nVérifier ensuite `~/.dsh/profiles/desktop/package.json` : `dsh.profile.bundles`\ndoit contenir `\"dsh-jira-plugin\"`. Un paquet présent seulement dans\n`dependencies` ne monte aucune couche, et le journal de démarrage affiche\n`patch: entry \"jira\" not found`.\n\n### Développement (lien local)\n\n```sh\ndsh plugin --profile web add link:~/dsh-plugins/dsh-jira\ndsh --profile web     # relancer le serveur Web\n```\n\nL'ajout d'un **bundle** (modification de `package.json`) demande un redémarrage\ndu serveur ; les patches, eux, sont rechargés à chaud. Recharger ensuite l'onglet\ndu navigateur pour reconstruire `window.__DSH_BOOT__`.\n\n\n\n[4] pimili-app/dsh-jira — dsh-jira — tickets Jira dans le Harness > Configuration\n## Configuration\n\nTout passe par `cordis.patch.yml`, donc rechargé à chaud sur le profil `web` :\n\n```yaml\n- insert:\n    - id: jira\n      name: 'dsh-jira-plugin'\n      config:\n        spaces: [ABC, OPS]                    # espaces visibles, dans cet ordre\n        envFile: ~/.config/dsh-jira/jira.env    # défaut\n        # baseUrl / email / apiToken : surcharges, à éviter pour le jeton\n```\n\n| Clé | Défaut | Rôle |\n|---|---|---|\n| `spaces` | tous les projets du jeton | Clés de projet Jira proposées dans la vue (et seules autorisées côté API). |\n| `envFile` | `~/.config/dsh-jira/jira.env` | Fichier dotenv lu par l'hôte pour les clés manquantes. |\n| `baseUrl` / `email` / `apiToken` | — | Surchargent l'environnement et le fichier. |\n| `requireAuth` | `true` | Exige le garde-fou `connection` de DSH (Host/Origin + cookie de session) sur chaque requête de l'API. |\n\nUne clé inconnue dans `spaces` est ignorée avec un avertissement dans le journal\nde l'hôte. Une liste `spaces` vide ou absente = tous les projets visibles par le\njeton.\n\n\n\n[5] pimili-app/dsh-jira — dsh-jira — tickets Jira dans le Harness > Utilisation\n## Utilisation\n\n- **Icône « Jira »** dans la barre latérale : ouvre le panneau principal.\n- **Espaces** : puces multi-sélection, limitées à `config.spaces`.\n- **États** : puces multi-sélection, alimentées par les workflows réels des\n  espaces sélectionnés (`À faire`, `En cours`, `Revue en cours`, `Terminé`, et\n  `Discovery`/`Livraison`/… pour l'espace produit).\n- **Recherche** : plein texte Jira (`text ~ \"…\"`), 300 ms de debounce.\n- **Assignation** : « Mes tickets » (`assignee = currentUser()`) ou « Tous ».\n- **Ligne cliquée** : détail, description, commentaires, changement d'état\n  (transitions proposées par Jira) et ajout de commentaire.\n- **Nouveau ticket** : espace, type (types créables réels de l'espace),\n  résumé, description.\n- L'onglet de la barre latérale droite affiche la même vue, repliée en colonne ;\n  le bouton d'agrandissement en fait une vue plein écran.\n\nLes filtres sélectionnés sont enregistrés dans `.settings.json` (à côté de\n`index.js`) et rechargés à l'ouverture suivante.\n\n\n\n[6] pimili-app/dsh-jira — dsh-jira — tickets Jira dans le Harness > API HTTP\n## API HTTP\n\nRoutes servies par la moitié hôte, JSON, préfixe `/jira/api` :\n\n| Méthode | Route | Rôle |\n|---|---|---|\n| GET | `/meta` | Espaces, espaces visibles, états par espace, types créables, préférences, état des identifiants. |\n| GET | `/issues?spaces=&statuses=&assignee=&query=&max=` | Liste filtrée (max 100, `truncated` au-delà). |\n| GET | `/issues/<KEY>` | Détail, description en texte, commentaires. |\n| GET | `/issues/<KEY>/transitions` | Transitions autorisées. |\n| POST | `/issues/<KEY>/transition` | `{ id }` → nouveau statut. |\n| POST | `/issues/<KEY>/comment` | `{ body }` → commentaire créé. |\n| POST | `/issues` | `{ space, summary, description, type }` → ticket créé. |\n| POST | `/prefs` | `{ spaces, statuses, assignee, query }` → sélection enregistrée. |\n\nLes erreurs sont `{ ok: false, error: \"<message Jira>\" }` avec le code HTTP\ncorrespondant (`400` validation, `502` identifiants/Jira, `504` délai). Les\nécritures refusent une origine étrangère (hors même origine, `dsh-app://`).\n\n## Sécurité\n\n- Le jeton reste dans le processus hôte : la moitié navigateur ne reçoit que\n  `configured`, `baseUrl` et `email`.\n- Les écritures vérifient l'en-tête `Origin` ; les lectures ne renvoient aucun\n  en-tête CORS, donc une page tierce ne peut pas lire les réponses.\n- L'API est limitée aux espaces de `config.spaces` : une clé hors liste est\n  rejetée avant tout appel Jira.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: For dsh-jira, where do I declare which project keys are visible in the ticket view, and does editing that config need a restart?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2427
+ },
+ "generation": {
+  "text": "For the `pimili-app/dsh-jira` repository, you declare visible project keys in the `cordis.patch.yml` file using the `spaces` configuration key, which accepts a list of Jira project keys (e.g., `spaces: [ABC, OPS]`) [4]. Editing this configuration does **not** require a restart; the `cordis.patch.yml` file is reloaded at runtime on the `web` profile [4].\n\n*Note: The `pimili-app/dsh-jira` repository does not provide information regarding the `dsh-foo` repository.*",
+  "raw_text": "For the `pimili-app/dsh-jira` repository, you declare visible project keys in the `cordis.patch.yml` file using the `spaces` configuration key, which accepts a list of Jira project keys (e.g., `spaces: [ABC, OPS]`) [4]. Editing this configuration does **not** require a restart; the `cordis.patch.yml` file is reloaded at runtime on the `web` profile [4].\n\n*Note: The `pimili-app/dsh-jira` repository does not provide information regarding the `dsh-foo` repository.*",
+  "thinking": "",
+  "prompt_tokens": 2427,
+  "completion_tokens": 125,
+  "ttft_ms": 1151.72,
+  "generation_ms": 12539.86,
+  "decode_ms": 11388.14,
+  "tokens_per_sec": 10.98,
+  "tokens_per_sec_incl_prefill": 9.97,
+  "finish_reason": "stop"
+ },
+ "answer": "For the `pimili-app/dsh-jira` repository, you declare visible project keys in the `cordis.patch.yml` file using the `spaces` configuration key, which accepts a list of Jira project keys (e.g., `spaces: [ABC, OPS]`) [4]. Editing this configuration does **not** require a restart; the `cordis.patch.yml` file is reloaded at runtime on the `web` profile [4].\n\n*Note: The `pimili-app/dsh-jira` repository does not provide information regarding the `dsh-foo` repository.*",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-f4346dbbe1a38f6f",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness",
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#dsh-jira-tickets-jira-dans-le-harness",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-e710ea9bea89ab82",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness > Prérequis",
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#prérequis",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-9c5fa804ef833345",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness > Installation",
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#installation",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-7610c6e0b6780c53",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness > Configuration",
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-c4cfb8a5a97a86ad",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness > Utilisation",
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#utilisation",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "pimili-app/dsh-jira",
+   "chunk_id": "md_cap512-24e8ccdbf8897e50",
+   "heading_path": "dsh-jira — tickets Jira dans le Harness > API HTTP",
+   "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#api-http",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "pimili-app/dsh-jira",
+    "chunk_id": "md_cap512-7610c6e0b6780c53",
+    "heading_path": "dsh-jira — tickets Jira dans le Harness > Configuration",
+    "citation_status": "head_only",
+    "url": "https://github.com/pimili-app/dsh-jira/blob/HEAD/README.md#configuration"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ],
+  "uncited_claims": [
+   "Editing this configuration does **not** require a restart;",
+   "*Note: The `pimili-app/dsh-jira` repository does not provide information regarding the `dsh-foo` repository.*"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 87.907,
+  "evidence_ms": 32.93,
+  "generation_ms": 12539.86,
+  "ttft_ms": 1151.72,
+  "end_to_end_ms": 12660.7,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:26:22Z",
+   "generation_ms": 12545.57,
+   "finish_reason": "stop",
+   "completion_tokens": 125
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:26:22Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:26:22Z"
+ }
+}

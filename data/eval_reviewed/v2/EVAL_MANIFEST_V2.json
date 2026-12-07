@@ -1,0 +1,625 @@
+{
+  "eval_version": "dsh-readme-eval/v2",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "created_at": "2026-12-04T06:50:02Z",
+  "parent": {
+    "eval_version": "dsh-readme-eval/v1",
+    "dev_sha256": "20f53ba0843744663cdc9b1b696a327fc3983cd749a8bc4e847395354803debc",
+    "test_sha256": "7ca7fb88500975be2c4f283496b56c33b594e4052ae6bfd6546baa25bc50a831",
+    "manifest_sha256": "6ba1bc8ee6bebea244fc66853fa7e1c851d89f45203c49875da37c0cb155618c"
+  },
+  "source_table": {
+    "path": "data/audit/EVAL_DECISION_LIST.csv",
+    "sha256": "6f62ea69fedd38981c192a74d14b1cbeab7aec0c32ff8ee4c1a49024d7e52a69"
+  },
+  "files": {
+    "dev": {
+      "path": "data/eval_reviewed/v2/eval_dev.jsonl",
+      "records": 171,
+      "sha256": "1ba92e1d522db6f2f08202af1a2973288cc87df22b0cceddf16bfa7e6c498451"
+    },
+    "test": {
+      "path": "data/eval_reviewed/v2/eval_test.jsonl",
+      "records": 164,
+      "sha256": "b7243585c7c88299ac50aee25b55e7c135014520518099cda14c5ea10fb31152"
+    }
+  },
+  "counts": {
+    "queries": 335,
+    "dev": 171,
+    "test": 164,
+    "labels": {
+      "dev": {
+        "relevant": 260,
+        "partially_relevant": 6,
+        "ambiguous": 84,
+        "evidence_items": 263
+      },
+      "test": {
+        "relevant": 227,
+        "partially_relevant": 12,
+        "ambiguous": 62,
+        "evidence_items": 266
+      }
+    },
+    "labels_total": {
+      "relevant": 487,
+      "partially_relevant": 18,
+      "ambiguous": 146,
+      "evidence_items": 529
+    }
+  },
+  "decisions": {
+    "confirmed_round1": [
+      "D001",
+      "D002",
+      "D009"
+    ],
+    "approved_round2": 77,
+    "by_action": {
+      "keep_relevant": 15,
+      "partially_relevant": 18,
+      "add_relevant": 3,
+      "add_evidence": 18,
+      "keep_with_note": 20,
+      "remove_relevant": 3
+    },
+    "by_decision": {
+      "accept": 35,
+      "partially_relevant": 18,
+      "missing_relevant_repo": 3,
+      "suggested_correction": 18,
+      "incorrect_relevance": 3
+    }
+  },
+  "label_changes": {
+    "removed_relevant": [
+      {
+        "query_id": "q-advanced_dsh_user-004",
+        "repo": "Alphainfix/wechat-clawbot"
+      },
+      {
+        "query_id": "q-advanced_dsh_user-004",
+        "repo": "luzhengyangtx/dsh-telegram-duty"
+      }
+    ],
+    "moved_to_partially_relevant": [
+      {
+        "query_id": "q-beginner-016",
+        "repo": "softspark/dsh-web-search-searxng"
+      },
+      {
+        "query_id": "q-devops_infra-001",
+        "repo": "Athosoo/dsh-git-graph-sidebar"
+      },
+      {
+        "query_id": "q-devops_infra-001",
+        "repo": "Weidows/dsh-git"
+      },
+      {
+        "query_id": "q-plugin_developer-011",
+        "repo": "Iroul1212/DSH-Computer-Use"
+      },
+      {
+        "query_id": "q-web_profile-006",
+        "repo": "PolinniZhong/dsh-personal-center"
+      },
+      {
+        "query_id": "q-web_profile-009",
+        "repo": "snnh/dsh-llm-service-lite"
+      },
+      {
+        "query_id": "q-plugin_developer-002",
+        "repo": "Timur-Ziyangareev/find-in-chat"
+      },
+      {
+        "query_id": "q-technical_power_user-013",
+        "repo": "ltao0829/dsh-task-notify"
+      },
+      {
+        "query_id": "q-technical_power_user-014",
+        "repo": "sunrulin123/dsh-community-web-ui"
+      },
+      {
+        "query_id": "q-troubleshooting-003",
+        "repo": "adithyanraj03/dsh-schedule-later"
+      },
+      {
+        "query_id": "q-troubleshooting-011",
+        "repo": "whiskypr1est/dsh-bg-image"
+      },
+      {
+        "query_id": "q-vague_requirement-014",
+        "repo": "hxy91819/dsh-auth"
+      },
+      {
+        "query_id": "q-vague_requirement-014",
+        "repo": "sorsama/deepseek-harness-relay"
+      },
+      {
+        "query_id": "q-web_profile-012",
+        "repo": "hsiu1214/dsh-a2a-notify"
+      },
+      {
+        "query_id": "q-windows_desktop-005",
+        "repo": "Tinger-X/dsh-session-enhance"
+      },
+      {
+        "query_id": "q-windows_desktop-009",
+        "repo": "lihongxu0221/dsh-workspace-ui"
+      },
+      {
+        "query_id": "q-windows_desktop-014",
+        "repo": "Web0926/dsh-llm-verifier"
+      },
+      {
+        "query_id": "q-windows_desktop-030",
+        "repo": "ghbhiee/dsh-plugin-workbench"
+      }
+    ],
+    "partial_origin": {
+      "from_relevant": [
+        {
+          "query_id": "q-beginner-016",
+          "repo": "softspark/dsh-web-search-searxng"
+        },
+        {
+          "query_id": "q-devops_infra-001",
+          "repo": "Athosoo/dsh-git-graph-sidebar"
+        },
+        {
+          "query_id": "q-devops_infra-001",
+          "repo": "Weidows/dsh-git"
+        },
+        {
+          "query_id": "q-plugin_developer-011",
+          "repo": "Iroul1212/DSH-Computer-Use"
+        },
+        {
+          "query_id": "q-web_profile-006",
+          "repo": "PolinniZhong/dsh-personal-center"
+        },
+        {
+          "query_id": "q-plugin_developer-002",
+          "repo": "Timur-Ziyangareev/find-in-chat"
+        },
+        {
+          "query_id": "q-technical_power_user-013",
+          "repo": "ltao0829/dsh-task-notify"
+        },
+        {
+          "query_id": "q-technical_power_user-014",
+          "repo": "sunrulin123/dsh-community-web-ui"
+        },
+        {
+          "query_id": "q-troubleshooting-011",
+          "repo": "whiskypr1est/dsh-bg-image"
+        },
+        {
+          "query_id": "q-vague_requirement-014",
+          "repo": "hxy91819/dsh-auth"
+        },
+        {
+          "query_id": "q-vague_requirement-014",
+          "repo": "sorsama/deepseek-harness-relay"
+        },
+        {
+          "query_id": "q-web_profile-012",
+          "repo": "hsiu1214/dsh-a2a-notify"
+        },
+        {
+          "query_id": "q-windows_desktop-005",
+          "repo": "Tinger-X/dsh-session-enhance"
+        },
+        {
+          "query_id": "q-windows_desktop-009",
+          "repo": "lihongxu0221/dsh-workspace-ui"
+        },
+        {
+          "query_id": "q-windows_desktop-014",
+          "repo": "Web0926/dsh-llm-verifier"
+        },
+        {
+          "query_id": "q-windows_desktop-030",
+          "repo": "ghbhiee/dsh-plugin-workbench"
+        }
+      ],
+      "from_ambiguous": [
+        {
+          "query_id": "q-web_profile-009",
+          "repo": "snnh/dsh-llm-service-lite"
+        },
+        {
+          "query_id": "q-troubleshooting-003",
+          "repo": "adithyanraj03/dsh-schedule-later"
+        }
+      ]
+    },
+    "removed_ambiguous": {
+      "to_not_relevant": [
+        {
+          "query_id": "q-devops_infra-014",
+          "repo": "Shadoso-w/dsh-cli-mode"
+        },
+        {
+          "query_id": "q-web_profile-009",
+          "repo": "pd90506/dsh-ollama"
+        },
+        {
+          "query_id": "q-devops_infra-011",
+          "repo": "1azybug/dsh-real-time-computer-use"
+        }
+      ],
+      "to_partially_relevant": [
+        {
+          "query_id": "q-web_profile-009",
+          "repo": "snnh/dsh-llm-service-lite"
+        },
+        {
+          "query_id": "q-troubleshooting-003",
+          "repo": "adithyanraj03/dsh-schedule-later"
+        }
+      ]
+    },
+    "added_relevant": [
+      {
+        "query_id": "q-devops_infra-012",
+        "repo": "hi-wenw/dsh-telegram-channel"
+      },
+      {
+        "query_id": "q-plugin_developer-006",
+        "repo": "MikotoMyWife/dsh-mcp-loader"
+      },
+      {
+        "query_id": "q-advanced_dsh_user-002",
+        "repo": "lsnnn123/dsh-screenshot-win"
+      }
+    ]
+  },
+  "evidence_additions": {
+    "queries": 18,
+    "quotes_expected": 53,
+    "quotes_present": 53,
+    "newly_appended": 41,
+    "already_present_deduped": 12,
+    "rows": [
+      {
+        "row_id": "D052",
+        "query_id": "q-advanced_dsh_user-022",
+        "quotes_expected": 3,
+        "quotes_present": 3,
+        "newly_appended": 3,
+        "already_present": 0
+      },
+      {
+        "row_id": "D053",
+        "query_id": "q-beginner-004",
+        "quotes_expected": 3,
+        "quotes_present": 3,
+        "newly_appended": 2,
+        "already_present": 1
+      },
+      {
+        "row_id": "D055",
+        "query_id": "q-plugin_developer-031",
+        "quotes_expected": 4,
+        "quotes_present": 4,
+        "newly_appended": 4,
+        "already_present": 0
+      },
+      {
+        "row_id": "D057",
+        "query_id": "q-technical_power_user-021",
+        "quotes_expected": 4,
+        "quotes_present": 4,
+        "newly_appended": 3,
+        "already_present": 1
+      },
+      {
+        "row_id": "D058",
+        "query_id": "q-troubleshooting-005",
+        "quotes_expected": 2,
+        "quotes_present": 2,
+        "newly_appended": 2,
+        "already_present": 0
+      },
+      {
+        "row_id": "D059",
+        "query_id": "q-troubleshooting-026",
+        "quotes_expected": 2,
+        "quotes_present": 2,
+        "newly_appended": 2,
+        "already_present": 0
+      },
+      {
+        "row_id": "D060",
+        "query_id": "q-troubleshooting-031",
+        "quotes_expected": 3,
+        "quotes_present": 3,
+        "newly_appended": 2,
+        "already_present": 1
+      },
+      {
+        "row_id": "D061",
+        "query_id": "q-vague_requirement-002",
+        "quotes_expected": 2,
+        "quotes_present": 2,
+        "newly_appended": 2,
+        "already_present": 0
+      },
+      {
+        "row_id": "D062",
+        "query_id": "q-web_profile-010",
+        "quotes_expected": 2,
+        "quotes_present": 2,
+        "newly_appended": 1,
+        "already_present": 1
+      },
+      {
+        "row_id": "D064",
+        "query_id": "q-web_profile-020",
+        "quotes_expected": 2,
+        "quotes_present": 2,
+        "newly_appended": 2,
+        "already_present": 0
+      },
+      {
+        "row_id": "D065",
+        "query_id": "q-web_profile-022",
+        "quotes_expected": 4,
+        "quotes_present": 4,
+        "newly_appended": 1,
+        "already_present": 3
+      },
+      {
+        "row_id": "D066",
+        "query_id": "q-windows_desktop-030",
+        "quotes_expected": 3,
+        "quotes_present": 3,
+        "newly_appended": 3,
+        "already_present": 0
+      },
+      {
+        "row_id": "D067",
+        "query_id": "q-advanced_dsh_user-009",
+        "quotes_expected": 3,
+        "quotes_present": 3,
+        "newly_appended": 3,
+        "already_present": 0
+      },
+      {
+        "row_id": "D084",
+        "query_id": "q-technical_power_user-020",
+        "quotes_expected": 3,
+        "quotes_present": 3,
+        "newly_appended": 2,
+        "already_present": 1
+      },
+      {
+        "row_id": "D096",
+        "query_id": "q-windows_desktop-009",
+        "quotes_expected": 3,
+        "quotes_present": 3,
+        "newly_appended": 3,
+        "already_present": 0
+      },
+      {
+        "row_id": "D097",
+        "query_id": "q-windows_desktop-017",
+        "quotes_expected": 3,
+        "quotes_present": 3,
+        "newly_appended": 2,
+        "already_present": 1
+      },
+      {
+        "row_id": "D098",
+        "query_id": "q-windows_desktop-018",
+        "quotes_expected": 3,
+        "quotes_present": 3,
+        "newly_appended": 1,
+        "already_present": 2
+      },
+      {
+        "row_id": "D099",
+        "query_id": "q-windows_desktop-019",
+        "quotes_expected": 4,
+        "quotes_present": 4,
+        "newly_appended": 3,
+        "already_present": 1
+      }
+    ]
+  },
+  "pending": {
+    "count": 19,
+    "label_level": 17,
+    "query_level": 2,
+    "policy": "label-level pending rows keep their v1 label and list membership; they are marked status=pending_review and must not be scored as negatives. Query-level pending rows are evidence-completeness notes. All are re-adjudicated during Phase 3 pooling.",
+    "cross_conflict": [
+      {
+        "query_id": "q-web_profile-012",
+        "repo": "hsiu1214/dsh-a2a-notify",
+        "pending_row": "D063",
+        "approved_row": "D040",
+        "note": "D063 is a query-level evidence note, so it does not pin the repo label; the separately approved D040 moved the repo to partially_relevant. Revert D040 if the intent was to hold the v1 label."
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "D015",
+        "query_id": "q-beginner-017",
+        "repo": "AprilCrystal/dsh-client-ui-gpt-helper",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "Stock control is replaced and particles animate, but the truncated excerpt names neither Three.js nor a color-mix()/:has() fallback, so both are unstated."
+      },
+      {
+        "row_id": "D023",
+        "query_id": "q-technical_power_user-003",
+        "repo": "xiciyang/dsh-visual-memory",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "Verbatim storage and recall without re-upload are explicit, but no composer insert or save-a-copy action is documented; the raw route is a gallery read."
+      },
+      {
+        "row_id": "D024",
+        "query_id": "q-technical_power_user-007",
+        "repo": "Weihong-Liu/dsh-html-live-preview",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "In-chat render and the opaque-origin sandbox are explicit; nothing in the README mentions a per-document HMAC capability token, and nothing rules one out."
+      },
+      {
+        "row_id": "D025",
+        "query_id": "q-technical_power_user-007",
+        "repo": "aur3l14no/dsh-html-render",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "Page-in-chat and the opaque-origin srcdoc sandbox are explicit, but the README never mentions an HMAC capability token or any per-document gate."
+      },
+      {
+        "row_id": "D026",
+        "query_id": "q-technical_power_user-013",
+        "repo": "FlyGame91/dsh-helper",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "Both toast events and Node ≥ 20 are explicit; no per-event delay key exists in the config table and desktop-profile support is never stated."
+      },
+      {
+        "row_id": "D028",
+        "query_id": "q-technical_power_user-013",
+        "repo": "nishit130/dsh-notification",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "Both events and the Windows PowerShell toast are explicit, but no per-event delay setting is documented and neither Node 20 nor a desktop profile is mentioned."
+      },
+      {
+        "row_id": "D029",
+        "query_id": "q-technical_power_user-014",
+        "repo": "aliezsq/dsh-aug-remote",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "Mobile-data access, pairing codes and a loopback-only gateway are explicit; no sentence documents a password gate, so the decisive condition is unstated."
+      },
+      {
+        "row_id": "D036",
+        "query_id": "q-web_profile-006",
+        "repo": "LaoYueHanNi/dsh-token-usage",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "Sidebar, provider/model boards, cache-hit rate and trend chart are explicit; no HTTP/JSON endpoint is documented and nothing denies one, so it stays unresolved."
+      },
+      {
+        "row_id": "D039",
+        "query_id": "q-web_profile-010",
+        "repo": "H-h-Hh/dsh-stl-viewer",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "Sidebar 3D card, volume and watertightness are explicit; no configurable route path is stated anywhere in the excerpt."
+      },
+      {
+        "row_id": "D054",
+        "query_id": "q-beginner-014",
+        "repo": "0xRabit/dsh-crypto-portfolio",
+        "kind": "query_evidence_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "Self-hosting, loopback binding, local profiles and CEX+on-chain are stated, but no passage covers account-free use or absence of cloud sync."
+      },
+      {
+        "row_id": "D063",
+        "query_id": "q-web_profile-012",
+        "repo": "hsiu1214/dsh-a2a-notify",
+        "kind": "query_evidence_pending",
+        "v1_label": "relevant",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "A cwd-prefix allowlist exists, but exclusivity to two named prefixes is never stated and unknown-cwd sessions still notify."
+      },
+      {
+        "row_id": "D091",
+        "query_id": "q-web_profile-001",
+        "repo": "scsmash3r/dsh-ui-colors",
+        "kind": "label_pending",
+        "v1_label": "ambiguous",
+        "source_round": "round2_insufficient_evidence",
+        "reason": "Only manual palette presets are documented; nothing states or denies automatic dimming or hue shifting over a long session, so the label stays unresolved."
+      },
+      {
+        "row_id": "D003",
+        "query_id": "q-advanced_dsh_user-009",
+        "repo": "ApeInCodeMountain/llm-wiki-sidebar",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round1_deferred",
+        "reason": "冻结 README 证据不足：全文无 iframe、无 keepMounted、无 tab 切换后持续运行的表述；缺少「面板承载 iframe 且切换后仍存活」的直接证据。"
+      },
+      {
+        "row_id": "D004",
+        "query_id": "q-advanced_dsh_user-009",
+        "repo": "SyaJask/dsh-2sidebar",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round1_deferred",
+        "reason": "冻结 README 证据不足：`keepMounted: true` 只说明 body 跨 tab 保持挂载、tree 状态存活；缺少「面板承载的是 iframe」这一条。"
+      },
+      {
+        "row_id": "D005",
+        "query_id": "q-advanced_dsh_user-009",
+        "repo": "Wilyte/dsh-codegraph-search",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round1_deferred",
+        "reason": "冻结 README 证据不足：只有状态恢复（结果/滚动位置/展开状态）；缺少 iframe 或 body 跨 tab 保持挂载的说明。"
+      },
+      {
+        "row_id": "D006",
+        "query_id": "q-advanced_dsh_user-009",
+        "repo": "ice-ai-lab/dsh-plugin-pi-ui",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round1_deferred",
+        "reason": "冻结 README 证据不足：全文无 iframe / keepMounted；持久化仅涉及内存中的设置与几何值。"
+      },
+      {
+        "row_id": "D007",
+        "query_id": "q-advanced_dsh_user-009",
+        "repo": "jimorsm/dsh-browser-view",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round1_deferred",
+        "reason": "冻结 README 证据不足：`keepMounted` 的语境是切换 chips（像素/DOM/捕获通道），不是 tab 切换；缺少 tab 切换后 iframe 持续运行的说明。"
+      },
+      {
+        "row_id": "D008",
+        "query_id": "q-advanced_dsh_user-009",
+        "repo": "wyzh0117/dsh-notebook",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round1_deferred",
+        "reason": "冻结 README 证据不足：全文无 iframe / keepMounted；另有「每个 session 只有一个 surface」的限制，未说明跨 tab 保持。"
+      },
+      {
+        "row_id": "D010",
+        "query_id": "q-beginner-014",
+        "repo": "0xRabit/dsh-crypto-portfolio",
+        "kind": "label_pending",
+        "v1_label": "relevant",
+        "source_round": "round1_deferred",
+        "reason": "冻结 README 证据不足：自托管与链上/CEX 统一展示有原文支持；缺少「无需注册账户」「不做云同步」两条明文。地址外发有明确证据（DeBank/BlockCypher/Koios/RPC/CEX API）。"
+      }
+    ]
+  },
+  "verification": {
+    "checks_passed": 17,
+    "checks_total": 17,
+    "failed": []
+  }
+}

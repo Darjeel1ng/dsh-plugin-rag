@@ -1,0 +1,95 @@
+\documentclass[paper=a4,fontsize=11pt]{scrartcl}
+\newcommand{\assignment}{Finding and Citing Evidence in DSH Plugin READMEs}
+\newcommand{\duedate}{December 2026}
+\input{include/hw-template.tex}
+\title{\normalfont\normalsize\textsc{Northeastern University, Khoury College of Computer Sciences}\\[16pt]
+\horrule{0.5pt}\\[8pt]\large CS 6120 Natural Language Processing\\[4pt]
+\LARGE\bfseries\assignment\\[6pt]\normalfont\normalsize Final Project Report, December 2026\\\horrule{2pt}}
+\author{\textbf{Chao Qin}\\ \href{mailto:qin.chao@northeastern.edu}{qin.chao@northeastern.edu}\\
+\href{https://github.com/Darjeel1ng/dsh-plugin-rag}{github.com/Darjeel1ng/dsh-plugin-rag}}
+\setlength{\parskip}{4pt}\setlength{\emergencystretch}{1em}\renewcommand{\ttdefault}{lmtt}
+\begin{document}
+\maketitle
+\vspace{-1.5cm}
+\section{Executive Summary and Abstract}
+A developer who knows a plugin's name needs the right installation instructions. A developer who knows only what they want to do first needs to find a plugin. This project evaluates both searches across 24,339 DeepSeek Harness (DSH) plugin READMEs. On 164 English test questions, combining BM25 and dense retrieval improved repository ranking most on open-ended discovery. The hybrid system retrieved supporting evidence for 91.46\% of questions at the evaluation depth. A local Qwen3.5-4B model then answered 202 of 318 required facts with a supporting citation. The largest loss occurred between finding a promising repository and putting the relevant passage in the model's prompt.
+
+\section{Background and Related Work}
+DSH community plugins often share a package name or implement similar features. A recommendation can therefore sound plausible while assigning one author's installation command to another author's project. The assistant makes the repository owner and README passage visible alongside the answer. This lets a reader check whether a command, capability, or configuration belongs to the recommended implementation.
+
+Retrieval-augmented generation conditions an answer on external documents \cite{rag}. Here the documents are versioned README snapshots, and the generator runs locally. BM25 rewards exact terms such as package names and flags \cite{bm25}. A pretrained Qwen embedding model supplies a second score for a user who describes a capability in different words \cite{embed}. Reciprocal rank fusion combines the two result lists using rank positions, which avoids calibrating lexical scores against cosine similarities \cite{rrf}. The experiment asks whether this additional signal improves repository ranking, whether the retrieved passages contain evidence, and how often that evidence reaches a cited answer.
+
+\section{Methodology}
+\textbf{From question to repository.} Each retriever searches Markdown passages. BM25 uses $k_1=2.0$, $b=0.75$ and assigns each repository its best passage score. Dense search uses exact cosine similarity with Qwen3-Embedding-0.6B and heading context. For each repository in the union of the two top-100 lists, the hybrid adds $1.5/(10+r_b)$ for its BM25 rank and $1/(10+r_d)$ for its dense rank. Ranks start at one. An absent repository contributes zero on that list. The system returns ten repositories and keeps up to three retrieved evidence passages per repository.
+
+
+\textbf{From repository to answer.} The passage selector can expand a named repository from its frozen README. It packs numbered excerpts into a 2,600-token prompt with the question. Qwen3.5-4B runs in bf16 on an RTX 5070 with greedy decoding, thinking disabled, and a 280-token output cap \cite{gen}. Each citation number maps to the exact text sent, its repository, and a README link. A reader can check whether the excerpt entails the claim and whether the answer attributes it to the right owner.
+
+A paired development experiment compared the original selector (v1) with a section-aware selector (v2) on 36 English questions. After a blinded semantic reassessment of the same 72 answers, mean supported-fact coverage was 0.6551 for v1 and 0.6875 for v2. The 3.24-point gain fell below the prespecified five-percentage-point adoption threshold. The English test run therefore used v1 throughout. Only this generator and selector combination received an end-to-end test score.
+
+\textbf{Running and checking the system.} From the project root, with the frozen indexes, Python environment, and model weights in place, run the command below. The JSON output exposes the answer, retrieved repositories, and citation mapping. The project \href{https://github.com/Darjeel1ng/dsh-plugin-rag#readme}{README} documents the build and evaluation commands. Run \texttt{python web/server.py} for the local demonstration at \url{http://127.0.0.1:8765}. Selecting a citation opens its frozen excerpt.
+\begin{flushleft}\small\ttfamily
+python scripts/ask\_readme.py --budget-preset phase4b --json\\
+\hspace*{1em}--question "How do I install the Phone Bridge plugin?"
+\end{flushleft}
+The two displayed lines form one command. To reproduce the aggregate scores from saved judgments without loading a model, run \nolinkurl{python scripts/recompute_phase4_test_en.py}. The web demonstration includes a later passage-ordering experiment, described in Section~\ref{results}.
+
+\section{Data and Data Analysis}
+The November 18, 2026 snapshot contains 24,573 accepted public GitHub repository READMEs. Candidates came from \href{https://github.com/AdamPlatin123/dsh-plugin-radar}{DSH Plugin Radar}, community catalogs, and GitHub search. Tier A required a DSH manifest in the root package metadata. Tier B relied on README evidence and installation instructions. The source text belongs to the respective repository authors. The project retained 24,339 Tier A records, held out 233 Tier B records, and excluded one Tier A README truncated at acquisition. Each retained record preserves its repository identity, README URL, and content hash. Where a commit could be resolved, the manifest also identifies the revision. For the others, the frozen text is the reproducible source even if the live README changes.
+
+The retained text totals 190 million characters. The median README contains 5,296 characters, and the 99th percentile reaches 41,632. Installation commands and flags often appear in fenced code blocks below a heading. Splitting at Markdown headings and packing blocks up to 512 tokens produced 239,037 passages (median seven per repository). This configuration split 972 fences, compared with 34,384 for fixed 512-token windows with 64-token overlap. Preserving the heading also gives a short command enough context to identify what it installs.
+
+To reproduce the corpus, use the project snapshot \nolinkurl{dsh-plugin-readme-corpus-20261118.tar.zst}, check its companion SHA-256 file, and follow the preparation steps in the project README. The frozen dataset manifest in \nolinkurl{datasets/FROZEN_DATASET_MANIFEST.json} identifies the processed inputs. The source manifest records an upstream URL for every accepted README.
+
+
+\section{Results and Evaluation}\label{results}
+\textbf{Questions and judgments.} Ten persona agents wrote 350 candidate questions from repository summaries. Separate validators accepted 335, split into 171 development and 164 test questions. Discovery asks for plugins meeting a requirement. Documentation QA asks about a named plugin. A model judge (\texttt{deepseek-flash}) assessed pooled results with system identities hidden, adding 1,738 query--repository judgments. A second judgment on a 10\% sample yielded Cohen's $\kappa=0.8048$. This measures consistency between machine judgments. Human agreement and performance on organic user questions remain open.
+
+An earlier BM25 experiment had already used the test questions with older relevance labels. The final comparison froze all three systems before test retrieval, pooled their candidates, and scored each against the same revised judgments. Strict ranking gives credit to fully relevant repositories. Discovery uses depth ten and documentation QA depth five. Evidence hit asks whether any reference evidence is recovered, while span recall measures the fraction of reference spans recovered. Table~\ref{tab:ret} averages over questions at their respective depths.
+
+\begin{table}[h!]\centering
+\caption{Repository ranking and evidence retrieval on the same 164 questions.}\label{tab:ret}
+\begin{tabular}{lrrrrr}\toprule
+Retriever & Strict nDCG & Strict recall & MRR & Evidence hit & Span recall\\\midrule
+BM25 & 0.7302 & 0.7709 & 0.7847 & 0.8659 & 0.5615\\
+Dense & 0.5757 & 0.6626 & 0.5845 & 0.7927 & 0.5775\\
+Hybrid & \textbf{0.7543} & \textbf{0.8076} & \textbf{0.8026} & \textbf{0.9146} & \textbf{0.6357}\\\bottomrule
+\end{tabular}
+\end{table}
+
+Hybrid gained 0.0242 strict nDCG over BM25 (95\% paired bootstrap interval $[0.0017,0.0467]$, 10,000 query resamples). The gain was concentrated in discovery, where nDCG@10 rose from 0.6143 to 0.6664. On documentation QA, BM25 scored 0.8819 and hybrid 0.8696 at depth five. The interval for this difference included zero. In one question about \texttt{dsh-free-web-search}, BM25 ranked two relevant implementations first and fourth. Fusion promoted a related SearXNG plugin to first and pushed one relevant implementation outside the top five. Owner identity matters even when the near match offers a similar capability.
+
+\clearpage\textbf{Cited answers.} Before generation, a rubric fixed 318 required facts and their supporting passages. The judge credited a fact when the answer expressed it correctly and cited supporting text. For each question, $F_{\mathrm{ans}}$ is the fraction of its required facts earning credit. Macro averaging gives each question equal weight. Micro averaging gives each fact equal weight.
+
+\begin{table}[h!]\centering
+\caption{English test answers from the frozen hybrid retriever and v1 selector.}
+\begin{tabular}{lrrrc}\toprule
+Task & Questions & Macro $F_{\mathrm{ans}}$ & Credited / required & Micro coverage\\\midrule
+Discovery & 93 & 0.6398 & 100/168 & 59.52\%\\
+Documentation QA & 71 & 0.6808 & 102/150 & 68.00\%\\
+Overall & 164 & 0.6575 & 202/318 & 63.52\%\\\bottomrule
+\end{tabular}
+\end{table}
+
+
+\textbf{What a valid citation establishes.} Every citation number resolved to an excerpt. Of 219 required facts expressed, 202 had supporting citations (92.24\%). The rubric also identified 24 erroneous or unsupported extra claims, including five cross-repository attributions and two incorrect commands. For example, the stock-assistant answer correctly distinguished the Node.js build requirement from the Python dependencies of two optional tools. Its second citation points to the \href{https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md\#option-1-install-from-github}{installation passage} for pinning a commit. By contrast, a workbench answer credited one author with another author's syntax-highlighting feature. Both answers contained valid citation numbers.
+
+Of the 116 required facts that missed credit, 33 were attributed to a repository retrieval miss and 54 to a needed passage missing from the prompt. Together these account for 75\% of misses. In documentation QA alone, missing passages accounted for 35 of 48 misses. This explains how repository-level evidence hit can exceed 90\% while many configuration details still go unanswered. With a 280-token limit, 73 of 164 answers reached the cap. Their mean score was 0.621 versus 0.687 for the others. More complex questions may both require longer answers and receive lower scores, so this comparison cannot isolate the effect of the cap.
+
+\textbf{Runtime and web pilot.} After warm-up, the median retrieval time was 0.091 seconds and median generation time was 22.3 seconds. End-to-end time was 22.5 seconds at the median and 28.2 seconds at the 95th percentile. A later web pilot prioritized retrieved passages from named repositories and interleaved repositories for comparisons. Eight development questions received three configurations each. Four more received only the final configuration. For Phone Bridge, the revised answer recovered the instruction to connect the phone over USB and authorize debugging. For a comment-policy checker, it inferred that IDE integration was unsupported from an excerpt that only described harness integrations. Eligibility required the target repository to appear in the top ten. These cases describe behavior after a retrieval hit and provide no estimate of discovery accuracy.
+
+\clearpage\section{Conclusions and Future Work}
+Hybrid search is a reasonable default for discovery across this snapshot. Exact names remain valuable for documentation questions, especially when several authors publish similarly named plugins. The clearest next experiment is to hold the top-ten repositories, generator, and token budget fixed and vary which passages enter the prompt. Measuring support in the prompt alongside credited facts would show whether better section selection recovers installation and configuration details. A separate evaluation should include naturally occurring questions, human judgments of citation support, and cases whose requested properties are undocumented. The English test rubric contained no explicit unknown-condition items, so it cannot measure how reliably the assistant abstains.
+
+\begin{thebibliography}{9}\small
+\bibitem{rag} P. Lewis et al. \href{https://arxiv.org/abs/2005.11401}{Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks}. NeurIPS, 2020.
+\bibitem{bm25} S. Robertson and H. Zaragoza. \href{https://doi.org/10.1561/1500000019}{The Probabilistic Relevance Framework: BM25 and Beyond}. Foundations and Trends in Information Retrieval, 2009.
+\bibitem{embed} Qwen Team. \href{https://huggingface.co/Qwen/Qwen3-Embedding-0.6B}{Qwen3-Embedding-0.6B model card and weights}.
+\bibitem{rrf} G. V. Cormack, C. L. A. Clarke, and S. B\"uttcher. \href{https://doi.org/10.1145/1571941.1572114}{Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods}. SIGIR, 2009.
+\bibitem{gen} Qwen Team. \href{https://huggingface.co/Qwen/Qwen3.5-4B}{Qwen3.5-4B model card and weights}. Test revision \texttt{851bf6e8}.
+\end{thebibliography}
+\end{document}
+
+
+
+

@@ -1,0 +1,516 @@
+{
+ "question_id": "q-web_profile-013",
+ "task_type": null,
+ "subtype": null,
+ "question": "Two local apps should drive each other over a bridge bound to loopback on an ephemeral port, with a bearer token in a private file and destructive actions refused without an explicit confirm.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 97.762,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.482,
+    "encode_ms": 0.0,
+    "search_ms": 8.141
+   },
+   "dense": {
+    "retrieve_ms": 85.955,
+    "encode_ms": 63.408,
+    "search_ms": 23.412
+   },
+   "fusion_ms": 0.603,
+   "evidence_ms": 0.347,
+   "total_ms": 97.637
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "google-q-dot/dsh-mcp-bridge",
+    "rrf_score": 0.172077922078,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-98ca927e20e09711",
+     "md_cap512-14ede2750224f4b1",
+     "md_cap512-46118ffd500f2b6a"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Wolfloiz/plugin-janus",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fa667e42fc90ffd3",
+     "md_cap512-c61abf2b9e6f3ad6"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "stellarie/dsh-session-bridge",
+    "rrf_score": 0.122823984526,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c45d8a705c322e25",
+     "md_cap512-b2ce2ff7ebf728d9"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "respawnlife/dsh-lark-message",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-662e5f2f0dcb096e",
+     "md_cap512-55525e07228f1b6e"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Dax233/dsh-sidebar-browser-control",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f83b55579f05f29b"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "hyqhyq3/dsh-gemini-oauth-bridge",
+    "rrf_score": 0.106203007519,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9dfd725e25ea3911",
+     "md_cap512-1e815e5b142c69ef",
+     "md_cap512-db7bc3c12f9548f1"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "snnnnke/dsh-folder-launcher",
+    "rrf_score": 0.10375,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-503aa5364b18a825"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "DANIE4588E/dsh-clanker-bridge",
+    "rrf_score": 0.103678929766,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e40c2b640f8cfc57",
+     "md_cap512-0c65057dcf9e96ff",
+     "md_cap512-0eae4ea6fab0af36"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "AprilCrystal/dsh-remote",
+    "rrf_score": 0.10325203252,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e70cc6fd28cfcb6e",
+     "md_cap512-610bf1d12aac4995",
+     "md_cap512-47424eba2851568b"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Likenttt/garmin-connect-plugin-for-dsh",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f28c6f0910d886ff",
+     "md_cap512-243ddbb7b6bb1031",
+     "md_cap512-0040220c9f0c3e93"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "google-q-dot/dsh-mcp-bridge",
+   "chunk_id": "md_cap512-98ca927e20e09711",
+   "heading_path": "MCP bridge for DeepSeek Harness > The discovery file",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/google-q-dot/dsh-mcp-bridge/blob/HEAD/README.md#the-discovery-file",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7671351eebe94c166fe43e1081b9ac0b2cd23e5e4a102e25dc3b19f06bdea768",
+   "readme_path": "README.md",
+   "quote": "## The discovery file\n\n`~/.dsh/mcp-bridge.json` (override the directory with `DSH_HOME`), written atomically with mode `0600`:\n\n| Field | Meaning |\n| --- | --- |\n| `version` | Discovery record version (currently `1`). |\n| `pid` | Host process id. |\n| `instanceId` | UUID of this bridge instance. |\n| `dshVersion` | `DSH_VERSION` of the Host process, when set. |\n| `host`, `port` | Bound loopback address and the actual port (an ephemeral one after a failed bind). |\n| `url` | `http://<host>:<port>/mcp`. |\n| `token` | Bearer token for every `/mcp` request. |\n| `startedAt` | ISO timestamp of publication. |\n| `running` | `true` while this instance serves; `false` after a clean unload (`stoppedAt` is added then). |\n\nTwo properties matter to clients:\n\n- **The token survives restarts.** An explicit `token` config wins; otherwise the token already in the discovery file is reused; otherwise 32 random bytes are minted.\n- **Teardown is conditional.** On unload the record is only touched when its `instanceId` still belongs to the retiring instance, so a hot reload cannot delete the record a newer instance just wrote.\n\n`GET /healthz` is unauthenticated liveness (pid, instanceId, bound port, session count, uptime, server name/version). Every other request needs the bearer token, a loopback `Host` header (`127.0.0.1:<port>`, `localhost:<port>`, `[::1]:<port>`), and — when an `Origin` header is present — a loopback origin.\n\n",
+   "full_chars": 1428,
+   "sent_chars": 1428,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Wolfloiz/plugin-janus",
+   "chunk_id": "md_cap512-fa667e42fc90ffd3",
+   "heading_path": "Janus > Install > Herdr mod only",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Wolfloiz/plugin-janus/blob/HEAD/README.md#herdr-mod-only",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a4832e2734a82dd21799afd86401e3a8af1922210509f3b880fdd04e17b4376d",
+   "readme_path": "README.md",
+   "quote": "### Herdr mod only\n\nClone the repo and symlink the mod, then add the dock/keys (the installer does\nboth):\n\n```bash\ncd plugin-janus\nln -sfn \"$PWD/mods/janus\" ~/.config/herdr-app/mods/janus\nherdr-app check ~/.config/herdr-app/mods/janus\n```\n\nThe gallery version of this repo follows the Herdr sharing convention:\n`mods/janus/`, `RECIPE.md`, `preview.png`, and the GitHub topic `herdr-mod`.\n\n## Use\n\nIn DSH, ask in natural language:\n\n- “List the Herdr spaces and agents, and tell me which one is blocked.”\n- “Read the last 80 lines of terminal `t2j`.”\n- “Open a Codex agent in Herdr in this repo with the task: review the diff.”\n- “Send `run the tests` to terminal `t7`.”\n- “List my DSH sessions and send a follow-up to the one that is working.”\n- “Start a headless job to run the suite and tell me when it finishes.”\n\nIn Herdr:\n\n- The **JANUS** strip shows the bridge state and up to three sessions; click\n  `open` for the panel.\n- `ctrl-shift-j` opens the panel; Esc closes it.\n- Select a session, type a prompt, and choose **Send**; the chips switch the\n  delivery mode to **Steer** or **Inject**.\n- **New session** creates a persistent web session; **New job** opens a visible\n  headless run. Jobs have **Terminal** and **Continue**.\n- `done` / `job_done` / `notice` events become toasts.\n\n## Security\n\n- The bridge listens on `127.0.0.1` only, on an ephemeral port.\n- A 32-byte random bearer token lives in `~/.dsh/janus/bridge.json` with mode\n  `0600`; the directory is `0700`.\n- Every route requires `Authorization: Bearer <token>`.\n- Destructive Herdr actions (`kill`, `close`) require `confirm: true`; the\n  panel asks for a second click on Cancel.\n- The plugin does not log prompts or terminal contents.\n- Herdr mods are trusted code with network access. Keep `bridge.json` private.\n\n",
+   "full_chars": 1791,
+   "sent_chars": 1791,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "stellarie/dsh-session-bridge",
+   "chunk_id": "md_cap512-c45d8a705c322e25",
+   "heading_path": "♡ dsh-session-bridge ♡ > How the bridge stays safe (｀ω´)ゞ",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/stellarie/dsh-session-bridge/blob/HEAD/README.md#how-the-bridge-stays-safe-ω-ゞ",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5d251f415dc9d8eec9f7f2a3a6a0973289e3f6ef77eef85064252fbab776ecf4",
+   "readme_path": "README.md",
+   "quote": "## How the bridge stays safe (｀ω´)ゞ\n\nThe bridge gives full owner control of your sessions. Read this part, please.\n\nEvery request must pass these checks, in this order:\n\n1. No `Origin` header. Browser pages always send one, so they are refused.\n2. A loopback `Host` (`127.0.0.1`, `localhost`, or `[::1]`) with the server port.\n3. A bearer token, compared in constant time.\n4. `POST` only, with a JSON body of at most 1 MiB.\n5. A method on the allowlist. Session methods: `create`, `prompt`, `page`, `projections`, `list`, `cancel`, `selectModel`, `modelCatalog`. Workspace method: `create`.\n\nThe token is 32 random bytes. The plugin mints a new one at each start.\nIt writes `endpoint.json` (`url`, `token`, `pid`, `startedAt`) with mode `0600` (POSIX) and deletes it on shutdown.\n\n- **Treat the endpoint file as a secret.** Anyone who reads it can prompt your agents.\n- The bridge listens only where the DSH web server listens. It adds no port of its own.\n- The bridge speaks as the app owner. A prompt you send acts like a prompt you type in the app.\n- `dsh_open_session` creates a Workspace for `cwd` when none exists, and it saves the new session's effort as the app default.\n\n## Configuration\n\n| Setting | Where | Default |\n|---|---|---|\n| `endpointPath` | plugin config in `cordis.patch.yml` | `$DSH_HOME/session-bridge/endpoint.json` |\n| `DSH_SESSION_BRIDGE_ENDPOINT` | environment of the MCP server | unset |\n| `DSH_HOME` | environment | `~/.dsh` |\n\nSet the same path on both sides when you move the file.\n\n## Develop\n\n```bash\npnpm install\npnpm run typecheck\npnpm test\npnpm run build\n```\n\nThe build writes `lib/index.js` (the plugin) and `lib/mcp.js` (the MCP server).\n\n## License\n\nMIT © stellarie. Made with ♡ (๑˃ᴗ˂)ﻭ\n",
+   "full_chars": 1726,
+   "sent_chars": 1726,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "respawnlife/dsh-lark-message",
+   "chunk_id": "md_cap512-662e5f2f0dcb096e",
+   "heading_path": "dsh-lark-message > Usage > 1. Agent tool: `lark_notify`",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/respawnlife/dsh-lark-message/blob/HEAD/README.md#1-agent-tool-larknotify",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9e3c7ca9d0bbdac9bdd84713b497b1146e179b7a6a33569282d2becaeb29a2e0",
+   "readme_path": "README.md",
+   "quote": "### 1. Agent tool: `lark_notify`\n\nOnce bound, the model in any DSH session can proactively notify you:\n\n```text\nAfter you have organized the results, use lark_notify to send them to my Feishu.\n```\n\nParameters:\n\n| Parameter | Required | Description |\n|---|---|---|\n| `text` | Yes | Notification body (plain text, may contain newlines) |\n| `image_path` | No | Absolute path to a local image (PNG/JPEG, up to 10MB) |\n| `chat_id` | No | Target group `chat_id` (`oc_xxxxxxxx`); omit = the binder's DM |\n| `markdown` | No | Send as a Markdown card (Feishu plain text does not render Markdown) |\n\n### 2. Local scripts: HTTP push API\n\nThe plugin mounts several local endpoints on DSH's Host HTTP server (bound to the loopback interface only;\nthe port is the DSH Web port):\n\n| Method | Path | Auth | Description |\n|---|---|---|---|\n| `POST` | `/plugins/lark-notify/notify` | Bearer token | Send text / Markdown / image / file |\n| `GET` | `/plugins/lark-notify/health` | None | Health check; returns whether a bot is bound |\n| `GET` | `/plugins/lark-notify/chats` | Bearer token | List the groups the bot is in |\n| `POST` | `/plugins/lark-notify/dsh-send` | Bearer token | Inject a user message into a given DSH session |\n| `GET` | `/plugins/lark-notify/inbound` | None | Inbound diagnostics: long-connection state, approvals, live sessions |\n| `POST` | `/plugins/lark-notify/reset` | Bearer token | Clear local binding and test data (destructive) |\n\nThe plugin writes the token file and the current endpoint to your machine:\n\n```bash\nTOKEN=$(cat ~/.dsh/integrations/lark-notify/http-token)   # $DSH_HOME defaults to ~/.dsh\nPORT=<your DSH Web port>\n```\n\n",
+   "full_chars": 1644,
+   "sent_chars": 1644,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 23,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 23,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1903,
+  "prompt_tokens": 2556,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-f83b55579f05f29b",
+   "repo": "Dax233/dsh-sidebar-browser-control",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9dfd725e25ea3911",
+   "repo": "hyqhyq3/dsh-gemini-oauth-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-503aa5364b18a825",
+   "repo": "snnnnke/dsh-folder-launcher",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e40c2b640f8cfc57",
+   "repo": "DANIE4588E/dsh-clanker-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e70cc6fd28cfcb6e",
+   "repo": "AprilCrystal/dsh-remote",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f28c6f0910d886ff",
+   "repo": "Likenttt/garmin-connect-plugin-for-dsh",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-14ede2750224f4b1",
+   "repo": "google-q-dot/dsh-mcp-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c61abf2b9e6f3ad6",
+   "repo": "Wolfloiz/plugin-janus",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] google-q-dot/dsh-mcp-bridge — MCP bridge for DeepSeek Harness > The discovery file\n## The discovery file\n\n`~/.dsh/mcp-bridge.json` (override the directory with `DSH_HOME`), written atomically with mode `0600`:\n\n| Field | Meaning |\n| --- | --- |\n| `version` | Discovery record version (currently `1`). |\n| `pid` | Host process id. |\n| `instanceId` | UUID of this bridge instance. |\n| `dshVersion` | `DSH_VERSION` of the Host process, when set. |\n| `host`, `port` | Bound loopback address and the actual port (an ephemeral one after a failed bind). |\n| `url` | `http://<host>:<port>/mcp`. |\n| `token` | Bearer token for every `/mcp` request. |\n| `startedAt` | ISO timestamp of publication. |\n| `running` | `true` while this instance serves; `false` after a clean unload (`stoppedAt` is added then). |\n\nTwo properties matter to clients:\n\n- **The token survives restarts.** An explicit `token` config wins; otherwise the token already in the discovery file is reused; otherwise 32 random bytes are minted.\n- **Teardown is conditional.** On unload the record is only touched when its `instanceId` still belongs to the retiring instance, so a hot reload cannot delete the record a newer instance just wrote.\n\n`GET /healthz` is unauthenticated liveness (pid, instanceId, bound port, session count, uptime, server name/version). Every other request needs the bearer token, a loopback `Host` header (`127.0.0.1:<port>`, `localhost:<port>`, `[::1]:<port>`), and — when an `Origin` header is present — a loopback origin.\n\n\n\n[2] Wolfloiz/plugin-janus — Janus > Install > Herdr mod only\n### Herdr mod only\n\nClone the repo and symlink the mod, then add the dock/keys (the installer does\nboth):\n\n```bash\ncd plugin-janus\nln -sfn \"$PWD/mods/janus\" ~/.config/herdr-app/mods/janus\nherdr-app check ~/.config/herdr-app/mods/janus\n```\n\nThe gallery version of this repo follows the Herdr sharing convention:\n`mods/janus/`, `RECIPE.md`, `preview.png`, and the GitHub topic `herdr-mod`.\n\n## Use\n\nIn DSH, ask in natural language:\n\n- “List the Herdr spaces and agents, and tell me which one is blocked.”\n- “Read the last 80 lines of terminal `t2j`.”\n- “Open a Codex agent in Herdr in this repo with the task: review the diff.”\n- “Send `run the tests` to terminal `t7`.”\n- “List my DSH sessions and send a follow-up to the one that is working.”\n- “Start a headless job to run the suite and tell me when it finishes.”\n\nIn Herdr:\n\n- The **JANUS** strip shows the bridge state and up to three sessions; click\n  `open` for the panel.\n- `ctrl-shift-j` opens the panel; Esc closes it.\n- Select a session, type a prompt, and choose **Send**; the chips switch the\n  delivery mode to **Steer** or **Inject**.\n- **New session** creates a persistent web session; **New job** opens a visible\n  headless run. Jobs have **Terminal** and **Continue**.\n- `done` / `job_done` / `notice` events become toasts.\n\n## Security\n\n- The bridge listens on `127.0.0.1` only, on an ephemeral port.\n- A 32-byte random bearer token lives in `~/.dsh/janus/bridge.json` with mode\n  `0600`; the directory is `0700`.\n- Every route requires `Authorization: Bearer <token>`.\n- Destructive Herdr actions (`kill`, `close`) require `confirm: true`; the\n  panel asks for a second click on Cancel.\n- The plugin does not log prompts or terminal contents.\n- Herdr mods are trusted code with network access. Keep `bridge.json` private.\n\n\n\n[3] stellarie/dsh-session-bridge — ♡ dsh-session-bridge ♡ > How the bridge stays safe (｀ω´)ゞ\n## How the bridge stays safe (｀ω´)ゞ\n\nThe bridge gives full owner control of your sessions. Read this part, please.\n\nEvery request must pass these checks, in this order:\n\n1. No `Origin` header. Browser pages always send one, so they are refused.\n2. A loopback `Host` (`127.0.0.1`, `localhost`, or `[::1]`) with the server port.\n3. A bearer token, compared in constant time.\n4. `POST` only, with a JSON body of at most 1 MiB.\n5. A method on the allowlist. Session methods: `create`, `prompt`, `page`, `projections`, `list`, `cancel`, `selectModel`, `modelCatalog`. Workspace method: `create`.\n\nThe token is 32 random bytes. The plugin mints a new one at each start.\nIt writes `endpoint.json` (`url`, `token`, `pid`, `startedAt`) with mode `0600` (POSIX) and deletes it on shutdown.\n\n- **Treat the endpoint file as a secret.** Anyone who reads it can prompt your agents.\n- The bridge listens only where the DSH web server listens. It adds no port of its own.\n- The bridge speaks as the app owner. A prompt you send acts like a prompt you type in the app.\n- `dsh_open_session` creates a Workspace for `cwd` when none exists, and it saves the new session's effort as the app default.\n\n## Configuration\n\n| Setting | Where | Default |\n|---|---|---|\n| `endpointPath` | plugin config in `cordis.patch.yml` | `$DSH_HOME/session-bridge/endpoint.json` |\n| `DSH_SESSION_BRIDGE_ENDPOINT` | environment of the MCP server | unset |\n| `DSH_HOME` | environment | `~/.dsh` |\n\nSet the same path on both sides when you move the file.\n\n## Develop\n\n```bash\npnpm install\npnpm run typecheck\npnpm test\npnpm run build\n```\n\nThe build writes `lib/index.js` (the plugin) and `lib/mcp.js` (the MCP server).\n\n## License\n\nMIT © stellarie. Made with ♡ (๑˃ᴗ˂)ﻭ\n\n\n[4] respawnlife/dsh-lark-message — dsh-lark-message > Usage > 1. Agent tool: `lark_notify`\n### 1. Agent tool: `lark_notify`\n\nOnce bound, the model in any DSH session can proactively notify you:\n\n```text\nAfter you have organized the results, use lark_notify to send them to my Feishu.\n```\n\nParameters:\n\n| Parameter | Required | Description |\n|---|---|---|\n| `text` | Yes | Notification body (plain text, may contain newlines) |\n| `image_path` | No | Absolute path to a local image (PNG/JPEG, up to 10MB) |\n| `chat_id` | No | Target group `chat_id` (`oc_xxxxxxxx`); omit = the binder's DM |\n| `markdown` | No | Send as a Markdown card (Feishu plain text does not render Markdown) |\n\n### 2. Local scripts: HTTP push API\n\nThe plugin mounts several local endpoints on DSH's Host HTTP server (bound to the loopback interface only;\nthe port is the DSH Web port):\n\n| Method | Path | Auth | Description |\n|---|---|---|---|\n| `POST` | `/plugins/lark-notify/notify` | Bearer token | Send text / Markdown / image / file |\n| `GET` | `/plugins/lark-notify/health` | None | Health check; returns whether a bot is bound |\n| `GET` | `/plugins/lark-notify/chats` | Bearer token | List the groups the bot is in |\n| `POST` | `/plugins/lark-notify/dsh-send` | Bearer token | Inject a user message into a given DSH session |\n| `GET` | `/plugins/lark-notify/inbound` | None | Inbound diagnostics: long-connection state, approvals, live sessions |\n| `POST` | `/plugins/lark-notify/reset` | Bearer token | Clear local binding and test data (destructive) |\n\nThe plugin writes the token file and the current endpoint to your machine:\n\n```bash\nTOKEN=$(cat ~/.dsh/integrations/lark-notify/http-token)   # $DSH_HOME defaults to ~/.dsh\nPORT=<your DSH Web port>\n```\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Two local apps should drive each other over a bridge bound to loopback on an ephemeral port, with a bearer token in a private file and destructive actions refused without an explicit confirm.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2556
+ },
+ "generation": {
+  "text": "The **google-q-dot/dsh-mcp-bridge** [1] binds to a loopback address on an ephemeral port and uses a bearer token stored in `~/.dsh/mcp-bridge.json` (mode `0600`); however, it does not explicitly require a `confirm` action for destructive operations, only that teardown is conditional on `instanceId`.\n\nThe **Wolfloiz/plugin-janus** [2] binds to `127.0.0.1` on an ephemeral port, stores a 32-byte bearer token in `~/.dsh/janus/bridge.json` (mode `0600`), and explicitly requires `confirm: true` for destructive Herdr actions like `kill` or `close`, triggering a second click on Cancel.\n\nThe **stellarie/dsh-session-bridge** [3] listens only where the DSH web server listens (no separate ephemeral port binding described) and uses a 32-byte bearer token in `endpoint.json` (mode `0600`), but the passages do not mention a `confirm` requirement for destructive actions.\n\nThe **respawnlife/dsh-lark-message** [4] binds to the DSH Web port on the loopback interface and uses a bearer token in `~/.dsh/integrations/l",
+  "raw_text": "The **google-q-dot/dsh-mcp-bridge** [1] binds to a loopback address on an ephemeral port and uses a bearer token stored in `~/.dsh/mcp-bridge.json` (mode `0600`); however, it does not explicitly require a `confirm` action for destructive operations, only that teardown is conditional on `instanceId`.\n\nThe **Wolfloiz/plugin-janus** [2] binds to `127.0.0.1` on an ephemeral port, stores a 32-byte bearer token in `~/.dsh/janus/bridge.json` (mode `0600`), and explicitly requires `confirm: true` for destructive Herdr actions like `kill` or `close`, triggering a second click on Cancel.\n\nThe **stellarie/dsh-session-bridge** [3] listens only where the DSH web server listens (no separate ephemeral port binding described) and uses a 32-byte bearer token in `endpoint.json` (mode `0600`), but the passages do not mention a `confirm` requirement for destructive actions.\n\nThe **respawnlife/dsh-lark-message** [4] binds to the DSH Web port on the loopback interface and uses a bearer token in `~/.dsh/integrations/l",
+  "thinking": "",
+  "prompt_tokens": 2556,
+  "completion_tokens": 280,
+  "ttft_ms": 930.67,
+  "generation_ms": 19570.44,
+  "decode_ms": 18639.77,
+  "tokens_per_sec": 15.02,
+  "tokens_per_sec_incl_prefill": 14.31,
+  "finish_reason": "length"
+ },
+ "answer": "The **google-q-dot/dsh-mcp-bridge** [1] binds to a loopback address on an ephemeral port and uses a bearer token stored in `~/.dsh/mcp-bridge.json` (mode `0600`); however, it does not explicitly require a `confirm` action for destructive operations, only that teardown is conditional on `instanceId`.\n\nThe **Wolfloiz/plugin-janus** [2] binds to `127.0.0.1` on an ephemeral port, stores a 32-byte bearer token in `~/.dsh/janus/bridge.json` (mode `0600`), and explicitly requires `confirm: true` for destructive Herdr actions like `kill` or `close`, triggering a second click on Cancel.\n\nThe **stellarie/dsh-session-bridge** [3] listens only where the DSH web server listens (no separate ephemeral port binding described) and uses a 32-byte bearer token in `endpoint.json` (mode `0600`), but the passages do not mention a `confirm` requirement for destructive actions.\n\nThe **respawnlife/dsh-lark-message** [4] binds to the DSH Web port on the loopback interface and uses a bearer token in `~/.dsh/integrations/l",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "google-q-dot/dsh-mcp-bridge",
+   "chunk_id": "md_cap512-98ca927e20e09711",
+   "heading_path": "MCP bridge for DeepSeek Harness > The discovery file",
+   "url": "https://github.com/google-q-dot/dsh-mcp-bridge/blob/HEAD/README.md#the-discovery-file",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Wolfloiz/plugin-janus",
+   "chunk_id": "md_cap512-fa667e42fc90ffd3",
+   "heading_path": "Janus > Install > Herdr mod only",
+   "url": "https://github.com/Wolfloiz/plugin-janus/blob/HEAD/README.md#herdr-mod-only",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "stellarie/dsh-session-bridge",
+   "chunk_id": "md_cap512-c45d8a705c322e25",
+   "heading_path": "♡ dsh-session-bridge ♡ > How the bridge stays safe (｀ω´)ゞ",
+   "url": "https://github.com/stellarie/dsh-session-bridge/blob/HEAD/README.md#how-the-bridge-stays-safe-ω-ゞ",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "respawnlife/dsh-lark-message",
+   "chunk_id": "md_cap512-662e5f2f0dcb096e",
+   "heading_path": "dsh-lark-message > Usage > 1. Agent tool: `lark_notify`",
+   "url": "https://github.com/respawnlife/dsh-lark-message/blob/HEAD/README.md#1-agent-tool-larknotify",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "google-q-dot/dsh-mcp-bridge",
+    "chunk_id": "md_cap512-98ca927e20e09711",
+    "heading_path": "MCP bridge for DeepSeek Harness > The discovery file",
+    "citation_status": "head_only",
+    "url": "https://github.com/google-q-dot/dsh-mcp-bridge/blob/HEAD/README.md#the-discovery-file"
+   },
+   {
+    "number": 2,
+    "repo": "Wolfloiz/plugin-janus",
+    "chunk_id": "md_cap512-fa667e42fc90ffd3",
+    "heading_path": "Janus > Install > Herdr mod only",
+    "citation_status": "head_only",
+    "url": "https://github.com/Wolfloiz/plugin-janus/blob/HEAD/README.md#herdr-mod-only"
+   },
+   {
+    "number": 3,
+    "repo": "stellarie/dsh-session-bridge",
+    "chunk_id": "md_cap512-c45d8a705c322e25",
+    "heading_path": "♡ dsh-session-bridge ♡ > How the bridge stays safe (｀ω´)ゞ",
+    "citation_status": "head_only",
+    "url": "https://github.com/stellarie/dsh-session-bridge/blob/HEAD/README.md#how-the-bridge-stays-safe-ω-ゞ"
+   },
+   {
+    "number": 4,
+    "repo": "respawnlife/dsh-lark-message",
+    "chunk_id": "md_cap512-662e5f2f0dcb096e",
+    "heading_path": "dsh-lark-message > Usage > 1. Agent tool: `lark_notify`",
+    "citation_status": "head_only",
+    "url": "https://github.com/respawnlife/dsh-lark-message/blob/HEAD/README.md#1-agent-tool-larknotify"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "however, it does not explicitly require a `confirm` action for destructive operations, only that teardown is conditional on `instanceId`."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "The **stellarie/dsh-session-bridge** [3] listens only where the DSH web server listens (no separate ephemeral port binding described) and uses a 32-byte bearer token in `endpoint.json` (mode `0600`), but the passages do not mention a `confi",
+    "identifiers": [
+     "confirm"
+    ],
+    "cited_numbers": [
+     3
+    ]
+   }
+  ],
+  "n_markers": 4,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 97.762,
+  "evidence_ms": 57.15,
+  "generation_ms": 19570.44,
+  "ttft_ms": 930.67,
+  "end_to_end_ms": 19725.35,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:02:59Z",
+   "generation_ms": 19575.29,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:02:59Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:02:59Z"
+ }
+}

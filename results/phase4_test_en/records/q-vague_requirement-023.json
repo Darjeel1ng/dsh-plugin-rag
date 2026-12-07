@@ -1,0 +1,542 @@
+{
+ "question_id": "q-vague_requirement-023",
+ "task_type": null,
+ "subtype": null,
+ "question": "After installing AnySearch, what else do I have to change so my searches actually go through it instead of the default provider?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 81.251,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 6.519,
+    "encode_ms": 0.0,
+    "search_ms": 6.062
+   },
+   "dense": {
+    "retrieve_ms": 71.328,
+    "encode_ms": 50.416,
+    "search_ms": 20.918
+   },
+   "fusion_ms": 0.628,
+   "evidence_ms": 0.35,
+   "total_ms": 81.089
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "anysearch-team/anysearch-dsh",
+    "rrf_score": 0.158333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-77bfb6fe837467bd",
+     "md_cap512-098a03c705286d1a",
+     "md_cap512-cefc35ffdccefeef"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "DDDMUC/dsh-free-search",
+    "rrf_score": 0.152236652237,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-839b3a7a7d248860",
+     "md_cap512-94dc951fde1c25ec",
+     "md_cap512-feb592df4353a336"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "TonyDua/dsh-web-search-exa",
+    "rrf_score": 0.128042843233,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8695f418604274bb",
+     "md_cap512-c77a614f1823f979",
+     "md_cap512-63f41e054c0ce400"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Henta111/dsh-more-models-thinking-level",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-edf9aff87c2885ab"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Dingpenghui-good/dsh-web-search-serper",
+    "rrf_score": 0.108333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5ae65eab4b623937",
+     "md_cap512-0d195f11223c2278"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Anilams/dsh-session-observer",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fa3e621517aa7ce5"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "fangchenghao/dsh-web-search",
+    "rrf_score": 0.100961538462,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b6f86b5ab0916382",
+     "md_cap512-0318cd0360fcf065",
+     "md_cap512-cfbdbac72ddeb853"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2bca9f37c5c1e70f",
+     "md_cap512-6c804f2336067211",
+     "md_cap512-338fd28556755067"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "ashafizullah/dsh-telegram",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-09eb7c41b9cd1d2c",
+     "md_cap512-aad718f21929a765"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "fl0-0wer/dsh-anysearch-fl0wer",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7a0a3f65a0212994",
+     "md_cap512-effa64c9b70a9037",
+     "md_cap512-68b21c68c7229fc1"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "anysearch-team/anysearch-dsh",
+   "chunk_id": "md_cap512-77bfb6fe837467bd",
+   "heading_path": "Configuration",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/anysearch-team/anysearch-dsh/blob/d20ab97727b36b4341977e53d7c9b7d2e93d3d03/README.md#configuration",
+   "citation_status": "pinned_commit",
+   "commit_sha": "d20ab97727b36b4341977e53d7c9b7d2e93d3d03",
+   "readme_sha256": "8c431e258afc94bcc92a91d151971fbccbef463fbc3a0e79bda43a82984c2ac3",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nThe bundled profile layer automatically selects AnySearch as the existing `ctx.web` search and fetch provider, enables `web_fetch`, and mounts the advanced tools, so no changes are required by default.\n\nTo customize it, ask an AI assistant—or edit it manually—to add the complete block below to the target DSH profile's user configuration layer, overriding the bundled `id: web-search-anysearch` entry. Keep the `id` unchanged, replace the complete `config`, and do not add a second AnySearch provider under a different ID:\n\n```yaml\n- id: web-search-anysearch\n  config:\n    apiKeyEnv: ANYSEARCH_API_KEY\n    baseURL: https://api.anysearch.com\n    maxRenderedContentChars: 12000\n```\n\n| Field | Default | Purpose |\n|---|---|---|\n| `apiKeyEnv` | `ANYSEARCH_API_KEY` | DSH credential reference; missing uses anonymous access |\n| `baseURL` | `https://api.anysearch.com` | AnySearch API base URL |\n| `maxRenderedContentChars` | `12000` | Maximum result-content characters rendered to the model per advanced tool call |\n\n## Manage the plugin\n\nUpdate:\n\n```sh\nnpx -y @deepseek-ai/dsh plugin --profile web update @anysearch/anysearch-dsh\n```\n\nRemove:\n\n```sh\nnpx -y @deepseek-ai/dsh plugin --profile web remove @anysearch/anysearch-dsh\n```\n\n",
+   "full_chars": 1247,
+   "sent_chars": 1247,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "DDDMUC/dsh-free-search",
+   "chunk_id": "md_cap512-839b3a7a7d248860",
+   "heading_path": "dsh-free-search > English > Who Needs It",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/DDDMUC/dsh-free-search/blob/3208604a9fc6b8f3bd0f2d75f89adaed6b02bfd6/README.md#who-needs-it",
+   "citation_status": "pinned_commit",
+   "commit_sha": "3208604a9fc6b8f3bd0f2d75f89adaed6b02bfd6",
+   "readme_sha256": "252ac2b95d53b3b61d7407a2ec1ae3f5c20486289981ccea9fc2d1d8f6d86b9e",
+   "readme_path": "README.md",
+   "quote": "### Who Needs It\n\nIf you:\n\n- do not have (or do not want) an official DeepSeek key and found that search fails while you use a third-party model provider\n- did configure an official key, yet you clearly use a third-party model provider and the DeepSeek account is still billed for searches\n\nAll of this happens because dsh's default search provider depends on the official DeepSeek API key (`DEEPSEEK_API_KEY`). Without the official key, built-in search fails; with it, even when you use a third-party model provider, searches go through the official channel and quietly bill the DeepSeek account.\n\nThis plugin solves exactly that: multiple free engines plus automatic fallback, so DSH no longer depends on the DeepSeek official key.\n\n### Features\n\n#### Engines and switching\n\n",
+   "full_chars": 777,
+   "sent_chars": 777,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "TonyDua/dsh-web-search-exa",
+   "chunk_id": "md_cap512-8695f418604274bb",
+   "heading_path": "@tonydua/dsh-web-search-exa > Features",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/TonyDua/dsh-web-search-exa/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2dab5de1c14cf0d9f9fc59367eeee3b1eacca8fdf6c00118f376e843bb1310f4",
+   "readme_path": "README.md",
+   "quote": "## Features\n\n- Works without a key. Searches go through Exa's public MCP server (`mcp.exa.ai/mcp`) and carry no credentials.\n- Returns structured results on that keyless path. It calls `web_search_advanced_exa`, whose output is JSON in the REST field vocabulary, so sources carry real highlight snippets without text parsing.\n- Upgrades itself when you add a key. Setting `EXA_API_KEY` switches to Exa's `POST /search` REST API for higher limits, with no behavior change.\n- Drop-in. It registers into the dsh `ctx.web` seam; the model-facing `web_search` and `web_fetch` tools, their prompt sections, and the result cards all stay as they are.\n- Works out of the box. With no official package installed there is no provider to select.\n- Backs off when it fails. After repeated failures on the anonymous channel the plugin marks itself unavailable so dsh can pick another provider, instead of failing every search. See [What happens when a search fails](#what-happens-when-a-search-fails).\n\n",
+   "full_chars": 990,
+   "sent_chars": 990,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Henta111/dsh-more-models-thinking-level",
+   "chunk_id": "md_cap512-edf9aff87c2885ab",
+   "heading_path": "DSH Cross-model Reasoning Adapter > FAQ / Troubleshooting",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Henta111/dsh-more-models-thinking-level/blob/HEAD/README.md#faq-troubleshooting",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "fd66edbd721bad6b5cf2aff452b5e7c462d81da64b29d62d94ada2cd3e8127a8",
+   "readme_path": "README.md",
+   "quote": "## FAQ / Troubleshooting\n\n- **Installed from npm but my models still show no reasoning level.** The npm install only registers the bundle. Run `enable-capabilities.ps1` for the target profile, then restart DSH.\n- **I picked a level and now get `invalid_request_error ... input[N].status`.** See Gateway compatibility above — it is a route/gateway field-compatibility issue, not the level mapping.\n- **Why do my relay GPT models have no reasoning level at all?** Models whose IDs are not in DSH's bundled catalog default to \"no reasoning\"; the helper adds the missing `reasoningEfforts` declaration. See \"Why you need it\".\n- **The default reasoning level is `medium`; how do I change it?** Edit the provider's `reasoning:` field in `~/.dsh/settings.yaml` (the helper sets it to `medium`, and it persists even after uninstall).\n- **I uninstalled but `reasoningEfforts` / `reasoning: medium` are still there.** The helper edits `settings.yaml` in place. Run `disable-capabilities.ps1` to remove the declarations the helper added.\n- **When is this plugin unnecessary?** When you use an official provider with standard catalog IDs (e.g. `gpt-5.4`, `o3`); those already declare reasoning.\n\n",
+   "full_chars": 1184,
+   "sent_chars": 1184,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Dingpenghui-good/dsh-web-search-serper",
+   "chunk_id": "md_cap512-5ae65eab4b623937",
+   "heading_path": "dsh-web-search-serper > Quick Start > Troubleshooting: installed and configured, yet searches still bypass Serper",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Dingpenghui-good/dsh-web-search-serper/blob/186b6b650ee212719cfde6ce29f80707d4411e89/README.md#troubleshooting-installed-and-configured-yet-searches-still-bypass-serper",
+   "citation_status": "pinned_commit",
+   "commit_sha": "186b6b650ee212719cfde6ce29f80707d4411e89",
+   "readme_sha256": "a88f62cddb5d6bbcf074a4a8ef950ef8a13ecd31a813678e70c1af15b8f67b1e",
+   "readme_path": "README.md",
+   "quote": "1. **Restart DSH after any change.** This is the most common cause.\n2. Look for this line in the Host log (proof the plugin layer loaded):\n   ```\n   web-search-serper: registered search provider \"serper\" (key source: credential)\n   ```\n   Missing → the plugin layer did not load; go back to step 1.\n3. These warnings mean the plugin loaded but **will not be called**:\n   ```\n   web-search-serper: web.searchProvider is \"deepseek-official\", not \"serper\" —\n   this plugin is loaded but will not be used until the web row selects it\n\n   web-search-serper: the web row does not declare searchProvider —\n   this plugin is registered but the seam will not route searches to it\n   ```\n   The first means the `web` row was not taken over (see \"taking over search\"\n   above); the second means the setting is absent.\n4. A fallback warning means Serper failed and another backend answered:\n   ```\n   web-search-serper: fell back to \"deepseek-official\" — serper failed: <reason>\n   ```\n   Typical causes: invalid or exhausted key (401/403), quota (429), no network.\n5. Read the state programmatically (Host side):\n   ```js\n   import { readRuntimeStatus } from '@dingpenghui/dsh-web-search-serper'\n   readRuntimeStatus()\n   // { registered: true, calls: 12, serperHits: 12, fallbacks: 0,\n   //   last: { outcome: 'serper-ok', servedBy: 'serper', keySource: 'credential', ... } }\n   ```\n   `registered: false` or `calls: 0` map to the issues in steps 2 and 3.\n   The snapshot **never contains the key itself**, only `keySource`\n   (`config` / `env` / `credential` / `missing`), so you can tell \"I thought I\n   configured a key\" apart from what was actually resolved.\n\n> One line: **after installing or changing configuration, restart DSH — then\n> confirm it is alive via the `registered search provider` log line.**\n\n",
+   "full_chars": 1803,
+   "sent_chars": 1803,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "fangchenghao/dsh-web-search",
+   "chunk_id": "md_cap512-b6f86b5ab0916382",
+   "heading_path": "@fffangchenghao/dsh-web-search > FAQ > Does it send my searches to anyone?",
+   "repo_rank": 7,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/fangchenghao/dsh-web-search/blob/0b7d1e42f5c965b0f46dc7f7cadb03302b041cdb/README.md#does-it-send-my-searches-to-anyone",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0b7d1e42f5c965b0f46dc7f7cadb03302b041cdb",
+   "readme_sha256": "974a96596ff7457c81d3d02150dee186c0100ed3f11a065f2422f3f058259dae",
+   "readme_path": "README.md",
+   "quote": "### Does it send my searches to anyone?\n\nYes — to the engines taking part in that search, which is what searching means. Concretely: `api.anysearch.com`, `cn.bing.com`, `www.so.com`, plus DuckDuckGo and Bing International when a proxy is in play. With a key configured, a page that fails to fetch may be sent to `api.anysearch.com`'s extraction endpoint. The plugin has no server of its own and contains no usage-reporting code. With Playwright installed, a rendered page is opened in your local browser and its URL goes to no third party outside that page's own site.\n\n",
+   "full_chars": 570,
+   "sent_chars": 570,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 24,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 24,
+  "selected": 6,
+  "selected_repos": 6,
+  "dropped_duplicates": 0,
+  "dropped_budget": 6,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1641,
+  "prompt_tokens": 2339,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-fa3e621517aa7ce5",
+   "repo": "Anilams/dsh-session-observer",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2bca9f37c5c1e70f",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-09eb7c41b9cd1d2c",
+   "repo": "ashafizullah/dsh-telegram",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7a0a3f65a0212994",
+   "repo": "fl0-0wer/dsh-anysearch-fl0wer",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-098a03c705286d1a",
+   "repo": "anysearch-team/anysearch-dsh",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-94dc951fde1c25ec",
+   "repo": "DDDMUC/dsh-free-search",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] anysearch-team/anysearch-dsh — Configuration\n## Configuration\n\nThe bundled profile layer automatically selects AnySearch as the existing `ctx.web` search and fetch provider, enables `web_fetch`, and mounts the advanced tools, so no changes are required by default.\n\nTo customize it, ask an AI assistant—or edit it manually—to add the complete block below to the target DSH profile's user configuration layer, overriding the bundled `id: web-search-anysearch` entry. Keep the `id` unchanged, replace the complete `config`, and do not add a second AnySearch provider under a different ID:\n\n```yaml\n- id: web-search-anysearch\n  config:\n    apiKeyEnv: ANYSEARCH_API_KEY\n    baseURL: https://api.anysearch.com\n    maxRenderedContentChars: 12000\n```\n\n| Field | Default | Purpose |\n|---|---|---|\n| `apiKeyEnv` | `ANYSEARCH_API_KEY` | DSH credential reference; missing uses anonymous access |\n| `baseURL` | `https://api.anysearch.com` | AnySearch API base URL |\n| `maxRenderedContentChars` | `12000` | Maximum result-content characters rendered to the model per advanced tool call |\n\n## Manage the plugin\n\nUpdate:\n\n```sh\nnpx -y @deepseek-ai/dsh plugin --profile web update @anysearch/anysearch-dsh\n```\n\nRemove:\n\n```sh\nnpx -y @deepseek-ai/dsh plugin --profile web remove @anysearch/anysearch-dsh\n```\n\n\n\n[2] DDDMUC/dsh-free-search — dsh-free-search > English > Who Needs It\n### Who Needs It\n\nIf you:\n\n- do not have (or do not want) an official DeepSeek key and found that search fails while you use a third-party model provider\n- did configure an official key, yet you clearly use a third-party model provider and the DeepSeek account is still billed for searches\n\nAll of this happens because dsh's default search provider depends on the official DeepSeek API key (`DEEPSEEK_API_KEY`). Without the official key, built-in search fails; with it, even when you use a third-party model provider, searches go through the official channel and quietly bill the DeepSeek account.\n\nThis plugin solves exactly that: multiple free engines plus automatic fallback, so DSH no longer depends on the DeepSeek official key.\n\n### Features\n\n#### Engines and switching\n\n\n\n[3] TonyDua/dsh-web-search-exa — @tonydua/dsh-web-search-exa > Features\n## Features\n\n- Works without a key. Searches go through Exa's public MCP server (`mcp.exa.ai/mcp`) and carry no credentials.\n- Returns structured results on that keyless path. It calls `web_search_advanced_exa`, whose output is JSON in the REST field vocabulary, so sources carry real highlight snippets without text parsing.\n- Upgrades itself when you add a key. Setting `EXA_API_KEY` switches to Exa's `POST /search` REST API for higher limits, with no behavior change.\n- Drop-in. It registers into the dsh `ctx.web` seam; the model-facing `web_search` and `web_fetch` tools, their prompt sections, and the result cards all stay as they are.\n- Works out of the box. With no official package installed there is no provider to select.\n- Backs off when it fails. After repeated failures on the anonymous channel the plugin marks itself unavailable so dsh can pick another provider, instead of failing every search. See [What happens when a search fails](#what-happens-when-a-search-fails).\n\n\n\n[4] Henta111/dsh-more-models-thinking-level — DSH Cross-model Reasoning Adapter > FAQ / Troubleshooting\n## FAQ / Troubleshooting\n\n- **Installed from npm but my models still show no reasoning level.** The npm install only registers the bundle. Run `enable-capabilities.ps1` for the target profile, then restart DSH.\n- **I picked a level and now get `invalid_request_error ... input[N].status`.** See Gateway compatibility above — it is a route/gateway field-compatibility issue, not the level mapping.\n- **Why do my relay GPT models have no reasoning level at all?** Models whose IDs are not in DSH's bundled catalog default to \"no reasoning\"; the helper adds the missing `reasoningEfforts` declaration. See \"Why you need it\".\n- **The default reasoning level is `medium`; how do I change it?** Edit the provider's `reasoning:` field in `~/.dsh/settings.yaml` (the helper sets it to `medium`, and it persists even after uninstall).\n- **I uninstalled but `reasoningEfforts` / `reasoning: medium` are still there.** The helper edits `settings.yaml` in place. Run `disable-capabilities.ps1` to remove the declarations the helper added.\n- **When is this plugin unnecessary?** When you use an official provider with standard catalog IDs (e.g. `gpt-5.4`, `o3`); those already declare reasoning.\n\n\n\n[5] Dingpenghui-good/dsh-web-search-serper — dsh-web-search-serper > Quick Start > Troubleshooting: installed and configured, yet searches still bypass Serper\n1. **Restart DSH after any change.** This is the most common cause.\n2. Look for this line in the Host log (proof the plugin layer loaded):\n   ```\n   web-search-serper: registered search provider \"serper\" (key source: credential)\n   ```\n   Missing → the plugin layer did not load; go back to step 1.\n3. These warnings mean the plugin loaded but **will not be called**:\n   ```\n   web-search-serper: web.searchProvider is \"deepseek-official\", not \"serper\" —\n   this plugin is loaded but will not be used until the web row selects it\n\n   web-search-serper: the web row does not declare searchProvider —\n   this plugin is registered but the seam will not route searches to it\n   ```\n   The first means the `web` row was not taken over (see \"taking over search\"\n   above); the second means the setting is absent.\n4. A fallback warning means Serper failed and another backend answered:\n   ```\n   web-search-serper: fell back to \"deepseek-official\" — serper failed: <reason>\n   ```\n   Typical causes: invalid or exhausted key (401/403), quota (429), no network.\n5. Read the state programmatically (Host side):\n   ```js\n   import { readRuntimeStatus } from '@dingpenghui/dsh-web-search-serper'\n   readRuntimeStatus()\n   // { registered: true, calls: 12, serperHits: 12, fallbacks: 0,\n   //   last: { outcome: 'serper-ok', servedBy: 'serper', keySource: 'credential', ... } }\n   ```\n   `registered: false` or `calls: 0` map to the issues in steps 2 and 3.\n   The snapshot **never contains the key itself**, only `keySource`\n   (`config` / `env` / `credential` / `missing`), so you can tell \"I thought I\n   configured a key\" apart from what was actually resolved.\n\n> One line: **after installing or changing configuration, restart DSH — then\n> confirm it is alive via the `registered search provider` log line.**\n\n\n\n[6] fangchenghao/dsh-web-search — @fffangchenghao/dsh-web-search > FAQ > Does it send my searches to anyone?\n### Does it send my searches to anyone?\n\nYes — to the engines taking part in that search, which is what searching means. Concretely: `api.anysearch.com`, `cn.bing.com`, `www.so.com`, plus DuckDuckGo and Bing International when a proxy is in play. With a key configured, a page that fails to fetch may be sent to `api.anysearch.com`'s extraction endpoint. The plugin has no server of its own and contains no usage-reporting code. With Playwright installed, a rendered page is opened in your local browser and its URL goes to no third party outside that page's own site.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: After installing AnySearch, what else do I have to change so my searches actually go through it instead of the default provider?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2339
+ },
+ "generation": {
+  "text": "After installing `anysearch-team/anysearch-dsh`, the bundled profile layer automatically selects AnySearch as the existing `ctx.web` search and fetch provider, enabling `web_fetch` and mounting advanced tools, so no changes are required by default [1].\n\nHowever, if you are using a profile other than the bundled one, you must add the following complete block to the target DSH profile's user configuration layer to override the bundled `id: web-search-anysearch` entry [1]:\n\n```yaml\n- id: web-search-anysearch\n  config:\n    apiKeyEnv: ANYSEARCH_API_KEY\n    baseURL: https://api.anysearch.com\n    maxRenderedContentChars: 12000\n```\n\nYou must keep the `id` unchanged, replace the complete `config`, and do not add a second AnySearch provider under a different ID [1].\n\nIf you are using a different plugin like `dingpenghui-good/dsh-web-search-serper`, you must also ensure the `web` row selects the `serper` provider, as the plugin will not be called if the `web.searchProvider` is set to `deepseek-official` or if the web row does not declare `searchProvider` [5]. Restarting DSH after any configuration change is the most common cause of issues where searches bypass the configured provider [",
+  "raw_text": "After installing `anysearch-team/anysearch-dsh`, the bundled profile layer automatically selects AnySearch as the existing `ctx.web` search and fetch provider, enabling `web_fetch` and mounting advanced tools, so no changes are required by default [1].\n\nHowever, if you are using a profile other than the bundled one, you must add the following complete block to the target DSH profile's user configuration layer to override the bundled `id: web-search-anysearch` entry [1]:\n\n```yaml\n- id: web-search-anysearch\n  config:\n    apiKeyEnv: ANYSEARCH_API_KEY\n    baseURL: https://api.anysearch.com\n    maxRenderedContentChars: 12000\n```\n\nYou must keep the `id` unchanged, replace the complete `config`, and do not add a second AnySearch provider under a different ID [1].\n\nIf you are using a different plugin like `dingpenghui-good/dsh-web-search-serper`, you must also ensure the `web` row selects the `serper` provider, as the plugin will not be called if the `web.searchProvider` is set to `deepseek-official` or if the web row does not declare `searchProvider` [5]. Restarting DSH after any configuration change is the most common cause of issues where searches bypass the configured provider [",
+  "thinking": "",
+  "prompt_tokens": 2339,
+  "completion_tokens": 280,
+  "ttft_ms": 901.42,
+  "generation_ms": 19073.76,
+  "decode_ms": 18172.34,
+  "tokens_per_sec": 15.41,
+  "tokens_per_sec_incl_prefill": 14.68,
+  "finish_reason": "length"
+ },
+ "answer": "After installing `anysearch-team/anysearch-dsh`, the bundled profile layer automatically selects AnySearch as the existing `ctx.web` search and fetch provider, enabling `web_fetch` and mounting advanced tools, so no changes are required by default [1].\n\nHowever, if you are using a profile other than the bundled one, you must add the following complete block to the target DSH profile's user configuration layer to override the bundled `id: web-search-anysearch` entry [1]:\n\n```yaml\n- id: web-search-anysearch\n  config:\n    apiKeyEnv: ANYSEARCH_API_KEY\n    baseURL: https://api.anysearch.com\n    maxRenderedContentChars: 12000\n```\n\nYou must keep the `id` unchanged, replace the complete `config`, and do not add a second AnySearch provider under a different ID [1].\n\nIf you are using a different plugin like `dingpenghui-good/dsh-web-search-serper`, you must also ensure the `web` row selects the `serper` provider, as the plugin will not be called if the `web.searchProvider` is set to `deepseek-official` or if the web row does not declare `searchProvider` [5]. Restarting DSH after any configuration change is the most common cause of issues where searches bypass the configured provider [",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "anysearch-team/anysearch-dsh",
+   "chunk_id": "md_cap512-77bfb6fe837467bd",
+   "heading_path": "Configuration",
+   "url": "https://github.com/anysearch-team/anysearch-dsh/blob/d20ab97727b36b4341977e53d7c9b7d2e93d3d03/README.md#configuration",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "DDDMUC/dsh-free-search",
+   "chunk_id": "md_cap512-839b3a7a7d248860",
+   "heading_path": "dsh-free-search > English > Who Needs It",
+   "url": "https://github.com/DDDMUC/dsh-free-search/blob/3208604a9fc6b8f3bd0f2d75f89adaed6b02bfd6/README.md#who-needs-it",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "TonyDua/dsh-web-search-exa",
+   "chunk_id": "md_cap512-8695f418604274bb",
+   "heading_path": "@tonydua/dsh-web-search-exa > Features",
+   "url": "https://github.com/TonyDua/dsh-web-search-exa/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "Henta111/dsh-more-models-thinking-level",
+   "chunk_id": "md_cap512-edf9aff87c2885ab",
+   "heading_path": "DSH Cross-model Reasoning Adapter > FAQ / Troubleshooting",
+   "url": "https://github.com/Henta111/dsh-more-models-thinking-level/blob/HEAD/README.md#faq-troubleshooting",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "Dingpenghui-good/dsh-web-search-serper",
+   "chunk_id": "md_cap512-5ae65eab4b623937",
+   "heading_path": "dsh-web-search-serper > Quick Start > Troubleshooting: installed and configured, yet searches still bypass Serper",
+   "url": "https://github.com/Dingpenghui-good/dsh-web-search-serper/blob/186b6b650ee212719cfde6ce29f80707d4411e89/README.md#troubleshooting-installed-and-configured-yet-searches-still-bypass-serper",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 6,
+   "repo": "fangchenghao/dsh-web-search",
+   "chunk_id": "md_cap512-b6f86b5ab0916382",
+   "heading_path": "@fffangchenghao/dsh-web-search > FAQ > Does it send my searches to anyone?",
+   "url": "https://github.com/fangchenghao/dsh-web-search/blob/0b7d1e42f5c965b0f46dc7f7cadb03302b041cdb/README.md#does-it-send-my-searches-to-anyone",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "anysearch-team/anysearch-dsh",
+    "chunk_id": "md_cap512-77bfb6fe837467bd",
+    "heading_path": "Configuration",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/anysearch-team/anysearch-dsh/blob/d20ab97727b36b4341977e53d7c9b7d2e93d3d03/README.md#configuration"
+   },
+   {
+    "number": 5,
+    "repo": "Dingpenghui-good/dsh-web-search-serper",
+    "chunk_id": "md_cap512-5ae65eab4b623937",
+    "heading_path": "dsh-web-search-serper > Quick Start > Troubleshooting: installed and configured, yet searches still bypass Serper",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Dingpenghui-good/dsh-web-search-serper/blob/186b6b650ee212719cfde6ce29f80707d4411e89/README.md#troubleshooting-installed-and-configured-yet-searches-still-bypass-serper"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   6
+  ],
+  "uncited_claims": [
+   "baseURL: https://api.anysearch.com",
+   "Restarting DSH after any configuration change is the most common cause of issues where searches bypass the configured provider ["
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 12,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 81.251,
+  "evidence_ms": 51.52,
+  "generation_ms": 19073.76,
+  "ttft_ms": 901.42,
+  "end_to_end_ms": 19206.53,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:57:41Z",
+   "generation_ms": 19078.58,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:57:41Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:57:41Z"
+ }
+}

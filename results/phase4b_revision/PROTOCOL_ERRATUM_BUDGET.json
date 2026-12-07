@@ -1,0 +1,25 @@
+{
+  "phase": "4B",
+  "kind": "protocol-erratum",
+  "recorded_at": "2026-12-06T12:55:00Z",
+  "about": "PROTOCOL_AMENDMENT_3.json recorded max_new_tokens=300; the batch actually ran 280.",
+  "what_the_protocol_said": {
+    "file": "results/phase4b/PROTOCOL_AMENDMENT_3.json",
+    "prompt_budget": 2600,
+    "max_new_tokens": 300
+  },
+  "what_actually_ran": {
+    "command": "python scripts/run_phase4b_experiment.py --phase generate --prompt-budget 2600 --max-new-tokens 280",
+    "prompt_budget": 2600,
+    "max_new_tokens": 280,
+    "questions": 36,
+    "budget_field_in_records": "all 36 records under results/phase4b/records/ carry budget.prompt_budget=2600 and budget.max_new_tokens=280"
+  },
+  "impact_on_the_comparison": "none. Both arms ran in the same process with the same budget dict; the cap is shared. The only consequence is that the Phase 4B report and README said 300, and the truncation counts are the 280-token ones: v1 12/36 and v2 14/36 answers hit the cap (finish_reason=length).",
+  "corrections_applied": [
+    "reports/PHASE4B_REPORT.md: 'max_new_tokens=300' -> 280 (see the pointer added at the top of that report)",
+    "README.md: the Phase 4B reproduce command already passes --max-new-tokens 280",
+    "results/phase4b/records/*.json are unchanged; they were always the 280 run"
+  ],
+  "how_to_recheck": "python -c \"import json,glob;print({(json.load(open(p)).get('budget',{}).get('prompt_budget'),json.load(open(p)).get('budget',{}).get('max_new_tokens')) for p in glob.glob('results/phase4b/records/*.json')})\""
+}

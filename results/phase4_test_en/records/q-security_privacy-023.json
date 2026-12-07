@@ -1,0 +1,571 @@
+{
+ "question_id": "q-security_privacy-023",
+ "task_type": null,
+ "subtype": null,
+ "question": "In dsh-xiaozhi, is the admin settings endpoint reachable from off the box, and what must a request carry before that endpoint will answer at all?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 99.356,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 12.733,
+    "encode_ms": 0.0,
+    "search_ms": 13.064
+   },
+   "dense": {
+    "retrieve_ms": 83.229,
+    "encode_ms": 63.434,
+    "search_ms": 20.085
+   },
+   "fusion_ms": 0.713,
+   "evidence_ms": 0.375,
+   "total_ms": 99.209
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "toddpan/dsh-xiaozhi",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e730be5f404443bd",
+     "md_cap512-144858cfa1c15076",
+     "md_cap512-a0deeada9800ed88"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "misswell/dsh-advanced-provider-settings",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-30a3896d54669780",
+     "md_cap512-b3332bd55f81d483",
+     "md_cap512-6a020aad4e20c3d5"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "EnRaiha/dsh-drill-kit",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-357225d431c416a8"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "jiangdunchun/dsh-feishu-beacon",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1a98ba1bc92dfdf6",
+     "md_cap512-4a6d901977abff33",
+     "md_cap512-64acf0ef914077b5"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "ashafizullah/dsh-telegram",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6c55fe95eb677ab7"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "ferrisching/dsh-prompt-predict",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f4de2cf8bacaff81"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "b-iurea/dsh-doc-workflow",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6404498ef08725da"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "WONGIII/dsh-expose",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-23854328d2238299",
+     "md_cap512-2d507513ecd9243b",
+     "md_cap512-7281c2feb2467ad5"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "JayYuen666/dsh-ocr-review",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8cce3a5ea754a856"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "snnh/dsh-llm-service-lite",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-aabffce1eee9ba82",
+     "md_cap512-19609f174da45813",
+     "md_cap512-ceda83d06cb4c8a9"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-6365f21b0a89b7aa",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#dsh-xiaozhi-drive-dsh-by-voice-with-the-xiaozhi-assistant",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6994291a8db196eb58db2c9a5b88df1c87653b7d5b24d03ab08c3600d7e670bb",
+   "readme_path": "README.md",
+   "quote": "# dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant\n\nConnects the **Xiaozhi** (小智) voice assistant to **DeepSeek Harness (DSH) Web**: DSH acts as the\n**MCP tool provider**, exposing workspaces, sessions, models, settings and files as tools a voice\nassistant can call over JSON-RPC 2.0 on a WebSocket.\n\n**English** · [**中文文档**](./README.zh.md) · [Install & verify](./INSTALL.md) · [Tool reference](./docs/TOOLS.md)\n\n> Connect the Xiaozhi voice assistant to DSH Web: DSH is the MCP tool provider, exposing 35 DSH Web\n> endpoints as 16 voice-friendly tools, with a DSH Web settings page.\n> 把小智（Xiaozhi）语音助手接入 DSH Web：DSH 作为 MCP 工具提供方，把 35 个接口封装成 16 个语音友好工具，自带设置页。\n\n> The pre-implementation design proposals (architecture ADR, v2 review, settings UX walkthrough) are archived in [docs/design/](./docs/design/) with every divergence from the shipped code listed.\n\n",
+   "full_chars": 869,
+   "sent_chars": 869,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-e2f31e376b784979",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 1. What it solves",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#1-what-it-solves",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6994291a8db196eb58db2c9a5b88df1c87653b7d5b24d03ab08c3600d7e670bb",
+   "readme_path": "README.md",
+   "quote": "## 1. What it solves\n\nDSH's capabilities live behind HTTP REST endpoints; Xiaozhi only speaks **MCP**. This plugin sits\nbetween them:\n\n```\n you say a sentence\n        │\n        ▼\n┌─────────────┐   MCP (JSON-RPC 2.0 / WebSocket)  ┌──────────────────────────┐\n│  Xiaozhi     │ ◄──────────────────────────────► │ dsh-xiaozhi (Host half)   │\n│ App / device │  initialize / tools/list / call   │ ├ MCP session + registry  │\n└─────────────┘                                    │ ├ capability → REST map   │\n                                                   │ └ LocalInvoker (in-proc)  │\n                                                   └───────────┬──────────────┘\n                                                               │ no network hop\n                                                               ▼\n                                                   ┌──────────────────────────┐\n                                                   │ DSH Web REST routes (copy)│\n                                                   └──────────────────────────┘\n```\n\nThree deliberate decisions:\n\n1. **DSH is always the MCP server / tool provider.** In both transports it answers `initialize`,\n   `ping`, `tools/list` and `tools/call`, and never initiates them.\n2. **Outbound by default (`endpoint` mode).** DSH dials out to the Xiaozhi MCP access point, so it\n   needs no public IP, port forwarding or reverse proxy.\n3. **In-process invocation, not loopback HTTP.** Tool calls go straight to the bundled DSH REST\n   routes through `LocalInvoker`, so there is no host/port/auth guessing and no dependency on an\n   external service.\n\n",
+   "full_chars": 1617,
+   "sent_chars": 1617,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-a0deeada9800ed88",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 2. Quick start (3 steps)",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#2-quick-start-3-steps",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6994291a8db196eb58db2c9a5b88df1c87653b7d5b24d03ab08c3600d7e670bb",
+   "readme_path": "README.md",
+   "quote": "## 2. Quick start (3 steps)\n\nRequirements: DSH Web running (`dsh web`, default `http://127.0.0.1:3080`), a Xiaozhi account, and\nits **MCP access point** page open.\n\n1. **Install** from this directory:\n\n   ```bash\n   dsh plugin add https://github.com/toddpan/dsh-xiaozhi\n   ```\n\n   Or use \"install from a local directory\" under Settings → Plugins in DSH Web.\n\n2. **Add a device with the access point**: DSH Web → Settings → **Xiaozhi** → Connection, press\n   **Add device**, paste the WebSocket address from the Xiaozhi console (like\n   `wss://api.xiaozhi.me/mcp/?token=…`), then press **Save and reload**. Add more rows to\n   **bind several Xiaozhi devices/agents at once** — each connects and reports its state\n   independently.\n\n3. **Check the status tab**: the connection should read `connected`. The tab **auto-refreshes every\n   3 seconds**, so after \"Reconnect now\" (or a single device's reconnect) the badge flips without a\n   manual refresh. Press **Test connection** to perform a real handshake.\n\n   Then say to Xiaozhi: *\"ask DSH for my session list\"*.\n\n> The access point URL carries a token. When the page reads the config back it shows `token=***`,\n> and saving treats that sentinel as \"unchanged\" rather than writing it over the real secret. See §7.\n\n",
+   "full_chars": 1265,
+   "sent_chars": 1265,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-1417b42c7f9e3691",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 3. Two transports",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#3-two-transports",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6994291a8db196eb58db2c9a5b88df1c87653b7d5b24d03ab08c3600d7e670bb",
+   "readme_path": "README.md",
+   "quote": "## 3. Two transports\n\n| | `endpoint` (default, recommended) | `server` (self-hosted) |\n| --- | --- | --- |\n| Who connects | DSH dials out to the Xiaozhi access point | The Xiaozhi server connects to DSH |\n| Public reachability | not needed | needed (or a reverse proxy / same LAN) |\n| Main settings | `endpoints` (device list), `endpointHeaders` | `serverPath`, `serverPort`, `serverToken` |\n| Fits | the official Xiaozhi MCP access point | a self-hosted `xiaozhi-esp32-server` |\n\nBoth can run at once: `mode` picks the primary channel, and `serverPort > 0` additionally listens on\n`0.0.0.0`.\n\n**Multi-device binding**: endpoint mode binds several Xiaozhi devices (several agents' MCP access\npoints) at once. Each device owns one WebSocket connection with its own backoff and heartbeat; the\nsettings page shows per-device state and offers per-device **Reconnect** and **Test**, and removing\na device touches only that device. The list is stored under `endpoints` (§8); a legacy single-URL\nconfig (`endpointUrl`) still works — the page shows it as one device and migrates it to the list on\nthe first save.\n\n**Reconnect** in endpoint mode uses exponential backoff (`reconnectMinMs` → `reconnectMaxMs`, ±20%\njitter) plus a `heartbeatMs` ping. The Status tab and the log show every attempt.\n\n",
+   "full_chars": 1288,
+   "sent_chars": 1288,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-95f57c03eb66f074",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 4. Tool exposure: grouped (default) or flat",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#4-tool-exposure-grouped-default-or-flat",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6994291a8db196eb58db2c9a5b88df1c87653b7d5b24d03ab08c3600d7e670bb",
+   "readme_path": "README.md",
+   "quote": "## 4. Tool exposure: grouped (default) or flat\n\nXiaozhi sanitises tool names to `[A-Za-z0-9_\\-CJK]`. Every name this plugin exposes is a **fixed\npoint** of that rule (e.g. `dsh_session_history`), so no platform-side renaming occurs.\n\n| Mode | Tools | Notes |\n| --- | --- | --- |\n| `grouped` (default) | **16** (fewer with groups disabled) | merged by capability area, an `action` argument picks the operation |\n| `flat` | **35** | one tool per endpoint, named after it |\n\nGrouped is the default because a voice model picks the right tool far more reliably from 16 options\nthan from 35; the settings page warns past 24 tools. Full mapping: [docs/TOOLS.md](./docs/TOOLS.md).\n\n**Groups** can be disabled per area (e.g. `docs`, `files`). **`allowWriteTools = false`** refuses\ncreate/update/delete/send operations with a speakable message while **keeping read operations\nusable**, even inside a grouped tool that mixes both.\n\n",
+   "full_chars": 921,
+   "sent_chars": 921,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-40d665c56e6fb376",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 5. Capability coverage",
+   "repo_rank": 1,
+   "repo_slot": 5,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#5-capability-coverage",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6994291a8db196eb58db2c9a5b88df1c87653b7d5b24d03ab08c3600d7e670bb",
+   "readme_path": "README.md",
+   "quote": "## 5. Capability coverage\n\n**All 35 endpoints are reachable, and both tool modes cover 35/35:**\n\n| Area | # | Endpoints |\n| --- | --- | --- |\n| System | 1 | `GET /system/status` |\n| Workspaces | 6 | `/workspaces`, `/workspaces/:id`, `/workspaces/:id/sessions` |\n| Sessions | 13 | `/sessions`, `/sessions/:id`, `history`, `stats`, `todos`, `skills`, `questions`, `answers`, `cancel`, `events` |\n| Files | 3 | `/sessions/:id/files`, `/files/download` |\n| Conversation | 3 | `/sessions/:id/prompt`, `/prompt-stream`, `/chat/completions` |\n| Models | 5 | `/models`, `/models/default`, `/providers`, `/presets` |\n| Settings | 2 | `/settings`, `/settings/:namespace` |\n| Docs | 2 | `/docs`, `/openapi.json` |\n\nFour of them are **degraded** under MCP semantics. Read the next section before relying on them.\n\n",
+   "full_chars": 802,
+   "sent_chars": 802,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 14,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "toddpan/dsh-xiaozhi"
+  ],
+  "expanded_from_readme": 11,
+  "unique_after_dedupe": 14,
+  "selected": 6,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "toddpan/dsh-xiaozhi"
+  ],
+  "sent_tokens": 1822,
+  "prompt_tokens": 2591,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-7b35480a5fe28a5e",
+   "repo": "toddpan/dsh-xiaozhi",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e730be5f404443bd",
+   "repo": "toddpan/dsh-xiaozhi",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5b3278fa72025e7c",
+   "repo": "toddpan/dsh-xiaozhi",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-144858cfa1c15076",
+   "repo": "toddpan/dsh-xiaozhi",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6b7c76ec5484ee45",
+   "repo": "toddpan/dsh-xiaozhi",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c0523c1a9465ec23",
+   "repo": "toddpan/dsh-xiaozhi",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b2fe6450c31e88d3",
+   "repo": "toddpan/dsh-xiaozhi",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-39b8fde4fe23fb06",
+   "repo": "toddpan/dsh-xiaozhi",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] toddpan/dsh-xiaozhi — dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant\n# dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant\n\nConnects the **Xiaozhi** (小智) voice assistant to **DeepSeek Harness (DSH) Web**: DSH acts as the\n**MCP tool provider**, exposing workspaces, sessions, models, settings and files as tools a voice\nassistant can call over JSON-RPC 2.0 on a WebSocket.\n\n**English** · [**中文文档**](./README.zh.md) · [Install & verify](./INSTALL.md) · [Tool reference](./docs/TOOLS.md)\n\n> Connect the Xiaozhi voice assistant to DSH Web: DSH is the MCP tool provider, exposing 35 DSH Web\n> endpoints as 16 voice-friendly tools, with a DSH Web settings page.\n> 把小智（Xiaozhi）语音助手接入 DSH Web：DSH 作为 MCP 工具提供方，把 35 个接口封装成 16 个语音友好工具，自带设置页。\n\n> The pre-implementation design proposals (architecture ADR, v2 review, settings UX walkthrough) are archived in [docs/design/](./docs/design/) with every divergence from the shipped code listed.\n\n\n\n[2] toddpan/dsh-xiaozhi — dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 1. What it solves\n## 1. What it solves\n\nDSH's capabilities live behind HTTP REST endpoints; Xiaozhi only speaks **MCP**. This plugin sits\nbetween them:\n\n```\n you say a sentence\n        │\n        ▼\n┌─────────────┐   MCP (JSON-RPC 2.0 / WebSocket)  ┌──────────────────────────┐\n│  Xiaozhi     │ ◄──────────────────────────────► │ dsh-xiaozhi (Host half)   │\n│ App / device │  initialize / tools/list / call   │ ├ MCP session + registry  │\n└─────────────┘                                    │ ├ capability → REST map   │\n                                                   │ └ LocalInvoker (in-proc)  │\n                                                   └───────────┬──────────────┘\n                                                               │ no network hop\n                                                               ▼\n                                                   ┌──────────────────────────┐\n                                                   │ DSH Web REST routes (copy)│\n                                                   └──────────────────────────┘\n```\n\nThree deliberate decisions:\n\n1. **DSH is always the MCP server / tool provider.** In both transports it answers `initialize`,\n   `ping`, `tools/list` and `tools/call`, and never initiates them.\n2. **Outbound by default (`endpoint` mode).** DSH dials out to the Xiaozhi MCP access point, so it\n   needs no public IP, port forwarding or reverse proxy.\n3. **In-process invocation, not loopback HTTP.** Tool calls go straight to the bundled DSH REST\n   routes through `LocalInvoker`, so there is no host/port/auth guessing and no dependency on an\n   external service.\n\n\n\n[3] toddpan/dsh-xiaozhi — dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 2. Quick start (3 steps)\n## 2. Quick start (3 steps)\n\nRequirements: DSH Web running (`dsh web`, default `http://127.0.0.1:3080`), a Xiaozhi account, and\nits **MCP access point** page open.\n\n1. **Install** from this directory:\n\n   ```bash\n   dsh plugin add https://github.com/toddpan/dsh-xiaozhi\n   ```\n\n   Or use \"install from a local directory\" under Settings → Plugins in DSH Web.\n\n2. **Add a device with the access point**: DSH Web → Settings → **Xiaozhi** → Connection, press\n   **Add device**, paste the WebSocket address from the Xiaozhi console (like\n   `wss://api.xiaozhi.me/mcp/?token=…`), then press **Save and reload**. Add more rows to\n   **bind several Xiaozhi devices/agents at once** — each connects and reports its state\n   independently.\n\n3. **Check the status tab**: the connection should read `connected`. The tab **auto-refreshes every\n   3 seconds**, so after \"Reconnect now\" (or a single device's reconnect) the badge flips without a\n   manual refresh. Press **Test connection** to perform a real handshake.\n\n   Then say to Xiaozhi: *\"ask DSH for my session list\"*.\n\n> The access point URL carries a token. When the page reads the config back it shows `token=***`,\n> and saving treats that sentinel as \"unchanged\" rather than writing it over the real secret. See §7.\n\n\n\n[4] toddpan/dsh-xiaozhi — dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 3. Two transports\n## 3. Two transports\n\n| | `endpoint` (default, recommended) | `server` (self-hosted) |\n| --- | --- | --- |\n| Who connects | DSH dials out to the Xiaozhi access point | The Xiaozhi server connects to DSH |\n| Public reachability | not needed | needed (or a reverse proxy / same LAN) |\n| Main settings | `endpoints` (device list), `endpointHeaders` | `serverPath`, `serverPort`, `serverToken` |\n| Fits | the official Xiaozhi MCP access point | a self-hosted `xiaozhi-esp32-server` |\n\nBoth can run at once: `mode` picks the primary channel, and `serverPort > 0` additionally listens on\n`0.0.0.0`.\n\n**Multi-device binding**: endpoint mode binds several Xiaozhi devices (several agents' MCP access\npoints) at once. Each device owns one WebSocket connection with its own backoff and heartbeat; the\nsettings page shows per-device state and offers per-device **Reconnect** and **Test**, and removing\na device touches only that device. The list is stored under `endpoints` (§8); a legacy single-URL\nconfig (`endpointUrl`) still works — the page shows it as one device and migrates it to the list on\nthe first save.\n\n**Reconnect** in endpoint mode uses exponential backoff (`reconnectMinMs` → `reconnectMaxMs`, ±20%\njitter) plus a `heartbeatMs` ping. The Status tab and the log show every attempt.\n\n\n\n[5] toddpan/dsh-xiaozhi — dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 4. Tool exposure: grouped (default) or flat\n## 4. Tool exposure: grouped (default) or flat\n\nXiaozhi sanitises tool names to `[A-Za-z0-9_\\-CJK]`. Every name this plugin exposes is a **fixed\npoint** of that rule (e.g. `dsh_session_history`), so no platform-side renaming occurs.\n\n| Mode | Tools | Notes |\n| --- | --- | --- |\n| `grouped` (default) | **16** (fewer with groups disabled) | merged by capability area, an `action` argument picks the operation |\n| `flat` | **35** | one tool per endpoint, named after it |\n\nGrouped is the default because a voice model picks the right tool far more reliably from 16 options\nthan from 35; the settings page warns past 24 tools. Full mapping: [docs/TOOLS.md](./docs/TOOLS.md).\n\n**Groups** can be disabled per area (e.g. `docs`, `files`). **`allowWriteTools = false`** refuses\ncreate/update/delete/send operations with a speakable message while **keeping read operations\nusable**, even inside a grouped tool that mixes both.\n\n\n\n[6] toddpan/dsh-xiaozhi — dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 5. Capability coverage\n## 5. Capability coverage\n\n**All 35 endpoints are reachable, and both tool modes cover 35/35:**\n\n| Area | # | Endpoints |\n| --- | --- | --- |\n| System | 1 | `GET /system/status` |\n| Workspaces | 6 | `/workspaces`, `/workspaces/:id`, `/workspaces/:id/sessions` |\n| Sessions | 13 | `/sessions`, `/sessions/:id`, `history`, `stats`, `todos`, `skills`, `questions`, `answers`, `cancel`, `events` |\n| Files | 3 | `/sessions/:id/files`, `/files/download` |\n| Conversation | 3 | `/sessions/:id/prompt`, `/prompt-stream`, `/chat/completions` |\n| Models | 5 | `/models`, `/models/default`, `/providers`, `/presets` |\n| Settings | 2 | `/settings`, `/settings/:namespace` |\n| Docs | 2 | `/docs`, `/openapi.json` |\n\nFour of them are **degraded** under MCP semantics. Read the next section before relying on them.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: In dsh-xiaozhi, is the admin settings endpoint reachable from off the box, and what must a request carry before that endpoint will answer at all?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2591
+ },
+ "generation": {
+  "text": "The `dsh-xiaozhi` plugin does not explicitly state whether the admin settings endpoint is reachable \"off the box\" (without a reverse proxy or public IP).\n\nRegarding the requirement for a request to answer at all, the plugin documentation specifies that tool calls are made over **JSON-RPC 2.0** on a **WebSocket** connection [1]. The architecture diagram indicates that the plugin acts as the **MCP server** and answers `initialize`, `ping`, `tools/list`, and `tools/call` requests, but it \"never initiates them\" [2].\n\nWhile the plugin supports an `endpoint` mode where DSH dials out to the Xiaozhi access point (requiring no public IP) and a `server` mode where Xiaozhi connects to DSH (requiring public reachability or a reverse proxy) [4], the specific authentication or header requirements for the underlying REST endpoints (including settings) are not detailed in the provided passages. The documentation notes that the access point URL carries a token, and saving the config treats a sentinel token as \"unchanged\" rather than overwriting the secret, but it does not define the exact headers or tokens required for a direct request to the settings endpoint [3].",
+  "raw_text": "The `dsh-xiaozhi` plugin does not explicitly state whether the admin settings endpoint is reachable \"off the box\" (without a reverse proxy or public IP).\n\nRegarding the requirement for a request to answer at all, the plugin documentation specifies that tool calls are made over **JSON-RPC 2.0** on a **WebSocket** connection [1]. The architecture diagram indicates that the plugin acts as the **MCP server** and answers `initialize`, `ping`, `tools/list`, and `tools/call` requests, but it \"never initiates them\" [2].\n\nWhile the plugin supports an `endpoint` mode where DSH dials out to the Xiaozhi access point (requiring no public IP) and a `server` mode where Xiaozhi connects to DSH (requiring public reachability or a reverse proxy) [4], the specific authentication or header requirements for the underlying REST endpoints (including settings) are not detailed in the provided passages. The documentation notes that the access point URL carries a token, and saving the config treats a sentinel token as \"unchanged\" rather than overwriting the secret, but it does not define the exact headers or tokens required for a direct request to the settings endpoint [3].",
+  "thinking": "",
+  "prompt_tokens": 2591,
+  "completion_tokens": 257,
+  "ttft_ms": 1107.35,
+  "generation_ms": 24693.21,
+  "decode_ms": 23585.87,
+  "tokens_per_sec": 10.9,
+  "tokens_per_sec_incl_prefill": 10.41,
+  "finish_reason": "stop"
+ },
+ "answer": "The `dsh-xiaozhi` plugin does not explicitly state whether the admin settings endpoint is reachable \"off the box\" (without a reverse proxy or public IP).\n\nRegarding the requirement for a request to answer at all, the plugin documentation specifies that tool calls are made over **JSON-RPC 2.0** on a **WebSocket** connection [1]. The architecture diagram indicates that the plugin acts as the **MCP server** and answers `initialize`, `ping`, `tools/list`, and `tools/call` requests, but it \"never initiates them\" [2].\n\nWhile the plugin supports an `endpoint` mode where DSH dials out to the Xiaozhi access point (requiring no public IP) and a `server` mode where Xiaozhi connects to DSH (requiring public reachability or a reverse proxy) [4], the specific authentication or header requirements for the underlying REST endpoints (including settings) are not detailed in the provided passages. The documentation notes that the access point URL carries a token, and saving the config treats a sentinel token as \"unchanged\" rather than overwriting the secret, but it does not define the exact headers or tokens required for a direct request to the settings endpoint [3].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-6365f21b0a89b7aa",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant",
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#dsh-xiaozhi-drive-dsh-by-voice-with-the-xiaozhi-assistant",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-e2f31e376b784979",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 1. What it solves",
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#1-what-it-solves",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-a0deeada9800ed88",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 2. Quick start (3 steps)",
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#2-quick-start-3-steps",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-1417b42c7f9e3691",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 3. Two transports",
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#3-two-transports",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-95f57c03eb66f074",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 4. Tool exposure: grouped (default) or flat",
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#4-tool-exposure-grouped-default-or-flat",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "toddpan/dsh-xiaozhi",
+   "chunk_id": "md_cap512-40d665c56e6fb376",
+   "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 5. Capability coverage",
+   "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#5-capability-coverage",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "toddpan/dsh-xiaozhi",
+    "chunk_id": "md_cap512-6365f21b0a89b7aa",
+    "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant",
+    "citation_status": "head_only",
+    "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#dsh-xiaozhi-drive-dsh-by-voice-with-the-xiaozhi-assistant"
+   },
+   {
+    "number": 2,
+    "repo": "toddpan/dsh-xiaozhi",
+    "chunk_id": "md_cap512-e2f31e376b784979",
+    "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 1. What it solves",
+    "citation_status": "head_only",
+    "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#1-what-it-solves"
+   },
+   {
+    "number": 4,
+    "repo": "toddpan/dsh-xiaozhi",
+    "chunk_id": "md_cap512-1417b42c7f9e3691",
+    "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 3. Two transports",
+    "citation_status": "head_only",
+    "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#3-two-transports"
+   },
+   {
+    "number": 3,
+    "repo": "toddpan/dsh-xiaozhi",
+    "chunk_id": "md_cap512-a0deeada9800ed88",
+    "heading_path": "dsh-xiaozhi · drive DSH by voice with the Xiaozhi assistant > 2. Quick start (3 steps)",
+    "citation_status": "head_only",
+    "url": "https://github.com/toddpan/dsh-xiaozhi/blob/HEAD/README.md#2-quick-start-3-steps"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   5,
+   6
+  ],
+  "uncited_claims": [
+   "The `dsh-xiaozhi` plugin does not explicitly state whether the admin settings endpoint is reachable \"off the box\" (without a reverse proxy or public IP)."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "While the plugin supports an `endpoint` mode where DSH dials out to the Xiaozhi access point (requiring no public IP) and a `server` mode where Xiaozhi connects to DSH (requiring public reachability or a reverse proxy) [4], the specific aut",
+    "identifiers": [
+     "REST"
+    ],
+    "cited_numbers": [
+     4
+    ]
+   }
+  ],
+  "n_markers": 4,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 99.356,
+  "evidence_ms": 75.35,
+  "generation_ms": 24693.21,
+  "ttft_ms": 1107.35,
+  "end_to_end_ms": 24867.92,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:40:18Z",
+   "generation_ms": 24699.28,
+   "finish_reason": "stop",
+   "completion_tokens": 257
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:40:18Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:40:18Z"
+ }
+}

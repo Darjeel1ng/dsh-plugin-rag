@@ -1,0 +1,540 @@
+{
+ "question_id": "q-vague_requirement-020",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want to pin speech-to-text to `whisper-local` and text-to-speech to `say` instead of letting auto-detection pick the backend.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 85.655,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 6.371,
+    "encode_ms": 0.0,
+    "search_ms": 6.079
+   },
+   "dense": {
+    "retrieve_ms": 76.866,
+    "encode_ms": 54.465,
+    "search_ms": 21.866
+   },
+   "fusion_ms": 0.41,
+   "evidence_ms": 0.23,
+   "total_ms": 85.551
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Jesse-njx/dsh-voice",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d1a3c7ede9c1b683",
+     "md_cap512-ce1cc19824e665dd",
+     "md_cap512-3e20db73e2de45a4"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Linj1k/dsh-whisper-local",
+    "rrf_score": 0.201923076923,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c19e61aad7911f0d",
+     "md_cap512-b4f357b3b55fa6ef",
+     "md_cap512-a528ea06cd3df9a0"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "jbwashington/dsh-voice",
+    "rrf_score": 0.198717948718,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5cdae68d1927b563",
+     "md_cap512-af387f4ff2bf1ae0",
+     "md_cap512-13b83cb4a9adf551"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "unera/dsh-speech-gate",
+    "rrf_score": 0.169642857143,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-624f2100972ad70a",
+     "md_cap512-d9041e35a03f3a13",
+     "md_cap512-59e1df4bfab370f3"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "wkfedor/deepseek-harness-voice-input",
+    "rrf_score": 0.152573529412,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cf21e91c33593601",
+     "md_cap512-9e9ba163620c64b9",
+     "md_cap512-b138cd3542661b89"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "LionGateOS/dsh-local-voice-dictation",
+    "rrf_score": 0.128947368421,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-81881a53f5455757",
+     "md_cap512-05905721aecba9a8",
+     "md_cap512-95b2e057b7b26226"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "CZX2244/dsh-bilibili",
+    "rrf_score": 0.127631578947,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f1cb1f2ae484ad22",
+     "md_cap512-6940dc1b14eba48f",
+     "md_cap512-996f512792face06"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "GooDAnDReaDY/dsh-voice",
+    "rrf_score": 0.126984126984,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a8aefd801b276b67",
+     "md_cap512-5a759de98b99f3b0",
+     "md_cap512-9fa1cdc4e210629c"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "lucagiftzek/dsh-voice",
+    "rrf_score": 0.126811594203,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0673878af274a711",
+     "md_cap512-475b66116c1cf61b",
+     "md_cap512-8052fc2919432e55"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "nikimagic/dsh-local-stt",
+    "rrf_score": 0.115800865801,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d310fbbc96505e74",
+     "md_cap512-569cb6a001f6e1bb"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Jesse-njx/dsh-voice",
+   "chunk_id": "md_cap512-d1a3c7ede9c1b683",
+   "heading_path": "dsh-voice > `/voice`",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Jesse-njx/dsh-voice/blob/HEAD/README.md#voice",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9c401bbcaa20773af126fe36c39dd230c51754fc6a36a2ca4fd79c6e6c192186",
+   "readme_path": "README.md",
+   "quote": "## `/voice`\n\n```sh\n/voice on          # narrate the assistant's replies aloud\n/voice off         # stop\n/voice status      # current state + backend + audioDir\n/voice speak <text>  # speak a line directly from the composer\n```\n\n`readReplies` defaults follow config; the toggle is per-session and live.\n\n## Backends\n\nSpeech-to-text (`dsh-voice-backends` module owns selection + the fake):\n\n- **`whisper-local`** — a whisper.cpp binary on PATH (or configured), invoked via `ctx.shell`. Fully offline.\n- **`openai`** — an OpenAI-compatible `whisper-1` endpoint via the standard credential seam. The only STT path that sends audio off-machine; only when configured.\n- **`macos`** — built-in `SFSpeechRecognizer` via a tiny bundled swift shim through `ctx.shell`. No install, no network setup.\n- **`fake`** — text-to-text fixture mapping (a file whose content is `{\"transcript\": \"…\"}` — or whose basename is `fixture-<text>.m4a` — transcribes to that text). Runs the whole tool path with no mic and no network; the CI default.\n\nText-to-speech:\n\n- **`say`** (default) — macOS `say -o <file> --file-format=m4af --data-format=aac`, then `afplay`. Zero install; writes Chrome/Safari-playable m4a.\n- **`piper`** — local Piper binary, offline neural TTS.\n- **`edge-tts`** — cloud; only when explicitly configured.\n- **`fake`** — writes `{\"transcript\": \"<text>\"}` so speak output round-trips through the fake STT exactly.\n\nSelection is pure and unit-tested: configured backend always wins; otherwise offline fallback order (`whisper-local → macos`, `say → piper`); cloud never auto-selected; no offline backend → a clear error telling you what to configure.\n\n",
+   "full_chars": 1647,
+   "sent_chars": 1647,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Linj1k/dsh-whisper-local",
+   "chunk_id": "md_cap512-c19e61aad7911f0d",
+   "heading_path": "Whisper Local for DeepSeek Harness > Configuration",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Linj1k/dsh-whisper-local/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1e3c00b1fe49324f4a83d47cfe2178ae5fa46789f52bb335c9dfe2e012a06406",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nThe bundle patch (`cordis.patch.yml`) supplies defaults:\n\n```yaml\n- insert:\n    - id: whisper-local\n      name: 'dsh-whisper-local'\n      config:\n        dataRoot: !!js dshHomePath('speech-to-text', 'whisper-local')\n        model: small-q5_1\n        threads: 8\n        timeoutMs: 180000\n\n- id: speech-to-text\n  config:\n    defaultProvider: whisper-local\n    language: auto\n```\n\n| Field | Default | Meaning |\n|---|---|---|\n| `dataRoot` | `%USERPROFILE%\\.dsh\\speech-to-text\\whisper-local` | Managed location for runtime, models and diagnostics |\n| `model` | `small-q5_1` | One of the model keys above; also editable from the UI |\n| `threads` | `8` | CPU threads passed to `whisper-cli` |\n| `timeoutMs` | `180000` | Per-transcription deadline |\n| `modelPath` | unset | Use an existing GGML model file instead of a managed download |\n| `whisperCli` | unset | Use an existing `whisper-cli.exe` instead of the managed runtime |\n\nUser overrides are stored in the profile's patch layer and take precedence over\nthe bundle defaults. The model selected from the UI is written there as well.\n\n## Agent tool\n\nThe bundle registers the `whisper_model` tool:\n\n| Action | Description |\n|---|---|\n| `list` | Model catalogue, downloaded state, active model, preparation phase, active downloads |\n| `download` | Download a model in the background without changing the active model |\n| `set` | Select a model and persist it through Settings; downloads it unless `prepare=false` |\n| `prepare` | Prepare/download the currently selected model |\n\nExample: switch to the large model after downloading it in the background.\n\n```json\n{ \"action\": \"download\", \"model\": \"large-v3-turbo-q5_0\" }\n{ \"action\": \"set\", \"model\": \"large-v3-turbo-q5_0\", \"prepare\": false }\n```\n\n",
+   "full_chars": 1757,
+   "sent_chars": 1757,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "jbwashington/dsh-voice",
+   "chunk_id": "md_cap512-5cdae68d1927b563",
+   "heading_path": "dsh-voice > `/voice`",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/jbwashington/dsh-voice/blob/HEAD/README.md#voice",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a9f98841c05744c08a1ac5affdf8033a7f9dfe49f086b03ea6cb30a546d63337",
+   "readme_path": "README.md",
+   "quote": "## `/voice`\n\n```sh\n/voice on          # narrate the assistant's replies aloud\n/voice off         # stop\n/voice status      # current state + backend + audioDir\n/voice speak <text>  # speak a line directly from the composer\n```\n\n`readReplies` defaults follow config; the toggle is per-session and live.\n\n## Backends\n\nSpeech-to-text (`dsh-voice-backends` module owns selection + the fake):\n\n- **`whisper-local`** — a whisper.cpp binary on PATH (or configured), invoked via `ctx.shell`. Fully offline.\n- **`openai`** — an OpenAI-compatible `whisper-1` endpoint via the standard credential seam. The only STT path that sends audio off-machine; only when configured.\n- **`macos`** — built-in `SFSpeechRecognizer` via a tiny bundled swift shim through `ctx.shell`. No install, no network setup.\n- **`fake`** — text-to-text fixture mapping (a file whose content is `{\"transcript\": \"…\"}` — or whose basename is `fixture-<text>.m4a` — transcribes to that text). Runs the whole tool path with no mic and no network; the CI default.\n\nText-to-speech:\n\n- **`say`** (default) — macOS `say -o <file> --file-format=m4af --data-format=aac`, then `afplay`. Zero install; writes Chrome/Safari-playable m4a.\n- **`piper`** — local Piper binary, offline neural TTS.\n- **`edge-tts`** — Microsoft Edge neural voices via the `edge-tts` CLI; cloud; only when explicitly configured.\n- **`litellm`** — OpenAI-compatible `/audio/speech` against a LiteLLM proxy (or any compatible server). Writes MP3; the cloud path for self-hosted TTS. Selected only when pinned; `speko-tts`, `piper-tts`, and friends are common LiteLLM routes.\n- **`fake`** — writes `{\"transcript\": \"<text>\"}` so speak output round-trips through the fake STT exactly.\n\nSelection is pure and unit-tested: configured backend always wins; otherwise offline fallback order (`whisper-local → macos`, `say → piper`); cloud never auto-selected; no offline backend → a clear error telling you what to configure.\n\n",
+   "full_chars": 1944,
+   "sent_chars": 1944,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "unera/dsh-speech-gate",
+   "chunk_id": "md_cap512-624f2100972ad70a",
+   "heading_path": "dsh-speech-gate > Install > It mounts itself",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/unera/dsh-speech-gate/blob/HEAD/README.md#it-mounts-itself",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "467423bf1a11de0cd3d808bd14babd50f08efa5f62f3cca8bb22bd2e3377d952",
+   "readme_path": "README.md",
+   "quote": "```yaml\n- id: dsh-speech-gate\n  config:\n    providers:\n      - id: openai-compatible\n        backend: configured-model\n        name: OpenAI gpt-4o-mini-transcribe\n        location: cloud\n        languages: [ru, en]\n        language: ru\n        model: gpt-4o-mini-transcribe\n      - id: mistral-voxtral\n        backend: configured-model\n        name: Mistral Voxtral\n        location: cloud\n        languages: [ru, en]\n        language: ru\n        model: voxtral-mini-latest\n      - id: whisper-local\n        backend: api\n        name: Local whisper server\n        location: host-local\n        languages: [ru, en]\n        baseUrl: http://127.0.0.1:8080/v1\n        model: whisper-1\n      - id: whisper-exec\n        backend: exec\n        name: Local whisper command\n        location: host-local\n        languages: [ru, en]\n        command: whisper-cli\n        args: ['-f', '{input}', '-l', '{language}', '-nt']\n```\n\nEvery entry becomes a selectable provider; with the optional\n`@deepseek-ai/dsh-experimental-voice-input-bundle` enabled, that choice (and the\nlanguage) appears in the Web UI under *Plugins → Voice Input*. A flat config\n(`backend`, `baseUrl`, `model`, …) registers a single provider and is still\nsupported.\n\nThe consumer this plugin feeds is a separate row of its own (`speech-to-text`,\nfrom `@deepseek-ai/dsh-experimental-speech-to-text`), and its `defaultProvider`\nnames one of the entry ids above. If a bundle already inserts that row, override it\nby id instead of inserting a second one.\n\n",
+   "full_chars": 1505,
+   "sent_chars": 1505,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 29,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 29,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1856,
+  "prompt_tokens": 2484,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-cf21e91c33593601",
+   "repo": "wkfedor/deepseek-harness-voice-input",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-81881a53f5455757",
+   "repo": "LionGateOS/dsh-local-voice-dictation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f1cb1f2ae484ad22",
+   "repo": "CZX2244/dsh-bilibili",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a8aefd801b276b67",
+   "repo": "GooDAnDReaDY/dsh-voice",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0673878af274a711",
+   "repo": "lucagiftzek/dsh-voice",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d310fbbc96505e74",
+   "repo": "nikimagic/dsh-local-stt",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ce1cc19824e665dd",
+   "repo": "Jesse-njx/dsh-voice",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b4f357b3b55fa6ef",
+   "repo": "Linj1k/dsh-whisper-local",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Jesse-njx/dsh-voice — dsh-voice > `/voice`\n## `/voice`\n\n```sh\n/voice on          # narrate the assistant's replies aloud\n/voice off         # stop\n/voice status      # current state + backend + audioDir\n/voice speak <text>  # speak a line directly from the composer\n```\n\n`readReplies` defaults follow config; the toggle is per-session and live.\n\n## Backends\n\nSpeech-to-text (`dsh-voice-backends` module owns selection + the fake):\n\n- **`whisper-local`** — a whisper.cpp binary on PATH (or configured), invoked via `ctx.shell`. Fully offline.\n- **`openai`** — an OpenAI-compatible `whisper-1` endpoint via the standard credential seam. The only STT path that sends audio off-machine; only when configured.\n- **`macos`** — built-in `SFSpeechRecognizer` via a tiny bundled swift shim through `ctx.shell`. No install, no network setup.\n- **`fake`** — text-to-text fixture mapping (a file whose content is `{\"transcript\": \"…\"}` — or whose basename is `fixture-<text>.m4a` — transcribes to that text). Runs the whole tool path with no mic and no network; the CI default.\n\nText-to-speech:\n\n- **`say`** (default) — macOS `say -o <file> --file-format=m4af --data-format=aac`, then `afplay`. Zero install; writes Chrome/Safari-playable m4a.\n- **`piper`** — local Piper binary, offline neural TTS.\n- **`edge-tts`** — cloud; only when explicitly configured.\n- **`fake`** — writes `{\"transcript\": \"<text>\"}` so speak output round-trips through the fake STT exactly.\n\nSelection is pure and unit-tested: configured backend always wins; otherwise offline fallback order (`whisper-local → macos`, `say → piper`); cloud never auto-selected; no offline backend → a clear error telling you what to configure.\n\n\n\n[2] Linj1k/dsh-whisper-local — Whisper Local for DeepSeek Harness > Configuration\n## Configuration\n\nThe bundle patch (`cordis.patch.yml`) supplies defaults:\n\n```yaml\n- insert:\n    - id: whisper-local\n      name: 'dsh-whisper-local'\n      config:\n        dataRoot: !!js dshHomePath('speech-to-text', 'whisper-local')\n        model: small-q5_1\n        threads: 8\n        timeoutMs: 180000\n\n- id: speech-to-text\n  config:\n    defaultProvider: whisper-local\n    language: auto\n```\n\n| Field | Default | Meaning |\n|---|---|---|\n| `dataRoot` | `%USERPROFILE%\\.dsh\\speech-to-text\\whisper-local` | Managed location for runtime, models and diagnostics |\n| `model` | `small-q5_1` | One of the model keys above; also editable from the UI |\n| `threads` | `8` | CPU threads passed to `whisper-cli` |\n| `timeoutMs` | `180000` | Per-transcription deadline |\n| `modelPath` | unset | Use an existing GGML model file instead of a managed download |\n| `whisperCli` | unset | Use an existing `whisper-cli.exe` instead of the managed runtime |\n\nUser overrides are stored in the profile's patch layer and take precedence over\nthe bundle defaults. The model selected from the UI is written there as well.\n\n## Agent tool\n\nThe bundle registers the `whisper_model` tool:\n\n| Action | Description |\n|---|---|\n| `list` | Model catalogue, downloaded state, active model, preparation phase, active downloads |\n| `download` | Download a model in the background without changing the active model |\n| `set` | Select a model and persist it through Settings; downloads it unless `prepare=false` |\n| `prepare` | Prepare/download the currently selected model |\n\nExample: switch to the large model after downloading it in the background.\n\n```json\n{ \"action\": \"download\", \"model\": \"large-v3-turbo-q5_0\" }\n{ \"action\": \"set\", \"model\": \"large-v3-turbo-q5_0\", \"prepare\": false }\n```\n\n\n\n[3] jbwashington/dsh-voice — dsh-voice > `/voice`\n## `/voice`\n\n```sh\n/voice on          # narrate the assistant's replies aloud\n/voice off         # stop\n/voice status      # current state + backend + audioDir\n/voice speak <text>  # speak a line directly from the composer\n```\n\n`readReplies` defaults follow config; the toggle is per-session and live.\n\n## Backends\n\nSpeech-to-text (`dsh-voice-backends` module owns selection + the fake):\n\n- **`whisper-local`** — a whisper.cpp binary on PATH (or configured), invoked via `ctx.shell`. Fully offline.\n- **`openai`** — an OpenAI-compatible `whisper-1` endpoint via the standard credential seam. The only STT path that sends audio off-machine; only when configured.\n- **`macos`** — built-in `SFSpeechRecognizer` via a tiny bundled swift shim through `ctx.shell`. No install, no network setup.\n- **`fake`** — text-to-text fixture mapping (a file whose content is `{\"transcript\": \"…\"}` — or whose basename is `fixture-<text>.m4a` — transcribes to that text). Runs the whole tool path with no mic and no network; the CI default.\n\nText-to-speech:\n\n- **`say`** (default) — macOS `say -o <file> --file-format=m4af --data-format=aac`, then `afplay`. Zero install; writes Chrome/Safari-playable m4a.\n- **`piper`** — local Piper binary, offline neural TTS.\n- **`edge-tts`** — Microsoft Edge neural voices via the `edge-tts` CLI; cloud; only when explicitly configured.\n- **`litellm`** — OpenAI-compatible `/audio/speech` against a LiteLLM proxy (or any compatible server). Writes MP3; the cloud path for self-hosted TTS. Selected only when pinned; `speko-tts`, `piper-tts`, and friends are common LiteLLM routes.\n- **`fake`** — writes `{\"transcript\": \"<text>\"}` so speak output round-trips through the fake STT exactly.\n\nSelection is pure and unit-tested: configured backend always wins; otherwise offline fallback order (`whisper-local → macos`, `say → piper`); cloud never auto-selected; no offline backend → a clear error telling you what to configure.\n\n\n\n[4] unera/dsh-speech-gate — dsh-speech-gate > Install > It mounts itself\n```yaml\n- id: dsh-speech-gate\n  config:\n    providers:\n      - id: openai-compatible\n        backend: configured-model\n        name: OpenAI gpt-4o-mini-transcribe\n        location: cloud\n        languages: [ru, en]\n        language: ru\n        model: gpt-4o-mini-transcribe\n      - id: mistral-voxtral\n        backend: configured-model\n        name: Mistral Voxtral\n        location: cloud\n        languages: [ru, en]\n        language: ru\n        model: voxtral-mini-latest\n      - id: whisper-local\n        backend: api\n        name: Local whisper server\n        location: host-local\n        languages: [ru, en]\n        baseUrl: http://127.0.0.1:8080/v1\n        model: whisper-1\n      - id: whisper-exec\n        backend: exec\n        name: Local whisper command\n        location: host-local\n        languages: [ru, en]\n        command: whisper-cli\n        args: ['-f', '{input}', '-l', '{language}', '-nt']\n```\n\nEvery entry becomes a selectable provider; with the optional\n`@deepseek-ai/dsh-experimental-voice-input-bundle` enabled, that choice (and the\nlanguage) appears in the Web UI under *Plugins → Voice Input*. A flat config\n(`backend`, `baseUrl`, `model`, …) registers a single provider and is still\nsupported.\n\nThe consumer this plugin feeds is a separate row of its own (`speech-to-text`,\nfrom `@deepseek-ai/dsh-experimental-speech-to-text`), and its `defaultProvider`\nnames one of the entry ids above. If a bundle already inserts that row, override it\nby id instead of inserting a second one.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want to pin speech-to-text to `whisper-local` and text-to-speech to `say` instead of letting auto-detection pick the backend.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2484
+ },
+ "generation": {
+  "text": "To pin speech-to-text to `whisper-local` and text-to-speech to `say`, you must configure the `speech-to-text` and `text-to-speech` sections in your profile's patch layer, as user overrides take precedence over bundle defaults [2].\n\nFor speech-to-text, set `defaultProvider` to `whisper-local` within the `speech-to-text` config block [2].\nFor text-to-speech, set `defaultProvider` to `say` within the `text-to-speech` config block [3].\n\nExample configuration snippet:\n```yaml\n- id: speech-to-text\n  config:\n    defaultProvider: whisper-local\n    language: auto\n\n- id: text-to-speech\n  config:\n    defaultProvider: say\n```\n\n**Repository Comparison:**\n*   **`Jesse-njx/dsh-voice`** [1]: Supports pinning `whisper-local` via `defaultProvider` in the `speech-to-text` config and `say` via `defaultProvider` in the `text-to-speech` config. It defines fallback orders (`whisper-local → macos`, `say → piper`) but does not explicitly mention a `text-to-speech` config block ID in its documentation, though it lists `say` as the default TTS backend.\n*",
+  "raw_text": "To pin speech-to-text to `whisper-local` and text-to-speech to `say`, you must configure the `speech-to-text` and `text-to-speech` sections in your profile's patch layer, as user overrides take precedence over bundle defaults [2].\n\nFor speech-to-text, set `defaultProvider` to `whisper-local` within the `speech-to-text` config block [2].\nFor text-to-speech, set `defaultProvider` to `say` within the `text-to-speech` config block [3].\n\nExample configuration snippet:\n```yaml\n- id: speech-to-text\n  config:\n    defaultProvider: whisper-local\n    language: auto\n\n- id: text-to-speech\n  config:\n    defaultProvider: say\n```\n\n**Repository Comparison:**\n*   **`Jesse-njx/dsh-voice`** [1]: Supports pinning `whisper-local` via `defaultProvider` in the `speech-to-text` config and `say` via `defaultProvider` in the `text-to-speech` config. It defines fallback orders (`whisper-local → macos`, `say → piper`) but does not explicitly mention a `text-to-speech` config block ID in its documentation, though it lists `say` as the default TTS backend.\n*",
+  "thinking": "",
+  "prompt_tokens": 2484,
+  "completion_tokens": 280,
+  "ttft_ms": 1031.31,
+  "generation_ms": 24774.81,
+  "decode_ms": 23743.5,
+  "tokens_per_sec": 11.79,
+  "tokens_per_sec_incl_prefill": 11.3,
+  "finish_reason": "length"
+ },
+ "answer": "To pin speech-to-text to `whisper-local` and text-to-speech to `say`, you must configure the `speech-to-text` and `text-to-speech` sections in your profile's patch layer, as user overrides take precedence over bundle defaults [2].\n\nFor speech-to-text, set `defaultProvider` to `whisper-local` within the `speech-to-text` config block [2].\nFor text-to-speech, set `defaultProvider` to `say` within the `text-to-speech` config block [3].\n\nExample configuration snippet:\n```yaml\n- id: speech-to-text\n  config:\n    defaultProvider: whisper-local\n    language: auto\n\n- id: text-to-speech\n  config:\n    defaultProvider: say\n```\n\n**Repository Comparison:**\n*   **`Jesse-njx/dsh-voice`** [1]: Supports pinning `whisper-local` via `defaultProvider` in the `speech-to-text` config and `say` via `defaultProvider` in the `text-to-speech` config. It defines fallback orders (`whisper-local → macos`, `say → piper`) but does not explicitly mention a `text-to-speech` config block ID in its documentation, though it lists `say` as the default TTS backend.\n*",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Jesse-njx/dsh-voice",
+   "chunk_id": "md_cap512-d1a3c7ede9c1b683",
+   "heading_path": "dsh-voice > `/voice`",
+   "url": "https://github.com/Jesse-njx/dsh-voice/blob/HEAD/README.md#voice",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Linj1k/dsh-whisper-local",
+   "chunk_id": "md_cap512-c19e61aad7911f0d",
+   "heading_path": "Whisper Local for DeepSeek Harness > Configuration",
+   "url": "https://github.com/Linj1k/dsh-whisper-local/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "jbwashington/dsh-voice",
+   "chunk_id": "md_cap512-5cdae68d1927b563",
+   "heading_path": "dsh-voice > `/voice`",
+   "url": "https://github.com/jbwashington/dsh-voice/blob/HEAD/README.md#voice",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "unera/dsh-speech-gate",
+   "chunk_id": "md_cap512-624f2100972ad70a",
+   "heading_path": "dsh-speech-gate > Install > It mounts itself",
+   "url": "https://github.com/unera/dsh-speech-gate/blob/HEAD/README.md#it-mounts-itself",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "Linj1k/dsh-whisper-local",
+    "chunk_id": "md_cap512-c19e61aad7911f0d",
+    "heading_path": "Whisper Local for DeepSeek Harness > Configuration",
+    "citation_status": "head_only",
+    "url": "https://github.com/Linj1k/dsh-whisper-local/blob/HEAD/README.md#configuration"
+   },
+   {
+    "number": 3,
+    "repo": "jbwashington/dsh-voice",
+    "chunk_id": "md_cap512-5cdae68d1927b563",
+    "heading_path": "dsh-voice > `/voice`",
+    "citation_status": "head_only",
+    "url": "https://github.com/jbwashington/dsh-voice/blob/HEAD/README.md#voice"
+   },
+   {
+    "number": 1,
+    "repo": "Jesse-njx/dsh-voice",
+    "chunk_id": "md_cap512-d1a3c7ede9c1b683",
+    "heading_path": "dsh-voice > `/voice`",
+    "citation_status": "head_only",
+    "url": "https://github.com/Jesse-njx/dsh-voice/blob/HEAD/README.md#voice"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4
+  ],
+  "uncited_claims": [
+   "Example configuration snippet:",
+   "It defines fallback orders (`whisper-local → macos`, `say → piper`) but does not explicitly mention a `text-to-speech` config block ID in its documentation, though it lists `say` as the default TTS backend."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "To pin speech-to-text to `whisper-local` and text-to-speech to `say`, you must configure the `speech-to-text` and `text-to-speech` sections in your profile's patch layer, as user overrides take precedence over bundle defaults [2].",
+    "identifiers": [
+     "say",
+     "text-to-speech"
+    ],
+    "cited_numbers": [
+     2
+    ]
+   },
+   {
+    "sentence": "For text-to-speech, set `defaultProvider` to `say` within the `text-to-speech` config block [3].",
+    "identifiers": [
+     "defaultProvider"
+    ],
+    "cited_numbers": [
+     3
+    ]
+   },
+   {
+    "sentence": "**`Jesse-njx/dsh-voice`** [1]: Supports pinning `whisper-local` via `defaultProvider` in the `speech-to-text` config and `say` via `defaultProvider` in the `text-to-speech` config.",
+    "identifiers": [
+     "defaultProvider"
+    ],
+    "cited_numbers": [
+     1
+    ]
+   }
+  ],
+  "n_markers": 4,
+  "n_sentences": 17,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 85.655,
+  "evidence_ms": 57.21,
+  "generation_ms": 24774.81,
+  "ttft_ms": 1031.31,
+  "end_to_end_ms": 24917.68,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:56:57Z",
+   "generation_ms": 24780.62,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:56:57Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:56:57Z"
+ }
+}

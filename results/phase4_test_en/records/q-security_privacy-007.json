@@ -1,0 +1,539 @@
+{
+ "question_id": "q-security_privacy-007",
+ "task_type": null,
+ "subtype": null,
+ "question": "Something that catches files dragged out of Windows Explorer and hands their absolute paths to other modules - and apparently the native binding behind it only exists for win32-x64.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 91.012,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.464,
+    "encode_ms": 0.0,
+    "search_ms": 8.999
+   },
+   "dense": {
+    "retrieve_ms": 79.834,
+    "encode_ms": 58.123,
+    "search_ms": 21.387
+   },
+   "fusion_ms": 0.365,
+   "evidence_ms": 0.192,
+   "total_ms": 90.935
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "initialencounter/dsh-plugin-drone",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b18507ae42635d9f",
+     "md_cap512-78e18c3c1860b5d9"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "bill9109/dsh-drag-and-drop",
+    "rrf_score": 0.1875,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4d0143193465b1df",
+     "md_cap512-4ee0c08701332216",
+     "md_cap512-e425b87c5811fbb3"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "dkjsiogu/dsh-file-path",
+    "rrf_score": 0.145833333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-66f673489a052cd8",
+     "md_cap512-b10aae4966d072c3"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "AKIRACOD/dsh-drag-and-drop",
+    "rrf_score": 0.132333767927,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9580e4a49f239e2f",
+     "md_cap512-9229806c464b0138",
+     "md_cap512-bef41e646abad615"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "win10ogod/dsh-agent-browser",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-899f7e90274dad67"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Sqhao-O/dsh-docs",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-945ec95075f2094b",
+     "md_cap512-3add3e9b37522d1c",
+     "md_cap512-bdb6490c27b52913"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "btsd321/dsh-remote-explorer",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5f94fa6a0d7d8ca9"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "RCYD857/857-dsh-file-attach",
+    "rrf_score": 0.093653250774,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-76dd94dfae2a5547",
+     "md_cap512-7540ddff24ae84b8",
+     "md_cap512-479f193b494b20be"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "lishize20040802-rgb/dsh-deep-ptc-mode",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-120837653bbaad0f"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Calcium-Ion/dsh-ptc-moejs",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-553b616a1d92c57b",
+     "md_cap512-a6f43aefc9ac0a1f",
+     "md_cap512-2f28cd425d937d13"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "initialencounter/dsh-plugin-drone",
+   "chunk_id": "md_cap512-b18507ae42635d9f",
+   "heading_path": "dsh-plugin-drone > How it works",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/initialencounter/dsh-plugin-drone/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "fb187a5a7d0d7ab2ae761fbb731e7879e538e05238b73bdecc6aa3791fd62b84",
+   "readme_path": "README.md",
+   "quote": "## How it works\n\nThe plugin is built on dsh's cordis framework and consists of two parts:\n\n- **`Drone` (plugin entry)**: mounts the `FlextreckService` service on load.\n- **`FlextreckService` (service)**: calls `listenExplorerDragFiles` from `@initencounter/flextrek` to register a global drag listener; whenever files are dragged out of Explorer, it emits `ctx.emit('flextrek-drag', files)`. The listener is unregistered when the service is `dispose()`d.\n\nThe underlying [`@initencounter/flextrek`](https://github.com/initialencounter/flextrek) is a Windows binding built on the [flextrek-rs](https://github.com/initialencounter/flextrek) Rust crate, so it is **Windows x64 only**.\n\n### Events\n\n| Event | Payload | Description |\n| --- | --- | --- |\n| `flextrek-drag` | `string[]` | Absolute paths of the files / folders dragged out of Explorer |\n\n### Services\n\n| Service | Description |\n| --- | --- |\n| `flextrek` | Holds the drag listener; unregisters all handles on `dispose()` |\n\n## Usage\n\nSubscribe to the event in dsh to consume drag results, for example:\n\n```ts\nctx.on('flextrek-drag', (files) => {\n  console.log('Dragged files:', files)\n})\n```\n\n## Requirements\n\n- Windows x64 (the `flextrek` native binding currently supports `win32-x64-msvc` only)\n- Node.js runtime\n\n## LICENSE\n\n[AGPL-3.0](LICENSE)\n",
+   "full_chars": 1307,
+   "sent_chars": 1307,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "bill9109/dsh-drag-and-drop",
+   "chunk_id": "md_cap512-4d0143193465b1df",
+   "heading_path": "dsh-drag-and-drop — Drag local files in and insert their real paths",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bill9109/dsh-drag-and-drop/blob/6119a2cbe3cc4267b9d0ef56df54e0c416f7a3db/README.md#dsh-drag-and-drop-drag-local-files-in-and-insert-their-real-paths",
+   "citation_status": "pinned_commit",
+   "commit_sha": "6119a2cbe3cc4267b9d0ef56df54e0c416f7a3db",
+   "readme_sha256": "e48510077e81a0531ad0258848b9986563c023eed94f01ab236d32815f561335",
+   "readme_path": "README.md",
+   "quote": "# dsh-drag-and-drop — Drag local files in and insert their real paths\n\n**Install:** `dsh plugin --profile web add github:omdsh-dev/dsh-drag-and-drop`\n\n**A DeepSeek Harness Web UI plugin: drag local files or folders onto any part of the page and their original absolute filesystem paths are inserted into the current conversation input — without uploading, moving, or copying anything.**\n\n[English](README.md) | [中文](README.zh.md)\n\n## Why this exists\n\nA browser never hands a web page the real filesystem path of a dropped file — it exposes only a local file URI when it feels like it, and often nothing at all, for security. DSH, though, operates on real files: its tools read, run, and patch actual paths on the machine. Drop a file into an ordinary web input and you get either an upload (a copy that silently breaks the file's relationship with its neighboring dependencies) or a hand-typed path that is easy to get wrong.\n\nThis plugin closes that gap on the machine running DSH. It converts the browser's local file URI into the native absolute path, and when the browser hides the path entirely it resolves the file back to its real location — through the current Workspace, registered Workspaces, the OS file index, and a bounded directory search — then writes that path into the current conversation input. The file never leaves its directory.\n\n",
+   "full_chars": 1352,
+   "sent_chars": 1352,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "dkjsiogu/dsh-file-path",
+   "chunk_id": "md_cap512-66f673489a052cd8",
+   "heading_path": "dsh-file-path",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/dkjsiogu/dsh-file-path/blob/HEAD/README.md#dsh-file-path",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7283205fecfaefeb83833936b4ba32ba9db553e875503866f9fe7de53f58e02f",
+   "readme_path": "README.md",
+   "quote": "# dsh-file-path\n\n[中文说明](./README.zh-CN.md)\n\nA DeepSeek Harness (`dsh`) plugin that lets the Web composer accept files and\nfolders the built-in attachment path does not support — PDFs, archives, Office\ndocuments, large files, whole directories — by inserting their **absolute\npaths** as plain text instead of uploading them as message attachments.\n\nThis is a community plugin. It is not an official DeepSeek plugin and is not\naffiliated with or endorsed by DeepSeek.\n\n## Why\n\ndsh's version-one attachment path accepts PNG, JPEG, WebP, and GIF only.\nDropping a PDF into the composer currently announces \"only images are\nsupported\" and drops the file. Browsers do not expose the absolute host path of\na dragged `File` for security reasons, so a web page cannot read the path out\nof the drag event — even when the page is served by a local CLI.\n\n`dsh-file-path` recovers the original path using the local dsh host itself:\n\n1. You drag or paste a non-image file into the composer.\n2. The browser half computes the file's SHA-256 and calls the local\n   `filePathBridge/resolvePath` RPC on the dsh process.\n3. The host half searches the session workspace and configured roots\n   (`~` by default) for a same-name, same-size, same-hash file and returns its\n   **original absolute path**. Nothing is copied or written.\n4. The composer inserts that absolute path directly. If no original is found\n   (for example the file lives on another drive outside the search roots), a\n   dialog asks for the absolute path manually, with an explicit\n   \"Copy to workspace\" fallback available as a second action — never automatic.\n\nA paperclip button in the composer tool row also opens a dialog for manually\ntyping an absolute or workspace-relative path.\n\n",
+   "full_chars": 1733,
+   "sent_chars": 1733,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "AKIRACOD/dsh-drag-and-drop",
+   "chunk_id": "md_cap512-9580e4a49f239e2f",
+   "heading_path": "dsh-drag-and-drop — Drag local files in and insert their real paths > Features",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/AKIRACOD/dsh-drag-and-drop/blob/c20646ad6d4ee4c4a0ef12163a074716e17a7ba5/README.md#features",
+   "citation_status": "pinned_commit",
+   "commit_sha": "c20646ad6d4ee4c4a0ef12163a074716e17a7ba5",
+   "readme_sha256": "f3587921bb2c295eab324e15e46195d62d78302f1ad0e25945d211a4485324a8",
+   "readme_path": "README.md",
+   "quote": "## Features\n\n- Drag files onto any part of the Web UI to attach their original absolute paths as chips above the composer\n- Full-page dim + blur hint while dragging\n- Supports files and folders; drag multiple items at once — one chip per item\n- Dropped documents render as removable chips; the input box stays clean for typing\n- Send just the dropped files with the chip bar's **Send** button — no typing required\n- Document drops never trigger the composer's \"images only\" toast; image-only drops keep native thumbnails\n- Native paths on macOS, Linux, and Windows\n- POSIX paths, Windows drive-letter paths, and UNC network paths\n- No uploading, moving, or copying of files\n- Locates files in the current Workspace and registered Workspaces first\n- When the browser hides the original path, uses the local file index and bounded directory search\n- Computes content fingerprints only when multiple candidates exist\n- When several byte-identical copies cannot be told apart automatically, lets the user pick the path\n- Failed lookups surface as a dismissible plugin toast (auto-dismisses after 8s; hovering pauses the timer)\n- Writes the draft via DSH's input-state service instead of touching the input DOM\n\n## Usage\n\nDrag files or folders from Finder, a Linux file manager, or Windows Explorer onto any part of the DSH Web UI.\n\nRelease the mouse when the full-page drag hint appears; each dropped item becomes a removable chip in the bar above the composer (hover a chip to see the full resolved path, click × to remove it).\n\nTo send just the dropped files, click **Send** in the chip bar — the resolved paths are prepended to the message automatically. If you also type a message, the paths are prepended when you press Enter or click the normal send button.\n\nImage-only drops keep the native behavior (image attachments).\n\n",
+   "full_chars": 1825,
+   "sent_chars": 1825,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "win10ogod/dsh-agent-browser",
+   "chunk_id": "md_cap512-899f7e90274dad67",
+   "heading_path": "dsh-agent-browser > Releases and upgrades",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/win10ogod/dsh-agent-browser/blob/HEAD/README.md#releases-and-upgrades",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "8d06bd38811d8692f6f48ad05407aa54c6e86c2ab54fcffcc6f3f719c9db78ba",
+   "readme_path": "README.md",
+   "quote": "## Releases and upgrades\n\nThe [release workflow](.github/workflows/upstream-release.yml) checks the newest official agent-browser release daily. It checks out that exact tag, adds the Node binding at build time, builds native addons for Windows x64, Linux x64 (glibc), macOS x64, and macOS arm64, tests them, and packages one DSH plugin tarball. A release is created only when every required build and test passes. If an upstream change breaks the binding, the previous release remains available and the workflow reports the failure.\n\nThe binding dependencies use compatible version ranges for NAPI-RS. CI resolves them once per build, retains the resulting `Cargo.lock` as the `binding-cargo-lock` artifact, and shares it across all four platforms; native compilation uses `cargo build --locked`.\n\nInstall the newest plugin tarball from this repository's GitHub Releases through DSH's plugin manager, then restart the affected DSH profile. The native addon version is checked against its manifest when loaded. Updating the installed plugin package is the step that moves a DSH profile to the newly packaged upstream version.\n\n",
+   "full_chars": 1127,
+   "sent_chars": 1127,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "initialencounter/dsh-plugin-drone",
+   "chunk_id": "md_cap512-78e18c3c1860b5d9",
+   "heading_path": "dsh-plugin-drone",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/initialencounter/dsh-plugin-drone/blob/HEAD/README.md#dsh-plugin-drone",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "fb187a5a7d0d7ab2ae761fbb731e7879e538e05238b73bdecc6aa3791fd62b84",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-drone\n\nEnglish | [中文](README.zh.md)\n\nSmoothly drag files / folders from Windows Explorer into dsh.\n\nWhen you press the left mouse button in Explorer and drag files out, the plugin captures the drag through a native binding and broadcasts the dragged paths to the dsh context as a `flextrek-drag` event, so other modules can pick them up for further processing (for example, adding them to the current session's context).\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-plugin-drone\n```\n\n## Features\n\n- Listens for files / folders dragged out of Windows Explorer (fires on drag, no hotkey needed)\n- The drag event carries an array of **absolute paths** of the dragged items\n- Registered as a `flextrek` service whose lifecycle is managed by cordis; the listener is unregistered automatically on dispose\n\n",
+   "full_chars": 820,
+   "sent_chars": 820,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 6,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 6,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1886,
+  "prompt_tokens": 2573,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-945ec95075f2094b",
+   "repo": "Sqhao-O/dsh-docs",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5f94fa6a0d7d8ca9",
+   "repo": "btsd321/dsh-remote-explorer",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-76dd94dfae2a5547",
+   "repo": "RCYD857/857-dsh-file-attach",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-120837653bbaad0f",
+   "repo": "lishize20040802-rgb/dsh-deep-ptc-mode",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-553b616a1d92c57b",
+   "repo": "Calcium-Ion/dsh-ptc-moejs",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4ee0c08701332216",
+   "repo": "bill9109/dsh-drag-and-drop",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] initialencounter/dsh-plugin-drone — dsh-plugin-drone > How it works\n## How it works\n\nThe plugin is built on dsh's cordis framework and consists of two parts:\n\n- **`Drone` (plugin entry)**: mounts the `FlextreckService` service on load.\n- **`FlextreckService` (service)**: calls `listenExplorerDragFiles` from `@initencounter/flextrek` to register a global drag listener; whenever files are dragged out of Explorer, it emits `ctx.emit('flextrek-drag', files)`. The listener is unregistered when the service is `dispose()`d.\n\nThe underlying [`@initencounter/flextrek`](https://github.com/initialencounter/flextrek) is a Windows binding built on the [flextrek-rs](https://github.com/initialencounter/flextrek) Rust crate, so it is **Windows x64 only**.\n\n### Events\n\n| Event | Payload | Description |\n| --- | --- | --- |\n| `flextrek-drag` | `string[]` | Absolute paths of the files / folders dragged out of Explorer |\n\n### Services\n\n| Service | Description |\n| --- | --- |\n| `flextrek` | Holds the drag listener; unregisters all handles on `dispose()` |\n\n## Usage\n\nSubscribe to the event in dsh to consume drag results, for example:\n\n```ts\nctx.on('flextrek-drag', (files) => {\n  console.log('Dragged files:', files)\n})\n```\n\n## Requirements\n\n- Windows x64 (the `flextrek` native binding currently supports `win32-x64-msvc` only)\n- Node.js runtime\n\n## LICENSE\n\n[AGPL-3.0](LICENSE)\n\n\n[2] bill9109/dsh-drag-and-drop — dsh-drag-and-drop — Drag local files in and insert their real paths\n# dsh-drag-and-drop — Drag local files in and insert their real paths\n\n**Install:** `dsh plugin --profile web add github:omdsh-dev/dsh-drag-and-drop`\n\n**A DeepSeek Harness Web UI plugin: drag local files or folders onto any part of the page and their original absolute filesystem paths are inserted into the current conversation input — without uploading, moving, or copying anything.**\n\n[English](README.md) | [中文](README.zh.md)\n\n## Why this exists\n\nA browser never hands a web page the real filesystem path of a dropped file — it exposes only a local file URI when it feels like it, and often nothing at all, for security. DSH, though, operates on real files: its tools read, run, and patch actual paths on the machine. Drop a file into an ordinary web input and you get either an upload (a copy that silently breaks the file's relationship with its neighboring dependencies) or a hand-typed path that is easy to get wrong.\n\nThis plugin closes that gap on the machine running DSH. It converts the browser's local file URI into the native absolute path, and when the browser hides the path entirely it resolves the file back to its real location — through the current Workspace, registered Workspaces, the OS file index, and a bounded directory search — then writes that path into the current conversation input. The file never leaves its directory.\n\n\n\n[3] dkjsiogu/dsh-file-path — dsh-file-path\n# dsh-file-path\n\n[中文说明](./README.zh-CN.md)\n\nA DeepSeek Harness (`dsh`) plugin that lets the Web composer accept files and\nfolders the built-in attachment path does not support — PDFs, archives, Office\ndocuments, large files, whole directories — by inserting their **absolute\npaths** as plain text instead of uploading them as message attachments.\n\nThis is a community plugin. It is not an official DeepSeek plugin and is not\naffiliated with or endorsed by DeepSeek.\n\n## Why\n\ndsh's version-one attachment path accepts PNG, JPEG, WebP, and GIF only.\nDropping a PDF into the composer currently announces \"only images are\nsupported\" and drops the file. Browsers do not expose the absolute host path of\na dragged `File` for security reasons, so a web page cannot read the path out\nof the drag event — even when the page is served by a local CLI.\n\n`dsh-file-path` recovers the original path using the local dsh host itself:\n\n1. You drag or paste a non-image file into the composer.\n2. The browser half computes the file's SHA-256 and calls the local\n   `filePathBridge/resolvePath` RPC on the dsh process.\n3. The host half searches the session workspace and configured roots\n   (`~` by default) for a same-name, same-size, same-hash file and returns its\n   **original absolute path**. Nothing is copied or written.\n4. The composer inserts that absolute path directly. If no original is found\n   (for example the file lives on another drive outside the search roots), a\n   dialog asks for the absolute path manually, with an explicit\n   \"Copy to workspace\" fallback available as a second action — never automatic.\n\nA paperclip button in the composer tool row also opens a dialog for manually\ntyping an absolute or workspace-relative path.\n\n\n\n[4] AKIRACOD/dsh-drag-and-drop — dsh-drag-and-drop — Drag local files in and insert their real paths > Features\n## Features\n\n- Drag files onto any part of the Web UI to attach their original absolute paths as chips above the composer\n- Full-page dim + blur hint while dragging\n- Supports files and folders; drag multiple items at once — one chip per item\n- Dropped documents render as removable chips; the input box stays clean for typing\n- Send just the dropped files with the chip bar's **Send** button — no typing required\n- Document drops never trigger the composer's \"images only\" toast; image-only drops keep native thumbnails\n- Native paths on macOS, Linux, and Windows\n- POSIX paths, Windows drive-letter paths, and UNC network paths\n- No uploading, moving, or copying of files\n- Locates files in the current Workspace and registered Workspaces first\n- When the browser hides the original path, uses the local file index and bounded directory search\n- Computes content fingerprints only when multiple candidates exist\n- When several byte-identical copies cannot be told apart automatically, lets the user pick the path\n- Failed lookups surface as a dismissible plugin toast (auto-dismisses after 8s; hovering pauses the timer)\n- Writes the draft via DSH's input-state service instead of touching the input DOM\n\n## Usage\n\nDrag files or folders from Finder, a Linux file manager, or Windows Explorer onto any part of the DSH Web UI.\n\nRelease the mouse when the full-page drag hint appears; each dropped item becomes a removable chip in the bar above the composer (hover a chip to see the full resolved path, click × to remove it).\n\nTo send just the dropped files, click **Send** in the chip bar — the resolved paths are prepended to the message automatically. If you also type a message, the paths are prepended when you press Enter or click the normal send button.\n\nImage-only drops keep the native behavior (image attachments).\n\n\n\n[5] win10ogod/dsh-agent-browser — dsh-agent-browser > Releases and upgrades\n## Releases and upgrades\n\nThe [release workflow](.github/workflows/upstream-release.yml) checks the newest official agent-browser release daily. It checks out that exact tag, adds the Node binding at build time, builds native addons for Windows x64, Linux x64 (glibc), macOS x64, and macOS arm64, tests them, and packages one DSH plugin tarball. A release is created only when every required build and test passes. If an upstream change breaks the binding, the previous release remains available and the workflow reports the failure.\n\nThe binding dependencies use compatible version ranges for NAPI-RS. CI resolves them once per build, retains the resulting `Cargo.lock` as the `binding-cargo-lock` artifact, and shares it across all four platforms; native compilation uses `cargo build --locked`.\n\nInstall the newest plugin tarball from this repository's GitHub Releases through DSH's plugin manager, then restart the affected DSH profile. The native addon version is checked against its manifest when loaded. Updating the installed plugin package is the step that moves a DSH profile to the newly packaged upstream version.\n\n\n\n[6] initialencounter/dsh-plugin-drone — dsh-plugin-drone\n# dsh-plugin-drone\n\nEnglish | [中文](README.zh.md)\n\nSmoothly drag files / folders from Windows Explorer into dsh.\n\nWhen you press the left mouse button in Explorer and drag files out, the plugin captures the drag through a native binding and broadcasts the dragged paths to the dsh context as a `flextrek-drag` event, so other modules can pick them up for further processing (for example, adding them to the current session's context).\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-plugin-drone\n```\n\n## Features\n\n- Listens for files / folders dragged out of Windows Explorer (fires on drag, no hotkey needed)\n- The drag event carries an array of **absolute paths** of the dragged items\n- Registered as a `flextrek` service whose lifecycle is managed by cordis; the listener is unregistered automatically on dispose\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Something that catches files dragged out of Windows Explorer and hands their absolute paths to other modules - and apparently the native binding behind it only exists for win32-x64.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2573
+ },
+ "generation": {
+  "text": "The plugin `initialencounter/dsh-plugin-drone` captures files dragged out of Windows Explorer and broadcasts their absolute paths to the dsh context via a `flextrek-drag` event [1]. Its native binding (`@initencounter/flextrek`) is built on the `flextrek-rs` Rust crate and supports **Windows x64 only** (specifically `win32-x64-msvc`) [1].\n\nIn contrast, the plugin `AKIRACOD/dsh-drag-and-drop` also allows dragging files onto the Web UI to insert their absolute paths, but it does not explicitly state that its native binding is restricted to Windows x64; instead, it lists support for \"Native paths on macOS, Linux, and Windows\" [4].",
+  "raw_text": "The plugin `initialencounter/dsh-plugin-drone` captures files dragged out of Windows Explorer and broadcasts their absolute paths to the dsh context via a `flextrek-drag` event [1]. Its native binding (`@initencounter/flextrek`) is built on the `flextrek-rs` Rust crate and supports **Windows x64 only** (specifically `win32-x64-msvc`) [1].\n\nIn contrast, the plugin `AKIRACOD/dsh-drag-and-drop` also allows dragging files onto the Web UI to insert their absolute paths, but it does not explicitly state that its native binding is restricted to Windows x64; instead, it lists support for \"Native paths on macOS, Linux, and Windows\" [4].",
+  "thinking": "",
+  "prompt_tokens": 2573,
+  "completion_tokens": 164,
+  "ttft_ms": 1237.31,
+  "generation_ms": 16928.13,
+  "decode_ms": 15690.82,
+  "tokens_per_sec": 10.45,
+  "tokens_per_sec_incl_prefill": 9.69,
+  "finish_reason": "stop"
+ },
+ "answer": "The plugin `initialencounter/dsh-plugin-drone` captures files dragged out of Windows Explorer and broadcasts their absolute paths to the dsh context via a `flextrek-drag` event [1]. Its native binding (`@initencounter/flextrek`) is built on the `flextrek-rs` Rust crate and supports **Windows x64 only** (specifically `win32-x64-msvc`) [1].\n\nIn contrast, the plugin `AKIRACOD/dsh-drag-and-drop` also allows dragging files onto the Web UI to insert their absolute paths, but it does not explicitly state that its native binding is restricted to Windows x64; instead, it lists support for \"Native paths on macOS, Linux, and Windows\" [4].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "initialencounter/dsh-plugin-drone",
+   "chunk_id": "md_cap512-b18507ae42635d9f",
+   "heading_path": "dsh-plugin-drone > How it works",
+   "url": "https://github.com/initialencounter/dsh-plugin-drone/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "bill9109/dsh-drag-and-drop",
+   "chunk_id": "md_cap512-4d0143193465b1df",
+   "heading_path": "dsh-drag-and-drop — Drag local files in and insert their real paths",
+   "url": "https://github.com/bill9109/dsh-drag-and-drop/blob/6119a2cbe3cc4267b9d0ef56df54e0c416f7a3db/README.md#dsh-drag-and-drop-drag-local-files-in-and-insert-their-real-paths",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "dkjsiogu/dsh-file-path",
+   "chunk_id": "md_cap512-66f673489a052cd8",
+   "heading_path": "dsh-file-path",
+   "url": "https://github.com/dkjsiogu/dsh-file-path/blob/HEAD/README.md#dsh-file-path",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "AKIRACOD/dsh-drag-and-drop",
+   "chunk_id": "md_cap512-9580e4a49f239e2f",
+   "heading_path": "dsh-drag-and-drop — Drag local files in and insert their real paths > Features",
+   "url": "https://github.com/AKIRACOD/dsh-drag-and-drop/blob/c20646ad6d4ee4c4a0ef12163a074716e17a7ba5/README.md#features",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "win10ogod/dsh-agent-browser",
+   "chunk_id": "md_cap512-899f7e90274dad67",
+   "heading_path": "dsh-agent-browser > Releases and upgrades",
+   "url": "https://github.com/win10ogod/dsh-agent-browser/blob/HEAD/README.md#releases-and-upgrades",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "initialencounter/dsh-plugin-drone",
+   "chunk_id": "md_cap512-78e18c3c1860b5d9",
+   "heading_path": "dsh-plugin-drone",
+   "url": "https://github.com/initialencounter/dsh-plugin-drone/blob/HEAD/README.md#dsh-plugin-drone",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "initialencounter/dsh-plugin-drone",
+    "chunk_id": "md_cap512-b18507ae42635d9f",
+    "heading_path": "dsh-plugin-drone > How it works",
+    "citation_status": "head_only",
+    "url": "https://github.com/initialencounter/dsh-plugin-drone/blob/HEAD/README.md#how-it-works"
+   },
+   {
+    "number": 4,
+    "repo": "AKIRACOD/dsh-drag-and-drop",
+    "chunk_id": "md_cap512-9580e4a49f239e2f",
+    "heading_path": "dsh-drag-and-drop — Drag local files in and insert their real paths > Features",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/AKIRACOD/dsh-drag-and-drop/blob/c20646ad6d4ee4c4a0ef12163a074716e17a7ba5/README.md#features"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   5,
+   6
+  ],
+  "uncited_claims": [
+   "In contrast, the plugin `AKIRACOD/dsh-drag-and-drop` also allows dragging files onto the Web UI to insert their absolute paths, but it does not explicitly state that its native binding is restricted to Windows x64;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 91.012,
+  "evidence_ms": 60.8,
+  "generation_ms": 16928.13,
+  "ttft_ms": 1237.31,
+  "end_to_end_ms": 17079.94,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:37:29Z",
+   "generation_ms": 16933.66,
+   "finish_reason": "stop",
+   "completion_tokens": 164
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:37:29Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:37:29Z"
+ }
+}

@@ -1,0 +1,522 @@
+{
+ "question_id": "q-windows_desktop-035",
+ "task_type": null,
+ "subtype": null,
+ "question": "The pagination check in dsh-plugin-dxpdf fails with a ModuleNotFoundError for lxml even though the PDF still comes out. What dependency am I missing?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 88.148,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.698,
+    "encode_ms": 0.0,
+    "search_ms": 9.059
+   },
+   "dense": {
+    "retrieve_ms": 75.713,
+    "encode_ms": 54.386,
+    "search_ms": 21.939
+   },
+   "fusion_ms": 0.4,
+   "evidence_ms": 0.209,
+   "total_ms": 88.059
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-959c2aa83cf7b8d8",
+     "md_cap512-7da094b2da940a59",
+     "md_cap512-cf305f49d4c5b6be"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "LeeKai233/dsh-increasing-my-english",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4de8f3620fa27f5a",
+     "md_cap512-bff7852c8bed5c7d"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "idoall/dsh-update-status",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-424443d66ae53eaf"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Rhymer-Lcy/dsh-plugin-loud-failure",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d1dd0ae80a00b977",
+     "md_cap512-218005614c1f7c73"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "cningan/dsh-startup-check",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9ae69e930a52b6ac"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "cyber-moshen/dsh-plugin-market",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-81dd952ff5171e62"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Red-Rayux/dsh-formula-docx",
+    "rrf_score": 0.092803030303,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b7c9325737057efe"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Alphainfix/wechat-clawbot",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6df721b2a0f0fee0"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "LLYlab/DLT",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1845b404421a126f"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Jovan1666/dsh-commandcode-quota",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1922de2f73b98a87"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "chunk_id": "md_cap512-2ec1556e1d9a8ec1",
+   "heading_path": "dsh-plugin-dxpdf",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#dsh-plugin-dxpdf",
+   "citation_status": "pinned_commit",
+   "commit_sha": "078243341def156778109e5cd2ef53c7600b1877",
+   "readme_sha256": "7299ac9ab889909d393b171007534afc13c9de931ec729e8c959afc1a022dcb1",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-dxpdf\n\nA DeepSeek Harness (DSH) host plugin that exposes one tool, **`dxpdf_convert`**,\nwhich converts a Microsoft Word `.docx` file to `.pdf` with the third-party\n[dxpdf](https://github.com/nerdy-pro/dxpdf) engine — a compiled Rust + Skia\nPython extension that needs no Microsoft Office, no LibreOffice and no network.\nIt also repairs the schema-invalid constructs WPS Office writes, and gives back\nthe blank pages Word inserts at odd/even section breaks.\n\nEngine: [github.com/nerdy-pro/dxpdf](https://github.com/nerdy-pro/dxpdf) ·\nPyPI: [`dxpdf`](https://pypi.org/project/dxpdf/) ·\nLicense: [MIT](LICENSE)\n\n",
+   "full_chars": 622,
+   "sent_chars": 622,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "chunk_id": "md_cap512-959c2aa83cf7b8d8",
+   "heading_path": "dsh-plugin-dxpdf > Requirements",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#requirements",
+   "citation_status": "pinned_commit",
+   "commit_sha": "078243341def156778109e5cd2ef53c7600b1877",
+   "readme_sha256": "7299ac9ab889909d393b171007534afc13c9de931ec729e8c959afc1a022dcb1",
+   "readme_path": "README.md",
+   "quote": "## Requirements\n\n- **Node.js ≥ 22** — the Harness that hosts the plugin.\n- **Python ≥ 3.8 on `PATH`** — or pointed at explicitly with `pythonPath` or\n  `DXPDF_PYTHON`. Any interpreter will do, as long as it can import the engine.\n- **The dxpdf engine installed into that interpreter**:\n\n  ```console\n  python -m pip install dxpdf\n  ```\n\n- **`lxml`, for the Word-parity pagination pass**:\n\n  ```console\n  python -m pip install lxml\n  ```\n\n  `py/paginate.py` imports `lxml`. Without it the pagination pass is skipped:\n  the check fails with `ModuleNotFoundError: No module named 'lxml'`, the\n  conversion still completes, and the result carries `paginationSkipped`\n  explaining why. The pagination pass is the only part of the plugin that needs\n  `lxml`; conversion, the CLI shim and the schema repair do not.\n\n## Install\n\nThe plugin is a DSH bundle. Install it into the profile you run, switch the\nbundle on, then install the engine into the interpreter the plugin will use.\n\n### Desktop app\n\n**Plugins → Add plugin** → `https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf`,\nthen switch the new bundle on in the same list. The Desktop app boots the\nreserved `desktop` profile, so that is where the bundle has to be enabled.\n\n### CLI\n\n```console\ndsh plugin --profile web add bauerelizabeth07139/dsh-plugin-dxpdf\n```\n\nOn a machine with no `git`, that shorthand cannot resolve: pnpm runs\n`git ls-remote` and fails with `'git' is not recognized`. Install from the\nGitHub tarball instead:\n\n```console\ndsh plugin --profile web add https://codeload.github.com/bauerelizabeth07139/dsh-plugin-dxpdf/tar.gz/main\n```\n\nReplace `main` with a commit SHA to pin an exact revision.\n\n### Install the engine\n\nThe plugin shells out to the dxpdf engine, which is a Python package. Install\nit — with `lxml` — into the interpreter the plugin will use:\n\n```console\npython -m pip install dxpdf lxml\n```\n\n### Uninstall\n\n```console\ndsh plugin --profile web remove dsh-plugin-dxpdf\n```\n\n",
+   "full_chars": 1963,
+   "sent_chars": 1963,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "chunk_id": "md_cap512-d5656e4208fb4c14",
+   "heading_path": "dsh-plugin-dxpdf > Why this plugin exists",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#why-this-plugin-exists",
+   "citation_status": "pinned_commit",
+   "commit_sha": "078243341def156778109e5cd2ef53c7600b1877",
+   "readme_sha256": "7299ac9ab889909d393b171007534afc13c9de931ec729e8c959afc1a022dcb1",
+   "readme_path": "README.md",
+   "quote": "## Why this plugin exists\n\nThe `dxpdf` wheel on PyPI ships only the compiled extension module\n(`dxpdf/dxpdf.pyd`) and the `convert`/`convert_file` functions. It declares no\nconsole script, so `pip install dxpdf` leaves the documented `dxpdf` command\nunavailable. This plugin bridges that gap twice over:\n\n- the package ships its own copy of the CLI shim (`py/dxpdf_cli.py`), which the\n  plugin runs with any Python it can find, so `python -m pip install dxpdf` is\n  the only preparation a conversion needs;\n- the plugin drives the engine with an explicit argv, so a model can convert\n  documents without quoting hazards — only the discovered `dxpdf.cmd`/`.bat`/\n  `.exe` path goes through `cmd.exe`, and that path double-quotes every token.\n\nIt also repairs the documents dxpdf would otherwise refuse — see\n[WPS Office compatibility](#wps-office-compatibility) — and the equations it\nwould otherwise drop — see\n[Equations the engine cannot lay out](#equations-the-engine-cannot-lay-out).\n\n",
+   "full_chars": 989,
+   "sent_chars": 989,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "chunk_id": "md_cap512-b1a400a446a74452",
+   "heading_path": "dsh-plugin-dxpdf > Equations the engine cannot lay out",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#equations-the-engine-cannot-lay-out",
+   "citation_status": "pinned_commit",
+   "commit_sha": "078243341def156778109e5cd2ef53c7600b1877",
+   "readme_sha256": "7299ac9ab889909d393b171007534afc13c9de931ec729e8c959afc1a022dcb1",
+   "readme_path": "README.md",
+   "quote": "## Equations the engine cannot lay out\n\ndxpdf implements three OMML constructs and drops the whole subtree of every\nother one. It does not report this: the conversion succeeds and the formula is\nsimply not on the page. Measured against dxpdf 0.8.1, one equation per construct\nin one document:\n\n| | Constructs |\n|---|---|\n| **renders** | `m:r`, `m:sSup`, `m:f` |\n| **dropped, silently** | `m:sSub`, `m:sSubSup`, `m:sPre`, `m:rad`, `m:d`, `m:nary`, `m:func`, `m:limLow`, `m:limUpp`, `m:acc`, `m:bar`, `m:groupChr`, `m:box`, `m:borderBox`, `m:marg`, `m:phant`, `m:eqArr`, `m:m` |\n\nThe drop is total, not partial. `<m:rad><m:e><m:sSup>…</m:sSup></m:e></m:rad>`\nloses the superscript as well, and a `m:sSub` whose base is a supported `m:f`\nloses the fraction, so nothing inside an unimplemented construct can be trusted\nto survive. A textbook whose formulas are mostly `m:rad`, `m:sSub` and `m:nary`\nconverts to a PDF of blank gaps, which is how this was found: 15 603 equations\nin one chapter, 5 972 of them dropped.\n\n`py/omml.py` rewrites exactly those equations into the subset the engine does\nlay out, and leaves every other equation byte for byte alone. What it can use\nwas measured, not assumed:\n\n",
+   "full_chars": 1198,
+   "sent_chars": 1198,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "chunk_id": "md_cap512-2ba0944eac68bc10",
+   "heading_path": "dsh-plugin-dxpdf > Equations the engine cannot lay out",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#equations-the-engine-cannot-lay-out",
+   "citation_status": "pinned_commit",
+   "commit_sha": "078243341def156778109e5cd2ef53c7600b1877",
+   "readme_sha256": "7299ac9ab889909d393b171007534afc13c9de931ec729e8c959afc1a022dcb1",
+   "readme_path": "README.md",
+   "quote": "| Measured behaviour | Consequence |\n|---|---|\n| Outside math, `w:rPr` is honoured — `w:vertAlign=\"subscript\"` gives 58 % of the size 1.0 pt below the baseline, `w:sz=\"16\"` gives 8 pt | A script is **hoisted out of the equation** into an ordinary run, where it becomes a real sub/superscript |\n| Inside math, `w:rPr` is ignored — the same properties leave text at 11 pt on the math baseline | A script inside a fraction cannot be positioned, so it is written `σ₀` (Unicode) or `L_(D)` |\n| A combining character keeps its zero advance but **no ink reaches the page** (`G` + U+0305 is a plain `G`, whatever the run asks for) | Accents and rules use the *spacing* character of the same shape: `xˆ`, `v→`, `x‾` |\n\nSo the pass rewrites an equation this way:\n\n| OMML | Rewritten as |\n|---|---|\n| `m:sSub` | base, then an ordinary run with `w:vertAlign=\"subscript\"` |\n| `m:sSup` | unchanged when it stands alone (native geometry is as good), otherwise a superscript run |\n| `m:sSubSup`, `m:sPre` | the same, staggered in reading order |\n| `m:f` | unchanged — it is the one construct that stacks; only its sides are lowered |\n| `m:rad` | `√` followed by the radicand in parentheses, or under a trailing overline |\n| `m:d` | its own `begin`/`end` characters — `(`, `[`, `⟨` … |\n| `m:nary` | the operator, then its limits as scripts, then the body |\n| `m:acc`, `m:bar` | the base followed by a spacing accent or rule |\n| `m:groupChr` | the base followed by its group character |\n| `m:box`, `m:borderBox`, `m:marg`, `m:phant` | the content alone — they carry no glyphs |\n| `m:eqArr`, `m:m` | rows separated by `;` |\n\nThree options decide the trade-offs a reader may care about:\n\n",
+   "full_chars": 1668,
+   "sent_chars": 1668,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "bauerelizabeth07139/dsh-plugin-dxpdf"
+  ],
+  "expanded_from_readme": 18,
+  "unique_after_dedupe": 21,
+  "selected": 5,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 11,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "bauerelizabeth07139/dsh-plugin-dxpdf"
+  ],
+  "sent_tokens": 1859,
+  "prompt_tokens": 2551,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-41d1491a800f65cb",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7403642476ef623b",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cf9a7a0c7d22e0cb",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2c6c48feb6f6fe95",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-14e4a1118e55dc9c",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b89a5fc33de3a9fb",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a4da544336b7f48b",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0b4938329d7a707f",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cf305f49d4c5b6be",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cb46cd7f9a913ad3",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a1e21ff9876611cb",
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] bauerelizabeth07139/dsh-plugin-dxpdf — dsh-plugin-dxpdf\n# dsh-plugin-dxpdf\n\nA DeepSeek Harness (DSH) host plugin that exposes one tool, **`dxpdf_convert`**,\nwhich converts a Microsoft Word `.docx` file to `.pdf` with the third-party\n[dxpdf](https://github.com/nerdy-pro/dxpdf) engine — a compiled Rust + Skia\nPython extension that needs no Microsoft Office, no LibreOffice and no network.\nIt also repairs the schema-invalid constructs WPS Office writes, and gives back\nthe blank pages Word inserts at odd/even section breaks.\n\nEngine: [github.com/nerdy-pro/dxpdf](https://github.com/nerdy-pro/dxpdf) ·\nPyPI: [`dxpdf`](https://pypi.org/project/dxpdf/) ·\nLicense: [MIT](LICENSE)\n\n\n\n[2] bauerelizabeth07139/dsh-plugin-dxpdf — dsh-plugin-dxpdf > Requirements\n## Requirements\n\n- **Node.js ≥ 22** — the Harness that hosts the plugin.\n- **Python ≥ 3.8 on `PATH`** — or pointed at explicitly with `pythonPath` or\n  `DXPDF_PYTHON`. Any interpreter will do, as long as it can import the engine.\n- **The dxpdf engine installed into that interpreter**:\n\n  ```console\n  python -m pip install dxpdf\n  ```\n\n- **`lxml`, for the Word-parity pagination pass**:\n\n  ```console\n  python -m pip install lxml\n  ```\n\n  `py/paginate.py` imports `lxml`. Without it the pagination pass is skipped:\n  the check fails with `ModuleNotFoundError: No module named 'lxml'`, the\n  conversion still completes, and the result carries `paginationSkipped`\n  explaining why. The pagination pass is the only part of the plugin that needs\n  `lxml`; conversion, the CLI shim and the schema repair do not.\n\n## Install\n\nThe plugin is a DSH bundle. Install it into the profile you run, switch the\nbundle on, then install the engine into the interpreter the plugin will use.\n\n### Desktop app\n\n**Plugins → Add plugin** → `https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf`,\nthen switch the new bundle on in the same list. The Desktop app boots the\nreserved `desktop` profile, so that is where the bundle has to be enabled.\n\n### CLI\n\n```console\ndsh plugin --profile web add bauerelizabeth07139/dsh-plugin-dxpdf\n```\n\nOn a machine with no `git`, that shorthand cannot resolve: pnpm runs\n`git ls-remote` and fails with `'git' is not recognized`. Install from the\nGitHub tarball instead:\n\n```console\ndsh plugin --profile web add https://codeload.github.com/bauerelizabeth07139/dsh-plugin-dxpdf/tar.gz/main\n```\n\nReplace `main` with a commit SHA to pin an exact revision.\n\n### Install the engine\n\nThe plugin shells out to the dxpdf engine, which is a Python package. Install\nit — with `lxml` — into the interpreter the plugin will use:\n\n```console\npython -m pip install dxpdf lxml\n```\n\n### Uninstall\n\n```console\ndsh plugin --profile web remove dsh-plugin-dxpdf\n```\n\n\n\n[3] bauerelizabeth07139/dsh-plugin-dxpdf — dsh-plugin-dxpdf > Why this plugin exists\n## Why this plugin exists\n\nThe `dxpdf` wheel on PyPI ships only the compiled extension module\n(`dxpdf/dxpdf.pyd`) and the `convert`/`convert_file` functions. It declares no\nconsole script, so `pip install dxpdf` leaves the documented `dxpdf` command\nunavailable. This plugin bridges that gap twice over:\n\n- the package ships its own copy of the CLI shim (`py/dxpdf_cli.py`), which the\n  plugin runs with any Python it can find, so `python -m pip install dxpdf` is\n  the only preparation a conversion needs;\n- the plugin drives the engine with an explicit argv, so a model can convert\n  documents without quoting hazards — only the discovered `dxpdf.cmd`/`.bat`/\n  `.exe` path goes through `cmd.exe`, and that path double-quotes every token.\n\nIt also repairs the documents dxpdf would otherwise refuse — see\n[WPS Office compatibility](#wps-office-compatibility) — and the equations it\nwould otherwise drop — see\n[Equations the engine cannot lay out](#equations-the-engine-cannot-lay-out).\n\n\n\n[4] bauerelizabeth07139/dsh-plugin-dxpdf — dsh-plugin-dxpdf > Equations the engine cannot lay out\n## Equations the engine cannot lay out\n\ndxpdf implements three OMML constructs and drops the whole subtree of every\nother one. It does not report this: the conversion succeeds and the formula is\nsimply not on the page. Measured against dxpdf 0.8.1, one equation per construct\nin one document:\n\n| | Constructs |\n|---|---|\n| **renders** | `m:r`, `m:sSup`, `m:f` |\n| **dropped, silently** | `m:sSub`, `m:sSubSup`, `m:sPre`, `m:rad`, `m:d`, `m:nary`, `m:func`, `m:limLow`, `m:limUpp`, `m:acc`, `m:bar`, `m:groupChr`, `m:box`, `m:borderBox`, `m:marg`, `m:phant`, `m:eqArr`, `m:m` |\n\nThe drop is total, not partial. `<m:rad><m:e><m:sSup>…</m:sSup></m:e></m:rad>`\nloses the superscript as well, and a `m:sSub` whose base is a supported `m:f`\nloses the fraction, so nothing inside an unimplemented construct can be trusted\nto survive. A textbook whose formulas are mostly `m:rad`, `m:sSub` and `m:nary`\nconverts to a PDF of blank gaps, which is how this was found: 15 603 equations\nin one chapter, 5 972 of them dropped.\n\n`py/omml.py` rewrites exactly those equations into the subset the engine does\nlay out, and leaves every other equation byte for byte alone. What it can use\nwas measured, not assumed:\n\n\n\n[5] bauerelizabeth07139/dsh-plugin-dxpdf — dsh-plugin-dxpdf > Equations the engine cannot lay out\n| Measured behaviour | Consequence |\n|---|---|\n| Outside math, `w:rPr` is honoured — `w:vertAlign=\"subscript\"` gives 58 % of the size 1.0 pt below the baseline, `w:sz=\"16\"` gives 8 pt | A script is **hoisted out of the equation** into an ordinary run, where it becomes a real sub/superscript |\n| Inside math, `w:rPr` is ignored — the same properties leave text at 11 pt on the math baseline | A script inside a fraction cannot be positioned, so it is written `σ₀` (Unicode) or `L_(D)` |\n| A combining character keeps its zero advance but **no ink reaches the page** (`G` + U+0305 is a plain `G`, whatever the run asks for) | Accents and rules use the *spacing* character of the same shape: `xˆ`, `v→`, `x‾` |\n\nSo the pass rewrites an equation this way:\n\n| OMML | Rewritten as |\n|---|---|\n| `m:sSub` | base, then an ordinary run with `w:vertAlign=\"subscript\"` |\n| `m:sSup` | unchanged when it stands alone (native geometry is as good), otherwise a superscript run |\n| `m:sSubSup`, `m:sPre` | the same, staggered in reading order |\n| `m:f` | unchanged — it is the one construct that stacks; only its sides are lowered |\n| `m:rad` | `√` followed by the radicand in parentheses, or under a trailing overline |\n| `m:d` | its own `begin`/`end` characters — `(`, `[`, `⟨` … |\n| `m:nary` | the operator, then its limits as scripts, then the body |\n| `m:acc`, `m:bar` | the base followed by a spacing accent or rule |\n| `m:groupChr` | the base followed by its group character |\n| `m:box`, `m:borderBox`, `m:marg`, `m:phant` | the content alone — they carry no glyphs |\n| `m:eqArr`, `m:m` | rows separated by `;` |\n\nThree options decide the trade-offs a reader may care about:\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: The pagination check in dsh-plugin-dxpdf fails with a ModuleNotFoundError for lxml even though the PDF still comes out. What dependency am I missing?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2551
+ },
+ "generation": {
+  "text": "The missing dependency is `lxml`. The plugin requires `lxml` for the Word-parity pagination pass; without it, the conversion completes but the pagination pass is skipped, resulting in a `ModuleNotFoundError: No module named 'lxml'` and a `paginationSkipped` flag in the output [2].",
+  "raw_text": "The missing dependency is `lxml`. The plugin requires `lxml` for the Word-parity pagination pass; without it, the conversion completes but the pagination pass is skipped, resulting in a `ModuleNotFoundError: No module named 'lxml'` and a `paginationSkipped` flag in the output [2].",
+  "thinking": "",
+  "prompt_tokens": 2551,
+  "completion_tokens": 66,
+  "ttft_ms": 1004.76,
+  "generation_ms": 5176.46,
+  "decode_ms": 4171.7,
+  "tokens_per_sec": 15.82,
+  "tokens_per_sec_incl_prefill": 12.75,
+  "finish_reason": "stop"
+ },
+ "answer": "The missing dependency is `lxml`. The plugin requires `lxml` for the Word-parity pagination pass; without it, the conversion completes but the pagination pass is skipped, resulting in a `ModuleNotFoundError: No module named 'lxml'` and a `paginationSkipped` flag in the output [2].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "chunk_id": "md_cap512-2ec1556e1d9a8ec1",
+   "heading_path": "dsh-plugin-dxpdf",
+   "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#dsh-plugin-dxpdf",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "chunk_id": "md_cap512-959c2aa83cf7b8d8",
+   "heading_path": "dsh-plugin-dxpdf > Requirements",
+   "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#requirements",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "chunk_id": "md_cap512-d5656e4208fb4c14",
+   "heading_path": "dsh-plugin-dxpdf > Why this plugin exists",
+   "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#why-this-plugin-exists",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "chunk_id": "md_cap512-b1a400a446a74452",
+   "heading_path": "dsh-plugin-dxpdf > Equations the engine cannot lay out",
+   "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#equations-the-engine-cannot-lay-out",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+   "chunk_id": "md_cap512-2ba0944eac68bc10",
+   "heading_path": "dsh-plugin-dxpdf > Equations the engine cannot lay out",
+   "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#equations-the-engine-cannot-lay-out",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+    "chunk_id": "md_cap512-959c2aa83cf7b8d8",
+    "heading_path": "dsh-plugin-dxpdf > Requirements",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/bauerelizabeth07139/dsh-plugin-dxpdf/blob/078243341def156778109e5cd2ef53c7600b1877/README.md#requirements"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The missing dependency is `lxml`.",
+   "The plugin requires `lxml` for the Word-parity pagination pass;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 1,
+  "n_sentences": 3,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 88.148,
+  "evidence_ms": 80.44,
+  "generation_ms": 5176.46,
+  "ttft_ms": 1004.76,
+  "end_to_end_ms": 5345.05,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:07:41Z",
+   "generation_ms": 5181.34,
+   "finish_reason": "stop",
+   "completion_tokens": 66
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:07:41Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:07:41Z"
+ }
+}

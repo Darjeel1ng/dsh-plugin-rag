@@ -1,0 +1,340 @@
+{
+  "manifest_version": "phase3c1-artifacts/v1",
+  "phase": "Phase 3C targeted revision - docQA object identity, v3.1-dev, re-evaluation",
+  "generated_at": "2026-12-06T06:20:20Z",
+  "contracts": {
+    "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "split": "dev",
+    "queries": 171,
+    "parent_qrels": "dsh-readme-eval/v3",
+    "parent_dev_sha256": "13369c9b7581bb77d6a6c1b2c153c637bf17818a984ef3690f1831ea3255afbe",
+    "new_qrels": "dsh-readme-eval/v3.1",
+    "v31_dev_sha256": "c86b4151ad91ea096b57971e158e635769b2b40c497f35f1e86795cc6546f8a5",
+    "systems": "BM25 md_cap512 k1=2.0 b=0.75; dense qwen3_emb_06b_hctx; hybrid RRF k=10 w_bm25=1.5",
+    "rankings": "frozen Phase 3B per-query files, no re-retrieval",
+    "test_policy": "test never retrieved in this revision"
+  },
+  "review": {
+    "scope": "197 docQA pairs newly judged relevant/partial in Phase 3C",
+    "rule": "object identity first (same package / verifiable alias / official migration / doc explicitly recording target behaviour), then answer completeness",
+    "batches": 12,
+    "pairs": 197,
+    "changed": 197,
+    "unchanged": 0,
+    "transitions": {
+      "partially_relevant->not_relevant": 112,
+      "relevant->not_relevant": 85
+    },
+    "object_match": {
+      "different": 197
+    },
+    "answers": {
+      "none": 197
+    },
+    "quotes_ok": 229,
+    "quotes_bad": 0
+  },
+  "counts": {
+    "queries": 171,
+    "strict_relevant_pairs": 381,
+    "strict_relevant_pairs_v3": 466,
+    "partially_relevant_pairs": 377,
+    "ambiguous_pairs": 87,
+    "judged_pairs": 2532,
+    "evidence_spans": 1401,
+    "positives_without_evidence": 0
+  },
+  "acceptance_checks": {
+    "queries_171": true,
+    "v3_relevant_preserved_except_reviewed": true,
+    "target_pairs_197": true,
+    "every_target_has_final_verdict": true,
+    "no_duplicate_verdicts": true,
+    "labels_valid": true,
+    "quotes_verified": true,
+    "positives_have_evidence": true,
+    "headings_consistent": true
+  },
+  "heading_corrections": [
+    {
+      "query_id": "q-security_privacy-016",
+      "repo": "Eligahyu/dsh-sentinel-scanner",
+      "chunk_id": "md_cap512-9f0b6295f6c138dd",
+      "old_heading": "English > Installation and quick start > Standalone CLI",
+      "new_heading": "English > Dynamic Analysis (Phase B) > Lockfile dependency intelligence > Bun"
+    },
+    {
+      "query_id": "q-security_privacy-034",
+      "repo": "WODE25500/dsh-mem",
+      "chunk_id": "md_cap512-b6d3bafbc9a79766",
+      "old_heading": "dsh-mem > Concurrency",
+      "new_heading": "dsh-mem > How it compares to a claude-mem adapter"
+    },
+    {
+      "query_id": "q-technical_power_user-003",
+      "repo": "447662/dsh-copy-image",
+      "chunk_id": "md_cap512-0e56f1ba6b001873",
+      "old_heading": "dsh-copy-image > English > Known limitations",
+      "new_heading": "dsh-copy-image > English > Fixed in 0.2.0"
+    },
+    {
+      "query_id": "q-technical_power_user-005",
+      "repo": "RickT34/dsh-compaction-manager",
+      "chunk_id": "md_cap512-52cc4fc54015811e",
+      "old_heading": "dsh-compaction-manager > How compaction runs",
+      "new_heading": "dsh-compaction-manager > Install"
+    },
+    {
+      "query_id": "q-technical_power_user-027",
+      "repo": "dsh-plugin-lab/dsh-workbuddy-bridge",
+      "chunk_id": "md_cap512-2c487cc185545863",
+      "old_heading": "安装",
+      "new_heading": "能力"
+    },
+    {
+      "query_id": "q-windows_desktop-007",
+      "repo": "EasonMWS/dsh-plugin-health",
+      "chunk_id": "md_cap512-c94c0879f8616cf1",
+      "old_heading": "dsh-plugin-health > When DSH will not start at all",
+      "new_heading": "dsh-plugin-health > What 3.x promises"
+    }
+  ],
+  "scripts": [
+    {
+      "path": "scripts/phase3c1_prepare.py",
+      "exists": true,
+      "bytes": 7440,
+      "sha256": "4128a27f0d1eeb7e246b125529ea0e5445d32b9788c0344c8f01d2646a9f34e4"
+    },
+    {
+      "path": "scripts/phase3c1_build.py",
+      "exists": true,
+      "bytes": 21946,
+      "sha256": "3527beebdf5a5261c652313831849dcd3a625100a369db5d2ed3d18b1274678c"
+    },
+    {
+      "path": "scripts/phase3c1_evaluate.py",
+      "exists": true,
+      "bytes": 12670,
+      "sha256": "f715c336edb8c6b078bacd332afaee67b6087c7ee019ed116c6117cd9b0df7f9"
+    },
+    {
+      "path": "scripts/make_phase3c1_tables.py",
+      "exists": true,
+      "bytes": 10485,
+      "sha256": "c84ab2f7720fb9cee89c67777cd51e775aa640069a8948640ec4718a20852745"
+    },
+    {
+      "path": "scripts/smoke_test_phase3c1.py",
+      "exists": true,
+      "bytes": 10061,
+      "sha256": "7ee4ecffbef23b9c3a3c827cac2e2b287eaff59af37a93f728b69582409bb4af"
+    },
+    {
+      "path": "scripts/make_phase3c1_manifest.py",
+      "exists": true,
+      "bytes": 4638,
+      "sha256": "7d7be3d5dcdaa0ed5b5f541f1754200d38a2faa0de380cbe6a3d3628adf946b3"
+    },
+    {
+      "path": "scripts/phase3c_judging.py",
+      "exists": true,
+      "bytes": 27262,
+      "sha256": "006587b62b0203079b87d9d4606e437cd64f34850401c7d3a8634699a7ff722b"
+    },
+    {
+      "path": "scripts/content_store.py",
+      "exists": true,
+      "bytes": 12254,
+      "sha256": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f"
+    },
+    {
+      "path": "scripts/dense_metrics.py",
+      "exists": true,
+      "bytes": 9744,
+      "sha256": "22cfd433326fa3861a608afd1cc8e9db1c00d18933a2c4d6844c70b08670f1fc"
+    }
+  ],
+  "configs": [
+    {
+      "path": "configs/phase3c1_revision_prompt.md",
+      "exists": true,
+      "bytes": 5819,
+      "sha256": "acee2e071eb6286ee216ca3a20ee09573c97161ea541b293d9ae92897278843b"
+    },
+    {
+      "path": "configs/phase3c_judging.json",
+      "exists": true,
+      "bytes": 6258,
+      "sha256": "bf2a1bad5a12017d281df611e02caf7ca4cf89125a2e703c2ff768b399e6af12"
+    }
+  ],
+  "v31_qrels": [
+    {
+      "path": "data/eval_reviewed/v3_1/EVAL_MANIFEST_V31.json",
+      "bytes": 3677,
+      "sha256": "dee166c1124f4a974a9c4a1a518340501adfb79373188b5ded44532f913ca7b1"
+    },
+    {
+      "path": "data/eval_reviewed/v3_1/V31_CHANGES.md",
+      "bytes": 1865,
+      "sha256": "fc5e0699c3875eab870e691cc4ed6d88f91e2766a80448973b27bc4af5ad1aef"
+    },
+    {
+      "path": "data/eval_reviewed/v3_1/eval_dev.jsonl",
+      "bytes": 1442842,
+      "sha256": "c86b4151ad91ea096b57971e158e635769b2b40c497f35f1e86795cc6546f8a5"
+    },
+    {
+      "path": "data/eval_reviewed/v3_1/evidence_changes_v31.jsonl",
+      "bytes": 201880,
+      "sha256": "6a51673c819ba2eeb11ac0515977ac3128bb11f2802a76f76e68b3683de75f12"
+    },
+    {
+      "path": "data/eval_reviewed/v3_1/judged_pairs_v31.jsonl",
+      "bytes": 1055391,
+      "sha256": "e696f9ac8558f7dcaa526ef8aa1120c24f898b80312ecddfe339d19c2be2290c"
+    },
+    {
+      "path": "data/eval_reviewed/v3_1/label_transitions_v31.jsonl",
+      "bytes": 143396,
+      "sha256": "4f0bcb962830bee105b413b02f7dbf4368c7f802a9839eb75b6654796ad33f10"
+    }
+  ],
+  "review_records": [
+    {
+      "path": "data/phase3c/revision/out/rev_000.jsonl",
+      "bytes": 15796,
+      "sha256": "eafe5d2739ec4d3b95538d74cd20e4b08a139fb5e2bfbf676d9458ed6f5a3f64"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_001.jsonl",
+      "bytes": 7174,
+      "sha256": "c004bbf28f4721749222e02e5780d5dba77ef8844fcceec62c5aa00a33ad856d"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_002.jsonl",
+      "bytes": 25302,
+      "sha256": "d49ecdead968707cd4ed869d6e387f3e1beaa3d51e8ecac1b3026db2aac573e7"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_003.jsonl",
+      "bytes": 14312,
+      "sha256": "1aeabcece904d794b58edc643ea8637787a5d1fd1a2ccc8666f018f3021e8c9a"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_004.jsonl",
+      "bytes": 18790,
+      "sha256": "417c0150ef3b0cc6e2b1af8ed04700f260a064e20413154fc2de00cfc56eef29"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_005.jsonl",
+      "bytes": 24591,
+      "sha256": "bbdcaae8b4cd883c4f9f4490911baafe03ad4db84a9b38048046e805fdb2a765"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_006.jsonl",
+      "bytes": 19565,
+      "sha256": "bf5491ae417f88b34b5bd6f9ee844178e9629ff203774eb8f1b66733f0b0313b"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_007.jsonl",
+      "bytes": 9525,
+      "sha256": "48c79ef3f8f37bc76e8741cc1978bac6354008796d6c9c509a90acc7aae45b7a"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_008.jsonl",
+      "bytes": 19429,
+      "sha256": "2d31d03860524e97ef3a263c6dcbe8c3be302cbb03b4dc536db3b6e326666f7e"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_009.jsonl",
+      "bytes": 13356,
+      "sha256": "ad1cfa98f0b24f2406bfa470c44e071b44127f877f60a7d14d41974d0fa070e5"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_010.jsonl",
+      "bytes": 21351,
+      "sha256": "acf3cf0e185457cfaa5f3615afcd307f7bd110f4f52f81b873092c9d8dd606e2"
+    },
+    {
+      "path": "data/phase3c/revision/out/rev_011.jsonl",
+      "bytes": 15102,
+      "sha256": "63a90de4d151acab4808cd2a2237a92263d77f203d45d16ef7895c3cb59d74af"
+    }
+  ],
+  "edge_cases": {
+    "path": "data/phase3c/revision/edge_cases.json",
+    "exists": true,
+    "bytes": 2413,
+    "sha256": "8f3909cd8c375bcca51e370cab1a4e66074b1e4df2d24a8f96d38ba2aaa65bb9"
+  },
+  "control": [
+    {
+      "path": "data/phase3c/revision/control/out/open_ended.jsonl",
+      "bytes": 35600,
+      "sha256": "1d82c909798aad8d013ac7d731a14ae19bea8eba4152c5b2c483732593674afe"
+    }
+  ],
+  "results": [
+    {
+      "path": "results/phase3c/evaluation_v31.json",
+      "bytes": 127414,
+      "sha256": "45e519b89b9164dcf6181e4d147acb72063f99b45b74b43511ad2a4a9c78a5ec"
+    },
+    {
+      "path": "results/phase3c/phase3c1_smoke_test.json",
+      "bytes": 1615,
+      "sha256": "7eb347080d7548c5de497857376a3a7cc6b79746335ae2f470f435e48b834553"
+    },
+    {
+      "path": "results/phase3c/phase3c1_tables.json",
+      "bytes": 131320,
+      "sha256": "8c954acd2563db7be8aa9450f50faabde467d65fe25b69508265c0269166105d"
+    },
+    {
+      "path": "results/phase3c/per_query_v3_1_at10_bm25.jsonl",
+      "bytes": 166634,
+      "sha256": "685f48e2c58549cdc2b722885f672d23839c39c69c5c91e112736f976d59480b"
+    },
+    {
+      "path": "results/phase3c/per_query_v3_1_at10_dense.jsonl",
+      "bytes": 168379,
+      "sha256": "a35c7560c0637a6fb7606f484698513a4e0dc30f6aca8ed1336339cc0b49bcf2"
+    },
+    {
+      "path": "results/phase3c/per_query_v3_1_at10_hybrid.jsonl",
+      "bytes": 167332,
+      "sha256": "35b0524991b32e935cf3643ad7a1c94ec98c1263db8d7de130796c9d2d849d92"
+    },
+    {
+      "path": "results/phase3c/per_query_v3_1_pool_bm25.jsonl",
+      "bytes": 154829,
+      "sha256": "9592d6c31c6003e5728c68c4e2f622aae004ded43663bd098a6246d52f7066c1"
+    },
+    {
+      "path": "results/phase3c/per_query_v3_1_pool_dense.jsonl",
+      "bytes": 156659,
+      "sha256": "350253718f684a0274d35c0a4528752aa63c9a9ba0370241b43f9d34f54985a0"
+    },
+    {
+      "path": "results/phase3c/per_query_v3_1_pool_hybrid.jsonl",
+      "bytes": 155348,
+      "sha256": "159b52eeb76f10a483fa82dfa369cfa8b6e54ae2c15114caf5d2b715bcb92fe3"
+    }
+  ],
+  "reports": [
+    {
+      "path": "reports/PHASE3C_REVISION_REPORT.md",
+      "exists": true,
+      "bytes": 29522,
+      "sha256": "a23dee17338f7c002596ba7856ff7a345db7b8a3f2b629261c0a8a94ff7d3d0b"
+    },
+    {
+      "path": "reports/PHASE3C_REPORT.md",
+      "exists": true,
+      "bytes": 32633,
+      "sha256": "b57c37f557b97d510b31519cefa971f23555caad3bef841dc61b308c177dad68"
+    }
+  ]
+}

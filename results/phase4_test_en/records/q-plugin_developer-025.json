@@ -1,0 +1,513 @@
+{
+ "question_id": "q-plugin_developer-025",
+ "task_type": null,
+ "subtype": null,
+ "question": "I set up the Xiaoqi pet both in the page and as the desktop app, and the in-page one disappeared - is that the intended hand-off, and how do I get it back?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 91.398,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.643,
+    "encode_ms": 0.0,
+    "search_ms": 9.08
+   },
+   "dense": {
+    "retrieve_ms": 80.031,
+    "encode_ms": 58.408,
+    "search_ms": 21.48
+   },
+   "fusion_ms": 0.379,
+   "evidence_ms": 0.191,
+   "total_ms": 91.318
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "white-source/dsh-xiaoqi-pet",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-59cdf73f3c1def17",
+     "md_cap512-766f9b47a6fe52bb",
+     "md_cap512-4dcdb61fdfc3c8fc"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "piecuzwhynot/dsh-external-workers",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4c29d3c84cfa4874",
+     "md_cap512-35adc2c364b6367e"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "DevTarlow/dsh-background-swapper",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-667c3169075fc5cb",
+     "md_cap512-e59c72d4ba2f3df4"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "LXinH3RT/dsh-auto-relay",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-179d8144b5947ddd",
+     "md_cap512-b14c4e3b7bdaf76a",
+     "md_cap512-c3731fedb0e6e987"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "bauerelizabeth07139/dsh-pet-liangzi",
+    "rrf_score": 0.105654761905,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dff7a967c15e55de",
+     "md_cap512-9b1d92404db8040a",
+     "md_cap512-3e6a5593360963a0"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "KirinKylin-1/dsh-annotated-browser",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6c08719b2c0251d6"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "bauerelizabeth07139/dsh-pet-dafeiyu",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b7c6d0f134265cf3",
+     "md_cap512-998d0924aaa10dfc",
+     "md_cap512-721da1be7044eb02"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "chengyingshe/dsh-desktop-pet",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ccc5ffa219f43b5b"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "guanhaisen/dsh-agent-browser",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1ac8f5a287183011",
+     "md_cap512-85a10a9975bb3622",
+     "md_cap512-3262579b5193de71"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "gwsbhqt/dsh-insight",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fe609570206b3907",
+     "md_cap512-1fb9eeac98e42eda"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "white-source/dsh-xiaoqi-pet",
+   "chunk_id": "md_cap512-59cdf73f3c1def17",
+   "heading_path": "Xiaoqi Desk Pet",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/white-source/dsh-xiaoqi-pet/blob/HEAD/README.md#xiaoqi-desk-pet",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4741777f22945f317a16dcaa5f73e1f835592d60148430b93eb0d899c7f755f3",
+   "readme_path": "README.md",
+   "quote": "# Xiaoqi Desk Pet\n\nXiaoqi is a companion for DeepSeek Harness with two surfaces:\n\n- a frame-wide pet inside the DSH Web UI (all platforms), and\n- an always-on-top desktop pet outside the Harness window:\n  - macOS: native Swift app,\n  - Windows/Linux: Electron companion (source and build scripts included).\n\nBoth read the same live session state. The native pet is a separate always-on-top, transparent window; drag it anywhere and pin it. When it connects, the in-page pet hides so you do not see two Xiaoqis. Quit the native app and the in-page pet comes back.\n\n## What it does\n\n",
+   "full_chars": 581,
+   "sent_chars": 581,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "piecuzwhynot/dsh-external-workers",
+   "chunk_id": "md_cap512-4c29d3c84cfa4874",
+   "heading_path": "dsh-external-workers > Two jobs that should never have been yours",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/piecuzwhynot/dsh-external-workers/blob/HEAD/README.md#two-jobs-that-should-never-have-been-yours",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "45dd4b52747d3dd202852708c401593917cebda6276c60670c2cbb49a7b37aca",
+   "readme_path": "README.md",
+   "quote": "What is *not* automated yet, said plainly: noticing that a worker's own session compacted and re-briefing\nit is still a manual step today (`resume_external_job`, or a fresh packet). The plugin guarantees the\nstate is recoverable; it does not yet watch for the moment recovery is needed. And the shape of the\nrecovery is entirely up to how you set the lanes up — **the plugin moves the work and keeps the record;\nthe shared directory that makes one lane's work readable by another is something you point them at.**\nGive every lane the same project (or the same hand-off directory) as its working context and you get the\narrangement described above: not several agents comparing memories, but several agents reading one\nrecord.\n\nTwo things this does **not** buy, said plainly:\n\n- A worker's own long thread still compacts internally. Its artifacts and its packet survive on disk;\n  its recollection does not. The plugin keeps the handover durable, not the worker's mind.\n- A packet is only as good as what was put in it, and a worker cannot ask you a question. Small talk and\n  half-formed ideas belong in DSH, where you can be vague.\n\n",
+   "full_chars": 1134,
+   "sent_chars": 1134,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "DevTarlow/dsh-background-swapper",
+   "chunk_id": "md_cap512-667c3169075fc5cb",
+   "heading_path": "Background Swapper > Common questions",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/DevTarlow/dsh-background-swapper/blob/819ee767d55d2e4eeae8a6bb4208910155f62555/README.md#common-questions",
+   "citation_status": "pinned_commit",
+   "commit_sha": "819ee767d55d2e4eeae8a6bb4208910155f62555",
+   "readme_sha256": "5da7b5fe5e87d98fda316a1fed4430b2f9eebff12c7a111ef3590ab118893ddc",
+   "readme_path": "README.md",
+   "quote": "## Common questions\n\n**The photo is too faint, or too strong.** Use **Background opacity**. Lower\nshows more photo in the open page, higher makes that page more solid. At 100% the\nphoto only shows through the panels and the sidebar; with **Element opacity** and\n**Sidebar opacity** at 100% as well nothing shows at all, and the panel says so.\n\n**The interface is too see-through to read.** Raise **Element opacity**, or\n**Sidebar opacity** if it is the left column that is the problem. Either\nsolidifies its own layer without taking the photo off the page, so you no longer\nhave to choose between the two. The sliders fade different layers: **Background\nopacity** the page everything sits on, **Element opacity** the panels over it,\n**Sidebar opacity** the left column beside it.\n\n**Text is hard to read over the photo.** Set **Tint** to darken it, or **Blur** to\nsoften it. Both keep the effect; raising an opacity slider only hides more of the\nphoto behind that layer.\n\n**What do the presets change?** Only the three opacity sliders — the shipped\nones and anything you save. **Tint** and **Blur** stay exactly where you left\nthem, so trying a preset never undoes a tuned photo. **Solid** keeps the photo\nselected but hides it behind a fully opaque interface; **Turn off** clears the\nphoto instead. Both leave it in **Recent**, and one click brings it back.\n\n**I saved a look. Where did it go?** Into the preset row, beside **Wallpaper**,\n**Glass** and **Solid**, with a small × on its right to remove it. It is stored\nin `index.json` with the rest of your settings, so it is there in every browser\nand in the desktop app. Six is the most that are kept.\n\n**Why does the sidebar look darker than the rest?** Two see-through surfaces sit\nbehind the sidebar and only one behind the main area, so at the same slider\nsetting it always reads a little more solid. Lower **Sidebar opacity** to even\nthem up.\n\n**Does it work in another browser?** Yes. The library and the settings are stored\nwith the Harness, so any browser pointed at it sees the same thing.\n\n**Can each session have its own background?** No. One background applies to the\nwhole app.\n\n",
+   "full_chars": 2145,
+   "sent_chars": 2145,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "LXinH3RT/dsh-auto-relay",
+   "chunk_id": "md_cap512-179d8144b5947ddd",
+   "heading_path": "dsh-auto-relay > Settings",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/LXinH3RT/dsh-auto-relay/blob/HEAD/README.md#settings",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d51bd7dd538c61850cbc52b1d906cf1cb2af138cdf39b7e920a099b66b633c06",
+   "readme_path": "README.md",
+   "quote": "## Settings\n\nOpen **Settings → Plugins**, then open this plugin's page or its row: every field below is editable there and takes effect without a restart.\n\n| Field | Default | Meaning |\n| --- | --- | --- |\n| `enabled` | `true` | Master switch |\n| `thresholdPercent` | `50` | Occupancy percentage a compression must reach to count (1–100) |\n| `consecutiveCount` | `5` | Compressions in a row before handing off (1–50) |\n| `incrementTitle` | `true` | Continue the trailing number; start at 1 when there is none |\n| `separator` | `-` | Separator before that number, as in `test-3`; also used to append `1` |\n| `delaySeconds` | `1` | Delay before the task is delivered (1–3600) |\n| `defaultTitle` | `自动接力` | Title used when the current one has none (or increment is off) |\n| `promptTemplate` | see below | Prompt delivered to the continuation session |\n| `ignoreSubagents` | `true` | Ignore subagent sessions |\n| `oncePerSession` | `true` | At most one hand-off per session |\n| `compressTools` | `compress,mcp__bili__compress` | Tool names that count as a compression |\n| `persistCounter` | `false` | Write counters to local storage so a restart resumes them |\n| `switchToRelay` | `true` | Show the relay session as soon as it starts |\n| `archiveOldSession` | `true` | Archive the session that handed off |\n\nThe page groups the fields by purpose (when to relay, the continuation session, the title, counting and detection). An emptied number field falls back to the default; an out-of-range value is clamped on save; a checkbox applies at once; the prompt box keeps its newlines.\n\n`promptTemplate` preserves newlines and accepts `{sessionId}`, `{count}`, `{percent}`, `{threshold}` and `{title}`; unknown placeholders stay literal. With both follow switches on, the plugin appends one marker line to the delivered prompt (`[dsh-auto-relay] from=… open=1 archive=1`) for the browser half to read; it does not change how the model reads the task, and it is absent when both switches are off.\n\n",
+   "full_chars": 1987,
+   "sent_chars": 1987,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "bauerelizabeth07139/dsh-pet-liangzi",
+   "chunk_id": "md_cap512-dff7a967c15e55de",
+   "heading_path": "梁子 · Desktop Pet · Liangzi Desktop Pet > Troubleshooting",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bauerelizabeth07139/dsh-pet-liangzi/blob/d9f44f3555559ce7e644e2081d5ff90737dc1156/README.md#troubleshooting",
+   "citation_status": "pinned_commit",
+   "commit_sha": "d9f44f3555559ce7e644e2081d5ff90737dc1156",
+   "readme_sha256": "4cb406dd0ccb4b72b377903cf8987049ab304223bf179ee4f053e7850c21ada7",
+   "readme_path": "README.md",
+   "quote": "## Troubleshooting\n\n| Symptom | Fix |\n|---|---|\n| No character appears | Check **Settings → 桌宠 · 梁子 → 显示桌宠** is on, and that the bundle is enabled on the Plugins page. |\n| Character is there, silent | Click the **🔈 点一下开启声音** chip, or click anywhere in the page once. |\n| It never speaks | 主动搭话 controls unprompted lines; clicking it always speaks. Check 对话语音 and its volume. |\n| No music | 背景音乐 is **off** by default — turn it on in the settings page. |\n| It vanished after a window resize | Drag it back; it is clamped into the window rather than lost. |\n| Both pets overlap | Drag one aside. Each remembers where you put it. |\n| Nothing in the settings page | The Host half is not mounted — reinstall or re-enable the bundle. |\n\nIf a pet fails to render at all, the browser half posts a report that you can read back with:\n\n```sh\ncurl http://127.0.0.1:19387/api/dsh-pet-liangzi/diag\n```\n\n## Companion plugin\n\n| Pet | Role | Repository |\n|---|---|---|\n| 梁子 | 父亲 | this one |\n| 大肥鱼 | 女儿 | [dsh-pet-dafeiyu](https://github.com/bauerelizabeth07139/dsh-pet-dafeiyu) |\n\nInstall both to get the family link. Each is complete and independent on its own.\n\n",
+   "full_chars": 1149,
+   "sent_chars": 1149,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 23,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 1,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1792,
+  "prompt_tokens": 2465,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-721da1be7044eb02",
+   "repo": "bauerelizabeth07139/dsh-pet-dafeiyu",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-3e6a5593360963a0"
+  },
+  {
+   "chunk_id": "md_cap512-6c08719b2c0251d6",
+   "repo": "KirinKylin-1/dsh-annotated-browser",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b7c6d0f134265cf3",
+   "repo": "bauerelizabeth07139/dsh-pet-dafeiyu",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ccc5ffa219f43b5b",
+   "repo": "chengyingshe/dsh-desktop-pet",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1ac8f5a287183011",
+   "repo": "guanhaisen/dsh-agent-browser",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-fe609570206b3907",
+   "repo": "gwsbhqt/dsh-insight",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-766f9b47a6fe52bb",
+   "repo": "white-source/dsh-xiaoqi-pet",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-35adc2c364b6367e",
+   "repo": "piecuzwhynot/dsh-external-workers",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] white-source/dsh-xiaoqi-pet — Xiaoqi Desk Pet\n# Xiaoqi Desk Pet\n\nXiaoqi is a companion for DeepSeek Harness with two surfaces:\n\n- a frame-wide pet inside the DSH Web UI (all platforms), and\n- an always-on-top desktop pet outside the Harness window:\n  - macOS: native Swift app,\n  - Windows/Linux: Electron companion (source and build scripts included).\n\nBoth read the same live session state. The native pet is a separate always-on-top, transparent window; drag it anywhere and pin it. When it connects, the in-page pet hides so you do not see two Xiaoqis. Quit the native app and the in-page pet comes back.\n\n## What it does\n\n\n\n[2] piecuzwhynot/dsh-external-workers — dsh-external-workers > Two jobs that should never have been yours\nWhat is *not* automated yet, said plainly: noticing that a worker's own session compacted and re-briefing\nit is still a manual step today (`resume_external_job`, or a fresh packet). The plugin guarantees the\nstate is recoverable; it does not yet watch for the moment recovery is needed. And the shape of the\nrecovery is entirely up to how you set the lanes up — **the plugin moves the work and keeps the record;\nthe shared directory that makes one lane's work readable by another is something you point them at.**\nGive every lane the same project (or the same hand-off directory) as its working context and you get the\narrangement described above: not several agents comparing memories, but several agents reading one\nrecord.\n\nTwo things this does **not** buy, said plainly:\n\n- A worker's own long thread still compacts internally. Its artifacts and its packet survive on disk;\n  its recollection does not. The plugin keeps the handover durable, not the worker's mind.\n- A packet is only as good as what was put in it, and a worker cannot ask you a question. Small talk and\n  half-formed ideas belong in DSH, where you can be vague.\n\n\n\n[3] DevTarlow/dsh-background-swapper — Background Swapper > Common questions\n## Common questions\n\n**The photo is too faint, or too strong.** Use **Background opacity**. Lower\nshows more photo in the open page, higher makes that page more solid. At 100% the\nphoto only shows through the panels and the sidebar; with **Element opacity** and\n**Sidebar opacity** at 100% as well nothing shows at all, and the panel says so.\n\n**The interface is too see-through to read.** Raise **Element opacity**, or\n**Sidebar opacity** if it is the left column that is the problem. Either\nsolidifies its own layer without taking the photo off the page, so you no longer\nhave to choose between the two. The sliders fade different layers: **Background\nopacity** the page everything sits on, **Element opacity** the panels over it,\n**Sidebar opacity** the left column beside it.\n\n**Text is hard to read over the photo.** Set **Tint** to darken it, or **Blur** to\nsoften it. Both keep the effect; raising an opacity slider only hides more of the\nphoto behind that layer.\n\n**What do the presets change?** Only the three opacity sliders — the shipped\nones and anything you save. **Tint** and **Blur** stay exactly where you left\nthem, so trying a preset never undoes a tuned photo. **Solid** keeps the photo\nselected but hides it behind a fully opaque interface; **Turn off** clears the\nphoto instead. Both leave it in **Recent**, and one click brings it back.\n\n**I saved a look. Where did it go?** Into the preset row, beside **Wallpaper**,\n**Glass** and **Solid**, with a small × on its right to remove it. It is stored\nin `index.json` with the rest of your settings, so it is there in every browser\nand in the desktop app. Six is the most that are kept.\n\n**Why does the sidebar look darker than the rest?** Two see-through surfaces sit\nbehind the sidebar and only one behind the main area, so at the same slider\nsetting it always reads a little more solid. Lower **Sidebar opacity** to even\nthem up.\n\n**Does it work in another browser?** Yes. The library and the settings are stored\nwith the Harness, so any browser pointed at it sees the same thing.\n\n**Can each session have its own background?** No. One background applies to the\nwhole app.\n\n\n\n[4] LXinH3RT/dsh-auto-relay — dsh-auto-relay > Settings\n## Settings\n\nOpen **Settings → Plugins**, then open this plugin's page or its row: every field below is editable there and takes effect without a restart.\n\n| Field | Default | Meaning |\n| --- | --- | --- |\n| `enabled` | `true` | Master switch |\n| `thresholdPercent` | `50` | Occupancy percentage a compression must reach to count (1–100) |\n| `consecutiveCount` | `5` | Compressions in a row before handing off (1–50) |\n| `incrementTitle` | `true` | Continue the trailing number; start at 1 when there is none |\n| `separator` | `-` | Separator before that number, as in `test-3`; also used to append `1` |\n| `delaySeconds` | `1` | Delay before the task is delivered (1–3600) |\n| `defaultTitle` | `自动接力` | Title used when the current one has none (or increment is off) |\n| `promptTemplate` | see below | Prompt delivered to the continuation session |\n| `ignoreSubagents` | `true` | Ignore subagent sessions |\n| `oncePerSession` | `true` | At most one hand-off per session |\n| `compressTools` | `compress,mcp__bili__compress` | Tool names that count as a compression |\n| `persistCounter` | `false` | Write counters to local storage so a restart resumes them |\n| `switchToRelay` | `true` | Show the relay session as soon as it starts |\n| `archiveOldSession` | `true` | Archive the session that handed off |\n\nThe page groups the fields by purpose (when to relay, the continuation session, the title, counting and detection). An emptied number field falls back to the default; an out-of-range value is clamped on save; a checkbox applies at once; the prompt box keeps its newlines.\n\n`promptTemplate` preserves newlines and accepts `{sessionId}`, `{count}`, `{percent}`, `{threshold}` and `{title}`; unknown placeholders stay literal. With both follow switches on, the plugin appends one marker line to the delivered prompt (`[dsh-auto-relay] from=… open=1 archive=1`) for the browser half to read; it does not change how the model reads the task, and it is absent when both switches are off.\n\n\n\n[5] bauerelizabeth07139/dsh-pet-liangzi — 梁子 · Desktop Pet · Liangzi Desktop Pet > Troubleshooting\n## Troubleshooting\n\n| Symptom | Fix |\n|---|---|\n| No character appears | Check **Settings → 桌宠 · 梁子 → 显示桌宠** is on, and that the bundle is enabled on the Plugins page. |\n| Character is there, silent | Click the **🔈 点一下开启声音** chip, or click anywhere in the page once. |\n| It never speaks | 主动搭话 controls unprompted lines; clicking it always speaks. Check 对话语音 and its volume. |\n| No music | 背景音乐 is **off** by default — turn it on in the settings page. |\n| It vanished after a window resize | Drag it back; it is clamped into the window rather than lost. |\n| Both pets overlap | Drag one aside. Each remembers where you put it. |\n| Nothing in the settings page | The Host half is not mounted — reinstall or re-enable the bundle. |\n\nIf a pet fails to render at all, the browser half posts a report that you can read back with:\n\n```sh\ncurl http://127.0.0.1:19387/api/dsh-pet-liangzi/diag\n```\n\n## Companion plugin\n\n| Pet | Role | Repository |\n|---|---|---|\n| 梁子 | 父亲 | this one |\n| 大肥鱼 | 女儿 | [dsh-pet-dafeiyu](https://github.com/bauerelizabeth07139/dsh-pet-dafeiyu) |\n\nInstall both to get the family link. Each is complete and independent on its own.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I set up the Xiaoqi pet both in the page and as the desktop app, and the in-page one disappeared - is that the intended hand-off, and how do I get it back?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2465
+ },
+ "generation": {
+  "text": "Yes, the disappearance of the in-page pet is the intended behavior when the native desktop app connects. According to the Xiaoqi Desk Pet documentation, when the native app connects, the in-page pet hides so you do not see two Xiaoqis [1]. To get the in-page pet back, you must quit the native desktop app; doing so causes the in-page pet to reappear [1].",
+  "raw_text": "Yes, the disappearance of the in-page pet is the intended behavior when the native desktop app connects. According to the Xiaoqi Desk Pet documentation, when the native app connects, the in-page pet hides so you do not see two Xiaoqis [1]. To get the in-page pet back, you must quit the native desktop app; doing so causes the in-page pet to reappear [1].",
+  "thinking": "",
+  "prompt_tokens": 2465,
+  "completion_tokens": 82,
+  "ttft_ms": 1292.21,
+  "generation_ms": 8864.79,
+  "decode_ms": 7572.58,
+  "tokens_per_sec": 10.83,
+  "tokens_per_sec_incl_prefill": 9.25,
+  "finish_reason": "stop"
+ },
+ "answer": "Yes, the disappearance of the in-page pet is the intended behavior when the native desktop app connects. According to the Xiaoqi Desk Pet documentation, when the native app connects, the in-page pet hides so you do not see two Xiaoqis [1]. To get the in-page pet back, you must quit the native desktop app; doing so causes the in-page pet to reappear [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "white-source/dsh-xiaoqi-pet",
+   "chunk_id": "md_cap512-59cdf73f3c1def17",
+   "heading_path": "Xiaoqi Desk Pet",
+   "url": "https://github.com/white-source/dsh-xiaoqi-pet/blob/HEAD/README.md#xiaoqi-desk-pet",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "piecuzwhynot/dsh-external-workers",
+   "chunk_id": "md_cap512-4c29d3c84cfa4874",
+   "heading_path": "dsh-external-workers > Two jobs that should never have been yours",
+   "url": "https://github.com/piecuzwhynot/dsh-external-workers/blob/HEAD/README.md#two-jobs-that-should-never-have-been-yours",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "DevTarlow/dsh-background-swapper",
+   "chunk_id": "md_cap512-667c3169075fc5cb",
+   "heading_path": "Background Swapper > Common questions",
+   "url": "https://github.com/DevTarlow/dsh-background-swapper/blob/819ee767d55d2e4eeae8a6bb4208910155f62555/README.md#common-questions",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "LXinH3RT/dsh-auto-relay",
+   "chunk_id": "md_cap512-179d8144b5947ddd",
+   "heading_path": "dsh-auto-relay > Settings",
+   "url": "https://github.com/LXinH3RT/dsh-auto-relay/blob/HEAD/README.md#settings",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "bauerelizabeth07139/dsh-pet-liangzi",
+   "chunk_id": "md_cap512-dff7a967c15e55de",
+   "heading_path": "梁子 · Desktop Pet · Liangzi Desktop Pet > Troubleshooting",
+   "url": "https://github.com/bauerelizabeth07139/dsh-pet-liangzi/blob/d9f44f3555559ce7e644e2081d5ff90737dc1156/README.md#troubleshooting",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "white-source/dsh-xiaoqi-pet",
+    "chunk_id": "md_cap512-59cdf73f3c1def17",
+    "heading_path": "Xiaoqi Desk Pet",
+    "citation_status": "head_only",
+    "url": "https://github.com/white-source/dsh-xiaoqi-pet/blob/HEAD/README.md#xiaoqi-desk-pet"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "Yes, the disappearance of the in-page pet is the intended behavior when the native desktop app connects.",
+   "To get the in-page pet back, you must quit the native desktop app;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 91.398,
+  "evidence_ms": 62.38,
+  "generation_ms": 8864.79,
+  "ttft_ms": 1292.21,
+  "end_to_end_ms": 9018.57,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:33:51Z",
+   "generation_ms": 8869.9,
+   "finish_reason": "stop",
+   "completion_tokens": 82
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:33:51Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:33:51Z"
+ }
+}

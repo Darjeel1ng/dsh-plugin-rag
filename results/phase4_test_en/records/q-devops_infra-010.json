@@ -1,0 +1,524 @@
+{
+ "question_id": "q-devops_infra-010",
+ "task_type": null,
+ "subtype": null,
+ "question": "I need something that lives outside the pnpm → sh → node process tree so it can notice the web server dying, restart it, and pick up sessions that were interrupted mid-turn, running as a systemd user unit.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 92.489,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.923,
+    "encode_ms": 0.0,
+    "search_ms": 10.074
+   },
+   "dense": {
+    "retrieve_ms": 79.136,
+    "encode_ms": 57.436,
+    "search_ms": 21.642
+   },
+   "fusion_ms": 0.537,
+   "evidence_ms": 0.281,
+   "total_ms": 92.327
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "edusrez/dsh-smart-restart",
+    "rrf_score": 0.16862170088,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4305225695f26e40",
+     "md_cap512-030eaccfe0487f7f",
+     "md_cap512-65d8f4560b5d6cd1"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "JoblessJoe/dsh-restart-anywhere",
+    "rrf_score": 0.165909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-51129a5d73b6d358",
+     "md_cap512-1580404e5c20b8e0",
+     "md_cap512-01d8776ae4fcf9ba"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "androidly/dsh-restart-control",
+    "rrf_score": 0.140625,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4852872c67d5fe44",
+     "md_cap512-0ef3154d385fb9fc",
+     "md_cap512-d4b7c68368ca037f"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "ddtcorex/dsh-maestro-core",
+    "rrf_score": 0.119047619048,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9f9adbc75a968245",
+     "md_cap512-47fd5125fb2e11df",
+     "md_cap512-5cf51dad4c5d6c6c"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "mkpoli/dsh-continue-all",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-351f369b99239418",
+     "md_cap512-abb50b92232bf741"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "davidgereb/dsh-plugin-watchdog",
+    "rrf_score": 0.112048192771,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-13c0bec902bf7e88",
+     "md_cap512-6ec871c2e07680e7",
+     "md_cap512-d8c7954812602cf9"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "StvLi/dsh-phoenix",
+    "rrf_score": 0.110197368421,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-96afa0373fe829f2",
+     "md_cap512-bf7289e89b16214d",
+     "md_cap512-a293fec4d4d4d1c1"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "7starsseeker/dsh-task-anchor",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5e7e09c60a844e33",
+     "md_cap512-b9c7dd0c9671a817",
+     "md_cap512-b41616c14ca1252e"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "sadkga/dsh-restart-handoff",
+    "rrf_score": 0.094696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-eb0e5fe92887fb31",
+     "md_cap512-e56bc4d57e3915da",
+     "md_cap512-0e5a20af0160770f"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "windwhiterain/dsh-office",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-726b3181b5de5f17",
+     "md_cap512-194d2fc50faad2d7",
+     "md_cap512-9cec785291dbff77"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "edusrez/dsh-smart-restart",
+   "chunk_id": "md_cap512-4305225695f26e40",
+   "heading_path": "dsh-smart-restart > Overview",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/edusrez/dsh-smart-restart/blob/HEAD/README.md#overview",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "f7b3eadf785547867bd74cb5b7a37ccb9f01299a6b41dac01c6ffe7039c8e381",
+   "readme_path": "README.md",
+   "quote": "## Overview\n\nA long-lived DSH instance restarts for many reasons: the agent installs or reconfigures a plugin and triggers a reboot, the host machine reboots, or the service is restarted under **systemd**. After any such restart the agent is up and running again, but it has **no idea that anything happened** — the previous session is gone. Today, the only way to get the agent to pick back up is for the user to tell it, usually with something like *\"you restarted\"*.\n\n`dsh-smart-restart` closes that gap. It detects the restart itself and wakes the main agent at boot with a short, self-contained notice describing what happened, so the agent decides whether to resume interrupted work, note the downtime, or simply acknowledge — no user prompt needed.\n\n**New in v0.3.0**, the plugin also covers the *unplanned* restart of an **active agent**. It tracks the last active session and, on shutdown (`SIGTERM`/`SIGINT`), persists a `shutdown-notice.json`; on boot it pins the notice back to that session (when it was active within `shutdownGraceMs`). So a plain `systemctl restart` the agent ran — or a restart that happened while an agent was mid-task — is auto-notified without the user prompting. v0.2.0 let the main agent *cause* restarts: the `smart_restart` tool records the calling session and restarts DSH through systemd, returning the notice to that exact session.\n\n",
+   "full_chars": 1375,
+   "sent_chars": 1375,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "JoblessJoe/dsh-restart-anywhere",
+   "chunk_id": "md_cap512-51129a5d73b6d358",
+   "heading_path": "How it works",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JoblessJoe/dsh-restart-anywhere/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ac73579ebf4ebc8a0016bcf695dd61d20e25d8d8de3eab92caf8c08bd2d4e1dc",
+   "readme_path": "README.md",
+   "quote": "## How it works\n\n1. **Graceful shutdown.** The plugin calls dsh's own exit hook (`ctx.appExit`). Every plugin tears down exactly as on a normal quit, and sessions are flushed.\n2. **The process becomes the new dsh.**\n   - **Linux / macOS, Node ≥ 22.15:** [`process.execve()`](https://nodejs.org/api/process.html#processexecvefile-args-env) swaps the process image for a fresh dsh with the same command line, environment and stdio. The PID doesn't change, and nothing is left behind.\n   - **Windows / older Node:** the process stays alive as a small wrapper and starts the fresh dsh as its child. Later restarts reuse the same wrapper, so there's never more than one.\n   - **systemd:** systemd restarts the unit itself, via a one-second transient timer, so the HTTP reply reaches your browser first.\n3. **The page reloads.** The browser polls until a server with a new boot ID answers, then reloads. That works however fast or slow the restart is.\n\nDetails that make it hold up:\n\n- **`--port 0`:** a random port is pinned on restart, so the page finds dsh again.\n- **No browser-tab spam:** `--no-open` is added on relaunch.\n- **Double clicks:** a second request while a restart is running gets `409`.\n\n## Install\n\nInto your dsh **web profile** (`web` below is the profile name; use whichever profile backs your web GUI). From a source checkout, use `pnpm dsh` instead of `npx @deepseek-ai/dsh`:\n\n```bash\nnpx @deepseek-ai/dsh plugin --profile web add dsh-restart-anywhere\n```\n\nThis installs the package into the profile and adds it to `dsh.profile.bundles`. Reload the browser tab, and **Restart dsh** shows up above **Settings**. If it doesn't, restart dsh one last time the old way. From then on, the button does it.\n\nRequires dsh 0.2.0 or newer and Node 20+. There's no build step and no runtime npm dependencies.\n\n",
+   "full_chars": 1815,
+   "sent_chars": 1815,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "androidly/dsh-restart-control",
+   "chunk_id": "md_cap512-4852872c67d5fe44",
+   "heading_path": "dsh-restart-control",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/androidly/dsh-restart-control/blob/ffeb4f8bb4f758b434ceabd9d1412df15eeb7610/README.md#dsh-restart-control",
+   "citation_status": "pinned_commit",
+   "commit_sha": "ffeb4f8bb4f758b434ceabd9d1412df15eeb7610",
+   "readme_sha256": "bd531ccf0a4956cca577434b23a332ce80138eb84652534c9c0b4759be483251",
+   "readme_path": "README.md",
+   "quote": "# dsh-restart-control\n\nA DSH Web plugin that restarts the running host from the sidebar, and keeps reporting until a new process answers.\n\n## What it does\n\n- **A control at the sidebar foot.** One click arms it (`Click again to restart`), a second click sends the request. Arming expires after five seconds.\n- **The host exits through its own graceful path.** The plugin calls the launcher's `appExit` (`ctx.get('appExit')`), so the Cordis fiber tree disposes before the process leaves — it does not kill the process outright.\n- **A supervisor boots the replacement.** systemd (`INVOCATION_ID`), Kubernetes (`KUBERNETES_SERVICE_HOST`) and Docker (`/.dockerenv`) are detected; when one is present the plugin only exits and lets it restart the unit/container. With no supervisor detected, the plugin starts a detached successor itself: a shell waits two seconds for the port to be released, then `exec`s the same executable and arguments with the same cwd and environment.\n- **A frame-wide notice follows the restart.** A bottom-right card reports `Restarting…`, then `Restarted` or the failure reason, with `Reload page` / `Retry` / `Dismiss`. The attempt is stored in `localStorage`, so it survives the shell remounting during the reconnect, a page reload, and a second tab opened by the restarted process.\n- **Completion is verified by pid, not by the response.** The client reads the host pid before the request, then polls until a *different* pid answers. A dying process that still answers can never be reported as the successor. The poll gives up after 120 seconds and says so.\n\n## Requirements\n\n- DSH with the Web app (`dsh web`), version `0.2.x`.\n- The plugin needs the `webServer` and `connection` services, which the shipped Web composition provides.\n- Restarting only makes sense when something can start the host again: a supervisor, or the plugin's own relaunch path.\n\n",
+   "full_chars": 1881,
+   "sent_chars": 1881,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "ddtcorex/dsh-maestro-core",
+   "chunk_id": "md_cap512-9f9adbc75a968245",
+   "heading_path": "dsh-maestro-core",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ddtcorex/dsh-maestro-core/blob/81a104b7f2e8e267e35423bf1ce567014e100eab/README.md#dsh-maestro-core",
+   "citation_status": "pinned_commit",
+   "commit_sha": "81a104b7f2e8e267e35423bf1ce567014e100eab",
+   "readme_sha256": "148832bdc9feaf1533907e82fd69534d1938edaadf43f8275add3066cb979ff1",
+   "readme_path": "README.md",
+   "quote": "# dsh-maestro-core\n\nSupervisor for DSH Web resilience — **Phase 1 Guard & Report + Phase 3 Auto-Resume & Auto-Reload** — together with the settings store, the Maestro settings card, the tool guard and the harness-to-harness sync engine that used to be four separate packages.\n\nRuns **outside** the `pnpm → sh → node` tree (systemd daemon) to survive tree crashes, plus **inside** `dsh web` as a host+client Cordis plugin to auto-resume interrupted sessions and auto-reload the browser after restart.\n\n- **Daemon:** Polls `:3080` every 3s, restarts on crash (`debounce 60s`, `flock` lock), writes `report-<ts>.md` (health + `git diff` + log tail), and notifies via Telegram (loose, never blocks).\n- **Host plugin:** `runAutoResume()` 8s after boot — `findInterrupted` (tail 100) + `findDanglingOpenTurns` (full scan for recent sessions) within `autoResumeWithin` (default 5m) → `agents.resume({resumeSessionId, agentOptions: {provider,model}})` recovered from `request/context` → `followup('continue')`. Loopback RPC `POST /dsh-maestro-supervisor-resume/{scan,resume}` (reachable from loopback; `connection.isLoopback` reports it) for the daemon (`resumeViaRpc`).\n- **Client plugin:** Hybrid auto-reload — `fetch HEAD /` polling 1s on `offline`/`WebSocket close`/`visibilitychange` → `200` → `location.reload()`. Served as a `window.__ModuleLoader__.load` bundle registered through `dsh.client` and fetched from the per-boot combined URL `plugins/??@ddtcorex/dsh-maestro-core/client.js&rev=<hash>` that the root HTML boot payload lists.\n\n",
+   "full_chars": 1537,
+   "sent_chars": 1537,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "StvLi/dsh-phoenix",
+   "chunk_id": "md_cap512-96afa0373fe829f2",
+   "heading_path": "🐦 dsh-phoenix > 📦 Requirements",
+   "repo_rank": 7,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/StvLi/dsh-phoenix/blob/HEAD/README.md#requirements",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "622be1778845ff37a90d7eb03bb0818d64c063d7bc070fcd51372e4a5c0b4ae2",
+   "readme_path": "README.md",
+   "quote": "## 📦 Requirements\n\n> [!WARNING]\n> **The graceful-restart feature requires dsh to run as a `systemd --user` service** (default unit `dsh-web`). On other setups — macOS, containers without systemd, or `pnpm run dev:web` — the restart is the one feature that cannot work. On those, either set `DSH_PHOENIX_RESTART_CMD` to a command that restarts your dsh process, or accept that only **client auto-reconnect** and **goal re-arm** are active. The plugin detects this at startup and logs `graceful restart DISABLED` so it never *silently* fails.\n\n- A DeepSeek Harness `dsh` installation whose Web runs as a **systemd --user service** (default unit `dsh-web`).\n- Node `>= 22`.\n- **Zero external dependencies** — the plugin uses only dsh's own runtime services (`timer`, `webServer`, `agents`, `goals`, `shell`).\n\n",
+   "full_chars": 807,
+   "sent_chars": 807,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 29,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 29,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1873,
+  "prompt_tokens": 2526,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-351f369b99239418",
+   "repo": "mkpoli/dsh-continue-all",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-13c0bec902bf7e88",
+   "repo": "davidgereb/dsh-plugin-watchdog",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5e7e09c60a844e33",
+   "repo": "7starsseeker/dsh-task-anchor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-eb0e5fe92887fb31",
+   "repo": "sadkga/dsh-restart-handoff",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-726b3181b5de5f17",
+   "repo": "windwhiterain/dsh-office",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-030eaccfe0487f7f",
+   "repo": "edusrez/dsh-smart-restart",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1580404e5c20b8e0",
+   "repo": "JoblessJoe/dsh-restart-anywhere",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] edusrez/dsh-smart-restart — dsh-smart-restart > Overview\n## Overview\n\nA long-lived DSH instance restarts for many reasons: the agent installs or reconfigures a plugin and triggers a reboot, the host machine reboots, or the service is restarted under **systemd**. After any such restart the agent is up and running again, but it has **no idea that anything happened** — the previous session is gone. Today, the only way to get the agent to pick back up is for the user to tell it, usually with something like *\"you restarted\"*.\n\n`dsh-smart-restart` closes that gap. It detects the restart itself and wakes the main agent at boot with a short, self-contained notice describing what happened, so the agent decides whether to resume interrupted work, note the downtime, or simply acknowledge — no user prompt needed.\n\n**New in v0.3.0**, the plugin also covers the *unplanned* restart of an **active agent**. It tracks the last active session and, on shutdown (`SIGTERM`/`SIGINT`), persists a `shutdown-notice.json`; on boot it pins the notice back to that session (when it was active within `shutdownGraceMs`). So a plain `systemctl restart` the agent ran — or a restart that happened while an agent was mid-task — is auto-notified without the user prompting. v0.2.0 let the main agent *cause* restarts: the `smart_restart` tool records the calling session and restarts DSH through systemd, returning the notice to that exact session.\n\n\n\n[2] JoblessJoe/dsh-restart-anywhere — How it works\n## How it works\n\n1. **Graceful shutdown.** The plugin calls dsh's own exit hook (`ctx.appExit`). Every plugin tears down exactly as on a normal quit, and sessions are flushed.\n2. **The process becomes the new dsh.**\n   - **Linux / macOS, Node ≥ 22.15:** [`process.execve()`](https://nodejs.org/api/process.html#processexecvefile-args-env) swaps the process image for a fresh dsh with the same command line, environment and stdio. The PID doesn't change, and nothing is left behind.\n   - **Windows / older Node:** the process stays alive as a small wrapper and starts the fresh dsh as its child. Later restarts reuse the same wrapper, so there's never more than one.\n   - **systemd:** systemd restarts the unit itself, via a one-second transient timer, so the HTTP reply reaches your browser first.\n3. **The page reloads.** The browser polls until a server with a new boot ID answers, then reloads. That works however fast or slow the restart is.\n\nDetails that make it hold up:\n\n- **`--port 0`:** a random port is pinned on restart, so the page finds dsh again.\n- **No browser-tab spam:** `--no-open` is added on relaunch.\n- **Double clicks:** a second request while a restart is running gets `409`.\n\n## Install\n\nInto your dsh **web profile** (`web` below is the profile name; use whichever profile backs your web GUI). From a source checkout, use `pnpm dsh` instead of `npx @deepseek-ai/dsh`:\n\n```bash\nnpx @deepseek-ai/dsh plugin --profile web add dsh-restart-anywhere\n```\n\nThis installs the package into the profile and adds it to `dsh.profile.bundles`. Reload the browser tab, and **Restart dsh** shows up above **Settings**. If it doesn't, restart dsh one last time the old way. From then on, the button does it.\n\nRequires dsh 0.2.0 or newer and Node 20+. There's no build step and no runtime npm dependencies.\n\n\n\n[3] androidly/dsh-restart-control — dsh-restart-control\n# dsh-restart-control\n\nA DSH Web plugin that restarts the running host from the sidebar, and keeps reporting until a new process answers.\n\n## What it does\n\n- **A control at the sidebar foot.** One click arms it (`Click again to restart`), a second click sends the request. Arming expires after five seconds.\n- **The host exits through its own graceful path.** The plugin calls the launcher's `appExit` (`ctx.get('appExit')`), so the Cordis fiber tree disposes before the process leaves — it does not kill the process outright.\n- **A supervisor boots the replacement.** systemd (`INVOCATION_ID`), Kubernetes (`KUBERNETES_SERVICE_HOST`) and Docker (`/.dockerenv`) are detected; when one is present the plugin only exits and lets it restart the unit/container. With no supervisor detected, the plugin starts a detached successor itself: a shell waits two seconds for the port to be released, then `exec`s the same executable and arguments with the same cwd and environment.\n- **A frame-wide notice follows the restart.** A bottom-right card reports `Restarting…`, then `Restarted` or the failure reason, with `Reload page` / `Retry` / `Dismiss`. The attempt is stored in `localStorage`, so it survives the shell remounting during the reconnect, a page reload, and a second tab opened by the restarted process.\n- **Completion is verified by pid, not by the response.** The client reads the host pid before the request, then polls until a *different* pid answers. A dying process that still answers can never be reported as the successor. The poll gives up after 120 seconds and says so.\n\n## Requirements\n\n- DSH with the Web app (`dsh web`), version `0.2.x`.\n- The plugin needs the `webServer` and `connection` services, which the shipped Web composition provides.\n- Restarting only makes sense when something can start the host again: a supervisor, or the plugin's own relaunch path.\n\n\n\n[4] ddtcorex/dsh-maestro-core — dsh-maestro-core\n# dsh-maestro-core\n\nSupervisor for DSH Web resilience — **Phase 1 Guard & Report + Phase 3 Auto-Resume & Auto-Reload** — together with the settings store, the Maestro settings card, the tool guard and the harness-to-harness sync engine that used to be four separate packages.\n\nRuns **outside** the `pnpm → sh → node` tree (systemd daemon) to survive tree crashes, plus **inside** `dsh web` as a host+client Cordis plugin to auto-resume interrupted sessions and auto-reload the browser after restart.\n\n- **Daemon:** Polls `:3080` every 3s, restarts on crash (`debounce 60s`, `flock` lock), writes `report-<ts>.md` (health + `git diff` + log tail), and notifies via Telegram (loose, never blocks).\n- **Host plugin:** `runAutoResume()` 8s after boot — `findInterrupted` (tail 100) + `findDanglingOpenTurns` (full scan for recent sessions) within `autoResumeWithin` (default 5m) → `agents.resume({resumeSessionId, agentOptions: {provider,model}})` recovered from `request/context` → `followup('continue')`. Loopback RPC `POST /dsh-maestro-supervisor-resume/{scan,resume}` (reachable from loopback; `connection.isLoopback` reports it) for the daemon (`resumeViaRpc`).\n- **Client plugin:** Hybrid auto-reload — `fetch HEAD /` polling 1s on `offline`/`WebSocket close`/`visibilitychange` → `200` → `location.reload()`. Served as a `window.__ModuleLoader__.load` bundle registered through `dsh.client` and fetched from the per-boot combined URL `plugins/??@ddtcorex/dsh-maestro-core/client.js&rev=<hash>` that the root HTML boot payload lists.\n\n\n\n[5] StvLi/dsh-phoenix — 🐦 dsh-phoenix > 📦 Requirements\n## 📦 Requirements\n\n> [!WARNING]\n> **The graceful-restart feature requires dsh to run as a `systemd --user` service** (default unit `dsh-web`). On other setups — macOS, containers without systemd, or `pnpm run dev:web` — the restart is the one feature that cannot work. On those, either set `DSH_PHOENIX_RESTART_CMD` to a command that restarts your dsh process, or accept that only **client auto-reconnect** and **goal re-arm** are active. The plugin detects this at startup and logs `graceful restart DISABLED` so it never *silently* fails.\n\n- A DeepSeek Harness `dsh` installation whose Web runs as a **systemd --user service** (default unit `dsh-web`).\n- Node `>= 22`.\n- **Zero external dependencies** — the plugin uses only dsh's own runtime services (`timer`, `webServer`, `agents`, `goals`, `shell`).\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I need something that lives outside the pnpm → sh → node process tree so it can notice the web server dying, restart it, and pick up sessions that were interrupted mid-turn, running as a systemd user unit.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2526
+ },
+ "generation": {
+  "text": "The **ddtcorex/dsh-maestro-core** repository is designed to run outside the `pnpm → sh → node` tree as a systemd daemon to survive tree crashes [4]. It polls `:3080` every 3 seconds, restarts on crash with a 60-second debounce and a `flock` lock, and writes health reports to `report-<ts>.md` [4]. It also includes a host plugin that runs 8 seconds after boot to find interrupted sessions (tail 100) and dangling open turns (full scan within `autoResumeWithin`, default 5m), then resumes them using `agents.resume` and `followup('continue')` [4].\n\nThe **StvLi/dsh-phoenix** plugin also requires dsh to run as a `systemd --user` service (default unit `dsh-web`) to enable its graceful-restart feature, which detects the web server dying and restarts it [5]. However, it does not explicitly describe a mechanism to run outside the `pnpm → sh → node` tree as a separate systemd daemon for crash recovery in the same way dsh-maestro-core does; it instead relies on the plugin detecting the systemd setup at startup and logging `graceful restart DISABLED` if the requirement is not met [5].",
+  "raw_text": "The **ddtcorex/dsh-maestro-core** repository is designed to run outside the `pnpm → sh → node` tree as a systemd daemon to survive tree crashes [4]. It polls `:3080` every 3 seconds, restarts on crash with a 60-second debounce and a `flock` lock, and writes health reports to `report-<ts>.md` [4]. It also includes a host plugin that runs 8 seconds after boot to find interrupted sessions (tail 100) and dangling open turns (full scan within `autoResumeWithin`, default 5m), then resumes them using `agents.resume` and `followup('continue')` [4].\n\nThe **StvLi/dsh-phoenix** plugin also requires dsh to run as a `systemd --user` service (default unit `dsh-web`) to enable its graceful-restart feature, which detects the web server dying and restarts it [5]. However, it does not explicitly describe a mechanism to run outside the `pnpm → sh → node` tree as a separate systemd daemon for crash recovery in the same way dsh-maestro-core does; it instead relies on the plugin detecting the systemd setup at startup and logging `graceful restart DISABLED` if the requirement is not met [5].",
+  "thinking": "",
+  "prompt_tokens": 2526,
+  "completion_tokens": 280,
+  "ttft_ms": 1027.86,
+  "generation_ms": 26060.84,
+  "decode_ms": 25032.98,
+  "tokens_per_sec": 11.19,
+  "tokens_per_sec_incl_prefill": 10.74,
+  "finish_reason": "length"
+ },
+ "answer": "The **ddtcorex/dsh-maestro-core** repository is designed to run outside the `pnpm → sh → node` tree as a systemd daemon to survive tree crashes [4]. It polls `:3080` every 3 seconds, restarts on crash with a 60-second debounce and a `flock` lock, and writes health reports to `report-<ts>.md` [4]. It also includes a host plugin that runs 8 seconds after boot to find interrupted sessions (tail 100) and dangling open turns (full scan within `autoResumeWithin`, default 5m), then resumes them using `agents.resume` and `followup('continue')` [4].\n\nThe **StvLi/dsh-phoenix** plugin also requires dsh to run as a `systemd --user` service (default unit `dsh-web`) to enable its graceful-restart feature, which detects the web server dying and restarts it [5]. However, it does not explicitly describe a mechanism to run outside the `pnpm → sh → node` tree as a separate systemd daemon for crash recovery in the same way dsh-maestro-core does; it instead relies on the plugin detecting the systemd setup at startup and logging `graceful restart DISABLED` if the requirement is not met [5].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "edusrez/dsh-smart-restart",
+   "chunk_id": "md_cap512-4305225695f26e40",
+   "heading_path": "dsh-smart-restart > Overview",
+   "url": "https://github.com/edusrez/dsh-smart-restart/blob/HEAD/README.md#overview",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "JoblessJoe/dsh-restart-anywhere",
+   "chunk_id": "md_cap512-51129a5d73b6d358",
+   "heading_path": "How it works",
+   "url": "https://github.com/JoblessJoe/dsh-restart-anywhere/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "androidly/dsh-restart-control",
+   "chunk_id": "md_cap512-4852872c67d5fe44",
+   "heading_path": "dsh-restart-control",
+   "url": "https://github.com/androidly/dsh-restart-control/blob/ffeb4f8bb4f758b434ceabd9d1412df15eeb7610/README.md#dsh-restart-control",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "ddtcorex/dsh-maestro-core",
+   "chunk_id": "md_cap512-9f9adbc75a968245",
+   "heading_path": "dsh-maestro-core",
+   "url": "https://github.com/ddtcorex/dsh-maestro-core/blob/81a104b7f2e8e267e35423bf1ce567014e100eab/README.md#dsh-maestro-core",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "StvLi/dsh-phoenix",
+   "chunk_id": "md_cap512-96afa0373fe829f2",
+   "heading_path": "🐦 dsh-phoenix > 📦 Requirements",
+   "url": "https://github.com/StvLi/dsh-phoenix/blob/HEAD/README.md#requirements",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "ddtcorex/dsh-maestro-core",
+    "chunk_id": "md_cap512-9f9adbc75a968245",
+    "heading_path": "dsh-maestro-core",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/ddtcorex/dsh-maestro-core/blob/81a104b7f2e8e267e35423bf1ce567014e100eab/README.md#dsh-maestro-core"
+   },
+   {
+    "number": 5,
+    "repo": "StvLi/dsh-phoenix",
+    "chunk_id": "md_cap512-96afa0373fe829f2",
+    "heading_path": "🐦 dsh-phoenix > 📦 Requirements",
+    "citation_status": "head_only",
+    "url": "https://github.com/StvLi/dsh-phoenix/blob/HEAD/README.md#requirements"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3
+  ],
+  "uncited_claims": [
+   "However, it does not explicitly describe a mechanism to run outside the `pnpm → sh → node` tree as a separate systemd daemon for crash recovery in the same way dsh-maestro-core does;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 92.489,
+  "evidence_ms": 75.52,
+  "generation_ms": 26060.84,
+  "ttft_ms": 1027.86,
+  "end_to_end_ms": 26228.85,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:24:43Z",
+   "generation_ms": 26066.52,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:24:43Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:24:43Z"
+ }
+}

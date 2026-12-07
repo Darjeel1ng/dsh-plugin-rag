@@ -1,0 +1,506 @@
+{
+ "question_id": "q-plugin_developer-003",
+ "task_type": null,
+ "subtype": null,
+ "question": "When a thread branches a lot I lose track of which message it split from. I'd like the whole conversation to open as a tree I can drag and zoom, instead of a flat indented list.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 89.419,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.917,
+    "encode_ms": 0.0,
+    "search_ms": 8.063
+   },
+   "dense": {
+    "retrieve_ms": 78.528,
+    "encode_ms": 56.324,
+    "search_ms": 21.494
+   },
+   "fusion_ms": 0.477,
+   "evidence_ms": 0.285,
+   "total_ms": 89.264
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "JRJRJPRO/dsh-chat-tree",
+    "rrf_score": 0.192307692308,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0177ef6ed75fa3fb",
+     "md_cap512-5c8e376e6582f07d",
+     "md_cap512-369f2ac1a24791d5"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "orchivo/dsh-conversation-tree",
+    "rrf_score": 0.190909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ac23a8492f9ee93c",
+     "md_cap512-a72a8d9f8351268c",
+     "md_cap512-48ad25591cda24df"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "qian-dsh/dsh-session-map",
+    "rrf_score": 0.183982683983,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1f2f1da35cf35056",
+     "md_cap512-0412a45c1f4bb8c3"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "sleep123937/dsh-assist-chat",
+    "rrf_score": 0.134523809524,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1c5b85bcde6a0d44",
+     "md_cap512-e8510f9d27f1bd9b",
+     "md_cap512-9f09c8a18264e7e9"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "windrover/dsh-minimal-UI-panels",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2ee278ff9085520c"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.098235294118,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2cf583e7508ffc15",
+     "md_cap512-e26d470aba9d34df",
+     "md_cap512-9cd6df21145d56c3"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "onenameneo/dsh-plugin-loom-chat",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8ba3e0a9000a8364",
+     "md_cap512-2530e9a13433eb36"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "DeepVite/dsh-mindmap-chat",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d3b7e8aa446c0aaf"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "JinzhaoTian/git-worktree-graph",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-21da5ed269c77b66"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "piecuzwhynot/dsh-external-workers",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-302f368e593fc132"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "JRJRJPRO/dsh-chat-tree",
+   "chunk_id": "md_cap512-0177ef6ed75fa3fb",
+   "heading_path": "Every node has a card",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JRJRJPRO/dsh-chat-tree/blob/HEAD/README.md#every-node-has-a-card",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d19e8beba7161e372498715b199572d90a806b3c6164291954419376b70caf4e",
+   "readme_path": "README.md",
+   "quote": "## Every node has a card\n\nHover a dot for a preview. **Double-click the card to expand it** — rename the\nnode, pick a shape, pick a color, or upload an image.\n\nThe red ✕ at the far right of the expanded card **deletes** a branch: the node's\nsession plus every branch hanging under it on the tree is archived into the host's\narchive list — a second click confirms, and anything archived can be restored.\nOnly the first turn of a branch can be deleted: a log can't lose its middle, so to\ndrop a few turns use rewind on the message row.\n\nAn expanded card closes as soon as you click anywhere in the chat.\n\nThere is an invisible divider on the left edge of the tree: drag it to give the tree more or\nless room (the chat column re-centres in what is left). The same value is the \"tree band\nwidth\" setting; 0 turns it off.\n\nOn touch devices, a tap does what hovering does.\n\n<br clear=\"right\">\n\n| | |\n|---|---|\n| **＋** | Continue from this turn as a new branch. On the empty root node, starts a fresh conversation in the same tree |\n| **☆** | Favorite. The dot becomes a gold star, and you can give it its own icon and color |\n| **⇥ / ⇤** | Split a branch off into its own tree, or put it back |\n| **⊕ / ⊖** | Merge another conversation from this folder into the tree, or pull it back out |\n\nA greyed-out button means you can't do it right now — hover it and it will say why.\n\n## The colors mean something\n\n| | |\n|---|---|\n| Blue outline | This node is part of your current conversation |\n| Solid blue | The turn you're looking at |\n| Orange triangle | This turn was compacted |\n| Green | Another branch finished while you weren't looking. Open it and the node goes back to normal |\n| Faded branch | Turns you rewound — no longer pretending to be part of the conversation |\n\n",
+   "full_chars": 1768,
+   "sent_chars": 1768,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "orchivo/dsh-conversation-tree",
+   "chunk_id": "md_cap512-ac23a8492f9ee93c",
+   "heading_path": "Conversation Tree (dsh-conversation-tree)",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/orchivo/dsh-conversation-tree/blob/HEAD/README.md#conversation-tree-dsh-conversation-tree",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "bb7f4ba772be18c435e11b5a39e8a2b1dd457a5548e0a7b171e9d98386b36a72",
+   "readme_path": "README.md",
+   "quote": "# Conversation Tree (dsh-conversation-tree)\n\nEnglish | [中文](README.zh.md)\n\n**Turn DSH's conversation list into a living tree — file every conversation under «Workspace → Topic → Conversation», see the status at a glance, and let the model keep the tree tidy for you.**\n\n> Screenshots use demo data: workspace, topic and conversation names are placeholders.\n\nA DeepSeek Harness client plugin that adds a collapsible, resizable **tree band** to the left of the conversation column. The product's own conversation column, header, Chat/Trajectory tabs, right sidebar and composer keep rendering exactly as before — the band reserves a strip on the left and never replaces product UI.\n\n## Install\n\nRequires DSH `>=0.2.1-rc.3` (see `engines.dsh` in `package.json`).\n\n```sh\ndsh plugin --profile web add dsh-conversation-tree\n```\n\nThen **restart DSH**. The band starts collapsed: a 28×28 icon appears in the conversation header, and the persistent «Conversation Tree» row in the sidebar's panel rows works the same way.\n\n### Install from the plugin index (Discover)\n\nIn DSH: **Plugins → Discover → Index sources**, add:\n\n```\nhttps://cdn.jsdelivr.net/gh/orchivo/dsh-plugins-index@main/index.json\n```\n\nThe index is served over jsDelivr's CDN; adding it to Discover makes the plugin installable from the UI.\n\n### Let the agent install it\n\nPaste this into a DSH conversation:\n\n```text\nInstall the DSH plugin dsh-conversation-tree for me:\n1. Run `dsh plugin --profile web add dsh-conversation-tree`.\n2. If it is not found, add the plugin index source\n   https://cdn.jsdelivr.net/gh/orchivo/dsh-plugins-index@main/index.json\n   in Plugins → Discover → Index sources, then install it there.\n3. Tell me to restart DSH when you are done.\n```\n\n## 30-second demo\n\n",
+   "full_chars": 1745,
+   "sent_chars": 1745,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "qian-dsh/dsh-session-map",
+   "chunk_id": "md_cap512-1f2f1da35cf35056",
+   "heading_path": "dsh-session-map",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/qian-dsh/dsh-session-map/blob/HEAD/README.md#dsh-session-map",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6aad6dc8c238028067c2dfb649e8cb07457a1c79a2860efc62c1f64b549fbb01",
+   "readme_path": "README.md",
+   "quote": "# dsh-session-map\n\nEnglish | [中文](README.zh.md)\n\nAdds a third tab to the DSH conversation view: **a draggable, zoomable map of your session tree**.\n\nIt answers the question the native session list cannot:\n\n> Which message, in which conversation, did this thread branch off from — and how many branches hang under it?\n\nThe native list is **a line**. Parent/child shows up as indentation, and once a tree has several branches the children all look the same. This plugin draws the tree as **a map**: click a node, you switch to that session.\n\n## What it looks like\n\n```\n        [root · linear transform]\n               │\n          [linear map]  ← parent, always directly above\n               │\n   ┌───────────┴───────────┐\n [image & kernel]     [isomorphism test]   ← children, spread across the lower half\n      ＼                  ／\n      [injective & surjective]  [kernel & image] …   ← shrinks automatically at 3+ children\n```\n\nThe centre is the **current session** (the focus), the parent sits directly above, and children spread across the **lower semicircle** — the entire upper half is reserved for the parent. That rule is not just aesthetics: node cards are wide (276 px at the centre), so a child landing at dead-left or dead-right has its connecting line completely swallowed by the card, and the picture reads as \"no line at all\". (That was a real defect in v0.1.0, fixed in v0.1.1 — see the regression guard under *Known limitations*.)\n\n- **Click a node → switch to that session.** (A click that ends a drag does not count, so panning never switches you by accident.)\n- **Whole-tree** toggle lays the entire tree out at once (radial tidy-tree + layered guide rings).\n- **Drag = pan; wheel = zoom anchored at the pointer** (same feel as a game map). There are also `− / ＋` buttons and a \"fit everything\" button.\n- A breadcrumb across the top shows the path from the current focus to the root; the right side shows `depth N · M branches`.\n- Status dot in each node's upper-right corner: running (cyan) / waiting for you (amber) / done (dim).\n\n",
+   "full_chars": 2051,
+   "sent_chars": 2051,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "heading_path": "dsh-assist-chat > FAQ",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5967bf1fb7c4c83dc32d04defbaa383ddb4d794f5269a682e4bbce015dcd2faa",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**Why can I not find it in the left session list?**\nBy design. The branch exists as a real Session (it has to, to have its own agent), but its catalog row is hidden while the tab is open, so your list stays clean. Close the tab and it is archived.\n\n**Does it see what I say in the main thread afterwards?**\nNo. A fork is a snapshot: the branch knows the conversation up to the moment you opened it. If you want the newer context, close the tab and open a fresh one.\n\n**Does anything I ask here pollute the main conversation?**\nNo. Separate Session, separate transcript. The main thread is byte-for-byte unchanged.\n\n**Can I keep several open?**\nYes — the dock supports tabs and split panes. Each branch is tied to the conversation it was forked from, and `Ctrl+Shift+B` opens or focuses the side chat of the conversation on screen. The single instance is scoped per conversation: sessions A and B each keep their own side-chat tab, while pressing the shortcut again in the same conversation only focuses the tab that is already open.\n\n**Why did my message disappear once?**\nIf a branch gets archived while its tab is still open, DSH rejects its model steps silently. This plugin only archives on tab close, and attempts to restore a branch that is somehow still archived. If you ever see it, reopen the tab.\n\n",
+   "full_chars": 1316,
+   "sent_chars": 1316,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "JRJRJPRO/dsh-chat-tree",
+   "chunk_id": "md_cap512-5c8e376e6582f07d",
+   "heading_path": "Make it yours",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JRJRJPRO/dsh-chat-tree/blob/HEAD/README.md#make-it-yours",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d19e8beba7161e372498715b199572d90a806b3c6164291954419376b70caf4e",
+   "readme_path": "README.md",
+   "quote": "## Make it yours\n\n**Settings → Plugins → Conversation tree**.\n\n**Visible range** keeps big trees readable by drawing only what's near your\ncurrent turn — by depth or by distance, whichever you prefer. Either one has an\n\"off\" setting. Nodes at the edge shrink and fade rather than vanishing, and come\nback the moment you hover them.\n\n**Node size** scales dots, lines and spacing together, 50%–250%.\n\n**Fold sidebar by conversation** switches the session list back to the host's\nflat layout, one row per branch, when turned off.\n\n**Colors** are one row per kind of node, color on the left and shape on the\nright. Pick with the color wheel, or type a hex value like `#FFD43B` straight\nin. What you set is exactly what gets drawn — the same in light and dark.\n**Reset** hands a row back to the default.\n\n<br clear=\"right\">\n\n",
+   "full_chars": 820,
+   "sent_chars": 820,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 20,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 20,
+  "selected": 5,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1911,
+  "prompt_tokens": 2556,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-2ee278ff9085520c",
+   "repo": "windrover/dsh-minimal-UI-panels",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2cf583e7508ffc15",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8ba3e0a9000a8364",
+   "repo": "onenameneo/dsh-plugin-loom-chat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d3b7e8aa446c0aaf",
+   "repo": "DeepVite/dsh-mindmap-chat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-21da5ed269c77b66",
+   "repo": "JinzhaoTian/git-worktree-graph",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-302f368e593fc132",
+   "repo": "piecuzwhynot/dsh-external-workers",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a72a8d9f8351268c",
+   "repo": "orchivo/dsh-conversation-tree",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] JRJRJPRO/dsh-chat-tree — Every node has a card\n## Every node has a card\n\nHover a dot for a preview. **Double-click the card to expand it** — rename the\nnode, pick a shape, pick a color, or upload an image.\n\nThe red ✕ at the far right of the expanded card **deletes** a branch: the node's\nsession plus every branch hanging under it on the tree is archived into the host's\narchive list — a second click confirms, and anything archived can be restored.\nOnly the first turn of a branch can be deleted: a log can't lose its middle, so to\ndrop a few turns use rewind on the message row.\n\nAn expanded card closes as soon as you click anywhere in the chat.\n\nThere is an invisible divider on the left edge of the tree: drag it to give the tree more or\nless room (the chat column re-centres in what is left). The same value is the \"tree band\nwidth\" setting; 0 turns it off.\n\nOn touch devices, a tap does what hovering does.\n\n<br clear=\"right\">\n\n| | |\n|---|---|\n| **＋** | Continue from this turn as a new branch. On the empty root node, starts a fresh conversation in the same tree |\n| **☆** | Favorite. The dot becomes a gold star, and you can give it its own icon and color |\n| **⇥ / ⇤** | Split a branch off into its own tree, or put it back |\n| **⊕ / ⊖** | Merge another conversation from this folder into the tree, or pull it back out |\n\nA greyed-out button means you can't do it right now — hover it and it will say why.\n\n## The colors mean something\n\n| | |\n|---|---|\n| Blue outline | This node is part of your current conversation |\n| Solid blue | The turn you're looking at |\n| Orange triangle | This turn was compacted |\n| Green | Another branch finished while you weren't looking. Open it and the node goes back to normal |\n| Faded branch | Turns you rewound — no longer pretending to be part of the conversation |\n\n\n\n[2] orchivo/dsh-conversation-tree — Conversation Tree (dsh-conversation-tree)\n# Conversation Tree (dsh-conversation-tree)\n\nEnglish | [中文](README.zh.md)\n\n**Turn DSH's conversation list into a living tree — file every conversation under «Workspace → Topic → Conversation», see the status at a glance, and let the model keep the tree tidy for you.**\n\n> Screenshots use demo data: workspace, topic and conversation names are placeholders.\n\nA DeepSeek Harness client plugin that adds a collapsible, resizable **tree band** to the left of the conversation column. The product's own conversation column, header, Chat/Trajectory tabs, right sidebar and composer keep rendering exactly as before — the band reserves a strip on the left and never replaces product UI.\n\n## Install\n\nRequires DSH `>=0.2.1-rc.3` (see `engines.dsh` in `package.json`).\n\n```sh\ndsh plugin --profile web add dsh-conversation-tree\n```\n\nThen **restart DSH**. The band starts collapsed: a 28×28 icon appears in the conversation header, and the persistent «Conversation Tree» row in the sidebar's panel rows works the same way.\n\n### Install from the plugin index (Discover)\n\nIn DSH: **Plugins → Discover → Index sources**, add:\n\n```\nhttps://cdn.jsdelivr.net/gh/orchivo/dsh-plugins-index@main/index.json\n```\n\nThe index is served over jsDelivr's CDN; adding it to Discover makes the plugin installable from the UI.\n\n### Let the agent install it\n\nPaste this into a DSH conversation:\n\n```text\nInstall the DSH plugin dsh-conversation-tree for me:\n1. Run `dsh plugin --profile web add dsh-conversation-tree`.\n2. If it is not found, add the plugin index source\n   https://cdn.jsdelivr.net/gh/orchivo/dsh-plugins-index@main/index.json\n   in Plugins → Discover → Index sources, then install it there.\n3. Tell me to restart DSH when you are done.\n```\n\n## 30-second demo\n\n\n\n[3] qian-dsh/dsh-session-map — dsh-session-map\n# dsh-session-map\n\nEnglish | [中文](README.zh.md)\n\nAdds a third tab to the DSH conversation view: **a draggable, zoomable map of your session tree**.\n\nIt answers the question the native session list cannot:\n\n> Which message, in which conversation, did this thread branch off from — and how many branches hang under it?\n\nThe native list is **a line**. Parent/child shows up as indentation, and once a tree has several branches the children all look the same. This plugin draws the tree as **a map**: click a node, you switch to that session.\n\n## What it looks like\n\n```\n        [root · linear transform]\n               │\n          [linear map]  ← parent, always directly above\n               │\n   ┌───────────┴───────────┐\n [image & kernel]     [isomorphism test]   ← children, spread across the lower half\n      ＼                  ／\n      [injective & surjective]  [kernel & image] …   ← shrinks automatically at 3+ children\n```\n\nThe centre is the **current session** (the focus), the parent sits directly above, and children spread across the **lower semicircle** — the entire upper half is reserved for the parent. That rule is not just aesthetics: node cards are wide (276 px at the centre), so a child landing at dead-left or dead-right has its connecting line completely swallowed by the card, and the picture reads as \"no line at all\". (That was a real defect in v0.1.0, fixed in v0.1.1 — see the regression guard under *Known limitations*.)\n\n- **Click a node → switch to that session.** (A click that ends a drag does not count, so panning never switches you by accident.)\n- **Whole-tree** toggle lays the entire tree out at once (radial tidy-tree + layered guide rings).\n- **Drag = pan; wheel = zoom anchored at the pointer** (same feel as a game map). There are also `− / ＋` buttons and a \"fit everything\" button.\n- A breadcrumb across the top shows the path from the current focus to the root; the right side shows `depth N · M branches`.\n- Status dot in each node's upper-right corner: running (cyan) / waiting for you (amber) / done (dim).\n\n\n\n[4] sleep123937/dsh-assist-chat — dsh-assist-chat > FAQ\n## FAQ\n\n**Why can I not find it in the left session list?**\nBy design. The branch exists as a real Session (it has to, to have its own agent), but its catalog row is hidden while the tab is open, so your list stays clean. Close the tab and it is archived.\n\n**Does it see what I say in the main thread afterwards?**\nNo. A fork is a snapshot: the branch knows the conversation up to the moment you opened it. If you want the newer context, close the tab and open a fresh one.\n\n**Does anything I ask here pollute the main conversation?**\nNo. Separate Session, separate transcript. The main thread is byte-for-byte unchanged.\n\n**Can I keep several open?**\nYes — the dock supports tabs and split panes. Each branch is tied to the conversation it was forked from, and `Ctrl+Shift+B` opens or focuses the side chat of the conversation on screen. The single instance is scoped per conversation: sessions A and B each keep their own side-chat tab, while pressing the shortcut again in the same conversation only focuses the tab that is already open.\n\n**Why did my message disappear once?**\nIf a branch gets archived while its tab is still open, DSH rejects its model steps silently. This plugin only archives on tab close, and attempts to restore a branch that is somehow still archived. If you ever see it, reopen the tab.\n\n\n\n[5] JRJRJPRO/dsh-chat-tree — Make it yours\n## Make it yours\n\n**Settings → Plugins → Conversation tree**.\n\n**Visible range** keeps big trees readable by drawing only what's near your\ncurrent turn — by depth or by distance, whichever you prefer. Either one has an\n\"off\" setting. Nodes at the edge shrink and fade rather than vanishing, and come\nback the moment you hover them.\n\n**Node size** scales dots, lines and spacing together, 50%–250%.\n\n**Fold sidebar by conversation** switches the session list back to the host's\nflat layout, one row per branch, when turned off.\n\n**Colors** are one row per kind of node, color on the left and shape on the\nright. Pick with the color wheel, or type a hex value like `#FFD43B` straight\nin. What you set is exactly what gets drawn — the same in light and dark.\n**Reset** hands a row back to the default.\n\n<br clear=\"right\">\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: When a thread branches a lot I lose track of which message it split from. I'd like the whole conversation to open as a tree I can drag and zoom, instead of a flat indented list.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2556
+ },
+ "generation": {
+  "text": "To address the need for a draggable, zoomable map of the session tree where you can see the entire structure and click nodes to switch sessions, the plugin **qian-dsh/dsh-session-map** is designed specifically for this purpose [3].\n\n**qian-dsh/dsh-session-map** adds a third tab to the DSH conversation view featuring a draggable, zoomable map of the session tree [3]. It solves the limitation of the native list (which is linear and hard to read with many branches) by drawing the tree as a map where the center is the current session, the parent sits directly above, and children spread across the lower semicircle [3]. Key features include:\n*   **Click a node → switch to that session**, allowing you to easily identify which message a thread branched from [3].\n*   **Drag = pan; wheel = zoom**, providing the interactive map feel you requested [3].\n*   A **Whole-tree** toggle lays the entire tree out at once [3].\n*   A breadcrumb across the top shows the path from the current focus to the root [3].\n\nIn contrast, **JRJRJPRO/dsh-chat-tree** focuses on a collapsible tree view within the existing chat column where you hover dots for previews and double-click cards to expand them, but it does not offer a separate draggable",
+  "raw_text": "To address the need for a draggable, zoomable map of the session tree where you can see the entire structure and click nodes to switch sessions, the plugin **qian-dsh/dsh-session-map** is designed specifically for this purpose [3].\n\n**qian-dsh/dsh-session-map** adds a third tab to the DSH conversation view featuring a draggable, zoomable map of the session tree [3]. It solves the limitation of the native list (which is linear and hard to read with many branches) by drawing the tree as a map where the center is the current session, the parent sits directly above, and children spread across the lower semicircle [3]. Key features include:\n*   **Click a node → switch to that session**, allowing you to easily identify which message a thread branched from [3].\n*   **Drag = pan; wheel = zoom**, providing the interactive map feel you requested [3].\n*   A **Whole-tree** toggle lays the entire tree out at once [3].\n*   A breadcrumb across the top shows the path from the current focus to the root [3].\n\nIn contrast, **JRJRJPRO/dsh-chat-tree** focuses on a collapsible tree view within the existing chat column where you hover dots for previews and double-click cards to expand them, but it does not offer a separate draggable",
+  "thinking": "",
+  "prompt_tokens": 2556,
+  "completion_tokens": 280,
+  "ttft_ms": 1032.57,
+  "generation_ms": 26191.67,
+  "decode_ms": 25159.1,
+  "tokens_per_sec": 11.13,
+  "tokens_per_sec_incl_prefill": 10.69,
+  "finish_reason": "length"
+ },
+ "answer": "To address the need for a draggable, zoomable map of the session tree where you can see the entire structure and click nodes to switch sessions, the plugin **qian-dsh/dsh-session-map** is designed specifically for this purpose [3].\n\n**qian-dsh/dsh-session-map** adds a third tab to the DSH conversation view featuring a draggable, zoomable map of the session tree [3]. It solves the limitation of the native list (which is linear and hard to read with many branches) by drawing the tree as a map where the center is the current session, the parent sits directly above, and children spread across the lower semicircle [3]. Key features include:\n*   **Click a node → switch to that session**, allowing you to easily identify which message a thread branched from [3].\n*   **Drag = pan; wheel = zoom**, providing the interactive map feel you requested [3].\n*   A **Whole-tree** toggle lays the entire tree out at once [3].\n*   A breadcrumb across the top shows the path from the current focus to the root [3].\n\nIn contrast, **JRJRJPRO/dsh-chat-tree** focuses on a collapsible tree view within the existing chat column where you hover dots for previews and double-click cards to expand them, but it does not offer a separate draggable",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "JRJRJPRO/dsh-chat-tree",
+   "chunk_id": "md_cap512-0177ef6ed75fa3fb",
+   "heading_path": "Every node has a card",
+   "url": "https://github.com/JRJRJPRO/dsh-chat-tree/blob/HEAD/README.md#every-node-has-a-card",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "orchivo/dsh-conversation-tree",
+   "chunk_id": "md_cap512-ac23a8492f9ee93c",
+   "heading_path": "Conversation Tree (dsh-conversation-tree)",
+   "url": "https://github.com/orchivo/dsh-conversation-tree/blob/HEAD/README.md#conversation-tree-dsh-conversation-tree",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "qian-dsh/dsh-session-map",
+   "chunk_id": "md_cap512-1f2f1da35cf35056",
+   "heading_path": "dsh-session-map",
+   "url": "https://github.com/qian-dsh/dsh-session-map/blob/HEAD/README.md#dsh-session-map",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "heading_path": "dsh-assist-chat > FAQ",
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "JRJRJPRO/dsh-chat-tree",
+   "chunk_id": "md_cap512-5c8e376e6582f07d",
+   "heading_path": "Make it yours",
+   "url": "https://github.com/JRJRJPRO/dsh-chat-tree/blob/HEAD/README.md#make-it-yours",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "qian-dsh/dsh-session-map",
+    "chunk_id": "md_cap512-1f2f1da35cf35056",
+    "heading_path": "dsh-session-map",
+    "citation_status": "head_only",
+    "url": "https://github.com/qian-dsh/dsh-session-map/blob/HEAD/README.md#dsh-session-map"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "In contrast, **JRJRJPRO/dsh-chat-tree** focuses on a collapsible tree view within the existing chat column where you hover dots for previews and double-click cards to expand them, but it does not offer a separate draggable"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 7,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 89.419,
+  "evidence_ms": 63.13,
+  "generation_ms": 26191.67,
+  "ttft_ms": 1032.57,
+  "end_to_end_ms": 26344.21,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:29:16Z",
+   "generation_ms": 26197.94,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:29:16Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:29:16Z"
+ }
+}

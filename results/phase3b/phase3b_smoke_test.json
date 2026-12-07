@@ -1,0 +1,84 @@
+{
+  "smoke_test_version": "phase3b-smoke/v1",
+  "passed": 15,
+  "failed": 0,
+  "skipped": 0,
+  "config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "results": [
+    {
+      "check": "config_frozen_before_scoring",
+      "status": "PASS",
+      "detail": "config sha 8c2ec6f9aaabde3f… unchanged, 6 input hashes match"
+    },
+    {
+      "check": "judged_table_corrected",
+      "status": "PASS",
+      "detail": "743 pairs = 350 v2 labels + 389 expansion + 4 explicit revisions; 393 negatives now count as judged"
+    },
+    {
+      "check": "phase3a_unjudged_bug_quantified",
+      "status": "PASS",
+      "detail": "350 -> 743 judged pairs (+393, all not_relevant); +393 pairs removed from the unjudged denominator"
+    },
+    {
+      "check": "pool_new_pairs_disjoint_from_judged",
+      "status": "PASS",
+      "detail": "2493 pairs (704 inherited / 1789 new); new ∩ judged = 0"
+    },
+    {
+      "check": "blind_view_hides_provenance",
+      "status": "PASS",
+      "detail": "2493 cards, none of ['best_rank', 'found_by', 'inherited_label', 'inherited_source', 'n_systems', 'ranks'] present, same pair set"
+    },
+    {
+      "check": "legacy_negative_overlap_removed",
+      "status": "PASS",
+      "detail": "Phase 3A: 161 cards hit historical negatives, 163 hit the full corrected judged set; Phase 3B: 0"
+    },
+    {
+      "check": "rrf_arithmetic",
+      "status": "PASS",
+      "detail": "hand-computed RRF matches for a 2-list example, incl. single-list-only repos"
+    },
+    {
+      "check": "fusion_is_deterministic",
+      "status": "PASS",
+      "detail": "two runs on q-advanced_dsh_user-001 identical (10 repos)"
+    },
+    {
+      "check": "tie_break_is_frozen_rule",
+      "status": "PASS",
+      "detail": "score, then best single-system rank, then repo name — as frozen"
+    },
+    {
+      "check": "evidence_budget_and_dedup",
+      "status": "PASS",
+      "detail": "max 3 chunks/repo (budget 3), 0 duplicates"
+    },
+    {
+      "check": "evidence_keeps_source_and_rank",
+      "status": "PASS",
+      "detail": "every evidence chunk carries found_by + original rank per retriever"
+    },
+    {
+      "check": "rankings_reproduce_phase3a",
+      "status": "PASS",
+      "detail": "342 retriever-query rankings identical to Phase 3A at depth 50"
+    },
+    {
+      "check": "headline_metrics_recomputable",
+      "status": "PASS",
+      "detail": "hybrid nDCG@10 recomputed 0.8404 == reported 0.8404"
+    },
+    {
+      "check": "selection_is_a_grid_point",
+      "status": "PASS",
+      "detail": "selection bm25_x1.5 k=10 is a grid point of the frozen config and was scored by sweep_hybrid.py"
+    },
+    {
+      "check": "live_query_matches_offline",
+      "status": "PASS",
+      "detail": "live top-10 == offline top-10 for q-advanced_dsh_user-001"
+    }
+  ]
+}

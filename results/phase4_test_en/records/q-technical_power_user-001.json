@@ -1,0 +1,533 @@
+{
+ "question_id": "q-technical_power_user-001",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want the assistant to actually look at a screenshot I paste and describe what is in it, and it should keep going if the first vision API I configured starts rejecting requests.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 80.87,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.688,
+    "encode_ms": 0.0,
+    "search_ms": 8.055
+   },
+   "dense": {
+    "retrieve_ms": 70.361,
+    "encode_ms": 49.341,
+    "search_ms": 20.116
+   },
+   "fusion_ms": 0.591,
+   "evidence_ms": 0.202,
+   "total_ms": 80.786
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "mengruoa/dsh-vision-toolkit",
+    "rrf_score": 0.162679425837,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ef94f02739b04f48",
+     "md_cap512-19d5fa0d8998195a",
+     "md_cap512-c38bd755de4f90a5"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Anionex/dsh-vision-toolkit",
+    "rrf_score": 0.146739130435,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-17880e88f3705c99",
+     "md_cap512-c27a043f1b211346",
+     "md_cap512-d8671c3c76befe04"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "limccn/deepseek-vl-support",
+    "rrf_score": 0.126623376623,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-97bb2f9064579399",
+     "md_cap512-4b5d3c021dd8f871",
+     "md_cap512-17d61813076d85e9"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "ashafizullah/dsh-telegram",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6c55fe95eb677ab7",
+     "md_cap512-8a01298ae820eba8",
+     "md_cap512-aad718f21929a765"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "123cdxcc/dsh-mindsee",
+    "rrf_score": 0.109523809524,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f7dea1c2a92f7837"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "simveit/dsh-whalepod",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e4caa3c0b2a85a73",
+     "md_cap512-09871086a9f3c8e8",
+     "md_cap512-9a4e2bd892357181"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "MC5lan/dsh-multimodal",
+    "rrf_score": 0.103040540541,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-faa0a9e33337e4c6",
+     "md_cap512-470923beefc74c6c",
+     "md_cap512-ce09ac17ca6f3d5a"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "LLYlab/DSHEssentialTools",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a1d2e478f105f6a1"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Ghoscro/dsh-ace",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2c7827b3f5003c1d"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "sfyyy/dsh-vision-bridge",
+    "rrf_score": 0.093707250342,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ba4369967bcca8d4",
+     "md_cap512-a8bb79c69161f343",
+     "md_cap512-b1525e57639bc391"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "mengruoa/dsh-vision-toolkit",
+   "chunk_id": "md_cap512-ef94f02739b04f48",
+   "heading_path": "DSH Vision Toolkit > Quick start: three steps > 2. Restart and check it",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/mengruoa/dsh-vision-toolkit/blob/HEAD/README.md#2-restart-and-check-it",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "52043cb54ce3bedba957ef47d291abc632fba5cae2357b6c8bd7197e53bb2e13",
+   "readme_path": "README.md",
+   "quote": "### 2. Restart and check it\n\nRestart a running Web Profile, then open **Settings → Vision Toolkit**, configure a vision provider, and run **Test vision model** to confirm it is reachable.\n\nThe first start prepares an isolated runtime: the plugin prefers a system Python 3.11+; when none is found, it downloads a hash-verified standalone Python (about 35 MB) from the domestic mirror (`dsh-vision-python-bootstrap-1317715800.cos.ap-guangzhou.myqcloud.com`) on first use, falling back to the GitHub release when the mirror is unreachable. The locked runtime dependencies (Pillow, NumPy, vtracer) are installed from the Tencent Cloud PyPI mirror (`mirrors.cloud.tencent.com/pypi/simple`) first and fall back to the official PyPI index. A normal installation does not require an `agent-vision-toolkit` source checkout or a local path setting.\n\n### 3. Paste an image and describe the outcome you want\n\nPaste a screenshot into the conversation or place an image in the session workspace, then invoke `/vision-skills`. For example:\n\n```text\nInspect this screenshot. Explain the error and tell me what to fix first.\nFind the login button in the top-right corner, return original pixel coordinates, and make a boxed preview.\nCrop this icon and convert it to SVG.\nRebuild the page from reference.png. After each pass, render it and run a pixel diff until the major differences are gone.\n```\n\n",
+   "full_chars": 1382,
+   "sent_chars": 1382,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Anionex/dsh-vision-toolkit",
+   "chunk_id": "md_cap512-17880e88f3705c99",
+   "heading_path": "DSH Vision Toolkit > Quick start: three steps > 2. Restart and check it",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Anionex/dsh-vision-toolkit/blob/49dd4caf259e3751f5c668817ac972487081690a/README.md#2-restart-and-check-it",
+   "citation_status": "pinned_commit",
+   "commit_sha": "49dd4caf259e3751f5c668817ac972487081690a",
+   "readme_sha256": "3da573a24de40ee6c927edb63eb9032fd43f07d07147e0223fa457e5c803eaa9",
+   "readme_path": "README.md",
+   "quote": "### 2. Restart and check it\n\nRestart a running Web Profile, then open **Settings → Vision Toolkit**, configure a vision provider, and run **Test vision model** to confirm it is reachable.\n\nThe first start prepares an isolated runtime: the plugin prefers a system Python 3.11+; when none is found, it downloads a hash-verified standalone Python (about 35 MB) from the domestic mirror (`dsh-vision-python-bootstrap-1317715800.cos.ap-guangzhou.myqcloud.com`) on first use, falling back to the GitHub release when the mirror is unreachable. The locked runtime dependencies (Pillow, NumPy, vtracer) are installed from the Tencent Cloud PyPI mirror (`mirrors.cloud.tencent.com/pypi/simple`) first and fall back to the official PyPI index. A normal installation does not require an `agent-vision-toolkit` source checkout or a local path setting.\n\nRuntime preparation runs in the background without delaying Profile startup. The Skill is available on the first turn; visual tool calls wait for preparation and report failures. Disabling the plugin cancels unfinished preparation. Settings remain available to repair a failed setup.\n\n### 3. Paste an image and describe the outcome you want\n\nPaste a screenshot into the conversation or place an image in the session workspace, then invoke `/vision-skills`. For example:\n\n```text\nInspect this screenshot. Explain the error and tell me what to fix first.\nFind the login button in the top-right corner, return original pixel coordinates, and make a boxed preview.\nCrop this icon and convert it to SVG.\nRebuild the page from reference.png. After each pass, render it and run a pixel diff until the major differences are gone.\n```\n\n",
+   "full_chars": 1667,
+   "sent_chars": 1667,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "limccn/deepseek-vl-support",
+   "chunk_id": "md_cap512-97bb2f9064579399",
+   "heading_path": "deepseek-vl-support",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/limccn/deepseek-vl-support/blob/HEAD/README.md#deepseek-vl-support",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2793ac1f9a424e3453340c282d7e7f3fbbaa602342bb197a6a2604d3596e1849",
+   "readme_path": "README.md",
+   "quote": "# deepseek-vl-support\n\n> **中文说明** → [docs/README.zh-CN.md](./docs/README.zh-CN.md)\n\n## What this does\n\nSome AI models (like DeepSeek) can read your files, but they **cannot see pictures**.\nScreenshots of errors, UI mockups, charts — invisible to them.\n\nThis small tool gives them \"eyes\". Once installed, whenever the model tries to read a\npicture, the tool sends it to a vision service of your choice (Moonshot, OpenRouter,\nSiliconFlow, Ollama …), receives a detailed text description, and hands it to the model —\nas if the model could see the picture.\n\n```\nModel reads screenshot.png\n  → the tool intercepts the read\n  → picture → vision service → detailed text description comes back\n  → the model receives: \"[Vision of screenshot.png]: <description>\"\n  → the model answers from the description\n```\n\nNo model settings to change, no config files to write — it works automatically after a\none-time setup. One command to install, one command to remove. MIT licensed.\n\n## Who this is for\n\nYou use a text-only model (such as DeepSeek) in **any AI coding agent or IDE** and want it\nto understand pictures: error screenshots, UI mockups, charts, photos of notes. Pick your\ntool in the [install wizard](#quick-install-wizard) below — there is a one-command install\nfor every supported agent, including Claude Code, Codex, Cursor, GitHub Copilot, VS Code,\nOpenCode, Trae, Qwen Code, and 14 more.\n\n",
+   "full_chars": 1390,
+   "sent_chars": 1390,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "ashafizullah/dsh-telegram",
+   "chunk_id": "md_cap512-6c55fe95eb677ab7",
+   "heading_path": "What you can send > A model has to be able to look",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ashafizullah/dsh-telegram/blob/183c53e1098ab49ee8985fa9631aa39b60a803d4/README.md#a-model-has-to-be-able-to-look",
+   "citation_status": "pinned_commit",
+   "commit_sha": "183c53e1098ab49ee8985fa9631aa39b60a803d4",
+   "readme_sha256": "197fa958a227a37f7c1f69ac838cf05e2ffd02407bc335b79963dbb9a0bd2ba0",
+   "readme_path": "README.md",
+   "quote": "### A model has to be able to look\n\nA model that declares no image input rejects the whole request, so an image is\nchecked against `inputModalities` before it is sent. **No DeepSeek model\naccepts images** — `deepseek-v4-flash` and `deepseek-v4-pro` are both text-only\n— so out of the box a screenshot is declined with a sentence naming what would\nwork, and your caption still reaches the agent.\n\n**Settings → Telegram → Attachments** offers a dropdown of the models already\nconfigured in Settings → Models. Pick one and images become readable.\n\n`/vision` chooses which model reads images here, or turns the reading off\nentirely with `/vision off`. Off is a real answer rather than the absence of\none: a conversation whose own model can see wants no reader at all, and saying\nso outranks whatever the deployment configured. Like the rest, it is per\nconversation and survives `/new`.\n\n**If the conversation's own model reads images, none of this happens.** The\npicture goes straight through, and the model looks at it. Since DeepSeek\nshipped `deepseek-v4-flash-vision-exp` that is a real choice rather than a\nhypothetical, and it is the better one when the screenshot is not just text: a\ntranscription loses the diagram, the chart, the misaligned layout — everything\nyou were actually asking about.\n\nThe indirection below exists because a provider inspects the whole request\nhistory, so an image binds a conversation to a model that can see. When that\nmodel IS the one you chose, there is nothing to be stuck on and nothing to work\naround — so the reading, the refusal, and the sticky routing all stand down\ntogether.\n\nThe picture never enters your conversation. It goes to a throwaway session on\nthat model, which is asked to transcribe every piece of text in it and describe\nwhat it is; the reply comes back as ordinary text and *that* is what your\nconversation receives, under your own caption. The session is disposed either\nway — it exists for one turn.\n\n",
+   "full_chars": 1958,
+   "sent_chars": 1958,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "123cdxcc/dsh-mindsee",
+   "chunk_id": "md_cap512-f7dea1c2a92f7837",
+   "heading_path": "MindSee",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/123cdxcc/dsh-mindsee/blob/5887b1d3675d7d478d25f60b4dc03ca1b40d583b/README.md#mindsee",
+   "citation_status": "pinned_commit",
+   "commit_sha": "5887b1d3675d7d478d25f60b4dc03ca1b40d583b",
+   "readme_sha256": "3563c808c3b73938622906b50226bf148899a6faa448c66cb54814462f4bcf43",
+   "readme_path": "README.md",
+   "quote": "# MindSee\n\n[English](README.md) · [中文](README.zh-CN.md)\n\nDeepSeek cannot see pictures. MindSee gives it a way to look.\n\nPaste a screenshot into the composer, or point at a JPEG, PNG, or WebP on your machine. The image is described through [MindSee](https://mindsee.app); DeepSeek answers from that description. You stay on the same model—there is no need to switch to a vision model.\n\n## Install\n\nYou will need [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) and the web profile.\n\n```bash\ndsh plugin --profile web add dsh-mindsee\n```\n\nRestart `dsh web` when it finishes.\n\n## Connect your token\n\n1. Create an access token at [mindsee.app](https://mindsee.app).\n2. In DeepSeek Harness, open **Settings → Plugins → MindSee**.\n3. Paste the token and save.\n\n## Ask with a picture\n\nPaste an image into the composer and write your question in the same message. JPEG, PNG, and WebP are supported, up to 20 MB.\n\nA local file path works just as well, if you would rather type than paste.\n",
+   "full_chars": 998,
+   "sent_chars": 998,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 24,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 23,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 1,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1751,
+  "prompt_tokens": 2421,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-c38bd755de4f90a5",
+   "repo": "mengruoa/dsh-vision-toolkit",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-c27a043f1b211346"
+  },
+  {
+   "chunk_id": "md_cap512-e4caa3c0b2a85a73",
+   "repo": "simveit/dsh-whalepod",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-faa0a9e33337e4c6",
+   "repo": "MC5lan/dsh-multimodal",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a1d2e478f105f6a1",
+   "repo": "LLYlab/DSHEssentialTools",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2c7827b3f5003c1d",
+   "repo": "Ghoscro/dsh-ace",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ba4369967bcca8d4",
+   "repo": "sfyyy/dsh-vision-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-19d5fa0d8998195a",
+   "repo": "mengruoa/dsh-vision-toolkit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c27a043f1b211346",
+   "repo": "Anionex/dsh-vision-toolkit",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] mengruoa/dsh-vision-toolkit — DSH Vision Toolkit > Quick start: three steps > 2. Restart and check it\n### 2. Restart and check it\n\nRestart a running Web Profile, then open **Settings → Vision Toolkit**, configure a vision provider, and run **Test vision model** to confirm it is reachable.\n\nThe first start prepares an isolated runtime: the plugin prefers a system Python 3.11+; when none is found, it downloads a hash-verified standalone Python (about 35 MB) from the domestic mirror (`dsh-vision-python-bootstrap-1317715800.cos.ap-guangzhou.myqcloud.com`) on first use, falling back to the GitHub release when the mirror is unreachable. The locked runtime dependencies (Pillow, NumPy, vtracer) are installed from the Tencent Cloud PyPI mirror (`mirrors.cloud.tencent.com/pypi/simple`) first and fall back to the official PyPI index. A normal installation does not require an `agent-vision-toolkit` source checkout or a local path setting.\n\n### 3. Paste an image and describe the outcome you want\n\nPaste a screenshot into the conversation or place an image in the session workspace, then invoke `/vision-skills`. For example:\n\n```text\nInspect this screenshot. Explain the error and tell me what to fix first.\nFind the login button in the top-right corner, return original pixel coordinates, and make a boxed preview.\nCrop this icon and convert it to SVG.\nRebuild the page from reference.png. After each pass, render it and run a pixel diff until the major differences are gone.\n```\n\n\n\n[2] Anionex/dsh-vision-toolkit — DSH Vision Toolkit > Quick start: three steps > 2. Restart and check it\n### 2. Restart and check it\n\nRestart a running Web Profile, then open **Settings → Vision Toolkit**, configure a vision provider, and run **Test vision model** to confirm it is reachable.\n\nThe first start prepares an isolated runtime: the plugin prefers a system Python 3.11+; when none is found, it downloads a hash-verified standalone Python (about 35 MB) from the domestic mirror (`dsh-vision-python-bootstrap-1317715800.cos.ap-guangzhou.myqcloud.com`) on first use, falling back to the GitHub release when the mirror is unreachable. The locked runtime dependencies (Pillow, NumPy, vtracer) are installed from the Tencent Cloud PyPI mirror (`mirrors.cloud.tencent.com/pypi/simple`) first and fall back to the official PyPI index. A normal installation does not require an `agent-vision-toolkit` source checkout or a local path setting.\n\nRuntime preparation runs in the background without delaying Profile startup. The Skill is available on the first turn; visual tool calls wait for preparation and report failures. Disabling the plugin cancels unfinished preparation. Settings remain available to repair a failed setup.\n\n### 3. Paste an image and describe the outcome you want\n\nPaste a screenshot into the conversation or place an image in the session workspace, then invoke `/vision-skills`. For example:\n\n```text\nInspect this screenshot. Explain the error and tell me what to fix first.\nFind the login button in the top-right corner, return original pixel coordinates, and make a boxed preview.\nCrop this icon and convert it to SVG.\nRebuild the page from reference.png. After each pass, render it and run a pixel diff until the major differences are gone.\n```\n\n\n\n[3] limccn/deepseek-vl-support — deepseek-vl-support\n# deepseek-vl-support\n\n> **中文说明** → [docs/README.zh-CN.md](./docs/README.zh-CN.md)\n\n## What this does\n\nSome AI models (like DeepSeek) can read your files, but they **cannot see pictures**.\nScreenshots of errors, UI mockups, charts — invisible to them.\n\nThis small tool gives them \"eyes\". Once installed, whenever the model tries to read a\npicture, the tool sends it to a vision service of your choice (Moonshot, OpenRouter,\nSiliconFlow, Ollama …), receives a detailed text description, and hands it to the model —\nas if the model could see the picture.\n\n```\nModel reads screenshot.png\n  → the tool intercepts the read\n  → picture → vision service → detailed text description comes back\n  → the model receives: \"[Vision of screenshot.png]: <description>\"\n  → the model answers from the description\n```\n\nNo model settings to change, no config files to write — it works automatically after a\none-time setup. One command to install, one command to remove. MIT licensed.\n\n## Who this is for\n\nYou use a text-only model (such as DeepSeek) in **any AI coding agent or IDE** and want it\nto understand pictures: error screenshots, UI mockups, charts, photos of notes. Pick your\ntool in the [install wizard](#quick-install-wizard) below — there is a one-command install\nfor every supported agent, including Claude Code, Codex, Cursor, GitHub Copilot, VS Code,\nOpenCode, Trae, Qwen Code, and 14 more.\n\n\n\n[4] ashafizullah/dsh-telegram — What you can send > A model has to be able to look\n### A model has to be able to look\n\nA model that declares no image input rejects the whole request, so an image is\nchecked against `inputModalities` before it is sent. **No DeepSeek model\naccepts images** — `deepseek-v4-flash` and `deepseek-v4-pro` are both text-only\n— so out of the box a screenshot is declined with a sentence naming what would\nwork, and your caption still reaches the agent.\n\n**Settings → Telegram → Attachments** offers a dropdown of the models already\nconfigured in Settings → Models. Pick one and images become readable.\n\n`/vision` chooses which model reads images here, or turns the reading off\nentirely with `/vision off`. Off is a real answer rather than the absence of\none: a conversation whose own model can see wants no reader at all, and saying\nso outranks whatever the deployment configured. Like the rest, it is per\nconversation and survives `/new`.\n\n**If the conversation's own model reads images, none of this happens.** The\npicture goes straight through, and the model looks at it. Since DeepSeek\nshipped `deepseek-v4-flash-vision-exp` that is a real choice rather than a\nhypothetical, and it is the better one when the screenshot is not just text: a\ntranscription loses the diagram, the chart, the misaligned layout — everything\nyou were actually asking about.\n\nThe indirection below exists because a provider inspects the whole request\nhistory, so an image binds a conversation to a model that can see. When that\nmodel IS the one you chose, there is nothing to be stuck on and nothing to work\naround — so the reading, the refusal, and the sticky routing all stand down\ntogether.\n\nThe picture never enters your conversation. It goes to a throwaway session on\nthat model, which is asked to transcribe every piece of text in it and describe\nwhat it is; the reply comes back as ordinary text and *that* is what your\nconversation receives, under your own caption. The session is disposed either\nway — it exists for one turn.\n\n\n\n[5] 123cdxcc/dsh-mindsee — MindSee\n# MindSee\n\n[English](README.md) · [中文](README.zh-CN.md)\n\nDeepSeek cannot see pictures. MindSee gives it a way to look.\n\nPaste a screenshot into the composer, or point at a JPEG, PNG, or WebP on your machine. The image is described through [MindSee](https://mindsee.app); DeepSeek answers from that description. You stay on the same model—there is no need to switch to a vision model.\n\n## Install\n\nYou will need [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) and the web profile.\n\n```bash\ndsh plugin --profile web add dsh-mindsee\n```\n\nRestart `dsh web` when it finishes.\n\n## Connect your token\n\n1. Create an access token at [mindsee.app](https://mindsee.app).\n2. In DeepSeek Harness, open **Settings → Plugins → MindSee**.\n3. Paste the token and save.\n\n## Ask with a picture\n\nPaste an image into the composer and write your question in the same message. JPEG, PNG, and WebP are supported, up to 20 MB.\n\nA local file path works just as well, if you would rather type than paste.\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want the assistant to actually look at a screenshot I paste and describe what is in it, and it should keep going if the first vision API I configured starts rejecting requests.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2421
+ },
+ "generation": {
+  "text": "To make the assistant look at a pasted screenshot, you can use the `dsh-vision-toolkit` plugin or the `dsh-mindsee` plugin.\n\n**Using `dsh-vision-toolkit`:**\n*   **Usage:** Paste a screenshot into the conversation or session workspace, then invoke `/vision-skills` [1].\n*   **Fallback behavior:** If the first vision provider fails, the plugin downloads a standalone Python runtime and installs dependencies from a domestic mirror first, then falls back to the official PyPI index if the mirror is unreachable [1]. The skill waits for preparation and reports failures if the provider is unavailable [2].\n*   **Configuration:** You must configure a vision provider via **Settings → Vision Toolkit** after restarting the Web Profile [1].\n\n**Using `dsh-mindsee`:**\n*   **Usage:** Paste an image (JPEG, PNG, or WebP) into the composer along with your question [5].\n*   **Fallback behavior:** The plugin sends the image to the configured vision service (MindSee). The provided passages do not explicitly state whether `dsh-mindsee` automatically retries or falls back to a different vision API if the first one rejects requests; it simply states the image is described through MindSee and the model answers from that description [5].\n*   **Configuration",
+  "raw_text": "To make the assistant look at a pasted screenshot, you can use the `dsh-vision-toolkit` plugin or the `dsh-mindsee` plugin.\n\n**Using `dsh-vision-toolkit`:**\n*   **Usage:** Paste a screenshot into the conversation or session workspace, then invoke `/vision-skills` [1].\n*   **Fallback behavior:** If the first vision provider fails, the plugin downloads a standalone Python runtime and installs dependencies from a domestic mirror first, then falls back to the official PyPI index if the mirror is unreachable [1]. The skill waits for preparation and reports failures if the provider is unavailable [2].\n*   **Configuration:** You must configure a vision provider via **Settings → Vision Toolkit** after restarting the Web Profile [1].\n\n**Using `dsh-mindsee`:**\n*   **Usage:** Paste an image (JPEG, PNG, or WebP) into the composer along with your question [5].\n*   **Fallback behavior:** The plugin sends the image to the configured vision service (MindSee). The provided passages do not explicitly state whether `dsh-mindsee` automatically retries or falls back to a different vision API if the first one rejects requests; it simply states the image is described through MindSee and the model answers from that description [5].\n*   **Configuration",
+  "thinking": "",
+  "prompt_tokens": 2421,
+  "completion_tokens": 280,
+  "ttft_ms": 1037.96,
+  "generation_ms": 26056.02,
+  "decode_ms": 25018.05,
+  "tokens_per_sec": 11.19,
+  "tokens_per_sec_incl_prefill": 10.75,
+  "finish_reason": "length"
+ },
+ "answer": "To make the assistant look at a pasted screenshot, you can use the `dsh-vision-toolkit` plugin or the `dsh-mindsee` plugin.\n\n**Using `dsh-vision-toolkit`:**\n*   **Usage:** Paste a screenshot into the conversation or session workspace, then invoke `/vision-skills` [1].\n*   **Fallback behavior:** If the first vision provider fails, the plugin downloads a standalone Python runtime and installs dependencies from a domestic mirror first, then falls back to the official PyPI index if the mirror is unreachable [1]. The skill waits for preparation and reports failures if the provider is unavailable [2].\n*   **Configuration:** You must configure a vision provider via **Settings → Vision Toolkit** after restarting the Web Profile [1].\n\n**Using `dsh-mindsee`:**\n*   **Usage:** Paste an image (JPEG, PNG, or WebP) into the composer along with your question [5].\n*   **Fallback behavior:** The plugin sends the image to the configured vision service (MindSee). The provided passages do not explicitly state whether `dsh-mindsee` automatically retries or falls back to a different vision API if the first one rejects requests; it simply states the image is described through MindSee and the model answers from that description [5].\n*   **Configuration",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "mengruoa/dsh-vision-toolkit",
+   "chunk_id": "md_cap512-ef94f02739b04f48",
+   "heading_path": "DSH Vision Toolkit > Quick start: three steps > 2. Restart and check it",
+   "url": "https://github.com/mengruoa/dsh-vision-toolkit/blob/HEAD/README.md#2-restart-and-check-it",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Anionex/dsh-vision-toolkit",
+   "chunk_id": "md_cap512-17880e88f3705c99",
+   "heading_path": "DSH Vision Toolkit > Quick start: three steps > 2. Restart and check it",
+   "url": "https://github.com/Anionex/dsh-vision-toolkit/blob/49dd4caf259e3751f5c668817ac972487081690a/README.md#2-restart-and-check-it",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "limccn/deepseek-vl-support",
+   "chunk_id": "md_cap512-97bb2f9064579399",
+   "heading_path": "deepseek-vl-support",
+   "url": "https://github.com/limccn/deepseek-vl-support/blob/HEAD/README.md#deepseek-vl-support",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "ashafizullah/dsh-telegram",
+   "chunk_id": "md_cap512-6c55fe95eb677ab7",
+   "heading_path": "What you can send > A model has to be able to look",
+   "url": "https://github.com/ashafizullah/dsh-telegram/blob/183c53e1098ab49ee8985fa9631aa39b60a803d4/README.md#a-model-has-to-be-able-to-look",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "123cdxcc/dsh-mindsee",
+   "chunk_id": "md_cap512-f7dea1c2a92f7837",
+   "heading_path": "MindSee",
+   "url": "https://github.com/123cdxcc/dsh-mindsee/blob/5887b1d3675d7d478d25f60b4dc03ca1b40d583b/README.md#mindsee",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "mengruoa/dsh-vision-toolkit",
+    "chunk_id": "md_cap512-ef94f02739b04f48",
+    "heading_path": "DSH Vision Toolkit > Quick start: three steps > 2. Restart and check it",
+    "citation_status": "head_only",
+    "url": "https://github.com/mengruoa/dsh-vision-toolkit/blob/HEAD/README.md#2-restart-and-check-it"
+   },
+   {
+    "number": 2,
+    "repo": "Anionex/dsh-vision-toolkit",
+    "chunk_id": "md_cap512-17880e88f3705c99",
+    "heading_path": "DSH Vision Toolkit > Quick start: three steps > 2. Restart and check it",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Anionex/dsh-vision-toolkit/blob/49dd4caf259e3751f5c668817ac972487081690a/README.md#2-restart-and-check-it"
+   },
+   {
+    "number": 5,
+    "repo": "123cdxcc/dsh-mindsee",
+    "chunk_id": "md_cap512-f7dea1c2a92f7837",
+    "heading_path": "MindSee",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/123cdxcc/dsh-mindsee/blob/5887b1d3675d7d478d25f60b4dc03ca1b40d583b/README.md#mindsee"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "To make the assistant look at a pasted screenshot, you can use the `dsh-vision-toolkit` plugin or the `dsh-mindsee` plugin.",
+   "**Fallback behavior:** The plugin sends the image to the configured vision service (MindSee).",
+   "The provided passages do not explicitly state whether `dsh-mindsee` automatically retries or falls back to a different vision API if the first one rejects requests;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 6,
+  "n_sentences": 12,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 80.87,
+  "evidence_ms": 64.24,
+  "generation_ms": 26056.02,
+  "ttft_ms": 1037.96,
+  "end_to_end_ms": 26201.13,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:42:13Z",
+   "generation_ms": 26061.73,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:42:13Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:42:13Z"
+ }
+}

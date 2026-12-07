@@ -1,0 +1,378 @@
+{
+ "question_id": "q-windows_desktop-023",
+ "task_type": null,
+ "subtype": null,
+ "question": "How do I list two CLI agents in dsh-plugin-zn-agent-client's config, make one the default, and what does autoAllowPermissions do?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 88.753,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.844,
+    "encode_ms": 0.0,
+    "search_ms": 11.058
+   },
+   "dense": {
+    "retrieve_ms": 75.138,
+    "encode_ms": 52.329,
+    "search_ms": 22.998
+   },
+   "fusion_ms": 0.561,
+   "evidence_ms": 0.31,
+   "total_ms": 88.604
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "bluesky8318/dsh-plugin-zn-agent-client",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-04bcc9131cd9ac14",
+     "md_cap512-a021f176259ac140"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "HubaKing/dsh-community-plugins",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9870dbf43c229a28"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "btspoony/dsh-supervision",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d399c811423426e7"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "HanphoneJan/dsh-a2a",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a1dac89e1977a347"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-23a7a3da4f90b95f",
+     "md_cap512-2cf583e7508ffc15",
+     "md_cap512-2bca9f37c5c1e70f"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "luzhengyangtx/dsh-telegram-duty",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bbb8a525638d6523"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "fan56/dsh-subagent-registry",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2446d88c4cd0f975",
+     "md_cap512-d627a091cd7ea335",
+     "md_cap512-bee0645e72d8f7aa"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "DevTarlow/dsh-response-chime",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9f757e25b7016302"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "cainiao1992/dsh-codebuddy-auth",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bd4b3ba5836fd4e9"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "kazecreator/dsh-settings-pro",
+    "rrf_score": 0.082082551595,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-34043d2a24004e3c",
+     "md_cap512-0d98a0c0661bd4ef"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "bluesky8318/dsh-plugin-zn-agent-client",
+   "chunk_id": "md_cap512-04bcc9131cd9ac14",
+   "heading_path": "dsh-plugin-zn-agent-client",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bluesky8318/dsh-plugin-zn-agent-client/blob/HEAD/README.md#dsh-plugin-zn-agent-client",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0ba41438aa6bafe071703774980d25312c95b7223076da00481644ee0a986c78",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-zn-agent-client\n\nEnglish | [中文](README.zh.md)\n\nDeepSeek Harness (`dsh`) plugin that turns DSH into an **Agent Client Protocol (ACP) client**: call local CLI agents — Claude Code, Codex, Gemini CLI, opencode, Kiro, and more — over stdio, from inside a DSH session.\n\n- **Tool `list_acp_agents`** — lists the agents configured in plugin settings\n- **Tool `call_acp_agent`** — sends a prompt to one agent and returns its reply (session id, stop reason, token usage included)\n- **Subagent provider `acp`** — the same capability exposed on `ctx.subagents`, so delegation-side plugins can route work to ACP agents\n\nThe ACP connection layer is ported from [obsidian-agent-client](https://github.com/rait-09/obsidian-agent-client) (`src/acp/`), keeping its hard-won behaviours: detached process-group spawn, NDJSON transport, initialize handshake, silent-failure detection with a rolling stderr buffer, and a replacement-safe process exit guard.\n\n## Install\n\n```sh\ndsh plugin add dsh-plugin-zn-agent-client\n```\n\n(or install the bundle from source via the Plugins page / `plugin_manager install_bundle`.)\n\n",
+   "full_chars": 1109,
+   "sent_chars": 1109,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "bluesky8318/dsh-plugin-zn-agent-client",
+   "chunk_id": "md_cap512-a021f176259ac140",
+   "heading_path": "dsh-plugin-zn-agent-client > Configure",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bluesky8318/dsh-plugin-zn-agent-client/blob/HEAD/README.md#configure",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0ba41438aa6bafe071703774980d25312c95b7223076da00481644ee0a986c78",
+   "readme_path": "README.md",
+   "quote": "## Configure\n\nAdd agents in Settings → Plugins (or in `cordis.patch.yml`):\n\n```yaml\n- insert:\n    - id: dsh-plugin-zn-agent-client\n      config:\n        agents:\n          - id: claude-code\n            displayName: Claude Code\n            command: claude-agent-acp\n            args: []\n            workingDirectory: /path/to/workdir\n        defaultAgent: claude-code\n        autoAllowPermissions: true   # auto-approve agent permission requests\n```\n\nAgent commands follow the ACP preset table: `claude-agent-acp` (Claude Code), `codex-acp` (Codex), `gemini --experimental-acp` (Gemini CLI), `opencode acp`, `kiro-cli acp`, `pi-acp`, `agy acp` (Antigravity), etc.\n\n## Development\n\n```sh\npnpm install --ignore-scripts\npnpm typecheck        # tsc --noEmit\npnpm test:unit        # vitest\npnpm build            # tsdown → lib/\nnode test/smoke.mjs   # smoke over built lib\npnpm exec node test/e2e-acp.mjs   # real E2E against claude-agent-acp (needs the binary)\n```\n\nDesign notes: [docs/DESIGN.md](docs/DESIGN.md).\n\n## License\n\nMIT\n",
+   "full_chars": 1025,
+   "sent_chars": 1025,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 2,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "bluesky8318/dsh-plugin-zn-agent-client"
+  ],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 2,
+  "selected": 2,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "bluesky8318/dsh-plugin-zn-agent-client"
+  ],
+  "sent_tokens": 574,
+  "prompt_tokens": 1165,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] bluesky8318/dsh-plugin-zn-agent-client — dsh-plugin-zn-agent-client\n# dsh-plugin-zn-agent-client\n\nEnglish | [中文](README.zh.md)\n\nDeepSeek Harness (`dsh`) plugin that turns DSH into an **Agent Client Protocol (ACP) client**: call local CLI agents — Claude Code, Codex, Gemini CLI, opencode, Kiro, and more — over stdio, from inside a DSH session.\n\n- **Tool `list_acp_agents`** — lists the agents configured in plugin settings\n- **Tool `call_acp_agent`** — sends a prompt to one agent and returns its reply (session id, stop reason, token usage included)\n- **Subagent provider `acp`** — the same capability exposed on `ctx.subagents`, so delegation-side plugins can route work to ACP agents\n\nThe ACP connection layer is ported from [obsidian-agent-client](https://github.com/rait-09/obsidian-agent-client) (`src/acp/`), keeping its hard-won behaviours: detached process-group spawn, NDJSON transport, initialize handshake, silent-failure detection with a rolling stderr buffer, and a replacement-safe process exit guard.\n\n## Install\n\n```sh\ndsh plugin add dsh-plugin-zn-agent-client\n```\n\n(or install the bundle from source via the Plugins page / `plugin_manager install_bundle`.)\n\n\n\n[2] bluesky8318/dsh-plugin-zn-agent-client — dsh-plugin-zn-agent-client > Configure\n## Configure\n\nAdd agents in Settings → Plugins (or in `cordis.patch.yml`):\n\n```yaml\n- insert:\n    - id: dsh-plugin-zn-agent-client\n      config:\n        agents:\n          - id: claude-code\n            displayName: Claude Code\n            command: claude-agent-acp\n            args: []\n            workingDirectory: /path/to/workdir\n        defaultAgent: claude-code\n        autoAllowPermissions: true   # auto-approve agent permission requests\n```\n\nAgent commands follow the ACP preset table: `claude-agent-acp` (Claude Code), `codex-acp` (Codex), `gemini --experimental-acp` (Gemini CLI), `opencode acp`, `kiro-cli acp`, `pi-acp`, `agy acp` (Antigravity), etc.\n\n## Development\n\n```sh\npnpm install --ignore-scripts\npnpm typecheck        # tsc --noEmit\npnpm test:unit        # vitest\npnpm build            # tsdown → lib/\nnode test/smoke.mjs   # smoke over built lib\npnpm exec node test/e2e-acp.mjs   # real E2E against claude-agent-acp (needs the binary)\n```\n\nDesign notes: [docs/DESIGN.md](docs/DESIGN.md).\n\n## License\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: How do I list two CLI agents in dsh-plugin-zn-agent-client's config, make one the default, and what does autoAllowPermissions do?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 1165
+ },
+ "generation": {
+  "text": "To list two CLI agents in `bluesky8318/dsh-plugin-zn-agent-client`'s config, add two entries under the `agents` key in the plugin configuration, each with an `id`, `displayName`, `command`, and optional `args` and `workingDirectory` fields [2]. To make one the default, set the `defaultAgent` key to the `id` of that agent [2]. The `autoAllowPermissions` flag, when set to `true`, automatically approves agent permission requests [2].\n\nExample configuration:\n```yaml\n- insert:\n    - id: dsh-plugin-zn-agent-client\n      config:\n        agents:\n          - id: agent-one\n            displayName: Agent One\n            command: agent-one-command\n          - id: agent-two\n            displayName: Agent Two\n            command: agent-two-command\n        defaultAgent: agent-one\n        autoAllowPermissions: true\n```",
+  "raw_text": "To list two CLI agents in `bluesky8318/dsh-plugin-zn-agent-client`'s config, add two entries under the `agents` key in the plugin configuration, each with an `id`, `displayName`, `command`, and optional `args` and `workingDirectory` fields [2]. To make one the default, set the `defaultAgent` key to the `id` of that agent [2]. The `autoAllowPermissions` flag, when set to `true`, automatically approves agent permission requests [2].\n\nExample configuration:\n```yaml\n- insert:\n    - id: dsh-plugin-zn-agent-client\n      config:\n        agents:\n          - id: agent-one\n            displayName: Agent One\n            command: agent-one-command\n          - id: agent-two\n            displayName: Agent Two\n            command: agent-two-command\n        defaultAgent: agent-one\n        autoAllowPermissions: true\n```",
+  "thinking": "",
+  "prompt_tokens": 1165,
+  "completion_tokens": 200,
+  "ttft_ms": 520.3,
+  "generation_ms": 12921.34,
+  "decode_ms": 12401.04,
+  "tokens_per_sec": 16.13,
+  "tokens_per_sec_incl_prefill": 15.48,
+  "finish_reason": "stop"
+ },
+ "answer": "To list two CLI agents in `bluesky8318/dsh-plugin-zn-agent-client`'s config, add two entries under the `agents` key in the plugin configuration, each with an `id`, `displayName`, `command`, and optional `args` and `workingDirectory` fields [2]. To make one the default, set the `defaultAgent` key to the `id` of that agent [2]. The `autoAllowPermissions` flag, when set to `true`, automatically approves agent permission requests [2].\n\nExample configuration:\n```yaml\n- insert:\n    - id: dsh-plugin-zn-agent-client\n      config:\n        agents:\n          - id: agent-one\n            displayName: Agent One\n            command: agent-one-command\n          - id: agent-two\n            displayName: Agent Two\n            command: agent-two-command\n        defaultAgent: agent-one\n        autoAllowPermissions: true\n```",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "bluesky8318/dsh-plugin-zn-agent-client",
+   "chunk_id": "md_cap512-04bcc9131cd9ac14",
+   "heading_path": "dsh-plugin-zn-agent-client",
+   "url": "https://github.com/bluesky8318/dsh-plugin-zn-agent-client/blob/HEAD/README.md#dsh-plugin-zn-agent-client",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "bluesky8318/dsh-plugin-zn-agent-client",
+   "chunk_id": "md_cap512-a021f176259ac140",
+   "heading_path": "dsh-plugin-zn-agent-client > Configure",
+   "url": "https://github.com/bluesky8318/dsh-plugin-zn-agent-client/blob/HEAD/README.md#configure",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "bluesky8318/dsh-plugin-zn-agent-client",
+    "chunk_id": "md_cap512-a021f176259ac140",
+    "heading_path": "dsh-plugin-zn-agent-client > Configure",
+    "citation_status": "head_only",
+    "url": "https://github.com/bluesky8318/dsh-plugin-zn-agent-client/blob/HEAD/README.md#configure"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1
+  ],
+  "uncited_claims": [],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 18,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 88.753,
+  "evidence_ms": 8.88,
+  "generation_ms": 12921.34,
+  "ttft_ms": 520.3,
+  "end_to_end_ms": 13018.97,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:06:22Z",
+   "generation_ms": 12924.54,
+   "finish_reason": "stop",
+   "completion_tokens": 200
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:06:22Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:06:22Z"
+ }
+}

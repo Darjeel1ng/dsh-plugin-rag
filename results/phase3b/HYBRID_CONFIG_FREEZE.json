@@ -1,0 +1,63 @@
+{
+  "freeze_version": "phase3b-config-freeze/v1",
+  "config_path": "configs/hybrid_experiments.json",
+  "config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "frozen_at": "2026-12-06T01:03:06Z",
+  "experiment_version": "phase3b-hybrid/v1",
+  "selection_rule": {
+    "primary_metric": "repo-level strict nDCG@10",
+    "direction": "higher is better",
+    "tie_threshold_abs": 0.002,
+    "tie_break_order": [
+      "1. repo-level strict nDCG@10 (higher)",
+      "2. repo-level strict Recall@10 (higher)",
+      "3. MRR strict (higher)",
+      "4. span recall@10 (higher)",
+      "5. smaller rrf_k (lower latency)",
+      "6. smaller |log(w_bm25 / w_dense)| (closer to equal weight)"
+    ],
+    "rationale": "0.002 is the resolution below which the 171-query paired bootstrap cannot separate two configurations; the remaining criteria prefer the configuration that is cheaper and less tuned.",
+    "no_test_use": "the rule is applied to dev only and is recorded here before the grid is scored"
+  },
+  "grid": {
+    "rrf_k": [
+      10,
+      60,
+      100
+    ],
+    "weights": [
+      "equal",
+      "bm25_x1.25",
+      "bm25_x1.5",
+      "bm25_x2",
+      "bm25_x3",
+      "dense_x1.25",
+      "dense_x1.5",
+      "dense_x2"
+    ],
+    "size": 24
+  },
+  "input_check": {
+    "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "dataset_id_expected": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae",
+    "chunk_stream_expected": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae",
+    "bm25_index_sha256": "4d33f1b33758f480a55598a54096c9166360e8d38f310da510d7ed0c60b9155c",
+    "bm25_index_expected": "4d33f1b33758f480a55598a54096c9166360e8d38f310da510d7ed0c60b9155c",
+    "dense_index_sha256": "4262f66635eec3466d31e00f261ddf5241157d05ef40716f1ff976e7980df0dd",
+    "dense_index_expected": "4262f66635eec3466d31e00f261ddf5241157d05ef40716f1ff976e7980df0dd",
+    "dense_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "dense_revision_expected": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "qrels_dev_sha256": "1ba92e1d522db6f2f08202af1a2973288cc87df22b0cceddf16bfa7e6c498451",
+    "qrels_dev_expected": "1ba92e1d522db6f2f08202af1a2973288cc87df22b0cceddf16bfa7e6c498451"
+  },
+  "checks": {
+    "dataset_id": true,
+    "chunk_stream": true,
+    "bm25_index": true,
+    "dense_index": true,
+    "dense_revision": true,
+    "qrels_dev": true
+  },
+  "ok": true
+}

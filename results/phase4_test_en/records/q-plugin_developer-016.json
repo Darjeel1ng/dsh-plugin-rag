@@ -1,0 +1,560 @@
+{
+ "question_id": "q-plugin_developer-016",
+ "task_type": null,
+ "subtype": null,
+ "question": "Which one gives me `mem_wake`, `mem_search`, `mem_write` and `mem_status` tools, a `/mem tidy` that archives sessions older than `keepDays`, and a `/mem export --force` that regenerates everything?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 86.089,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 5.518,
+    "encode_ms": 0.0,
+    "search_ms": 6.114
+   },
+   "dense": {
+    "retrieve_ms": 77.363,
+    "encode_ms": 56.443,
+    "search_ms": 21.541
+   },
+   "fusion_ms": 0.602,
+   "evidence_ms": 0.294,
+   "total_ms": 85.948
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "WU079/dsh-memory-keeper",
+    "rrf_score": 0.213286713287,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8c06460cde84bbb3",
+     "md_cap512-76cb743fd1a54c9f",
+     "md_cap512-2f4c831dbc528430"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "mattcarvercom/dsh-unified-memory",
+    "rrf_score": 0.145604395604,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b66b99dce142a792",
+     "md_cap512-7f34092562bcbde2",
+     "md_cap512-6f20705881c5d98d"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "WODE25500/dsh-mem",
+    "rrf_score": 0.134708737864,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d74b7d0a90d10256",
+     "md_cap512-b6d3bafbc9a79766",
+     "md_cap512-53775f177967de98"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "bonerush/dsh-obsidian-mem",
+    "rrf_score": 0.125188536953,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7f17ee0190fa8f46",
+     "md_cap512-1aff7191a0f1dac6",
+     "md_cap512-dc1e75e9edf3073a"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "jackchen13755/dsh-memory-core",
+    "rrf_score": 0.118518518519,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e121519e47b266a2",
+     "md_cap512-8a5803167668b1e5",
+     "md_cap512-e1ea2f448266f0ae"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "cairunze3/deepseek-harness-memory-core",
+    "rrf_score": 0.112337662338,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7f584858bd043196",
+     "md_cap512-7f4cee4f0b19fddb"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Bleed00/dsh-claude-mem",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b9400b4e1c3f5e14",
+     "md_cap512-f3479443fc8fcf31"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "piecuzwhynot/dsh-external-workers",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c909c3945a088269"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "dogbotowo-oss/dsh-long-memory",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9a99b25fb43f48ba"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "WA2124184/dsh-ai-trends-digest",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-85704e6e6d835304"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "WU079/dsh-memory-keeper",
+   "chunk_id": "md_cap512-8c06460cde84bbb3",
+   "heading_path": "dsh-memory-keeper > Memory graph",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/WU079/dsh-memory-keeper/blob/HEAD/README.md#memory-graph",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "cac2963c9371f2be80277406d133c50aa7c14fc955269e68ded14d811806e9c0",
+   "readme_path": "README.md",
+   "quote": "## Memory graph\n\n`lib/assoc.mjs` is the part of this plugin that lets memories find each other: seed matching → keyword overlap →\none-hop diffusion. It surfaces in two places:\n\n- after `mem_write`, the result carries a `suggestLinks` list (plus a short `hint`) with the `[[keys]]` that fit the\n  text you just saved — computed from your existing graph, not from a template;\n- `mem_search` returns a `related` field: entries you can reach by following graph edges, i.e. further than plain\n  keyword matches.\n\nThe same logic also ships as a small CLI, for when you want to check links before saving or see where a topic leads:\n\n```bash\ncd <your-memory-dir>/memory-graph\npython build.py                 # read MEMORY.md + diary/, write graph.db / graph.json\npython query.py \"some topic\"    # diffuse-activation recall\npython suggest_links.py --file draft.md   # which [[keys]] to link\n```\n\nUsage, directory conventions and the design rationale are in\n[`tools/memory-graph/README.md`](tools/memory-graph/README.md); the main-file and diary templates are in\n[`examples/MEMORY.example.md`](examples/MEMORY.example.md). `graph.db` / `graph.json` are derived data — delete and\nrebuild them any time; they are already in `.gitignore`.\n\n## `/mem` command\n\n| command | what it does |\n|---|---|\n| `/mem wake` | same digest as `mem_wake` |\n| `/mem tidy` | incremental export, then archive sessions older than `keepDays` that are not the newest in their workspace (`archive` off = export only) |\n| `/mem export` | export sessions right now (`--force` regenerates everything) |\n| `/mem search <word>` | same search as `mem_search` |\n| `/mem status` | same state as `mem_status` |\n\n",
+   "full_chars": 1666,
+   "sent_chars": 1666,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "mattcarvercom/dsh-unified-memory",
+   "chunk_id": "md_cap512-b66b99dce142a792",
+   "heading_path": "dsh-unified-memory > Which folder a session uses",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/mattcarvercom/dsh-unified-memory/blob/HEAD/README.md#which-folder-a-session-uses",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "30168921511ad4d9fd474999293ce3606199dfadcb789828f1872b1b35405b72",
+   "readme_path": "README.md",
+   "quote": "## Which folder a session uses\n\nClaude Code keys memory by the git repository root of the directory it was launched from (a worktree maps to its main checkout), or the directory itself outside a repository. The key replaces every non-alphanumeric character with `-`, so `/home/me/dev` becomes `-home-me-dev`; keys over 200 characters are cut and given a hash suffix.\n\ndsh sessions often start deeper than where Claude Code was launched, so the plugin walks from the session's root up to the nearest ancestor that already has a memory folder on either side, stopping at your home directory. Without a match, the root's own key is used. `projectAliases` apply before the walk.\n\n## Search\n\n`memory action=search` and `mem search` use a SQLite FTS5 index (built into Node's `node:sqlite`, no native dependency) with Porter stemming and bm25 ranking, name and description weighted above the body. The markdown files are the only source of truth: the index lives in `indexDir`, is updated incrementally, and can be deleted at any time.\n\nWith the default `promptMode: feedback`, only the standing feedback rules are preloaded (about 1k tokens for a hundred memories) and the agent searches for everything else per task. `promptMode: full` also preloads each `MEMORY.md` and a file list, which saves a search call per task at the cost of a prompt that grows with the store; before 1.0.1 it was the default.\n\n## The agent's tool\n\nThe `memory` tool offers `add`, `update`, `delete`, `search`, `list` and `read`. `add` refuses a memory whose name or description closely matches an existing one and lists the matches, so the agent updates one of them instead; `force: true` saves anyway. The model decides when to save; the injected prompt tells it what is worth keeping.\n\n",
+   "full_chars": 1761,
+   "sent_chars": 1761,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "WODE25500/dsh-mem",
+   "chunk_id": "md_cap512-d74b7d0a90d10256",
+   "heading_path": "dsh-mem",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/WODE25500/dsh-mem/blob/HEAD/README.md#dsh-mem",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "f052513006ee00b176cff861115ebd946987d17f464aede0f2249c8369b47cc7",
+   "readme_path": "README.md",
+   "quote": "# dsh-mem\n\n**Native cross-session persistent memory for DeepSeek Harness — zero external\ndependencies.**\n\nThis is a lightweight, self-contained replacement for a claude-mem adapter. It gives\nthe dsh agent persistent memory across sessions with **no bun, no worker daemon, no\nHTTP server, no third-party checkout** — just Node's built-in `node:sqlite` and a\nsingle `fetch` to DeepSeek.\n\n## What it does\n\n- **Records** — listens to the dsh `session/event` firehose and accumulates each\n  turn's assistant text + tool results.\n- **Compresses** — on `turn/end`, sends the turn to the DeepSeek chat API and\n  extracts 1–3 durable, re-usable memories (decisions, gotchas, file locations).\n- **Stores** — saves them in a **project-local** SQLite DB at `<cwd>/.dsh-mem.db`.\n  Indexed with FTS5 for search.\n- **Injects** — each turn, a `memtenance` system-prompt section surfaces the most\n  recent memories (synchronous local read, no async timing issues).\n- **Recalls** — `mem_search` / `mem_save` / `mem_status` tools.\n\nThe memory store is **per project** (isolated by cwd), so switching projects never\nmixes memories.\n\n## Requirements\n\n- dsh 0.1.1-rc.2+ (`@deepseek-ai/dsh-tools >=0.1.1-rc.2 <0.2.0`)\n- Node 22+ with `node:sqlite` (built-in; Node 24 verified). An experimental-warning\n  on startup is harmless.\n- A DeepSeek (or any OpenAI-compatible) API key for compression.\n  **No bun, no claude-mem, no external services.**\n\n",
+   "full_chars": 1422,
+   "sent_chars": 1422,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "bonerush/dsh-obsidian-mem",
+   "chunk_id": "md_cap512-7f17ee0190fa8f46",
+   "heading_path": "dsh-obsidian-mem > Highlights",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bonerush/dsh-obsidian-mem/blob/8609129f3f7eec37d8fd95d94d2a544fb32c1b58/README.md#highlights",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8609129f3f7eec37d8fd95d94d2a544fb32c1b58",
+   "readme_sha256": "c66fcdcabe9b0635e1785fa2379f091220f515afeb4f4f69a9e566d50e420b72",
+   "readme_path": "README.md",
+   "quote": "| | What it gives you |\n|---|---|\n| 🧠 **Plain-Markdown memory** | One project gets one stable `projectId`, one committed pointer file and one directory in the vault. Obsidian only displays the result; the vault outlives DSH and stays readable with the plugin uninstalled. |\n| 🔌 **Protocol plus adapters** | Vault layout, pointer and note frontmatter are a protocol: `skills/obsidian-mem/SKILL.md` ships it for any Agent-Skills harness, and `codex/` installs the same six operations into Codex CLI through an MCP server that imports `lib/` instead of copying it. |\n| ✍️ **Six memory tools** | `mem_search`, `mem_read`, `mem_write`, `mem_log`, `mem_brief`, `mem_admin` — transactional writes, a rebuildable SQLite/FTS5 cache, and a session brief that stays inside a fixed character budget. |\n| 🔎 **Retrieval with a default semantic engine, local or cloud** | FTS5/BM25 baseline; the `hybrid` engine is the default and adds a semantic channel once you point `retrievalProvider` at an embedding service — a loopback one (`egress: loopback`) or an internal/cloud gateway (`egress: remote` stated explicitly, `apiStyle: openai` speaking OpenAI `/embeddings` directly); no provider configured means the lexical path, unchanged. Plus a local TF-IDF/cosine reranker (`sparse`), same-day create/update accounting, per-turn relevant-note recall, and a brief that is navigation rather than a content dump. |\n| 🗂️ **Distillation and curation** | Completed turns distill into typed notes in the background, through the DSH host `llm` by default (`transport: host`) or straight to an OpenAI-compatible endpoint (`transport: http`: a local Ollama/LM Studio server or a cloud gateway), so a host with no routed provider can still distil; near-duplicates and risky rewrites are parked as proposals that only a person can approve — with `dsh-obsidian-mem-review`, in a terminal. |\n| 📊 **Live memory panel** | A GitHub-style 53-week activity calendar with fixed 10 px cells, month and weekday labels, a hover tooltip and in-figure horizontal scrolling; new-versus-updated flow bars, a tag treemap",
+   "full_chars": 2076,
+   "sent_chars": 2076,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Bleed00/dsh-claude-mem",
+   "chunk_id": "md_cap512-b9400b4e1c3f5e14",
+   "heading_path": "dsh-claude-mem",
+   "repo_rank": 7,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Bleed00/dsh-claude-mem/blob/c5c283ee209c82328f14db1d26b1ff33596dcd55/README.md#dsh-claude-mem",
+   "citation_status": "pinned_commit",
+   "commit_sha": "c5c283ee209c82328f14db1d26b1ff33596dcd55",
+   "readme_sha256": "1d4b44a4e8046244e28cd627dc14a6c20d4a0b53d853a1305ea362bdce1b88eb",
+   "readme_path": "README.md",
+   "quote": "# dsh-claude-mem\n\nA [DeepSeek Harness](https://github.com/deepseek-ai) plugin that integrates [claude-mem](https://github.com/thedotmack/claude-mem): query persisted cross-session memory, inject per-project context at session start, save manual memories, and drive session summarization — all through a local claude-mem worker's HTTP API.\n\nIt registers the model-facing tools `mem_search`, `mem_timeline`, `mem_get_observations`, `mem_save`, and `mem_context`, the `mem-search` skill, and the lifecycle hooks (`agent/session-start` context injection, optional `tools/post-execute` ingestion, optional `agent/turn-stopping` summarization). It is a single self-contained package with no monorepo-only dependencies.\n\n",
+   "full_chars": 714,
+   "sent_chars": 714,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1923,
+  "prompt_tokens": 2598,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-e121519e47b266a2",
+   "repo": "jackchen13755/dsh-memory-core",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7f584858bd043196",
+   "repo": "cairunze3/deepseek-harness-memory-core",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c909c3945a088269",
+   "repo": "piecuzwhynot/dsh-external-workers",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9a99b25fb43f48ba",
+   "repo": "dogbotowo-oss/dsh-long-memory",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-85704e6e6d835304",
+   "repo": "WA2124184/dsh-ai-trends-digest",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-76cb743fd1a54c9f",
+   "repo": "WU079/dsh-memory-keeper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7f34092562bcbde2",
+   "repo": "mattcarvercom/dsh-unified-memory",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] WU079/dsh-memory-keeper — dsh-memory-keeper > Memory graph\n## Memory graph\n\n`lib/assoc.mjs` is the part of this plugin that lets memories find each other: seed matching → keyword overlap →\none-hop diffusion. It surfaces in two places:\n\n- after `mem_write`, the result carries a `suggestLinks` list (plus a short `hint`) with the `[[keys]]` that fit the\n  text you just saved — computed from your existing graph, not from a template;\n- `mem_search` returns a `related` field: entries you can reach by following graph edges, i.e. further than plain\n  keyword matches.\n\nThe same logic also ships as a small CLI, for when you want to check links before saving or see where a topic leads:\n\n```bash\ncd <your-memory-dir>/memory-graph\npython build.py                 # read MEMORY.md + diary/, write graph.db / graph.json\npython query.py \"some topic\"    # diffuse-activation recall\npython suggest_links.py --file draft.md   # which [[keys]] to link\n```\n\nUsage, directory conventions and the design rationale are in\n[`tools/memory-graph/README.md`](tools/memory-graph/README.md); the main-file and diary templates are in\n[`examples/MEMORY.example.md`](examples/MEMORY.example.md). `graph.db` / `graph.json` are derived data — delete and\nrebuild them any time; they are already in `.gitignore`.\n\n## `/mem` command\n\n| command | what it does |\n|---|---|\n| `/mem wake` | same digest as `mem_wake` |\n| `/mem tidy` | incremental export, then archive sessions older than `keepDays` that are not the newest in their workspace (`archive` off = export only) |\n| `/mem export` | export sessions right now (`--force` regenerates everything) |\n| `/mem search <word>` | same search as `mem_search` |\n| `/mem status` | same state as `mem_status` |\n\n\n\n[2] mattcarvercom/dsh-unified-memory — dsh-unified-memory > Which folder a session uses\n## Which folder a session uses\n\nClaude Code keys memory by the git repository root of the directory it was launched from (a worktree maps to its main checkout), or the directory itself outside a repository. The key replaces every non-alphanumeric character with `-`, so `/home/me/dev` becomes `-home-me-dev`; keys over 200 characters are cut and given a hash suffix.\n\ndsh sessions often start deeper than where Claude Code was launched, so the plugin walks from the session's root up to the nearest ancestor that already has a memory folder on either side, stopping at your home directory. Without a match, the root's own key is used. `projectAliases` apply before the walk.\n\n## Search\n\n`memory action=search` and `mem search` use a SQLite FTS5 index (built into Node's `node:sqlite`, no native dependency) with Porter stemming and bm25 ranking, name and description weighted above the body. The markdown files are the only source of truth: the index lives in `indexDir`, is updated incrementally, and can be deleted at any time.\n\nWith the default `promptMode: feedback`, only the standing feedback rules are preloaded (about 1k tokens for a hundred memories) and the agent searches for everything else per task. `promptMode: full` also preloads each `MEMORY.md` and a file list, which saves a search call per task at the cost of a prompt that grows with the store; before 1.0.1 it was the default.\n\n## The agent's tool\n\nThe `memory` tool offers `add`, `update`, `delete`, `search`, `list` and `read`. `add` refuses a memory whose name or description closely matches an existing one and lists the matches, so the agent updates one of them instead; `force: true` saves anyway. The model decides when to save; the injected prompt tells it what is worth keeping.\n\n\n\n[3] WODE25500/dsh-mem — dsh-mem\n# dsh-mem\n\n**Native cross-session persistent memory for DeepSeek Harness — zero external\ndependencies.**\n\nThis is a lightweight, self-contained replacement for a claude-mem adapter. It gives\nthe dsh agent persistent memory across sessions with **no bun, no worker daemon, no\nHTTP server, no third-party checkout** — just Node's built-in `node:sqlite` and a\nsingle `fetch` to DeepSeek.\n\n## What it does\n\n- **Records** — listens to the dsh `session/event` firehose and accumulates each\n  turn's assistant text + tool results.\n- **Compresses** — on `turn/end`, sends the turn to the DeepSeek chat API and\n  extracts 1–3 durable, re-usable memories (decisions, gotchas, file locations).\n- **Stores** — saves them in a **project-local** SQLite DB at `<cwd>/.dsh-mem.db`.\n  Indexed with FTS5 for search.\n- **Injects** — each turn, a `memtenance` system-prompt section surfaces the most\n  recent memories (synchronous local read, no async timing issues).\n- **Recalls** — `mem_search` / `mem_save` / `mem_status` tools.\n\nThe memory store is **per project** (isolated by cwd), so switching projects never\nmixes memories.\n\n## Requirements\n\n- dsh 0.1.1-rc.2+ (`@deepseek-ai/dsh-tools >=0.1.1-rc.2 <0.2.0`)\n- Node 22+ with `node:sqlite` (built-in; Node 24 verified). An experimental-warning\n  on startup is harmless.\n- A DeepSeek (or any OpenAI-compatible) API key for compression.\n  **No bun, no claude-mem, no external services.**\n\n\n\n[4] bonerush/dsh-obsidian-mem — dsh-obsidian-mem > Highlights\n| | What it gives you |\n|---|---|\n| 🧠 **Plain-Markdown memory** | One project gets one stable `projectId`, one committed pointer file and one directory in the vault. Obsidian only displays the result; the vault outlives DSH and stays readable with the plugin uninstalled. |\n| 🔌 **Protocol plus adapters** | Vault layout, pointer and note frontmatter are a protocol: `skills/obsidian-mem/SKILL.md` ships it for any Agent-Skills harness, and `codex/` installs the same six operations into Codex CLI through an MCP server that imports `lib/` instead of copying it. |\n| ✍️ **Six memory tools** | `mem_search`, `mem_read`, `mem_write`, `mem_log`, `mem_brief`, `mem_admin` — transactional writes, a rebuildable SQLite/FTS5 cache, and a session brief that stays inside a fixed character budget. |\n| 🔎 **Retrieval with a default semantic engine, local or cloud** | FTS5/BM25 baseline; the `hybrid` engine is the default and adds a semantic channel once you point `retrievalProvider` at an embedding service — a loopback one (`egress: loopback`) or an internal/cloud gateway (`egress: remote` stated explicitly, `apiStyle: openai` speaking OpenAI `/embeddings` directly); no provider configured means the lexical path, unchanged. Plus a local TF-IDF/cosine reranker (`sparse`), same-day create/update accounting, per-turn relevant-note recall, and a brief that is navigation rather than a content dump. |\n| 🗂️ **Distillation and curation** | Completed turns distill into typed notes in the background, through the DSH host `llm` by default (`transport: host`) or straight to an OpenAI-compatible endpoint (`transport: http`: a local Ollama/LM Studio server or a cloud gateway), so a host with no routed provider can still distil; near-duplicates and risky rewrites are parked as proposals that only a person can approve — with `dsh-obsidian-mem-review`, in a terminal. |\n| 📊 **Live memory panel** | A GitHub-style 53-week activity calendar with fixed 10 px cells, month and weekday labels, a hover tooltip and in-figure horizontal scrolling; new-versus-updated flow bars, a tag treemap\n\n[5] Bleed00/dsh-claude-mem — dsh-claude-mem\n# dsh-claude-mem\n\nA [DeepSeek Harness](https://github.com/deepseek-ai) plugin that integrates [claude-mem](https://github.com/thedotmack/claude-mem): query persisted cross-session memory, inject per-project context at session start, save manual memories, and drive session summarization — all through a local claude-mem worker's HTTP API.\n\nIt registers the model-facing tools `mem_search`, `mem_timeline`, `mem_get_observations`, `mem_save`, and `mem_context`, the `mem-search` skill, and the lifecycle hooks (`agent/session-start` context injection, optional `tools/post-execute` ingestion, optional `agent/turn-stopping` summarization). It is a single self-contained package with no monorepo-only dependencies.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Which one gives me `mem_wake`, `mem_search`, `mem_write` and `mem_status` tools, a `/mem tidy` that archives sessions older than `keepDays`, and a `/mem export --force` that regenerates everything?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2598
+ },
+ "generation": {
+  "text": "The **WU079/dsh-memory-keeper** plugin provides the specific tools and commands requested:\n\n*   **Tools**: It registers `mem_wake`, `mem_search`, `mem_write`, and `mem_status` (via the `/mem` command aliases) [1].\n*   **`/mem tidy`**: This command performs an incremental export and archives sessions older than `keepDays` that are not the newest in their workspace [1].\n*   **`/mem export --force`**: This command exports sessions right now, with the `--force` flag regenerating everything [1].\n\nThe **mattcarvercom/dsh-unified-memory** plugin provides `mem_search`, `mem_write`, and `mem_status` (via `memory action=search` and `mem` tools), but it does not list `mem_wake` or the specific `/mem tidy` and `/mem export --force` commands described above [2].\n\nThe **WODE25500/dsh-mem** plugin provides `mem_search`, `mem_save` (equivalent to `mem_write`), and `mem_status`, but it does not list `mem_wake` or the specific `/mem tidy` and `/mem export --force` commands [3].\n\nThe **bonerush/dsh-obsidian-mem",
+  "raw_text": "The **WU079/dsh-memory-keeper** plugin provides the specific tools and commands requested:\n\n*   **Tools**: It registers `mem_wake`, `mem_search`, `mem_write`, and `mem_status` (via the `/mem` command aliases) [1].\n*   **`/mem tidy`**: This command performs an incremental export and archives sessions older than `keepDays` that are not the newest in their workspace [1].\n*   **`/mem export --force`**: This command exports sessions right now, with the `--force` flag regenerating everything [1].\n\nThe **mattcarvercom/dsh-unified-memory** plugin provides `mem_search`, `mem_write`, and `mem_status` (via `memory action=search` and `mem` tools), but it does not list `mem_wake` or the specific `/mem tidy` and `/mem export --force` commands described above [2].\n\nThe **WODE25500/dsh-mem** plugin provides `mem_search`, `mem_save` (equivalent to `mem_write`), and `mem_status`, but it does not list `mem_wake` or the specific `/mem tidy` and `/mem export --force` commands [3].\n\nThe **bonerush/dsh-obsidian-mem",
+  "thinking": "",
+  "prompt_tokens": 2598,
+  "completion_tokens": 280,
+  "ttft_ms": 1244.83,
+  "generation_ms": 32509.22,
+  "decode_ms": 31264.39,
+  "tokens_per_sec": 8.96,
+  "tokens_per_sec_incl_prefill": 8.61,
+  "finish_reason": "length"
+ },
+ "answer": "The **WU079/dsh-memory-keeper** plugin provides the specific tools and commands requested:\n\n*   **Tools**: It registers `mem_wake`, `mem_search`, `mem_write`, and `mem_status` (via the `/mem` command aliases) [1].\n*   **`/mem tidy`**: This command performs an incremental export and archives sessions older than `keepDays` that are not the newest in their workspace [1].\n*   **`/mem export --force`**: This command exports sessions right now, with the `--force` flag regenerating everything [1].\n\nThe **mattcarvercom/dsh-unified-memory** plugin provides `mem_search`, `mem_write`, and `mem_status` (via `memory action=search` and `mem` tools), but it does not list `mem_wake` or the specific `/mem tidy` and `/mem export --force` commands described above [2].\n\nThe **WODE25500/dsh-mem** plugin provides `mem_search`, `mem_save` (equivalent to `mem_write`), and `mem_status`, but it does not list `mem_wake` or the specific `/mem tidy` and `/mem export --force` commands [3].\n\nThe **bonerush/dsh-obsidian-mem",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "WU079/dsh-memory-keeper",
+   "chunk_id": "md_cap512-8c06460cde84bbb3",
+   "heading_path": "dsh-memory-keeper > Memory graph",
+   "url": "https://github.com/WU079/dsh-memory-keeper/blob/HEAD/README.md#memory-graph",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "mattcarvercom/dsh-unified-memory",
+   "chunk_id": "md_cap512-b66b99dce142a792",
+   "heading_path": "dsh-unified-memory > Which folder a session uses",
+   "url": "https://github.com/mattcarvercom/dsh-unified-memory/blob/HEAD/README.md#which-folder-a-session-uses",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "WODE25500/dsh-mem",
+   "chunk_id": "md_cap512-d74b7d0a90d10256",
+   "heading_path": "dsh-mem",
+   "url": "https://github.com/WODE25500/dsh-mem/blob/HEAD/README.md#dsh-mem",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "bonerush/dsh-obsidian-mem",
+   "chunk_id": "md_cap512-7f17ee0190fa8f46",
+   "heading_path": "dsh-obsidian-mem > Highlights",
+   "url": "https://github.com/bonerush/dsh-obsidian-mem/blob/8609129f3f7eec37d8fd95d94d2a544fb32c1b58/README.md#highlights",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "Bleed00/dsh-claude-mem",
+   "chunk_id": "md_cap512-b9400b4e1c3f5e14",
+   "heading_path": "dsh-claude-mem",
+   "url": "https://github.com/Bleed00/dsh-claude-mem/blob/c5c283ee209c82328f14db1d26b1ff33596dcd55/README.md#dsh-claude-mem",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "WU079/dsh-memory-keeper",
+    "chunk_id": "md_cap512-8c06460cde84bbb3",
+    "heading_path": "dsh-memory-keeper > Memory graph",
+    "citation_status": "head_only",
+    "url": "https://github.com/WU079/dsh-memory-keeper/blob/HEAD/README.md#memory-graph"
+   },
+   {
+    "number": 2,
+    "repo": "mattcarvercom/dsh-unified-memory",
+    "chunk_id": "md_cap512-b66b99dce142a792",
+    "heading_path": "dsh-unified-memory > Which folder a session uses",
+    "citation_status": "head_only",
+    "url": "https://github.com/mattcarvercom/dsh-unified-memory/blob/HEAD/README.md#which-folder-a-session-uses"
+   },
+   {
+    "number": 3,
+    "repo": "WODE25500/dsh-mem",
+    "chunk_id": "md_cap512-d74b7d0a90d10256",
+    "heading_path": "dsh-mem",
+    "citation_status": "head_only",
+    "url": "https://github.com/WODE25500/dsh-mem/blob/HEAD/README.md#dsh-mem"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The **WU079/dsh-memory-keeper** plugin provides the specific tools and commands requested:"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "**`/mem export --force`**: This command exports sessions right now, with the `--force` flag regenerating everything [1].",
+    "identifiers": [
+     "/mem export --force"
+    ],
+    "cited_numbers": [
+     1
+    ]
+   },
+   {
+    "sentence": "The **mattcarvercom/dsh-unified-memory** plugin provides `mem_search`, `mem_write`, and `mem_status` (via `memory action=search` and `mem` tools), but it does not list `mem_wake` or the specific `/mem tidy` and `/mem export --force` command",
+    "identifiers": [
+     "/mem export --force",
+     "/mem tidy",
+     "mem_search",
+     "mem_status",
+     "mem_wake",
+     "mem_write"
+    ],
+    "cited_numbers": [
+     2
+    ]
+   },
+   {
+    "sentence": "The **WODE25500/dsh-mem** plugin provides `mem_search`, `mem_save` (equivalent to `mem_write`), and `mem_status`, but it does not list `mem_wake` or the specific `/mem tidy` and `/mem export --force` commands [3].",
+    "identifiers": [
+     "/mem export --force",
+     "/mem tidy",
+     "WODE25500",
+     "mem_wake",
+     "mem_write"
+    ],
+    "cited_numbers": [
+     3
+    ]
+   }
+  ],
+  "n_markers": 5,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 86.089,
+  "evidence_ms": 63.55,
+  "generation_ms": 32509.22,
+  "ttft_ms": 1244.83,
+  "end_to_end_ms": 32658.86,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:31:56Z",
+   "generation_ms": 32515.08,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:31:56Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:31:56Z"
+ }
+}

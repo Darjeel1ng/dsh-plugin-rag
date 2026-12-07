@@ -1,0 +1,512 @@
+{
+ "question_id": "q-advanced_dsh_user-006",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want an agent to start a session with a small core tool set and pull the rest in only after it searches for them, so the first request is not carrying dozens of JSON tool schemas.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 107.755,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 15.796,
+    "encode_ms": 0.0,
+    "search_ms": 16.064
+   },
+   "dense": {
+    "retrieve_ms": 87.871,
+    "encode_ms": 66.492,
+    "search_ms": 21.426
+   },
+   "fusion_ms": 0.478,
+   "evidence_ms": 0.502,
+   "total_ms": 107.558
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "vibeinging/dsh-tool-search",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b231c86998cba4b5",
+     "md_cap512-09adcf5db0e0d0a3",
+     "md_cap512-2404490d6293554a"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "troytse/dsh-plugin-codegraph-project",
+    "rrf_score": 0.198051948052,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3f5bd17390d8b259"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "imaused/dsh-mcp-bridge",
+    "rrf_score": 0.175,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9fe6e3dc23b5b50a"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "swimmwatch/dsh-tool-search",
+    "rrf_score": 0.147619047619,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-161bcf1e330ec458",
+     "md_cap512-5a015d5270611c80"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "LuminariSoftwares/tool-guardian",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b61578de5bbc809f",
+     "md_cap512-4ebc7cb2d0f04c8a",
+     "md_cap512-8b8f4d8c3514f08a"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "lizhecome/deepseek-harness-tool-palette",
+    "rrf_score": 0.100641025641,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3326d2e5112f35b2",
+     "md_cap512-797747c9cdacf3f8",
+     "md_cap512-34bbea4b5b0c54b4"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "ruby1304/dsh-preset-anchored-standard",
+    "rrf_score": 0.099206349206,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ec035ac5e1a8c75e"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "windwhiterain/dsh-subagent-templates",
+    "rrf_score": 0.094968553459,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a3f5e13507115704",
+     "md_cap512-9feb376276eeba79",
+     "md_cap512-9307f5a548b48cce"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Stmol/dsh-prompt-lib",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-be933291b282755c"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "borgez/dsh-project-mcp",
+    "rrf_score": 0.089411764706,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9d9ed6ec4491fd44",
+     "md_cap512-e112dd8fdd906104",
+     "md_cap512-a1745fa97b879d49"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "vibeinging/dsh-tool-search",
+   "chunk_id": "md_cap512-b231c86998cba4b5",
+   "heading_path": "@deepseek-ai/dsh-tool-search > Selection and safety",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/vibeinging/dsh-tool-search/blob/HEAD/README.md#selection-and-safety",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "924bc3177b200e8c83ade8ffd4ccff8b03d862fa461fa7cd6497a0ecef54b38e",
+   "readme_path": "README.md",
+   "quote": "## Selection and safety\n\nSearch ranks exact callable names first, then name and description matches with deterministic BM25 scoring and code-point name tie-breaking. A successful expansion writes one `tool-search/selection` session event containing the trimmed query and the complete sorted selected-name set. Later events must be strict cumulative supersets; the invariant companion enforces the event shape and monotonic rule for live and restored sessions.\n\nEach agent owns an independent selection and restriction. A resumed or forked session restores the latest selection before its first request. Installing the plugin after agents already exist attaches them; unloading it removes `tool_search` and lifts only its own restrictions.\n\nThis plugin never widens another filter. Existing creation-time restrictions, parent/subagent policy, scoped shadows, and other `ctx.tools.restrict()` calls still intersect after search, so a selected but independently denied tool reports `unavailable`. The initial catalog includes only globals already visible to that agent. Late global registrations such as MCP tools join the catalog only when the agent started with an unrestricted global view; an agent that started behind another restriction stays on its original eligible-name set. `alwaysVisible` is the explicit override for a known late name pattern.\n\n## Model Experience\n\n### Tool schema\n\n#### What the model sees\n\nEvery protected agent sees the following description even when no global tool is initially visible; the complete declaration lives in [`src/index.ts`](src/index.ts). The schema has `query` (required string) and `limit` (optional integer bounded by config). The tool is scope-local, so this plugin's global allow-list cannot hide it.\n\n##### Tool description\n\n```markdown\nSearch tools that are not currently visible. Describe the capability you need or name a tool exactly. Matching tools are loaded for the next model request; call them only after this result returns.\n```\n\n#### Token effect\n\nThe fixed `tool_search` schema and the `alwaysVisible` schemas are paid on every request. Deferred tool schemas cost no request tokens until selected. A search result adds a small retained history entry; selected full schemas begin on the next request.\n\n",
+   "full_chars": 2263,
+   "sent_chars": 2263,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "troytse/dsh-plugin-codegraph-project",
+   "chunk_id": "md_cap512-3f5bd17390d8b259",
+   "heading_path": "dsh-plugin-codegraph-project > How it works",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/troytse/dsh-plugin-codegraph-project/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "08a2aea35c65492af8bc68d2fa0baeff025032f2546bd063c0b9732ef3e235d2",
+   "readme_path": "README.md",
+   "quote": " server dies, the next tool call transparently reconnects;\n  a failure during that reconnect is reported as a tool error rather than a silent success.\n- **Cold start.** The first use of a version downloads the platform bundle (tens of\n  megabytes). Sessions are never blocked by it — the tools appear when the connection is\n  ready. Set `cliProbe: true` to warm the same cache at startup; it is off by default so a\n  fresh app start does not pay for (or race the first session over) a download nobody asked for.\n\n### Per-session tool lists (a platform limitation)\n\nThis plugin registers its tool definitions on the **root** tool registry and enforces\nper-session access with a guard, rather than registering per session. That is deliberate, and\nit is the honest shape of the constraint: DSH's tool registry accepts agent-scoped\nregistrations, but the model's tool list is assembled with `scope: agent` — the *Agent object*,\nnot the scope key the registry keys its layers by — so an agent-scoped definition never reaches\nthe model. Measured, in the shipped 0.1.5-rc.2: with a tool registered through `agent.ctx`, the\nsession's own `schemas(scopeKey)` view contains it while\n`systemPrompt.assemble({ agent, scope: agent })` — the call the agent loop makes — returns an\nempty list. `restrict()` is evaluated against the scope key as well, so it cannot hide a tool\nper session either.\n\nWhat that means in practice: while at least one project is live, the CodeGraph tools are listed\nfor every session in the process, and the guard is what keeps a session without an index from\nusing them. If DSH later assembles the model's tool list from the agent's scope key, the\nregistration can move back to `agent.ctx` and the list becomes exactly per session.\n\n",
+   "full_chars": 1746,
+   "sent_chars": 1746,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "imaused/dsh-mcp-bridge",
+   "chunk_id": "md_cap512-9fe6e3dc23b5b50a",
+   "heading_path": "dsh-mcp-host > Lazy loading (default)",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/imaused/dsh-mcp-bridge/blob/HEAD/README.md#lazy-loading-default",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5dfaeb92d7d7cd1239fceecb8995534022d302e4c1e7013eb971c7444185a6a2",
+   "readme_path": "README.md",
+   "quote": "## Lazy loading (default)\n\nThe 12-tool default set is **not** in the prompt until a browsing task needs it. A session that never touches a browser pays for one small schema (`edge_tools`), not twelve.\n\n- Set `MCP_BRIDGE_EAGER=1` to restore the old behaviour (register every tool at boot).\n- Activation is per Agent: the parent session and each subagent must call `edge_tools` independently.\n- After activation the bootstrap entry is hidden for that Agent (`tools.restrict({ deny })`), so the prompt goes back to a single, smaller surface.\n\n## Unload after use (default)\n\nLoading is temporary, so a session that browsed once does not carry twelve schemas forever:\n\n- **Primary trigger: the end of the turn.** As soon as the session emits `turn/end`, that Agent's tools are disposed and `edge_tools` appears again — the next request only pays for the small bootstrap schema. The next browsing turn reloads them with one call.\n- **`edge_close`**: immediate unload (the page is closed, so the burst is over).\n- **Idle backstop**: if no `turn/end` ever arrives (non-interactive hosts, long-lived agents), the tools also unload after `MCP_BRIDGE_RELEASE_MS` without a browser call. `0` disables the backstop.\n- The MCP server process is **not** killed and the browser stays open — only the prompt surface shrinks, and reloading keeps tabs, logins and history.\n- `MCP_BRIDGE_RELEASE_ON_TURN_END=0` (with `MCP_BRIDGE_RELEASE_MS=0`) restores the 0.2.0 behaviour: tools stay for the whole Agent lifetime.\n\n## Default tool set (12 of Playwright's 25)\n\n`edge_navigate`, `edge_navigate_back`, `edge_snapshot`, `edge_click`, `edge_type`, `edge_fill_form`, `edge_press_key`, `edge_tabs`, `edge_take_screenshot`, `edge_evaluate`, `edge_wait_for`, `edge_close`.\n\nSet `MCP_BRIDGE_ALL=1` to expose everything the server offers.\n\n",
+   "full_chars": 1810,
+   "sent_chars": 1810,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "swimmwatch/dsh-tool-search",
+   "chunk_id": "md_cap512-161bcf1e330ec458",
+   "heading_path": "DSH Tool Search",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/swimmwatch/dsh-tool-search/blob/HEAD/README.md#dsh-tool-search",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "348b9cdcd938d19ad8d3f04785f7f9dcd960649e1e239a39fc8a348c450d7eb6",
+   "readme_path": "README.md",
+   "quote": "# DSH Tool Search\n\nA native [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)\n(DSH) plugin that finds tools when an AI agent needs them.\nIt searches built-in DSH tools, plugin tools and MCP tools, then exposes the\nselected schemas on the next agent step. Search does not execute tools or\nchange their permissions.\n\nKeep a small, configurable set of tools always available; discover the rest with\n`tool_search` and remove unused schemas with `tool_unload`. Each agent has its\nown set of up to 16 additional tools. Native and PTC presets are supported.\n\nUse local **BM25 tool search**, or add **semantic search** through Ollama or an\nOpenAI-compatible embeddings API. It works with Model Context Protocol (MCP)\ntools alongside native tools, without running another MCP server.\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/settings-dark.png\">\n  \n</picture>\n\n## Requirements\n\n- DeepSeek Harness **0.2.1-rc.2** and **Node.js 24**.\n- A working DSH profile; the examples below use `web`.\n- Embeddings are optional. Search works without Ollama or an API key when\n  **Use embeddings** is off.\n\nThe npm package is **`@swimmwatch/dsh-tool-search`**. The unscoped\n`dsh-tool-search` package belongs to another project.\n\n",
+   "full_chars": 1253,
+   "sent_chars": 1253,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "ruby1304/dsh-preset-anchored-standard",
+   "chunk_id": "md_cap512-ec035ac5e1a8c75e",
+   "heading_path": "dsh-preset-anchored-standard",
+   "repo_rank": 7,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ruby1304/dsh-preset-anchored-standard/blob/HEAD/README.md#dsh-preset-anchored-standard",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9d4f162e682c0e516063040f4362865f6cbedb8bbea600e7f512fa3127ba258b",
+   "readme_path": "README.md",
+   "quote": "# dsh-preset-anchored-standard\n\nAn agent preset for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (dsh) that anchors a session's **first request** on the official Minimal preset's real tool pair — persistent `bash` + `str_replace_editor`, with auto-injected workspace/skill context stripped — then, after the first durable promotion signal (a tool call or the first assistant message), exposes the **full Standard catalog** from request #2 on.\n\nBuilt for trajectory-evaluation runs that need the Minimal anchor at request #1 without giving up Standard capabilities for the rest of the session.\n\n## Why the promotion notice\n\nThe bootstrap anchor is behavioral, not just structural: a model that opens with only a shell keeps the habits the bootstrap bash description teaches — notably foreground `sleep N` + `pgrep` polling for long-running waits — even after the catalog silently expands. We observed a delegated session poll a benchmark with `sleep 240` loops for ~90 minutes although `job_output` / `job_list` / `job_kill` were already in its catalog from request #2.\n\nSo the preset injects a **one-shot user-role notice at the promotion step** telling the model the full catalog is now active and that waits longer than ~2 minutes belong in background jobs (`run_in_background: true` + completion notices), not foreground polling. The notice fires only for sessions the process actually saw bootstrapping — a session resumed after promotion is not interrupted by it.\n\n",
+   "full_chars": 1493,
+   "sent_chars": 1493,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 21,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1935,
+  "prompt_tokens": 2597,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-b61578de5bbc809f",
+   "repo": "LuminariSoftwares/tool-guardian",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3326d2e5112f35b2",
+   "repo": "lizhecome/deepseek-harness-tool-palette",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a3f5e13507115704",
+   "repo": "windwhiterain/dsh-subagent-templates",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-be933291b282755c",
+   "repo": "Stmol/dsh-prompt-lib",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9d9ed6ec4491fd44",
+   "repo": "borgez/dsh-project-mcp",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-09adcf5db0e0d0a3",
+   "repo": "vibeinging/dsh-tool-search",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5a015d5270611c80",
+   "repo": "swimmwatch/dsh-tool-search",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] vibeinging/dsh-tool-search — @deepseek-ai/dsh-tool-search > Selection and safety\n## Selection and safety\n\nSearch ranks exact callable names first, then name and description matches with deterministic BM25 scoring and code-point name tie-breaking. A successful expansion writes one `tool-search/selection` session event containing the trimmed query and the complete sorted selected-name set. Later events must be strict cumulative supersets; the invariant companion enforces the event shape and monotonic rule for live and restored sessions.\n\nEach agent owns an independent selection and restriction. A resumed or forked session restores the latest selection before its first request. Installing the plugin after agents already exist attaches them; unloading it removes `tool_search` and lifts only its own restrictions.\n\nThis plugin never widens another filter. Existing creation-time restrictions, parent/subagent policy, scoped shadows, and other `ctx.tools.restrict()` calls still intersect after search, so a selected but independently denied tool reports `unavailable`. The initial catalog includes only globals already visible to that agent. Late global registrations such as MCP tools join the catalog only when the agent started with an unrestricted global view; an agent that started behind another restriction stays on its original eligible-name set. `alwaysVisible` is the explicit override for a known late name pattern.\n\n## Model Experience\n\n### Tool schema\n\n#### What the model sees\n\nEvery protected agent sees the following description even when no global tool is initially visible; the complete declaration lives in [`src/index.ts`](src/index.ts). The schema has `query` (required string) and `limit` (optional integer bounded by config). The tool is scope-local, so this plugin's global allow-list cannot hide it.\n\n##### Tool description\n\n```markdown\nSearch tools that are not currently visible. Describe the capability you need or name a tool exactly. Matching tools are loaded for the next model request; call them only after this result returns.\n```\n\n#### Token effect\n\nThe fixed `tool_search` schema and the `alwaysVisible` schemas are paid on every request. Deferred tool schemas cost no request tokens until selected. A search result adds a small retained history entry; selected full schemas begin on the next request.\n\n\n\n[2] troytse/dsh-plugin-codegraph-project — dsh-plugin-codegraph-project > How it works\n server dies, the next tool call transparently reconnects;\n  a failure during that reconnect is reported as a tool error rather than a silent success.\n- **Cold start.** The first use of a version downloads the platform bundle (tens of\n  megabytes). Sessions are never blocked by it — the tools appear when the connection is\n  ready. Set `cliProbe: true` to warm the same cache at startup; it is off by default so a\n  fresh app start does not pay for (or race the first session over) a download nobody asked for.\n\n### Per-session tool lists (a platform limitation)\n\nThis plugin registers its tool definitions on the **root** tool registry and enforces\nper-session access with a guard, rather than registering per session. That is deliberate, and\nit is the honest shape of the constraint: DSH's tool registry accepts agent-scoped\nregistrations, but the model's tool list is assembled with `scope: agent` — the *Agent object*,\nnot the scope key the registry keys its layers by — so an agent-scoped definition never reaches\nthe model. Measured, in the shipped 0.1.5-rc.2: with a tool registered through `agent.ctx`, the\nsession's own `schemas(scopeKey)` view contains it while\n`systemPrompt.assemble({ agent, scope: agent })` — the call the agent loop makes — returns an\nempty list. `restrict()` is evaluated against the scope key as well, so it cannot hide a tool\nper session either.\n\nWhat that means in practice: while at least one project is live, the CodeGraph tools are listed\nfor every session in the process, and the guard is what keeps a session without an index from\nusing them. If DSH later assembles the model's tool list from the agent's scope key, the\nregistration can move back to `agent.ctx` and the list becomes exactly per session.\n\n\n\n[3] imaused/dsh-mcp-bridge — dsh-mcp-host > Lazy loading (default)\n## Lazy loading (default)\n\nThe 12-tool default set is **not** in the prompt until a browsing task needs it. A session that never touches a browser pays for one small schema (`edge_tools`), not twelve.\n\n- Set `MCP_BRIDGE_EAGER=1` to restore the old behaviour (register every tool at boot).\n- Activation is per Agent: the parent session and each subagent must call `edge_tools` independently.\n- After activation the bootstrap entry is hidden for that Agent (`tools.restrict({ deny })`), so the prompt goes back to a single, smaller surface.\n\n## Unload after use (default)\n\nLoading is temporary, so a session that browsed once does not carry twelve schemas forever:\n\n- **Primary trigger: the end of the turn.** As soon as the session emits `turn/end`, that Agent's tools are disposed and `edge_tools` appears again — the next request only pays for the small bootstrap schema. The next browsing turn reloads them with one call.\n- **`edge_close`**: immediate unload (the page is closed, so the burst is over).\n- **Idle backstop**: if no `turn/end` ever arrives (non-interactive hosts, long-lived agents), the tools also unload after `MCP_BRIDGE_RELEASE_MS` without a browser call. `0` disables the backstop.\n- The MCP server process is **not** killed and the browser stays open — only the prompt surface shrinks, and reloading keeps tabs, logins and history.\n- `MCP_BRIDGE_RELEASE_ON_TURN_END=0` (with `MCP_BRIDGE_RELEASE_MS=0`) restores the 0.2.0 behaviour: tools stay for the whole Agent lifetime.\n\n## Default tool set (12 of Playwright's 25)\n\n`edge_navigate`, `edge_navigate_back`, `edge_snapshot`, `edge_click`, `edge_type`, `edge_fill_form`, `edge_press_key`, `edge_tabs`, `edge_take_screenshot`, `edge_evaluate`, `edge_wait_for`, `edge_close`.\n\nSet `MCP_BRIDGE_ALL=1` to expose everything the server offers.\n\n\n\n[4] swimmwatch/dsh-tool-search — DSH Tool Search\n# DSH Tool Search\n\nA native [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)\n(DSH) plugin that finds tools when an AI agent needs them.\nIt searches built-in DSH tools, plugin tools and MCP tools, then exposes the\nselected schemas on the next agent step. Search does not execute tools or\nchange their permissions.\n\nKeep a small, configurable set of tools always available; discover the rest with\n`tool_search` and remove unused schemas with `tool_unload`. Each agent has its\nown set of up to 16 additional tools. Native and PTC presets are supported.\n\nUse local **BM25 tool search**, or add **semantic search** through Ollama or an\nOpenAI-compatible embeddings API. It works with Model Context Protocol (MCP)\ntools alongside native tools, without running another MCP server.\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/settings-dark.png\">\n  \n</picture>\n\n## Requirements\n\n- DeepSeek Harness **0.2.1-rc.2** and **Node.js 24**.\n- A working DSH profile; the examples below use `web`.\n- Embeddings are optional. Search works without Ollama or an API key when\n  **Use embeddings** is off.\n\nThe npm package is **`@swimmwatch/dsh-tool-search`**. The unscoped\n`dsh-tool-search` package belongs to another project.\n\n\n\n[5] ruby1304/dsh-preset-anchored-standard — dsh-preset-anchored-standard\n# dsh-preset-anchored-standard\n\nAn agent preset for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (dsh) that anchors a session's **first request** on the official Minimal preset's real tool pair — persistent `bash` + `str_replace_editor`, with auto-injected workspace/skill context stripped — then, after the first durable promotion signal (a tool call or the first assistant message), exposes the **full Standard catalog** from request #2 on.\n\nBuilt for trajectory-evaluation runs that need the Minimal anchor at request #1 without giving up Standard capabilities for the rest of the session.\n\n## Why the promotion notice\n\nThe bootstrap anchor is behavioral, not just structural: a model that opens with only a shell keeps the habits the bootstrap bash description teaches — notably foreground `sleep N` + `pgrep` polling for long-running waits — even after the catalog silently expands. We observed a delegated session poll a benchmark with `sleep 240` loops for ~90 minutes although `job_output` / `job_list` / `job_kill` were already in its catalog from request #2.\n\nSo the preset injects a **one-shot user-role notice at the promotion step** telling the model the full catalog is now active and that waits longer than ~2 minutes belong in background jobs (`run_in_background: true` + completion notices), not foreground polling. The notice fires only for sessions the process actually saw bootstrapping — a session resumed after promotion is not interrupted by it.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want an agent to start a session with a small core tool set and pull the rest in only after it searches for them, so the first request is not carrying dozens of JSON tool schemas.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2597
+ },
+ "generation": {
+  "text": "To achieve a session starting with a small core tool set and expanding only after a search, you can use the `dsh-tool-search` plugin, which allows agents to discover and load tools dynamically.\n\n**Plugin: `swimmwatch/dsh-tool-search`**\n*   **Mechanism:** This plugin finds tools when an AI agent needs them by searching built-in DSH tools, plugin tools, and MCP tools, then exposing the selected schemas on the next agent step [4].\n*   **Configuration:** It supports a small, configurable set of tools always available, with the rest discovered via `tool_search` [4].\n*   **Limit:** Each agent has its own set of up to 16 additional tools [4].\n*   **Requirements:** Requires DeepSeek Harness **0.2.1-rc.2** and **Node.js 24** [4].\n*   **Search Options:** Supports local **BM25 tool search** or adding **semantic search** through Ollama or an OpenAI-compatible embeddings API [4].\n\n**Plugin: `vibeinging/dsh-tool-search`**\n*   **Mechanism:** Ranks exact callable names first, then name and description matches with deterministic BM25 scoring. A successful expansion writes a `tool-search/selection` session event containing the trimmed query and the complete",
+  "raw_text": "To achieve a session starting with a small core tool set and expanding only after a search, you can use the `dsh-tool-search` plugin, which allows agents to discover and load tools dynamically.\n\n**Plugin: `swimmwatch/dsh-tool-search`**\n*   **Mechanism:** This plugin finds tools when an AI agent needs them by searching built-in DSH tools, plugin tools, and MCP tools, then exposing the selected schemas on the next agent step [4].\n*   **Configuration:** It supports a small, configurable set of tools always available, with the rest discovered via `tool_search` [4].\n*   **Limit:** Each agent has its own set of up to 16 additional tools [4].\n*   **Requirements:** Requires DeepSeek Harness **0.2.1-rc.2** and **Node.js 24** [4].\n*   **Search Options:** Supports local **BM25 tool search** or adding **semantic search** through Ollama or an OpenAI-compatible embeddings API [4].\n\n**Plugin: `vibeinging/dsh-tool-search`**\n*   **Mechanism:** Ranks exact callable names first, then name and description matches with deterministic BM25 scoring. A successful expansion writes a `tool-search/selection` session event containing the trimmed query and the complete",
+  "thinking": "",
+  "prompt_tokens": 2597,
+  "completion_tokens": 280,
+  "ttft_ms": 1007.84,
+  "generation_ms": 17045.45,
+  "decode_ms": 16037.6,
+  "tokens_per_sec": 17.46,
+  "tokens_per_sec_incl_prefill": 16.43,
+  "finish_reason": "length"
+ },
+ "answer": "To achieve a session starting with a small core tool set and expanding only after a search, you can use the `dsh-tool-search` plugin, which allows agents to discover and load tools dynamically.\n\n**Plugin: `swimmwatch/dsh-tool-search`**\n*   **Mechanism:** This plugin finds tools when an AI agent needs them by searching built-in DSH tools, plugin tools, and MCP tools, then exposing the selected schemas on the next agent step [4].\n*   **Configuration:** It supports a small, configurable set of tools always available, with the rest discovered via `tool_search` [4].\n*   **Limit:** Each agent has its own set of up to 16 additional tools [4].\n*   **Requirements:** Requires DeepSeek Harness **0.2.1-rc.2** and **Node.js 24** [4].\n*   **Search Options:** Supports local **BM25 tool search** or adding **semantic search** through Ollama or an OpenAI-compatible embeddings API [4].\n\n**Plugin: `vibeinging/dsh-tool-search`**\n*   **Mechanism:** Ranks exact callable names first, then name and description matches with deterministic BM25 scoring. A successful expansion writes a `tool-search/selection` session event containing the trimmed query and the complete",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "vibeinging/dsh-tool-search",
+   "chunk_id": "md_cap512-b231c86998cba4b5",
+   "heading_path": "@deepseek-ai/dsh-tool-search > Selection and safety",
+   "url": "https://github.com/vibeinging/dsh-tool-search/blob/HEAD/README.md#selection-and-safety",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "troytse/dsh-plugin-codegraph-project",
+   "chunk_id": "md_cap512-3f5bd17390d8b259",
+   "heading_path": "dsh-plugin-codegraph-project > How it works",
+   "url": "https://github.com/troytse/dsh-plugin-codegraph-project/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "imaused/dsh-mcp-bridge",
+   "chunk_id": "md_cap512-9fe6e3dc23b5b50a",
+   "heading_path": "dsh-mcp-host > Lazy loading (default)",
+   "url": "https://github.com/imaused/dsh-mcp-bridge/blob/HEAD/README.md#lazy-loading-default",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "swimmwatch/dsh-tool-search",
+   "chunk_id": "md_cap512-161bcf1e330ec458",
+   "heading_path": "DSH Tool Search",
+   "url": "https://github.com/swimmwatch/dsh-tool-search/blob/HEAD/README.md#dsh-tool-search",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "ruby1304/dsh-preset-anchored-standard",
+   "chunk_id": "md_cap512-ec035ac5e1a8c75e",
+   "heading_path": "dsh-preset-anchored-standard",
+   "url": "https://github.com/ruby1304/dsh-preset-anchored-standard/blob/HEAD/README.md#dsh-preset-anchored-standard",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "swimmwatch/dsh-tool-search",
+    "chunk_id": "md_cap512-161bcf1e330ec458",
+    "heading_path": "DSH Tool Search",
+    "citation_status": "head_only",
+    "url": "https://github.com/swimmwatch/dsh-tool-search/blob/HEAD/README.md#dsh-tool-search"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "uncited_claims": [
+   "To achieve a session starting with a small core tool set and expanding only after a search, you can use the `dsh-tool-search` plugin, which allows agents to discover and load tools dynamically.",
+   "**Mechanism:** Ranks exact callable names first, then name and description matches with deterministic BM25 scoring.",
+   "A successful expansion writes a `tool-search/selection` session event containing the trimmed query and the complete"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 107.755,
+  "evidence_ms": 63.5,
+  "generation_ms": 17045.45,
+  "ttft_ms": 1007.84,
+  "end_to_end_ms": 17216.7,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:14:00Z",
+   "generation_ms": 17050.88,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:14:00Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:14:00Z"
+ }
+}

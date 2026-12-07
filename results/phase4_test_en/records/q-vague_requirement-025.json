@@ -1,0 +1,604 @@
+{
+ "question_id": "q-vague_requirement-025",
+ "task_type": null,
+ "subtype": null,
+ "question": "How do I ask dsh-automation for a recurring job — say a weekday handoff at 6 PM Shanghai time that only reads my work and changes nothing?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 96.494,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.624,
+    "encode_ms": 0.0,
+    "search_ms": 10.069
+   },
+   "dense": {
+    "retrieve_ms": 83.755,
+    "encode_ms": 62.461,
+    "search_ms": 20.559
+   },
+   "fusion_ms": 0.479,
+   "evidence_ms": 0.225,
+   "total_ms": 96.381
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "titanwings/dsh-automation",
+    "rrf_score": 0.184065934066,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2d040265f5d6bce6",
+     "md_cap512-333b70f1edd92676",
+     "md_cap512-b9a8294c102367ae"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "alpacachen/dsh-automation",
+    "rrf_score": 0.183982683983,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3d46baaf3bf73aa9",
+     "md_cap512-268ebc702018b276",
+     "md_cap512-995cf3384212eb10"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "cofy-x/dsh-cron",
+    "rrf_score": 0.183333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d14a8f39a955bfaa",
+     "md_cap512-c1ed41d51aa25b8e",
+     "md_cap512-3635ffac6c476ff5"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "hhuangpanda/dsh-automation",
+    "rrf_score": 0.163461538462,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-baee2973954d9a4e",
+     "md_cap512-93dc2b26d9d255f1",
+     "md_cap512-3178ce786bd43ebc"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "stuarthu/dsh-crew",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d6f4ccfe6ec3496e"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "soffits/dsh-cron-jobs",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c3aae66676b5b9fa",
+     "md_cap512-491d928f2c231230",
+     "md_cap512-582232daaf005143"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "cofy-x/dsh-automation",
+    "rrf_score": 0.098455598456,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b0f84416a46605b3",
+     "md_cap512-a7fb6d7ff5971731"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "btspoony/dsh-supervision",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d399c811423426e7",
+     "md_cap512-6fbafd6b61a1218e"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "MichengAI/dsh-automation",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9fd6fe2a1ad12a43",
+     "md_cap512-41633f92534611d5"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2bca9f37c5c1e70f",
+     "md_cap512-2cf583e7508ffc15",
+     "md_cap512-6c804f2336067211"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "titanwings/dsh-automation",
+   "chunk_id": "md_cap512-2d040265f5d6bce6",
+   "heading_path": "(preamble)",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/titanwings/dsh-automation/blob/HEAD/README.md",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "03255da9b5e20dd93f28c6638e4108b754e5186b945163dbc525915bccf16835",
+   "readme_path": "README.md",
+   "quote": "<div align=\"center\">\n\n# ⏱️ dsh-automation\n\n### *Run coding tasks on schedule. Manage them from Web or Agent.*\n\n<br>\n\n<table>\n<tr><td align=\"left\">\n\n🕒 &nbsp;Need recurring or one-shot coding work to run later without relying on an old chat?<br>\n🧭 &nbsp;Need each unattended run to stay inside an explicit workspace and permission boundary?<br>\n🧾 &nbsp;Need to inspect what ran, which revision it used, and how it ended?\n\n</td></tr>\n</table>\n\n### ✨ dsh-automation turns all three requirements into one workflow.\n\nCreate and manage schedules from DSH Web or any eligible root Agent. Every\ndispatched occurrence starts in a fresh root Agent and Session, then leaves an\nauditable record.\n\n**Self-contained task + schedule + permission boundary → fresh root Agent + fresh Session + durable run history**\n\n<br>\n\n[Why automation](#why-automation) · [Features](#features) · [Install](#install) · [Quick start](#quick-start) · [Safety](#a-schedule-is-not-permission) · [Technical details](#technical-details)\n\n**English** · [简体中文](README.zh-CN.md)\n\n<br>\n\n</div>\n\n<a id=\"why-automation\"></a>\n\n",
+   "full_chars": 1082,
+   "sent_chars": 1082,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "alpacachen/dsh-automation",
+   "chunk_id": "md_cap512-df784f1455d58d40",
+   "heading_path": "Thank you, and goodbye",
+   "repo_rank": 2,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/alpacachen/dsh-automation/blob/0ea9d848da45d8f47bc85ef09ca995f8fc7e80e6/README.md#thank-you-and-goodbye",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0ea9d848da45d8f47bc85ef09ca995f8fc7e80e6",
+   "readme_sha256": "2609d20b46accba8c84898a217558c6fa61b4ce482ee57e3629bd1cb4206529f",
+   "readme_path": "README.md",
+   "quote": "# Thank you, and goodbye\n\n> **Maintenance status: active maintenance has ended (2026-10-08).**\n>\n> This project will no longer actively develop new features. Compatibility updates for future DSH versions and issue fixes are not promised. The existing code, documentation, and published versions remain available for existing users and reference.\n\nAutomation began with a simple idea: let an Agent pick up work at an agreed time, without waiting for us to open a conversation. Scheduling, session continuity, execution records, and message delivery grew out of that idea—and out of the help this project received along the way.\n\nDSH now provides official scheduling capabilities. They are not a complete replacement for this plugin, but for basic scheduling, I would rather pass the baton to the official implementation than keep maintaining a parallel one. **New users should first explore the official Schedule / scheduled-task features available in their DSH version.**\n\nThank you to everyone who used the plugin, shared feedback, opened issues, contributed code, or helped test it. Its value was not only in the features we built, but in exploring together how Agents could take part in everyday work.\n\n**For existing users:**\n\n- Ending maintenance does not immediately disable existing installations, but future DSH upgrades may break compatibility. Validate your setup before relying on it for critical unattended work.\n- Tasks, permissions, model and skill settings, execution history, and dsh-im delivery settings **do not automatically migrate to the official features**. Those features are not guaranteed to cover these capabilities.\n- Back up task configuration and run data before migrating. Check the official feature set, validate replacement tasks, and then disable old tasks to avoid duplicate runs. Do not uninstall or delete data before backing it up.\n- This change only updates the maintenance notice. It does not archive the repository, deprecate the npm package, delete code, or alter your existing tasks. Forks are welcome under the MIT license.\n\nThe original introduction and usage documentation remain below as reference for existing versions, not as a promise of ongoing maintenance.\n\nThank you for being part of this little project.\n\n<p align=\"center\">\n  \n</p>\n\n<div align=\"center\">\n\n<p>\n<strong>English</strong> · <a href=\"README.zh.md\">简体中文</a>\n</p>\n\n",
+   "full_chars": 2378,
+   "sent_chars": 2378,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "hhuangpanda/dsh-automation",
+   "chunk_id": "md_cap512-ba0cdf9a637ca452",
+   "heading_path": "(preamble)",
+   "repo_rank": 4,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/hhuangpanda/dsh-automation/blob/HEAD/README.md",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "efae7c5b677f4df214b26e4cb8e7d6c8181d27d1b0b4f02504a4471e40c49ea6",
+   "readme_path": "README.md",
+   "quote": "> **A fork of [alpacachen/dsh-automation](https://github.com/alpacachen/dsh-automation) that adds support for newer DSH versions, tested on 0.2.2-rc.1.**\n>\n> If you used the original plugin, disable it before installing this one, or tasks will run twice.\n\n<p align=\"center\">\n  \n</p>\n\n<div align=\"center\">\n\n<p>\n<strong>English</strong> · <a href=\"README.zh.md\">简体中文</a>\n</p>\n\n<p>\n<a href=\"https://www.npmjs.com/package/@hhuangpanda/dsh-automation\"></a>\n<a href=\"https://awesome-dsh-plugin.com/p/hhuangpanda/dsh-automation/\"></a>\n<a href=\"https://github.com/hhuangpanda/dsh-automation/actions/workflows/ci.yml\"></a>\n</p>\n\n<p>\n<a href=\"#get-started\">Get started</a> &nbsp; / &nbsp; <a href=\"#demo\">Demo</a> &nbsp; / &nbsp; <a href=\"docs/reference.md\">Reference</a> &nbsp; / &nbsp; <a href=\"https://github.com/hhuangpanda/dsh-automation/issues\">Report an issue</a>\n</p>\n\n<p>Release checks. Dependency reviews. Daily handoffs.<br>Set the schedule. Let your Agent take it from there.</p>\n\n</div>\n\n",
+   "full_chars": 991,
+   "sent_chars": 991,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "cofy-x/dsh-automation",
+   "chunk_id": "md_cap512-b0f84416a46605b3",
+   "heading_path": "dsh-automation",
+   "repo_rank": 7,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/cofy-x/dsh-automation/blob/b18136b890a702b97440a40da21f60fa9985259b/README.md#dsh-automation",
+   "citation_status": "pinned_commit",
+   "commit_sha": "b18136b890a702b97440a40da21f60fa9985259b",
+   "readme_sha256": "334d8811e3912a5c71fa93297a1b5f2ca26f85eca949d5d3c66f1a189e6ac284",
+   "readme_path": "README.md",
+   "quote": "# dsh-automation\n\nDurable background automation for DeepSeek Harness.\n\n`dsh-automation` accepts persistent Runs from a local command, cron, webhook, or another DSH plugin and executes them through canonical DSH Agents and Sessions. It is separate from the core `@deepseek-ai/dsh-jobs` service, which tracks process-local background work owned by an already-live Agent.\n\n## Quick start\n\nRun directly from a source checkout:\n\n```sh\npnpm install\npnpm automation init\npnpm automation doctor\npnpm automation start\n```\n\nAfter the packages are published, the same product entry point is available globally:\n\n```sh\nnpm install --global dsh-automation-cli\ndsh-automation init\ndsh-automation doctor\ndsh-automation service install\ndsh-automation submit \"check the current project's failing tests\"\ndsh-automation status\n```\n\n`init` idempotently creates the dedicated DSH profile and installs matching service and application bundles. It uses the current source checkout during development and exact registry versions in a published installation. `doctor` checks Node, pnpm, the bundled DSH launcher, the profile, and durable storage. `service install` creates a launchd user agent on macOS or a systemd user unit on Linux; `service status|logs|restart|stop|uninstall` expose the same lifecycle on both systems.\n\nUse `start` for a foreground Worker in a container or an existing supervisor. `submit`, `status`, `list`, `show`, `cancel`, `retry`, `events`, `pause`, `drain`, `resume`, `consumers`, and `purge` pass through to the dedicated automation application. Advanced operators can still use `dsh --profile automation ...`, but it is no longer the primary user interface.\n\nThe durable store uses SQLite WAL, trigger-scoped idempotency keys, leased Attempts, fencing tokens, deterministic Session identifiers, and explicit `indeterminate` recovery when a crashed Agent turn may already have produced external side effects.\n\nInbox-only recovery uses the released Agent contract only: a plugin-owned steering item wakes the resumed loop, and an agent-scoped `agent/pre-step` listener removes that control item before request material is committed. The original identified task message remains canonical and is delivered once; a crash after `turn/start` is never replayed automatically.\n\n",
+   "full_chars": 2275,
+   "sent_chars": 2275,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "MichengAI/dsh-automation",
+   "chunk_id": "md_cap512-41633f92534611d5",
+   "heading_path": "(preamble)",
+   "repo_rank": 9,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/MichengAI/dsh-automation/blob/HEAD/README.md",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d4e8644491a0c2c5239ace23fd3c7782697ed7bfb80b734c7033d7994517faed",
+   "readme_path": "README.md",
+   "quote": "<p align=\"center\">\n  \n</p>\n\n<div align=\"center\">\n\n  # DSH Automation\n\n  **在独立 DSH Session 中按计划执行编码任务**\n\n  [简体中文](README.zh-CN.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [Português](README.pt.md)\n\n  [更新日志](CHANGELOG.zh-CN.md) · [Apache-2.0](LICENSE)\n\n</div>\n\n> DSH Automation 是社区维护的 DeepSeek Harness（DSH）插件，并非 DeepSeek AI 官方产品。\n\n",
+   "full_chars": 444,
+   "sent_chars": 444,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "alpacachen/dsh-automation",
+   "chunk_id": "md_cap512-89a597ef5d2379fb",
+   "heading_path": "Thank you, and goodbye",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/alpacachen/dsh-automation/blob/0ea9d848da45d8f47bc85ef09ca995f8fc7e80e6/README.md#thank-you-and-goodbye",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0ea9d848da45d8f47bc85ef09ca995f8fc7e80e6",
+   "readme_sha256": "2609d20b46accba8c84898a217558c6fa61b4ce482ee57e3629bd1cb4206529f",
+   "readme_path": "README.md",
+   "quote": "<p>\n<a href=\"https://www.npmjs.com/package/@alpacachen/dsh-automation\"></a>\n<a href=\"https://awesome-dsh-plugin.com\"></a>\n<a href=\"https://github.com/alpacachen/dsh-automation/actions/workflows/ci.yml\"></a>\n</p>\n\n<p>\n<a href=\"#get-started\">Get started</a> &nbsp; / &nbsp; <a href=\"#demo\">Demo</a> &nbsp; / &nbsp; <a href=\"docs/reference.md\">Reference</a> &nbsp; / &nbsp; <a href=\"https://github.com/alpacachen/dsh-automation/issues\">Report an issue</a>\n</p>\n\n<p>Release checks. Dependency reviews. Daily handoffs.<br>Set the schedule. Let your Agent take it from there.</p>\n\n</div>\n\n",
+   "full_chars": 583,
+   "sent_chars": 583,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 43,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "MichengAI/dsh-automation",
+   "alpacachen/dsh-automation",
+   "cofy-x/dsh-automation",
+   "hhuangpanda/dsh-automation",
+   "titanwings/dsh-automation"
+  ],
+  "expanded_from_readme": 30,
+  "unique_after_dedupe": 41,
+  "selected": 6,
+  "selected_repos": 5,
+  "dropped_duplicates": 2,
+  "dropped_budget": 10,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "MichengAI/dsh-automation",
+   "alpacachen/dsh-automation",
+   "cofy-x/dsh-automation",
+   "hhuangpanda/dsh-automation",
+   "titanwings/dsh-automation"
+  ],
+  "sent_tokens": 1942,
+  "prompt_tokens": 2583,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-f731aa113fa436de",
+   "repo": "alpacachen/dsh-automation",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-ea2a6db21e8f5563"
+  },
+  {
+   "chunk_id": "md_cap512-268ebc702018b276",
+   "repo": "alpacachen/dsh-automation",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-baee2973954d9a4e"
+  },
+  {
+   "chunk_id": "md_cap512-333b70f1edd92676",
+   "repo": "titanwings/dsh-automation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ea2a6db21e8f5563",
+   "repo": "hhuangpanda/dsh-automation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a7fb6d7ff5971731",
+   "repo": "cofy-x/dsh-automation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9fd6fe2a1ad12a43",
+   "repo": "MichengAI/dsh-automation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6b73f67965488924",
+   "repo": "titanwings/dsh-automation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-93dc2b26d9d255f1",
+   "repo": "hhuangpanda/dsh-automation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-89a52aec46886eb9",
+   "repo": "MichengAI/dsh-automation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-016776beb269200a",
+   "repo": "titanwings/dsh-automation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3d46baaf3bf73aa9",
+   "repo": "alpacachen/dsh-automation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-baee2973954d9a4e",
+   "repo": "hhuangpanda/dsh-automation",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] titanwings/dsh-automation — (preamble)\n<div align=\"center\">\n\n# ⏱️ dsh-automation\n\n### *Run coding tasks on schedule. Manage them from Web or Agent.*\n\n<br>\n\n<table>\n<tr><td align=\"left\">\n\n🕒 &nbsp;Need recurring or one-shot coding work to run later without relying on an old chat?<br>\n🧭 &nbsp;Need each unattended run to stay inside an explicit workspace and permission boundary?<br>\n🧾 &nbsp;Need to inspect what ran, which revision it used, and how it ended?\n\n</td></tr>\n</table>\n\n### ✨ dsh-automation turns all three requirements into one workflow.\n\nCreate and manage schedules from DSH Web or any eligible root Agent. Every\ndispatched occurrence starts in a fresh root Agent and Session, then leaves an\nauditable record.\n\n**Self-contained task + schedule + permission boundary → fresh root Agent + fresh Session + durable run history**\n\n<br>\n\n[Why automation](#why-automation) · [Features](#features) · [Install](#install) · [Quick start](#quick-start) · [Safety](#a-schedule-is-not-permission) · [Technical details](#technical-details)\n\n**English** · [简体中文](README.zh-CN.md)\n\n<br>\n\n</div>\n\n<a id=\"why-automation\"></a>\n\n\n\n[2] alpacachen/dsh-automation — Thank you, and goodbye\n# Thank you, and goodbye\n\n> **Maintenance status: active maintenance has ended (2026-10-08).**\n>\n> This project will no longer actively develop new features. Compatibility updates for future DSH versions and issue fixes are not promised. The existing code, documentation, and published versions remain available for existing users and reference.\n\nAutomation began with a simple idea: let an Agent pick up work at an agreed time, without waiting for us to open a conversation. Scheduling, session continuity, execution records, and message delivery grew out of that idea—and out of the help this project received along the way.\n\nDSH now provides official scheduling capabilities. They are not a complete replacement for this plugin, but for basic scheduling, I would rather pass the baton to the official implementation than keep maintaining a parallel one. **New users should first explore the official Schedule / scheduled-task features available in their DSH version.**\n\nThank you to everyone who used the plugin, shared feedback, opened issues, contributed code, or helped test it. Its value was not only in the features we built, but in exploring together how Agents could take part in everyday work.\n\n**For existing users:**\n\n- Ending maintenance does not immediately disable existing installations, but future DSH upgrades may break compatibility. Validate your setup before relying on it for critical unattended work.\n- Tasks, permissions, model and skill settings, execution history, and dsh-im delivery settings **do not automatically migrate to the official features**. Those features are not guaranteed to cover these capabilities.\n- Back up task configuration and run data before migrating. Check the official feature set, validate replacement tasks, and then disable old tasks to avoid duplicate runs. Do not uninstall or delete data before backing it up.\n- This change only updates the maintenance notice. It does not archive the repository, deprecate the npm package, delete code, or alter your existing tasks. Forks are welcome under the MIT license.\n\nThe original introduction and usage documentation remain below as reference for existing versions, not as a promise of ongoing maintenance.\n\nThank you for being part of this little project.\n\n<p align=\"center\">\n  \n</p>\n\n<div align=\"center\">\n\n<p>\n<strong>English</strong> · <a href=\"README.zh.md\">简体中文</a>\n</p>\n\n\n\n[3] hhuangpanda/dsh-automation — (preamble)\n> **A fork of [alpacachen/dsh-automation](https://github.com/alpacachen/dsh-automation) that adds support for newer DSH versions, tested on 0.2.2-rc.1.**\n>\n> If you used the original plugin, disable it before installing this one, or tasks will run twice.\n\n<p align=\"center\">\n  \n</p>\n\n<div align=\"center\">\n\n<p>\n<strong>English</strong> · <a href=\"README.zh.md\">简体中文</a>\n</p>\n\n<p>\n<a href=\"https://www.npmjs.com/package/@hhuangpanda/dsh-automation\"></a>\n<a href=\"https://awesome-dsh-plugin.com/p/hhuangpanda/dsh-automation/\"></a>\n<a href=\"https://github.com/hhuangpanda/dsh-automation/actions/workflows/ci.yml\"></a>\n</p>\n\n<p>\n<a href=\"#get-started\">Get started</a> &nbsp; / &nbsp; <a href=\"#demo\">Demo</a> &nbsp; / &nbsp; <a href=\"docs/reference.md\">Reference</a> &nbsp; / &nbsp; <a href=\"https://github.com/hhuangpanda/dsh-automation/issues\">Report an issue</a>\n</p>\n\n<p>Release checks. Dependency reviews. Daily handoffs.<br>Set the schedule. Let your Agent take it from there.</p>\n\n</div>\n\n\n\n[4] cofy-x/dsh-automation — dsh-automation\n# dsh-automation\n\nDurable background automation for DeepSeek Harness.\n\n`dsh-automation` accepts persistent Runs from a local command, cron, webhook, or another DSH plugin and executes them through canonical DSH Agents and Sessions. It is separate from the core `@deepseek-ai/dsh-jobs` service, which tracks process-local background work owned by an already-live Agent.\n\n## Quick start\n\nRun directly from a source checkout:\n\n```sh\npnpm install\npnpm automation init\npnpm automation doctor\npnpm automation start\n```\n\nAfter the packages are published, the same product entry point is available globally:\n\n```sh\nnpm install --global dsh-automation-cli\ndsh-automation init\ndsh-automation doctor\ndsh-automation service install\ndsh-automation submit \"check the current project's failing tests\"\ndsh-automation status\n```\n\n`init` idempotently creates the dedicated DSH profile and installs matching service and application bundles. It uses the current source checkout during development and exact registry versions in a published installation. `doctor` checks Node, pnpm, the bundled DSH launcher, the profile, and durable storage. `service install` creates a launchd user agent on macOS or a systemd user unit on Linux; `service status|logs|restart|stop|uninstall` expose the same lifecycle on both systems.\n\nUse `start` for a foreground Worker in a container or an existing supervisor. `submit`, `status`, `list`, `show`, `cancel`, `retry`, `events`, `pause`, `drain`, `resume`, `consumers`, and `purge` pass through to the dedicated automation application. Advanced operators can still use `dsh --profile automation ...`, but it is no longer the primary user interface.\n\nThe durable store uses SQLite WAL, trigger-scoped idempotency keys, leased Attempts, fencing tokens, deterministic Session identifiers, and explicit `indeterminate` recovery when a crashed Agent turn may already have produced external side effects.\n\nInbox-only recovery uses the released Agent contract only: a plugin-owned steering item wakes the resumed loop, and an agent-scoped `agent/pre-step` listener removes that control item before request material is committed. The original identified task message remains canonical and is delivered once; a crash after `turn/start` is never replayed automatically.\n\n\n\n[5] MichengAI/dsh-automation — (preamble)\n<p align=\"center\">\n  \n</p>\n\n<div align=\"center\">\n\n  # DSH Automation\n\n  **在独立 DSH Session 中按计划执行编码任务**\n\n  [简体中文](README.zh-CN.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [Português](README.pt.md)\n\n  [更新日志](CHANGELOG.zh-CN.md) · [Apache-2.0](LICENSE)\n\n</div>\n\n> DSH Automation 是社区维护的 DeepSeek Harness（DSH）插件，并非 DeepSeek AI 官方产品。\n\n\n\n[6] alpacachen/dsh-automation — Thank you, and goodbye\n<p>\n<a href=\"https://www.npmjs.com/package/@alpacachen/dsh-automation\"></a>\n<a href=\"https://awesome-dsh-plugin.com\"></a>\n<a href=\"https://github.com/alpacachen/dsh-automation/actions/workflows/ci.yml\"></a>\n</p>\n\n<p>\n<a href=\"#get-started\">Get started</a> &nbsp; / &nbsp; <a href=\"#demo\">Demo</a> &nbsp; / &nbsp; <a href=\"docs/reference.md\">Reference</a> &nbsp; / &nbsp; <a href=\"https://github.com/alpacachen/dsh-automation/issues\">Report an issue</a>\n</p>\n\n<p>Release checks. Dependency reviews. Daily handoffs.<br>Set the schedule. Let your Agent take it from there.</p>\n\n</div>\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: How do I ask dsh-automation for a recurring job — say a weekday handoff at 6 PM Shanghai time that only reads my work and changes nothing?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2583
+ },
+ "generation": {
+  "text": "To set up a recurring job in `dsh-automation` that runs at a specific time (e.g., 6 PM Shanghai time on weekdays) with restricted permissions, you must use the plugin's scheduling capabilities, which are described in the documentation for `hhuangpanda/dsh-automation` [3].\n\n**Key Configuration Points:**\n*   **Repository Distinction:** The official DSH scheduling features are in `@deepseek-ai/dsh-jobs` [4], but `dsh-automation` (specifically the forked version by `hhuangpanda` [3] or the original by `alpacachen` [2]) is a separate plugin designed to manage recurring tasks from a Web interface or Agent.\n*   **Installation:** You must install the specific `dsh-automation` package corresponding to your DSH version. For newer DSH versions (tested on 0.2.2-rc.1), use `hhuangpanda/dsh-automation` [3]. The original `alpacachen/dsh-automation` [2] has ended active maintenance and may not support your current DSH version.\n*   **Command Flow:** After installation, you typically run `dsh-automation init` to create the profile and `dsh-automation start` to launch the worker [4].",
+  "raw_text": "To set up a recurring job in `dsh-automation` that runs at a specific time (e.g., 6 PM Shanghai time on weekdays) with restricted permissions, you must use the plugin's scheduling capabilities, which are described in the documentation for `hhuangpanda/dsh-automation` [3].\n\n**Key Configuration Points:**\n*   **Repository Distinction:** The official DSH scheduling features are in `@deepseek-ai/dsh-jobs` [4], but `dsh-automation` (specifically the forked version by `hhuangpanda` [3] or the original by `alpacachen` [2]) is a separate plugin designed to manage recurring tasks from a Web interface or Agent.\n*   **Installation:** You must install the specific `dsh-automation` package corresponding to your DSH version. For newer DSH versions (tested on 0.2.2-rc.1), use `hhuangpanda/dsh-automation` [3]. The original `alpacachen/dsh-automation` [2] has ended active maintenance and may not support your current DSH version.\n*   **Command Flow:** After installation, you typically run `dsh-automation init` to create the profile and `dsh-automation start` to launch the worker [4].",
+  "thinking": "",
+  "prompt_tokens": 2583,
+  "completion_tokens": 280,
+  "ttft_ms": 974.4,
+  "generation_ms": 24776.37,
+  "decode_ms": 23801.96,
+  "tokens_per_sec": 11.76,
+  "tokens_per_sec_incl_prefill": 11.3,
+  "finish_reason": "length"
+ },
+ "answer": "To set up a recurring job in `dsh-automation` that runs at a specific time (e.g., 6 PM Shanghai time on weekdays) with restricted permissions, you must use the plugin's scheduling capabilities, which are described in the documentation for `hhuangpanda/dsh-automation` [3].\n\n**Key Configuration Points:**\n*   **Repository Distinction:** The official DSH scheduling features are in `@deepseek-ai/dsh-jobs` [4], but `dsh-automation` (specifically the forked version by `hhuangpanda` [3] or the original by `alpacachen` [2]) is a separate plugin designed to manage recurring tasks from a Web interface or Agent.\n*   **Installation:** You must install the specific `dsh-automation` package corresponding to your DSH version. For newer DSH versions (tested on 0.2.2-rc.1), use `hhuangpanda/dsh-automation` [3]. The original `alpacachen/dsh-automation` [2] has ended active maintenance and may not support your current DSH version.\n*   **Command Flow:** After installation, you typically run `dsh-automation init` to create the profile and `dsh-automation start` to launch the worker [4].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "titanwings/dsh-automation",
+   "chunk_id": "md_cap512-2d040265f5d6bce6",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/titanwings/dsh-automation/blob/HEAD/README.md",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "alpacachen/dsh-automation",
+   "chunk_id": "md_cap512-df784f1455d58d40",
+   "heading_path": "Thank you, and goodbye",
+   "url": "https://github.com/alpacachen/dsh-automation/blob/0ea9d848da45d8f47bc85ef09ca995f8fc7e80e6/README.md#thank-you-and-goodbye",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "hhuangpanda/dsh-automation",
+   "chunk_id": "md_cap512-ba0cdf9a637ca452",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/hhuangpanda/dsh-automation/blob/HEAD/README.md",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "cofy-x/dsh-automation",
+   "chunk_id": "md_cap512-b0f84416a46605b3",
+   "heading_path": "dsh-automation",
+   "url": "https://github.com/cofy-x/dsh-automation/blob/b18136b890a702b97440a40da21f60fa9985259b/README.md#dsh-automation",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "MichengAI/dsh-automation",
+   "chunk_id": "md_cap512-41633f92534611d5",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/MichengAI/dsh-automation/blob/HEAD/README.md",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "alpacachen/dsh-automation",
+   "chunk_id": "md_cap512-89a597ef5d2379fb",
+   "heading_path": "Thank you, and goodbye",
+   "url": "https://github.com/alpacachen/dsh-automation/blob/0ea9d848da45d8f47bc85ef09ca995f8fc7e80e6/README.md#thank-you-and-goodbye",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "hhuangpanda/dsh-automation",
+    "chunk_id": "md_cap512-ba0cdf9a637ca452",
+    "heading_path": "(preamble)",
+    "citation_status": "head_only",
+    "url": "https://github.com/hhuangpanda/dsh-automation/blob/HEAD/README.md"
+   },
+   {
+    "number": 4,
+    "repo": "cofy-x/dsh-automation",
+    "chunk_id": "md_cap512-b0f84416a46605b3",
+    "heading_path": "dsh-automation",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/cofy-x/dsh-automation/blob/b18136b890a702b97440a40da21f60fa9985259b/README.md#dsh-automation"
+   },
+   {
+    "number": 2,
+    "repo": "alpacachen/dsh-automation",
+    "chunk_id": "md_cap512-df784f1455d58d40",
+    "heading_path": "Thank you, and goodbye",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/alpacachen/dsh-automation/blob/0ea9d848da45d8f47bc85ef09ca995f8fc7e80e6/README.md#thank-you-and-goodbye"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   5,
+   6
+  ],
+  "uncited_claims": [
+   "**Installation:** You must install the specific `dsh-automation` package corresponding to your DSH version."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "**Command Flow:** After installation, you typically run `dsh-automation init` to create the profile and `dsh-automation start` to launch the worker [4].",
+    "identifiers": [
+     "dsh-automation start"
+    ],
+    "cited_numbers": [
+     4
+    ]
+   }
+  ],
+  "n_markers": 7,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 96.494,
+  "evidence_ms": 75.18,
+  "generation_ms": 24776.37,
+  "ttft_ms": 974.4,
+  "end_to_end_ms": 24948.05,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:58:30Z",
+   "generation_ms": 24782.03,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:58:30Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:58:30Z"
+ }
+}

@@ -1,0 +1,112 @@
+{
+  "eval_version": "dsh-readme-eval/v1",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "created_at": "2026-11-20T07:22:40Z",
+  "seed": 20261119,
+  "files": {
+    "candidates": {
+      "path": "data/eval/candidates.jsonl",
+      "records": 350,
+      "sha256": "356951730a4e6e97c9508c0b11c66bf6b0c833f67ceda8df0bb766842b824aeb"
+    },
+    "dev": {
+      "path": "data/eval/eval_dev.jsonl",
+      "records": 171,
+      "sha256": "20f53ba0843744663cdc9b1b696a327fc3983cd749a8bc4e847395354803debc"
+    },
+    "test": {
+      "path": "data/eval/eval_test.jsonl",
+      "records": 164,
+      "sha256": "7ca7fb88500975be2c4f283496b56c33b594e4052ae6bfd6546baa25bc50a831"
+    }
+  },
+  "counts": {
+    "candidates_generated": 350,
+    "rejected_by_validation": 15,
+    "accepted": 335,
+    "dev": 171,
+    "test": 164,
+    "multi_relevant": 82,
+    "avg_relevant_repos": 1.5
+  },
+  "dev_distribution": {
+    "n": 171,
+    "task_type": {
+      "plugin_discovery": 95,
+      "documentation_qa": 76
+    },
+    "subtype": {
+      "semantic": 25,
+      "technical_capability": 25,
+      "constrained": 25,
+      "lexical": 20,
+      "installation": 9,
+      "configuration": 9,
+      "usage": 9,
+      "capabilities": 10,
+      "limitations": 10,
+      "commands": 10,
+      "options": 9,
+      "troubleshooting": 10
+    },
+    "difficulty": {
+      "medium": 88,
+      "hard": 40,
+      "easy": 43
+    }
+  },
+  "test_distribution": {
+    "n": 164,
+    "task_type": {
+      "plugin_discovery": 93,
+      "documentation_qa": 71
+    },
+    "subtype": {
+      "semantic": 25,
+      "technical_capability": 25,
+      "constrained": 24,
+      "lexical": 19,
+      "installation": 9,
+      "capabilities": 9,
+      "commands": 9,
+      "usage": 9,
+      "limitations": 9,
+      "troubleshooting": 9,
+      "configuration": 9,
+      "options": 8
+    },
+    "difficulty": {
+      "easy": 38,
+      "medium": 87,
+      "hard": 39
+    }
+  },
+  "query_words": {
+    "min": 10,
+    "median": 27,
+    "max": 53
+  },
+  "rejection_reasons": {
+    "Query names .dshos/ and GET /dshos/status, the seed plugin's own namespace and endpoint (dshos-dock), so it effectively names the package rather than describing a discovery need.": 1,
+    "Quoted evidence is the Models step (which models children may use), not the Enable orchestration switch that the question asks about; the README answers that elsewhere.": 1,
+    "Same seed repo and same two facts as advanced_dsh_user-010: moving the compaction token threshold and the compaction-basic row edit being ignored.": 1,
+    "The unique settings field names promptAEvery/showComposerToggles exist only in this plugin, so the query is a lexical fingerprint of the seed repo rather than a discovery need.": 1,
+    "Asks the same thing as beginner-016 (which keys/options the Tavily search-provider row takes) from the same Options table; this is the later of the pair.": 1,
+    "Quotes the plugin's own config row id search-multi plus its exact fields (envKeys/priority/providerTimeoutMs), a fingerprint only websearch-dsh matches.": 1,
+    "retrieve_spill and the 62.5% early-compaction figure are dsh-token-optimizer's own identifiers, so the which-plugin answer is a string match, not discovery.": 1,
+    "A how-do-I-install-this question with no plugin named: it only asks about install_bundle/github: mechanics and an npm-name collision and describes none of the plugin's function.": 1,
+    "A how-do-I-install-this question with no plugin named; the user already has the repo cloned (and says D: drive while quoting a C:/ spec), so nothing identifies the plugin.": 1,
+    "Names the unique savingMode key and restates the Configuration yaml comments (pin cny / never call /user/balance / tell the model the tariff) almost word for word.": 1,
+    "No functional need: it only asks how to install any pinned build from a locally produced tarball on an air-gapped box, a recipe dsh-charter documents for itself, so any plugin with a local-tarball note would match.": 1,
+    "The query is a generic core dsh command pair (--profile web --dump-config, then dsh web) that appears in install boilerplate; it is not about the element-inspector capability and unrelated plugin READMEs could answer it.": 1,
+    "Names the plugin-private config keys checkpointCap and thresholdRatio, which point straight at the seed repo and give away the discovery target.": 1,
+    "Cites the plugin's own slash commands /done-check and /done-check init, which effectively names the dsh-done-check package.": 1,
+    "Query embeds the README's exact example XML (workspace-reference tag with path docs/spec.pdf and kind file), copying the answer verbatim so only this repo can match.": 1
+  },
+  "protocol": {
+    "dev_usage": "all chunking / BM25 / aggregation tuning",
+    "test_usage": "one final scoring run with the chosen configuration",
+    "test_locked": true,
+    "test_sha256": "7ca7fb88500975be2c4f283496b56c33b594e4052ae6bfd6546baa25bc50a831"
+  }
+}

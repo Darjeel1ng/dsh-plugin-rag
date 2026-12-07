@@ -1,0 +1,518 @@
+{
+ "question_id": "q-web_profile-019",
+ "task_type": null,
+ "subtype": null,
+ "question": "Where does a cleanup of stuck subagent entries look for session.v4.jsonl.zstd files under DSH_HOME, and what do the clean.cmd / clean.sh wrappers do when Node isn't on PATH?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 86.289,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.033,
+    "encode_ms": 0.0,
+    "search_ms": 9.001
+   },
+   "dense": {
+    "retrieve_ms": 74.324,
+    "encode_ms": 52.337,
+    "search_ms": 21.218
+   },
+   "fusion_ms": 0.601,
+   "evidence_ms": 0.375,
+   "total_ms": 86.117
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "PolitaryMonicy/dsh-agent-clean",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ede25463e36ea5ea",
+     "md_cap512-8669cac77d091aa4",
+     "md_cap512-b13705f91416a91b"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Orliba/dsh-context-keeper",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a7a2ef3e74dd3f3d"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "A1311981684/dsh-pi-subagent",
+    "rrf_score": 0.120065789474,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4b59d5feb12c255c",
+     "md_cap512-d5d129cfd06da77a"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "ruaibeite/dsh-usage-stats",
+    "rrf_score": 0.118637110016,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1d68a60517f68c4c"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "nacivageer/dsh-skill-history",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e4a2627fe7362723"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "LilJoeIJOYU/dsh-session-delete",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-31a419c2a21f8a00"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "LucasCaleb-ggg/dsh-session-cleanup",
+    "rrf_score": 0.092105263158,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-658973a196be5ba6",
+     "md_cap512-a16cdb1687be1320"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "shrikantpardhi/dsh-session-manager",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d1b2d97af5bc7d5c"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Momojie-S/dsh-subagent-cleanup",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9b9c61516f038d74",
+     "md_cap512-d787e044bdb800cb",
+     "md_cap512-d8a7709a6b18ce63"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "pengfeis/dsh-super-search",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-addc2bc087e24e14"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "PolitaryMonicy/dsh-agent-clean",
+   "chunk_id": "md_cap512-ede25463e36ea5ea",
+   "heading_path": "dsh-agent-clean > 1. Requirements",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/PolitaryMonicy/dsh-agent-clean/blob/HEAD/README.md#1-requirements",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "8e05b7b5c1c6895eef4f420bff1d16fa0ffefc29f6e048945c4a1aed8e7c9f6f",
+   "readme_path": "README.md",
+   "quote": "## 1. Requirements\n\n| Item | Requirement |\n|---|---|\n| Node.js | **>= 22** (needs built-in zlib zstd; the CLI checks this on startup and tells you) |\n| OS | Windows / macOS / Linux |\n| DSH | Desktop app (optional but recommended: used for the \"real loader\" self-check); otherwise point `--modules` at a node_modules containing `@deepseek-ai/*` |\n\nThe DSH home defaults to `~/.dsh` (on Windows `C:\\Users\\<you>\\.dsh`) and can be overridden with `DSH_HOME`:\n\n```\n$DSH_HOME/sessions/<escaped-workspace-name>/<session-id>/session.v4.jsonl.zstd   ← session log\n$DSH_HOME/storages/session_projcache/sessions/<session-id>.json                  ← projection cache (subagent entries live here)\n```\n\n## 2. Get the code, install & run\n\n```bash\ngit clone https://github.com/PolitaryMonicy/dsh-agent-clean.git\ncd dsh-agent-clean\n```\n\n(or click **Code → Download ZIP** on the GitHub page and unpack it.) No `npm install` needed — there are no\nthird-party modules. Pick one:\n\n```bat\n:: Windows (double-click or run from a terminal)\nclean.cmd list\n```\n\n```bash\n# macOS / Linux\nchmod +x clean.sh\n./clean.sh list\n```\n\n```bash\n# any platform\nnode clean.mjs list\n```\n\nThe wrappers locate Node themselves: `%DSH_NODE%` / `$DSH_NODE` → `node` on PATH → common install paths.\n\n",
+   "full_chars": 1253,
+   "sent_chars": 1253,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Orliba/dsh-context-keeper",
+   "chunk_id": "md_cap512-a7a2ef3e74dd3f3d",
+   "heading_path": "dsh-context-keeper > The CLI: reading what it thought",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Orliba/dsh-context-keeper/blob/HEAD/README.md#the-cli-reading-what-it-thought",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0211fa585e2a25a3381caf091c31f5c4650e61209d21b990e1a1858245f03d9e",
+   "readme_path": "README.md",
+   "quote": "## The CLI: reading what it thought\n\n```sh\n# every session under a DSH home, sorted by thinking volume\nnode bin/cli.mjs scan \"$DSH_HOME/sessions\"\n\n# one session, aggregate\nnode bin/cli.mjs report path/to/session.v4.jsonl.zstd\n\n# longest traces first\nnode bin/cli.mjs traces path/to/session.v4.jsonl.zstd --limit 20\n\n# export candidates for human review, with a verdict checkbox per sample\nnode bin/cli.mjs samples path/to/session.v4.jsonl.zstd --n 5 --out ./review\n\n# context budget: occupancy, band, headroom, last compaction\nnode bin/cli.mjs context path/to/session.v4.jsonl.zstd\n\n# write a portable handoff package + full archive for a session\nnode bin/cli.mjs handoff path/to/session.v4.jsonl.zstd --out ./handoff\n```\n\n`--json` works on `report`, `traces`, and `scan`.\n\n| Metric | Meaning |\n|---|---|\n| `tokens` | Estimated thinking tokens |\n| `paras` | Paragraphs in the trace |\n| `commit@` | Where the first commitment to a plan lands, as a share of the trace |\n| `recommit` | Commitments appearing after that first one |\n| `retract` | Strong retractions (\"scratch that\", \"I was wrong\") |\n| `tail-eff` | Share of post-commitment paragraphs naming a new artifact or number |\n| `churn` | 0..1 composite of the three above |\n\nVerdicts: `lean`, `normal`, `churn-risk`, `unclear` (no commitment found).\n\n### Reading the numbers honestly\n\n- `tokens` is an estimate (CJK ≈ 1 char/token, Latin ≈ 4 chars/token). Fine for\n  ratios inside one trace, **not billing-grade**.\n- `commit@` matches English and Chinese commitment patterns. Traces in other\n  languages land in `unclear` rather than being mis-scored.\n- `churn` is a heuristic never validated against a corpus where waste is known\n  to exist. Treat `churn-risk` as \"worth a look\", not a diagnosis.\n\n",
+   "full_chars": 1753,
+   "sent_chars": 1753,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "A1311981684/dsh-pi-subagent",
+   "chunk_id": "md_cap512-4b59d5feb12c255c",
+   "heading_path": "dsh-pi-subagent > Logs and cleanup",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/A1311981684/dsh-pi-subagent/blob/e90e49a46b1ba73cc4c4dccca48e5960de995b09/README.md#logs-and-cleanup",
+   "citation_status": "pinned_commit",
+   "commit_sha": "e90e49a46b1ba73cc4c4dccca48e5960de995b09",
+   "readme_sha256": "9a962cc3fdf31037909e2dcc76a994570762867e58d5df20b9b5b7430bef8ec0",
+   "readme_path": "README.md",
+   "quote": "## Logs and cleanup\n\n`logMode` (default `summary`) decides what one delegation writes to\n`<logDir>/<YYYYMMDD-HHmmss>-<id 8 chars>.log`:\n\n- `summary` — the plugin writes the file itself: the task's first line (at most 100\n  characters), the final answer, one `tool <name> <durationMs>ms <ok|error>` line per tool,\n  and one line with the summed usage, `stopReason`, and child session id. Usually a few KB.\n- `full` — the wrapper is asked to tee Pi's whole output (`--log`), which in JSON mode is the\n  raw event stream and can reach tens of MB on a long task.\n\nThe tool's `logPath` always names the file that was actually written (empty when the summary\nwrite failed). Old logs are never removed automatically:\n\n```bash\nnode scripts/cleanup.mjs [--days 14] [--dry-run] [--sessions]\n```\n\nIt deletes `$HOME/.dsh/pi-logs` files older than N days and prints the count and the freed\nspace; `--dry-run` only lists them. `--sessions` additionally **lists** (never deletes) old\nsession directories under `$HOME/.dsh/sessions` that contain `session.v4.jsonl.zstd`, with\nthe caveats that deleting sessions is an out-of-band operation, DSH should be stopped first,\nand the sqlite index may keep stale rows. The candidates include parent and child sessions\n(the origin is inside the compressed log, so the script does not try to tell them apart).\n\n",
+   "full_chars": 1335,
+   "sent_chars": 1335,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "ruaibeite/dsh-usage-stats",
+   "chunk_id": "md_cap512-1d68a60517f68c4c",
+   "heading_path": "dsh-usage-stats · Usage stats > How it works > Read-only, from the session logs",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ruaibeite/dsh-usage-stats/blob/HEAD/README.md#read-only-from-the-session-logs",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7b9f65b10cd971668a71c1d6ae6eba6807503026486e198766c3fb6e77008751",
+   "readme_path": "README.md",
+   "quote": "### Read-only, from the session logs\n\nThe host half scans `$DSH_HOME/sessions` recursively for `session.v4.jsonl.zstd` and uncompressed `.jsonl` logs. `$DSH_HOME` is `DSH_HOME` when set, `~/.dsh` otherwise. It never writes to a session.\n\nThe Harness' JSONL backend compresses each flush batch as its own zstd frame and appends the frames, and Node's zstd decoder only returns the first frame of such a file. The plugin therefore walks the frame headers itself, decodes every complete frame, joins the plaintext, and drops an incomplete trailing frame. The fold then reads only the lines it needs: usage objects on `assistant/message` and `assistant/attempt`, model routes on `request/context` and `request/header`, and tool names on `tool/call`.\n\n",
+   "full_chars": 747,
+   "sent_chars": 747,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "nacivageer/dsh-skill-history",
+   "chunk_id": "md_cap512-e4a2627fe7362723",
+   "heading_path": "dsh-skill-history > What counts",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/nacivageer/dsh-skill-history/blob/HEAD/README.md#what-counts",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "997d0c92a151fe6cd243dcb09e418b2742e85cc2800cf0d8932fa1ac4abf7eeb",
+   "readme_path": "README.md",
+   "quote": "## What counts\n\nA call is a `tool/call` event whose `data.name` is `skill`; the skill name is\nread from `data.arguments.name` (a JSON string, parsed again). Calls are\nattributed to the **local day** of the event time, on the host clock — not the\nbrowser's.\n\n- Subagent sessions (`delegationDepth > 0`) are included by default; turn off\n  **Subagents** in the filter bar to exclude them.\n- A session file removed from disk stops counting on the next scan.\n- A log that cannot be decoded (Node without zstd, unknown log version) shows an\n  error banner and `scan.failedFiles`; it never renders a confident `0`.\n\n*What an undecodable log looks like: the panel says so instead of showing zero.*\n\nData comes from\n`$DSH_HOME/sessions/<workspace>/<session>/session.v4.jsonl.zstd`. A session file\nis a concatenation of zstd frames — one per flush — so the decoder walks frames\nwith `engine.bytesWritten` instead of decompressing the whole buffer (Node's\n`zstdDecompressSync` would stop at the first frame).\n\n## Compatibility\n\n| Surface | Status |\n| --- | --- |\n| DeepSeek Harness | `0.2.2-rc.1` Desktop, tested; `engines.dsh` is `>=0.2.2-rc.1` |\n| Node | `>=22.19.0` (`zlib.zstdDecompressSync` is required) |\n| OS | Windows, macOS, Linux; creation dates prefer `birthtime`, fall back to `mtime` |\n| Session log | `session.v4.jsonl.zstd`; an unknown format surfaces as an error, not as zero |\n\n## Privacy\n\n- Reads your session logs — titles, cwd, and `skill` calls — **on this machine\n  only**. Nothing is uploaded; the plugin makes no network requests.\n- Writes exactly one file: `$DSH_HOME/skill-history/groups.json` (atomic write,\n  old file backed up, three backups kept, read back after writing).\n- Stores no credentials and does not touch your skill files.\n\n",
+   "full_chars": 1755,
+   "sent_chars": 1755,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 16,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 16,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1852,
+  "prompt_tokens": 2537,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-31a419c2a21f8a00",
+   "repo": "LilJoeIJOYU/dsh-session-delete",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-658973a196be5ba6",
+   "repo": "LucasCaleb-ggg/dsh-session-cleanup",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d1b2d97af5bc7d5c",
+   "repo": "shrikantpardhi/dsh-session-manager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9b9c61516f038d74",
+   "repo": "Momojie-S/dsh-subagent-cleanup",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-addc2bc087e24e14",
+   "repo": "pengfeis/dsh-super-search",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8669cac77d091aa4",
+   "repo": "PolitaryMonicy/dsh-agent-clean",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d5d129cfd06da77a",
+   "repo": "A1311981684/dsh-pi-subagent",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] PolitaryMonicy/dsh-agent-clean — dsh-agent-clean > 1. Requirements\n## 1. Requirements\n\n| Item | Requirement |\n|---|---|\n| Node.js | **>= 22** (needs built-in zlib zstd; the CLI checks this on startup and tells you) |\n| OS | Windows / macOS / Linux |\n| DSH | Desktop app (optional but recommended: used for the \"real loader\" self-check); otherwise point `--modules` at a node_modules containing `@deepseek-ai/*` |\n\nThe DSH home defaults to `~/.dsh` (on Windows `C:\\Users\\<you>\\.dsh`) and can be overridden with `DSH_HOME`:\n\n```\n$DSH_HOME/sessions/<escaped-workspace-name>/<session-id>/session.v4.jsonl.zstd   ← session log\n$DSH_HOME/storages/session_projcache/sessions/<session-id>.json                  ← projection cache (subagent entries live here)\n```\n\n## 2. Get the code, install & run\n\n```bash\ngit clone https://github.com/PolitaryMonicy/dsh-agent-clean.git\ncd dsh-agent-clean\n```\n\n(or click **Code → Download ZIP** on the GitHub page and unpack it.) No `npm install` needed — there are no\nthird-party modules. Pick one:\n\n```bat\n:: Windows (double-click or run from a terminal)\nclean.cmd list\n```\n\n```bash\n# macOS / Linux\nchmod +x clean.sh\n./clean.sh list\n```\n\n```bash\n# any platform\nnode clean.mjs list\n```\n\nThe wrappers locate Node themselves: `%DSH_NODE%` / `$DSH_NODE` → `node` on PATH → common install paths.\n\n\n\n[2] Orliba/dsh-context-keeper — dsh-context-keeper > The CLI: reading what it thought\n## The CLI: reading what it thought\n\n```sh\n# every session under a DSH home, sorted by thinking volume\nnode bin/cli.mjs scan \"$DSH_HOME/sessions\"\n\n# one session, aggregate\nnode bin/cli.mjs report path/to/session.v4.jsonl.zstd\n\n# longest traces first\nnode bin/cli.mjs traces path/to/session.v4.jsonl.zstd --limit 20\n\n# export candidates for human review, with a verdict checkbox per sample\nnode bin/cli.mjs samples path/to/session.v4.jsonl.zstd --n 5 --out ./review\n\n# context budget: occupancy, band, headroom, last compaction\nnode bin/cli.mjs context path/to/session.v4.jsonl.zstd\n\n# write a portable handoff package + full archive for a session\nnode bin/cli.mjs handoff path/to/session.v4.jsonl.zstd --out ./handoff\n```\n\n`--json` works on `report`, `traces`, and `scan`.\n\n| Metric | Meaning |\n|---|---|\n| `tokens` | Estimated thinking tokens |\n| `paras` | Paragraphs in the trace |\n| `commit@` | Where the first commitment to a plan lands, as a share of the trace |\n| `recommit` | Commitments appearing after that first one |\n| `retract` | Strong retractions (\"scratch that\", \"I was wrong\") |\n| `tail-eff` | Share of post-commitment paragraphs naming a new artifact or number |\n| `churn` | 0..1 composite of the three above |\n\nVerdicts: `lean`, `normal`, `churn-risk`, `unclear` (no commitment found).\n\n### Reading the numbers honestly\n\n- `tokens` is an estimate (CJK ≈ 1 char/token, Latin ≈ 4 chars/token). Fine for\n  ratios inside one trace, **not billing-grade**.\n- `commit@` matches English and Chinese commitment patterns. Traces in other\n  languages land in `unclear` rather than being mis-scored.\n- `churn` is a heuristic never validated against a corpus where waste is known\n  to exist. Treat `churn-risk` as \"worth a look\", not a diagnosis.\n\n\n\n[3] A1311981684/dsh-pi-subagent — dsh-pi-subagent > Logs and cleanup\n## Logs and cleanup\n\n`logMode` (default `summary`) decides what one delegation writes to\n`<logDir>/<YYYYMMDD-HHmmss>-<id 8 chars>.log`:\n\n- `summary` — the plugin writes the file itself: the task's first line (at most 100\n  characters), the final answer, one `tool <name> <durationMs>ms <ok|error>` line per tool,\n  and one line with the summed usage, `stopReason`, and child session id. Usually a few KB.\n- `full` — the wrapper is asked to tee Pi's whole output (`--log`), which in JSON mode is the\n  raw event stream and can reach tens of MB on a long task.\n\nThe tool's `logPath` always names the file that was actually written (empty when the summary\nwrite failed). Old logs are never removed automatically:\n\n```bash\nnode scripts/cleanup.mjs [--days 14] [--dry-run] [--sessions]\n```\n\nIt deletes `$HOME/.dsh/pi-logs` files older than N days and prints the count and the freed\nspace; `--dry-run` only lists them. `--sessions` additionally **lists** (never deletes) old\nsession directories under `$HOME/.dsh/sessions` that contain `session.v4.jsonl.zstd`, with\nthe caveats that deleting sessions is an out-of-band operation, DSH should be stopped first,\nand the sqlite index may keep stale rows. The candidates include parent and child sessions\n(the origin is inside the compressed log, so the script does not try to tell them apart).\n\n\n\n[4] ruaibeite/dsh-usage-stats — dsh-usage-stats · Usage stats > How it works > Read-only, from the session logs\n### Read-only, from the session logs\n\nThe host half scans `$DSH_HOME/sessions` recursively for `session.v4.jsonl.zstd` and uncompressed `.jsonl` logs. `$DSH_HOME` is `DSH_HOME` when set, `~/.dsh` otherwise. It never writes to a session.\n\nThe Harness' JSONL backend compresses each flush batch as its own zstd frame and appends the frames, and Node's zstd decoder only returns the first frame of such a file. The plugin therefore walks the frame headers itself, decodes every complete frame, joins the plaintext, and drops an incomplete trailing frame. The fold then reads only the lines it needs: usage objects on `assistant/message` and `assistant/attempt`, model routes on `request/context` and `request/header`, and tool names on `tool/call`.\n\n\n\n[5] nacivageer/dsh-skill-history — dsh-skill-history > What counts\n## What counts\n\nA call is a `tool/call` event whose `data.name` is `skill`; the skill name is\nread from `data.arguments.name` (a JSON string, parsed again). Calls are\nattributed to the **local day** of the event time, on the host clock — not the\nbrowser's.\n\n- Subagent sessions (`delegationDepth > 0`) are included by default; turn off\n  **Subagents** in the filter bar to exclude them.\n- A session file removed from disk stops counting on the next scan.\n- A log that cannot be decoded (Node without zstd, unknown log version) shows an\n  error banner and `scan.failedFiles`; it never renders a confident `0`.\n\n*What an undecodable log looks like: the panel says so instead of showing zero.*\n\nData comes from\n`$DSH_HOME/sessions/<workspace>/<session>/session.v4.jsonl.zstd`. A session file\nis a concatenation of zstd frames — one per flush — so the decoder walks frames\nwith `engine.bytesWritten` instead of decompressing the whole buffer (Node's\n`zstdDecompressSync` would stop at the first frame).\n\n## Compatibility\n\n| Surface | Status |\n| --- | --- |\n| DeepSeek Harness | `0.2.2-rc.1` Desktop, tested; `engines.dsh` is `>=0.2.2-rc.1` |\n| Node | `>=22.19.0` (`zlib.zstdDecompressSync` is required) |\n| OS | Windows, macOS, Linux; creation dates prefer `birthtime`, fall back to `mtime` |\n| Session log | `session.v4.jsonl.zstd`; an unknown format surfaces as an error, not as zero |\n\n## Privacy\n\n- Reads your session logs — titles, cwd, and `skill` calls — **on this machine\n  only**. Nothing is uploaded; the plugin makes no network requests.\n- Writes exactly one file: `$DSH_HOME/skill-history/groups.json` (atomic write,\n  old file backed up, three backups kept, read back after writing).\n- Stores no credentials and does not touch your skill files.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Where does a cleanup of stuck subagent entries look for session.v4.jsonl.zstd files under DSH_HOME, and what do the clean.cmd / clean.sh wrappers do when Node isn't on PATH?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2537
+ },
+ "generation": {
+  "text": "The `dsh-agent-clean` repository looks for session files under `$DSH_HOME/storages/session_projcache/sessions/<session-id>.json` for subagent entries, while the `dsh-pi-subagent` repository looks for `session.v4.jsonl.zstd` files under `$HOME/.dsh/sessions` during cleanup operations [3].\n\nRegarding the wrappers (`clean.cmd` / `clean.sh`) in `dsh-agent-clean`, they locate Node automatically using `%DSH_NODE%` / `$DSH_NODE` environment variables, the `node` command on PATH, or common install paths, meaning they do not require Node to be explicitly on PATH if these variables or paths are available [1]. The provided passages do not describe the behavior of `clean.cmd` or `clean.sh` in `dsh-pi-subagent` or `dsh-usage-stats` when Node is missing from PATH.",
+  "raw_text": "The `dsh-agent-clean` repository looks for session files under `$DSH_HOME/storages/session_projcache/sessions/<session-id>.json` for subagent entries, while the `dsh-pi-subagent` repository looks for `session.v4.jsonl.zstd` files under `$HOME/.dsh/sessions` during cleanup operations [3].\n\nRegarding the wrappers (`clean.cmd` / `clean.sh`) in `dsh-agent-clean`, they locate Node automatically using `%DSH_NODE%` / `$DSH_NODE` environment variables, the `node` command on PATH, or common install paths, meaning they do not require Node to be explicitly on PATH if these variables or paths are available [1]. The provided passages do not describe the behavior of `clean.cmd` or `clean.sh` in `dsh-pi-subagent` or `dsh-usage-stats` when Node is missing from PATH.",
+  "thinking": "",
+  "prompt_tokens": 2537,
+  "completion_tokens": 191,
+  "ttft_ms": 995.0,
+  "generation_ms": 16393.81,
+  "decode_ms": 15398.81,
+  "tokens_per_sec": 12.4,
+  "tokens_per_sec_incl_prefill": 11.65,
+  "finish_reason": "stop"
+ },
+ "answer": "The `dsh-agent-clean` repository looks for session files under `$DSH_HOME/storages/session_projcache/sessions/<session-id>.json` for subagent entries, while the `dsh-pi-subagent` repository looks for `session.v4.jsonl.zstd` files under `$HOME/.dsh/sessions` during cleanup operations [3].\n\nRegarding the wrappers (`clean.cmd` / `clean.sh`) in `dsh-agent-clean`, they locate Node automatically using `%DSH_NODE%` / `$DSH_NODE` environment variables, the `node` command on PATH, or common install paths, meaning they do not require Node to be explicitly on PATH if these variables or paths are available [1]. The provided passages do not describe the behavior of `clean.cmd` or `clean.sh` in `dsh-pi-subagent` or `dsh-usage-stats` when Node is missing from PATH.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "PolitaryMonicy/dsh-agent-clean",
+   "chunk_id": "md_cap512-ede25463e36ea5ea",
+   "heading_path": "dsh-agent-clean > 1. Requirements",
+   "url": "https://github.com/PolitaryMonicy/dsh-agent-clean/blob/HEAD/README.md#1-requirements",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Orliba/dsh-context-keeper",
+   "chunk_id": "md_cap512-a7a2ef3e74dd3f3d",
+   "heading_path": "dsh-context-keeper > The CLI: reading what it thought",
+   "url": "https://github.com/Orliba/dsh-context-keeper/blob/HEAD/README.md#the-cli-reading-what-it-thought",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "A1311981684/dsh-pi-subagent",
+   "chunk_id": "md_cap512-4b59d5feb12c255c",
+   "heading_path": "dsh-pi-subagent > Logs and cleanup",
+   "url": "https://github.com/A1311981684/dsh-pi-subagent/blob/e90e49a46b1ba73cc4c4dccca48e5960de995b09/README.md#logs-and-cleanup",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "ruaibeite/dsh-usage-stats",
+   "chunk_id": "md_cap512-1d68a60517f68c4c",
+   "heading_path": "dsh-usage-stats · Usage stats > How it works > Read-only, from the session logs",
+   "url": "https://github.com/ruaibeite/dsh-usage-stats/blob/HEAD/README.md#read-only-from-the-session-logs",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "nacivageer/dsh-skill-history",
+   "chunk_id": "md_cap512-e4a2627fe7362723",
+   "heading_path": "dsh-skill-history > What counts",
+   "url": "https://github.com/nacivageer/dsh-skill-history/blob/HEAD/README.md#what-counts",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "A1311981684/dsh-pi-subagent",
+    "chunk_id": "md_cap512-4b59d5feb12c255c",
+    "heading_path": "dsh-pi-subagent > Logs and cleanup",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/A1311981684/dsh-pi-subagent/blob/e90e49a46b1ba73cc4c4dccca48e5960de995b09/README.md#logs-and-cleanup"
+   },
+   {
+    "number": 1,
+    "repo": "PolitaryMonicy/dsh-agent-clean",
+    "chunk_id": "md_cap512-ede25463e36ea5ea",
+    "heading_path": "dsh-agent-clean > 1. Requirements",
+    "citation_status": "head_only",
+    "url": "https://github.com/PolitaryMonicy/dsh-agent-clean/blob/HEAD/README.md#1-requirements"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The provided passages do not describe the behavior of `clean.cmd` or `clean.sh` in `dsh-pi-subagent` or `dsh-usage-stats` when Node is missing from PATH."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "The `dsh-agent-clean` repository looks for session files under `$DSH_HOME/storages/session_projcache/sessions/<session-id>.json` for subagent entries, while the `dsh-pi-subagent` repository looks for `session.v4.jsonl.zstd` files under `$HO",
+    "identifiers": [
+     "$DSH_HOME/storages/session_projcache/sessions/<session-id>.json"
+    ],
+    "cited_numbers": [
+     3
+    ]
+   }
+  ],
+  "n_markers": 2,
+  "n_sentences": 3,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 86.289,
+  "evidence_ms": 55.56,
+  "generation_ms": 16393.81,
+  "ttft_ms": 995.0,
+  "end_to_end_ms": 16535.66,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:03:40Z",
+   "generation_ms": 16398.93,
+   "finish_reason": "stop",
+   "completion_tokens": 191
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:03:40Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:03:40Z"
+ }
+}

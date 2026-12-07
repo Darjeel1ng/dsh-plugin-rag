@@ -1,0 +1,500 @@
+{
+ "question_id": "q-plugin_developer-022",
+ "task_type": null,
+ "subtype": null,
+ "question": "The Abstract Plugins Index README tells me to add a package whose name doesn't match the repository - which name do I actually install, and how do I load a local checkout instead of the published package?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 91.79,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.631,
+    "encode_ms": 0.0,
+    "search_ms": 10.071
+   },
+   "dense": {
+    "retrieve_ms": 78.333,
+    "encode_ms": 56.345,
+    "search_ms": 22.017
+   },
+   "fusion_ms": 0.57,
+   "evidence_ms": 0.347,
+   "total_ms": 91.63
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "liuwenji007/dsh-abstract-store",
+    "rrf_score": 0.170846394984,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-55b845409d024cd4",
+     "md_cap512-596a8fda139ff855"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "lcthe/dsh-skills-hub",
+    "rrf_score": 0.159663865546,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-863944a88e900c71"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "7starsseeker/dsh-jev-guard",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7a7ba3d10eada6b0"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "u-fw/dsh-token-ledger",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9478bc4caa9b1a3c"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "cszi666/dsh-dev-env",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-55447774bda0d4a8",
+     "md_cap512-387b0796ce8cf94b"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Darren-Tang/dsh-provenance",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d1ff3e84de3a8b76"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "ddowbnac/dsh-web-search-local",
+    "rrf_score": 0.097178683386,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e1276abbc3505dd6"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "sorsama/deepseek-harness-relay",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8e49fdcc7db9d387"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "ShawnOY/dsh-tavily",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b3ca1ed6cb8195d1",
+     "md_cap512-beed7a140c7f077a"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "cumthugo/dsh-deepseek-offpeak-indicator",
+    "rrf_score": 0.086147186147,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8ed6460816b76885"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "liuwenji007/dsh-abstract-store",
+   "chunk_id": "md_cap512-55b845409d024cd4",
+   "heading_path": "Abstract Plugins Index",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/liuwenji007/dsh-abstract-store/blob/HEAD/README.md#abstract-plugins-index",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e2ad209408675d7b8ef7682bf75c27220c4c2ae70c63f41ebd5e00308455b8e9",
+   "readme_path": "README.md",
+   "quote": "# Abstract Plugins Index\n\nEnglish | [中文](README.zh.md) · [Repository](https://github.com/liuwenji007/dsh-abstract-store)\n\nAn **open-source** curated index that lives inside DeepSeek Harness: the most absurd plugins in the DSH ecosystem, each with a published score breakdown, one editorial verdict, and native install.\n\nIt is not another plugin market — the host already has Discover and the market to answer \"what exists and can it be installed\". This answers a different question: **which plugins are the most unhinged, and why**.\n\n## What it looks like\n\nAfter installing, the **Plugins** page gains an **Abstract** tab:\n\n- **A ranked list** of entries showing theme, package, stars, and date added\n- **An expandable score breakdown**: absurdity / emotional value / craft, each 0–100, weighted 50 / 30 / 20 — the number is reproducible\n- **One verdict per entry**: why it counts as abstract, not a feature recap\n- **Native install**: the Install button opens the host's own install flow; the CLI command is copyable too\n- **A published standard**: scope, formula, and the excluded entries with reasons — in the tab footer and in this repository\n- **Provenance**: facts come from [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) (CC0), and the tab shows the upstream commit\n\n## Install\n\nAfter the npm release:\n\n```sh\ndsh plugin --profile <profile> add dsh-abstract-index\n```\n\nTo develop locally, install this directory through the host's plugin manager (absolute path):\n\n```text\nplugin_manager → action: install_bundle → target: /absolute/path/dsh-abstract-index\n```\n\nThen refresh the page and open **Plugins → Abstract**. On hosts without the `plugins.tab` slot (older versions) the tab does not appear and nothing fails.\n\n",
+   "full_chars": 1755,
+   "sent_chars": 1755,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "lcthe/dsh-skills-hub",
+   "chunk_id": "md_cap512-863944a88e900c71",
+   "heading_path": "dsh-skills-hub > Local development",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lcthe/dsh-skills-hub/blob/HEAD/README.md#local-development",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "15e35b3d9b2290b76584f8db51952c070fe64a962955efdd0c7ba800cdc8d686",
+   "readme_path": "README.md",
+   "quote": "## Local development\n\nTo load a local checkout instead of the published npm package, add a `file:` dependency to the DSH profile's `package.json`:\n\n```json\n{\n  \"dependencies\": {\n    \"@lcthe/dsh-skills-hub\": \"file:/path/to/dsh-skills-hub\"\n  }\n}\n```\n\nInclude `@lcthe/dsh-skills-hub` in `dsh.profile.bundles`, then build from the checkout:\n\n```sh\npnpm install\npnpm run build\n```\n\n`pnpm run build` runs the TypeScript check before bundling the plugin.\n\n## Release and maintenance\n\n- Package name: `@lcthe/dsh-skills-hub`\n- Source package version: see `package.json`.\n- Published versions: verify the npm registry rather than inferring publication status from a local version field.\n- Keep changes in this plugin repository. The official `deepseek-harness` source repository is not a development target for this plugin.\n\n## Contributing\n\nIssues and pull requests are welcome. Keep documentation and published metadata aligned with implemented behavior.\n\n## License\n\nMIT\n",
+   "full_chars": 965,
+   "sent_chars": 965,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "7starsseeker/dsh-jev-guard",
+   "chunk_id": "md_cap512-7a7ba3d10eada6b0",
+   "heading_path": "dsh-jev-guard > Install",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/7starsseeker/dsh-jev-guard/blob/98b0c12a3b7015d1cddaf35f91808127cf411f80/README.md#install",
+   "citation_status": "pinned_commit",
+   "commit_sha": "98b0c12a3b7015d1cddaf35f91808127cf411f80",
+   "readme_sha256": "5e7c21d9e487bf2d07ce30fa3396d8b1b6cbc876f9eb63bf81f7bca68412a2f6",
+   "readme_path": "README.md",
+   "quote": "```bash\n# 1. Put this repository somewhere permanent, e.g. T:\\dsh-jev-guard (/mnt/t/dsh-jev-guard in WSL)\n\n# 2. Let DSH load it (fill in your own profile name)\ndsh plugin --profile web add /mnt/t/dsh-jev-guard      # on Windows: T:\\dsh-jev-guard\n\n# 3. Restart DSH (plugins are not hot-reloaded)\n```\n\n`dsh plugin` resolves `add` through pnpm, so the spec takes anything pnpm accepts. The published package is on npm — the source the plugin market installs from by preference:\n\n```bash\ndsh plugin --profile web add dsh-jev-guard\n```\n\nA local path is **linked**, so the plugin keeps running from your own checkout — edit a file, restart, done. To install straight from GitHub source instead, use `github:7starsseeker/dsh-jev-guard`.\n\nNone of these has anything to build (zero dependencies, no install scripts), so none raises a build-approval prompt.\n\n**A fresh install has no key, and it says so instead of going quiet.** The first session tells you in the conversation itself that no key is configured, and until you record one the valve runs **degraded**: the free L0 hard rules and the pre-screen still work, the paid semantic layer does not. Recording a key is one command, and it is read from stdin — never from an argument, which would land in your shell history and in `ps`:\n\n```bash\nnode bin/guard.mjs key set        # paste the key, Enter; never echoed, never in shell history\nnode bin/guard.mjs key status     # which source resolves, and how long it is (never the value)\n```\n\n`guard key status` exits 3 when no key resolves, so it works as a health check. There is no cooldown to wait out: the moment a key resolves, the degraded state is cleared and judging resumes on the next command.\n\nThe declaration in `package.json` is a standard DSH bundle:\n\n```json\n{\n  \"name\": \"dsh-jev-guard\",\n  \"dsh\": { \"bundle\": { \"patch\": \"./cordis.patch.yml\" } }\n}\n```\n\n",
+   "full_chars": 1860,
+   "sent_chars": 1860,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "u-fw/dsh-token-ledger",
+   "chunk_id": "md_cap512-9478bc4caa9b1a3c",
+   "heading_path": "dsh-token-ledger — cross-project token accounting for DSH > Install / Uninstall",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/u-fw/dsh-token-ledger/blob/HEAD/README.md#install-uninstall",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "95efa9071e633ba5023ed96642862578bd636281b4aaf1fa7fbdd2a4b6e6f3f8",
+   "readme_path": "README.md",
+   "quote": "## Install / Uninstall\n\nYou need a working DSH installation (which provides `plugin_manager` and the `dsh plugin` CLI) and a checkout of this repository.\n\nRegistering it with one profile can be done either way:\n\n- **Through the plugin manager** — have the agent call `plugin_manager`'s `install_bundle` with this repository's directory as the target, or do the same from the Web **Settings → Plugins** page.\n- **Manually** — add this package directory as a dependency of that profile (the package manager writes it as a `link:`), and list it in the profile `package.json`'s `dsh.profile.bundles`.\n\nOnce registered it appears under **Settings → Plugins**, and can be disabled or uninstalled at any time.\n\nRegistration as a local bundle is two declarations and nothing else:\n\n- the profile depends on this package through a **`link:` to the package directory**, so the profile loads the code straight from the checkout instead of from a published copy;\n- `package.json`'s `dsh.bundle.patch` points at `cordis.patch.yml`, which inserts exactly one row:\n\n  ```yaml\n  - insert:\n      - id: token-ledger\n        name: dsh-token-ledger\n  ```\n\nThat single row is the host half. The client half needs no row of its own: the module scanner finds it through the package's `dsh.client` declaration and serves it as part of the same plugin.\n\nTo change this plugin's own code, see [CONTRIBUTING.md](CONTRIBUTING.md) — it covers how each half reloads, and the repository's commit conventions.\n\n## Known limits\n\n- **Only sessions whose logs are still on disk are counted.** Sessions whose logs were deleted or archived do not appear — `listSessions()` goes by the durable list.\n- **Sessions with no `cwd`** are grouped into a single \"(no project directory)\" row and still counted in the totals.\n- **Accurate mode is O(all log bytes)**: a full cold read takes about 3 seconds and cannot be parallelised (`observeSession` has no batch interface). As the number of sessions grows, the time rises linearly.\n- The numbers **are not a bill**: they are the usage the provider reported, and DSH performs no price conversion.\n\n",
+   "full_chars": 2102,
+   "sent_chars": 2102,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "ShawnOY/dsh-tavily",
+   "chunk_id": "md_cap512-b3ca1ed6cb8195d1",
+   "heading_path": "@0x427567/dsh-tavily > Install > From a local checkout",
+   "repo_rank": 9,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ShawnOY/dsh-tavily/blob/HEAD/README.md#from-a-local-checkout",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "81b5201980c6352476f678137c6120f932a93d39e306eb7b31b065849d995aa2",
+   "readme_path": "README.md",
+   "quote": "### From a local checkout\n\nPack it, then install the tarball:\n\n```bash\nnpm pack\ndsh plugin --profile web add ./0x427567-dsh-tavily-<version>.tgz\n```\n\nDo **not** point `dsh plugin add` at the checkout directory. pnpm installs a directory\ndependency as a symlink, and Node resolves a symlinked module to its real path — so a checkout\noutside the harness home resolves this package's `@deepseek-ai/*` imports against the checkout's\nown `node_modules`, not the harness's, and boot fails with\n`Cannot find package '@deepseek-ai/schemastery'`. A tarball extracts the package inside the\nprofile, where the peers resolve correctly. `npm install` in a checkout is only for running the\ntest suite; it pulls its *own* copies of the host packages, which is fine for the stubbed tests\nand wrong for loading into a harness.\n\n",
+   "full_chars": 811,
+   "sent_chars": 811,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 13,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 13,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1857,
+  "prompt_tokens": 2533,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-55447774bda0d4a8",
+   "repo": "cszi666/dsh-dev-env",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d1ff3e84de3a8b76",
+   "repo": "Darren-Tang/dsh-provenance",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e1276abbc3505dd6",
+   "repo": "ddowbnac/dsh-web-search-local",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8e49fdcc7db9d387",
+   "repo": "sorsama/deepseek-harness-relay",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8ed6460816b76885",
+   "repo": "cumthugo/dsh-deepseek-offpeak-indicator",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-596a8fda139ff855",
+   "repo": "liuwenji007/dsh-abstract-store",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-387b0796ce8cf94b",
+   "repo": "cszi666/dsh-dev-env",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] liuwenji007/dsh-abstract-store — Abstract Plugins Index\n# Abstract Plugins Index\n\nEnglish | [中文](README.zh.md) · [Repository](https://github.com/liuwenji007/dsh-abstract-store)\n\nAn **open-source** curated index that lives inside DeepSeek Harness: the most absurd plugins in the DSH ecosystem, each with a published score breakdown, one editorial verdict, and native install.\n\nIt is not another plugin market — the host already has Discover and the market to answer \"what exists and can it be installed\". This answers a different question: **which plugins are the most unhinged, and why**.\n\n## What it looks like\n\nAfter installing, the **Plugins** page gains an **Abstract** tab:\n\n- **A ranked list** of entries showing theme, package, stars, and date added\n- **An expandable score breakdown**: absurdity / emotional value / craft, each 0–100, weighted 50 / 30 / 20 — the number is reproducible\n- **One verdict per entry**: why it counts as abstract, not a feature recap\n- **Native install**: the Install button opens the host's own install flow; the CLI command is copyable too\n- **A published standard**: scope, formula, and the excluded entries with reasons — in the tab footer and in this repository\n- **Provenance**: facts come from [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) (CC0), and the tab shows the upstream commit\n\n## Install\n\nAfter the npm release:\n\n```sh\ndsh plugin --profile <profile> add dsh-abstract-index\n```\n\nTo develop locally, install this directory through the host's plugin manager (absolute path):\n\n```text\nplugin_manager → action: install_bundle → target: /absolute/path/dsh-abstract-index\n```\n\nThen refresh the page and open **Plugins → Abstract**. On hosts without the `plugins.tab` slot (older versions) the tab does not appear and nothing fails.\n\n\n\n[2] lcthe/dsh-skills-hub — dsh-skills-hub > Local development\n## Local development\n\nTo load a local checkout instead of the published npm package, add a `file:` dependency to the DSH profile's `package.json`:\n\n```json\n{\n  \"dependencies\": {\n    \"@lcthe/dsh-skills-hub\": \"file:/path/to/dsh-skills-hub\"\n  }\n}\n```\n\nInclude `@lcthe/dsh-skills-hub` in `dsh.profile.bundles`, then build from the checkout:\n\n```sh\npnpm install\npnpm run build\n```\n\n`pnpm run build` runs the TypeScript check before bundling the plugin.\n\n## Release and maintenance\n\n- Package name: `@lcthe/dsh-skills-hub`\n- Source package version: see `package.json`.\n- Published versions: verify the npm registry rather than inferring publication status from a local version field.\n- Keep changes in this plugin repository. The official `deepseek-harness` source repository is not a development target for this plugin.\n\n## Contributing\n\nIssues and pull requests are welcome. Keep documentation and published metadata aligned with implemented behavior.\n\n## License\n\nMIT\n\n\n[3] 7starsseeker/dsh-jev-guard — dsh-jev-guard > Install\n```bash\n# 1. Put this repository somewhere permanent, e.g. T:\\dsh-jev-guard (/mnt/t/dsh-jev-guard in WSL)\n\n# 2. Let DSH load it (fill in your own profile name)\ndsh plugin --profile web add /mnt/t/dsh-jev-guard      # on Windows: T:\\dsh-jev-guard\n\n# 3. Restart DSH (plugins are not hot-reloaded)\n```\n\n`dsh plugin` resolves `add` through pnpm, so the spec takes anything pnpm accepts. The published package is on npm — the source the plugin market installs from by preference:\n\n```bash\ndsh plugin --profile web add dsh-jev-guard\n```\n\nA local path is **linked**, so the plugin keeps running from your own checkout — edit a file, restart, done. To install straight from GitHub source instead, use `github:7starsseeker/dsh-jev-guard`.\n\nNone of these has anything to build (zero dependencies, no install scripts), so none raises a build-approval prompt.\n\n**A fresh install has no key, and it says so instead of going quiet.** The first session tells you in the conversation itself that no key is configured, and until you record one the valve runs **degraded**: the free L0 hard rules and the pre-screen still work, the paid semantic layer does not. Recording a key is one command, and it is read from stdin — never from an argument, which would land in your shell history and in `ps`:\n\n```bash\nnode bin/guard.mjs key set        # paste the key, Enter; never echoed, never in shell history\nnode bin/guard.mjs key status     # which source resolves, and how long it is (never the value)\n```\n\n`guard key status` exits 3 when no key resolves, so it works as a health check. There is no cooldown to wait out: the moment a key resolves, the degraded state is cleared and judging resumes on the next command.\n\nThe declaration in `package.json` is a standard DSH bundle:\n\n```json\n{\n  \"name\": \"dsh-jev-guard\",\n  \"dsh\": { \"bundle\": { \"patch\": \"./cordis.patch.yml\" } }\n}\n```\n\n\n\n[4] u-fw/dsh-token-ledger — dsh-token-ledger — cross-project token accounting for DSH > Install / Uninstall\n## Install / Uninstall\n\nYou need a working DSH installation (which provides `plugin_manager` and the `dsh plugin` CLI) and a checkout of this repository.\n\nRegistering it with one profile can be done either way:\n\n- **Through the plugin manager** — have the agent call `plugin_manager`'s `install_bundle` with this repository's directory as the target, or do the same from the Web **Settings → Plugins** page.\n- **Manually** — add this package directory as a dependency of that profile (the package manager writes it as a `link:`), and list it in the profile `package.json`'s `dsh.profile.bundles`.\n\nOnce registered it appears under **Settings → Plugins**, and can be disabled or uninstalled at any time.\n\nRegistration as a local bundle is two declarations and nothing else:\n\n- the profile depends on this package through a **`link:` to the package directory**, so the profile loads the code straight from the checkout instead of from a published copy;\n- `package.json`'s `dsh.bundle.patch` points at `cordis.patch.yml`, which inserts exactly one row:\n\n  ```yaml\n  - insert:\n      - id: token-ledger\n        name: dsh-token-ledger\n  ```\n\nThat single row is the host half. The client half needs no row of its own: the module scanner finds it through the package's `dsh.client` declaration and serves it as part of the same plugin.\n\nTo change this plugin's own code, see [CONTRIBUTING.md](CONTRIBUTING.md) — it covers how each half reloads, and the repository's commit conventions.\n\n## Known limits\n\n- **Only sessions whose logs are still on disk are counted.** Sessions whose logs were deleted or archived do not appear — `listSessions()` goes by the durable list.\n- **Sessions with no `cwd`** are grouped into a single \"(no project directory)\" row and still counted in the totals.\n- **Accurate mode is O(all log bytes)**: a full cold read takes about 3 seconds and cannot be parallelised (`observeSession` has no batch interface). As the number of sessions grows, the time rises linearly.\n- The numbers **are not a bill**: they are the usage the provider reported, and DSH performs no price conversion.\n\n\n\n[5] ShawnOY/dsh-tavily — @0x427567/dsh-tavily > Install > From a local checkout\n### From a local checkout\n\nPack it, then install the tarball:\n\n```bash\nnpm pack\ndsh plugin --profile web add ./0x427567-dsh-tavily-<version>.tgz\n```\n\nDo **not** point `dsh plugin add` at the checkout directory. pnpm installs a directory\ndependency as a symlink, and Node resolves a symlinked module to its real path — so a checkout\noutside the harness home resolves this package's `@deepseek-ai/*` imports against the checkout's\nown `node_modules`, not the harness's, and boot fails with\n`Cannot find package '@deepseek-ai/schemastery'`. A tarball extracts the package inside the\nprofile, where the peers resolve correctly. `npm install` in a checkout is only for running the\ntest suite; it pulls its *own* copies of the host packages, which is fine for the stubbed tests\nand wrong for loading into a harness.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: The Abstract Plugins Index README tells me to add a package whose name doesn't match the repository - which name do I actually install, and how do I load a local checkout instead of the published package?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2533
+ },
+ "generation": {
+  "text": "For the **Abstract Plugins Index** (repository `liuwenji007/dsh-abstract-store`), the package name to install is **`dsh-abstract-index`**, not the repository name. This is confirmed by the install command: `dsh plugin --profile <profile> add dsh-abstract-index` [1].\n\nTo load a local checkout instead of the published npm package, you must use the host's plugin manager with an absolute path. The specific configuration is: `plugin_manager → action: install_bundle → target: /absolute/path/dsh-abstract-index` [1].\n\n*Note: The other passages discuss different repositories (`lcthe/dsh-skills-hub`, `7starsseeker/dsh-jev-guard`, `u-fw/dsh-token-ledger`, `ShawnOY/dsh-tavily`) and their specific local installation methods, which do not apply to `liuwenji007/dsh-abstract-store`.*",
+  "raw_text": "For the **Abstract Plugins Index** (repository `liuwenji007/dsh-abstract-store`), the package name to install is **`dsh-abstract-index`**, not the repository name. This is confirmed by the install command: `dsh plugin --profile <profile> add dsh-abstract-index` [1].\n\nTo load a local checkout instead of the published npm package, you must use the host's plugin manager with an absolute path. The specific configuration is: `plugin_manager → action: install_bundle → target: /absolute/path/dsh-abstract-index` [1].\n\n*Note: The other passages discuss different repositories (`lcthe/dsh-skills-hub`, `7starsseeker/dsh-jev-guard`, `u-fw/dsh-token-ledger`, `ShawnOY/dsh-tavily`) and their specific local installation methods, which do not apply to `liuwenji007/dsh-abstract-store`.*",
+  "thinking": "",
+  "prompt_tokens": 2533,
+  "completion_tokens": 203,
+  "ttft_ms": 1209.31,
+  "generation_ms": 20113.29,
+  "decode_ms": 18903.98,
+  "tokens_per_sec": 10.74,
+  "tokens_per_sec_incl_prefill": 10.09,
+  "finish_reason": "stop"
+ },
+ "answer": "For the **Abstract Plugins Index** (repository `liuwenji007/dsh-abstract-store`), the package name to install is **`dsh-abstract-index`**, not the repository name. This is confirmed by the install command: `dsh plugin --profile <profile> add dsh-abstract-index` [1].\n\nTo load a local checkout instead of the published npm package, you must use the host's plugin manager with an absolute path. The specific configuration is: `plugin_manager → action: install_bundle → target: /absolute/path/dsh-abstract-index` [1].\n\n*Note: The other passages discuss different repositories (`lcthe/dsh-skills-hub`, `7starsseeker/dsh-jev-guard`, `u-fw/dsh-token-ledger`, `ShawnOY/dsh-tavily`) and their specific local installation methods, which do not apply to `liuwenji007/dsh-abstract-store`.*",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "liuwenji007/dsh-abstract-store",
+   "chunk_id": "md_cap512-55b845409d024cd4",
+   "heading_path": "Abstract Plugins Index",
+   "url": "https://github.com/liuwenji007/dsh-abstract-store/blob/HEAD/README.md#abstract-plugins-index",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "lcthe/dsh-skills-hub",
+   "chunk_id": "md_cap512-863944a88e900c71",
+   "heading_path": "dsh-skills-hub > Local development",
+   "url": "https://github.com/lcthe/dsh-skills-hub/blob/HEAD/README.md#local-development",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "7starsseeker/dsh-jev-guard",
+   "chunk_id": "md_cap512-7a7ba3d10eada6b0",
+   "heading_path": "dsh-jev-guard > Install",
+   "url": "https://github.com/7starsseeker/dsh-jev-guard/blob/98b0c12a3b7015d1cddaf35f91808127cf411f80/README.md#install",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "u-fw/dsh-token-ledger",
+   "chunk_id": "md_cap512-9478bc4caa9b1a3c",
+   "heading_path": "dsh-token-ledger — cross-project token accounting for DSH > Install / Uninstall",
+   "url": "https://github.com/u-fw/dsh-token-ledger/blob/HEAD/README.md#install-uninstall",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "ShawnOY/dsh-tavily",
+   "chunk_id": "md_cap512-b3ca1ed6cb8195d1",
+   "heading_path": "@0x427567/dsh-tavily > Install > From a local checkout",
+   "url": "https://github.com/ShawnOY/dsh-tavily/blob/HEAD/README.md#from-a-local-checkout",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "liuwenji007/dsh-abstract-store",
+    "chunk_id": "md_cap512-55b845409d024cd4",
+    "heading_path": "Abstract Plugins Index",
+    "citation_status": "head_only",
+    "url": "https://github.com/liuwenji007/dsh-abstract-store/blob/HEAD/README.md#abstract-plugins-index"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "For the **Abstract Plugins Index** (repository `liuwenji007/dsh-abstract-store`), the package name to install is **`dsh-abstract-index`**, not the repository name.",
+   "To load a local checkout instead of the published npm package, you must use the host's plugin manager with an absolute path.",
+   "*Note: The other passages discuss different repositories (`lcthe/dsh-skills-hub`, `7starsseeker/dsh-jev-guard`, `u-fw/dsh-token-ledger`, `ShawnOY/dsh-tavily`) and their specific local installation methods, which do not apply to `liuwenji007"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 91.79,
+  "evidence_ms": 57.78,
+  "generation_ms": 20113.29,
+  "ttft_ms": 1209.31,
+  "end_to_end_ms": 20262.86,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:32:47Z",
+   "generation_ms": 20118.53,
+   "finish_reason": "stop",
+   "completion_tokens": 203
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:32:47Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:32:47Z"
+ }
+}

@@ -1,0 +1,613 @@
+{
+ "question_id": "q-windows_desktop-030",
+ "task_type": null,
+ "subtype": null,
+ "question": "What should I expect from dsh-plugin-workbench's editor - long file handling, syntax highlighting, and whether a save can overwrite changes made elsewhere?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 82.986,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.597,
+    "encode_ms": 0.0,
+    "search_ms": 8.085
+   },
+   "dense": {
+    "retrieve_ms": 71.737,
+    "encode_ms": 50.317,
+    "search_ms": 21.795
+   },
+   "fusion_ms": 0.363,
+   "evidence_ms": 0.185,
+   "total_ms": 82.902
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "ghbhiee/dsh-plugin-workbench",
+    "rrf_score": 0.14553794829,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e2b7db396993f705",
+     "md_cap512-b957aa7aac87e888",
+     "md_cap512-9b6db12d1681e1c6"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "master1Sun/dsh-file-workbench-lib",
+    "rrf_score": 0.143790849673,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c6cfd0c35e2a6d89",
+     "md_cap512-f8910bf61f2841f8",
+     "md_cap512-1879295cab615eed"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "123chenwentao/dsh-ide-workbench",
+    "rrf_score": 0.125910931174,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b066cfdc6e78a84f",
+     "md_cap512-f3aadc390cac177f",
+     "md_cap512-4d33412ddafa6f0d"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "xiaohai-78/dsh-modes",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-092b4276d16a748e",
+     "md_cap512-ff23f2b6ef028eeb",
+     "md_cap512-045cc32a9d4246bd"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "iMMIQ/dsh-code-server",
+    "rrf_score": 0.107619047619,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4ff3a64c9dbe3504",
+     "md_cap512-5e748d82432b9aa4",
+     "md_cap512-50e7b001b376315a"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "wolfsonliu/dsh-file-explorer-preview-code",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bb0d0b21655371c7",
+     "md_cap512-e1b7900ac37e51a8"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "cordisplugins/acryl-dsh-editor-plugin-cli",
+    "rrf_score": 0.100282485876,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f70cb55ae7c54d8a"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "lg114/dsh-md-live",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-503100e4d83afaac",
+     "md_cap512-30c3c3801975711b"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "2002XiaoYu/dsh-session-diff",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dccc24fd439f9208"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Pasumao/dsh-plugin-workbench",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1bdb5a81c7894d71",
+     "md_cap512-e2cb320fa746c7f8",
+     "md_cap512-a8c87fee709aa3b7"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-e2b7db396993f705",
+   "heading_path": "dsh-plugin-workbench",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ghbhiee/dsh-plugin-workbench/blob/HEAD/README.md#dsh-plugin-workbench",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "693ab0550a8589a17144ced4effb25be8c7ef963b0cd3eb5189e7aa2f9bbd471",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-workbench\n\nA file browser, file preview, and browser terminal for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web UI, as an out-of-tree plugin.\n\n## Install\n\nNot on npm yet. The built `lib/` is committed, so it installs straight from\nGitHub — no download, no build step:\n\n```sh\ndsh plugin --profile web add github:ghbhiee/dsh-plugin-workbench\n```\n\nOr from a local clone (a `link:`, so a local rebuild is picked up):\n\n```sh\ngit clone https://github.com/ghbhiee/dsh-plugin-workbench.git\ndsh plugin --profile web add ./dsh-plugin-workbench\n```\n\nSibling plugins install the same way: [dsh-plugin-workbench](https://github.com/ghbhiee/dsh-plugin-workbench),\n[dsh-plugin-mobile-shell](https://github.com/ghbhiee/dsh-plugin-mobile-shell),\n[dsh-plugin-cli-session](https://github.com/ghbhiee/dsh-plugin-cli-session).\n\n## Develop\n\n```sh\npnpm install\npnpm run check   # typecheck → vitest → tsdown build\n```\n\nBecause `lib/` is versioned (it is what a git install serves), rebuild and\ncommit it with every source change.\n\n",
+   "full_chars": 1051,
+   "sent_chars": 1051,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-a8c87fee709aa3b7",
+   "heading_path": "(preamble)",
+   "repo_rank": 10,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Pasumao/dsh-plugin-workbench/blob/HEAD/README.md",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d68f32d1595e973623826434b62861b6a90c27b813bc14d80e6aeb3a69636871",
+   "readme_path": "README.md",
+   "quote": "<p align=\"center\">\n  \n</p>\n\n# dsh-plugin-workbench\n\n[**中文**](./README.md) | [English](./README.en.md)\n\n> ## ⛔ 本插件已停止更新（2026-09-11）\n>\n> **DSH `0.1.5` 起官方自带工作区文件树与文档预览**（内置 bundle\n> `@deepseek-ai/dsh-client-ui-sidebar-files`：右侧栏文件树，懒加载目录列表；\n> `@deepseek-ai/dsh-client-ui-sidebar-documentpreview`：Markdown / 高亮代码 /\n> 图片 / PDF / HTML / 纯文本预览），覆盖本插件的核心能力，且为官方第一方实现\n> （无需布局补丁、不依赖任何非公开宿主 API、随 dsh 自动升级）。\n> 本插件因此**停止维护与更新**，已安装用户建议卸载并改用内置功能：\n>\n> ```powershell\n> dsh plugin --profile web remove dsh-plugin-workbench\n> # 可选：把布局 bundle 还原为官方原始版本\n> node node_modules/dsh-plugin-workbench/scripts/patch-layout.mjs --restore\n> # 重启 dsh web 生效\n> ```\n>\n> 已发布的版本仍可安装使用（实测兼容 DSH `0.1.5-rc.1`），但不再修复问题、\n> 不再适配后续 dsh 版本。感谢每一位用户与 star ⭐。\n\n",
+   "full_chars": 719,
+   "sent_chars": 719,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-713ad35370cd993c",
+   "heading_path": "dsh-plugin-workbench > Configure",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/ghbhiee/dsh-plugin-workbench/blob/HEAD/README.md#configure",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "693ab0550a8589a17144ced4effb25be8c7ef963b0cd3eb5189e7aa2f9bbd471",
+   "readme_path": "README.md",
+   "quote": "## Configure\n\nEverything that mutates or spawns is off by default. Override in the profile's `cordis.patch.yml`:\n\n```yaml\n- id: workbench\n  config:\n    ptyEnabled: true\n    readRoots:\n      - /Users/me/notes\n```\n\n| Field | Default | Meaning |\n|---|---|---|\n| `readRoots` | `[]` | Extra absolute directories the browser may read, beyond the session workspace root. Checked at load: a relative path or a missing directory fails the plugin with both problems named, rather than becoming a broken entry in the picker |\n| `writeEnabled` | `false` | Allow write/upload/mkdir/rename/delete, and show the editing UI |\n| `ptyEnabled` | `false` | Allow the browser to spawn shells |\n| `loopbackOnly` | `true` | Refuse callers that did not arrive over loopback |\n| `maxListEntries` | `1000` | Cap on entries per directory listing |\n| `shell` | `''` | Shell to spawn; empty detects `$SHELL` → zsh → bash (PowerShell on Windows) |\n\n",
+   "full_chars": 919,
+   "sent_chars": 919,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-e2cb320fa746c7f8",
+   "heading_path": "dsh-plugin-workbench",
+   "repo_rank": 10,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Pasumao/dsh-plugin-workbench/blob/HEAD/README.md#dsh-plugin-workbench",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d68f32d1595e973623826434b62861b6a90c27b813bc14d80e6aeb3a69636871",
+   "readme_path": "README.md",
+   "quote": "**能直接改文件的 VS Code 风格工作台**——不是只读预览：文件树 + 可编辑代码预览\n（语法高亮、标签页、行号栏）+ 右键文件操作（新建 / 重命名 / 删除 / 复制 / 剪切 /\n粘贴 / 在系统中打开 / 在资源管理器打开）+ 图片内联预览，每个工作区独立保存状态。\n装上之后，DSH 网页就是一个轻量代码编辑器。\n\n> ✅ **开箱即用**：0.0.9 起布局补丁全自动——装完重启即生效；DSH 升级覆盖 bundle\n> 后插件会自动补回，无需任何手动操作（仅锚点失效时才需手动，见「配置」节）。\n> 0.0.15 起自动识别 npm 与 DSH Desktop 两种构建产物，**DSH Desktop 开箱即用**。\n\n装完你会看到：\n\n- 左侧多出**文件树侧栏**（懒加载 + 2 秒自动刷新，每工作区独立展开状态）；\n- 消息里的 `@相对路径` 变成**可点击链接**，点开直接在工作台预览；\n- 把文件从左栏**拖进聊天区**，路径自动插入输入框。\n\n## 效果图\n\n> 真实 Web GUI 截图。\n\n## 功能\n\n",
+   "full_chars": 477,
+   "sent_chars": 477,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-b957aa7aac87e888",
+   "heading_path": "dsh-plugin-workbench > Surface",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ghbhiee/dsh-plugin-workbench/blob/HEAD/README.md#surface",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "693ab0550a8589a17144ced4effb25be8c7ef963b0cd3eb5189e7aa2f9bbd471",
+   "readme_path": "README.md",
+   "quote": "## Surface\n\n| Route | Purpose |\n|---|---|\n| `GET /plugins/workbench/api/roots` | Readable roots |\n| `GET /plugins/workbench/api/list?root=&path=` | Directory listing with type, size, mtime, and what a symlink resolves to |\n| `GET /plugins/workbench/api/search?root=&path=&q=` | Filename search under a directory, bounded by results/entries/time |\n| `GET /plugins/workbench/api/stat?root=&path=` | Type, size and version — cheap enough to poll while a preview is open |\n| `GET /plugins/workbench/api/read?root=&path=` | Text contents plus a freshness `version` (2 MiB cap, refuses binary and non-UTF-8) |\n| `GET /plugins/workbench/api/bytes?root=&path=[&download=1]` | Raw bytes with a MIME type, for images and PDFs; `download=1` sends it as an attachment instead of inline |\n| `PUT /plugins/workbench/api/write?root=&path=[&version=]` | Body is the new text; with `version` the write is conditional, and the reply carries the new version |\n| `POST /plugins/workbench/api/upload?root=&path=` | Body is raw bytes — no multipart parser in the loop |\n| `POST /plugins/workbench/api/mkdir?root=&path=` | Create a directory (recursive) |\n| `POST /plugins/workbench/api/rename?root=&path=&to=` | Move within the same root |\n| `DELETE /plugins/workbench/api/delete?root=&path=[&recursive=1]` | Remove; a directory needs `recursive=1` |\n| `WS /plugins/workbench/pty` | Terminal gateway |\n\n**Saving keeps you in step.** The write reply carries the file's new version, so the editor can go on editing and the freshness poll has something to compare against — without it, every save was followed by a needless re-read of the whole file.\n\n**A save cannot clobber someone else's.** `read` hands back the fs seam's freshness token and the editor sends it back on save, so a write whose basis moved on is refused with `409 stale_version` and the draft stays in the textarea rather than being lost or overwriting the other change. Uploads and unconditional writes still work as before.\n\n",
+   "full_chars": 1971,
+   "sent_chars": 1971,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-43c58bbdd9bb71c0",
+   "heading_path": "dsh-plugin-workbench > 功能",
+   "repo_rank": 10,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/Pasumao/dsh-plugin-workbench/blob/HEAD/README.md#功能",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d68f32d1595e973623826434b62861b6a90c27b813bc14d80e6aeb3a69636871",
+   "readme_path": "README.md",
+   "quote": " in File Explorer），\n  把文件/文件夹定位到系统文件管理器（Windows 资源管理器、macOS Finder 等），\n  经 loopback RPC 的 `reveal` 端点执行\n- 自动换行：标签栏一键切换软换行（仅显示层换行，不改动文件内容）或长行横向滚动，偏好持久化\n- 标签页：多文件、拖拽排序、收起/弹出；亮暗主题一键切换\n- 语法高亮：highlight.js（JS/TS、Python、JSON、HTML、CSS、Shell 等；\n  Markdown 默认渲染预览，可切源码）\n- Markdown 渲染：markdown-it（原始 HTML 一律转义不执行），相对路径图片经\n  同源路由 `/dsh-plugin-files/raw/<path>` 内联显示\n- 磁盘变更：宿主对打开文件做 `fs.watch`（监听父目录，可存活原子重命名），\n  变更经 SSE `/dsh-plugin-files/events` 推送，干净标签自动同步\n\n",
+   "full_chars": 449,
+   "sent_chars": 449,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 29,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "Pasumao/dsh-plugin-workbench",
+   "ghbhiee/dsh-plugin-workbench"
+  ],
+  "expanded_from_readme": 23,
+  "unique_after_dedupe": 29,
+  "selected": 6,
+  "selected_repos": 2,
+  "dropped_duplicates": 0,
+  "dropped_budget": 10,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "Pasumao/dsh-plugin-workbench",
+   "ghbhiee/dsh-plugin-workbench"
+  ],
+  "sent_tokens": 1908,
+  "prompt_tokens": 2563,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-1bdb5a81c7894d71",
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f6076914a18ad345",
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f3b5eb28347b8fb9",
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7c6d81e17417e4f6",
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-853a938de2bd78d6",
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7deda31409c40633",
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-15bc43812e65f22b",
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-94fbf303333bcc23",
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4431a3a3279768be",
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-16c49a174b2c08ca",
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] ghbhiee/dsh-plugin-workbench — dsh-plugin-workbench\n# dsh-plugin-workbench\n\nA file browser, file preview, and browser terminal for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web UI, as an out-of-tree plugin.\n\n## Install\n\nNot on npm yet. The built `lib/` is committed, so it installs straight from\nGitHub — no download, no build step:\n\n```sh\ndsh plugin --profile web add github:ghbhiee/dsh-plugin-workbench\n```\n\nOr from a local clone (a `link:`, so a local rebuild is picked up):\n\n```sh\ngit clone https://github.com/ghbhiee/dsh-plugin-workbench.git\ndsh plugin --profile web add ./dsh-plugin-workbench\n```\n\nSibling plugins install the same way: [dsh-plugin-workbench](https://github.com/ghbhiee/dsh-plugin-workbench),\n[dsh-plugin-mobile-shell](https://github.com/ghbhiee/dsh-plugin-mobile-shell),\n[dsh-plugin-cli-session](https://github.com/ghbhiee/dsh-plugin-cli-session).\n\n## Develop\n\n```sh\npnpm install\npnpm run check   # typecheck → vitest → tsdown build\n```\n\nBecause `lib/` is versioned (it is what a git install serves), rebuild and\ncommit it with every source change.\n\n\n\n[2] Pasumao/dsh-plugin-workbench — (preamble)\n<p align=\"center\">\n  \n</p>\n\n# dsh-plugin-workbench\n\n[**中文**](./README.md) | [English](./README.en.md)\n\n> ## ⛔ 本插件已停止更新（2026-09-11）\n>\n> **DSH `0.1.5` 起官方自带工作区文件树与文档预览**（内置 bundle\n> `@deepseek-ai/dsh-client-ui-sidebar-files`：右侧栏文件树，懒加载目录列表；\n> `@deepseek-ai/dsh-client-ui-sidebar-documentpreview`：Markdown / 高亮代码 /\n> 图片 / PDF / HTML / 纯文本预览），覆盖本插件的核心能力，且为官方第一方实现\n> （无需布局补丁、不依赖任何非公开宿主 API、随 dsh 自动升级）。\n> 本插件因此**停止维护与更新**，已安装用户建议卸载并改用内置功能：\n>\n> ```powershell\n> dsh plugin --profile web remove dsh-plugin-workbench\n> # 可选：把布局 bundle 还原为官方原始版本\n> node node_modules/dsh-plugin-workbench/scripts/patch-layout.mjs --restore\n> # 重启 dsh web 生效\n> ```\n>\n> 已发布的版本仍可安装使用（实测兼容 DSH `0.1.5-rc.1`），但不再修复问题、\n> 不再适配后续 dsh 版本。感谢每一位用户与 star ⭐。\n\n\n\n[3] ghbhiee/dsh-plugin-workbench — dsh-plugin-workbench > Configure\n## Configure\n\nEverything that mutates or spawns is off by default. Override in the profile's `cordis.patch.yml`:\n\n```yaml\n- id: workbench\n  config:\n    ptyEnabled: true\n    readRoots:\n      - /Users/me/notes\n```\n\n| Field | Default | Meaning |\n|---|---|---|\n| `readRoots` | `[]` | Extra absolute directories the browser may read, beyond the session workspace root. Checked at load: a relative path or a missing directory fails the plugin with both problems named, rather than becoming a broken entry in the picker |\n| `writeEnabled` | `false` | Allow write/upload/mkdir/rename/delete, and show the editing UI |\n| `ptyEnabled` | `false` | Allow the browser to spawn shells |\n| `loopbackOnly` | `true` | Refuse callers that did not arrive over loopback |\n| `maxListEntries` | `1000` | Cap on entries per directory listing |\n| `shell` | `''` | Shell to spawn; empty detects `$SHELL` → zsh → bash (PowerShell on Windows) |\n\n\n\n[4] Pasumao/dsh-plugin-workbench — dsh-plugin-workbench\n**能直接改文件的 VS Code 风格工作台**——不是只读预览：文件树 + 可编辑代码预览\n（语法高亮、标签页、行号栏）+ 右键文件操作（新建 / 重命名 / 删除 / 复制 / 剪切 /\n粘贴 / 在系统中打开 / 在资源管理器打开）+ 图片内联预览，每个工作区独立保存状态。\n装上之后，DSH 网页就是一个轻量代码编辑器。\n\n> ✅ **开箱即用**：0.0.9 起布局补丁全自动——装完重启即生效；DSH 升级覆盖 bundle\n> 后插件会自动补回，无需任何手动操作（仅锚点失效时才需手动，见「配置」节）。\n> 0.0.15 起自动识别 npm 与 DSH Desktop 两种构建产物，**DSH Desktop 开箱即用**。\n\n装完你会看到：\n\n- 左侧多出**文件树侧栏**（懒加载 + 2 秒自动刷新，每工作区独立展开状态）；\n- 消息里的 `@相对路径` 变成**可点击链接**，点开直接在工作台预览；\n- 把文件从左栏**拖进聊天区**，路径自动插入输入框。\n\n## 效果图\n\n> 真实 Web GUI 截图。\n\n## 功能\n\n\n\n[5] ghbhiee/dsh-plugin-workbench — dsh-plugin-workbench > Surface\n## Surface\n\n| Route | Purpose |\n|---|---|\n| `GET /plugins/workbench/api/roots` | Readable roots |\n| `GET /plugins/workbench/api/list?root=&path=` | Directory listing with type, size, mtime, and what a symlink resolves to |\n| `GET /plugins/workbench/api/search?root=&path=&q=` | Filename search under a directory, bounded by results/entries/time |\n| `GET /plugins/workbench/api/stat?root=&path=` | Type, size and version — cheap enough to poll while a preview is open |\n| `GET /plugins/workbench/api/read?root=&path=` | Text contents plus a freshness `version` (2 MiB cap, refuses binary and non-UTF-8) |\n| `GET /plugins/workbench/api/bytes?root=&path=[&download=1]` | Raw bytes with a MIME type, for images and PDFs; `download=1` sends it as an attachment instead of inline |\n| `PUT /plugins/workbench/api/write?root=&path=[&version=]` | Body is the new text; with `version` the write is conditional, and the reply carries the new version |\n| `POST /plugins/workbench/api/upload?root=&path=` | Body is raw bytes — no multipart parser in the loop |\n| `POST /plugins/workbench/api/mkdir?root=&path=` | Create a directory (recursive) |\n| `POST /plugins/workbench/api/rename?root=&path=&to=` | Move within the same root |\n| `DELETE /plugins/workbench/api/delete?root=&path=[&recursive=1]` | Remove; a directory needs `recursive=1` |\n| `WS /plugins/workbench/pty` | Terminal gateway |\n\n**Saving keeps you in step.** The write reply carries the file's new version, so the editor can go on editing and the freshness poll has something to compare against — without it, every save was followed by a needless re-read of the whole file.\n\n**A save cannot clobber someone else's.** `read` hands back the fs seam's freshness token and the editor sends it back on save, so a write whose basis moved on is refused with `409 stale_version` and the draft stays in the textarea rather than being lost or overwriting the other change. Uploads and unconditional writes still work as before.\n\n\n\n[6] Pasumao/dsh-plugin-workbench — dsh-plugin-workbench > 功能\n in File Explorer），\n  把文件/文件夹定位到系统文件管理器（Windows 资源管理器、macOS Finder 等），\n  经 loopback RPC 的 `reveal` 端点执行\n- 自动换行：标签栏一键切换软换行（仅显示层换行，不改动文件内容）或长行横向滚动，偏好持久化\n- 标签页：多文件、拖拽排序、收起/弹出；亮暗主题一键切换\n- 语法高亮：highlight.js（JS/TS、Python、JSON、HTML、CSS、Shell 等；\n  Markdown 默认渲染预览，可切源码）\n- Markdown 渲染：markdown-it（原始 HTML 一律转义不执行），相对路径图片经\n  同源路由 `/dsh-plugin-files/raw/<path>` 内联显示\n- 磁盘变更：宿主对打开文件做 `fs.watch`（监听父目录，可存活原子重命名），\n  变更经 SSE `/dsh-plugin-files/events` 推送，干净标签自动同步\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What should I expect from dsh-plugin-workbench's editor - long file handling, syntax highlighting, and whether a save can overwrite changes made elsewhere?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2563
+ },
+ "generation": {
+  "text": "For **dsh-plugin-workbench** (ghbhiee/dsh-plugin-workbench), the editor supports syntax highlighting for languages like JS/TS, Python, JSON, HTML, CSS, and Shell using `highlight.js`, and Markdown rendering with `markdown-it` [4]. It also handles long lines via automatic wrapping or horizontal scrolling, with preferences persisted [6].\n\nRegarding file saves, the plugin implements a versioning system where the `read` API returns a freshness token, and the `write` API checks this token. If a file has been modified elsewhere, a save attempt will be refused with a `409 stale_version` error, preventing the save from overwriting changes made by others [5].\n\n**Note:** The official `dsh-plugin-workbench` (Pasumao/dsh-plugin-workbench) has been **stopped on 2026-09-11** because DSH `0.1.5` now includes built-in file tree and document preview capabilities that cover these core features [2]. The `ghbhiee` version is an out-of-tree plugin that is no longer maintained for new features but may still work with older versions [2].",
+  "raw_text": "For **dsh-plugin-workbench** (ghbhiee/dsh-plugin-workbench), the editor supports syntax highlighting for languages like JS/TS, Python, JSON, HTML, CSS, and Shell using `highlight.js`, and Markdown rendering with `markdown-it` [4]. It also handles long lines via automatic wrapping or horizontal scrolling, with preferences persisted [6].\n\nRegarding file saves, the plugin implements a versioning system where the `read` API returns a freshness token, and the `write` API checks this token. If a file has been modified elsewhere, a save attempt will be refused with a `409 stale_version` error, preventing the save from overwriting changes made by others [5].\n\n**Note:** The official `dsh-plugin-workbench` (Pasumao/dsh-plugin-workbench) has been **stopped on 2026-09-11** because DSH `0.1.5` now includes built-in file tree and document preview capabilities that cover these core features [2]. The `ghbhiee` version is an out-of-tree plugin that is no longer maintained for new features but may still work with older versions [2].",
+  "thinking": "",
+  "prompt_tokens": 2563,
+  "completion_tokens": 247,
+  "ttft_ms": 1032.53,
+  "generation_ms": 16721.45,
+  "decode_ms": 15688.92,
+  "tokens_per_sec": 15.74,
+  "tokens_per_sec_incl_prefill": 14.77,
+  "finish_reason": "stop"
+ },
+ "answer": "For **dsh-plugin-workbench** (ghbhiee/dsh-plugin-workbench), the editor supports syntax highlighting for languages like JS/TS, Python, JSON, HTML, CSS, and Shell using `highlight.js`, and Markdown rendering with `markdown-it` [4]. It also handles long lines via automatic wrapping or horizontal scrolling, with preferences persisted [6].\n\nRegarding file saves, the plugin implements a versioning system where the `read` API returns a freshness token, and the `write` API checks this token. If a file has been modified elsewhere, a save attempt will be refused with a `409 stale_version` error, preventing the save from overwriting changes made by others [5].\n\n**Note:** The official `dsh-plugin-workbench` (Pasumao/dsh-plugin-workbench) has been **stopped on 2026-09-11** because DSH `0.1.5` now includes built-in file tree and document preview capabilities that cover these core features [2]. The `ghbhiee` version is an out-of-tree plugin that is no longer maintained for new features but may still work with older versions [2].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-e2b7db396993f705",
+   "heading_path": "dsh-plugin-workbench",
+   "url": "https://github.com/ghbhiee/dsh-plugin-workbench/blob/HEAD/README.md#dsh-plugin-workbench",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-a8c87fee709aa3b7",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/Pasumao/dsh-plugin-workbench/blob/HEAD/README.md",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-713ad35370cd993c",
+   "heading_path": "dsh-plugin-workbench > Configure",
+   "url": "https://github.com/ghbhiee/dsh-plugin-workbench/blob/HEAD/README.md#configure",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-e2cb320fa746c7f8",
+   "heading_path": "dsh-plugin-workbench",
+   "url": "https://github.com/Pasumao/dsh-plugin-workbench/blob/HEAD/README.md#dsh-plugin-workbench",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "ghbhiee/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-b957aa7aac87e888",
+   "heading_path": "dsh-plugin-workbench > Surface",
+   "url": "https://github.com/ghbhiee/dsh-plugin-workbench/blob/HEAD/README.md#surface",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "Pasumao/dsh-plugin-workbench",
+   "chunk_id": "md_cap512-43c58bbdd9bb71c0",
+   "heading_path": "dsh-plugin-workbench > 功能",
+   "url": "https://github.com/Pasumao/dsh-plugin-workbench/blob/HEAD/README.md#功能",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "Pasumao/dsh-plugin-workbench",
+    "chunk_id": "md_cap512-e2cb320fa746c7f8",
+    "heading_path": "dsh-plugin-workbench",
+    "citation_status": "head_only",
+    "url": "https://github.com/Pasumao/dsh-plugin-workbench/blob/HEAD/README.md#dsh-plugin-workbench"
+   },
+   {
+    "number": 6,
+    "repo": "Pasumao/dsh-plugin-workbench",
+    "chunk_id": "md_cap512-43c58bbdd9bb71c0",
+    "heading_path": "dsh-plugin-workbench > 功能",
+    "citation_status": "head_only",
+    "url": "https://github.com/Pasumao/dsh-plugin-workbench/blob/HEAD/README.md#功能"
+   },
+   {
+    "number": 5,
+    "repo": "ghbhiee/dsh-plugin-workbench",
+    "chunk_id": "md_cap512-b957aa7aac87e888",
+    "heading_path": "dsh-plugin-workbench > Surface",
+    "citation_status": "head_only",
+    "url": "https://github.com/ghbhiee/dsh-plugin-workbench/blob/HEAD/README.md#surface"
+   },
+   {
+    "number": 2,
+    "repo": "Pasumao/dsh-plugin-workbench",
+    "chunk_id": "md_cap512-a8c87fee709aa3b7",
+    "heading_path": "(preamble)",
+    "citation_status": "head_only",
+    "url": "https://github.com/Pasumao/dsh-plugin-workbench/blob/HEAD/README.md"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   3
+  ],
+  "uncited_claims": [
+   "Regarding file saves, the plugin implements a versioning system where the `read` API returns a freshness token, and the `write` API checks this token."
+  ],
+  "attribution_conflicts": [
+   {
+    "sentence": "For **dsh-plugin-workbench** (ghbhiee/dsh-plugin-workbench), the editor supports syntax highlighting for languages like JS/TS, Python, JSON, HTML, CSS, and Shell using `highlight.js`, and Markdown rendering with `markdown-it` [4].",
+    "named_repos": [
+     "ghbhiee/dsh-plugin-workbench"
+    ],
+    "cited_repos": [
+     "Pasumao/dsh-plugin-workbench"
+    ]
+   }
+  ],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "For **dsh-plugin-workbench** (ghbhiee/dsh-plugin-workbench), the editor supports syntax highlighting for languages like JS/TS, Python, JSON, HTML, CSS, and Shell using `highlight.js`, and Markdown rendering with `markdown-it` [4].",
+    "identifiers": [
+     "HTML",
+     "JSON",
+     "highlight.js",
+     "markdown-it"
+    ],
+    "cited_numbers": [
+     4
+    ]
+   },
+   {
+    "sentence": "The `ghbhiee` version is an out-of-tree plugin that is no longer maintained for new features but may still work with older versions [2].",
+    "identifiers": [
+     "ghbhiee"
+    ],
+    "cited_numbers": [
+     2
+    ]
+   }
+  ],
+  "n_markers": 5,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 82.986,
+  "evidence_ms": 81.17,
+  "generation_ms": 16721.45,
+  "ttft_ms": 1032.53,
+  "end_to_end_ms": 16885.6,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:07:20Z",
+   "generation_ms": 16726.98,
+   "finish_reason": "stop",
+   "completion_tokens": 247
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:07:20Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:07:20Z"
+ }
+}

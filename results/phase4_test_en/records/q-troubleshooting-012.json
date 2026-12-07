@@ -1,0 +1,528 @@
+{
+ "question_id": "q-troubleshooting-012",
+ "task_type": null,
+ "subtype": null,
+ "question": "Windows, desktop app: pressing Add workspace keeps opening the in-app directory browser. I want the real system folder dialog instead, and it has to survive the next app update without being dropped into Program Files.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 99.594,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.732,
+    "encode_ms": 0.0,
+    "search_ms": 10.003
+   },
+   "dense": {
+    "retrieve_ms": 85.949,
+    "encode_ms": 65.239,
+    "search_ms": 21.11
+   },
+   "fusion_ms": 0.631,
+   "evidence_ms": 0.374,
+   "total_ms": 99.44
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "liell/dsh-workspace-explorer-picker",
+    "rrf_score": 0.207792207792,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-879ef57642c3aece",
+     "md_cap512-4c8d601544c277c7",
+     "md_cap512-d70760570f6ae8f3"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "lihongxu0221/dsh-workspace-ui",
+    "rrf_score": 0.201923076923,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-92eb4de9b6ab216f",
+     "md_cap512-112ab6b8dda65af2",
+     "md_cap512-01a63bcfc35ba196"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "WilliamShi666/dsh-wsl-workspace-picker",
+    "rrf_score": 0.154761904762,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b987fecfd32a3e15",
+     "md_cap512-5dba3f5b84c83516"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "wjj-8283/dsh-temp-workspace",
+    "rrf_score": 0.141700404858,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6921d2ea657ad9b5",
+     "md_cap512-36160edb4e48156e",
+     "md_cap512-047e0214c81d0db0"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Elefseus/dsh-default-workspace",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-019fbbb39f471b41"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "LanFeng97/dsh-workspace-create-dialog",
+    "rrf_score": 0.117694805195,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-16b3937c7415b70c",
+     "md_cap512-41e154fa8c8391ef",
+     "md_cap512-619ed7057f2bec6d"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "HelloQingTao/dsh-multi-folder",
+    "rrf_score": 0.108675373134,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0e3f1c7d13ee25b2"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "lxg103/dsh-chat-shell",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ebdb6410968ab735"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "wjh-ux/dsh-wechat-media",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-16631a5f3b17f8fc",
+     "md_cap512-0f5af29cea6fd9e8"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Crosery/dsh-drop",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9c1a860f67fcea7b",
+     "md_cap512-05b6be8b47c750bd",
+     "md_cap512-73215fa85370c533"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "liell/dsh-workspace-explorer-picker",
+   "chunk_id": "md_cap512-879ef57642c3aece",
+   "heading_path": "dsh-workspace-explorer-picker > How it works",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/liell/dsh-workspace-explorer-picker/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6bac0205a2d3205a7e979dc96fccef2a53ee25d9d926b3fff616091922279737",
+   "readme_path": "README.md",
+   "quote": "## How it works\n\nDeepSeek Harness Desktop composes its web GUI from Cordis bundles and applies a\nuser patch layer from `$DSH_HOME/profiles/<profile>/cordis.patch.yml`. The stock\n\"add workspace\" flow fills a UI slot with the in-app directory browser.\n\nThis plugin is a *renderless* client plugin that occupies the same directory-flow\nslots (`conversation.hero.workspace.directoryFlow` and\n`sidebar.workspaces.directoryFlow`) and, on each open, picks a folder:\n\n1. `window.__DSH_DESKTOP_PICK_DIRECTORY__` - the DSH Desktop shell bridge\n   (Electron `dialog.showOpenDialog` with `openDirectory`) - the Windows Explorer\n   folder dialog.\n2. Fallback: the host `workspaces.pickDirectory()` directory-picker seam.\n\nThe patch row `directory-picker` (the stock adaptive picker) is disabled so the\nin-app browser never appears.\n\nBecause everything lives under `$DSH_HOME`, updates to DSH Desktop (which replace\n`Program Files`) never touch the plugin.\n\n## Uninstall\n\n1. Remove the patch rows from `cordis.patch.yml` (see [Manual install](#manual)).\n2. Delete `$DSH_HOME\\profiles\\node_modules\\dsh-workspace-explorer-picker`.\n3. Restart DeepSeek Harness Desktop.\n\n## Troubleshooting\n\n| Symptom | Cause / Fix |\n| --- | --- |\n| \"Add workspace\" still opens the in-app browser | The app was not restarted, or the patch was not applied. Re-run `install.ps1` and restart DSH Desktop. |\n| Nothing happens when clicking \"Add workspace\" | The plugin failed to activate. Check `%APPDATA%\\DSH Desktop\\logs\\` and confirm the package folder exists under `profiles\\node_modules`. |\n| The picker opens but the workspace is rejected | The workspace service validates the path server-side; pick a directory you can read and write. |\n| Pick falls back to the host seam unexpectedly | The GUI was opened without the desktop bridge (e.g. a manually typed URL). Open the GUI through the app instead. |\n\n",
+   "full_chars": 1871,
+   "sent_chars": 1871,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "lihongxu0221/dsh-workspace-ui",
+   "chunk_id": "md_cap512-92eb4de9b6ab216f",
+   "heading_path": "Workspace UI > Source folders on a host without the folder API",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lihongxu0221/dsh-workspace-ui/blob/HEAD/README.md#source-folders-on-a-host-without-the-folder-api",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "39b1d22fe05b149d7eb79ec30a6c2b5f7e6f9ef180c29a3c319dac18c882b32a",
+   "readme_path": "README.md",
+   "quote": "Where the host *does* expose the folder API ([src/client/host-capabilities.d.ts](src/client/host-capabilities.d.ts) declares the three methods optional), all three editor actions route to it instead.\n\nThe desktop window exposes the OS folder dialog (`__DSH_DIRECTORY_PICKER__`). When a LAN bind (`0.0.0.0`) has mounted the in-app \"Select Workspace Directory\" browser, the plugin still opens the OS dialog in that window. A remote browser has no bridge and keeps the composed in-app flow.\n\nThe tag `appgen-0.3.0` keeps an earlier parity-only build (exactly the host's own feature set) for a host that lacks the newer client module table.\n\n",
+   "full_chars": 638,
+   "sent_chars": 638,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "WilliamShi666/dsh-wsl-workspace-picker",
+   "chunk_id": "md_cap512-b987fecfd32a3e15",
+   "heading_path": "dsh-wsl-workspace-picker",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/WilliamShi666/dsh-wsl-workspace-picker/blob/HEAD/README.md#dsh-wsl-workspace-picker",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3d65088e05a54b5a15b35e2e77162fe2e5189ebfbe47dc36cd8d4de615bd8de6",
+   "readme_path": "README.md",
+   "quote": "# dsh-wsl-workspace-picker\n\nEnhanced workspace-directory browser for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web UI: quick access to `/mnt` Windows drives, full breadcrumb ancestry from the filesystem root, and an always-visible path input.\n\n| [中文说明](README.zh.md) |\n\n## Screenshot\n\nThe enhanced \"Select Workspace Directory\" dialog: quick-access chips for `/mnt` Windows drives at the top, the always-visible path input, and full breadcrumbs from `/`.\n\n## Why\n\nThe stock in-app directory picker (the dialog behind the sidebar workspaces \"+\" button and the conversation-hero workspace picker) starts at the Linux home directory and **folds its breadcrumbs at home**. Under WSL, Windows drives live at `/mnt/c`, `/mnt/d`, … — reachable only by typing a path into a barely visible pencil-glyph editor that most users never find, and never clickable through the breadcrumbs at all.\n\nThis plugin shadows the stock dialog with a single-pane browser that makes every path reachable:\n\n- **Quick-access chips** — Home, `/`, and every mount point discovered on the host: the Windows drives under `/mnt` (WSL) or the volumes under `/Volumes` (macOS), one click each.\n- **An always-visible path input** — type any absolute path (e.g. `/mnt/d/projects`) and press Enter.\n- **Full breadcrumb ancestry from `/`** — click up and down through the whole filesystem; no more home-folding dead end.\n- **New-folder creation** and a **hidden-files toggle**, like the stock dialog.\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-wsl-workspace-picker\n```\n\nRestart `dsh web` and refresh the browser page. Open the workspace picker via the sidebar workspaces \"+\" button (or the conversation-hero workspace picker) — the enhanced dialog appears in place of the stock one.\n\nUninstall:\n\n```sh\ndsh plugin --profile web remove dsh-wsl-workspace-picker\n```\n\n",
+   "full_chars": 1863,
+   "sent_chars": 1863,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "wjj-8283/dsh-temp-workspace",
+   "chunk_id": "md_cap512-6921d2ea657ad9b5",
+   "heading_path": "@wjj-8283/dsh-temp-workspace > Settings → Temporary workspace",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wjj-8283/dsh-temp-workspace/blob/HEAD/README.md#settings-temporary-workspace",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2ae66bcca59e870ae005e4181cb1c55c5dce61a411bbb457e26369297a9d6f0b",
+   "readme_path": "README.md",
+   "quote": "**Permanent keep** is not in the boot dialog — it has its own button.\nEach temp workspace row in the sidebar (titled \"临时工作区\", i.e. \"Temporary Workspace\") shows a small **pin**\nbutton next to its \"＋\" (New Session). Clicking it picks a destination folder (the\nOS folder picker: the desktop app's `__DSH_DIRECTORY_PICKER__` bridge when present,\notherwise `uiWorkspace.pickDirectory()` on dsh 0.2.x or\n`ctx.workspaces.pickDirectory()` on 0.1.x).\nThe temp workspace's files\nare moved **directly into that folder** (no extra \"临时工作区\" subfolder is\ncreated), the folder itself becomes the permanent workspace, and its **folder name\nis used as the workspace title**. The workspace's **conversations are migrated\ntoo**: each session log's header `cwd` is rewritten to the folder path and its log\ndirectory is moved into the new cwd's projectKey slot. While the move runs, a\n**\"Moving workspace…\" notice** is on screen (no progress bar — it only says not to\nquit the Harness mid-flight; after 10 s it offers a way to hide itself). After it\nsucceeds, a dialog explains **how to restart by hand** — there is no in-app restart\nbutton, because the desktop app cannot restart its own host process:\n\n- web version: quit the `dsh` process in the terminal, then start it again;\n- desktop version: fully quit the desktop app and open it again\n  - Windows: tray icon → right-click → Exit;\n  - macOS: Command+Q, or right-click the Dock icon → Quit.\n- `confirmBeforeDelete` **off**: deletion is automatic — immediately on boot, or\n  after `deleteDelay` seconds when `deleteMode` is `delayed`.\n\n",
+   "full_chars": 1570,
+   "sent_chars": 1570,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Elefseus/dsh-default-workspace",
+   "chunk_id": "md_cap512-019fbbb39f471b41",
+   "heading_path": "dsh-default-workspace",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Elefseus/dsh-default-workspace/blob/5e7ebed191d25f1315c89e25c644addf9993289a/README.md#dsh-default-workspace",
+   "citation_status": "pinned_commit",
+   "commit_sha": "5e7ebed191d25f1315c89e25c644addf9993289a",
+   "readme_sha256": "d8acca0e8b522435df235c947b3b7204f9a09f263ba3da9458f8f0acf03d8b19",
+   "readme_path": "README.md",
+   "quote": "# dsh-default-workspace\n\nInspect, repair, and relocate **DeepSeek Harness's default Workspace** — the folder every new Session opens in — from inside a running Host, without restarting and without hand-editing `~/.dsh/storages/workspace.json`.\n\n[中文说明](README.zh.md)\n\n```\ndefault_workspace {\"action\": \"status\"}\ndefault_workspace {\"action\": \"switch\", \"path\": \"D:\\\\work\", \"dryRun\": true}\ndefault_workspace {\"action\": \"switch\", \"path\": \"D:\\\\work\", \"moveFiles\": true}\ndefault_workspace {\"action\": \"repair\", \"dryRun\": true}\n```\n\n## Why this exists\n\nEvery new DSH Session opens in the **default Workspace**, and the Host pins that\npath when the Workspace is registered. On a fresh install the folder is\n`<Documents>/deepseek-harness/default-workspace`; on Windows `Documents` resolves\nthrough the shell's `MyDocuments` known folder, which is\n`C:\\Users\\<you>\\Documents` unless something — OneDrive's \"back up Documents\", a\nroaming policy, a profile move — redirected it. So the one folder that every\nSession writes into starts out on the **system drive**, which is usually the\nsmallest disk in the machine.\n\nThat is a real problem in three ordinary situations:\n\n- **The system drive fills up.** Sessions write their output — code, datasets,\n  screenshots, package caches — into the default Workspace, and it grows with no\n  visible knob. Moving it to a data drive is the obvious fix, and there is no\n  supported way to do it.\n- **`Documents` gets redirected.** Enabling OneDrive's folder backup, or moving\n  the user profile, silently changes where the known folder points. The Workspace\n  record keeps the old path, so the default Workspace no longer exists — and\n  Sessions whose logs already lived under it stop opening.\n- **You want one canonical directory.** Pinning new Sessions to `D:\\work` instead\n  of a per-user profile path is a normal housekeeping decision, but the Workspace\n  API has no `path` setter and the UI offers no such control.\n\nWhat makes it sticky:\n\n",
+   "full_chars": 1966,
+   "sent_chars": 1966,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1907,
+  "prompt_tokens": 2589,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-16b3937c7415b70c",
+   "repo": "LanFeng97/dsh-workspace-create-dialog",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0e3f1c7d13ee25b2",
+   "repo": "HelloQingTao/dsh-multi-folder",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ebdb6410968ab735",
+   "repo": "lxg103/dsh-chat-shell",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-16631a5f3b17f8fc",
+   "repo": "wjh-ux/dsh-wechat-media",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9c1a860f67fcea7b",
+   "repo": "Crosery/dsh-drop",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4c8d601544c277c7",
+   "repo": "liell/dsh-workspace-explorer-picker",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-112ab6b8dda65af2",
+   "repo": "lihongxu0221/dsh-workspace-ui",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] liell/dsh-workspace-explorer-picker — dsh-workspace-explorer-picker > How it works\n## How it works\n\nDeepSeek Harness Desktop composes its web GUI from Cordis bundles and applies a\nuser patch layer from `$DSH_HOME/profiles/<profile>/cordis.patch.yml`. The stock\n\"add workspace\" flow fills a UI slot with the in-app directory browser.\n\nThis plugin is a *renderless* client plugin that occupies the same directory-flow\nslots (`conversation.hero.workspace.directoryFlow` and\n`sidebar.workspaces.directoryFlow`) and, on each open, picks a folder:\n\n1. `window.__DSH_DESKTOP_PICK_DIRECTORY__` - the DSH Desktop shell bridge\n   (Electron `dialog.showOpenDialog` with `openDirectory`) - the Windows Explorer\n   folder dialog.\n2. Fallback: the host `workspaces.pickDirectory()` directory-picker seam.\n\nThe patch row `directory-picker` (the stock adaptive picker) is disabled so the\nin-app browser never appears.\n\nBecause everything lives under `$DSH_HOME`, updates to DSH Desktop (which replace\n`Program Files`) never touch the plugin.\n\n## Uninstall\n\n1. Remove the patch rows from `cordis.patch.yml` (see [Manual install](#manual)).\n2. Delete `$DSH_HOME\\profiles\\node_modules\\dsh-workspace-explorer-picker`.\n3. Restart DeepSeek Harness Desktop.\n\n## Troubleshooting\n\n| Symptom | Cause / Fix |\n| --- | --- |\n| \"Add workspace\" still opens the in-app browser | The app was not restarted, or the patch was not applied. Re-run `install.ps1` and restart DSH Desktop. |\n| Nothing happens when clicking \"Add workspace\" | The plugin failed to activate. Check `%APPDATA%\\DSH Desktop\\logs\\` and confirm the package folder exists under `profiles\\node_modules`. |\n| The picker opens but the workspace is rejected | The workspace service validates the path server-side; pick a directory you can read and write. |\n| Pick falls back to the host seam unexpectedly | The GUI was opened without the desktop bridge (e.g. a manually typed URL). Open the GUI through the app instead. |\n\n\n\n[2] lihongxu0221/dsh-workspace-ui — Workspace UI > Source folders on a host without the folder API\nWhere the host *does* expose the folder API ([src/client/host-capabilities.d.ts](src/client/host-capabilities.d.ts) declares the three methods optional), all three editor actions route to it instead.\n\nThe desktop window exposes the OS folder dialog (`__DSH_DIRECTORY_PICKER__`). When a LAN bind (`0.0.0.0`) has mounted the in-app \"Select Workspace Directory\" browser, the plugin still opens the OS dialog in that window. A remote browser has no bridge and keeps the composed in-app flow.\n\nThe tag `appgen-0.3.0` keeps an earlier parity-only build (exactly the host's own feature set) for a host that lacks the newer client module table.\n\n\n\n[3] WilliamShi666/dsh-wsl-workspace-picker — dsh-wsl-workspace-picker\n# dsh-wsl-workspace-picker\n\nEnhanced workspace-directory browser for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web UI: quick access to `/mnt` Windows drives, full breadcrumb ancestry from the filesystem root, and an always-visible path input.\n\n| [中文说明](README.zh.md) |\n\n## Screenshot\n\nThe enhanced \"Select Workspace Directory\" dialog: quick-access chips for `/mnt` Windows drives at the top, the always-visible path input, and full breadcrumbs from `/`.\n\n## Why\n\nThe stock in-app directory picker (the dialog behind the sidebar workspaces \"+\" button and the conversation-hero workspace picker) starts at the Linux home directory and **folds its breadcrumbs at home**. Under WSL, Windows drives live at `/mnt/c`, `/mnt/d`, … — reachable only by typing a path into a barely visible pencil-glyph editor that most users never find, and never clickable through the breadcrumbs at all.\n\nThis plugin shadows the stock dialog with a single-pane browser that makes every path reachable:\n\n- **Quick-access chips** — Home, `/`, and every mount point discovered on the host: the Windows drives under `/mnt` (WSL) or the volumes under `/Volumes` (macOS), one click each.\n- **An always-visible path input** — type any absolute path (e.g. `/mnt/d/projects`) and press Enter.\n- **Full breadcrumb ancestry from `/`** — click up and down through the whole filesystem; no more home-folding dead end.\n- **New-folder creation** and a **hidden-files toggle**, like the stock dialog.\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-wsl-workspace-picker\n```\n\nRestart `dsh web` and refresh the browser page. Open the workspace picker via the sidebar workspaces \"+\" button (or the conversation-hero workspace picker) — the enhanced dialog appears in place of the stock one.\n\nUninstall:\n\n```sh\ndsh plugin --profile web remove dsh-wsl-workspace-picker\n```\n\n\n\n[4] wjj-8283/dsh-temp-workspace — @wjj-8283/dsh-temp-workspace > Settings → Temporary workspace\n**Permanent keep** is not in the boot dialog — it has its own button.\nEach temp workspace row in the sidebar (titled \"临时工作区\", i.e. \"Temporary Workspace\") shows a small **pin**\nbutton next to its \"＋\" (New Session). Clicking it picks a destination folder (the\nOS folder picker: the desktop app's `__DSH_DIRECTORY_PICKER__` bridge when present,\notherwise `uiWorkspace.pickDirectory()` on dsh 0.2.x or\n`ctx.workspaces.pickDirectory()` on 0.1.x).\nThe temp workspace's files\nare moved **directly into that folder** (no extra \"临时工作区\" subfolder is\ncreated), the folder itself becomes the permanent workspace, and its **folder name\nis used as the workspace title**. The workspace's **conversations are migrated\ntoo**: each session log's header `cwd` is rewritten to the folder path and its log\ndirectory is moved into the new cwd's projectKey slot. While the move runs, a\n**\"Moving workspace…\" notice** is on screen (no progress bar — it only says not to\nquit the Harness mid-flight; after 10 s it offers a way to hide itself). After it\nsucceeds, a dialog explains **how to restart by hand** — there is no in-app restart\nbutton, because the desktop app cannot restart its own host process:\n\n- web version: quit the `dsh` process in the terminal, then start it again;\n- desktop version: fully quit the desktop app and open it again\n  - Windows: tray icon → right-click → Exit;\n  - macOS: Command+Q, or right-click the Dock icon → Quit.\n- `confirmBeforeDelete` **off**: deletion is automatic — immediately on boot, or\n  after `deleteDelay` seconds when `deleteMode` is `delayed`.\n\n\n\n[5] Elefseus/dsh-default-workspace — dsh-default-workspace\n# dsh-default-workspace\n\nInspect, repair, and relocate **DeepSeek Harness's default Workspace** — the folder every new Session opens in — from inside a running Host, without restarting and without hand-editing `~/.dsh/storages/workspace.json`.\n\n[中文说明](README.zh.md)\n\n```\ndefault_workspace {\"action\": \"status\"}\ndefault_workspace {\"action\": \"switch\", \"path\": \"D:\\\\work\", \"dryRun\": true}\ndefault_workspace {\"action\": \"switch\", \"path\": \"D:\\\\work\", \"moveFiles\": true}\ndefault_workspace {\"action\": \"repair\", \"dryRun\": true}\n```\n\n## Why this exists\n\nEvery new DSH Session opens in the **default Workspace**, and the Host pins that\npath when the Workspace is registered. On a fresh install the folder is\n`<Documents>/deepseek-harness/default-workspace`; on Windows `Documents` resolves\nthrough the shell's `MyDocuments` known folder, which is\n`C:\\Users\\<you>\\Documents` unless something — OneDrive's \"back up Documents\", a\nroaming policy, a profile move — redirected it. So the one folder that every\nSession writes into starts out on the **system drive**, which is usually the\nsmallest disk in the machine.\n\nThat is a real problem in three ordinary situations:\n\n- **The system drive fills up.** Sessions write their output — code, datasets,\n  screenshots, package caches — into the default Workspace, and it grows with no\n  visible knob. Moving it to a data drive is the obvious fix, and there is no\n  supported way to do it.\n- **`Documents` gets redirected.** Enabling OneDrive's folder backup, or moving\n  the user profile, silently changes where the known folder points. The Workspace\n  record keeps the old path, so the default Workspace no longer exists — and\n  Sessions whose logs already lived under it stop opening.\n- **You want one canonical directory.** Pinning new Sessions to `D:\\work` instead\n  of a per-user profile path is a normal housekeeping decision, but the Workspace\n  API has no `path` setter and the UI offers no such control.\n\nWhat makes it sticky:\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Windows, desktop app: pressing Add workspace keeps opening the in-app directory browser. I want the real system folder dialog instead, and it has to survive the next app update without being dropped into Program Files.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2589
+ },
+ "generation": {
+  "text": "To replace the in-app directory browser with the real system folder dialog and ensure the change persists across DSH Desktop updates, you should use the **liell/dsh-workspace-explorer-picker** plugin.\n\nThis plugin is a *renderless* client plugin that occupies the same directory-flow slots as the stock picker but disables the in-app browser by applying a user patch layer from `$DSH_HOME/profiles/<profile>/cordis.patch.yml` [1]. It forces the use of `window.__DSH_DESKTOP_PICK_DIRECTORY__` (the Windows Explorer folder dialog) or a fallback host seam, while the stock `directory-picker` row is disabled so the in-app browser never appears [1]. Because everything lives under `$DSH_HOME`, updates to DSH Desktop (which replace `Program Files`) never touch the plugin [1].\n\n**Installation Steps:**\n1.  Apply the patch row `directory-picker` to `cordis.patch.yml` (the specific content of the patch file is not provided in the passages, but the row name is `directory-picker`) [1].\n2.  Install the plugin via the command: `dsh plugin --profile web add liell/dsh-workspace-explorer-picker` (assuming standard CLI usage based on other plugins like `dsh-wsl-workspace-picker` [3]).\n3.  Restart DeepSeek Harness",
+  "raw_text": "To replace the in-app directory browser with the real system folder dialog and ensure the change persists across DSH Desktop updates, you should use the **liell/dsh-workspace-explorer-picker** plugin.\n\nThis plugin is a *renderless* client plugin that occupies the same directory-flow slots as the stock picker but disables the in-app browser by applying a user patch layer from `$DSH_HOME/profiles/<profile>/cordis.patch.yml` [1]. It forces the use of `window.__DSH_DESKTOP_PICK_DIRECTORY__` (the Windows Explorer folder dialog) or a fallback host seam, while the stock `directory-picker` row is disabled so the in-app browser never appears [1]. Because everything lives under `$DSH_HOME`, updates to DSH Desktop (which replace `Program Files`) never touch the plugin [1].\n\n**Installation Steps:**\n1.  Apply the patch row `directory-picker` to `cordis.patch.yml` (the specific content of the patch file is not provided in the passages, but the row name is `directory-picker`) [1].\n2.  Install the plugin via the command: `dsh plugin --profile web add liell/dsh-workspace-explorer-picker` (assuming standard CLI usage based on other plugins like `dsh-wsl-workspace-picker` [3]).\n3.  Restart DeepSeek Harness",
+  "thinking": "",
+  "prompt_tokens": 2589,
+  "completion_tokens": 280,
+  "ttft_ms": 1171.25,
+  "generation_ms": 24715.09,
+  "decode_ms": 23543.84,
+  "tokens_per_sec": 11.89,
+  "tokens_per_sec_incl_prefill": 11.33,
+  "finish_reason": "length"
+ },
+ "answer": "To replace the in-app directory browser with the real system folder dialog and ensure the change persists across DSH Desktop updates, you should use the **liell/dsh-workspace-explorer-picker** plugin.\n\nThis plugin is a *renderless* client plugin that occupies the same directory-flow slots as the stock picker but disables the in-app browser by applying a user patch layer from `$DSH_HOME/profiles/<profile>/cordis.patch.yml` [1]. It forces the use of `window.__DSH_DESKTOP_PICK_DIRECTORY__` (the Windows Explorer folder dialog) or a fallback host seam, while the stock `directory-picker` row is disabled so the in-app browser never appears [1]. Because everything lives under `$DSH_HOME`, updates to DSH Desktop (which replace `Program Files`) never touch the plugin [1].\n\n**Installation Steps:**\n1.  Apply the patch row `directory-picker` to `cordis.patch.yml` (the specific content of the patch file is not provided in the passages, but the row name is `directory-picker`) [1].\n2.  Install the plugin via the command: `dsh plugin --profile web add liell/dsh-workspace-explorer-picker` (assuming standard CLI usage based on other plugins like `dsh-wsl-workspace-picker` [3]).\n3.  Restart DeepSeek Harness",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "liell/dsh-workspace-explorer-picker",
+   "chunk_id": "md_cap512-879ef57642c3aece",
+   "heading_path": "dsh-workspace-explorer-picker > How it works",
+   "url": "https://github.com/liell/dsh-workspace-explorer-picker/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "lihongxu0221/dsh-workspace-ui",
+   "chunk_id": "md_cap512-92eb4de9b6ab216f",
+   "heading_path": "Workspace UI > Source folders on a host without the folder API",
+   "url": "https://github.com/lihongxu0221/dsh-workspace-ui/blob/HEAD/README.md#source-folders-on-a-host-without-the-folder-api",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "WilliamShi666/dsh-wsl-workspace-picker",
+   "chunk_id": "md_cap512-b987fecfd32a3e15",
+   "heading_path": "dsh-wsl-workspace-picker",
+   "url": "https://github.com/WilliamShi666/dsh-wsl-workspace-picker/blob/HEAD/README.md#dsh-wsl-workspace-picker",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "wjj-8283/dsh-temp-workspace",
+   "chunk_id": "md_cap512-6921d2ea657ad9b5",
+   "heading_path": "@wjj-8283/dsh-temp-workspace > Settings → Temporary workspace",
+   "url": "https://github.com/wjj-8283/dsh-temp-workspace/blob/HEAD/README.md#settings-temporary-workspace",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "Elefseus/dsh-default-workspace",
+   "chunk_id": "md_cap512-019fbbb39f471b41",
+   "heading_path": "dsh-default-workspace",
+   "url": "https://github.com/Elefseus/dsh-default-workspace/blob/5e7ebed191d25f1315c89e25c644addf9993289a/README.md#dsh-default-workspace",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "liell/dsh-workspace-explorer-picker",
+    "chunk_id": "md_cap512-879ef57642c3aece",
+    "heading_path": "dsh-workspace-explorer-picker > How it works",
+    "citation_status": "head_only",
+    "url": "https://github.com/liell/dsh-workspace-explorer-picker/blob/HEAD/README.md#how-it-works"
+   },
+   {
+    "number": 3,
+    "repo": "WilliamShi666/dsh-wsl-workspace-picker",
+    "chunk_id": "md_cap512-b987fecfd32a3e15",
+    "heading_path": "dsh-wsl-workspace-picker",
+    "citation_status": "head_only",
+    "url": "https://github.com/WilliamShi666/dsh-wsl-workspace-picker/blob/HEAD/README.md#dsh-wsl-workspace-picker"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "To replace the in-app directory browser with the real system folder dialog and ensure the change persists across DSH Desktop updates, you should use the **liell/dsh-workspace-explorer-picker** plugin.",
+   "Restart DeepSeek Harness"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "Install the plugin via the command: `dsh plugin --profile web add liell/dsh-workspace-explorer-picker` (assuming standard CLI usage based on other plugins like `dsh-wsl-workspace-picker` [3]).",
+    "identifiers": [
+     "dsh plugin --profile web add liell/dsh-workspace-explorer-picker"
+    ],
+    "cited_numbers": [
+     3
+    ]
+   }
+  ],
+  "n_markers": 5,
+  "n_sentences": 8,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 99.594,
+  "evidence_ms": 82.74,
+  "generation_ms": 24715.09,
+  "ttft_ms": 1171.25,
+  "end_to_end_ms": 24897.42,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:50:08Z",
+   "generation_ms": 24722.88,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:50:08Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:50:08Z"
+ }
+}

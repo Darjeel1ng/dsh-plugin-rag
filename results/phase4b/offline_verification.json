@@ -1,0 +1,38 @@
+{
+  "harness": "scripts/verify_offline_entry.py",
+  "mode": "readme_command_offline",
+  "cleared_hf_env": [],
+  "network": "blocked inside the child process via sitecustomize",
+  "started_at": "2026-12-06T11:10:25Z",
+  "command": "\"C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\scripts\\ask_readme.py\" --question \"Does the dsh-plan-note plugin support inline comments on a plan?\" --json --no-warmup --out \"C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\tmp\\offline_cli_record.json\"",
+  "seconds": 38.5,
+  "returncode": 0,
+  "stdout_tail": "wrote C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\tmp\\offline_cli_record.json\n",
+  "stderr_tail": "[transformers] The following layers were not sharded: norm.weight, layers.*.post_attention_layernorm.weight, layers.*.input_layernorm.weight, embed_tokens.weight\n\nLoading weights:   0%|          | 0/310 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 310/310 [00:00<00:00, 8183.08it/s]\n[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d\n[transformers] The following layers were not sharded: model.layers.*.linear_attn.norm.weight, model.layers.*.input_layernorm.weight, model.layers.*.linear_attn.conv1d.weight, model.embed_tokens.weight, model.layers.*.post_attention_layernorm.weight, model.norm.weight, model.layers.*.linear_attn.dt_bias, model.layers.*.linear_attn.A_log\n\nLoading weights:   0%|          | 0/426 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 426/426 [00:00<00:00, 8494.61it/s]\n",
+  "question": "Does the dsh-plan-note plugin support inline comments on a plan?",
+  "prompt_tokens": 2450,
+  "answer": "Yes, the `dsh-plan-note` plugin supports inline comments on a plan. It allows users to drag over any passage of the plan to open a comment box, write a remark, and pin it to that specific passage [1][2]. The plugin stores the quoted passage text with each comment and returns all comments as a single structured review [2][3].",
+  "citations": [
+    1,
+    2,
+    3
+  ],
+  "invalid_citations": [],
+  "evidence_repos": [
+    "0-0-user/dsh-plan-note"
+  ],
+  "model_loaded_offline": true,
+  "model_loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "timings": {
+    "retrieval_ms": 15497.53,
+    "evidence_ms": 361.41,
+    "encoder_park_ms": 170.63,
+    "encoder_restore_ms": 1.83,
+    "vram_free_gb_after_park": 1.91,
+    "generation_ms": 4949.48,
+    "ttft_ms": 1204.62,
+    "end_to_end_ms": 20986.76
+  },
+  "ok": true,
+  "finished_at": "2026-12-06T11:11:04Z"
+}

@@ -1,0 +1,128 @@
+{
+  "smoke_test_version": "phase3a-smoke/v1",
+  "passed": 23,
+  "failed": 0,
+  "skipped": 0,
+  "results": [
+    {
+      "check": "frozen_corpus_hash",
+      "status": "PASS",
+      "detail": "dataset_id=sha256:ef566c55ae1a… records=24339"
+    },
+    {
+      "check": "qrels_v2_manifest_and_counts",
+      "status": "PASS",
+      "detail": "171 queries, relevant=260 partial=6 ambiguous=84"
+    },
+    {
+      "check": "label_sets_disjoint",
+      "status": "PASS",
+      "detail": "no label overlaps across 171 queries"
+    },
+    {
+      "check": "md_cap512_chunk_file",
+      "status": "PASS",
+      "detail": "239,037 chunks, sha=1b39ca6aab1b"
+    },
+    {
+      "check": "aggregate_repos_equals_phase2",
+      "status": "PASS",
+      "detail": "25 queries byte-identical repo ranking"
+    },
+    {
+      "check": "repo_metrics_equals_phase2",
+      "status": "PASS",
+      "detail": "171 queries x 6 metrics identical to evaluate_retrieval.metrics_for"
+    },
+    {
+      "check": "bm25_v2_dev_matches_phase2_evaluator",
+      "status": "PASS",
+      "detail": "overall block matches evaluate_retrieval.py to 5e-4"
+    },
+    {
+      "check": "exact_search[bge_small_en_v15]",
+      "status": "PASS",
+      "detail": "5 random queries: top-10 identical to float64 full scan"
+    },
+    {
+      "check": "fp16_storage_fidelity[bge_small_en_v15]",
+      "status": "PASS",
+      "detail": "fp16 storage -> float32 search: top-100 order unchanged"
+    },
+    {
+      "check": "index_metadata[bge_small_en_v15]",
+      "status": "PASS",
+      "detail": "rev=5c38ec7c dim=384 n=239037 trunc=29433"
+    },
+    {
+      "check": "truncation_accounted[bge_small_en_v15]",
+      "status": "PASS",
+      "detail": "29433 truncated chunks recorded (12.31% of corpus)"
+    },
+    {
+      "check": "shard_integrity[bge_small_en_v15]",
+      "status": "PASS",
+      "detail": "19 checks passed"
+    },
+    {
+      "check": "exact_search[bge_m3]",
+      "status": "PASS",
+      "detail": "5 random queries: top-10 identical to float64 full scan"
+    },
+    {
+      "check": "fp16_storage_fidelity[bge_m3]",
+      "status": "PASS",
+      "detail": "fp16 storage -> float32 search: top-100 order unchanged"
+    },
+    {
+      "check": "index_metadata[bge_m3]",
+      "status": "PASS",
+      "detail": "rev=5617a9f6 dim=1024 n=239037 trunc=0"
+    },
+    {
+      "check": "truncation_accounted[bge_m3]",
+      "status": "PASS",
+      "detail": "0 truncated chunks recorded (0.00% of corpus)"
+    },
+    {
+      "check": "shard_integrity[bge_m3]",
+      "status": "PASS",
+      "detail": "19 checks passed"
+    },
+    {
+      "check": "exact_search[qwen3_emb_06b]",
+      "status": "PASS",
+      "detail": "5 random queries: top-10 identical to float64 full scan"
+    },
+    {
+      "check": "fp16_storage_fidelity[qwen3_emb_06b]",
+      "status": "PASS",
+      "detail": "fp16 storage -> float32 search: top-100 order unchanged"
+    },
+    {
+      "check": "index_metadata[qwen3_emb_06b]",
+      "status": "PASS",
+      "detail": "rev=97b0c614 dim=1024 n=239037 trunc=0"
+    },
+    {
+      "check": "truncation_accounted[qwen3_emb_06b]",
+      "status": "PASS",
+      "detail": "0 truncated chunks recorded (0.00% of corpus)"
+    },
+    {
+      "check": "shard_integrity[qwen3_emb_06b]",
+      "status": "PASS",
+      "detail": "19 checks passed"
+    },
+    {
+      "check": "per_query_schema_superset",
+      "status": "PASS",
+      "detail": "all Phase 2 keys present, plus extended metrics"
+    }
+  ],
+  "models": [
+    "bge_small_en_v15",
+    "bge_m3",
+    "qwen3_emb_06b"
+  ]
+}

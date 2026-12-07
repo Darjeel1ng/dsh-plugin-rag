@@ -1,0 +1,457 @@
+{
+ "question_id": "q-vague_requirement-035",
+ "task_type": null,
+ "subtype": null,
+ "question": "Why won't dsh-livevoice accept my OpenAI API key — do I have to sign in with ChatGPT instead?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 90.674,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.588,
+    "encode_ms": 0.0,
+    "search_ms": 8.077
+   },
+   "dense": {
+    "retrieve_ms": 79.655,
+    "encode_ms": 58.454,
+    "search_ms": 21.084
+   },
+   "fusion_ms": 0.367,
+   "evidence_ms": 0.203,
+   "total_ms": 90.574
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "aa2246740/dsh-livevoice",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b906fc1a3a3678a3",
+     "md_cap512-db316cae8267fd4d"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "gooosie/dsh-openai-codex-auth",
+    "rrf_score": 0.165384615385,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-524cb66b9e1ef754",
+     "md_cap512-0220f0ece4010210",
+     "md_cap512-8dc128859a28e520"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "HackForJoy/dsh-openai-siwc",
+    "rrf_score": 0.158823529412,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dff060ed8b68f461",
+     "md_cap512-80b6397fc40c29b5",
+     "md_cap512-ba365b4694d0582f"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "pyh-pan/dsh-openai-oauth",
+    "rrf_score": 0.156126482213,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2235b6260cdf0793",
+     "md_cap512-0b6c177d06d174ab"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "DGPisces/dsh-openai-oauth",
+    "rrf_score": 0.129464285714,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ce59d89884fb44d7"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Relvato/dsh-plugin-relvato",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-04224ea9044b4032"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "MochiNek0/dsh-vendor-login",
+    "rrf_score": 0.119963369963,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6fb6582a2f101da6",
+     "md_cap512-484c7e7b6bef6576",
+     "md_cap512-a78a256d8aad66b6"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "songoao25/dsh-chatgpt-sub",
+    "rrf_score": 0.106203007519,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fc802b759347f2ca",
+     "md_cap512-cea57d02232cb174",
+     "md_cap512-20bc4d3cf3a1b66f"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "canarybuilds/dhs-connect",
+    "rrf_score": 0.103337612323,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0e99d50ddf32b54d",
+     "md_cap512-8929a486c62b95f3",
+     "md_cap512-c70b612183eb6816"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "taot/dsh-openai-codex-auth",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a749520354f03283"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "aa2246740/dsh-livevoice",
+   "chunk_id": "md_cap512-db316cae8267fd4d",
+   "heading_path": "dsh-livevoice",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/aa2246740/dsh-livevoice/blob/66a83058cb449ef15608573ca48eddbafb84f57c/README.md#dsh-livevoice",
+   "citation_status": "pinned_commit",
+   "commit_sha": "66a83058cb449ef15608573ca48eddbafb84f57c",
+   "readme_sha256": "8dcfbcbc351532c553151b2d75612e1833f1cf4c5dff8d72a12b976329b943c8",
+   "readme_path": "README.md",
+   "quote": "# dsh-livevoice\n\n## Install\n\n### Official DeepSeek Harness desktop app\n\nOpen **Settings → Plugins → Add plugin** and enter this in “Package name or address”:\n\n```text\ndsh-livevoice@npm:@aa2246740/dsh-livevoice@0.1.7\n```\n\nThe desktop plugin manager owns the Desktop profile and bundled package manager. This release includes built `lib/`; normal use needs no clone, build, or DSHX installation. Follow the app if it asks you to reload or reopen after installation.\n\n### Web CLI\n\n```sh\ndsh plugin --profile web add dsh-livevoice@npm:@aa2246740/dsh-livevoice@0.1.7\n```\n\nThis official CLI command writes only the `web` profile; it cannot modify the Desktop App profile. For an already-running Web Host, reopen that Host once and reload the page because bundles are read at boot.\n\nCodex realtime voice (`Ctrl+L` / `/live`) for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).\n\nThis is a protocol-complete port of omp’s GPT-Live path: ChatGPT OAuth, WebRTC media, Frameless Bidi sideband, client-side delegation into the current DSH session. It is not a local STT/TTS plugin.\n\n## Compatibility\n\nThe current source targets official DeepSeek Harness **0.2.1-rc.5** (`dsh-v0.2.1-rc.5`, SHA `b830ec950faba0a46dda564be3e2d854afed94f1`, npm `@deepseek-ai/dsh@0.2.1-rc.5`). Harness peers are `>=0.2.1-rc.1 <0.2.2`. That range accepts `0.2.1-rc.5`, rejects `0.2.1` alphas, and rejects the `0.2.0` series and `0.1.7-rc.2`.\n\n",
+   "full_chars": 1429,
+   "sent_chars": 1429,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "aa2246740/dsh-livevoice",
+   "chunk_id": "md_cap512-b906fc1a3a3678a3",
+   "heading_path": "dsh-livevoice > Other install paths (development/local testing)",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/aa2246740/dsh-livevoice/blob/66a83058cb449ef15608573ca48eddbafb84f57c/README.md#other-install-paths-developmentlocal-testing",
+   "citation_status": "pinned_commit",
+   "commit_sha": "66a83058cb449ef15608573ca48eddbafb84f57c",
+   "readme_sha256": "8dcfbcbc351532c553151b2d75612e1833f1cf4c5dff8d72a12b976329b943c8",
+   "readme_path": "README.md",
+   "quote": "## Other install paths (development/local testing)\n\nLocal checkout or tarball:\n\n```sh\ngit clone https://github.com/aa2246740/dsh-livevoice.git\ndsh plugin --profile web add ./dsh-livevoice\ndsh plugin --profile web add ./dsh-livevoice-0.1.7.tgz\n```\n\n```sh\ndsh plugin --profile web remove dsh-livevoice\n```\n\n## Auth: OAuth is required\n\nLive voice **cannot** use a normal OpenAI platform API key or the default DeepSeek LLM login. Signaling posts to `https://chatgpt.com/backend-api/codex/realtime/calls` with a ChatGPT / Codex OAuth access token and a `Codex Desktop` originator.\n\nThe plugin does **not** depend on `dsh-oauth-login` being loaded. It reads credentials in this order:\n\n1. `$DSH_HOME/.dsh-oauth-auth.json` (`openai-codex`) — written by **dsh-oauth-login** / 订阅登录\n2. DSH credential store `llm-pi-ai/openai-codex` — official **Settings → models → ChatGPT Codex OAuth**\n3. `~/.codex/auth.json` — official `codex login` (read-only fallback)\n\nIf none of those hold an OAuth grant, the Live button fails with `No Codex OAuth credential is available for a live call.`\n\n`dsh-oauth-login` is the usual way to get that grant inside DSH, but a user who already signed in through DSH’s built-in `openai-codex` OAuth flow is enough. A DeepSeek API key is not.\n\n",
+   "full_chars": 1259,
+   "sent_chars": 1259,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "aa2246740/dsh-livevoice",
+   "chunk_id": "md_cap512-ce7c99037e7fd9d7",
+   "heading_path": "dsh-livevoice > What is ported",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/aa2246740/dsh-livevoice/blob/66a83058cb449ef15608573ca48eddbafb84f57c/README.md#what-is-ported",
+   "citation_status": "pinned_commit",
+   "commit_sha": "66a83058cb449ef15608573ca48eddbafb84f57c",
+   "readme_sha256": "8dcfbcbc351532c553151b2d75612e1833f1cf4c5dff8d72a12b976329b943c8",
+   "readme_path": "README.md",
+   "quote": "## What is ported\n\n| omp | DSH |\n|---|---|\n| `protocol.ts` Frameless Bidi | same types and codecs |\n| Codex signaling + sideband | Host proxy (avoids browser CORS / WS headers) |\n| Native WebRTC / Opus | Browser `RTCPeerConnection` + `getUserMedia` |\n| `AgentSession.sendCustomMessage` | `agent.steer` while a turn is open; `agent.followup` when idle or running with no open turn |\n| TUI visualizer | composer Live chip + live bar |\n| `Ctrl+L` / `/live` | same |\n| DeviceCheck attestation | not ported (omp also skips this off Apple silicon) |\n\nThe voice model is `gpt-live-1-codex`. It only talks. Repository work is delegated into this DSH session.\n\nDelegation preserves the user's current wording. A bounded recent transcript is attached separately so the worker can resolve references and sentence fragments without inheriting broader authorization: asking how a change could be done remains analysis, while an explicit request to do it authorizes execution. Read-only repository and session-status questions may be delegated.\n\n",
+   "full_chars": 1032,
+   "sent_chars": 1032,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "aa2246740/dsh-livevoice",
+   "chunk_id": "md_cap512-997730c9f48c466c",
+   "heading_path": "dsh-livevoice > Use",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/aa2246740/dsh-livevoice/blob/66a83058cb449ef15608573ca48eddbafb84f57c/README.md#use",
+   "citation_status": "pinned_commit",
+   "commit_sha": "66a83058cb449ef15608573ca48eddbafb84f57c",
+   "readme_sha256": "8dcfbcbc351532c553151b2d75612e1833f1cf4c5dff8d72a12b976329b943c8",
+   "readme_path": "README.md",
+   "quote": "## Use\n\nComposer **Live** button, or `Ctrl+L`, or `/live`. Esc ends the call. Space mutes while the live bar is focused.\n\n“Ready — speak now” is shown only after WebRTC media/data-channel connection, an explicit Codex session-ready event, and a live microphone track. Until then the UI remains connecting and microphone transmission stays gated. A readiness timeout fails with a retry action; it never silently counts as connected. You can cancel while dialing.\n\nThe Host maintains one live call across browser pages. Concurrent dials are serialized; a later dial replaces the earlier call. Failed dials do not block the queue, and shutdown waits for earlier dial attempts before clearing their calls.\n\nThe live dock shows task receipts for the actual input and handoff sent to DSH. States come from dispatch, matching `agent/inbox/claimed`, `agent/inbox/discarded`, and the claimed turn's `turn/end` reason. “Worker replied” means only that a completed turn produced a response associated with the request; it is not verification of the work.\n\nChanging topics does not erase earlier answers. The bridge retains every non-tool response and associates it with requests consumed by the worker before that response. A later unclaimed request cannot receive an earlier answer; if several requests were consumed together, their answer is explicitly labeled shared, not independently fulfilled. Replies are returned at the end of their claimed turn even when another request is still queued for the next turn. Actual terminal states also go to the voice context, so it can report no reply, cancellation, failure, or stopped tracking instead of promising a nonexistent future result. There is no semantic topic classifier or extra worker process. This is an event-based approximation of answer ownership, not a guarantee of semantic correctness or 100% Codex behavior parity.\n\nResults and unsuccessful terminal outcomes use the explicit `speakable` context channel; routine progress and successful receipt metadata use `commentary`. These are the existing [Frameless Bidi channels](https://github.com/openai/codex/blob/main/codex-rs/codex-api/src/endpoint/realtime_websocket/protocol.rs), not a new transport or a promise that speech generation is infallible.\n\n",
+   "full_chars": 2254,
+   "sent_chars": 2254,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 5,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "aa2246740/dsh-livevoice"
+  ],
+  "expanded_from_readme": 3,
+  "unique_after_dedupe": 5,
+  "selected": 4,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 1,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "aa2246740/dsh-livevoice"
+  ],
+  "sent_tokens": 1533,
+  "prompt_tokens": 2167,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-b924a31e384a076c",
+   "repo": "aa2246740/dsh-livevoice",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] aa2246740/dsh-livevoice — dsh-livevoice\n# dsh-livevoice\n\n## Install\n\n### Official DeepSeek Harness desktop app\n\nOpen **Settings → Plugins → Add plugin** and enter this in “Package name or address”:\n\n```text\ndsh-livevoice@npm:@aa2246740/dsh-livevoice@0.1.7\n```\n\nThe desktop plugin manager owns the Desktop profile and bundled package manager. This release includes built `lib/`; normal use needs no clone, build, or DSHX installation. Follow the app if it asks you to reload or reopen after installation.\n\n### Web CLI\n\n```sh\ndsh plugin --profile web add dsh-livevoice@npm:@aa2246740/dsh-livevoice@0.1.7\n```\n\nThis official CLI command writes only the `web` profile; it cannot modify the Desktop App profile. For an already-running Web Host, reopen that Host once and reload the page because bundles are read at boot.\n\nCodex realtime voice (`Ctrl+L` / `/live`) for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).\n\nThis is a protocol-complete port of omp’s GPT-Live path: ChatGPT OAuth, WebRTC media, Frameless Bidi sideband, client-side delegation into the current DSH session. It is not a local STT/TTS plugin.\n\n## Compatibility\n\nThe current source targets official DeepSeek Harness **0.2.1-rc.5** (`dsh-v0.2.1-rc.5`, SHA `b830ec950faba0a46dda564be3e2d854afed94f1`, npm `@deepseek-ai/dsh@0.2.1-rc.5`). Harness peers are `>=0.2.1-rc.1 <0.2.2`. That range accepts `0.2.1-rc.5`, rejects `0.2.1` alphas, and rejects the `0.2.0` series and `0.1.7-rc.2`.\n\n\n\n[2] aa2246740/dsh-livevoice — dsh-livevoice > Other install paths (development/local testing)\n## Other install paths (development/local testing)\n\nLocal checkout or tarball:\n\n```sh\ngit clone https://github.com/aa2246740/dsh-livevoice.git\ndsh plugin --profile web add ./dsh-livevoice\ndsh plugin --profile web add ./dsh-livevoice-0.1.7.tgz\n```\n\n```sh\ndsh plugin --profile web remove dsh-livevoice\n```\n\n## Auth: OAuth is required\n\nLive voice **cannot** use a normal OpenAI platform API key or the default DeepSeek LLM login. Signaling posts to `https://chatgpt.com/backend-api/codex/realtime/calls` with a ChatGPT / Codex OAuth access token and a `Codex Desktop` originator.\n\nThe plugin does **not** depend on `dsh-oauth-login` being loaded. It reads credentials in this order:\n\n1. `$DSH_HOME/.dsh-oauth-auth.json` (`openai-codex`) — written by **dsh-oauth-login** / 订阅登录\n2. DSH credential store `llm-pi-ai/openai-codex` — official **Settings → models → ChatGPT Codex OAuth**\n3. `~/.codex/auth.json` — official `codex login` (read-only fallback)\n\nIf none of those hold an OAuth grant, the Live button fails with `No Codex OAuth credential is available for a live call.`\n\n`dsh-oauth-login` is the usual way to get that grant inside DSH, but a user who already signed in through DSH’s built-in `openai-codex` OAuth flow is enough. A DeepSeek API key is not.\n\n\n\n[3] aa2246740/dsh-livevoice — dsh-livevoice > What is ported\n## What is ported\n\n| omp | DSH |\n|---|---|\n| `protocol.ts` Frameless Bidi | same types and codecs |\n| Codex signaling + sideband | Host proxy (avoids browser CORS / WS headers) |\n| Native WebRTC / Opus | Browser `RTCPeerConnection` + `getUserMedia` |\n| `AgentSession.sendCustomMessage` | `agent.steer` while a turn is open; `agent.followup` when idle or running with no open turn |\n| TUI visualizer | composer Live chip + live bar |\n| `Ctrl+L` / `/live` | same |\n| DeviceCheck attestation | not ported (omp also skips this off Apple silicon) |\n\nThe voice model is `gpt-live-1-codex`. It only talks. Repository work is delegated into this DSH session.\n\nDelegation preserves the user's current wording. A bounded recent transcript is attached separately so the worker can resolve references and sentence fragments without inheriting broader authorization: asking how a change could be done remains analysis, while an explicit request to do it authorizes execution. Read-only repository and session-status questions may be delegated.\n\n\n\n[4] aa2246740/dsh-livevoice — dsh-livevoice > Use\n## Use\n\nComposer **Live** button, or `Ctrl+L`, or `/live`. Esc ends the call. Space mutes while the live bar is focused.\n\n“Ready — speak now” is shown only after WebRTC media/data-channel connection, an explicit Codex session-ready event, and a live microphone track. Until then the UI remains connecting and microphone transmission stays gated. A readiness timeout fails with a retry action; it never silently counts as connected. You can cancel while dialing.\n\nThe Host maintains one live call across browser pages. Concurrent dials are serialized; a later dial replaces the earlier call. Failed dials do not block the queue, and shutdown waits for earlier dial attempts before clearing their calls.\n\nThe live dock shows task receipts for the actual input and handoff sent to DSH. States come from dispatch, matching `agent/inbox/claimed`, `agent/inbox/discarded`, and the claimed turn's `turn/end` reason. “Worker replied” means only that a completed turn produced a response associated with the request; it is not verification of the work.\n\nChanging topics does not erase earlier answers. The bridge retains every non-tool response and associates it with requests consumed by the worker before that response. A later unclaimed request cannot receive an earlier answer; if several requests were consumed together, their answer is explicitly labeled shared, not independently fulfilled. Replies are returned at the end of their claimed turn even when another request is still queued for the next turn. Actual terminal states also go to the voice context, so it can report no reply, cancellation, failure, or stopped tracking instead of promising a nonexistent future result. There is no semantic topic classifier or extra worker process. This is an event-based approximation of answer ownership, not a guarantee of semantic correctness or 100% Codex behavior parity.\n\nResults and unsuccessful terminal outcomes use the explicit `speakable` context channel; routine progress and successful receipt metadata use `commentary`. These are the existing [Frameless Bidi channels](https://github.com/openai/codex/blob/main/codex-rs/codex-api/src/endpoint/realtime_websocket/protocol.rs), not a new transport or a promise that speech generation is infallible.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Why won't dsh-livevoice accept my OpenAI API key — do I have to sign in with ChatGPT instead?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2167
+ },
+ "generation": {
+  "text": "dsh-livevoice does not accept a normal OpenAI platform API key or the default DeepSeek LLM login because it requires a ChatGPT / Codex OAuth access token for signaling to `https://chatgpt.com/backend-api/codex/realtime/calls` [2].\n\nTo obtain the required OAuth grant, you must sign in via one of the following methods:\n1. Use the `dsh-oauth-login` plugin, which writes credentials to `$DSH_HOME/.dsh-oauth-auth.json` [2].\n2. Use DSH's built-in `openai-codex` OAuth flow in **Settings → models → ChatGPT Codex OAuth**, which stores credentials in `llm-pi-ai/openai-codex` [2].\n3. Use the official `codex login` command as a read-only fallback, storing credentials in `~/.codex/auth.json` [2].\n\nA DeepSeek API key is not sufficient for this plugin [2].",
+  "raw_text": "dsh-livevoice does not accept a normal OpenAI platform API key or the default DeepSeek LLM login because it requires a ChatGPT / Codex OAuth access token for signaling to `https://chatgpt.com/backend-api/codex/realtime/calls` [2].\n\nTo obtain the required OAuth grant, you must sign in via one of the following methods:\n1. Use the `dsh-oauth-login` plugin, which writes credentials to `$DSH_HOME/.dsh-oauth-auth.json` [2].\n2. Use DSH's built-in `openai-codex` OAuth flow in **Settings → models → ChatGPT Codex OAuth**, which stores credentials in `llm-pi-ai/openai-codex` [2].\n3. Use the official `codex login` command as a read-only fallback, storing credentials in `~/.codex/auth.json` [2].\n\nA DeepSeek API key is not sufficient for this plugin [2].",
+  "thinking": "",
+  "prompt_tokens": 2167,
+  "completion_tokens": 210,
+  "ttft_ms": 1266.9,
+  "generation_ms": 19079.58,
+  "decode_ms": 17812.68,
+  "tokens_per_sec": 11.79,
+  "tokens_per_sec_incl_prefill": 11.01,
+  "finish_reason": "stop"
+ },
+ "answer": "dsh-livevoice does not accept a normal OpenAI platform API key or the default DeepSeek LLM login because it requires a ChatGPT / Codex OAuth access token for signaling to `https://chatgpt.com/backend-api/codex/realtime/calls` [2].\n\nTo obtain the required OAuth grant, you must sign in via one of the following methods:\n1. Use the `dsh-oauth-login` plugin, which writes credentials to `$DSH_HOME/.dsh-oauth-auth.json` [2].\n2. Use DSH's built-in `openai-codex` OAuth flow in **Settings → models → ChatGPT Codex OAuth**, which stores credentials in `llm-pi-ai/openai-codex` [2].\n3. Use the official `codex login` command as a read-only fallback, storing credentials in `~/.codex/auth.json` [2].\n\nA DeepSeek API key is not sufficient for this plugin [2].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "aa2246740/dsh-livevoice",
+   "chunk_id": "md_cap512-db316cae8267fd4d",
+   "heading_path": "dsh-livevoice",
+   "url": "https://github.com/aa2246740/dsh-livevoice/blob/66a83058cb449ef15608573ca48eddbafb84f57c/README.md#dsh-livevoice",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "aa2246740/dsh-livevoice",
+   "chunk_id": "md_cap512-b906fc1a3a3678a3",
+   "heading_path": "dsh-livevoice > Other install paths (development/local testing)",
+   "url": "https://github.com/aa2246740/dsh-livevoice/blob/66a83058cb449ef15608573ca48eddbafb84f57c/README.md#other-install-paths-developmentlocal-testing",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "aa2246740/dsh-livevoice",
+   "chunk_id": "md_cap512-ce7c99037e7fd9d7",
+   "heading_path": "dsh-livevoice > What is ported",
+   "url": "https://github.com/aa2246740/dsh-livevoice/blob/66a83058cb449ef15608573ca48eddbafb84f57c/README.md#what-is-ported",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "aa2246740/dsh-livevoice",
+   "chunk_id": "md_cap512-997730c9f48c466c",
+   "heading_path": "dsh-livevoice > Use",
+   "url": "https://github.com/aa2246740/dsh-livevoice/blob/66a83058cb449ef15608573ca48eddbafb84f57c/README.md#use",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "aa2246740/dsh-livevoice",
+    "chunk_id": "md_cap512-b906fc1a3a3678a3",
+    "heading_path": "dsh-livevoice > Other install paths (development/local testing)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/aa2246740/dsh-livevoice/blob/66a83058cb449ef15608573ca48eddbafb84f57c/README.md#other-install-paths-developmentlocal-testing"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "To obtain the required OAuth grant, you must sign in via one of the following methods:"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 90.674,
+  "evidence_ms": 22.6,
+  "generation_ms": 19079.58,
+  "ttft_ms": 1266.9,
+  "end_to_end_ms": 19192.86,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:00:50Z",
+   "generation_ms": 19083.71,
+   "finish_reason": "stop",
+   "completion_tokens": 210
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:00:50Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:00:50Z"
+ }
+}

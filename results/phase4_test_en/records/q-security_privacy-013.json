@@ -1,0 +1,486 @@
+{
+ "question_id": "q-security_privacy-013",
+ "task_type": null,
+ "subtype": null,
+ "question": "Desktop profile, and it has to bring its own pinned Node runtime from official sources - no global npm installs, and my system Node, shell PATH and npmrc left exactly as they are, even if the first start downloads a few hundred megabytes.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 97.302,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 11.301,
+    "encode_ms": 0.0,
+    "search_ms": 11.081
+   },
+   "dense": {
+    "retrieve_ms": 82.83,
+    "encode_ms": 61.408,
+    "search_ms": 21.427
+   },
+   "fusion_ms": 0.454,
+   "evidence_ms": 0.207,
+   "total_ms": 97.21
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "ferrisching/dsh-reakit",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-40485f36ccf330e1",
+     "md_cap512-ab4d80b67a8fed9b",
+     "md_cap512-bfab6d2d862694f4"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "mymde/deepseek-mate",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c41b5fc605bd898e"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "ricardochen1996/dsh-browser-use",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d2ce395052f270dc",
+     "md_cap512-caecbac62e955d95"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "omdsh-plugins/omdsh-remdev",
+    "rrf_score": 0.114925373134,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5b8231c56f3b7b14",
+     "md_cap512-fc6974cf197e0623",
+     "md_cap512-303c2755138bdd4e"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "27painter/dsh-sw-cad",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a719340fbb148d5d"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "nonefora11/dsh-genshin",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ee8c680a3b95026a"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "JayYuen666/dsh-scrapling",
+    "rrf_score": 0.093537414966,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-608c73b84e373947",
+     "md_cap512-ad4613eea3010c8f"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "weimingyu9312/DSHSwitch",
+    "rrf_score": 0.093073593074,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-508f039bb61e0c3d",
+     "md_cap512-8c5bb17e5c787db3"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "ALPDM00/dsh-theme-mls-desktop",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-df102fb6eb3e4a15",
+     "md_cap512-9cbe949442315990",
+     "md_cap512-26fed824cf89801b"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "nanwu98/dsh-hide-account-models",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-494f1bf1335865df"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "ferrisching/dsh-reakit",
+   "chunk_id": "md_cap512-40485f36ccf330e1",
+   "heading_path": "dsh-reakit > ✨ Features",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ferrisching/dsh-reakit/blob/5ac2bfe0e8f642847cb0da9d2a74faa809121c82/README.md#features",
+   "citation_status": "pinned_commit",
+   "commit_sha": "5ac2bfe0e8f642847cb0da9d2a74faa809121c82",
+   "readme_sha256": "8aa6685f5e835ba8ab20be8f01192636b17039e892d46df93d9fe3b184c48f55",
+   "readme_path": "README.md",
+   "quote": "- **Bring your own REA** — if REA is already installed globally, one click detects it and switches the plugin to that copy instead of provisioning a managed runtime; switching back is just as easy\n- **Zero path configuration** — the first start provisions pinned Node 24.22.1 and REA 6.9.0 from official sources with a fully locked dependency graph. No global `npm i -g rea-agents`, and your system Node, shell `PATH` and user `npmrc` are never touched\n- **Automatic tool selection** — the newest user message is classified by a cheap fixed model, and only the relevant tool families are exposed. Core families stay on by default; mobile and web families open when the task calls for them\n- **Full catalogue, scoped on demand** — all 255 tools stay registered, including capabilities that still need an external analyzer. Per-step visibility keeps model requests small without ever uninstalling tools\n- **Seamless scope changes** — switching off / manual / auto or changing families applies to the next model step without reconnecting REA, even during a tool call\n- **Off until you switch it on** — installing registers the plugin and the switch, but REA stays off and nothing is downloaded; the first activation prepares the runtime\n- **One switch, two places** — the composer button and the settings switch drive the same host-accepted state; the UI never keeps an optimistic local copy, and updates propagate across windows\n- **Live status dot** — off, ready, running a tool call (pulsing), just finished (one-shot ring), starting, failed, unknown. Sub-second calls still leave a visible ring\n- **Call-aware safety** — disabling REA while a tool call is in flight is refused by the UI *and* by the host, so a running analysis is never cut in half\n- **On-demand setup instead of a wall of toggles** — one collapsed section, one copyable AI setup prompt that targets this installed instance, and nothing installs itself\n- **Honest dependency hints** — a missing analyzer is reported only when a real REA call fails with a reviewed structured code; a later successful call clears it. Optional dependencies are shown only for the current version and visible families\n- **Supported upgrades** — an explicit update check reads official metadata, prepares a candidate in isolation, verifies the whole lock, publishes atomically, and upgrades forward only\n- **Bilingual UI** — English",
+   "full_chars": 2379,
+   "sent_chars": 2379,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "mymde/deepseek-mate",
+   "chunk_id": "md_cap512-c41b5fc605bd898e",
+   "heading_path": "希可儿 · deepseek-mate > Requirements",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/mymde/deepseek-mate/blob/HEAD/README.md#requirements",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9c4b9a81593bf0d1c784b42b8b2e42d5448bd1a44684e483bc3ed3d81ad351e7",
+   "readme_path": "README.md",
+   "quote": "## Requirements\n\n- **DeepSeek Harness** — the official Desktop app (recommended) or `dsh web`, version `0.2.1` or newer.\n- **OS** — Windows 10/11, macOS, or Linux (X11). Desktop mode has the best window tracking on Windows; see [Desktop mode](#desktop-mode).\n- **Node.js 22+** only if you build from source or run the test suite. Installing the plugin needs no toolchain.\n- No Unity, no Blender, no separate application. Desktop mode downloads its own Electron runtime on first use (or reuses one you already have).\n\n## Installation\n\n### Install sources\n\nThe **添加插件 (Add plugin)** dialog accepts three kinds of source:\n\n| Source                | Example                                                                                    | Notes                                       |\n| --------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |\n| npm package name      | `dsh-plugin-whale-mate@0.6.3`                                                              | published on npm as `dsh-plugin-whale-mate` |\n| GitHub repository URL | `https://github.com/mymde/deepseek-mate.git#v0.6.3` or `github:mymde/deepseek-mate#v0.6.3` | this repository, pinned to a tag            |\n| absolute local path   | `/absolute/path/to/deepseek-mate` or a `.tgz`                                              | offline installs and development            |\n\nAll three forms work. Pin a version or a tag (`@0.6.3`, `#v0.6.3`) so that reinstalling is reproducible.\n\n### DeepSeek Harness Web (`dsh web`)\n\n```sh\n# from npm\ndsh plugin --profile web add dsh-plugin-whale-mate@0.6.3\n\n# from GitHub, pinned to the release tag\ndsh plugin --profile web add github:mymde/deepseek-mate#v0.6.3\n\n# or a local directory / tarball\ndsh plugin --profile web add /absolute/path/to/deepseek-mate\ndsh plugin --profile web add /absolute/path/to/dsh-plugin-whale-mate-0.6.3.tgz\n```\n\nRestart `dsh web` and open the page. 希可儿 sits on the top edge of the chat input box.\n\n",
+   "full_chars": 2034,
+   "sent_chars": 2034,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "ricardochen1996/dsh-browser-use",
+   "chunk_id": "md_cap512-d2ce395052f270dc",
+   "heading_path": "@ricardochen1996/dsh-browser-use > 3. Install > From npm",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ricardochen1996/dsh-browser-use/blob/HEAD/README.md#from-npm",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ed5dd18eda7f54904c05d0c247e2e0430299c202fea04ad3b0fdf75a567832ac",
+   "readme_path": "README.md",
+   "quote": "### From npm\n\nRequires Node.js `^22.19.0 || >=24.0.0`, DSH and Chrome/Chromium. **Nothing else has to be installed by hand.** DSH ships a Python 3.12 runtime for its own document tools, and the plugin builds its environment with that interpreter — or with any other Python 3.12+ on the machine, or with [`uv`](https://docs.astral.sh/uv/getting-started/installation/) when the machine has neither.\n\n```bash\ndsh plugin --profile desktop add @ricardochen1996/dsh-browser-use\n```\n\nRestart DSH. On its first load the plugin installs the engine it bundles into its own environment (`<plugin>/.venv`). It creates a virtualenv with the Python it found, then `pip` installs `vendor/requirements.txt` — the sidecar's runtime dependencies, pinned by version and by the hash of every artifact in `uv.lock` — and finally the engine wheel the package carries, from disk. A first install downloads about **1.3 MB** of wheels and takes a few seconds; when the machine has no Python 3.12+ it falls back to `uv sync --frozen` instead, which additionally fetches Python 3.12 (about 25 MB). The log says when it starts and when the engine is ready, browser tools wait for a running install, and `browser_doctor` shows how far it got. Later loads only check that the engine imports. Each plugin version builds its own environment, so an upgrade installs again. Behind a proxy, set `HTTPS_PROXY` in the environment DSH runs in.\n\n**Updates from the page:** once installed, the bundle's page under **Sidebar → Plugins** grows a **Check for updates** control beside Uninstall. It asks the Market's public update API (`dshmarket`'s `UPDATE-API-V1`) about the newest npm release, turns into **Update to vX.Y.Z** when one is published, follows the install's progress, and reports the outcome — a UI refresh, a DSH restart, a refusal such as a running agent, or the release-age hold the retry can force past. A Host that does not mount the Market has no such routes, and the control simply stays hidden; `dsh plugin --profile desktop add @ricardochen1996/dsh-browser-use@latest` remains the no-Market path.\n\n",
+   "full_chars": 2079,
+   "sent_chars": 2079,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "27painter/dsh-sw-cad",
+   "chunk_id": "md_cap512-a719340fbb148d5d",
+   "heading_path": "dsh-sw-cad > Install > 1. As a dsh plugin (recommended)",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/27painter/dsh-sw-cad/blob/5038955a5d7e6c20ece9a168c5014d677aac7e1c/README.md#1-as-a-dsh-plugin-recommended",
+   "citation_status": "pinned_commit",
+   "commit_sha": "5038955a5d7e6c20ece9a168c5014d677aac7e1c",
+   "readme_sha256": "e10ecdcb1814256508a5973a39fe65954bbed8ffd896c0b3edc72f3ddf79dca8",
+   "readme_path": "README.md",
+   "quote": "### 1. As a dsh plugin (recommended)\n\n```bash\ndsh plugin --profile web add dsh-sw-cad\n```\n\nThat is the whole install. `package.json` declares `dsh.bundle.patch`, so dsh picks up this\nrepository's `cordis.patch.yml`, which inserts one row: this package. The package is a real cordis\nplugin (`lib/index.js`), not a wrapper around a binary, so dsh imports it from the profile and\nnothing has to be on PATH.\n\nOn first load the plugin resolves its own paths, installs the pinned upstream servers if they are\nmissing (a few minutes, once), and then registers the two MCP clients with absolute paths. If the\ninstall cannot succeed it throws with the failing path and the command to re-run, instead of\nregistering rows that would fail silently. `SW_CAD_NO_AUTO_INSTALL=1` turns the automatic install off\nand surfaces the missing pieces as an error instead.\n\n### 2. npm, global (adds the CLI)\n\n```bash\nnpm install -g dsh-sw-cad\ndsh-sw-cad install\n```\n\nSame result, plus `dsh-sw-cad` on PATH for `doctor`, `where` and `serve` — useful when you want to\ncheck the install without booting dsh.\n\n",
+   "full_chars": 1082,
+   "sent_chars": 1082,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1817,
+  "prompt_tokens": 2492,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-5b8231c56f3b7b14",
+   "repo": "omdsh-plugins/omdsh-remdev",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ee8c680a3b95026a",
+   "repo": "nonefora11/dsh-genshin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-608c73b84e373947",
+   "repo": "JayYuen666/dsh-scrapling",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-508f039bb61e0c3d",
+   "repo": "weimingyu9312/DSHSwitch",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-df102fb6eb3e4a15",
+   "repo": "ALPDM00/dsh-theme-mls-desktop",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-494f1bf1335865df",
+   "repo": "nanwu98/dsh-hide-account-models",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ab4d80b67a8fed9b",
+   "repo": "ferrisching/dsh-reakit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-caecbac62e955d95",
+   "repo": "ricardochen1996/dsh-browser-use",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] ferrisching/dsh-reakit — dsh-reakit > ✨ Features\n- **Bring your own REA** — if REA is already installed globally, one click detects it and switches the plugin to that copy instead of provisioning a managed runtime; switching back is just as easy\n- **Zero path configuration** — the first start provisions pinned Node 24.22.1 and REA 6.9.0 from official sources with a fully locked dependency graph. No global `npm i -g rea-agents`, and your system Node, shell `PATH` and user `npmrc` are never touched\n- **Automatic tool selection** — the newest user message is classified by a cheap fixed model, and only the relevant tool families are exposed. Core families stay on by default; mobile and web families open when the task calls for them\n- **Full catalogue, scoped on demand** — all 255 tools stay registered, including capabilities that still need an external analyzer. Per-step visibility keeps model requests small without ever uninstalling tools\n- **Seamless scope changes** — switching off / manual / auto or changing families applies to the next model step without reconnecting REA, even during a tool call\n- **Off until you switch it on** — installing registers the plugin and the switch, but REA stays off and nothing is downloaded; the first activation prepares the runtime\n- **One switch, two places** — the composer button and the settings switch drive the same host-accepted state; the UI never keeps an optimistic local copy, and updates propagate across windows\n- **Live status dot** — off, ready, running a tool call (pulsing), just finished (one-shot ring), starting, failed, unknown. Sub-second calls still leave a visible ring\n- **Call-aware safety** — disabling REA while a tool call is in flight is refused by the UI *and* by the host, so a running analysis is never cut in half\n- **On-demand setup instead of a wall of toggles** — one collapsed section, one copyable AI setup prompt that targets this installed instance, and nothing installs itself\n- **Honest dependency hints** — a missing analyzer is reported only when a real REA call fails with a reviewed structured code; a later successful call clears it. Optional dependencies are shown only for the current version and visible families\n- **Supported upgrades** — an explicit update check reads official metadata, prepares a candidate in isolation, verifies the whole lock, publishes atomically, and upgrades forward only\n- **Bilingual UI** — English\n\n[2] mymde/deepseek-mate — 希可儿 · deepseek-mate > Requirements\n## Requirements\n\n- **DeepSeek Harness** — the official Desktop app (recommended) or `dsh web`, version `0.2.1` or newer.\n- **OS** — Windows 10/11, macOS, or Linux (X11). Desktop mode has the best window tracking on Windows; see [Desktop mode](#desktop-mode).\n- **Node.js 22+** only if you build from source or run the test suite. Installing the plugin needs no toolchain.\n- No Unity, no Blender, no separate application. Desktop mode downloads its own Electron runtime on first use (or reuses one you already have).\n\n## Installation\n\n### Install sources\n\nThe **添加插件 (Add plugin)** dialog accepts three kinds of source:\n\n| Source                | Example                                                                                    | Notes                                       |\n| --------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |\n| npm package name      | `dsh-plugin-whale-mate@0.6.3`                                                              | published on npm as `dsh-plugin-whale-mate` |\n| GitHub repository URL | `https://github.com/mymde/deepseek-mate.git#v0.6.3` or `github:mymde/deepseek-mate#v0.6.3` | this repository, pinned to a tag            |\n| absolute local path   | `/absolute/path/to/deepseek-mate` or a `.tgz`                                              | offline installs and development            |\n\nAll three forms work. Pin a version or a tag (`@0.6.3`, `#v0.6.3`) so that reinstalling is reproducible.\n\n### DeepSeek Harness Web (`dsh web`)\n\n```sh\n# from npm\ndsh plugin --profile web add dsh-plugin-whale-mate@0.6.3\n\n# from GitHub, pinned to the release tag\ndsh plugin --profile web add github:mymde/deepseek-mate#v0.6.3\n\n# or a local directory / tarball\ndsh plugin --profile web add /absolute/path/to/deepseek-mate\ndsh plugin --profile web add /absolute/path/to/dsh-plugin-whale-mate-0.6.3.tgz\n```\n\nRestart `dsh web` and open the page. 希可儿 sits on the top edge of the chat input box.\n\n\n\n[3] ricardochen1996/dsh-browser-use — @ricardochen1996/dsh-browser-use > 3. Install > From npm\n### From npm\n\nRequires Node.js `^22.19.0 || >=24.0.0`, DSH and Chrome/Chromium. **Nothing else has to be installed by hand.** DSH ships a Python 3.12 runtime for its own document tools, and the plugin builds its environment with that interpreter — or with any other Python 3.12+ on the machine, or with [`uv`](https://docs.astral.sh/uv/getting-started/installation/) when the machine has neither.\n\n```bash\ndsh plugin --profile desktop add @ricardochen1996/dsh-browser-use\n```\n\nRestart DSH. On its first load the plugin installs the engine it bundles into its own environment (`<plugin>/.venv`). It creates a virtualenv with the Python it found, then `pip` installs `vendor/requirements.txt` — the sidecar's runtime dependencies, pinned by version and by the hash of every artifact in `uv.lock` — and finally the engine wheel the package carries, from disk. A first install downloads about **1.3 MB** of wheels and takes a few seconds; when the machine has no Python 3.12+ it falls back to `uv sync --frozen` instead, which additionally fetches Python 3.12 (about 25 MB). The log says when it starts and when the engine is ready, browser tools wait for a running install, and `browser_doctor` shows how far it got. Later loads only check that the engine imports. Each plugin version builds its own environment, so an upgrade installs again. Behind a proxy, set `HTTPS_PROXY` in the environment DSH runs in.\n\n**Updates from the page:** once installed, the bundle's page under **Sidebar → Plugins** grows a **Check for updates** control beside Uninstall. It asks the Market's public update API (`dshmarket`'s `UPDATE-API-V1`) about the newest npm release, turns into **Update to vX.Y.Z** when one is published, follows the install's progress, and reports the outcome — a UI refresh, a DSH restart, a refusal such as a running agent, or the release-age hold the retry can force past. A Host that does not mount the Market has no such routes, and the control simply stays hidden; `dsh plugin --profile desktop add @ricardochen1996/dsh-browser-use@latest` remains the no-Market path.\n\n\n\n[4] 27painter/dsh-sw-cad — dsh-sw-cad > Install > 1. As a dsh plugin (recommended)\n### 1. As a dsh plugin (recommended)\n\n```bash\ndsh plugin --profile web add dsh-sw-cad\n```\n\nThat is the whole install. `package.json` declares `dsh.bundle.patch`, so dsh picks up this\nrepository's `cordis.patch.yml`, which inserts one row: this package. The package is a real cordis\nplugin (`lib/index.js`), not a wrapper around a binary, so dsh imports it from the profile and\nnothing has to be on PATH.\n\nOn first load the plugin resolves its own paths, installs the pinned upstream servers if they are\nmissing (a few minutes, once), and then registers the two MCP clients with absolute paths. If the\ninstall cannot succeed it throws with the failing path and the command to re-run, instead of\nregistering rows that would fail silently. `SW_CAD_NO_AUTO_INSTALL=1` turns the automatic install off\nand surfaces the missing pieces as an error instead.\n\n### 2. npm, global (adds the CLI)\n\n```bash\nnpm install -g dsh-sw-cad\ndsh-sw-cad install\n```\n\nSame result, plus `dsh-sw-cad` on PATH for `doctor`, `where` and `serve` — useful when you want to\ncheck the install without booting dsh.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Desktop profile, and it has to bring its own pinned Node runtime from official sources - no global npm installs, and my system Node, shell PATH and npmrc left exactly as they are, even if the first start downloads a few hundred megabytes.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2492
+ },
+ "generation": {
+  "text": "The **ferrisching/dsh-reakit** plugin satisfies the requirement for a Desktop profile that provisions a pinned Node runtime from official sources without touching global npm installs, system PATH, or npmrc, even if the first start downloads significant data [1]. Specifically:\n- It provisions pinned **Node 24.22.1** and **REA 6.9.0** from official sources with a fully locked dependency graph [1].\n- It explicitly states: \"No global `npm i -g rea-agents`, and your system Node, shell `PATH` and user `npmrc` are never touched\" [1].\n- The first activation prepares the runtime, which may involve downloading resources (implied by \"provisions\" and \"first start provisions\"), but the configuration ensures no external system modifications occur [1].\n\nThe **mymde/deepseek-mate** plugin does not explicitly state that it provisions a pinned Node runtime from official sources or guarantees that system Node, PATH, and npmrc are untouched during installation or first use [2]. It only requires **Node.js 22+** if building from source or running tests, and notes that installing the plugin needs no toolchain, but it does not confirm the isolation of system environment variables or the use of official pinned runtimes in the same way as dsh-reakit",
+  "raw_text": "The **ferrisching/dsh-reakit** plugin satisfies the requirement for a Desktop profile that provisions a pinned Node runtime from official sources without touching global npm installs, system PATH, or npmrc, even if the first start downloads significant data [1]. Specifically:\n- It provisions pinned **Node 24.22.1** and **REA 6.9.0** from official sources with a fully locked dependency graph [1].\n- It explicitly states: \"No global `npm i -g rea-agents`, and your system Node, shell `PATH` and user `npmrc` are never touched\" [1].\n- The first activation prepares the runtime, which may involve downloading resources (implied by \"provisions\" and \"first start provisions\"), but the configuration ensures no external system modifications occur [1].\n\nThe **mymde/deepseek-mate** plugin does not explicitly state that it provisions a pinned Node runtime from official sources or guarantees that system Node, PATH, and npmrc are untouched during installation or first use [2]. It only requires **Node.js 22+** if building from source or running tests, and notes that installing the plugin needs no toolchain, but it does not confirm the isolation of system environment variables or the use of official pinned runtimes in the same way as dsh-reakit",
+  "thinking": "",
+  "prompt_tokens": 2492,
+  "completion_tokens": 280,
+  "ttft_ms": 1213.86,
+  "generation_ms": 27730.51,
+  "decode_ms": 26516.64,
+  "tokens_per_sec": 10.56,
+  "tokens_per_sec_incl_prefill": 10.1,
+  "finish_reason": "length"
+ },
+ "answer": "The **ferrisching/dsh-reakit** plugin satisfies the requirement for a Desktop profile that provisions a pinned Node runtime from official sources without touching global npm installs, system PATH, or npmrc, even if the first start downloads significant data [1]. Specifically:\n- It provisions pinned **Node 24.22.1** and **REA 6.9.0** from official sources with a fully locked dependency graph [1].\n- It explicitly states: \"No global `npm i -g rea-agents`, and your system Node, shell `PATH` and user `npmrc` are never touched\" [1].\n- The first activation prepares the runtime, which may involve downloading resources (implied by \"provisions\" and \"first start provisions\"), but the configuration ensures no external system modifications occur [1].\n\nThe **mymde/deepseek-mate** plugin does not explicitly state that it provisions a pinned Node runtime from official sources or guarantees that system Node, PATH, and npmrc are untouched during installation or first use [2]. It only requires **Node.js 22+** if building from source or running tests, and notes that installing the plugin needs no toolchain, but it does not confirm the isolation of system environment variables or the use of official pinned runtimes in the same way as dsh-reakit",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "ferrisching/dsh-reakit",
+   "chunk_id": "md_cap512-40485f36ccf330e1",
+   "heading_path": "dsh-reakit > ✨ Features",
+   "url": "https://github.com/ferrisching/dsh-reakit/blob/5ac2bfe0e8f642847cb0da9d2a74faa809121c82/README.md#features",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "mymde/deepseek-mate",
+   "chunk_id": "md_cap512-c41b5fc605bd898e",
+   "heading_path": "希可儿 · deepseek-mate > Requirements",
+   "url": "https://github.com/mymde/deepseek-mate/blob/HEAD/README.md#requirements",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "ricardochen1996/dsh-browser-use",
+   "chunk_id": "md_cap512-d2ce395052f270dc",
+   "heading_path": "@ricardochen1996/dsh-browser-use > 3. Install > From npm",
+   "url": "https://github.com/ricardochen1996/dsh-browser-use/blob/HEAD/README.md#from-npm",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "27painter/dsh-sw-cad",
+   "chunk_id": "md_cap512-a719340fbb148d5d",
+   "heading_path": "dsh-sw-cad > Install > 1. As a dsh plugin (recommended)",
+   "url": "https://github.com/27painter/dsh-sw-cad/blob/5038955a5d7e6c20ece9a168c5014d677aac7e1c/README.md#1-as-a-dsh-plugin-recommended",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "ferrisching/dsh-reakit",
+    "chunk_id": "md_cap512-40485f36ccf330e1",
+    "heading_path": "dsh-reakit > ✨ Features",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/ferrisching/dsh-reakit/blob/5ac2bfe0e8f642847cb0da9d2a74faa809121c82/README.md#features"
+   },
+   {
+    "number": 2,
+    "repo": "mymde/deepseek-mate",
+    "chunk_id": "md_cap512-c41b5fc605bd898e",
+    "heading_path": "希可儿 · deepseek-mate > Requirements",
+    "citation_status": "head_only",
+    "url": "https://github.com/mymde/deepseek-mate/blob/HEAD/README.md#requirements"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "It only requires **Node.js 22+** if building from source or running tests, and notes that installing the plugin needs no toolchain, but it does not confirm the isolation of system environment variables or the use of official pinned runtimes"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 97.302,
+  "evidence_ms": 63.1,
+  "generation_ms": 27730.51,
+  "ttft_ms": 1213.86,
+  "end_to_end_ms": 27890.91,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:38:24Z",
+   "generation_ms": 27736.16,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:38:24Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:38:24Z"
+ }
+}

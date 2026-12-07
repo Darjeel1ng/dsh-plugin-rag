@@ -1,0 +1,531 @@
+{
+ "question_id": "q-beginner-032",
+ "task_type": null,
+ "subtype": null,
+ "question": "I installed dsh-plugin-adapter and now the boot screen says `Failed to load plugins` and mentions `settings.plugin.item` requiring options.id. What's wrong?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 101.683,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.953,
+    "encode_ms": 0.0,
+    "search_ms": 10.073
+   },
+   "dense": {
+    "retrieve_ms": 87.944,
+    "encode_ms": 65.147,
+    "search_ms": 22.5
+   },
+   "fusion_ms": 0.642,
+   "evidence_ms": 0.386,
+   "total_ms": 101.498
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "skepsun/dsh-engram",
+    "rrf_score": 0.206293706294,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1302d3dbdd21e5c3",
+     "md_cap512-3e7a57e78997f396"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "JackGuo0310/opencode2dsh",
+    "rrf_score": 0.20303030303,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4860659b45a63ba0"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "1624318455/dsh-plugin-adapter",
+    "rrf_score": 0.196428571429,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-277868836e283b8b",
+     "md_cap512-a85d601f0350f47c",
+     "md_cap512-52d9f7ce8fc484d3"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "caparisen/dsh-font",
+    "rrf_score": 0.1125,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-097283fb1317254c"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "ddldxiacan/dsh-freetap",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3a08acbe48e4e68b"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "FishBottle7/opencode2dsh",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b0a36a6f4f4b36d7"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "chinng-inta/dsh-web-search-searxng",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b2cb0edb4903d6b1"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "1624318455/dsh-plugin-tavily",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-662233aac0efccac"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Alail691/dsh-plugins-in-settings",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a2662313467346e0",
+     "md_cap512-f44e772fe93df1d5",
+     "md_cap512-d4acef7cddd8f2ce"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "stuarthu/dsh-hot-reload",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0d105fccc02dd564"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-52d9f7ce8fc484d3",
+   "heading_path": "(preamble)",
+   "repo_rank": 3,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a0a716f3b3c5e8b6df90b00a0d5b40330a257503",
+   "readme_sha256": "4c8902cfb814117159c5e55578162a58625b28c629799da62605df1b9012802b",
+   "readme_path": "README.md",
+   "quote": "<div align=\"center\">\n\n# dsh-plugin-adapter\n\n**Free OpenCode Zen models, natively inside DSH (DeepSeek Harness).**\n\nNo API key. No registration. No extra process.\n\n<div>\n  <a href=\"LICENSE\"></a>\n  <a href=\"https://github.com/awesome-dsh-plugin/awesome-dsh-plugin\"></a>\n  <a href=\"https://nodejs.org\"></a>\n  <a href=\"packages/plugin/test\"></a>\n  <a href=\"https://github.com/1624318455/dsh-plugin-adapter\"></a>\n  <a href=\"https://github.com/1624318455/dsh-plugin-adapter/commits/master\"></a>\n</div>\n\nEnglish | [简体中文](README.zh-CN.md)\n\n</div>\n\ndsh-plugin-adapter registers a native DSH `LlmAdapter` that streams directly from\n[OpenCode Zen](https://opencode.ai/zen)'s **anonymous free lane** — the same\nmodels OpenCode's own CLI uses without an account, served to your DSH model\npicker as a regular provider called `zen-free` (`opencode2dsh` stays\nregistered as a legacy alias so old sessions keep working).\n\nRequests leave your machine looking exactly like traffic from the OpenCode\nCLI (same user agent, same correlation headers), and the model catalog stays\nfresh through a three-tier fallback chain. There is nothing to log into and\nnothing to host.\n\n",
+   "full_chars": 1151,
+   "sent_chars": 1151,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-e15fa246e66d9047",
+   "heading_path": "dsh-plugin-adapter > Highlights",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#highlights",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a0a716f3b3c5e8b6df90b00a0d5b40330a257503",
+   "readme_sha256": "4c8902cfb814117159c5e55578162a58625b28c629799da62605df1b9012802b",
+   "readme_path": "README.md",
+   "quote": "## Highlights\n\n- **Zero credential, zero setup** — the anonymous lane needs no key; install, restart, chat\n- **Native adapter, no sidecar** — one npm package, no child process, no binary, no local port (the legacy Go sidecar is not part of the published package; see `legacy/`)\n- **CLI-identical disguise** — requests carry the OpenCode CLI user agent and its session/request/project header set, derived per conversation\n- **Selectable thinking levels** — reasoning-capable free models expose an effort picker in DSH's model selector (declared ladders where the model metadata provides them, Off/Minimal/Low/Medium/High otherwise); Off sends `reasoning_effort: \"none\"` upstream to actually stop thinking, and no selection keeps the provider default\n- **Live catalog with a fallback chain** — live upstream list ∩ free verdict (models.dev price 0, or a `-free` id the lane itself serves free), falling back to offline cache and a verified static list\n- **Self-healing** — fast startup retries, periodic refresh, and a written health snapshot for diagnostics\n- **Proper error surfaces** — upstream failures (rate limit, auth, timeout, transport) arrive in DSH as classified finish reasons, and retries stay owned by DSH\n\n",
+   "full_chars": 1219,
+   "sent_chars": 1219,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-cbec5ea0037da596",
+   "heading_path": "dsh-plugin-adapter > Install",
+   "repo_rank": 3,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#install",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a0a716f3b3c5e8b6df90b00a0d5b40330a257503",
+   "readme_sha256": "4c8902cfb814117159c5e55578162a58625b28c629799da62605df1b9012802b",
+   "readme_path": "README.md",
+   "quote": "## Install\n\n**From the plugin market** (recommended, once listed):\nin DSH open **Settings → Plugin Market**, search `dsh-plugin-adapter`,\none-click install.\n\n**From GitHub**:\n\n```sh\ndsh plugin --profile web add github:1624318455/dsh-plugin-adapter\n```\n\n**From npm**:\n\n```sh\ndsh plugin --profile web add @memef1f1y/dsh-plugin-adapter\n```\n\n**From source** (build the tarball yourself):\n\n```sh\ngit clone https://github.com/1624318455/dsh-plugin-adapter.git\ncd dsh-plugin-adapter/packages/plugin\npnpm install && pnpm pack\ndsh plugin --profile web add ./memef1f1y-dsh-plugin-adapter-<version>.tgz\n```\n\n**Verify**: restart `dsh web`, open the model picker, and pick a model from\nthe **zen-free** group.\n\nRequires DSH (DeepSeek Harness) with a web profile; Node.js ≥ 20 (already\npresent if DSH runs); outbound HTTPS to `opencode.ai` and `models.dev`.\n\n",
+   "full_chars": 845,
+   "sent_chars": 845,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-a85d601f0350f47c",
+   "heading_path": "dsh-plugin-adapter > Configuration",
+   "repo_rank": 3,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#configuration",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a0a716f3b3c5e8b6df90b00a0d5b40330a257503",
+   "readme_sha256": "4c8902cfb814117159c5e55578162a58625b28c629799da62605df1b9012802b",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nDefaults work out of the box. Override via the profile's `cordis.patch.yml`:\n\n```yaml\n- id: dsh-plugin-adapter\n  name: '@memef1f1y/dsh-plugin-adapter'\n  config:\n    mode: adapter        # adapter (default) | sidecar\n    providerId: zen-free\n    refreshSeconds: 300  # catalog refresh cadence\n```\n\n> **Upgrading from ≤ 0.3.x**: the plugin id changed from `opencode2dsh` to\n> `dsh-plugin-adapter` in 0.4.0. DSH attaches the config block to the plugin\n> by that id, so rename the `- id:` line in your live `cordis.patch.yml` in\n> the same step — otherwise the config (e.g. a pinned `gatewaySession`) is\n> silently dropped. The data directory moved with it (`~/.opencode2dsh` →\n> `~/.dsh-plugin-adapter`): the plugin copies the old one over on first\n> start and parks it as `~/.opencode2dsh.bak-<date>`, which you can delete\n> once the new setup works.\n\n",
+   "full_chars": 868,
+   "sent_chars": 868,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-021de6798ec69686",
+   "heading_path": "dsh-plugin-adapter > Configuration",
+   "repo_rank": 3,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#configuration",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a0a716f3b3c5e8b6df90b00a0d5b40330a257503",
+   "readme_sha256": "4c8902cfb814117159c5e55578162a58625b28c629799da62605df1b9012802b",
+   "readme_path": "README.md",
+   "quote": "| Option | Default | Description |\n| --- | --- | --- |\n| `mode` | `adapter` | `adapter`: native LlmAdapter streaming straight from Zen. `sidecar`: legacy local-agent mode, not bundled — build the agent from `legacy/agent` and pass `agentPath`. |\n| `providerId` | `zen-free` | Provider name shown in DSH (`opencode2dsh` stays registered as a legacy alias). |\n| `refreshSeconds` | `300` | Live catalog refresh interval. Pricing metadata refreshes every 24 h. |\n| `gatewaySession` | — | Fixed session id sent as `x-opencode-session` for every request. **Leave unset unless you need the escape hatch**: the Zen free lane meters its quota per *session id*, so a pinned id makes every conversation share one bucket (one 429 then breaks the whole app until the id changes). Unpinned, the adapter derives a canonical id per conversation from its first user turn — stable across turns, distinct per conversation, so each conversation gets its own quota pool. Escape hatch for a conversation stuck on a sick upstream replica: pin a live OpenCode CLI session id here and restart DSH. |\n| `watchdog.firstEventMs` | `60000` | Time-to-first-token budget. The Zen lane holds the response head back until the upstream emits its first token, so this window is about a slow first answer, not a dead exit. |\n| `watchdog.reasoningFirstEventMs` | `90000` | Same budget for reasoning models (they compose longer before the first token). |\n| `watchdog.bodyIdleMs` | `120000` | Body-silence budget after content started flowing (300 s for Responses models). |\n| `contextWindow` | — | Cap for the context window the adapter advertises to DSH (tokens). DSH compacts against the window the provider reports, and the free models declare **1,000,000** — so a long session never compacts and every turn re-sends the whole growing surface (measured: 404 K surface tokens, 205 K read back from the prompt cache per step). Capping it (e.g. `262144`, the free lane's real window) makes DSH compact earlier: smaller prompts, faster first token, less quota burnt. Unset = advertise the model's own window. **The advertised output limit follows this window**: it is `min(model limit,",
+   "full_chars": 2146,
+   "sent_chars": 2146,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-f20b157a5a7b563c",
+   "heading_path": "dsh-plugin-adapter > Development",
+   "repo_rank": 3,
+   "repo_slot": 10,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#development",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a0a716f3b3c5e8b6df90b00a0d5b40330a257503",
+   "readme_sha256": "4c8902cfb814117159c5e55578162a58625b28c629799da62605df1b9012802b",
+   "readme_path": "README.md",
+   "quote": "## Development\n\n```sh\ngit clone https://github.com/1624318455/dsh-plugin-adapter.git\ncd dsh-plugin-adapter/packages/plugin\npnpm install\npnpm typecheck && pnpm test\npnpm build                    # bundle to lib/\n```\n\nThe legacy Go sidecar lives in `legacy/agent` (`go test ./...`). Architecture\nnotes and the porting record live in `docs/`.\n\nReleasing: push a `v*` tag (the tag must equal the `version` in\n`packages/plugin/package.json`). The `publish` workflow tests on Node 22/24 and\nthen publishes `packages/plugin` to npm with provenance through npm's Trusted\nPublisher (GitHub Actions OIDC, no long-lived token). Locally, `pnpm pack` in\n`packages/plugin` still works (prepack builds and syncs the docs).\n\n",
+   "full_chars": 709,
+   "sent_chars": 709,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 12,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "1624318455/dsh-plugin-adapter"
+  ],
+  "expanded_from_readme": 9,
+  "unique_after_dedupe": 12,
+  "selected": 6,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 6,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "1624318455/dsh-plugin-adapter"
+  ],
+  "sent_tokens": 1870,
+  "prompt_tokens": 2578,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-abab41b0df3cdd1e",
+   "repo": "1624318455/dsh-plugin-adapter",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4bd2b37424601fb1",
+   "repo": "1624318455/dsh-plugin-adapter",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8a5e68f8f99728cf",
+   "repo": "1624318455/dsh-plugin-adapter",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-277868836e283b8b",
+   "repo": "1624318455/dsh-plugin-adapter",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d49c009b047fa4ea",
+   "repo": "1624318455/dsh-plugin-adapter",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1c12ba78911c3ca2",
+   "repo": "1624318455/dsh-plugin-adapter",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] 1624318455/dsh-plugin-adapter — (preamble)\n<div align=\"center\">\n\n# dsh-plugin-adapter\n\n**Free OpenCode Zen models, natively inside DSH (DeepSeek Harness).**\n\nNo API key. No registration. No extra process.\n\n<div>\n  <a href=\"LICENSE\"></a>\n  <a href=\"https://github.com/awesome-dsh-plugin/awesome-dsh-plugin\"></a>\n  <a href=\"https://nodejs.org\"></a>\n  <a href=\"packages/plugin/test\"></a>\n  <a href=\"https://github.com/1624318455/dsh-plugin-adapter\"></a>\n  <a href=\"https://github.com/1624318455/dsh-plugin-adapter/commits/master\"></a>\n</div>\n\nEnglish | [简体中文](README.zh-CN.md)\n\n</div>\n\ndsh-plugin-adapter registers a native DSH `LlmAdapter` that streams directly from\n[OpenCode Zen](https://opencode.ai/zen)'s **anonymous free lane** — the same\nmodels OpenCode's own CLI uses without an account, served to your DSH model\npicker as a regular provider called `zen-free` (`opencode2dsh` stays\nregistered as a legacy alias so old sessions keep working).\n\nRequests leave your machine looking exactly like traffic from the OpenCode\nCLI (same user agent, same correlation headers), and the model catalog stays\nfresh through a three-tier fallback chain. There is nothing to log into and\nnothing to host.\n\n\n\n[2] 1624318455/dsh-plugin-adapter — dsh-plugin-adapter > Highlights\n## Highlights\n\n- **Zero credential, zero setup** — the anonymous lane needs no key; install, restart, chat\n- **Native adapter, no sidecar** — one npm package, no child process, no binary, no local port (the legacy Go sidecar is not part of the published package; see `legacy/`)\n- **CLI-identical disguise** — requests carry the OpenCode CLI user agent and its session/request/project header set, derived per conversation\n- **Selectable thinking levels** — reasoning-capable free models expose an effort picker in DSH's model selector (declared ladders where the model metadata provides them, Off/Minimal/Low/Medium/High otherwise); Off sends `reasoning_effort: \"none\"` upstream to actually stop thinking, and no selection keeps the provider default\n- **Live catalog with a fallback chain** — live upstream list ∩ free verdict (models.dev price 0, or a `-free` id the lane itself serves free), falling back to offline cache and a verified static list\n- **Self-healing** — fast startup retries, periodic refresh, and a written health snapshot for diagnostics\n- **Proper error surfaces** — upstream failures (rate limit, auth, timeout, transport) arrive in DSH as classified finish reasons, and retries stay owned by DSH\n\n\n\n[3] 1624318455/dsh-plugin-adapter — dsh-plugin-adapter > Install\n## Install\n\n**From the plugin market** (recommended, once listed):\nin DSH open **Settings → Plugin Market**, search `dsh-plugin-adapter`,\none-click install.\n\n**From GitHub**:\n\n```sh\ndsh plugin --profile web add github:1624318455/dsh-plugin-adapter\n```\n\n**From npm**:\n\n```sh\ndsh plugin --profile web add @memef1f1y/dsh-plugin-adapter\n```\n\n**From source** (build the tarball yourself):\n\n```sh\ngit clone https://github.com/1624318455/dsh-plugin-adapter.git\ncd dsh-plugin-adapter/packages/plugin\npnpm install && pnpm pack\ndsh plugin --profile web add ./memef1f1y-dsh-plugin-adapter-<version>.tgz\n```\n\n**Verify**: restart `dsh web`, open the model picker, and pick a model from\nthe **zen-free** group.\n\nRequires DSH (DeepSeek Harness) with a web profile; Node.js ≥ 20 (already\npresent if DSH runs); outbound HTTPS to `opencode.ai` and `models.dev`.\n\n\n\n[4] 1624318455/dsh-plugin-adapter — dsh-plugin-adapter > Configuration\n## Configuration\n\nDefaults work out of the box. Override via the profile's `cordis.patch.yml`:\n\n```yaml\n- id: dsh-plugin-adapter\n  name: '@memef1f1y/dsh-plugin-adapter'\n  config:\n    mode: adapter        # adapter (default) | sidecar\n    providerId: zen-free\n    refreshSeconds: 300  # catalog refresh cadence\n```\n\n> **Upgrading from ≤ 0.3.x**: the plugin id changed from `opencode2dsh` to\n> `dsh-plugin-adapter` in 0.4.0. DSH attaches the config block to the plugin\n> by that id, so rename the `- id:` line in your live `cordis.patch.yml` in\n> the same step — otherwise the config (e.g. a pinned `gatewaySession`) is\n> silently dropped. The data directory moved with it (`~/.opencode2dsh` →\n> `~/.dsh-plugin-adapter`): the plugin copies the old one over on first\n> start and parks it as `~/.opencode2dsh.bak-<date>`, which you can delete\n> once the new setup works.\n\n\n\n[5] 1624318455/dsh-plugin-adapter — dsh-plugin-adapter > Configuration\n| Option | Default | Description |\n| --- | --- | --- |\n| `mode` | `adapter` | `adapter`: native LlmAdapter streaming straight from Zen. `sidecar`: legacy local-agent mode, not bundled — build the agent from `legacy/agent` and pass `agentPath`. |\n| `providerId` | `zen-free` | Provider name shown in DSH (`opencode2dsh` stays registered as a legacy alias). |\n| `refreshSeconds` | `300` | Live catalog refresh interval. Pricing metadata refreshes every 24 h. |\n| `gatewaySession` | — | Fixed session id sent as `x-opencode-session` for every request. **Leave unset unless you need the escape hatch**: the Zen free lane meters its quota per *session id*, so a pinned id makes every conversation share one bucket (one 429 then breaks the whole app until the id changes). Unpinned, the adapter derives a canonical id per conversation from its first user turn — stable across turns, distinct per conversation, so each conversation gets its own quota pool. Escape hatch for a conversation stuck on a sick upstream replica: pin a live OpenCode CLI session id here and restart DSH. |\n| `watchdog.firstEventMs` | `60000` | Time-to-first-token budget. The Zen lane holds the response head back until the upstream emits its first token, so this window is about a slow first answer, not a dead exit. |\n| `watchdog.reasoningFirstEventMs` | `90000` | Same budget for reasoning models (they compose longer before the first token). |\n| `watchdog.bodyIdleMs` | `120000` | Body-silence budget after content started flowing (300 s for Responses models). |\n| `contextWindow` | — | Cap for the context window the adapter advertises to DSH (tokens). DSH compacts against the window the provider reports, and the free models declare **1,000,000** — so a long session never compacts and every turn re-sends the whole growing surface (measured: 404 K surface tokens, 205 K read back from the prompt cache per step). Capping it (e.g. `262144`, the free lane's real window) makes DSH compact earlier: smaller prompts, faster first token, less quota burnt. Unset = advertise the model's own window. **The advertised output limit follows this window**: it is `min(model limit,\n\n[6] 1624318455/dsh-plugin-adapter — dsh-plugin-adapter > Development\n## Development\n\n```sh\ngit clone https://github.com/1624318455/dsh-plugin-adapter.git\ncd dsh-plugin-adapter/packages/plugin\npnpm install\npnpm typecheck && pnpm test\npnpm build                    # bundle to lib/\n```\n\nThe legacy Go sidecar lives in `legacy/agent` (`go test ./...`). Architecture\nnotes and the porting record live in `docs/`.\n\nReleasing: push a `v*` tag (the tag must equal the `version` in\n`packages/plugin/package.json`). The `publish` workflow tests on Node 22/24 and\nthen publishes `packages/plugin` to npm with provenance through npm's Trusted\nPublisher (GitHub Actions OIDC, no long-lived token). Locally, `pnpm pack` in\n`packages/plugin` still works (prepack builds and syncs the docs).\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I installed dsh-plugin-adapter and now the boot screen says `Failed to load plugins` and mentions `settings.plugin.item` requiring options.id. What's wrong?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2578
+ },
+ "generation": {
+  "text": "The error `Failed to load plugins` combined with a requirement for `settings.plugin.item` and `options.id` indicates a configuration mismatch where the plugin's ID in your `cordis.patch.yml` does not match the ID expected by the current plugin version.\n\nAccording to the documentation, the plugin ID changed from `opencode2dsh` to `dsh-plugin-adapter` in version 0.4.0 [4]. If you are upgrading from version 0.3.x or earlier, your `cordis.patch.yml` likely still contains the old ID `opencode2dsh`. DSH attaches the configuration block to the plugin by its ID, so if the ID is incorrect, the configuration (including any pinned `gatewaySession`) is silently dropped, leading to the load failure [4].\n\nTo fix this, you must update the `- id:` line in your `cordis.patch.yml` file to `dsh-plugin-adapter` [4]. The data directory also moved from `~/.opencode2dsh` to `~/.dsh-plugin-adapter`; the plugin automatically copies the old data directory over on the first start and renames it to `~/.opencode2dsh.bak-<date>`, so you do not need to manually move files [4].\n\nThe current evidence does not state the specific error message format",
+  "raw_text": "The error `Failed to load plugins` combined with a requirement for `settings.plugin.item` and `options.id` indicates a configuration mismatch where the plugin's ID in your `cordis.patch.yml` does not match the ID expected by the current plugin version.\n\nAccording to the documentation, the plugin ID changed from `opencode2dsh` to `dsh-plugin-adapter` in version 0.4.0 [4]. If you are upgrading from version 0.3.x or earlier, your `cordis.patch.yml` likely still contains the old ID `opencode2dsh`. DSH attaches the configuration block to the plugin by its ID, so if the ID is incorrect, the configuration (including any pinned `gatewaySession`) is silently dropped, leading to the load failure [4].\n\nTo fix this, you must update the `- id:` line in your `cordis.patch.yml` file to `dsh-plugin-adapter` [4]. The data directory also moved from `~/.opencode2dsh` to `~/.dsh-plugin-adapter`; the plugin automatically copies the old data directory over on the first start and renames it to `~/.opencode2dsh.bak-<date>`, so you do not need to manually move files [4].\n\nThe current evidence does not state the specific error message format",
+  "thinking": "",
+  "prompt_tokens": 2578,
+  "completion_tokens": 280,
+  "ttft_ms": 1272.26,
+  "generation_ms": 28024.39,
+  "decode_ms": 26752.13,
+  "tokens_per_sec": 10.47,
+  "tokens_per_sec_incl_prefill": 9.99,
+  "finish_reason": "length"
+ },
+ "answer": "The error `Failed to load plugins` combined with a requirement for `settings.plugin.item` and `options.id` indicates a configuration mismatch where the plugin's ID in your `cordis.patch.yml` does not match the ID expected by the current plugin version.\n\nAccording to the documentation, the plugin ID changed from `opencode2dsh` to `dsh-plugin-adapter` in version 0.4.0 [4]. If you are upgrading from version 0.3.x or earlier, your `cordis.patch.yml` likely still contains the old ID `opencode2dsh`. DSH attaches the configuration block to the plugin by its ID, so if the ID is incorrect, the configuration (including any pinned `gatewaySession`) is silently dropped, leading to the load failure [4].\n\nTo fix this, you must update the `- id:` line in your `cordis.patch.yml` file to `dsh-plugin-adapter` [4]. The data directory also moved from `~/.opencode2dsh` to `~/.dsh-plugin-adapter`; the plugin automatically copies the old data directory over on the first start and renames it to `~/.opencode2dsh.bak-<date>`, so you do not need to manually move files [4].\n\nThe current evidence does not state the specific error message format",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-52d9f7ce8fc484d3",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-e15fa246e66d9047",
+   "heading_path": "dsh-plugin-adapter > Highlights",
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#highlights",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-cbec5ea0037da596",
+   "heading_path": "dsh-plugin-adapter > Install",
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#install",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-a85d601f0350f47c",
+   "heading_path": "dsh-plugin-adapter > Configuration",
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#configuration",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-021de6798ec69686",
+   "heading_path": "dsh-plugin-adapter > Configuration",
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#configuration",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 6,
+   "repo": "1624318455/dsh-plugin-adapter",
+   "chunk_id": "md_cap512-f20b157a5a7b563c",
+   "heading_path": "dsh-plugin-adapter > Development",
+   "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#development",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "1624318455/dsh-plugin-adapter",
+    "chunk_id": "md_cap512-a85d601f0350f47c",
+    "heading_path": "dsh-plugin-adapter > Configuration",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/1624318455/dsh-plugin-adapter/blob/a0a716f3b3c5e8b6df90b00a0d5b40330a257503/README.md#configuration"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ],
+  "uncited_claims": [
+   "The error `Failed to load plugins` combined with a requirement for `settings.plugin.item` and `options.id` indicates a configuration mismatch where the plugin's ID in your `cordis.patch.yml` does not match the ID expected by the current plu",
+   "If you are upgrading from version 0.3.x or earlier, your `cordis.patch.yml` likely still contains the old ID `opencode2dsh`.",
+   "The data directory also moved from `~/.opencode2dsh` to `~/.dsh-plugin-adapter`;",
+   "The current evidence does not state the specific error message format"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 8,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 101.683,
+  "evidence_ms": 57.4,
+  "generation_ms": 28024.39,
+  "ttft_ms": 1272.26,
+  "end_to_end_ms": 28183.47,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:21:15Z",
+   "generation_ms": 28030.08,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:21:15Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:21:15Z"
+ }
+}

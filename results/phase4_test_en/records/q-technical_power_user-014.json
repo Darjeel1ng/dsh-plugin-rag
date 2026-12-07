@@ -1,0 +1,500 @@
+{
+ "question_id": "q-technical_power_user-014",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want to reach my local harness from my phone while I am on cellular, with a password and paired devices in front of it, and the harness must not already be listening on 0.0.0.0 when it starts.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 98.032,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.457,
+    "encode_ms": 0.0,
+    "search_ms": 10.078
+   },
+   "dense": {
+    "retrieve_ms": 84.899,
+    "encode_ms": 63.925,
+    "search_ms": 21.079
+   },
+   "fusion_ms": 0.388,
+   "evidence_ms": 0.197,
+   "total_ms": 97.942
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "sorsama/deepseek-harness-relay",
+    "rrf_score": 0.198863636364,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bf0662194cc4c2ea",
+     "md_cap512-5619628469b718a1",
+     "md_cap512-c86f43c6316b419f"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "1731988818/dsh-lan-remote",
+    "rrf_score": 0.151923076923,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2ba7cbda100c9fb4",
+     "md_cap512-e7cdf096854b692f"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "Aztech-Lab/dsh-3301",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dc3a1e1349db2897",
+     "md_cap512-4d3d152680bcdef8"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "kjx-talesofai/dsh-plugin-tailscale-remote",
+    "rrf_score": 0.12380952381,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a4b87e13683c6b6d",
+     "md_cap512-639fdc60dd1379fc",
+     "md_cap512-ac4b83c36d40c76e"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "ChenYichener/dsh-notify",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-64d5cc974ca95f10"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "sunrulin123/dsh-community-web-ui",
+    "rrf_score": 0.107834507042,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-11d5620c0ad9e891",
+     "md_cap512-aeae9ad98b4fac29",
+     "md_cap512-b78a15e76cc43a5a"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "aliezsq/dsh-aug-remote",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b120c326e1c6a70b",
+     "md_cap512-465f71b055ae0d43",
+     "md_cap512-a2bb56e7c2aacec0"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "daetz-coder/dsh-multi-chat",
+    "rrf_score": 0.098136284217,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a549e7b5054cf6a0"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "flupke91/dsh-phone-control",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-08dd59ccaf23a020",
+     "md_cap512-21b26fa63f63abfe"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "donoteatme/dsh-local-link",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-47e2d72089c5343d",
+     "md_cap512-94e210b6af48868b",
+     "md_cap512-ca466e684b72d6fb"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "sorsama/deepseek-harness-relay",
+   "chunk_id": "md_cap512-bf0662194cc4c2ea",
+   "heading_path": "dsh-relay > Quick start",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sorsama/deepseek-harness-relay/blob/HEAD/README.md#quick-start",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3bdbe22f23f6ad611865bd7d50cb954c58f2446cd4b7518f30ca715baba80b3a",
+   "readme_path": "README.md",
+   "quote": "## Quick start\n\nNew to this? [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md) walks through every step with `npx @deepseek-ai/dsh web`, including what you'll see along the way.\n\n1. **Remove the LAN patch if you have one.** If `~/.dsh/profiles/web/cordis.patch.yml` binds the harness to `0.0.0.0`, delete that row. The relay won't start in front of a harness that's already open to the network.\n\n2. **Start the harness.** When the plugin is installed and enabled, the harness prints the relay's address as it starts. In the desktop app, quit and reopen it after enabling the plugin.\n\n3. **Set a password.** On the machine running the harness, open `https://127.0.0.1:3443/relay/password`. Until a password exists, this page only works from that machine, so nobody on your network can claim the relay first.\n\n4. **Pair your phone.** Still on that machine, open `https://127.0.0.1:3443/relay/pair` — or press **Relay** at the sidebar foot. Scan the QR code with your phone, or open the same path on the phone and type the code. Give the device a name, and it shows up under `/relay/devices`.\n\n   The QR names an address your phone can reach, not loopback. A machine with a virtual-machine adapter, a VPN, or two network cards has several addresses, and the page lists them: pick the one your phone is on, then scan. Until you do, the QR uses the best guess. Each choice reads as `<adapter> — <numeric IP>` — for example `Wi-Fi — 192.168.1.122` or `Tailscale — 100.121.55.94`. **Tailscale** is shown only when the address is verified to be Tailscale's own (inside `100.64.0.0/10` or `fd7a:115c:a1e0::/48`), never just because an adapter is named Tailscale. The list is read when the page loads, so connecting Tailscale or joining a network after the relay started appears on the next reload.\n\nNo `dsh` on your PATH? Every command works as `npx @deepseek-ai/dsh ...` instead.\n\n",
+   "full_chars": 1874,
+   "sent_chars": 1874,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "1731988818/dsh-lan-remote",
+   "chunk_id": "md_cap512-2ba7cbda100c9fb4",
+   "heading_path": "dsh-lan-remote",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/1731988818/dsh-lan-remote/blob/1c5f2b6cfbafb174e1ddfaea97e4e35ce077c91b/README.md#dsh-lan-remote",
+   "citation_status": "pinned_commit",
+   "commit_sha": "1c5f2b6cfbafb174e1ddfaea97e4e35ce077c91b",
+   "readme_sha256": "b0340ffa58129d0c66780eb6ef37bd49ee677d4a687dd6b18faa10e9e742a69b",
+   "readme_path": "README.md",
+   "quote": "# dsh-lan-remote\n\nExpose the running DeepSeek Harness web GUI to your LAN so a phone can drive **the same** session (not a second harness instance). With Tailscale on both machines it also works when the phone is on another network.\n\nEnglish | [中文](README.zh.md)\n\nThe desktop build binds its web server to `127.0.0.1` and rejects wildcard addresses such as `0.0.0.0`. This plugin leaves that binding alone and starts a reverse proxy on `0.0.0.0:<port>` that forwards to the host's loopback port, so the phone talks to the instance the desktop app is already using.\n\n## Features\n\n- Reverse proxy: LAN port → `127.0.0.1:<webServer.port>`, rewriting `Host` / `Origin` / `Referer` to pass the host's auth fence (WebSocket upgrades forwarded too).\n- Two URLs: the card shows both the LAN URL (same Wi-Fi) and the Tailscale URL (any network), each with its own copy button. The remote URL appears as soon as this machine is signed in to Tailscale.\n- Floating handset button: bottom-right of the page, draggable, remembers its position; opens a card showing the current URL, a copy button and a re-detect action.\n- Announcements: on start it writes a desktop file and shows a toast; email is optional (manual button or automatic on start).\n- Mail settings: fill in your own SMTP server, port, account, app password and recipient from the card. Stored under the plugin's `data/` directory (password encrypted with Windows DPAPI). **No preset account ships with the plugin.**\n- Status endpoints: `GET /dsh-lan-remote/api/status`, `GET/POST /dsh-lan-remote/api/mail`, `POST /dsh-lan-remote/api/mail/config`, `POST /dsh-lan-remote/api/restart`.\n\n",
+   "full_chars": 1635,
+   "sent_chars": 1635,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "Aztech-Lab/dsh-3301",
+   "chunk_id": "md_cap512-dc3a1e1349db2897",
+   "heading_path": "dsh-3301",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Aztech-Lab/dsh-3301/blob/09856b2fa4150546aa32d7508891ebbafe2923fd/README.md#dsh-3301",
+   "citation_status": "pinned_commit",
+   "commit_sha": "09856b2fa4150546aa32d7508891ebbafe2923fd",
+   "readme_sha256": "d78d7e6de9251cd9546955c9d1cd663a6a339b6cf2f26654eaf2f2162d12656e",
+   "readme_path": "README.md",
+   "quote": "# dsh-3301\n\n> Formerly published as `dsh-proxy`; the project and package are now `dsh-3301`.\n## Proxies your DeepSeek Harness (DSH) port to `http://<this-machine-ip>:3301` with added security, so you can access DSH from anywhere on the LAN — including your phone.\n\n> ~~⚠️ **DSH 1.1 only.** DeepSeek Harness **1.2** added a **local token verification**\n> that breaks this reverse-proxy approach (the proxy can no longer pass through\n> to the GUI). This project targets DSH **1.1**. If you're on 1.2+, a different\n> access method is required.~~\n>\n> ✅ **Updated:** that limitation is solved. The project now also ships as a **DSH plugin**\n> (identity `dsh-3301`) that works on current DSH — see\n> [Plugin form](#plugin-form-dsh-3301) below. The standalone proxy remains supported.\n\n**English** · [中文](./README.zh-CN.md)\n\nPassword-protected **reverse proxy** (HTTP + WebSocket) — and now also a DSH **plugin** (`dsh-3301`) — in front of a\n[DSH](https://github.com/deepseek-ai/dsh) Web GUI.\n\nDSH stays bound to `127.0.0.1` (loopback only, safe). This proxy binds to\n`0.0.0.0` so a phone on the LAN can reach it — behind a password. The plugin form starts with **no password**: set one, or leave the entry open. The plugin form starts with **no password**: set one, or leave the entry open. The plugin form starts with **no password**: set one, or leave the entry open.\n\n> **Zero-install dependencies** — the standalone CLI is pure Node built-ins and the plugin reuses packages DSH already ships. Cross-platform (macOS / Linux /\n> Windows × x86 / ARM) — verified on Windows; macOS/Linux follow from the platform branches in the code, but have not been tested on real hardware yet.\n\n",
+   "full_chars": 1676,
+   "sent_chars": 1676,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "kjx-talesofai/dsh-plugin-tailscale-remote",
+   "chunk_id": "md_cap512-a4b87e13683c6b6d",
+   "heading_path": "dsh-plugin-tailscale-remote > Why",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/kjx-talesofai/dsh-plugin-tailscale-remote/blob/HEAD/README.md#why",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4085783434ac1f3c936b11ca04de6ca7ecb374d8f24ae3de2752cf623c41fd04",
+   "readme_path": "README.md",
+   "quote": "## Why\n\nDSH's Web UI binds to loopback only, which is the right default — and it means your phone cannot reach it, ever. Tailscale already puts your devices on one virtual network, so the missing piece is small and specific: bridge that one loopback port to a **tailnet-only HTTPS origin with a real certificate**, and make it a switch you can turn off.\n\nThat is all this plugin is. It is intentionally narrow:\n\n- **No new listener, no `0.0.0.0`.** The harness keeps binding loopback; `tailscale serve` terminates TLS and proxies to it.\n- **No account, no relay, no telemetry.** Traffic stays inside your tailnet (WireGuard). The plugin never sends anything anywhere.\n- **No persistent token.** The launch link carries a per-process token that is never written to disk; the panel shows it only inside the authenticated UI.\n\n### How this relates to a native client\n\nA community-built Android app, **DeepSeek Harness Mobile**, exists for people who want a real client on the phone: it is a purpose-built app with its own lifecycle and session handling, and if a native phone experience is what you are after, use that.\n\nThis plugin deliberately takes the other trade. Nothing is installed on the phone beyond a browser tab, there is no account, no relay, and no second session store — but it only works while a desktop running DSH is awake and on the same tailnet. It is not a client; it is a thin bridge into the instance you already run.\n\n",
+   "full_chars": 1439,
+   "sent_chars": 1439,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 23,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 23,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1774,
+  "prompt_tokens": 2432,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-64d5cc974ca95f10",
+   "repo": "ChenYichener/dsh-notify",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-11d5620c0ad9e891",
+   "repo": "sunrulin123/dsh-community-web-ui",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b120c326e1c6a70b",
+   "repo": "aliezsq/dsh-aug-remote",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a549e7b5054cf6a0",
+   "repo": "daetz-coder/dsh-multi-chat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-08dd59ccaf23a020",
+   "repo": "flupke91/dsh-phone-control",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-47e2d72089c5343d",
+   "repo": "donoteatme/dsh-local-link",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5619628469b718a1",
+   "repo": "sorsama/deepseek-harness-relay",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e7cdf096854b692f",
+   "repo": "1731988818/dsh-lan-remote",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] sorsama/deepseek-harness-relay — dsh-relay > Quick start\n## Quick start\n\nNew to this? [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md) walks through every step with `npx @deepseek-ai/dsh web`, including what you'll see along the way.\n\n1. **Remove the LAN patch if you have one.** If `~/.dsh/profiles/web/cordis.patch.yml` binds the harness to `0.0.0.0`, delete that row. The relay won't start in front of a harness that's already open to the network.\n\n2. **Start the harness.** When the plugin is installed and enabled, the harness prints the relay's address as it starts. In the desktop app, quit and reopen it after enabling the plugin.\n\n3. **Set a password.** On the machine running the harness, open `https://127.0.0.1:3443/relay/password`. Until a password exists, this page only works from that machine, so nobody on your network can claim the relay first.\n\n4. **Pair your phone.** Still on that machine, open `https://127.0.0.1:3443/relay/pair` — or press **Relay** at the sidebar foot. Scan the QR code with your phone, or open the same path on the phone and type the code. Give the device a name, and it shows up under `/relay/devices`.\n\n   The QR names an address your phone can reach, not loopback. A machine with a virtual-machine adapter, a VPN, or two network cards has several addresses, and the page lists them: pick the one your phone is on, then scan. Until you do, the QR uses the best guess. Each choice reads as `<adapter> — <numeric IP>` — for example `Wi-Fi — 192.168.1.122` or `Tailscale — 100.121.55.94`. **Tailscale** is shown only when the address is verified to be Tailscale's own (inside `100.64.0.0/10` or `fd7a:115c:a1e0::/48`), never just because an adapter is named Tailscale. The list is read when the page loads, so connecting Tailscale or joining a network after the relay started appears on the next reload.\n\nNo `dsh` on your PATH? Every command works as `npx @deepseek-ai/dsh ...` instead.\n\n\n\n[2] 1731988818/dsh-lan-remote — dsh-lan-remote\n# dsh-lan-remote\n\nExpose the running DeepSeek Harness web GUI to your LAN so a phone can drive **the same** session (not a second harness instance). With Tailscale on both machines it also works when the phone is on another network.\n\nEnglish | [中文](README.zh.md)\n\nThe desktop build binds its web server to `127.0.0.1` and rejects wildcard addresses such as `0.0.0.0`. This plugin leaves that binding alone and starts a reverse proxy on `0.0.0.0:<port>` that forwards to the host's loopback port, so the phone talks to the instance the desktop app is already using.\n\n## Features\n\n- Reverse proxy: LAN port → `127.0.0.1:<webServer.port>`, rewriting `Host` / `Origin` / `Referer` to pass the host's auth fence (WebSocket upgrades forwarded too).\n- Two URLs: the card shows both the LAN URL (same Wi-Fi) and the Tailscale URL (any network), each with its own copy button. The remote URL appears as soon as this machine is signed in to Tailscale.\n- Floating handset button: bottom-right of the page, draggable, remembers its position; opens a card showing the current URL, a copy button and a re-detect action.\n- Announcements: on start it writes a desktop file and shows a toast; email is optional (manual button or automatic on start).\n- Mail settings: fill in your own SMTP server, port, account, app password and recipient from the card. Stored under the plugin's `data/` directory (password encrypted with Windows DPAPI). **No preset account ships with the plugin.**\n- Status endpoints: `GET /dsh-lan-remote/api/status`, `GET/POST /dsh-lan-remote/api/mail`, `POST /dsh-lan-remote/api/mail/config`, `POST /dsh-lan-remote/api/restart`.\n\n\n\n[3] Aztech-Lab/dsh-3301 — dsh-3301\n# dsh-3301\n\n> Formerly published as `dsh-proxy`; the project and package are now `dsh-3301`.\n## Proxies your DeepSeek Harness (DSH) port to `http://<this-machine-ip>:3301` with added security, so you can access DSH from anywhere on the LAN — including your phone.\n\n> ~~⚠️ **DSH 1.1 only.** DeepSeek Harness **1.2** added a **local token verification**\n> that breaks this reverse-proxy approach (the proxy can no longer pass through\n> to the GUI). This project targets DSH **1.1**. If you're on 1.2+, a different\n> access method is required.~~\n>\n> ✅ **Updated:** that limitation is solved. The project now also ships as a **DSH plugin**\n> (identity `dsh-3301`) that works on current DSH — see\n> [Plugin form](#plugin-form-dsh-3301) below. The standalone proxy remains supported.\n\n**English** · [中文](./README.zh-CN.md)\n\nPassword-protected **reverse proxy** (HTTP + WebSocket) — and now also a DSH **plugin** (`dsh-3301`) — in front of a\n[DSH](https://github.com/deepseek-ai/dsh) Web GUI.\n\nDSH stays bound to `127.0.0.1` (loopback only, safe). This proxy binds to\n`0.0.0.0` so a phone on the LAN can reach it — behind a password. The plugin form starts with **no password**: set one, or leave the entry open. The plugin form starts with **no password**: set one, or leave the entry open. The plugin form starts with **no password**: set one, or leave the entry open.\n\n> **Zero-install dependencies** — the standalone CLI is pure Node built-ins and the plugin reuses packages DSH already ships. Cross-platform (macOS / Linux /\n> Windows × x86 / ARM) — verified on Windows; macOS/Linux follow from the platform branches in the code, but have not been tested on real hardware yet.\n\n\n\n[4] kjx-talesofai/dsh-plugin-tailscale-remote — dsh-plugin-tailscale-remote > Why\n## Why\n\nDSH's Web UI binds to loopback only, which is the right default — and it means your phone cannot reach it, ever. Tailscale already puts your devices on one virtual network, so the missing piece is small and specific: bridge that one loopback port to a **tailnet-only HTTPS origin with a real certificate**, and make it a switch you can turn off.\n\nThat is all this plugin is. It is intentionally narrow:\n\n- **No new listener, no `0.0.0.0`.** The harness keeps binding loopback; `tailscale serve` terminates TLS and proxies to it.\n- **No account, no relay, no telemetry.** Traffic stays inside your tailnet (WireGuard). The plugin never sends anything anywhere.\n- **No persistent token.** The launch link carries a per-process token that is never written to disk; the panel shows it only inside the authenticated UI.\n\n### How this relates to a native client\n\nA community-built Android app, **DeepSeek Harness Mobile**, exists for people who want a real client on the phone: it is a purpose-built app with its own lifecycle and session handling, and if a native phone experience is what you are after, use that.\n\nThis plugin deliberately takes the other trade. Nothing is installed on the phone beyond a browser tab, there is no account, no relay, and no second session store — but it only works while a desktop running DSH is awake and on the same tailnet. It is not a client; it is a thin bridge into the instance you already run.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want to reach my local harness from my phone while I am on cellular, with a password and paired devices in front of it, and the harness must not already be listening on 0.0.0.0 when it starts.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2432
+ },
+ "generation": {
+  "text": "To reach your local harness from your phone on cellular with a password and paired devices, you must use the **dsh-lan-remote** plugin, as it is the only solution in the provided passages that supports cellular access via Tailscale while keeping the harness bound to loopback.\n\n**dsh-lan-remote** [2]\n- **Cellular Access:** It works when the phone is on another network (e.g., cellular) provided both the phone and the host machine are on Tailscale. It exposes the harness GUI to the LAN/Tailscale via a reverse proxy on `0.0.0.0:<port>` that forwards to the host's loopback port.\n- **Password:** It forwards the host's authentication fence, meaning the harness itself must be password-protected. The standalone CLI for **dsh-3301** [3] explicitly mentions setting a password, but **dsh-lan-remote** relies on the host's existing auth fence.\n- **Harness Binding:** It leaves the harness binding alone; the harness binds to `127.0.0.1` (loopback only), and the plugin starts the reverse proxy on `0.0.0.0`.\n- **Device Pairing:** It does not handle device pairing itself. You must pair devices on the host machine using",
+  "raw_text": "To reach your local harness from your phone on cellular with a password and paired devices, you must use the **dsh-lan-remote** plugin, as it is the only solution in the provided passages that supports cellular access via Tailscale while keeping the harness bound to loopback.\n\n**dsh-lan-remote** [2]\n- **Cellular Access:** It works when the phone is on another network (e.g., cellular) provided both the phone and the host machine are on Tailscale. It exposes the harness GUI to the LAN/Tailscale via a reverse proxy on `0.0.0.0:<port>` that forwards to the host's loopback port.\n- **Password:** It forwards the host's authentication fence, meaning the harness itself must be password-protected. The standalone CLI for **dsh-3301** [3] explicitly mentions setting a password, but **dsh-lan-remote** relies on the host's existing auth fence.\n- **Harness Binding:** It leaves the harness binding alone; the harness binds to `127.0.0.1` (loopback only), and the plugin starts the reverse proxy on `0.0.0.0`.\n- **Device Pairing:** It does not handle device pairing itself. You must pair devices on the host machine using",
+  "thinking": "",
+  "prompt_tokens": 2432,
+  "completion_tokens": 280,
+  "ttft_ms": 1111.13,
+  "generation_ms": 27272.85,
+  "decode_ms": 26161.72,
+  "tokens_per_sec": 10.7,
+  "tokens_per_sec_incl_prefill": 10.27,
+  "finish_reason": "length"
+ },
+ "answer": "To reach your local harness from your phone on cellular with a password and paired devices, you must use the **dsh-lan-remote** plugin, as it is the only solution in the provided passages that supports cellular access via Tailscale while keeping the harness bound to loopback.\n\n**dsh-lan-remote** [2]\n- **Cellular Access:** It works when the phone is on another network (e.g., cellular) provided both the phone and the host machine are on Tailscale. It exposes the harness GUI to the LAN/Tailscale via a reverse proxy on `0.0.0.0:<port>` that forwards to the host's loopback port.\n- **Password:** It forwards the host's authentication fence, meaning the harness itself must be password-protected. The standalone CLI for **dsh-3301** [3] explicitly mentions setting a password, but **dsh-lan-remote** relies on the host's existing auth fence.\n- **Harness Binding:** It leaves the harness binding alone; the harness binds to `127.0.0.1` (loopback only), and the plugin starts the reverse proxy on `0.0.0.0`.\n- **Device Pairing:** It does not handle device pairing itself. You must pair devices on the host machine using",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "sorsama/deepseek-harness-relay",
+   "chunk_id": "md_cap512-bf0662194cc4c2ea",
+   "heading_path": "dsh-relay > Quick start",
+   "url": "https://github.com/sorsama/deepseek-harness-relay/blob/HEAD/README.md#quick-start",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "1731988818/dsh-lan-remote",
+   "chunk_id": "md_cap512-2ba7cbda100c9fb4",
+   "heading_path": "dsh-lan-remote",
+   "url": "https://github.com/1731988818/dsh-lan-remote/blob/1c5f2b6cfbafb174e1ddfaea97e4e35ce077c91b/README.md#dsh-lan-remote",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "Aztech-Lab/dsh-3301",
+   "chunk_id": "md_cap512-dc3a1e1349db2897",
+   "heading_path": "dsh-3301",
+   "url": "https://github.com/Aztech-Lab/dsh-3301/blob/09856b2fa4150546aa32d7508891ebbafe2923fd/README.md#dsh-3301",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "kjx-talesofai/dsh-plugin-tailscale-remote",
+   "chunk_id": "md_cap512-a4b87e13683c6b6d",
+   "heading_path": "dsh-plugin-tailscale-remote > Why",
+   "url": "https://github.com/kjx-talesofai/dsh-plugin-tailscale-remote/blob/HEAD/README.md#why",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "1731988818/dsh-lan-remote",
+    "chunk_id": "md_cap512-2ba7cbda100c9fb4",
+    "heading_path": "dsh-lan-remote",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/1731988818/dsh-lan-remote/blob/1c5f2b6cfbafb174e1ddfaea97e4e35ce077c91b/README.md#dsh-lan-remote"
+   },
+   {
+    "number": 3,
+    "repo": "Aztech-Lab/dsh-3301",
+    "chunk_id": "md_cap512-dc3a1e1349db2897",
+    "heading_path": "dsh-3301",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Aztech-Lab/dsh-3301/blob/09856b2fa4150546aa32d7508891ebbafe2923fd/README.md#dsh-3301"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   4
+  ],
+  "uncited_claims": [
+   "To reach your local harness from your phone on cellular with a password and paired devices, you must use the **dsh-lan-remote** plugin, as it is the only solution in the provided passages that supports cellular access via Tailscale while ke",
+   "**Cellular Access:** It works when the phone is on another network (e.g., cellular) provided both the phone and the host machine are on Tailscale.",
+   "It exposes the harness GUI to the LAN/Tailscale via a reverse proxy on `0.0.0.0:<port>` that forwards to the host's loopback port.",
+   "**Password:** It forwards the host's authentication fence, meaning the harness itself must be password-protected.",
+   "**Harness Binding:** It leaves the harness binding alone;",
+   "the harness binds to `127.0.0.1` (loopback only), and the plugin starts the reverse proxy on `0.0.0.0`.",
+   "**Device Pairing:** It does not handle device pairing itself.",
+   "You must pair devices on the host machine using"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 98.032,
+  "evidence_ms": 66.96,
+  "generation_ms": 27272.85,
+  "ttft_ms": 1111.13,
+  "end_to_end_ms": 27437.84,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:44:23Z",
+   "generation_ms": 27278.56,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:44:23Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:44:23Z"
+ }
+}

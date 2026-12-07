@@ -1,0 +1,523 @@
+{
+ "question_id": "q-devops_infra-032",
+ "task_type": null,
+ "subtype": null,
+ "question": "For dsh-abaqus, is the config block validated at all, and which keys let me point it at my own solver binaries instead of auto-detection?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 99.493,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 13.015,
+    "encode_ms": 0.0,
+    "search_ms": 13.088
+   },
+   "dense": {
+    "retrieve_ms": 82.442,
+    "encode_ms": 60.46,
+    "search_ms": 22.001
+   },
+   "fusion_ms": 0.497,
+   "evidence_ms": 0.322,
+   "total_ms": 99.115
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "feihong-li/dsh-abaqus",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9b17d8be5cee1a4f",
+     "md_cap512-1f3f985447a88de5",
+     "md_cap512-a9b46268bdab2ac6"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "cuddly-guacamole/dsh-orchestrator-preset",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7a6ecc38e7acc8a0",
+     "md_cap512-9dd1e218f0a72336",
+     "md_cap512-0a41301da43179f1"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "suyunxing/dsh-draw-mode",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d6c45028a316108a"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "miqian-nomad/dsh-browser-playwright-codex",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d19e167e475a86fa"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "dsh-plugins/dsh-approve-for-me",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-032eda05043b8da1",
+     "md_cap512-0c54ec4b70583065",
+     "md_cap512-9034ac5483d4e8bc"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "WJDdidi-1/dsh-plugin-toolkit",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d1665a3d131df3d1",
+     "md_cap512-f2110b003746f32d"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-83ecb4f3dd5cdcb6",
+     "md_cap512-1063c456469ffddd"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "curtainsmall/dsh-electro-lab",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bdb65f238df3e813"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Keridium/dsh-gopeed-downloader",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1edc639fbbba4d71"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "nmindz/stupid-comments",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a65f739b72fd4c5f",
+     "md_cap512-27e6670899ef0056"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-1f3f985447a88de5",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#dsh-abaqus-abaqus-calculix-modelling-driver-for-deepseek-harness",
+   "citation_status": "pinned_commit",
+   "commit_sha": "7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd",
+   "readme_sha256": "b45da3518ba47358297245dd414048ed6463671119596100509750059bd80d69",
+   "readme_path": "README.md",
+   "quote": "# dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness\n\nA DeepSeek Harness Host plugin that lets the agent build, solve and inspect\nfinite-element models. One declarative JSON spec drives two backends:\n\n| backend | geometry | meshing | deck | solve | results |\n|---|---|---|---|---|---|\n| `abaqus` | real CAD features in the CAE kernel | the Abaqus CAE mesher | written by `writeInput` | `abaqus job=<name> interactive` | `.odb` read with `odbAccess` |\n| `calculix` | `box` / `cylinder` in the built-in mesher | structured hex (wedge core for a solid cylinder) | written directly | `ccx -i <name>` | `.frd` parsed in-process |\n\nThe CalculiX backend is what makes the plugin usable **today, without an Abaqus\nlicence**: it produces a genuine runnable deck, and the sections, steps, BCs,\nloads and set vocabulary are the same ones the Abaqus path writes.\n\n",
+   "full_chars": 870,
+   "sent_chars": 870,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-a9b46268bdab2ac6",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Install",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#install",
+   "citation_status": "pinned_commit",
+   "commit_sha": "7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd",
+   "readme_sha256": "b45da3518ba47358297245dd414048ed6463671119596100509750059bd80d69",
+   "readme_path": "README.md",
+   "quote": "## Install\n\nThe plugin manager accepts a package name, a GitHub repository address, or a\nlocal directory path.\n\n**From this repository** — in the DSH Web UI, open Settings → Plugins → install\nand paste the repository address, or on the command line:\n\n```bash\ndsh plugin --profile <profile> add <this-repo-url>\n```\n\n**From a clone** (for development):\n\n```bash\ngit clone <this-repo-url>\ndsh plugin --profile <profile> add /absolute/path/to/dsh-abaqus\n```\n\nThen restart DSH: the plugin is loaded at start-up, and its six tools appear\n(`abaqus_env`, `abaqus_spec`, `abaqus_build`, `abaqus_run`, `abaqus_status`,\n`abaqus_results`). Ask the agent to call `abaqus_env` to see what it found.\n\n### You need a solver\n\n- **CalculiX** (free, GPL) is enough for everything except the CAE backend. Take\n  the Windows build from\n  [calculix/CalculiX-Windows](https://github.com/calculix/CalculiX-Windows)\n  (`releases/CalculiX-2.23.0-win-x64.zip`) or your distro's package, and either\n  leave it where the plugin's discovery finds it or set `ccxPath` in the config.\n- **Abaqus** is commercial and needs a licence. Set `abaqusCommand` to the\n  launcher (`abq2023.bat`) when you have one.\n\n",
+   "full_chars": 1174,
+   "sent_chars": 1174,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-d9375cede3b5d16b",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Tools",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#tools",
+   "citation_status": "pinned_commit",
+   "commit_sha": "7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd",
+   "readme_sha256": "b45da3518ba47358297245dd414048ed6463671119596100509750059bd80d69",
+   "readme_path": "README.md",
+   "quote": "## Tools\n\n| tool | purpose |\n|---|---|\n| `abaqus_env` | report the detected Abaqus launcher, CalculiX solver and python |\n| `abaqus_spec` | the full model-spec reference plus a worked example |\n| `abaqus_build` | spec → `<name>.inp` (CalculiX) and/or `build_<name>.py` (CAE) |\n| `abaqus_run` | submit the deck, run the CAE script, run a python script or a raw command |\n| `abaqus_status` | job state, solver errors/warnings, `.sta` increments, artifacts |\n| `abaqus_results` | max/min displacement, max von Mises, per-node-set values, CSV |\n\nA typical session:\n\n```\nabaqus_env                                       # what is installed\nabaqus_spec                                      # learn the DSL\nabaqus_build   { spec: {...}, backend: \"both\" }   # write the deck + CAE script\nabaqus_run     { caseDir: \"...\", backend: \"calculix\" }\nabaqus_status  { caseDir: \"...\" }\nabaqus_results { caseDir: \"...\", set: \"beam_xmax\", writeCsv: true }\n```\n\nThe spec is a single JSON object:\n\n",
+   "full_chars": 977,
+   "sent_chars": 977,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-32a57c221ace6082",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Tools",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#tools",
+   "citation_status": "pinned_commit",
+   "commit_sha": "7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd",
+   "readme_sha256": "b45da3518ba47358297245dd414048ed6463671119596100509750059bd80d69",
+   "readme_path": "README.md",
+   "quote": "```json\n{\n  \"name\": \"cantilever\",\n  \"materials\": { \"steel\": { \"E\": 210000, \"nu\": 0.3, \"rho\": 7.85e-9 } },\n  \"parts\": [{ \"name\": \"beam\", \"material\": \"steel\",\n              \"geometry\": { \"kind\": \"box\", \"size\": [100, 10, 10] },\n              \"section\": { \"type\": \"solid\" } }],\n  \"steps\": [{ \"name\": \"Load\", \"type\": \"static\",\n              \"increments\": { \"initial\": 0.1, \"period\": 1, \"min\": 1e-5, \"max\": 0.1 } }],\n  \"boundaries\": [{ \"name\": \"FIX\", \"step\": \"Load\", \"region\": { \"plane\": \"x=min\" }, \"dof\": [1, 2, 3] }],\n  \"loads\": [{ \"name\": \"TIP\", \"step\": \"Load\", \"type\": \"concentrated\",\n              \"region\": { \"plane\": \"x=max\" }, \"vector\": [0, -100, 0], \"total\": true }],\n  \"mesh\": { \"size\": 2.5, \"element\": \"C3D8\" },\n  \"output\": { \"fields\": [\"S\", \"U\"] }\n}\n```\n\nCall `abaqus_spec` for the complete reference: geometry, sections, steps, load\ntypes, region forms, units, element types, and the meaning of every file a run\nleaves behind.\n\n",
+   "full_chars": 935,
+   "sent_chars": 935,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-c6864fee2d058385",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Named sets: one vocabulary",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#named-sets-one-vocabulary",
+   "citation_status": "pinned_commit",
+   "commit_sha": "7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd",
+   "readme_sha256": "b45da3518ba47358297245dd414048ed6463671119596100509750059bd80d69",
+   "readme_path": "README.md",
+   "quote": "## Named sets: one vocabulary\n\nThe built-in mesher creates the sets, the deck writer declares them verbatim as\n`*NSET` / `*ELSET`, and `abaqus_results` accepts exactly the same names:\n\n```\nNALL, EALL                            every node / every element\n<instance>_NALL, <instance>_EALL      one instance\n<instance>_{x|y|z}{min|max}           one bounding plane of one instance\n```\n\nA spec region `{\"plane\":\"x=max\"}` on the instance `beam` resolves to the set\n`beam_xmax`, so the `*BOUNDARY`/`*CLOAD` cards reference `beam_xmin`/`beam_xmax`\nand a hand-reader can grep the `.inp` for the set name that `abaqus_results`\ntakes. The test suite asserts this, because an earlier revision had three\nmutually inconsistent naming schemes.\n\n",
+   "full_chars": 731,
+   "sent_chars": 731,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-9b17d8be5cee1a4f",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Configuration",
+   "repo_rank": 1,
+   "repo_slot": 5,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#configuration",
+   "citation_status": "pinned_commit",
+   "commit_sha": "7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd",
+   "readme_sha256": "b45da3518ba47358297245dd414048ed6463671119596100509750059bd80d69",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nThe bundle row accepts an unvalidated `config` object:\n\n```yaml\n- insert:\n    - id: dsh-abaqus\n      name: '@local/dsh-abaqus'\n      config:\n        abaqusCommand: 'C:\\SIMULIA\\Commands\\abq2023.bat'   # optional, else auto-detected\n        ccxPath: 'F:\\tools\\calculix\\bin\\ccx.exe'            # optional, else auto-detected\n        pythonPath: 'D:\\Python39\\python.exe'                # optional, syntax checks only\n        defaultCaseDir: 'F:\\cases'                          # optional\n        timeoutSec: 900                                     # optional per-run kill timeout\n```\n\nDiscovery order for Abaqus: `config.abaqusCommand` → `ABAQUS_COMMAND` →\n`ABAQUS_HOME\\Commands\\*.bat` → `where abaqus*` → the SIMULIA registry keys →\n`*\\SIMULIA*` and `*\\Abaqus*` directories on C:/D:/E:/F:/G:.\nFor CalculiX: `config.ccxPath` → `CCX_PATH` → `where ccx` → common install roots\nincluding a portable `<drive>\\<dir>\\tools\\calculix` layout.\n\n",
+   "full_chars": 950,
+   "sent_chars": 950,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 9,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "feihong-li/dsh-abaqus"
+  ],
+  "expanded_from_readme": 6,
+  "unique_after_dedupe": 9,
+  "selected": 6,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 3,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "feihong-li/dsh-abaqus"
+  ],
+  "sent_tokens": 1714,
+  "prompt_tokens": 2467,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-d9c5d151833b754c",
+   "repo": "feihong-li/dsh-abaqus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1c9e2ed9963cc5f6",
+   "repo": "feihong-li/dsh-abaqus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1e14a7771d893abc",
+   "repo": "feihong-li/dsh-abaqus",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] feihong-li/dsh-abaqus — dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness\n# dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness\n\nA DeepSeek Harness Host plugin that lets the agent build, solve and inspect\nfinite-element models. One declarative JSON spec drives two backends:\n\n| backend | geometry | meshing | deck | solve | results |\n|---|---|---|---|---|---|\n| `abaqus` | real CAD features in the CAE kernel | the Abaqus CAE mesher | written by `writeInput` | `abaqus job=<name> interactive` | `.odb` read with `odbAccess` |\n| `calculix` | `box` / `cylinder` in the built-in mesher | structured hex (wedge core for a solid cylinder) | written directly | `ccx -i <name>` | `.frd` parsed in-process |\n\nThe CalculiX backend is what makes the plugin usable **today, without an Abaqus\nlicence**: it produces a genuine runnable deck, and the sections, steps, BCs,\nloads and set vocabulary are the same ones the Abaqus path writes.\n\n\n\n[2] feihong-li/dsh-abaqus — dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Install\n## Install\n\nThe plugin manager accepts a package name, a GitHub repository address, or a\nlocal directory path.\n\n**From this repository** — in the DSH Web UI, open Settings → Plugins → install\nand paste the repository address, or on the command line:\n\n```bash\ndsh plugin --profile <profile> add <this-repo-url>\n```\n\n**From a clone** (for development):\n\n```bash\ngit clone <this-repo-url>\ndsh plugin --profile <profile> add /absolute/path/to/dsh-abaqus\n```\n\nThen restart DSH: the plugin is loaded at start-up, and its six tools appear\n(`abaqus_env`, `abaqus_spec`, `abaqus_build`, `abaqus_run`, `abaqus_status`,\n`abaqus_results`). Ask the agent to call `abaqus_env` to see what it found.\n\n### You need a solver\n\n- **CalculiX** (free, GPL) is enough for everything except the CAE backend. Take\n  the Windows build from\n  [calculix/CalculiX-Windows](https://github.com/calculix/CalculiX-Windows)\n  (`releases/CalculiX-2.23.0-win-x64.zip`) or your distro's package, and either\n  leave it where the plugin's discovery finds it or set `ccxPath` in the config.\n- **Abaqus** is commercial and needs a licence. Set `abaqusCommand` to the\n  launcher (`abq2023.bat`) when you have one.\n\n\n\n[3] feihong-li/dsh-abaqus — dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Tools\n## Tools\n\n| tool | purpose |\n|---|---|\n| `abaqus_env` | report the detected Abaqus launcher, CalculiX solver and python |\n| `abaqus_spec` | the full model-spec reference plus a worked example |\n| `abaqus_build` | spec → `<name>.inp` (CalculiX) and/or `build_<name>.py` (CAE) |\n| `abaqus_run` | submit the deck, run the CAE script, run a python script or a raw command |\n| `abaqus_status` | job state, solver errors/warnings, `.sta` increments, artifacts |\n| `abaqus_results` | max/min displacement, max von Mises, per-node-set values, CSV |\n\nA typical session:\n\n```\nabaqus_env                                       # what is installed\nabaqus_spec                                      # learn the DSL\nabaqus_build   { spec: {...}, backend: \"both\" }   # write the deck + CAE script\nabaqus_run     { caseDir: \"...\", backend: \"calculix\" }\nabaqus_status  { caseDir: \"...\" }\nabaqus_results { caseDir: \"...\", set: \"beam_xmax\", writeCsv: true }\n```\n\nThe spec is a single JSON object:\n\n\n\n[4] feihong-li/dsh-abaqus — dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Tools\n```json\n{\n  \"name\": \"cantilever\",\n  \"materials\": { \"steel\": { \"E\": 210000, \"nu\": 0.3, \"rho\": 7.85e-9 } },\n  \"parts\": [{ \"name\": \"beam\", \"material\": \"steel\",\n              \"geometry\": { \"kind\": \"box\", \"size\": [100, 10, 10] },\n              \"section\": { \"type\": \"solid\" } }],\n  \"steps\": [{ \"name\": \"Load\", \"type\": \"static\",\n              \"increments\": { \"initial\": 0.1, \"period\": 1, \"min\": 1e-5, \"max\": 0.1 } }],\n  \"boundaries\": [{ \"name\": \"FIX\", \"step\": \"Load\", \"region\": { \"plane\": \"x=min\" }, \"dof\": [1, 2, 3] }],\n  \"loads\": [{ \"name\": \"TIP\", \"step\": \"Load\", \"type\": \"concentrated\",\n              \"region\": { \"plane\": \"x=max\" }, \"vector\": [0, -100, 0], \"total\": true }],\n  \"mesh\": { \"size\": 2.5, \"element\": \"C3D8\" },\n  \"output\": { \"fields\": [\"S\", \"U\"] }\n}\n```\n\nCall `abaqus_spec` for the complete reference: geometry, sections, steps, load\ntypes, region forms, units, element types, and the meaning of every file a run\nleaves behind.\n\n\n\n[5] feihong-li/dsh-abaqus — dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Named sets: one vocabulary\n## Named sets: one vocabulary\n\nThe built-in mesher creates the sets, the deck writer declares them verbatim as\n`*NSET` / `*ELSET`, and `abaqus_results` accepts exactly the same names:\n\n```\nNALL, EALL                            every node / every element\n<instance>_NALL, <instance>_EALL      one instance\n<instance>_{x|y|z}{min|max}           one bounding plane of one instance\n```\n\nA spec region `{\"plane\":\"x=max\"}` on the instance `beam` resolves to the set\n`beam_xmax`, so the `*BOUNDARY`/`*CLOAD` cards reference `beam_xmin`/`beam_xmax`\nand a hand-reader can grep the `.inp` for the set name that `abaqus_results`\ntakes. The test suite asserts this, because an earlier revision had three\nmutually inconsistent naming schemes.\n\n\n\n[6] feihong-li/dsh-abaqus — dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Configuration\n## Configuration\n\nThe bundle row accepts an unvalidated `config` object:\n\n```yaml\n- insert:\n    - id: dsh-abaqus\n      name: '@local/dsh-abaqus'\n      config:\n        abaqusCommand: 'C:\\SIMULIA\\Commands\\abq2023.bat'   # optional, else auto-detected\n        ccxPath: 'F:\\tools\\calculix\\bin\\ccx.exe'            # optional, else auto-detected\n        pythonPath: 'D:\\Python39\\python.exe'                # optional, syntax checks only\n        defaultCaseDir: 'F:\\cases'                          # optional\n        timeoutSec: 900                                     # optional per-run kill timeout\n```\n\nDiscovery order for Abaqus: `config.abaqusCommand` → `ABAQUS_COMMAND` →\n`ABAQUS_HOME\\Commands\\*.bat` → `where abaqus*` → the SIMULIA registry keys →\n`*\\SIMULIA*` and `*\\Abaqus*` directories on C:/D:/E:/F:/G:.\nFor CalculiX: `config.ccxPath` → `CCX_PATH` → `where ccx` → common install roots\nincluding a portable `<drive>\\<dir>\\tools\\calculix` layout.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: For dsh-abaqus, is the config block validated at all, and which keys let me point it at my own solver binaries instead of auto-detection?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2467
+ },
+ "generation": {
+  "text": "The `config` block for `feihong-li/dsh-abaqus` is **not validated**; the bundle row accepts an \"unvalidated `config` object\" [6].\n\nTo point the plugin at your own solver binaries instead of relying on auto-detection, you must set the following configuration keys:\n*   `abaqusCommand`: Points to the Abaqus launcher (e.g., `abq2023.bat`) [6][2].\n*   `ccxPath`: Points to the CalculiX executable (e.g., `ccx.exe`) [6][2].\n*   `pythonPath`: Points to the Python interpreter (syntax checks only) [6].\n*   `defaultCaseDir`: Sets the default directory for case files [6].\n*   `timeoutSec`: Sets the per-run kill timeout [6].\n\nAuto-detection fallbacks exist for these keys in the following order:\n*   **Abaqus**: `config.abaqusCommand` → `ABAQUS_COMMAND` → `ABAQUS_HOME\\Commands\\*.bat` → `where abaqus*` → SIMULIA registry keys → `*\\SIMULIA*` and `*\\Abaqus*` directories [6].\n*   **CalculiX**: `config.ccxPath` → `CC",
+  "raw_text": "The `config` block for `feihong-li/dsh-abaqus` is **not validated**; the bundle row accepts an \"unvalidated `config` object\" [6].\n\nTo point the plugin at your own solver binaries instead of relying on auto-detection, you must set the following configuration keys:\n*   `abaqusCommand`: Points to the Abaqus launcher (e.g., `abq2023.bat`) [6][2].\n*   `ccxPath`: Points to the CalculiX executable (e.g., `ccx.exe`) [6][2].\n*   `pythonPath`: Points to the Python interpreter (syntax checks only) [6].\n*   `defaultCaseDir`: Sets the default directory for case files [6].\n*   `timeoutSec`: Sets the per-run kill timeout [6].\n\nAuto-detection fallbacks exist for these keys in the following order:\n*   **Abaqus**: `config.abaqusCommand` → `ABAQUS_COMMAND` → `ABAQUS_HOME\\Commands\\*.bat` → `where abaqus*` → SIMULIA registry keys → `*\\SIMULIA*` and `*\\Abaqus*` directories [6].\n*   **CalculiX**: `config.ccxPath` → `CC",
+  "thinking": "",
+  "prompt_tokens": 2467,
+  "completion_tokens": 280,
+  "ttft_ms": 1185.51,
+  "generation_ms": 27880.0,
+  "decode_ms": 26694.49,
+  "tokens_per_sec": 10.49,
+  "tokens_per_sec_incl_prefill": 10.04,
+  "finish_reason": "length"
+ },
+ "answer": "The `config` block for `feihong-li/dsh-abaqus` is **not validated**; the bundle row accepts an \"unvalidated `config` object\" [6].\n\nTo point the plugin at your own solver binaries instead of relying on auto-detection, you must set the following configuration keys:\n*   `abaqusCommand`: Points to the Abaqus launcher (e.g., `abq2023.bat`) [6][2].\n*   `ccxPath`: Points to the CalculiX executable (e.g., `ccx.exe`) [6][2].\n*   `pythonPath`: Points to the Python interpreter (syntax checks only) [6].\n*   `defaultCaseDir`: Sets the default directory for case files [6].\n*   `timeoutSec`: Sets the per-run kill timeout [6].\n\nAuto-detection fallbacks exist for these keys in the following order:\n*   **Abaqus**: `config.abaqusCommand` → `ABAQUS_COMMAND` → `ABAQUS_HOME\\Commands\\*.bat` → `where abaqus*` → SIMULIA registry keys → `*\\SIMULIA*` and `*\\Abaqus*` directories [6].\n*   **CalculiX**: `config.ccxPath` → `CC",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-1f3f985447a88de5",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness",
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#dsh-abaqus-abaqus-calculix-modelling-driver-for-deepseek-harness",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-a9b46268bdab2ac6",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Install",
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#install",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-d9375cede3b5d16b",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Tools",
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#tools",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-32a57c221ace6082",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Tools",
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#tools",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-c6864fee2d058385",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Named sets: one vocabulary",
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#named-sets-one-vocabulary",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 6,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-9b17d8be5cee1a4f",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Configuration",
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#configuration",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 6,
+    "repo": "feihong-li/dsh-abaqus",
+    "chunk_id": "md_cap512-9b17d8be5cee1a4f",
+    "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Configuration",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#configuration"
+   },
+   {
+    "number": 2,
+    "repo": "feihong-li/dsh-abaqus",
+    "chunk_id": "md_cap512-a9b46268bdab2ac6",
+    "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness > Install",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#install"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The `config` block for `feihong-li/dsh-abaqus` is **not validated**;",
+   "To point the plugin at your own solver binaries instead of relying on auto-detection, you must set the following configuration keys:",
+   "Auto-detection fallbacks exist for these keys in the following order:"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 9,
+  "n_sentences": 11,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 99.493,
+  "evidence_ms": 40.87,
+  "generation_ms": 27880.0,
+  "ttft_ms": 1185.51,
+  "end_to_end_ms": 28020.36,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:27:53Z",
+   "generation_ms": 27886.18,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:27:53Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:27:53Z"
+ }
+}

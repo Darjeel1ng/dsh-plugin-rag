@@ -1,0 +1,487 @@
+{
+ "question_id": "q-devops_infra-015",
+ "task_type": null,
+ "subtype": null,
+ "question": "Client-side only: the web profile should have its stock sidebar replaced and a prebuilt client plugin mounted, with no build step on the server and the whole thing pinned to one exact harness release.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 87.65,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.693,
+    "encode_ms": 0.0,
+    "search_ms": 11.084
+   },
+   "dense": {
+    "retrieve_ms": 73.594,
+    "encode_ms": 52.999,
+    "search_ms": 20.511
+   },
+   "fusion_ms": 0.484,
+   "evidence_ms": 0.212,
+   "total_ms": 87.552
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Stijnus/dsh-workspace-status",
+    "rrf_score": 0.137195121951,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-48c01b639f266930"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "haozhu11/dsh-plugin-background",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d2c8002863a63e2c"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "ghgjkbf/dsh-session-deleter",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bf0cc39da801d890"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "TT-Wang/dsh-agent-swarm",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d18573a8959bb951"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "omdsh-plugins/omdsh-remdev",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0066499bc34adc62",
+     "md_cap512-276a9fddcc71c5a7",
+     "md_cap512-e8881e0e16c90e26"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Olympianz/dsh-github-sidebar",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-41b34ebedf44b0d9"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Mintcolour/dsh-sidechat",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-87410f6715550c08"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "HyperForce/dsh-workspace-lock",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b3d90166b8472cc9"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "1120370331/dsh-frontend-review",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-eec93ac4442ffc65"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "DmitriyValetov/dsh-session-folders",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b10ca98732926f6c",
+     "md_cap512-3278291408a68b99"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Stijnus/dsh-workspace-status",
+   "chunk_id": "md_cap512-48c01b639f266930",
+   "heading_path": "dsh-workspace-status > How it works > Internal dependencies",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Stijnus/dsh-workspace-status/blob/HEAD/README.md#internal-dependencies",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "710970e37506cc57b06d1fe58fa1a9aab9c54a0fe179a120fc3be61ab311475c",
+   "readme_path": "README.md",
+   "quote": "### Internal dependencies\n\nTwo details belong to `@deepseek-ai/dsh-client-ui-workspace` / `ui-sidebar`\nrather than a public slot contract:\n\n- `data-row-key=\"workspace:<id>\"` / `session:<id>` for row targeting;\n- the `…_regionArea` class token for the portal insertion point.\n\nA future Harness release could rename either; the failure modes are\ndeliberately **\"no mark / no section\"**, not \"broken sidebar\": the plugin never\nreplaces the browser and its DOM writes are limited to one inserted container.\n`react-dom` is a shared client platform module (the same baseline the shell\nseeds for every bundle), used only for the portal.\n\n## Compatibility\n\n- DeepSeek Harness `>=0.2.1-rc.2 <0.3.0-0` (developed and verified against\n  `0.2.1-rc.3`); Web and Desktop clients.\n- Node `>=22.18.0` for the build-free package and its tests.\n- No host-side services, no settings, no model-visible tools or prompt changes.\n  Pins are the shipped Workspace registry pin set.\n\n## Development\n\n```sh\nnpm test\n```\n\nThe suite loads the classic-script client envelope in a sandbox, drives the slot\ncomponent with fake standard hooks, and asserts the emitted stylesheet and\nhidden description across waiting/running/finished, subagent, archived,\nungrouped, expiry, pinned grouping (workspace order, ungrouped bucket, archived\n/ blank / subagent exclusion), hide rules, pin precedence and selector\nescaping cases. A manifest test checks the bundle patch, export map, locale\nparity and the loader envelope.\n\nThere is no build step: `index.js` and `client.js` are the published artifacts.\n\n## Remove\n\n```sh\ndsh plugin --profile <profile> remove dsh-workspace-status\n```\n\nRestart the Host. The sidebar returns to stock; the inserted section container\nis removed with the plugin, and pins remain the shipped workspace registry\nstate (unpin them through the normal pin action).\n\n## License\n\nMIT\n",
+   "full_chars": 1866,
+   "sent_chars": 1866,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "haozhu11/dsh-plugin-background",
+   "chunk_id": "md_cap512-d2c8002863a63e2c",
+   "heading_path": "dsh-plugin-background",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/haozhu11/dsh-plugin-background/blob/HEAD/README.md#dsh-plugin-background",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d2ea2e73a9c31d5a7d3ccd8598ee87adbd9abf985503abbbb39eb2fe5cff990b",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-background\n\n> Background image plugin for the **DeepSeek Harness web UI** (`dsh web`).\n\nPick a local image as the background of the whole interface, adjust a\ntheme-aware readability matte, or clear it — anytime, from a button at the\nbottom of the sidebar. The image is compressed client-side and persisted in\nIndexedDB, so it survives restarts with zero server-side storage.\n\n> ⚠️ Third-party community plugin — not an official DeepSeek product.\n> Built for [`deepseek-ai/deepseek-harness`](https://github.com/deepseek-ai/deepseek-harness).\n\n*(Add a screenshot under `docs/` and reference it here once you have one.)*\n\n## Features\n\n- Upload any local image (PNG / JPG / WebP) as the full-UI background\n- 🎨 Built-in preset backgrounds (one-click gradient themes)\n- Three display modes: stretch-to-fill (whole image, no cropping), cover (fill, cropped), contain (whole image, letterboxed)\n- High-quality client-side compression (up to 4096 px edge, WebP-first, smooth scaling)\n- Theme-aware readability matte (0–80 %, white in light mode / dark in dark mode)\n- ✏️ Adjustable text outline (0–100 %) keeps chat readable without dimming the image\n- One-click clear, back to the default theme\n- Persisted in IndexedDB — large images, survives restarts, no server involved\n- Hot-reload friendly (`pnpm run dev:web` watcher), HMR-safe style/theme cleanup\n\n## How it works\n\n- Pure browser-side Cordis client plugin registered in the `sidebar.footer.action` slot.\n- The image lives on a single body-level background (`background-attachment: fixed`),\n  with a theme-aware matte on top. `--dsw-alias-bg-base` is overridden to\n  `transparent` and the sidebar fill is made transparent too, so the frame, chat\n  column, details column and sidebar all let that one background show through —\n  one seamless sheet across the whole UI (no per-region images that can misalign).\n- The readability matte is a `color-mix` layer over the base palette token\n  (white in light mode / dark in dark mode), so text stays readable over any\n  image; no DOM selectors are touched.\n\n",
+   "full_chars": 2063,
+   "sent_chars": 2063,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "ghgjkbf/dsh-session-deleter",
+   "chunk_id": "md_cap512-bf0cc39da801d890",
+   "heading_path": "dsh-session-deleter",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ghgjkbf/dsh-session-deleter/blob/HEAD/README.md#dsh-session-deleter",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ffbdf674dcc699470b1b5f0de007a47fbe2e77e3f1bf88e25c3f188b7fddcb04",
+   "readme_path": "README.md",
+   "quote": "# dsh-session-deleter\n\nDelete what the harness gives no API for deleting: a whole stored Session — and\na Session's contents — from the DSH web UI. Deletion is a **move to a private\nrecycle bin**; bytes leave the disk only on an explicit, separately confirmed\npermanent delete.\n\nRelease history: [CHANGELOG.md](./CHANGELOG.md).\n\n## Why this exists\n\n`@deepseek-ai/dsh-session-persistence-jsonl` offers `create`/`open`/`flush`/\n`stat`/`list` and nothing else, so the UI can archive a Session but never remove\none. The sidebar keeps its row until the next Workspace write prunes the id, the\n`subagent/catalog` is append-only so a child cannot be dropped by appending, and\nno client-side service exposes a delete. This plugin adds the missing operation\nwithout touching the harness.\n\n## What it does\n\nThree operations, reachable from the UI:\n\n- **Delete a whole Session** — moves the Session's entire directory (every log\n  generation) into the recycle bin. Reversible.\n- **Restore** — moves a held directory back to its original path. It refuses to\n  overwrite an occupied path rather than guessing.\n- **Delete permanently** — the only irreversible step, and the only one that\n  reclaims disk space. Requires a second, explicit click (or `confirm: true`).\n\n",
+   "full_chars": 1253,
+   "sent_chars": 1253,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "TT-Wang/dsh-agent-swarm",
+   "chunk_id": "md_cap512-d18573a8959bb951",
+   "heading_path": "Agent Swarm for DeepSeek Harness > Scope and practical limits",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/TT-Wang/dsh-agent-swarm/blob/HEAD/README.md#scope-and-practical-limits",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "accaabd2fbb29021273d7df8402c6879f3ada50516947c937ec92340d7f92135",
+   "readme_path": "README.md",
+   "quote": "- **Local execution.** Distributed workers, non-Git projects and Windows execution are not supported. Separate hosts need separate state directories, which separate Harness homes give them by the plugin's one [root rule](docs/operations.md#storage-roots); concurrent recovery of the same database is unsupported. Up to `ba9a758`, a root the composed plugin row did not configure stayed in `~/.dsh/agent-swarm` whatever `DSH_HOME` or `DSH_AGENT_SWARM_ROOT` said: always on the direct mount, and on the bundle mount when a later layer replaced the row's config without both roots. Such an install that ran with another `DSH_HOME` or with `DSH_AGENT_SWARM_ROOT` set opens a new, empty store after the upgrade, and nothing on a stock profile says so; nothing adopts the old store, and the [storage roots](docs/operations.md#storage-roots) notes give the step that keeps it. Retained worktrees and artifact refs need explicit cleanup; verification checkouts a crash left behind are reclaimed by the mission's next verification that runs declared checks; a registration git left locked before recording its path must be removed by hand.\n- **Version pin enforced by the host's peer gate.** The plugin's `@deepseek-ai/dsh-*` peer ranges name only `0.2.1-rc.2`. The Harness plugin manager compares them with the running release and, when they exclude it, refuses to install the plugin and skips or disables a mounted one, unless its owner exempts that exact plugin version. 0.1.7-rc.1 introduced this gate, so it no longer runs this plugin unless exempted. Earlier releases have no such check: the plugin logs that the host is unsupported and is not expected to work there, so on them the supported release is a documented claim, not an enforced one. The plugin declares no `engines.dsh`, so the host reads the same ranges npm does; the profile bundle's `requires.harness` is declarative.\n- **A Harness home used with 0.1.x moves to 0.2.1-rc.2 once.** `0.1.5-rc.3` and `0.1.7-rc.1` are no longer supported; `a28b116` is the last plugin revision that runs on them. 0.2.1-rc.2 reads their session logs but writes",
+   "full_chars": 2101,
+   "sent_chars": 2101,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 13,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 13,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1789,
+  "prompt_tokens": 2423,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-0066499bc34adc62",
+   "repo": "omdsh-plugins/omdsh-remdev",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-41b34ebedf44b0d9",
+   "repo": "Olympianz/dsh-github-sidebar",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-87410f6715550c08",
+   "repo": "Mintcolour/dsh-sidechat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b3d90166b8472cc9",
+   "repo": "HyperForce/dsh-workspace-lock",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-eec93ac4442ffc65",
+   "repo": "1120370331/dsh-frontend-review",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b10ca98732926f6c",
+   "repo": "DmitriyValetov/dsh-session-folders",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-276a9fddcc71c5a7",
+   "repo": "omdsh-plugins/omdsh-remdev",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3278291408a68b99",
+   "repo": "DmitriyValetov/dsh-session-folders",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Stijnus/dsh-workspace-status — dsh-workspace-status > How it works > Internal dependencies\n### Internal dependencies\n\nTwo details belong to `@deepseek-ai/dsh-client-ui-workspace` / `ui-sidebar`\nrather than a public slot contract:\n\n- `data-row-key=\"workspace:<id>\"` / `session:<id>` for row targeting;\n- the `…_regionArea` class token for the portal insertion point.\n\nA future Harness release could rename either; the failure modes are\ndeliberately **\"no mark / no section\"**, not \"broken sidebar\": the plugin never\nreplaces the browser and its DOM writes are limited to one inserted container.\n`react-dom` is a shared client platform module (the same baseline the shell\nseeds for every bundle), used only for the portal.\n\n## Compatibility\n\n- DeepSeek Harness `>=0.2.1-rc.2 <0.3.0-0` (developed and verified against\n  `0.2.1-rc.3`); Web and Desktop clients.\n- Node `>=22.18.0` for the build-free package and its tests.\n- No host-side services, no settings, no model-visible tools or prompt changes.\n  Pins are the shipped Workspace registry pin set.\n\n## Development\n\n```sh\nnpm test\n```\n\nThe suite loads the classic-script client envelope in a sandbox, drives the slot\ncomponent with fake standard hooks, and asserts the emitted stylesheet and\nhidden description across waiting/running/finished, subagent, archived,\nungrouped, expiry, pinned grouping (workspace order, ungrouped bucket, archived\n/ blank / subagent exclusion), hide rules, pin precedence and selector\nescaping cases. A manifest test checks the bundle patch, export map, locale\nparity and the loader envelope.\n\nThere is no build step: `index.js` and `client.js` are the published artifacts.\n\n## Remove\n\n```sh\ndsh plugin --profile <profile> remove dsh-workspace-status\n```\n\nRestart the Host. The sidebar returns to stock; the inserted section container\nis removed with the plugin, and pins remain the shipped workspace registry\nstate (unpin them through the normal pin action).\n\n## License\n\nMIT\n\n\n[2] haozhu11/dsh-plugin-background — dsh-plugin-background\n# dsh-plugin-background\n\n> Background image plugin for the **DeepSeek Harness web UI** (`dsh web`).\n\nPick a local image as the background of the whole interface, adjust a\ntheme-aware readability matte, or clear it — anytime, from a button at the\nbottom of the sidebar. The image is compressed client-side and persisted in\nIndexedDB, so it survives restarts with zero server-side storage.\n\n> ⚠️ Third-party community plugin — not an official DeepSeek product.\n> Built for [`deepseek-ai/deepseek-harness`](https://github.com/deepseek-ai/deepseek-harness).\n\n*(Add a screenshot under `docs/` and reference it here once you have one.)*\n\n## Features\n\n- Upload any local image (PNG / JPG / WebP) as the full-UI background\n- 🎨 Built-in preset backgrounds (one-click gradient themes)\n- Three display modes: stretch-to-fill (whole image, no cropping), cover (fill, cropped), contain (whole image, letterboxed)\n- High-quality client-side compression (up to 4096 px edge, WebP-first, smooth scaling)\n- Theme-aware readability matte (0–80 %, white in light mode / dark in dark mode)\n- ✏️ Adjustable text outline (0–100 %) keeps chat readable without dimming the image\n- One-click clear, back to the default theme\n- Persisted in IndexedDB — large images, survives restarts, no server involved\n- Hot-reload friendly (`pnpm run dev:web` watcher), HMR-safe style/theme cleanup\n\n## How it works\n\n- Pure browser-side Cordis client plugin registered in the `sidebar.footer.action` slot.\n- The image lives on a single body-level background (`background-attachment: fixed`),\n  with a theme-aware matte on top. `--dsw-alias-bg-base` is overridden to\n  `transparent` and the sidebar fill is made transparent too, so the frame, chat\n  column, details column and sidebar all let that one background show through —\n  one seamless sheet across the whole UI (no per-region images that can misalign).\n- The readability matte is a `color-mix` layer over the base palette token\n  (white in light mode / dark in dark mode), so text stays readable over any\n  image; no DOM selectors are touched.\n\n\n\n[3] ghgjkbf/dsh-session-deleter — dsh-session-deleter\n# dsh-session-deleter\n\nDelete what the harness gives no API for deleting: a whole stored Session — and\na Session's contents — from the DSH web UI. Deletion is a **move to a private\nrecycle bin**; bytes leave the disk only on an explicit, separately confirmed\npermanent delete.\n\nRelease history: [CHANGELOG.md](./CHANGELOG.md).\n\n## Why this exists\n\n`@deepseek-ai/dsh-session-persistence-jsonl` offers `create`/`open`/`flush`/\n`stat`/`list` and nothing else, so the UI can archive a Session but never remove\none. The sidebar keeps its row until the next Workspace write prunes the id, the\n`subagent/catalog` is append-only so a child cannot be dropped by appending, and\nno client-side service exposes a delete. This plugin adds the missing operation\nwithout touching the harness.\n\n## What it does\n\nThree operations, reachable from the UI:\n\n- **Delete a whole Session** — moves the Session's entire directory (every log\n  generation) into the recycle bin. Reversible.\n- **Restore** — moves a held directory back to its original path. It refuses to\n  overwrite an occupied path rather than guessing.\n- **Delete permanently** — the only irreversible step, and the only one that\n  reclaims disk space. Requires a second, explicit click (or `confirm: true`).\n\n\n\n[4] TT-Wang/dsh-agent-swarm — Agent Swarm for DeepSeek Harness > Scope and practical limits\n- **Local execution.** Distributed workers, non-Git projects and Windows execution are not supported. Separate hosts need separate state directories, which separate Harness homes give them by the plugin's one [root rule](docs/operations.md#storage-roots); concurrent recovery of the same database is unsupported. Up to `ba9a758`, a root the composed plugin row did not configure stayed in `~/.dsh/agent-swarm` whatever `DSH_HOME` or `DSH_AGENT_SWARM_ROOT` said: always on the direct mount, and on the bundle mount when a later layer replaced the row's config without both roots. Such an install that ran with another `DSH_HOME` or with `DSH_AGENT_SWARM_ROOT` set opens a new, empty store after the upgrade, and nothing on a stock profile says so; nothing adopts the old store, and the [storage roots](docs/operations.md#storage-roots) notes give the step that keeps it. Retained worktrees and artifact refs need explicit cleanup; verification checkouts a crash left behind are reclaimed by the mission's next verification that runs declared checks; a registration git left locked before recording its path must be removed by hand.\n- **Version pin enforced by the host's peer gate.** The plugin's `@deepseek-ai/dsh-*` peer ranges name only `0.2.1-rc.2`. The Harness plugin manager compares them with the running release and, when they exclude it, refuses to install the plugin and skips or disables a mounted one, unless its owner exempts that exact plugin version. 0.1.7-rc.1 introduced this gate, so it no longer runs this plugin unless exempted. Earlier releases have no such check: the plugin logs that the host is unsupported and is not expected to work there, so on them the supported release is a documented claim, not an enforced one. The plugin declares no `engines.dsh`, so the host reads the same ranges npm does; the profile bundle's `requires.harness` is declarative.\n- **A Harness home used with 0.1.x moves to 0.2.1-rc.2 once.** `0.1.5-rc.3` and `0.1.7-rc.1` are no longer supported; `a28b116` is the last plugin revision that runs on them. 0.2.1-rc.2 reads their session logs but writes\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Client-side only: the web profile should have its stock sidebar replaced and a prebuilt client plugin mounted, with no build step on the server and the whole thing pinned to one exact harness release.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2423
+ },
+ "generation": {
+  "text": "The provided passages do not contain a single repository that simultaneously satisfies all conditions: replacing the stock sidebar, mounting a prebuilt client plugin, having no server build step, and being pinned to one exact harness release.\n\n- **dsh-workspace-status** replaces the stock sidebar with an inserted container and has no server-side build step (Node is only required for the build-free package and tests), but it is pinned to a range (`>=0.2.1-rc.2 <0.3.0-0`) rather than one exact release, and it does not mount a \"prebuilt client plugin\" in the general sense (it is a specific workspace status plugin) [1].\n- **dsh-plugin-background** is a client-side plugin that modifies the background and is registered in the `sidebar.footer.action` slot, but the passages do not state that it replaces the stock sidebar or that it is pinned to one exact harness release; it only mentions compatibility with `deepseek-ai/deepseek-harness` generally [2].\n- **dsh-session-deleter** adds a delete operation to the UI but does not mention replacing the sidebar or pinning to a specific harness release [3].\n- **dsh-agent-swarm** is a local execution plugin that requires a specific peer range (`0.2.1-rc.2`) enforced by the",
+  "raw_text": "The provided passages do not contain a single repository that simultaneously satisfies all conditions: replacing the stock sidebar, mounting a prebuilt client plugin, having no server build step, and being pinned to one exact harness release.\n\n- **dsh-workspace-status** replaces the stock sidebar with an inserted container and has no server-side build step (Node is only required for the build-free package and tests), but it is pinned to a range (`>=0.2.1-rc.2 <0.3.0-0`) rather than one exact release, and it does not mount a \"prebuilt client plugin\" in the general sense (it is a specific workspace status plugin) [1].\n- **dsh-plugin-background** is a client-side plugin that modifies the background and is registered in the `sidebar.footer.action` slot, but the passages do not state that it replaces the stock sidebar or that it is pinned to one exact harness release; it only mentions compatibility with `deepseek-ai/deepseek-harness` generally [2].\n- **dsh-session-deleter** adds a delete operation to the UI but does not mention replacing the sidebar or pinning to a specific harness release [3].\n- **dsh-agent-swarm** is a local execution plugin that requires a specific peer range (`0.2.1-rc.2`) enforced by the",
+  "thinking": "",
+  "prompt_tokens": 2423,
+  "completion_tokens": 280,
+  "ttft_ms": 1213.84,
+  "generation_ms": 27597.65,
+  "decode_ms": 26383.81,
+  "tokens_per_sec": 10.61,
+  "tokens_per_sec_incl_prefill": 10.15,
+  "finish_reason": "length"
+ },
+ "answer": "The provided passages do not contain a single repository that simultaneously satisfies all conditions: replacing the stock sidebar, mounting a prebuilt client plugin, having no server build step, and being pinned to one exact harness release.\n\n- **dsh-workspace-status** replaces the stock sidebar with an inserted container and has no server-side build step (Node is only required for the build-free package and tests), but it is pinned to a range (`>=0.2.1-rc.2 <0.3.0-0`) rather than one exact release, and it does not mount a \"prebuilt client plugin\" in the general sense (it is a specific workspace status plugin) [1].\n- **dsh-plugin-background** is a client-side plugin that modifies the background and is registered in the `sidebar.footer.action` slot, but the passages do not state that it replaces the stock sidebar or that it is pinned to one exact harness release; it only mentions compatibility with `deepseek-ai/deepseek-harness` generally [2].\n- **dsh-session-deleter** adds a delete operation to the UI but does not mention replacing the sidebar or pinning to a specific harness release [3].\n- **dsh-agent-swarm** is a local execution plugin that requires a specific peer range (`0.2.1-rc.2`) enforced by the",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Stijnus/dsh-workspace-status",
+   "chunk_id": "md_cap512-48c01b639f266930",
+   "heading_path": "dsh-workspace-status > How it works > Internal dependencies",
+   "url": "https://github.com/Stijnus/dsh-workspace-status/blob/HEAD/README.md#internal-dependencies",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "haozhu11/dsh-plugin-background",
+   "chunk_id": "md_cap512-d2c8002863a63e2c",
+   "heading_path": "dsh-plugin-background",
+   "url": "https://github.com/haozhu11/dsh-plugin-background/blob/HEAD/README.md#dsh-plugin-background",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "ghgjkbf/dsh-session-deleter",
+   "chunk_id": "md_cap512-bf0cc39da801d890",
+   "heading_path": "dsh-session-deleter",
+   "url": "https://github.com/ghgjkbf/dsh-session-deleter/blob/HEAD/README.md#dsh-session-deleter",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "TT-Wang/dsh-agent-swarm",
+   "chunk_id": "md_cap512-d18573a8959bb951",
+   "heading_path": "Agent Swarm for DeepSeek Harness > Scope and practical limits",
+   "url": "https://github.com/TT-Wang/dsh-agent-swarm/blob/HEAD/README.md#scope-and-practical-limits",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Stijnus/dsh-workspace-status",
+    "chunk_id": "md_cap512-48c01b639f266930",
+    "heading_path": "dsh-workspace-status > How it works > Internal dependencies",
+    "citation_status": "head_only",
+    "url": "https://github.com/Stijnus/dsh-workspace-status/blob/HEAD/README.md#internal-dependencies"
+   },
+   {
+    "number": 2,
+    "repo": "haozhu11/dsh-plugin-background",
+    "chunk_id": "md_cap512-d2c8002863a63e2c",
+    "heading_path": "dsh-plugin-background",
+    "citation_status": "head_only",
+    "url": "https://github.com/haozhu11/dsh-plugin-background/blob/HEAD/README.md#dsh-plugin-background"
+   },
+   {
+    "number": 3,
+    "repo": "ghgjkbf/dsh-session-deleter",
+    "chunk_id": "md_cap512-bf0cc39da801d890",
+    "heading_path": "dsh-session-deleter",
+    "citation_status": "head_only",
+    "url": "https://github.com/ghgjkbf/dsh-session-deleter/blob/HEAD/README.md#dsh-session-deleter"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4
+  ],
+  "uncited_claims": [
+   "The provided passages do not contain a single repository that simultaneously satisfies all conditions: replacing the stock sidebar, mounting a prebuilt client plugin, having no server build step, and being pinned to one exact harness releas",
+   "**dsh-plugin-background** is a client-side plugin that modifies the background and is registered in the `sidebar.footer.action` slot, but the passages do not state that it replaces the stock sidebar or that it is pinned to one exact harness",
+   "**dsh-agent-swarm** is a local execution plugin that requires a specific peer range (`0.2.1-rc.2`) enforced by the"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 87.65,
+  "evidence_ms": 64.56,
+  "generation_ms": 27597.65,
+  "ttft_ms": 1213.84,
+  "end_to_end_ms": 27749.86,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:26:10Z",
+   "generation_ms": 27603.04,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:26:10Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:26:10Z"
+ }
+}

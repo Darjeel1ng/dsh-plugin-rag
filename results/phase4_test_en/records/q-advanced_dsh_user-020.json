@@ -1,0 +1,530 @@
+{
+ "question_id": "q-advanced_dsh_user-020",
+ "task_type": null,
+ "subtype": null,
+ "question": "Is there a console hook with `setIntensity` anywhere in the 0.2–2.5 range and `setVolume` from 0 to 1, or do I only get the on/off toggle in the plugin list?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 104.81,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 12.887,
+    "encode_ms": 0.0,
+    "search_ms": 13.074
+   },
+   "dense": {
+    "retrieve_ms": 88.026,
+    "encode_ms": 66.449,
+    "search_ms": 21.999
+   },
+   "fusion_ms": 0.602,
+   "evidence_ms": 0.349,
+   "total_ms": 104.65
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "huangzhilin-hzl/dsh-power-type",
+    "rrf_score": 0.160173160173,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9437191ab9e259a5"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "takasurazeem/websearch-dsh",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-31f4142409bcc2d0",
+     "md_cap512-2af962f4eb9e4cdb"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "wyzh0117/dsh-notebook",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-60decd63a61d4261"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "kazecreator/dsh-settings-pro",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-34043d2a24004e3c",
+     "md_cap512-bc7895c11d9ab623"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "burning-frappuccino/dsh-turbo",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-78797d7e1eecbc95"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "MeruSu/dsh-better-notice",
+    "rrf_score": 0.096749226006,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6ab8fd793ffc65cd",
+     "md_cap512-63f83c37834e502c",
+     "md_cap512-76b3e8d528bb3548"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "AuraxM/dsh-plugin-confirm-check",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ab8390451f8efd2a",
+     "md_cap512-589eb78cb78572fb",
+     "md_cap512-a99aa87cc126f18b"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "fishOfOUC/plugin-ui-controls",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d52803c13030f643",
+     "md_cap512-b4ec212a07b88615",
+     "md_cap512-768974561dc9dc69"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "phoenixyun/dsh-plugin-live-diff",
+    "rrf_score": 0.088888888889,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ea5d4a48b1cc5812",
+     "md_cap512-9639d87bef86bfdb"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "SeerableOfficial/dsh-web-search-toggle",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-490307e01968bb8d"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "huangzhilin-hzl/dsh-power-type",
+   "chunk_id": "md_cap512-9437191ab9e259a5",
+   "heading_path": "dsh-power-type > Installation",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/huangzhilin-hzl/dsh-power-type/blob/HEAD/README.md#installation",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9a6360f4b4a2b4f69b2c2762ac5da0a1dacf36d4a4f89f73c23b3291fe0d8b03",
+   "readme_path": "README.md",
+   "quote": "## Installation\n\nRequires DSH Web `>=0.2.1-rc.2 <0.3.0`.\n\n```sh\ndsh plugin --profile web add dsh-power-type\n```\n\nTo install the current commit instead of the published release, use the repository:\n\n```sh\ndsh plugin --profile web add github:huangzhilin-hzl/dsh-power-type\n```\n\nIf running DSH from source, execute this from the **DSH repository root**:\n\n```sh\npnpm dsh plugin --profile web add github:huangzhilin-hzl/dsh-power-type\n```\n\nRestart DSH Web and refresh the page after installation. No plugin build is required.\n\nFor local development, install from a local checkout instead:\n\n```sh\ndsh plugin --profile web add /absolute/path/to/dsh-power-type\n```\n\nLocal installation uses a directory link, so keep that directory in place.\n\n## Usage\n\nStart typing in the composer. Effects are enabled by default. Toggle the plugin under **Plugins → Installed plugins → Power Type**.\n\nAdjust intensity and sound in the browser console:\n\n```js\nwindow.__dshPowerType.setIntensity(1.5)      // Default: 1; range: 0.2–2.5\nwindow.__dshPowerType.setSoundEnabled(false) // Mute key/Enter cues\nwindow.__dshPowerType.setVolume(0.5)         // 0–1, default 0.9\n```\n\nSettings are saved locally in the browser.\n\n## Uninstall\n\n```sh\ndsh plugin --profile web remove dsh-power-type\n```\n\nFor a DSH source checkout, use `pnpm dsh` instead of `dsh`.\n\n",
+   "full_chars": 1325,
+   "sent_chars": 1325,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "takasurazeem/websearch-dsh",
+   "chunk_id": "md_cap512-31f4142409bcc2d0",
+   "heading_path": "websearch-dsh > FAQ",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/takasurazeem/websearch-dsh/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c20cbacb913082344985c29ef7a46159da35e665c7cb2d09c6d2d7f4c0706d54",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**Why one composite provider instead of five?** The harness's `web` seam selects one `searchProvider` at construction time (`dsh-web` pins it — there is no runtime re-selection seam). A single composite provider is the only way to do failover *and* keep the built-in `web_search` tool as the single model-facing surface.\n\n**Why not an MCP server?** A native plugin skips the sidecar process and its own lifecycle: it registers directly on the harness seams (tools, settings, credentials, system prompt), so the on/off toggle, approval semantics, and live config behave like first-party features.\n\n**Does it work outside the web GUI?** Yes — the chain, tools, command, and context section are server-side and work in `dsh chat`/headless too. Only the toggle *card* is a web-client feature (the settings.yaml file works everywhere).\n\n**Will it spend my credits while I'm just chatting?** Only when `web_search` is actually called and the toggle is on. The model-context section is one static paragraph.\n\n**Can I reorder providers?** Yes — `priority` in the row config (e.g. put `serper` first). Unknown ids are dropped with a validation warning, never a crash.\n\n",
+   "full_chars": 1168,
+   "sent_chars": 1168,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "wyzh0117/dsh-notebook",
+   "chunk_id": "md_cap512-60decd63a61d4261",
+   "heading_path": "dsh-notebook > FAQ",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wyzh0117/dsh-notebook/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0bf55e69d0a9598b3fce3bb0ff0945bb3746a28534fd5e7488ab362810214d1d",
+   "readme_path": "README.md",
+   "quote": "**Can images get lost?**\nNot silently. A failed upload keeps the entry as an error item you can retry; an unwritable `$DSH_HOME` degrades the store to memory with `degraded: true` on every response, surfaced as a banner.\n\n**Do I have to install a sidebar plugin for this to show up?**\nNo. The page renders in the right sidebar DSH ships; `>=0.2.0-rc.2` is the only requirement. The third-party carriers this plugin used to target are gone, and one of them cannot load on 0.2 at all.\n\n**The plugin row is disabled and nothing renders — what do I check?**\nWhether the bundle loaded at all, before anything else. dsh `0.2.0-rc.2` skips an entire profile bundle when one `@deepseek-ai/dsh*` peer range in its `package.json` fails `semver.satisfies(runtimeVersion, range, { includePrerelease: true })`, and the log says `dsh: skipping profile bundle \"dsh-notebook\": … incompatible …`. `engines.dsh` in `dsh.plugin.json` is not enforced in rc.2, so the peer ranges are the only gate. Install the release built for your version line, or exempt the pair with `dsh plugin allow-version` (reversible with the matching `disallow` command) — see [If the plugin does not load at all](#if-the-plugin-does-not-load-at-all).\n\n**`pnpm install` fails with `ERR_PNPM_NO_MATCHING_VERSION: @deepseek-ai/dsh-*`?**\nThat is pnpm auto-installing peers. The root `pnpm-workspace.yaml` sets `autoInstallPeers: false` (pnpm 11 reads project settings from there); add the same setting if you replicate the package config elsewhere.\n\n",
+   "full_chars": 1504,
+   "sent_chars": 1504,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "kazecreator/dsh-settings-pro",
+   "chunk_id": "md_cap512-34043d2a24004e3c",
+   "heading_path": "@kazecreator/dsh-settings-pro > Install & enable with one prompt",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/kazecreator/dsh-settings-pro/blob/HEAD/README.md#install-enable-with-one-prompt",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "52534c6293544372e49c3b05d8340c17cc0bd34c0ad7ecd75ad4dbb9b903fac8",
+   "readme_path": "README.md",
+   "quote": "## Install & enable with one prompt\n\nThis replaces the whole [Quick start](#quick-start) above — you do **not** need to do those steps first. DSH's agent has file access, so just paste one prompt and it does both install and enable for you. Replace the `[...]` list with the features you want:\n\nUsage and Memory are optional and off by default, so you can leave them out of the list entirely — only the features you name get enabled.\n\n```text\nInstall the @kazecreator/dsh-settings-pro plugin into this DSH profile and enable these features: [usage, memory, pets, vision, telegram, wechat]. Keep anything I didn't list disabled.\n\n1. Install the package: run `dsh plugin --profile <profile> add @kazecreator/dsh-settings-pro` (or `pnpm add @kazecreator/dsh-settings-pro` in the profile directory).\n2. Add an `insert` entry for plugin id `dsh-settings-pro` (name `@kazecreator/dsh-settings-pro`) to the profile's `cordis.patch.yml`, and in its `config` turn on only the features I named:\n   - usage    → `usageEnabled: true`\n   - memory   → `memoryEnabled: true`\n   - pets     → `petsEnabled: true`\n   - vision   → `visionEnabled: true` (plus `visionBaseUrl`, `visionModel`, `visionApiKeyEnv` — ask me for these if I didn't give them)\n   - telegram → `telegramEnabled: true` (plus `telegramBotToken`, `telegramAllowedUserIds` — ask me for these if I didn't give them)\n   - wechat   → `wechatEnabled: true`\n3. Restart DSH so the new plugin loads.\n```\n\nThe agent installs the package, writes the patch, sets exactly the `*Enabled` keys you named, and leaves everything else off. After a restart the features run; from then on you can still flip any toggle live in **Settings Pro**.\n\n",
+   "full_chars": 1678,
+   "sent_chars": 1678,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "burning-frappuccino/dsh-turbo",
+   "chunk_id": "md_cap512-78797d7e1eecbc95",
+   "heading_path": "DSH OVERDRIVE > What it actually does > The toggle",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/burning-frappuccino/dsh-turbo/blob/e47d8b787544fff5dcea65beb53f21bed4348fb1/README.md#the-toggle",
+   "citation_status": "pinned_commit",
+   "commit_sha": "e47d8b787544fff5dcea65beb53f21bed4348fb1",
+   "readme_sha256": "7db3f19c31effde37938c21054920b08e1283cbfebbdae49c80a32ad59c507ac",
+   "readme_path": "README.md",
+   "quote": "### The toggle\n\n- OFF → `Turbo`\n- ON / Fast → `⚡ 极速`\n- ON / Max → `🔥 极限`\n- drag the two-position slider to change gear\n- in flight → `Switching…`\n- bridge unreachable → `Turbo unavailable`\n\nIt sits in the official `conversation.input.right` slot (compact controls left of\nthe submit button). The brief's first choice, `conversation.input.activity`, is a\nsingle-occupant slot that renders the submit button itself, so it cannot host an\nextra control — see report §2.2. `?` opens a user-facing result summary with the\nrounded benefit figures and an invitation to run the same-task ON/OFF test.\nTechnical diagnostics stay available through the Host API instead of being\nshown to ordinary users.\n\n## Install\n\n### 1. Install from the market or GitHub\n\nAfter the market entry is published, install it there or use the same GitHub source directly:\n\n```powershell\ndsh plugin --profile desktop add github:burning-frappuccino/dsh-turbo\n```\n\nDo **not** run `dsh plugin add dsh-turbo`: the package with that name on npm is an unrelated\nproject. This plugin's canonical install source is `github:burning-frappuccino/dsh-turbo`.\n\n### 2. Build from source (optional)\n\n```powershell\ngit clone https://github.com/burning-frappuccino/dsh-turbo.git\ncd C:\\path\\to\\dsh-turbo\npnpm install --frozen-lockfile\npnpm run build     # writes lib/index.js + lib/client.js\npnpm test          # 46 tests: state, gears, policy, toggle, compatibility\n```\n\n`lib/` is generated; the package ships it so consumers do not need a toolchain.\n\n",
+   "full_chars": 1503,
+   "sent_chars": 1503,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1874,
+  "prompt_tokens": 2547,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-6ab8fd793ffc65cd",
+   "repo": "MeruSu/dsh-better-notice",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ab8390451f8efd2a",
+   "repo": "AuraxM/dsh-plugin-confirm-check",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d52803c13030f643",
+   "repo": "fishOfOUC/plugin-ui-controls",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ea5d4a48b1cc5812",
+   "repo": "phoenixyun/dsh-plugin-live-diff",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-490307e01968bb8d",
+   "repo": "SeerableOfficial/dsh-web-search-toggle",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2af962f4eb9e4cdb",
+   "repo": "takasurazeem/websearch-dsh",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-bc7895c11d9ab623",
+   "repo": "kazecreator/dsh-settings-pro",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] huangzhilin-hzl/dsh-power-type — dsh-power-type > Installation\n## Installation\n\nRequires DSH Web `>=0.2.1-rc.2 <0.3.0`.\n\n```sh\ndsh plugin --profile web add dsh-power-type\n```\n\nTo install the current commit instead of the published release, use the repository:\n\n```sh\ndsh plugin --profile web add github:huangzhilin-hzl/dsh-power-type\n```\n\nIf running DSH from source, execute this from the **DSH repository root**:\n\n```sh\npnpm dsh plugin --profile web add github:huangzhilin-hzl/dsh-power-type\n```\n\nRestart DSH Web and refresh the page after installation. No plugin build is required.\n\nFor local development, install from a local checkout instead:\n\n```sh\ndsh plugin --profile web add /absolute/path/to/dsh-power-type\n```\n\nLocal installation uses a directory link, so keep that directory in place.\n\n## Usage\n\nStart typing in the composer. Effects are enabled by default. Toggle the plugin under **Plugins → Installed plugins → Power Type**.\n\nAdjust intensity and sound in the browser console:\n\n```js\nwindow.__dshPowerType.setIntensity(1.5)      // Default: 1; range: 0.2–2.5\nwindow.__dshPowerType.setSoundEnabled(false) // Mute key/Enter cues\nwindow.__dshPowerType.setVolume(0.5)         // 0–1, default 0.9\n```\n\nSettings are saved locally in the browser.\n\n## Uninstall\n\n```sh\ndsh plugin --profile web remove dsh-power-type\n```\n\nFor a DSH source checkout, use `pnpm dsh` instead of `dsh`.\n\n\n\n[2] takasurazeem/websearch-dsh — websearch-dsh > FAQ\n## FAQ\n\n**Why one composite provider instead of five?** The harness's `web` seam selects one `searchProvider` at construction time (`dsh-web` pins it — there is no runtime re-selection seam). A single composite provider is the only way to do failover *and* keep the built-in `web_search` tool as the single model-facing surface.\n\n**Why not an MCP server?** A native plugin skips the sidecar process and its own lifecycle: it registers directly on the harness seams (tools, settings, credentials, system prompt), so the on/off toggle, approval semantics, and live config behave like first-party features.\n\n**Does it work outside the web GUI?** Yes — the chain, tools, command, and context section are server-side and work in `dsh chat`/headless too. Only the toggle *card* is a web-client feature (the settings.yaml file works everywhere).\n\n**Will it spend my credits while I'm just chatting?** Only when `web_search` is actually called and the toggle is on. The model-context section is one static paragraph.\n\n**Can I reorder providers?** Yes — `priority` in the row config (e.g. put `serper` first). Unknown ids are dropped with a validation warning, never a crash.\n\n\n\n[3] wyzh0117/dsh-notebook — dsh-notebook > FAQ\n**Can images get lost?**\nNot silently. A failed upload keeps the entry as an error item you can retry; an unwritable `$DSH_HOME` degrades the store to memory with `degraded: true` on every response, surfaced as a banner.\n\n**Do I have to install a sidebar plugin for this to show up?**\nNo. The page renders in the right sidebar DSH ships; `>=0.2.0-rc.2` is the only requirement. The third-party carriers this plugin used to target are gone, and one of them cannot load on 0.2 at all.\n\n**The plugin row is disabled and nothing renders — what do I check?**\nWhether the bundle loaded at all, before anything else. dsh `0.2.0-rc.2` skips an entire profile bundle when one `@deepseek-ai/dsh*` peer range in its `package.json` fails `semver.satisfies(runtimeVersion, range, { includePrerelease: true })`, and the log says `dsh: skipping profile bundle \"dsh-notebook\": … incompatible …`. `engines.dsh` in `dsh.plugin.json` is not enforced in rc.2, so the peer ranges are the only gate. Install the release built for your version line, or exempt the pair with `dsh plugin allow-version` (reversible with the matching `disallow` command) — see [If the plugin does not load at all](#if-the-plugin-does-not-load-at-all).\n\n**`pnpm install` fails with `ERR_PNPM_NO_MATCHING_VERSION: @deepseek-ai/dsh-*`?**\nThat is pnpm auto-installing peers. The root `pnpm-workspace.yaml` sets `autoInstallPeers: false` (pnpm 11 reads project settings from there); add the same setting if you replicate the package config elsewhere.\n\n\n\n[4] kazecreator/dsh-settings-pro — @kazecreator/dsh-settings-pro > Install & enable with one prompt\n## Install & enable with one prompt\n\nThis replaces the whole [Quick start](#quick-start) above — you do **not** need to do those steps first. DSH's agent has file access, so just paste one prompt and it does both install and enable for you. Replace the `[...]` list with the features you want:\n\nUsage and Memory are optional and off by default, so you can leave them out of the list entirely — only the features you name get enabled.\n\n```text\nInstall the @kazecreator/dsh-settings-pro plugin into this DSH profile and enable these features: [usage, memory, pets, vision, telegram, wechat]. Keep anything I didn't list disabled.\n\n1. Install the package: run `dsh plugin --profile <profile> add @kazecreator/dsh-settings-pro` (or `pnpm add @kazecreator/dsh-settings-pro` in the profile directory).\n2. Add an `insert` entry for plugin id `dsh-settings-pro` (name `@kazecreator/dsh-settings-pro`) to the profile's `cordis.patch.yml`, and in its `config` turn on only the features I named:\n   - usage    → `usageEnabled: true`\n   - memory   → `memoryEnabled: true`\n   - pets     → `petsEnabled: true`\n   - vision   → `visionEnabled: true` (plus `visionBaseUrl`, `visionModel`, `visionApiKeyEnv` — ask me for these if I didn't give them)\n   - telegram → `telegramEnabled: true` (plus `telegramBotToken`, `telegramAllowedUserIds` — ask me for these if I didn't give them)\n   - wechat   → `wechatEnabled: true`\n3. Restart DSH so the new plugin loads.\n```\n\nThe agent installs the package, writes the patch, sets exactly the `*Enabled` keys you named, and leaves everything else off. After a restart the features run; from then on you can still flip any toggle live in **Settings Pro**.\n\n\n\n[5] burning-frappuccino/dsh-turbo — DSH OVERDRIVE > What it actually does > The toggle\n### The toggle\n\n- OFF → `Turbo`\n- ON / Fast → `⚡ 极速`\n- ON / Max → `🔥 极限`\n- drag the two-position slider to change gear\n- in flight → `Switching…`\n- bridge unreachable → `Turbo unavailable`\n\nIt sits in the official `conversation.input.right` slot (compact controls left of\nthe submit button). The brief's first choice, `conversation.input.activity`, is a\nsingle-occupant slot that renders the submit button itself, so it cannot host an\nextra control — see report §2.2. `?` opens a user-facing result summary with the\nrounded benefit figures and an invitation to run the same-task ON/OFF test.\nTechnical diagnostics stay available through the Host API instead of being\nshown to ordinary users.\n\n## Install\n\n### 1. Install from the market or GitHub\n\nAfter the market entry is published, install it there or use the same GitHub source directly:\n\n```powershell\ndsh plugin --profile desktop add github:burning-frappuccino/dsh-turbo\n```\n\nDo **not** run `dsh plugin add dsh-turbo`: the package with that name on npm is an unrelated\nproject. This plugin's canonical install source is `github:burning-frappuccino/dsh-turbo`.\n\n### 2. Build from source (optional)\n\n```powershell\ngit clone https://github.com/burning-frappuccino/dsh-turbo.git\ncd C:\\path\\to\\dsh-turbo\npnpm install --frozen-lockfile\npnpm run build     # writes lib/index.js + lib/client.js\npnpm test          # 46 tests: state, gears, policy, toggle, compatibility\n```\n\n`lib/` is generated; the package ships it so consumers do not need a toolchain.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Is there a console hook with `setIntensity` anywhere in the 0.2–2.5 range and `setVolume` from 0 to 1, or do I only get the on/off toggle in the plugin list?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2547
+ },
+ "generation": {
+  "text": "Yes, the `dsh-power-type` plugin provides console hooks with `setIntensity` (range 0.2–2.5) and `setVolume` (range 0–1) [1].\n\n*   **`dsh-power-type`**: Offers the following console hooks:\n    *   `window.__dshPowerType.setIntensity(1.5)` with a default of 1 and a range of 0.2–2.5 [1].\n    *   `window.__dshPowerType.setVolume(0.5)` with a range of 0–1 and a default of 0.9 [1].\n    *   Settings are saved locally in the browser [1].\n\n*   **`dsh-settings-pro`**: Does not mention `setIntensity` or `setVolume` hooks; it only lists feature toggles like `usageEnabled`, `memoryEnabled`, etc., which are configured via `cordis.patch.yml` [4].\n\n*   **`dsh-turbo`**: Provides an on/off toggle (OFF/Turbo, ON/Fast, ON/Max) via a slider in the UI but does not mention `setIntensity` or `setVolume` console hooks [5].\n\n*   **`websearch-dsh`**: Does not mention `setIntensity` or",
+  "raw_text": "Yes, the `dsh-power-type` plugin provides console hooks with `setIntensity` (range 0.2–2.5) and `setVolume` (range 0–1) [1].\n\n*   **`dsh-power-type`**: Offers the following console hooks:\n    *   `window.__dshPowerType.setIntensity(1.5)` with a default of 1 and a range of 0.2–2.5 [1].\n    *   `window.__dshPowerType.setVolume(0.5)` with a range of 0–1 and a default of 0.9 [1].\n    *   Settings are saved locally in the browser [1].\n\n*   **`dsh-settings-pro`**: Does not mention `setIntensity` or `setVolume` hooks; it only lists feature toggles like `usageEnabled`, `memoryEnabled`, etc., which are configured via `cordis.patch.yml` [4].\n\n*   **`dsh-turbo`**: Provides an on/off toggle (OFF/Turbo, ON/Fast, ON/Max) via a slider in the UI but does not mention `setIntensity` or `setVolume` console hooks [5].\n\n*   **`websearch-dsh`**: Does not mention `setIntensity` or",
+  "thinking": "",
+  "prompt_tokens": 2547,
+  "completion_tokens": 280,
+  "ttft_ms": 1061.65,
+  "generation_ms": 19110.97,
+  "decode_ms": 18049.32,
+  "tokens_per_sec": 15.51,
+  "tokens_per_sec_incl_prefill": 14.65,
+  "finish_reason": "length"
+ },
+ "answer": "Yes, the `dsh-power-type` plugin provides console hooks with `setIntensity` (range 0.2–2.5) and `setVolume` (range 0–1) [1].\n\n*   **`dsh-power-type`**: Offers the following console hooks:\n    *   `window.__dshPowerType.setIntensity(1.5)` with a default of 1 and a range of 0.2–2.5 [1].\n    *   `window.__dshPowerType.setVolume(0.5)` with a range of 0–1 and a default of 0.9 [1].\n    *   Settings are saved locally in the browser [1].\n\n*   **`dsh-settings-pro`**: Does not mention `setIntensity` or `setVolume` hooks; it only lists feature toggles like `usageEnabled`, `memoryEnabled`, etc., which are configured via `cordis.patch.yml` [4].\n\n*   **`dsh-turbo`**: Provides an on/off toggle (OFF/Turbo, ON/Fast, ON/Max) via a slider in the UI but does not mention `setIntensity` or `setVolume` console hooks [5].\n\n*   **`websearch-dsh`**: Does not mention `setIntensity` or",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "huangzhilin-hzl/dsh-power-type",
+   "chunk_id": "md_cap512-9437191ab9e259a5",
+   "heading_path": "dsh-power-type > Installation",
+   "url": "https://github.com/huangzhilin-hzl/dsh-power-type/blob/HEAD/README.md#installation",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "takasurazeem/websearch-dsh",
+   "chunk_id": "md_cap512-31f4142409bcc2d0",
+   "heading_path": "websearch-dsh > FAQ",
+   "url": "https://github.com/takasurazeem/websearch-dsh/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "wyzh0117/dsh-notebook",
+   "chunk_id": "md_cap512-60decd63a61d4261",
+   "heading_path": "dsh-notebook > FAQ",
+   "url": "https://github.com/wyzh0117/dsh-notebook/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "kazecreator/dsh-settings-pro",
+   "chunk_id": "md_cap512-34043d2a24004e3c",
+   "heading_path": "@kazecreator/dsh-settings-pro > Install & enable with one prompt",
+   "url": "https://github.com/kazecreator/dsh-settings-pro/blob/HEAD/README.md#install-enable-with-one-prompt",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "burning-frappuccino/dsh-turbo",
+   "chunk_id": "md_cap512-78797d7e1eecbc95",
+   "heading_path": "DSH OVERDRIVE > What it actually does > The toggle",
+   "url": "https://github.com/burning-frappuccino/dsh-turbo/blob/e47d8b787544fff5dcea65beb53f21bed4348fb1/README.md#the-toggle",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "huangzhilin-hzl/dsh-power-type",
+    "chunk_id": "md_cap512-9437191ab9e259a5",
+    "heading_path": "dsh-power-type > Installation",
+    "citation_status": "head_only",
+    "url": "https://github.com/huangzhilin-hzl/dsh-power-type/blob/HEAD/README.md#installation"
+   },
+   {
+    "number": 4,
+    "repo": "kazecreator/dsh-settings-pro",
+    "chunk_id": "md_cap512-34043d2a24004e3c",
+    "heading_path": "@kazecreator/dsh-settings-pro > Install & enable with one prompt",
+    "citation_status": "head_only",
+    "url": "https://github.com/kazecreator/dsh-settings-pro/blob/HEAD/README.md#install-enable-with-one-prompt"
+   },
+   {
+    "number": 5,
+    "repo": "burning-frappuccino/dsh-turbo",
+    "chunk_id": "md_cap512-78797d7e1eecbc95",
+    "heading_path": "DSH OVERDRIVE > What it actually does > The toggle",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/burning-frappuccino/dsh-turbo/blob/e47d8b787544fff5dcea65beb53f21bed4348fb1/README.md#the-toggle"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3
+  ],
+  "uncited_claims": [
+   "**`dsh-power-type`**: Offers the following console hooks:",
+   "**`dsh-settings-pro`**: Does not mention `setIntensity` or `setVolume` hooks;",
+   "**`websearch-dsh`**: Does not mention `setIntensity` or"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "**`dsh-turbo`**: Provides an on/off toggle (OFF/Turbo, ON/Fast, ON/Max) via a slider in the UI but does not mention `setIntensity` or `setVolume` console hooks [5].",
+    "identifiers": [
+     "setIntensity",
+     "setVolume"
+    ],
+    "cited_numbers": [
+     5
+    ]
+   }
+  ],
+  "n_markers": 6,
+  "n_sentences": 9,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 104.81,
+  "evidence_ms": 55.83,
+  "generation_ms": 19110.97,
+  "ttft_ms": 1061.65,
+  "end_to_end_ms": 19271.61,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:15:46Z",
+   "generation_ms": 19115.89,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:15:46Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:15:46Z"
+ }
+}

@@ -1,0 +1,496 @@
+{
+ "question_id": "q-web_profile-011",
+ "task_type": null,
+ "subtype": null,
+ "question": "I work on Linux and macOS, never Windows, and want a full editor drawer beside the chat on a single-user localhost box.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 89.146,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 6.358,
+    "encode_ms": 0.0,
+    "search_ms": 6.074
+   },
+   "dense": {
+    "retrieve_ms": 79.287,
+    "encode_ms": 56.469,
+    "search_ms": 23.572
+   },
+   "fusion_ms": 0.511,
+   "evidence_ms": 0.362,
+   "total_ms": 88.98
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "iMMIQ/dsh-code-server",
+    "rrf_score": 0.16862170088,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4ff3a64c9dbe3504",
+     "md_cap512-bd3697158acb4b4d",
+     "md_cap512-5e748d82432b9aa4"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "IndieXiaoLong/DSH-Enhance",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ed40ecb33a7f5e2d",
+     "md_cap512-2ac97324de5d3048"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "r48n34/dsh-side-memo",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-533f84f418250f5d",
+     "md_cap512-ab8db4ad456965a8"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.108675373134,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-19a9f877c7ce8742",
+     "md_cap512-1a8e811f70d4f4d2",
+     "md_cap512-ee10c601c87b8bda"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "aleksvega/dsh-tg-bridge",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-72efd9d7dab63d2b",
+     "md_cap512-0b6aa2cef93e6d18"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "pandarayc/dsh-editor-context",
+    "rrf_score": 0.104460093897,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ad49a4bfd9904c7b",
+     "md_cap512-cec29df51283a070",
+     "md_cap512-cff14ad0d52a268f"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "k-ying/dsh-vsceditor",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d41c7d14d149ec2f",
+     "md_cap512-2f4c5f6fe3040b91",
+     "md_cap512-a147847bd4cc7546"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "omdsh-plugins/omdsh-editor",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-67766950713f32fe",
+     "md_cap512-00a53a18bda1e3d7",
+     "md_cap512-743e464f9f9946f2"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "omdsh-dev/dsh-scout",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b1c024f3712c1cbd",
+     "md_cap512-8b587ada860ebddb"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "aur3l14no/dsh-mindmap",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-69d3ed02cf654cf1"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "iMMIQ/dsh-code-server",
+   "chunk_id": "md_cap512-4ff3a64c9dbe3504",
+   "heading_path": "dsh-code-server > What you get",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/iMMIQ/dsh-code-server/blob/HEAD/README.md#what-you-get",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "33694cfbd6147e2b226be93d5e1e76b2df59321dbcb2a6453a060d8e810a05c6",
+   "readme_path": "README.md",
+   "quote": "- **A full VS Code workbench in DSH Web.** Editor, integrated terminal, Git,\n  extensions and language servers run in a right-hand drawer that docks beside\n  the conversation or floats above it.\n- **The workbench follows your conversation.** Switching to a session of\n  another registered DSH workspace steers the editor to that workspace\n  instead of staying pinned to the first one.\n- **File references open in the editor.** Click a file path shown by a\n  conversation tool call and it opens in the running workbench — the window\n  first switches to the file's owning workspace when needed; read rows land\n  on the line the agent was reading.\n- **No chat panel — the conversation stays in DSH.** The workbench ships\n  without the VS Code Chat view: the drawer's left side already is the DSH\n  conversation, so a second one would only duplicate it. The editor-anchored\n  surfaces below still stream the session's replies, tool calls and all.\n- **Inline chat (Ctrl+I).** Select code, press Ctrl+I and ask — the selection\n  travels with the question, the answer streams into the inline zone, and the\n  turn also lands in the DSH conversation.\n- **Editor commands.** `DSH: Ask About This Selection` (also in the editor\n  context menu), `DSH: Fix Problems in This File`, `DSH: Explain Terminal\n  Selection`, and a `Fix with DSH` quick-fix offered on any diagnostic.\n- **Full tool output.** Bash cards whose output was truncated get an\n  **Open full output** button that opens the complete stdout/stderr files.\n- **No bundled cloud AI.** Copilot, the agent host and the MCP runtime are\n  removed from the bundled workbench; the Chat surfaces talk to your own DSH\n  session only. The plugin also seeds `chat.editor.localAgent.enabled: false`\n  and `workbench.secondarySideBar.defaultVisibility: hidden`, enforces both\n  through VS Code's configuration API after activation (including JSONC user\n  settings), and closes a restored secondary side bar on startup. Bare input\n  and Ctrl+I therefore go to the DSH participant and DSH session instead of the\n  removed built-in agent. It also sweeps any residual `github.copilot*`\n  extension left by older runtimes or manual installs.\n\n",
+   "full_chars": 2175,
+   "sent_chars": 2175,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "IndieXiaoLong/DSH-Enhance",
+   "chunk_id": "md_cap512-ed40ecb33a7f5e2d",
+   "heading_path": "🚀 Quick Start",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/IndieXiaoLong/DSH-Enhance/blob/HEAD/README.md#quick-start",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a25fa58bde48cc411fedb25c6f8a0e291aa9f798d7ad912cac6c14368cb15987",
+   "readme_path": "README.md",
+   "quote": "## 🚀 Quick Start\n\n| I want to… | How |\n| --- | --- |\n| Name a new conversation | Workspace title row `+` → type a name → create |\n| Reference a file | Drag a file / folder from the **Files** tab into the composer |\n| Edit the last prompt | Stop the turn, click the **pencil** beside Copy on the last user bubble |\n| Jump to a message | Click a node on the right timeline |\n| Adjust width / toggles | Click the floating ball → quick panel |\n\n<a id=\"compatibility\"></a>\n## 🧭 Compatibility\n\n| Item | Status |\n| --- | --- |\n| DeepSeek Harness | `0.2.1-rc.2` (compatible with 0.2.x) |\n| Web GUI | ✅ |\n| Desktop | ✅ |\n| Windows | ✅ tested |\n| macOS / Linux | Expected to work, not tested |\n\nThe plugin uses only public DSH slots, DOM markers, public services, and CSS tokens; it does not read private controller state. If a DSH upgrade changes those slots, markers, or services, the plugin may need an update.\n\n<a id=\"development\"></a>\n",
+   "full_chars": 930,
+   "sent_chars": 930,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "r48n34/dsh-side-memo",
+   "chunk_id": "md_cap512-533f84f418250f5d",
+   "heading_path": "Side Memo > What it does",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/r48n34/dsh-side-memo/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7f35df5f2be07ba810d0aa0c675674035414cde57d529e3a5a49836bb5568d64",
+   "readme_path": "README.md",
+   "quote": "## What it does\n\n- **Quick notes:** Open notes beside your chat, or in a floating drawer before a Session starts.\n- **Drag into chat:** Drag a memo from the list onto the chat box to paste its text into the message you are writing.\n- **Save a chat as a memo:** Click the chat-to-memo button in the conversation header and pick **Save whole conversation** or **Save only my prompts** from the menu to copy the visible conversation into a new memo and open it in the panel.\n- **Save a single prompt:** Hover one of your own messages and click the memo button that appears in its action row beside **copy** to save just that prompt as a new memo, without opening the header menu.\n- **Stay organized:** Search notes, add labels, filter or group by label, and pin favorites.\n- **Add images:** Paste or drag images into notes, or use the image button.\n- **Resize images:** Select an inline image for a Photoshop-style transform box, then drag a handle, nudge with the arrow keys, or reset it to its original size.\n- **Copy and transfer:** Copy notes in one click; import or export notes as Excel workbooks.\n- **Right-click actions:** Right-click a memo — or press `Shift`+`F10` — for Open, Copy, Duplicate, favorite and Delete, without leaving the list. Delete asks for a second click, like the editor.\n- **Save locally:** Notes and images stay in your browser and are available across Sessions.\n- **Stays fast:** image data is read only when the notes panel or the pre-Session drawer first opens, never at plugin startup, and off-screen memo rows skip layout and paint when the chat column resizes. A 300-memo library stays responsive even with tens of megabytes of images.\n\n",
+   "full_chars": 1670,
+   "sent_chars": 1670,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-19a9f877c7ce8742",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > Keyboard shortcuts",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#keyboard-shortcuts",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+   "readme_path": "README.md",
+   "quote": "| Key | Where | Action |\n|---|---|---|\n| `↑` / `↓` | empty composer | previous / next sent message |\n| `Shift+Tab` | composer | add/remove `/plan `, or leave plan mode |\n| `↑` / `↓` | focused queue grip | move the queued message |\n| `Esc` | while dragging | cancel the move |\n| `→` / `←` | Feature ideas page | build / skip the top card |\n| `↓` | Feature ideas page | save the top card in the project's Later list |\n| `↑` | Feature ideas page | build the top card now, without a plan |\n| `Z` | Feature ideas page | bring back the last skipped card |\n| `Enter` | new chat project menu, search box | pick the first match |\n| `↑` / `↓` | new chat project menu | move through the projects that are shown |\n| `Esc` | new chat project menu, search box | clear the search (press again to close the menu) |\n| `Tab` | empty composer with a prediction | put the prediction in the composer |\n| `Tab` | grey completion after the cursor | add the completion to the message |\n| `Esc` | empty composer with a prediction | hide the prediction |\n| `Cmd/Ctrl+Z` | composer, after **Improve prompt** | bring back the text that you typed |\n| `Esc` | composer, while **Improve prompt** runs | cancel the improvement |\n| `Enter` / `Esc` | queued message editor | save / cancel the edit |\n| `Cmd+F` on a Mac, `Ctrl+F` on Windows and Linux | open chat | open **Find in chat** |\n| `Enter` / `Shift+Enter`, `↓` / `↑` | **Find in chat** box | next / previous match |\n| `Esc` | **Find in chat** box | close the box |\n| `Cmd+Shift+E` on a Mac, `Ctrl+Shift+E` on Windows and Linux | anywhere in dsh | open the **Next waiting chat** (change it on dsh's Keyboard shortcuts page) |\n| `Cmd+Shift+K` on a Mac, `Ctrl+Shift+K` on Windows and Linux | anywhere in dsh | open the **Task board** (change it on dsh's Keyboard shortcuts page) |\n| `1`–`9` |",
+   "full_chars": 1813,
+   "sent_chars": 1813,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 24,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 24,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1700,
+  "prompt_tokens": 2328,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-72efd9d7dab63d2b",
+   "repo": "aleksvega/dsh-tg-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ad49a4bfd9904c7b",
+   "repo": "pandarayc/dsh-editor-context",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d41c7d14d149ec2f",
+   "repo": "k-ying/dsh-vsceditor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-67766950713f32fe",
+   "repo": "omdsh-plugins/omdsh-editor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b1c024f3712c1cbd",
+   "repo": "omdsh-dev/dsh-scout",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-69d3ed02cf654cf1",
+   "repo": "aur3l14no/dsh-mindmap",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-bd3697158acb4b4d",
+   "repo": "iMMIQ/dsh-code-server",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2ac97324de5d3048",
+   "repo": "IndieXiaoLong/DSH-Enhance",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] iMMIQ/dsh-code-server — dsh-code-server > What you get\n- **A full VS Code workbench in DSH Web.** Editor, integrated terminal, Git,\n  extensions and language servers run in a right-hand drawer that docks beside\n  the conversation or floats above it.\n- **The workbench follows your conversation.** Switching to a session of\n  another registered DSH workspace steers the editor to that workspace\n  instead of staying pinned to the first one.\n- **File references open in the editor.** Click a file path shown by a\n  conversation tool call and it opens in the running workbench — the window\n  first switches to the file's owning workspace when needed; read rows land\n  on the line the agent was reading.\n- **No chat panel — the conversation stays in DSH.** The workbench ships\n  without the VS Code Chat view: the drawer's left side already is the DSH\n  conversation, so a second one would only duplicate it. The editor-anchored\n  surfaces below still stream the session's replies, tool calls and all.\n- **Inline chat (Ctrl+I).** Select code, press Ctrl+I and ask — the selection\n  travels with the question, the answer streams into the inline zone, and the\n  turn also lands in the DSH conversation.\n- **Editor commands.** `DSH: Ask About This Selection` (also in the editor\n  context menu), `DSH: Fix Problems in This File`, `DSH: Explain Terminal\n  Selection`, and a `Fix with DSH` quick-fix offered on any diagnostic.\n- **Full tool output.** Bash cards whose output was truncated get an\n  **Open full output** button that opens the complete stdout/stderr files.\n- **No bundled cloud AI.** Copilot, the agent host and the MCP runtime are\n  removed from the bundled workbench; the Chat surfaces talk to your own DSH\n  session only. The plugin also seeds `chat.editor.localAgent.enabled: false`\n  and `workbench.secondarySideBar.defaultVisibility: hidden`, enforces both\n  through VS Code's configuration API after activation (including JSONC user\n  settings), and closes a restored secondary side bar on startup. Bare input\n  and Ctrl+I therefore go to the DSH participant and DSH session instead of the\n  removed built-in agent. It also sweeps any residual `github.copilot*`\n  extension left by older runtimes or manual installs.\n\n\n\n[2] IndieXiaoLong/DSH-Enhance — 🚀 Quick Start\n## 🚀 Quick Start\n\n| I want to… | How |\n| --- | --- |\n| Name a new conversation | Workspace title row `+` → type a name → create |\n| Reference a file | Drag a file / folder from the **Files** tab into the composer |\n| Edit the last prompt | Stop the turn, click the **pencil** beside Copy on the last user bubble |\n| Jump to a message | Click a node on the right timeline |\n| Adjust width / toggles | Click the floating ball → quick panel |\n\n<a id=\"compatibility\"></a>\n## 🧭 Compatibility\n\n| Item | Status |\n| --- | --- |\n| DeepSeek Harness | `0.2.1-rc.2` (compatible with 0.2.x) |\n| Web GUI | ✅ |\n| Desktop | ✅ |\n| Windows | ✅ tested |\n| macOS / Linux | Expected to work, not tested |\n\nThe plugin uses only public DSH slots, DOM markers, public services, and CSS tokens; it does not read private controller state. If a DSH upgrade changes those slots, markers, or services, the plugin may need an update.\n\n<a id=\"development\"></a>\n\n\n[3] r48n34/dsh-side-memo — Side Memo > What it does\n## What it does\n\n- **Quick notes:** Open notes beside your chat, or in a floating drawer before a Session starts.\n- **Drag into chat:** Drag a memo from the list onto the chat box to paste its text into the message you are writing.\n- **Save a chat as a memo:** Click the chat-to-memo button in the conversation header and pick **Save whole conversation** or **Save only my prompts** from the menu to copy the visible conversation into a new memo and open it in the panel.\n- **Save a single prompt:** Hover one of your own messages and click the memo button that appears in its action row beside **copy** to save just that prompt as a new memo, without opening the header menu.\n- **Stay organized:** Search notes, add labels, filter or group by label, and pin favorites.\n- **Add images:** Paste or drag images into notes, or use the image button.\n- **Resize images:** Select an inline image for a Photoshop-style transform box, then drag a handle, nudge with the arrow keys, or reset it to its original size.\n- **Copy and transfer:** Copy notes in one click; import or export notes as Excel workbooks.\n- **Right-click actions:** Right-click a memo — or press `Shift`+`F10` — for Open, Copy, Duplicate, favorite and Delete, without leaving the list. Delete asks for a second click, like the editor.\n- **Save locally:** Notes and images stay in your browser and are available across Sessions.\n- **Stays fast:** image data is read only when the notes panel or the pre-Session drawer first opens, never at plugin startup, and off-screen memo rows skip layout and paint when the chat column resizes. A 300-memo library stays responsive even with tens of megabytes of images.\n\n\n\n[4] furkancak1r/dsh-composer-plus — dsh-composer-plus — Composer Plus for DeepSeek Harness > Keyboard shortcuts\n| Key | Where | Action |\n|---|---|---|\n| `↑` / `↓` | empty composer | previous / next sent message |\n| `Shift+Tab` | composer | add/remove `/plan `, or leave plan mode |\n| `↑` / `↓` | focused queue grip | move the queued message |\n| `Esc` | while dragging | cancel the move |\n| `→` / `←` | Feature ideas page | build / skip the top card |\n| `↓` | Feature ideas page | save the top card in the project's Later list |\n| `↑` | Feature ideas page | build the top card now, without a plan |\n| `Z` | Feature ideas page | bring back the last skipped card |\n| `Enter` | new chat project menu, search box | pick the first match |\n| `↑` / `↓` | new chat project menu | move through the projects that are shown |\n| `Esc` | new chat project menu, search box | clear the search (press again to close the menu) |\n| `Tab` | empty composer with a prediction | put the prediction in the composer |\n| `Tab` | grey completion after the cursor | add the completion to the message |\n| `Esc` | empty composer with a prediction | hide the prediction |\n| `Cmd/Ctrl+Z` | composer, after **Improve prompt** | bring back the text that you typed |\n| `Esc` | composer, while **Improve prompt** runs | cancel the improvement |\n| `Enter` / `Esc` | queued message editor | save / cancel the edit |\n| `Cmd+F` on a Mac, `Ctrl+F` on Windows and Linux | open chat | open **Find in chat** |\n| `Enter` / `Shift+Enter`, `↓` / `↑` | **Find in chat** box | next / previous match |\n| `Esc` | **Find in chat** box | close the box |\n| `Cmd+Shift+E` on a Mac, `Ctrl+Shift+E` on Windows and Linux | anywhere in dsh | open the **Next waiting chat** (change it on dsh's Keyboard shortcuts page) |\n| `Cmd+Shift+K` on a Mac, `Ctrl+Shift+K` on Windows and Linux | anywhere in dsh | open the **Task board** (change it on dsh's Keyboard shortcuts page) |\n| `1`–`9` |\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I work on Linux and macOS, never Windows, and want a full editor drawer beside the chat on a single-user localhost box.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2328
+ },
+ "generation": {
+  "text": "For a full editor drawer beside the chat on a single-user localhost box, the **iMMIQ/dsh-code-server** plugin provides this functionality:\n\n- It includes a full VS Code workbench in DSH Web with an editor, integrated terminal, Git, extensions, and language servers running in a right-hand drawer that docks beside the conversation or floats above it [1].\n- The workbench follows your conversation; switching to another registered DSH workspace steers the editor to that workspace instead of staying pinned [1].\n- File references open in the editor when clicked, and the window switches to the file's owning workspace if needed [1].\n- It ships without the VS Code Chat view to avoid duplication, as the conversation stays in DSH [1].\n- It supports inline chat via `Ctrl+I`, which travels with the question and streams the answer into the inline zone [1].\n- It offers editor commands such as `DSH: Ask About This Selection`, `DSH: Fix Problems in This File`, `DSH: Explain Terminal Selection`, and a `Fix with DSH` quick-fix [1].\n- It provides full tool output, including an **Open full output** button for truncated Bash cards [1].\n- It removes bundled cloud AI (Copilot, agent host, MCP runtime) and enforces configuration via VS Code's",
+  "raw_text": "For a full editor drawer beside the chat on a single-user localhost box, the **iMMIQ/dsh-code-server** plugin provides this functionality:\n\n- It includes a full VS Code workbench in DSH Web with an editor, integrated terminal, Git, extensions, and language servers running in a right-hand drawer that docks beside the conversation or floats above it [1].\n- The workbench follows your conversation; switching to another registered DSH workspace steers the editor to that workspace instead of staying pinned [1].\n- File references open in the editor when clicked, and the window switches to the file's owning workspace if needed [1].\n- It ships without the VS Code Chat view to avoid duplication, as the conversation stays in DSH [1].\n- It supports inline chat via `Ctrl+I`, which travels with the question and streams the answer into the inline zone [1].\n- It offers editor commands such as `DSH: Ask About This Selection`, `DSH: Fix Problems in This File`, `DSH: Explain Terminal Selection`, and a `Fix with DSH` quick-fix [1].\n- It provides full tool output, including an **Open full output** button for truncated Bash cards [1].\n- It removes bundled cloud AI (Copilot, agent host, MCP runtime) and enforces configuration via VS Code's",
+  "thinking": "",
+  "prompt_tokens": 2328,
+  "completion_tokens": 280,
+  "ttft_ms": 1009.69,
+  "generation_ms": 24374.06,
+  "decode_ms": 23364.38,
+  "tokens_per_sec": 11.98,
+  "tokens_per_sec_incl_prefill": 11.49,
+  "finish_reason": "length"
+ },
+ "answer": "For a full editor drawer beside the chat on a single-user localhost box, the **iMMIQ/dsh-code-server** plugin provides this functionality:\n\n- It includes a full VS Code workbench in DSH Web with an editor, integrated terminal, Git, extensions, and language servers running in a right-hand drawer that docks beside the conversation or floats above it [1].\n- The workbench follows your conversation; switching to another registered DSH workspace steers the editor to that workspace instead of staying pinned [1].\n- File references open in the editor when clicked, and the window switches to the file's owning workspace if needed [1].\n- It ships without the VS Code Chat view to avoid duplication, as the conversation stays in DSH [1].\n- It supports inline chat via `Ctrl+I`, which travels with the question and streams the answer into the inline zone [1].\n- It offers editor commands such as `DSH: Ask About This Selection`, `DSH: Fix Problems in This File`, `DSH: Explain Terminal Selection`, and a `Fix with DSH` quick-fix [1].\n- It provides full tool output, including an **Open full output** button for truncated Bash cards [1].\n- It removes bundled cloud AI (Copilot, agent host, MCP runtime) and enforces configuration via VS Code's",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "iMMIQ/dsh-code-server",
+   "chunk_id": "md_cap512-4ff3a64c9dbe3504",
+   "heading_path": "dsh-code-server > What you get",
+   "url": "https://github.com/iMMIQ/dsh-code-server/blob/HEAD/README.md#what-you-get",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "IndieXiaoLong/DSH-Enhance",
+   "chunk_id": "md_cap512-ed40ecb33a7f5e2d",
+   "heading_path": "🚀 Quick Start",
+   "url": "https://github.com/IndieXiaoLong/DSH-Enhance/blob/HEAD/README.md#quick-start",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "r48n34/dsh-side-memo",
+   "chunk_id": "md_cap512-533f84f418250f5d",
+   "heading_path": "Side Memo > What it does",
+   "url": "https://github.com/r48n34/dsh-side-memo/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-19a9f877c7ce8742",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > Keyboard shortcuts",
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#keyboard-shortcuts",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "iMMIQ/dsh-code-server",
+    "chunk_id": "md_cap512-4ff3a64c9dbe3504",
+    "heading_path": "dsh-code-server > What you get",
+    "citation_status": "head_only",
+    "url": "https://github.com/iMMIQ/dsh-code-server/blob/HEAD/README.md#what-you-get"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "For a full editor drawer beside the chat on a single-user localhost box, the **iMMIQ/dsh-code-server** plugin provides this functionality:",
+   "The workbench follows your conversation;",
+   "It removes bundled cloud AI (Copilot, agent host, MCP runtime) and enforces configuration via VS Code's"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "It offers editor commands such as `DSH: Ask About This Selection`, `DSH: Fix Problems in This File`, `DSH: Explain Terminal Selection`, and a `Fix with DSH` quick-fix [1].",
+    "identifiers": [
+     "DSH: Explain Terminal Selection"
+    ],
+    "cited_numbers": [
+     1
+    ]
+   }
+  ],
+  "n_markers": 7,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 89.146,
+  "evidence_ms": 55.34,
+  "generation_ms": 24374.06,
+  "ttft_ms": 1009.69,
+  "end_to_end_ms": 24518.55,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:02:27Z",
+   "generation_ms": 24378.83,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:02:27Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:02:27Z"
+ }
+}

@@ -1,0 +1,171 @@
+{
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "dataset_records": 24339,
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.4.4",
+    "tiktoken": "0.13.0",
+    "scipy": "1.17.1"
+  },
+  "artifacts": {
+    "dataset": [
+      {
+        "path": "datasets/FROZEN_DATASET_MANIFEST.json",
+        "exists": true,
+        "bytes": 4694,
+        "sha256": "67de75c9e4f013acdb8373289e34e33e5f016429f9db3dcc867be3bfc6126a2c"
+      },
+      {
+        "path": "data/processed/tier_a_corpus.jsonl",
+        "exists": true,
+        "bytes": 311717830,
+        "sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c"
+      },
+      {
+        "path": "data/processed/tier_a_manifest.jsonl",
+        "exists": true,
+        "bytes": 41333477,
+        "sha256": "e665a53d96f82842ce04b1f7d80d36bb40cbcf2dc61446d33d8051a732fb1369"
+      },
+      {
+        "path": "data/holdout/excluded_corpus.jsonl",
+        "exists": true,
+        "bytes": 2514314,
+        "sha256": "54ef2b030a05835112c98a55b87953e4ccc61254929043c53e6274a520f4b8a7"
+      }
+    ],
+    "eval": [
+      {
+        "path": "data/eval/candidates.jsonl",
+        "exists": true,
+        "bytes": 546900,
+        "sha256": "356951730a4e6e97c9508c0b11c66bf6b0c833f67ceda8df0bb766842b824aeb"
+      },
+      {
+        "path": "data/eval/eval_dev.jsonl",
+        "exists": true,
+        "bytes": 291512,
+        "sha256": "20f53ba0843744663cdc9b1b696a327fc3983cd749a8bc4e847395354803debc"
+      },
+      {
+        "path": "data/eval/eval_test.jsonl",
+        "exists": true,
+        "bytes": 283804,
+        "sha256": "7ca7fb88500975be2c4f283496b56c33b594e4052ae6bfd6546baa25bc50a831"
+      },
+      {
+        "path": "data/eval/EVAL_DATASET_MANIFEST.json",
+        "exists": true,
+        "bytes": 5003,
+        "sha256": "6ba1bc8ee6bebea244fc66853fa7e1c851d89f45203c49875da37c0cb155618c"
+      }
+    ],
+    "chunks": [
+      {
+        "path": "data/chunks/fixed_w256_o64.jsonl.gz",
+        "exists": true,
+        "bytes": 144565356,
+        "sha256": "e314b7c146cf5aa529180d8af81114713ecddc6834148d72bbfd59ab0ed2ccba"
+      },
+      {
+        "path": "data/chunks/fixed_w512_o64.jsonl.gz",
+        "exists": true,
+        "bytes": 128586592,
+        "sha256": "7cfd13c39b505c306b1c6a11d5731ab5a26f0f366cf341748389458dd874fbc5"
+      },
+      {
+        "path": "data/chunks/md_cap512.jsonl.gz",
+        "exists": true,
+        "bytes": 130043801,
+        "sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd"
+      },
+      {
+        "path": "data/chunks/md_cap1024.jsonl.gz",
+        "exists": true,
+        "bytes": 121910945,
+        "sha256": "3362dfffd7626d05b748b7192282726c80a7491db0e3959bb75b73175f86c045"
+      },
+      {
+        "path": "data/chunks/CHUNKS_SUMMARY.json",
+        "exists": true,
+        "bytes": 3734,
+        "sha256": "87eac7ab21f9e2e93845ea0987077ea4728d48b69a5c52707c8c3b2bb49df2ad"
+      }
+    ],
+    "results": [
+      {
+        "path": "results/sweep_dev.json",
+        "exists": true,
+        "bytes": 8016,
+        "sha256": "ebaf04dac56c07f515a06b54091cceb405ee27e6c1be1c1c69e14c84271c7cb7"
+      },
+      {
+        "path": "results/sweep_bm25_dev.json",
+        "exists": true,
+        "bytes": 5154,
+        "sha256": "3bfc9d8d4ae8f2dd2df8cf8dec769d79b85bb2b61a1ec30cf33ba179b46a9f32"
+      },
+      {
+        "path": "results/bm25_test_results.json",
+        "exists": true,
+        "bytes": 4604,
+        "sha256": "83ed70046e8fcf3fd433e49217c445b594235d56b75af994da55771b67fc5c1f"
+      },
+      {
+        "path": "results/bm25_test_per_query.jsonl",
+        "exists": true,
+        "bytes": 3218352,
+        "sha256": "4f44cfefc7d9610861b2c2710365d8c570a1e179a8aa7a1668136a24cc73034b"
+      },
+      {
+        "path": "results/error_analysis_test.json",
+        "exists": true,
+        "bytes": 12559,
+        "sha256": "117206ce96144ad0ef435e5631410dbd1881912b8466da2323a446168ba0abdc"
+      }
+    ]
+  },
+  "chunk_configs": {
+    "fixed_w256_o64": {
+      "total_chunks": 445966,
+      "chunk_stream_sha256": "e6c1212fbcb336887b419bd6f6f842db609b2fa0aea3eadfd9e8e2a596bfeee8",
+      "strategy": "fixed_token",
+      "params": {
+        "window": 256,
+        "overlap": 64
+      },
+      "tokenizer": "tiktoken 0.13.0 / cl100k_base"
+    },
+    "fixed_w512_o64": {
+      "total_chunks": 198013,
+      "chunk_stream_sha256": "961f87276c12841a4b5096955b65b9e30b1b3a1606415558c33cdf5dadb767eb",
+      "strategy": "fixed_token",
+      "params": {
+        "window": 512,
+        "overlap": 64
+      },
+      "tokenizer": "tiktoken 0.13.0 / cl100k_base"
+    },
+    "md_cap512": {
+      "total_chunks": 239037,
+      "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae",
+      "strategy": "markdown",
+      "params": {
+        "cap": 512,
+        "min_tokens": 48
+      },
+      "tokenizer": "tiktoken 0.13.0 / cl100k_base"
+    },
+    "md_cap1024": {
+      "total_chunks": 120017,
+      "chunk_stream_sha256": "b35a3bfa89fdb45c5f5915e2b0eabf0564c036db77979590587c09d68ac74313",
+      "strategy": "markdown",
+      "params": {
+        "cap": 1024,
+        "min_tokens": 48
+      },
+      "tokenizer": "tiktoken 0.13.0 / cl100k_base"
+    }
+  }
+}

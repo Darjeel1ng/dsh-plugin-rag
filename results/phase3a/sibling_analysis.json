@@ -1,0 +1,86 @@
+{
+  "analysis": "near_duplicate_plugin_confusability",
+  "corpus_repos": 24339,
+  "sibling_definition": "shares at least one distinctive repository-name token (lower-case, >=3 chars, minus generic tokens) with a gold repository for the same query",
+  "siblings_per_query": {
+    "mean": 243.92,
+    "median": 126.0,
+    "p90": 639.0,
+    "max": 1526,
+    "queries_ge_10": 136,
+    "queries_ge_50": 112,
+    "n_queries": 171
+  },
+  "systems": {
+    "bm25_md_cap512_dev_v2": {
+      "sibling_share_of_top10": 0.1386,
+      "rank1_is_non_gold_sibling_rate": 0.076,
+      "queries_with_sibling_in_topk": {
+        "@1": 0.076,
+        "@5": 0.345,
+        "@10": 0.4971
+      },
+      "n_queries": 171
+    },
+    "dense_bge_m3_dev_v2": {
+      "sibling_share_of_top10": 0.1942,
+      "rank1_is_non_gold_sibling_rate": 0.1345,
+      "queries_with_sibling_in_topk": {
+        "@1": 0.1345,
+        "@5": 0.462,
+        "@10": 0.5439
+      },
+      "n_queries": 171
+    },
+    "dense_bge_m3_hctx_dev_v2": {
+      "sibling_share_of_top10": 0.2292,
+      "rank1_is_non_gold_sibling_rate": 0.1696,
+      "queries_with_sibling_in_topk": {
+        "@1": 0.1696,
+        "@5": 0.5205,
+        "@10": 0.5965
+      },
+      "n_queries": 171
+    },
+    "dense_bge_small_en_v15_dev_v2": {
+      "sibling_share_of_top10": 0.2076,
+      "rank1_is_non_gold_sibling_rate": 0.1813,
+      "queries_with_sibling_in_topk": {
+        "@1": 0.1813,
+        "@5": 0.4795,
+        "@10": 0.5731
+      },
+      "n_queries": 171
+    },
+    "dense_bge_small_en_v15_hctx_dev_v2": {
+      "sibling_share_of_top10": 0.2456,
+      "rank1_is_non_gold_sibling_rate": 0.1754,
+      "queries_with_sibling_in_topk": {
+        "@1": 0.1754,
+        "@5": 0.4854,
+        "@10": 0.6082
+      },
+      "n_queries": 171
+    },
+    "dense_qwen3_emb_06b_dev_v2": {
+      "sibling_share_of_top10": 0.2994,
+      "rank1_is_non_gold_sibling_rate": 0.2105,
+      "queries_with_sibling_in_topk": {
+        "@1": 0.2105,
+        "@5": 0.5556,
+        "@10": 0.6316
+      },
+      "n_queries": 171
+    },
+    "dense_qwen3_emb_06b_hctx_dev_v2": {
+      "sibling_share_of_top10": 0.3269,
+      "rank1_is_non_gold_sibling_rate": 0.1988,
+      "queries_with_sibling_in_topk": {
+        "@1": 0.1988,
+        "@5": 0.5906,
+        "@10": 0.6725
+      },
+      "n_queries": 171
+    }
+  }
+}

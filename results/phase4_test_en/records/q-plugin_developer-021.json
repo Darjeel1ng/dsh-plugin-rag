@@ -1,0 +1,542 @@
+{
+ "question_id": "q-plugin_developer-021",
+ "task_type": null,
+ "subtype": null,
+ "question": "I'm installing dsh-stock-assistant - do I really need Node 18, Python 3 and akshare before the plugin will load, or only for some tools, and how do I pin a commit instead of tracking the branch head?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 86.269,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 11.289,
+    "encode_ms": 0.0,
+    "search_ms": 12.077
+   },
+   "dense": {
+    "retrieve_ms": 72.457,
+    "encode_ms": 51.269,
+    "search_ms": 21.395
+   },
+   "fusion_ms": 0.379,
+   "evidence_ms": 0.202,
+   "total_ms": 86.166
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "fxxg023/dsh-stock-assistant",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-86906f90af48c5b0",
+     "md_cap512-ea404f49472d5e6c",
+     "md_cap512-3715770a7db83849"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "xcisxc29/dsh-wechat",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-38f8517a5990c375"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "mjnhmd/dsh-git-bar",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-871abc83d38d2751",
+     "md_cap512-45d9810b3e4b3d88",
+     "md_cap512-4a80e7dfbfc7ea95"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "xiamubumu/dsh-context-reclaim",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-045d15e1bcfb5cc6",
+     "md_cap512-71d127d94acac1a9"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Abeskandr/dsh-ue-db",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-418727887785b942"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-959c2aa83cf7b8d8",
+     "md_cap512-7da094b2da940a59"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "LaynePeng/dsh-astock",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3dee26398fcef174",
+     "md_cap512-5b2576b42a8cec38",
+     "md_cap512-b5be5a2624c86b4f"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "MYiYang/dsh-git-branch",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e3f1a7ecabb3bdc7",
+     "md_cap512-a6ca89fadb01e463",
+     "md_cap512-95ff1b9c65b045e5"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "citydirector/ui-locate-mcp",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-83485c75c29fa329"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "aleleppy/leppy-loop-deepseek",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-862586211848a73e"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-86906f90af48c5b0",
+   "heading_path": "dsh-stock-assistant",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#dsh-stock-assistant",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "269f41fa1921f7a4f95b10ad90ee143b963009440e4c22447793f22b49b45221",
+   "readme_path": "README.md",
+   "quote": "# dsh-stock-assistant\n\nA-share quotes, market hotspots and quant analysis assistant — a plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH).\n\nData sources: Eastmoney public endpoints (quotes, sectors, limit-up pool, money flow, news) + Tencent quotes (adjusted K-lines) + akshare (dragon-tiger list, financial abstracts).\n\n> ⚠️ Data comes from unofficial public endpoints. For research/learning only — **not investment advice**.\n\n## Features\n\nRegisters 21 model tools, a standalone **\"Stock Assistant\"** settings section, and watch alerts (session log + Windows toast notifications).\n\n| Category | Tools |\n|---|---|\n| Quotes & analysis | `stock_quote` `stock_kline` `stock_indicators` `strategy` |\n| Personality & strategy | `stock_profile` (stock personality recognition + strategy matching + auto backtest) |\n| Hotspots | `sector_rank` `sector_flow` `limit_up_pool` `dragon_tiger` |\n| Flow, finance & news | `stock_flow` `stock_finance` `stock_news` |\n| Quant | `screen` (multi-factor screener) `backtest` (6-strategy backtest) |\n| Watchlist & alerts | `watchlist_add` `watchlist_remove` `watchlist_show` `watch_start` `watch_stop` `watch_status` `watch_alerts` |\n\nThe settings section (Settings → **Stock Assistant**) edits the watchlist, backtest/strategy parameters and alert thresholds; edits apply after clicking **Save** (bottom-right), and **Initialize** restores all defaults. Strategy parameters are grouped under per-strategy headings (e.g. \"RSI 超卖反弹 / RSI mean reversion\").\n\n## Installation\n\nPrerequisites:\n\n- Node.js ≥ 18 (required to build the client bundle)\n- Python 3 + [akshare](https://github.com/akfamily/akshare) (only `dragon_tiger` and `stock_finance` need it; `pip install akshare`)\n- Windows: toast notifications are Windows-only (silently skipped on other platforms)\n\n",
+   "full_chars": 1827,
+   "sent_chars": 1827,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-ea404f49472d5e6c",
+   "heading_path": "dsh-stock-assistant > Installation > Option 1: install from GitHub",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#option-1-install-from-github",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "269f41fa1921f7a4f95b10ad90ee143b963009440e4c22447793f22b49b45221",
+   "readme_path": "README.md",
+   "quote": "### Option 1: install from GitHub\n\n```sh\ndsh plugin --profile web add github:fxxg023/dsh-stock-assistant\n```\n\n> Recommended: pin a commit for reproducibility — `dsh plugin --profile web add git+https://github.com/fxxg023/dsh-stock-assistant.git#<commit>`\n\n### Option 2: local development\n\n```sh\ngit clone https://github.com/fxxg023/dsh-stock-assistant.git\ncd dsh-stock-assistant\npnpm install && pnpm build      # required: builds lib/client.js\n\n# install from a DSH checkout (junction into the source dir: edits are live)\ncd <path-to>/deepseek-harness\npnpm dsh plugin --profile web add <path-to>/dsh-stock-assistant\n```\n\n> ⚠️ The package declares `exports[\"./client\"]`, so `lib/client.js` MUST exist — otherwise the web boot page reports `Failed to load plugins`. A prebuilt bundle is committed, so GitHub installs need no manual build.\n\n## Usage\n\nAdd stocks to the watchlist (via chat tools or the settings section), then:\n\n- Quotes & signals: `stock_quote 600000`, `stock_kline 000001`, `strategy 300750`\n- Personality first: `stock_profile 600000` (recognizes the stock's character and recommends matched strategies, with backtests)\n- Hotspots: `sector_rank`, `limit_up_pool`, `dragon_tiger`\n- Backtests: `backtest 600519 strategy ma_cross`\n- Alerts: `watch_start` (polls the watchlist every 30 s; alerts on moves, limit up/down and volume spikes), `watch_alerts` to read the log\n\n",
+   "full_chars": 1384,
+   "sent_chars": 1384,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-2c46ad42ab5626ab",
+   "heading_path": "dsh-stock-assistant > Project layout",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#project-layout",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "269f41fa1921f7a4f95b10ad90ee143b963009440e4c22447793f22b49b45221",
+   "readme_path": "README.md",
+   "quote": "## Project layout\n\n```\n├── index.js                # host entry: registers 21 tools + settings namespace `stock-assistant`\n├── src/                    # data / quant / watch / config (plain ESM JS)\n│   ├── eastmoney.js        # Eastmoney HTTP: quotes, sectors, limit-up pool, money flow\n│   ├── tencent.js          # Tencent adjusted K-lines\n│   ├── akshare.js          # Python subprocess JSON-RPC (dragon-tiger list, financials)\n│   ├── quant.js            # 6-strategy backtest + signal dashboard\n│   ├── profile.js          # stock personality recognition + strategy matching\n│   ├── watch.js store.js notify.js\n│   └── client/             # settings section (TSX, built with tsdown)\n│       └── SettingsCard.tsx\n├── py/akshare_adapter.py   # akshare stdin/stdout JSON-RPC\n├── lib/client.js           # client bundle (prebuilt, committed)\n└── cordis.patch.yml        # plugin mount row\n```\n\n## License\n\n[MIT](./LICENSE)\n\n",
+   "full_chars": 925,
+   "sent_chars": 925,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-db9ada0a17a2c4a2",
+   "heading_path": "dsh-stock-assistant（中文版）",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#dsh-stock-assistant中文版",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "269f41fa1921f7a4f95b10ad90ee143b963009440e4c22447793f22b49b45221",
+   "readme_path": "README.md",
+   "quote": "# dsh-stock-assistant（中文版）\n\nA 股行情 / 热点 / 量化分析助手 —— [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）插件。\n\n数据源：东方财富公开接口（行情、板块、涨停池、资金流、新闻）+ 腾讯行情（前复权 K 线）+ akshare（龙虎榜、财务摘要）。\n\n> ⚠️ 数据来自非官方公开接口，仅供学习研究，**不构成投资建议**。\n\n",
+   "full_chars": 233,
+   "sent_chars": 233,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-9e03fe92181b0e7c",
+   "heading_path": "dsh-stock-assistant（中文版） > 功能",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#功能",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "269f41fa1921f7a4f95b10ad90ee143b963009440e4c22447793f22b49b45221",
+   "readme_path": "README.md",
+   "quote": "## 功能\n\n注册 21 个模型工具、一个独立设置页 **「股票助手」**、盯盘告警（会话日志 + Windows 桌面气泡通知）。\n\n| 分类 | 工具 |\n|---|---|\n| 行情分析 | `stock_quote` `stock_kline` `stock_indicators` `strategy` |\n| 股性识别 | `stock_profile`（股性识别 + 策略匹配 + 自动回测推荐策略） |\n| 热点 | `sector_rank` `sector_flow` `limit_up_pool` `dragon_tiger` |\n| 资金·财务·新闻 | `stock_flow` `stock_finance` `stock_news` |\n| 量化 | `screen`（多因子条件选股）`backtest`（6 策略回测） |\n| 自选·盯盘 | `watchlist_add` `watchlist_remove` `watchlist_show` `watch_start` `watch_stop` `watch_status` `watch_alerts` |\n\n设置页（设置 → **股票助手**）可编辑自选股、回测参数、策略参数与盯盘阈值；修改后点右下角「保存」生效，「初始化」恢复全部默认值。策略参数按策略分组显示（如「RSI 超卖反弹」小标题）。\n\n## 安装\n\n前置依赖：\n\n- Node.js ≥ 18（构建客户端 bundle 需要）\n- Python 3 + [akshare](https://github.com/akfamily/akshare)（仅 `dragon_tiger`、`stock_finance` 两个工具需要；`pip install akshare`）\n- Windows：桌面气泡通知仅 Windows 可用（其他平台自动跳过）\n\n",
+   "full_chars": 808,
+   "sent_chars": 808,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-3715770a7db83849",
+   "heading_path": "dsh-stock-assistant（中文版） > 安装 > 方式一：从 GitHub 直接安装",
+   "repo_rank": 1,
+   "repo_slot": 5,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#方式一从-github-直接安装",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "269f41fa1921f7a4f95b10ad90ee143b963009440e4c22447793f22b49b45221",
+   "readme_path": "README.md",
+   "quote": "### 方式一：从 GitHub 直接安装\n\n```sh\ndsh plugin --profile web add github:fxxg023/dsh-stock-assistant\n```\n\n> 推荐固定到某个 commit（更稳妥）：`dsh plugin --profile web add git+https://github.com/fxxg023/dsh-stock-assistant.git#<commit>`\n\n### 方式二：本地开发\n\n```sh\ngit clone https://github.com/fxxg023/dsh-stock-assistant.git\ncd dsh-stock-assistant\npnpm install && pnpm build      # 必须构建：生成 lib/client.js\n\n# 从 DSH checkout 安装（junction 直连源码目录，改完即时可见）\ncd <path-to>/deepseek-harness\npnpm dsh plugin --profile web add <path-to>/dsh-stock-assistant\n```\n\n> ⚠️ `package.json` 声明了 `exports[\"./client\"]`，**必须先 `pnpm build` 生成 `lib/client.js`**，否则 web 启动页会报 `Failed to load plugins`。本仓库已提交预构建产物，GitHub 安装无需手动构建。\n\n",
+   "full_chars": 674,
+   "sent_chars": 674,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 8,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "fxxg023/dsh-stock-assistant"
+  ],
+  "expanded_from_readme": 5,
+  "unique_after_dedupe": 8,
+  "selected": 6,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 2,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "fxxg023/dsh-stock-assistant"
+  ],
+  "sent_tokens": 1846,
+  "prompt_tokens": 2568,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-e3bdc9c5852807c8",
+   "repo": "fxxg023/dsh-stock-assistant",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3fbf15f0ae065d37",
+   "repo": "fxxg023/dsh-stock-assistant",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] fxxg023/dsh-stock-assistant — dsh-stock-assistant\n# dsh-stock-assistant\n\nA-share quotes, market hotspots and quant analysis assistant — a plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH).\n\nData sources: Eastmoney public endpoints (quotes, sectors, limit-up pool, money flow, news) + Tencent quotes (adjusted K-lines) + akshare (dragon-tiger list, financial abstracts).\n\n> ⚠️ Data comes from unofficial public endpoints. For research/learning only — **not investment advice**.\n\n## Features\n\nRegisters 21 model tools, a standalone **\"Stock Assistant\"** settings section, and watch alerts (session log + Windows toast notifications).\n\n| Category | Tools |\n|---|---|\n| Quotes & analysis | `stock_quote` `stock_kline` `stock_indicators` `strategy` |\n| Personality & strategy | `stock_profile` (stock personality recognition + strategy matching + auto backtest) |\n| Hotspots | `sector_rank` `sector_flow` `limit_up_pool` `dragon_tiger` |\n| Flow, finance & news | `stock_flow` `stock_finance` `stock_news` |\n| Quant | `screen` (multi-factor screener) `backtest` (6-strategy backtest) |\n| Watchlist & alerts | `watchlist_add` `watchlist_remove` `watchlist_show` `watch_start` `watch_stop` `watch_status` `watch_alerts` |\n\nThe settings section (Settings → **Stock Assistant**) edits the watchlist, backtest/strategy parameters and alert thresholds; edits apply after clicking **Save** (bottom-right), and **Initialize** restores all defaults. Strategy parameters are grouped under per-strategy headings (e.g. \"RSI 超卖反弹 / RSI mean reversion\").\n\n## Installation\n\nPrerequisites:\n\n- Node.js ≥ 18 (required to build the client bundle)\n- Python 3 + [akshare](https://github.com/akfamily/akshare) (only `dragon_tiger` and `stock_finance` need it; `pip install akshare`)\n- Windows: toast notifications are Windows-only (silently skipped on other platforms)\n\n\n\n[2] fxxg023/dsh-stock-assistant — dsh-stock-assistant > Installation > Option 1: install from GitHub\n### Option 1: install from GitHub\n\n```sh\ndsh plugin --profile web add github:fxxg023/dsh-stock-assistant\n```\n\n> Recommended: pin a commit for reproducibility — `dsh plugin --profile web add git+https://github.com/fxxg023/dsh-stock-assistant.git#<commit>`\n\n### Option 2: local development\n\n```sh\ngit clone https://github.com/fxxg023/dsh-stock-assistant.git\ncd dsh-stock-assistant\npnpm install && pnpm build      # required: builds lib/client.js\n\n# install from a DSH checkout (junction into the source dir: edits are live)\ncd <path-to>/deepseek-harness\npnpm dsh plugin --profile web add <path-to>/dsh-stock-assistant\n```\n\n> ⚠️ The package declares `exports[\"./client\"]`, so `lib/client.js` MUST exist — otherwise the web boot page reports `Failed to load plugins`. A prebuilt bundle is committed, so GitHub installs need no manual build.\n\n## Usage\n\nAdd stocks to the watchlist (via chat tools or the settings section), then:\n\n- Quotes & signals: `stock_quote 600000`, `stock_kline 000001`, `strategy 300750`\n- Personality first: `stock_profile 600000` (recognizes the stock's character and recommends matched strategies, with backtests)\n- Hotspots: `sector_rank`, `limit_up_pool`, `dragon_tiger`\n- Backtests: `backtest 600519 strategy ma_cross`\n- Alerts: `watch_start` (polls the watchlist every 30 s; alerts on moves, limit up/down and volume spikes), `watch_alerts` to read the log\n\n\n\n[3] fxxg023/dsh-stock-assistant — dsh-stock-assistant > Project layout\n## Project layout\n\n```\n├── index.js                # host entry: registers 21 tools + settings namespace `stock-assistant`\n├── src/                    # data / quant / watch / config (plain ESM JS)\n│   ├── eastmoney.js        # Eastmoney HTTP: quotes, sectors, limit-up pool, money flow\n│   ├── tencent.js          # Tencent adjusted K-lines\n│   ├── akshare.js          # Python subprocess JSON-RPC (dragon-tiger list, financials)\n│   ├── quant.js            # 6-strategy backtest + signal dashboard\n│   ├── profile.js          # stock personality recognition + strategy matching\n│   ├── watch.js store.js notify.js\n│   └── client/             # settings section (TSX, built with tsdown)\n│       └── SettingsCard.tsx\n├── py/akshare_adapter.py   # akshare stdin/stdout JSON-RPC\n├── lib/client.js           # client bundle (prebuilt, committed)\n└── cordis.patch.yml        # plugin mount row\n```\n\n## License\n\n[MIT](./LICENSE)\n\n\n\n[4] fxxg023/dsh-stock-assistant — dsh-stock-assistant（中文版）\n# dsh-stock-assistant（中文版）\n\nA 股行情 / 热点 / 量化分析助手 —— [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）插件。\n\n数据源：东方财富公开接口（行情、板块、涨停池、资金流、新闻）+ 腾讯行情（前复权 K 线）+ akshare（龙虎榜、财务摘要）。\n\n> ⚠️ 数据来自非官方公开接口，仅供学习研究，**不构成投资建议**。\n\n\n\n[5] fxxg023/dsh-stock-assistant — dsh-stock-assistant（中文版） > 功能\n## 功能\n\n注册 21 个模型工具、一个独立设置页 **「股票助手」**、盯盘告警（会话日志 + Windows 桌面气泡通知）。\n\n| 分类 | 工具 |\n|---|---|\n| 行情分析 | `stock_quote` `stock_kline` `stock_indicators` `strategy` |\n| 股性识别 | `stock_profile`（股性识别 + 策略匹配 + 自动回测推荐策略） |\n| 热点 | `sector_rank` `sector_flow` `limit_up_pool` `dragon_tiger` |\n| 资金·财务·新闻 | `stock_flow` `stock_finance` `stock_news` |\n| 量化 | `screen`（多因子条件选股）`backtest`（6 策略回测） |\n| 自选·盯盘 | `watchlist_add` `watchlist_remove` `watchlist_show` `watch_start` `watch_stop` `watch_status` `watch_alerts` |\n\n设置页（设置 → **股票助手**）可编辑自选股、回测参数、策略参数与盯盘阈值；修改后点右下角「保存」生效，「初始化」恢复全部默认值。策略参数按策略分组显示（如「RSI 超卖反弹」小标题）。\n\n## 安装\n\n前置依赖：\n\n- Node.js ≥ 18（构建客户端 bundle 需要）\n- Python 3 + [akshare](https://github.com/akfamily/akshare)（仅 `dragon_tiger`、`stock_finance` 两个工具需要；`pip install akshare`）\n- Windows：桌面气泡通知仅 Windows 可用（其他平台自动跳过）\n\n\n\n[6] fxxg023/dsh-stock-assistant — dsh-stock-assistant（中文版） > 安装 > 方式一：从 GitHub 直接安装\n### 方式一：从 GitHub 直接安装\n\n```sh\ndsh plugin --profile web add github:fxxg023/dsh-stock-assistant\n```\n\n> 推荐固定到某个 commit（更稳妥）：`dsh plugin --profile web add git+https://github.com/fxxg023/dsh-stock-assistant.git#<commit>`\n\n### 方式二：本地开发\n\n```sh\ngit clone https://github.com/fxxg023/dsh-stock-assistant.git\ncd dsh-stock-assistant\npnpm install && pnpm build      # 必须构建：生成 lib/client.js\n\n# 从 DSH checkout 安装（junction 直连源码目录，改完即时可见）\ncd <path-to>/deepseek-harness\npnpm dsh plugin --profile web add <path-to>/dsh-stock-assistant\n```\n\n> ⚠️ `package.json` 声明了 `exports[\"./client\"]`，**必须先 `pnpm build` 生成 `lib/client.js`**，否则 web 启动页会报 `Failed to load plugins`。本仓库已提交预构建产物，GitHub 安装无需手动构建。\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I'm installing dsh-stock-assistant - do I really need Node 18, Python 3 and akshare before the plugin will load, or only for some tools, and how do I pin a commit instead of tracking the branch head?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2568
+ },
+ "generation": {
+  "text": "Node.js ≥ 18 is required to build the client bundle, while Python 3 and akshare are only needed for specific tools (`dragon_tiger` and `stock_finance`); the plugin can be installed from GitHub without a local build because a prebuilt `lib/client.js` is committed [1][5]. To pin a commit instead of tracking the branch head, use the command `dsh plugin --profile web add git+https://github.com/fxxg023/dsh-stock-assistant.git#<commit>` [2][6].",
+  "raw_text": "Node.js ≥ 18 is required to build the client bundle, while Python 3 and akshare are only needed for specific tools (`dragon_tiger` and `stock_finance`); the plugin can be installed from GitHub without a local build because a prebuilt `lib/client.js` is committed [1][5]. To pin a commit instead of tracking the branch head, use the command `dsh plugin --profile web add git+https://github.com/fxxg023/dsh-stock-assistant.git#<commit>` [2][6].",
+  "thinking": "",
+  "prompt_tokens": 2568,
+  "completion_tokens": 116,
+  "ttft_ms": 1340.25,
+  "generation_ms": 11673.63,
+  "decode_ms": 10333.38,
+  "tokens_per_sec": 11.23,
+  "tokens_per_sec_incl_prefill": 9.94,
+  "finish_reason": "stop"
+ },
+ "answer": "Node.js ≥ 18 is required to build the client bundle, while Python 3 and akshare are only needed for specific tools (`dragon_tiger` and `stock_finance`); the plugin can be installed from GitHub without a local build because a prebuilt `lib/client.js` is committed [1][5]. To pin a commit instead of tracking the branch head, use the command `dsh plugin --profile web add git+https://github.com/fxxg023/dsh-stock-assistant.git#<commit>` [2][6].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-86906f90af48c5b0",
+   "heading_path": "dsh-stock-assistant",
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#dsh-stock-assistant",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-ea404f49472d5e6c",
+   "heading_path": "dsh-stock-assistant > Installation > Option 1: install from GitHub",
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#option-1-install-from-github",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-2c46ad42ab5626ab",
+   "heading_path": "dsh-stock-assistant > Project layout",
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#project-layout",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-db9ada0a17a2c4a2",
+   "heading_path": "dsh-stock-assistant（中文版）",
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#dsh-stock-assistant中文版",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-9e03fe92181b0e7c",
+   "heading_path": "dsh-stock-assistant（中文版） > 功能",
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#功能",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "fxxg023/dsh-stock-assistant",
+   "chunk_id": "md_cap512-3715770a7db83849",
+   "heading_path": "dsh-stock-assistant（中文版） > 安装 > 方式一：从 GitHub 直接安装",
+   "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#方式一从-github-直接安装",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "fxxg023/dsh-stock-assistant",
+    "chunk_id": "md_cap512-86906f90af48c5b0",
+    "heading_path": "dsh-stock-assistant",
+    "citation_status": "head_only",
+    "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#dsh-stock-assistant"
+   },
+   {
+    "number": 5,
+    "repo": "fxxg023/dsh-stock-assistant",
+    "chunk_id": "md_cap512-9e03fe92181b0e7c",
+    "heading_path": "dsh-stock-assistant（中文版） > 功能",
+    "citation_status": "head_only",
+    "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#功能"
+   },
+   {
+    "number": 2,
+    "repo": "fxxg023/dsh-stock-assistant",
+    "chunk_id": "md_cap512-ea404f49472d5e6c",
+    "heading_path": "dsh-stock-assistant > Installation > Option 1: install from GitHub",
+    "citation_status": "head_only",
+    "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#option-1-install-from-github"
+   },
+   {
+    "number": 6,
+    "repo": "fxxg023/dsh-stock-assistant",
+    "chunk_id": "md_cap512-3715770a7db83849",
+    "heading_path": "dsh-stock-assistant（中文版） > 安装 > 方式一：从 GitHub 直接安装",
+    "citation_status": "head_only",
+    "url": "https://github.com/fxxg023/dsh-stock-assistant/blob/HEAD/README.md#方式一从-github-直接安装"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "Node.js ≥ 18 is required to build the client bundle, while Python 3 and akshare are only needed for specific tools (`dragon_tiger` and `stock_finance`);"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "the plugin can be installed from GitHub without a local build because a prebuilt `lib/client.js` is committed [1][5].",
+    "identifiers": [
+     "lib/client.js"
+    ],
+    "cited_numbers": [
+     1,
+     5
+    ]
+   }
+  ],
+  "n_markers": 4,
+  "n_sentences": 3,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 86.269,
+  "evidence_ms": 38.83,
+  "generation_ms": 11673.63,
+  "ttft_ms": 1340.25,
+  "end_to_end_ms": 11798.73,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:32:26Z",
+   "generation_ms": 11679.2,
+   "finish_reason": "stop",
+   "completion_tokens": 116
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:32:26Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:32:26Z"
+ }
+}

@@ -1,0 +1,5247 @@
+{
+  "table_version": "phase3b-judged-pairs/v1",
+  "split": "dev",
+  "queries": 171,
+  "judged_pairs": 743,
+  "by_label": {
+    "not_relevant": 393,
+    "ambiguous": 84,
+    "relevant": 260,
+    "partially_relevant": 6
+  },
+  "by_source": {
+    "phase2_expansion_v1": 389,
+    "qrels_v2_label": 350,
+    "qrels_v2_revision": 4
+  },
+  "inputs": {
+    "v2_labels": 350,
+    "v2_revisions": 12,
+    "expansion_verdicts_all": 1128,
+    "expansion_verdicts_in_split": 570
+  },
+  "precedence": [
+    "qrels_v2_label",
+    "qrels_v2_revision",
+    "phase2_expansion_v1"
+  ],
+  "note": "ambiguous means judged-but-excluded-from-denominators, NOT unjudged. not_relevant means judged and negative, NOT unjudged.",
+  "versus_phase3a": {
+    "phase3a_judged_pairs": 350,
+    "phase3b_judged_pairs": 743,
+    "added_pairs": 393,
+    "removed_pairs": 0,
+    "added_by_label": {
+      "not_relevant": 393
+    },
+    "removed_by_label": {},
+    "added_by_source": {
+      "phase2_expansion_v1": 389,
+      "qrels_v2_revision": 4
+    },
+    "queries": 171
+  },
+  "pairs": [
+    {
+      "query_id": "q-advanced_dsh_user-001",
+      "repo": "Timebro9999/dsh-session-deck",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-001",
+      "repo": "baifagg/dsh-plugin-busy-workspace",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Only adds busy-state signalling and ordering so running workspaces stand out; does not restrict the sidebar to active workspaces or unload the rest."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-001",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Composer/sidebar extras: git diff panel, feature-idea swiping, chat content search. No on-demand workspace loading or unloading."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-001",
+      "repo": "miiy/dsh-review",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Deprecated git review/diff panel for the right sidebar."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-001",
+      "repo": "msnex/dsh-project-workspace",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Loads a VS Code .code-workspace file as a multi-root project workspace; unrelated to trimming or unloading sidebar workspaces."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-001",
+      "repo": "n431mn/lazy-workspace-manager",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-001",
+      "repo": "wilsonchengassistant/dsh-one-person-company",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Bootstrap scripts and spec checker for a solo-company workspace; nothing about which workspaces the sidebar lists."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-004",
+      "repo": "Alphainfix/wechat-clawbot",
+      "label": "not_relevant",
+      "source": "qrels_v2_revision",
+      "detail": "群聊是本题核心要求；README Limitations 明确写 \"No group chats.\"，该仓库无法满足主需求，判定为不相关。 | 依据原文: No group chats."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-004",
+      "repo": "Chael-Chael/dsh-reference-anything",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Reads external AI chat sessions as reference material; not a way for group chats to reach a local agent."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-004",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Composer and sidebar convenience features; no messaging-platform integration."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-004",
+      "repo": "gongyubai/dsh-astrbot",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-004",
+      "repo": "happyren/dsh-agent-messaging",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Peer messaging between DSH agent sessions; not a bridge from an external group-chat platform."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-004",
+      "repo": "luzhengyangtx/dsh-telegram-duty",
+      "label": "not_relevant",
+      "source": "qrels_v2_revision",
+      "detail": "群聊是本题核心要求；README FAQ 直接回答 \"Will the bot answer messages in groups? No — the whitelist only serves your own chat id; everything else is logged and ignored.\"，判定为不相关。 | 依据原文: Will the bot answer messages in groups? No — the whitelist only serves your own chat id; everything else is logged and ignored."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-004",
+      "repo": "omdsh-plugins/omdsh-remdev",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Remote development: a local harness reaching a remote machine over SSH; opposite direction and no messaging stack."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-009",
+      "repo": "ApeInCodeMountain/llm-wiki-sidebar",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-009",
+      "repo": "SyaJask/dsh-2sidebar",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-009",
+      "repo": "Wilyte/dsh-codegraph-search",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-009",
+      "repo": "chendefine/dsh-sidebar-vscode",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-009",
+      "repo": "ice-ai-lab/dsh-plugin-pi-ui",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-009",
+      "repo": "jimorsm/dsh-browser-view",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-009",
+      "repo": "wyzh0117/dsh-notebook",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-010",
+      "repo": "CodeMody/dsh-compaction-tunable",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-010",
+      "repo": "JoblessJoe/smart-compaction",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-010",
+      "repo": "Senguk520/dsh-multitask",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-010",
+      "repo": "kuanfu0430/dsh-compaction-tune",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-010",
+      "repo": "loonylabs/dsh-cache-guard",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Cache/pricing guard that explicitly says the trigger threshold belongs to the engine and is not moved by it."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-010",
+      "repo": "snailium/dsh-command-context-trim",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-010",
+      "repo": "snylonue/dsh-context-policy",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-012",
+      "repo": "Aurora-Lucas/dsh-chrome-browser",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Chrome/WebSocket browser automation plugin; install requirements only, no plugin health scanning."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-012",
+      "repo": "Lovenndme/dsh-profile-stats",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Token/usage statistics page over session logs; no plugin scanning or quarantine."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-012",
+      "repo": "daveycodez/dsh-llm-agent-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Bridges the Claude Agent SDK into DSH; unrelated to plugin isolation."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-012",
+      "repo": "idoall/dsh-update-status",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Version-status chip/updater; reports versions, does not isolate broken plugins."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-012",
+      "repo": "victorcastro55/dsh-matrix-terminal",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Audio-visualiser terminal pane; unrelated capability."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-012",
+      "repo": "windrover/dsh-plugin-update-checker",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Reports update availability and peer compatibility per bundle; explicitly never disables or removes bundles, so no quarantine."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-012",
+      "repo": "wuwei6666/dsh-pluginGuard",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-014",
+      "repo": "Geighlord007/qp-exa-dynamic",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Exa search provider wiring for web_search; unrelated to speech."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-014",
+      "repo": "WYR-233/dsh-multi-tts",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-014",
+      "repo": "aaaadrop/dsh-voice-kit",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-014",
+      "repo": "ch1bug/dsh-mimo-agent-tools",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-014",
+      "repo": "doitian/dsh-provider-aliyun",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Model provider route resolving ALIYUN_API_KEY from credentials; no speech tools."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-014",
+      "repo": "ggfgfgf-on/dsh-voice-dialog",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-014",
+      "repo": "lingxinsuixing/dsh-agnes",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Image and video generation plugin; no speech-to-text or read-aloud."
+    },
+    {
+      "query_id": "q-advanced_dsh_user-015",
+      "repo": "0xshawn/dsh-dev-plugins",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-015",
+      "repo": "Unintendedz/dsh-attention-notify",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-015",
+      "repo": "dingyi222666/dsh-session-notification",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-015",
+      "repo": "lixiangzhong/dsh-notify",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-015",
+      "repo": "malko/dsh-malko-prefs",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-015",
+      "repo": "pd90506/dsh-web-notification",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-015",
+      "repo": "vilicvane/dsh-plugin-web-notify",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-016",
+      "repo": "CaptainPersia-66/dsh-telegram-bridge",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-016",
+      "repo": "Gum97/dsh-telegram",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-016",
+      "repo": "RGarrido03/dsh-telegram-notify",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-016",
+      "repo": "SMMURDA/dsh-paean-telegram",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-016",
+      "repo": "jackControls/dsh-telegram-control",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-016",
+      "repo": "monkey-sking/dsh-im-global",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-016",
+      "repo": "syncended/deepseek-harness-messenger",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-021",
+      "repo": "XiaoluoFoxington/dsh-theme-hacker-terminal",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-023",
+      "repo": "wtksana/dsh-font-plugin",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-025",
+      "repo": "PM25000/dsh-ths-holdings",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-027",
+      "repo": "kaixinbaba/dsh-git-workbench",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-028",
+      "repo": "dsh-external/dsh-openpencil",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-029",
+      "repo": "dongsheng123132/dsh-profile-lock-proof",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-030",
+      "repo": "dongsheng123132/dsh-recovery-proof",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-032",
+      "repo": "Anionex/dsh-tool-search",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-034",
+      "repo": "svkoh/dsh-ms-office",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-advanced_dsh_user-035",
+      "repo": "chendefine/dsh-sidebar-vscode",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-001",
+      "repo": "Alphainfix/wechat-clawbot",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "WeChat/Mac Calendar secretary planning; no screenshots, completion pings, or dark-mode tools."
+    },
+    {
+      "query_id": "q-beginner-001",
+      "repo": "JoblessJoe/dsh-ping-me",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-001",
+      "repo": "adithyanraj03/dsh-schedule-later",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Schedules messages into the chat; not system notifications, screenshots, or dark mode."
+    },
+    {
+      "query_id": "q-beginner-001",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Composer/queue UI improvements; no macOS system actions."
+    },
+    {
+      "query_id": "q-beginner-001",
+      "repo": "jiangdunchun/dsh-feishu-beacon",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-001",
+      "repo": "wu04186767/dsh-plugin-macos",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-001",
+      "repo": "xiaoy616/dsh-screenshot-chat",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-002",
+      "repo": "DeepCollaboration/DeepSeekCollaborationBoard-Plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "GitHub-backed collaboration board whose rail has a status companion; not a chat-corner pet reacting while the model thinks."
+    },
+    {
+      "query_id": "q-beginner-002",
+      "repo": "FenyxHuang/dsh-desktop-pet",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-002",
+      "repo": "JoblessJoe/smart-compaction",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Context compaction tools; unrelated to a desktop companion."
+    },
+    {
+      "query_id": "q-beginner-002",
+      "repo": "daveycodez/dsh-llm-agent-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Fixes empty thinking-block display in an LLM adapter; no on-screen creature or overlay."
+    },
+    {
+      "query_id": "q-beginner-002",
+      "repo": "huahuazz/DSH_question_map",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Question-map canvas/popover for conversations; no animated creature."
+    },
+    {
+      "query_id": "q-beginner-002",
+      "repo": "marselarts/dsh-theme-studio",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Theme/colour editor with a movable settings panel; no pet reacting to model activity."
+    },
+    {
+      "query_id": "q-beginner-002",
+      "repo": "orxz/deepseek-harness-pets",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-003",
+      "repo": "20zxknk/dsh-session-hub",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-003",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Composer, queue and backup utilities; no all-conversation timeline or search."
+    },
+    {
+      "query_id": "q-beginner-003",
+      "repo": "jiangdunchun/dsh-feishu-beacon",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Pushes Feishu notifications while a task runs; no cross-workspace conversation timeline or search."
+    },
+    {
+      "query_id": "q-beginner-003",
+      "repo": "omdsh-plugins/omdsh-chatmode",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Switches Work/Code views within a project; no cross-project session list or search."
+    },
+    {
+      "query_id": "q-beginner-003",
+      "repo": "omdsh-plugins/omdsh-codemode",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Code/terminal view that decides which conversation a Code row shows; no searchable session timeline."
+    },
+    {
+      "query_id": "q-beginner-003",
+      "repo": "smwyylc/dsh-work-diary",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-003",
+      "repo": "xcisxc29/dsh-qq-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Pushes messages to QQ; a notification bridge, not a session timeline."
+    },
+    {
+      "query_id": "q-beginner-005",
+      "repo": "Aik358/dsh-auto-memory",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Ambient memory distillation; no pension eligibility or benefit calculation."
+    },
+    {
+      "query_id": "q-beginner-005",
+      "repo": "CJYLZS/dsh-commandcode-provider",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "LLM provider usage dashboard (requests, credits, windows); no retirement calculation."
+    },
+    {
+      "query_id": "q-beginner-005",
+      "repo": "Hrauroras/dsh-plugin-ostan-nanami-san",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Animated companion character; unrelated to retirement calculations."
+    },
+    {
+      "query_id": "q-beginner-005",
+      "repo": "Leni-More/dsh-conv-calendar",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Calendar counts prompts and tokens per day; no retirement date or pension calculation."
+    },
+    {
+      "query_id": "q-beginner-005",
+      "repo": "Smallballoons01/retirement-calc",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-005",
+      "repo": "dariodemh/dsh-whale-maid-mascot",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Desktop mascot with a chat window; no retirement math."
+    },
+    {
+      "query_id": "q-beginner-005",
+      "repo": "klarkxy/ds-dot",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Task/workspace agent named Dorothy; a general task runner, not a retirement calculator."
+    },
+    {
+      "query_id": "q-beginner-006",
+      "repo": "Chance722/dsh-inbox",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Message/file inbox; no secure secret-entry form or token vault."
+    },
+    {
+      "query_id": "q-beginner-006",
+      "repo": "DeepCollaboration/DeepSeekCollaborationBoard-Plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Stores a GitHub token in a 0600 file for repo collaboration, not an agent-requested secure secret form."
+    },
+    {
+      "query_id": "q-beginner-006",
+      "repo": "SiyuQian/dsh-secrets",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-006",
+      "repo": "biuboomc/dsh-plugin-consult",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Asks another live peer session; no secret-entry form."
+    },
+    {
+      "query_id": "q-beginner-006",
+      "repo": "chenmiao8563/dsh-token-ledger",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "'Token' here means LLM token pricing; no API-key capture."
+    },
+    {
+      "query_id": "q-beginner-006",
+      "repo": "gosomea/dsh-sidecar-conversation",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Asks follow-ups in a separate side session; it is not a secure form for collecting API tokens."
+    },
+    {
+      "query_id": "q-beginner-006",
+      "repo": "titanwings/dsh-automation",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Runs scheduled independent tasks; no credential prompt or secret handling."
+    },
+    {
+      "query_id": "q-beginner-009",
+      "repo": "1624318455/dsh-plugin-adapter",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-009",
+      "repo": "FishBottle7/opencode2dsh",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-009",
+      "repo": "JackGuo0310/opencode2dsh",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-009",
+      "repo": "artorias-zj/dsh-opencode-free-model",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-009",
+      "repo": "ddldxiacan/dsh-freetap",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-009",
+      "repo": "randomix777/dsh-opencode-zen",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-009",
+      "repo": "x5427876/dsh-opencode-free",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-010",
+      "repo": "2869949486/dsh-opencode-routing",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Account pool and failover for OpenCode model routing, not search."
+    },
+    {
+      "query_id": "q-beginner-010",
+      "repo": "DDDMUC/dsh-free-search",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-010",
+      "repo": "JaMoLpE88/dsh-free-websearch",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-010",
+      "repo": "drscrewdriver/dsh-union-search",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-010",
+      "repo": "frederico-kluser/dsh-tavily-resilient-search",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-010",
+      "repo": "lion231226/dsh-freellmapi",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Rotates and fails over LLM provider keys, not web-search API keys."
+    },
+    {
+      "query_id": "q-beginner-010",
+      "repo": "randomix777/dsh-opencode-zen",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "LLM inference provider for OpenCode Zen; not a search backend."
+    },
+    {
+      "query_id": "q-beginner-011",
+      "repo": "27painter/dsh-sw-cad",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Drives AutoCAD/SolidWorks, not Visual X-Space 4.8, and does not patch licence dialogs."
+    },
+    {
+      "query_id": "q-beginner-011",
+      "repo": "Fafaisa6305/dsh-gamemode",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Creative/game mode toggle; unrelated."
+    },
+    {
+      "query_id": "q-beginner-011",
+      "repo": "L050110/dsh-vx-workbench",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-011",
+      "repo": "RestRegular/dsh-powerup",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Plugin version installer/manager; nothing about Visual X-Space or CAD licence dialogs."
+    },
+    {
+      "query_id": "q-beginner-011",
+      "repo": "dev-bravelo/dsh-hf-spaces",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Runs Hugging Face Spaces with a DSH compatibility table; no CAD or Visual X-Space support."
+    },
+    {
+      "query_id": "q-beginner-011",
+      "repo": "moyu-good/dsh-lark-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Feishu/Lark bot bridge and migration; no CAD licence handling."
+    },
+    {
+      "query_id": "q-beginner-011",
+      "repo": "ricardochen1996/dsh-browser-use",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Browser-use engine for web navigation; unrelated to CAD licensing."
+    },
+    {
+      "query_id": "q-beginner-014",
+      "repo": "0xRabit/dsh-crypto-portfolio",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-014",
+      "repo": "Asaiuta/dsh-session-hub",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Unifies local and remote sessions; unrelated to holdings."
+    },
+    {
+      "query_id": "q-beginner-014",
+      "repo": "Guan-HP/dsh-zhijiang-connector",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Shows an LLM relay key's quota and account credit balance, not on-chain or exchange crypto holdings."
+    },
+    {
+      "query_id": "q-beginner-014",
+      "repo": "NOirBRight/dsh-llm-cursor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Cursor LLM endpoint bridge; no portfolio or holdings tracking."
+    },
+    {
+      "query_id": "q-beginner-014",
+      "repo": "PM25000/dsh-ths-holdings",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Brokerage stock holdings via Tonghuashun account sign-in; no on-chain wallets and it requires an account."
+    },
+    {
+      "query_id": "q-beginner-014",
+      "repo": "ShawnRen57/dsh-whoop-easy-connect",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "WHOOP fitness OAuth connector; unrelated to wallets or holdings."
+    },
+    {
+      "query_id": "q-beginner-014",
+      "repo": "glitchless-gg/glitchless-dsh",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Third-party Glitchless cloud tool server; not a portfolio dashboard."
+    },
+    {
+      "query_id": "q-beginner-015",
+      "repo": "GilGameshx1/dsh-ru-ui",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-015",
+      "repo": "SquirtiPelzig/dsh-locale-ru",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-015",
+      "repo": "kaanyavuzer/dsh-plugin-locale-tr",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Turkish language pack; the request is for Russian."
+    },
+    {
+      "query_id": "q-beginner-015",
+      "repo": "kvashninsasha-gif/dsh-locale-ru",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-015",
+      "repo": "proDreams/dsh-tidewatch",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "A tidewatch card that offers ru only for its own namespace; the rest of the interface falls back to English."
+    },
+    {
+      "query_id": "q-beginner-015",
+      "repo": "tenkrol/dsh_locale_ru",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-015",
+      "repo": "thezavtrak-a11y/dsh-locale-ru",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-016",
+      "repo": "Jyjays/dsh-websearch-custom",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-016",
+      "repo": "brilliant751/dsh-web-search-litellm",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-016",
+      "repo": "cxykyw/dsh-web-search-tavily",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-016",
+      "repo": "fan56/dsh-web-search-tavily",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-016",
+      "repo": "hy-sde/dsh-web-search-public",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-016",
+      "repo": "kir1ito/dsh-session-follow-search",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "About Anthropic native web-search result handling, not where searchProvider is configured."
+    },
+    {
+      "query_id": "q-beginner-016",
+      "repo": "softspark/dsh-web-search-searxng",
+      "label": "partially_relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-017",
+      "repo": "AprilCrystal/dsh-client-ui-gpt-helper",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-017",
+      "repo": "MarkTina/dsh-activity-heat",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Activity heat card using color-mix tokens; not a model menu."
+    },
+    {
+      "query_id": "q-beginner-017",
+      "repo": "REALOIYO/dsh-ember",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Styling/animation for a different picker (the full-access control), not the model menu."
+    },
+    {
+      "query_id": "q-beginner-017",
+      "repo": "ViccRondo/dsh-frosted-glass",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Frosted-glass theme built on color-mix; not a model selector."
+    },
+    {
+      "query_id": "q-beginner-017",
+      "repo": "WuRen-bridge/dsh-balance-battery",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Account-balance cell with lazy inject fallback; unrelated to the model menu."
+    },
+    {
+      "query_id": "q-beginner-017",
+      "repo": "ai7603/dsh-cyberpunk-theme",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Cyberpunk theme that happens to use :has() and color-mix; no model-menu replacement."
+    },
+    {
+      "query_id": "q-beginner-017",
+      "repo": "jiaoTaiLang404/dsh-model-ocean-selector",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-022",
+      "repo": "Vme18000yuan/dsh-plugin-cyber",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-023",
+      "repo": "SiliconSailor/dsh-dual-browser",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-025",
+      "repo": "richfugui001-netizen/dsh-file-review",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-027",
+      "repo": "dark10crk/deepseek-harness-theme-matrix",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-030",
+      "repo": "xiaoshenming/dsh-session-surgeon",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-034",
+      "repo": "frederico-kluser/dsh-tavily-resilient-search",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-beginner-035",
+      "repo": "sa998aaron/better-LVGL-for-dsh",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-001",
+      "repo": "Athosoo/dsh-git-graph-sidebar",
+      "label": "partially_relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-001",
+      "repo": "EasyTZ/dsh-git",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Git panel for staging/commit/push/branch switching; no composer-adjacent branch status."
+    },
+    {
+      "query_id": "q-devops_infra-001",
+      "repo": "MYiYang/dsh-git-branch",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-001",
+      "repo": "Weidows/dsh-git",
+      "label": "partially_relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-001",
+      "repo": "bitxeno/dsh-git-plus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Full Git operations panel (fetch/pull/push/branches); not an at-a-glance status next to the composer."
+    },
+    {
+      "query_id": "q-devops_infra-001",
+      "repo": "miiy/dsh-review",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Deprecated code-review panel with diffs; no branch status chip."
+    },
+    {
+      "query_id": "q-devops_infra-001",
+      "repo": "mjnhmd/dsh-git-bar",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-007",
+      "repo": "Alphainfix/wechat-clawbot",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "WeChat calendar and alarm assistant; no converter tool."
+    },
+    {
+      "query_id": "q-devops_infra-007",
+      "repo": "EditTogether/DSH-EditApart",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Photo and video editor that shells to ffmpeg and ImageMagick for editing; it does not convert arbitrary files or report available targets."
+    },
+    {
+      "query_id": "q-devops_infra-007",
+      "repo": "ai-tool-labs/dsh-converter",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-007",
+      "repo": "hviana/dsh-cli-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Delegates tasks to Claude Code and Codex CLIs; unrelated to transcoding."
+    },
+    {
+      "query_id": "q-devops_infra-007",
+      "repo": "taxueqinyin/dsh-tweaks",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Image-input toggles per model and standing preferences; no transcoding capability."
+    },
+    {
+      "query_id": "q-devops_infra-007",
+      "repo": "wulusai2333/mimo-vision",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Transcodes images to PNG only to feed a vision model and returns a description; not a general file converter and no target listing."
+    },
+    {
+      "query_id": "q-devops_infra-007",
+      "repo": "xcisxc29/dsh-qq-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "QQ notification and messaging bridge; no file conversion."
+    },
+    {
+      "query_id": "q-devops_infra-012",
+      "repo": "Kevin66Z0/dsh-telegram",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-012",
+      "repo": "Oliver0804/dsh-discord-bot",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-012",
+      "repo": "danilinao/dsh-telegram-channel-ru",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-012",
+      "repo": "hi-wenw/dsh-telegram-channel",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-012",
+      "repo": "luzhengyangtx/dsh-telegram-duty",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-012",
+      "repo": "monkey-sking/dsh-im-global",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-012",
+      "repo": "sazzadurrahmaan/dsh-telegram",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-012",
+      "repo": "wjh-ux/dsh-wechat-media",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "QQ and WeChat media bridge over a WebSocket gateway; not a live-session console and not shaped for HTTPS-proxy egress."
+    },
+    {
+      "query_id": "q-devops_infra-014",
+      "repo": "2002XiaoYu/dsh-session-diff",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Session diff viewer that requires npm run build - wrong capability and breaks the no-build constraint."
+    },
+    {
+      "query_id": "q-devops_infra-014",
+      "repo": "AndreasSeidl/dsh-ssh-manager",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Writes ssh config files and needs a tsdown build step; not a terminal UI front door."
+    },
+    {
+      "query_id": "q-devops_infra-014",
+      "repo": "Shadoso-w/dsh-cli-mode",
+      "label": "not_relevant",
+      "source": "qrels_v2_revision",
+      "detail": "Surface is the Web GUI composer's `!` shell escape, not a terminal front door; only the install/no-build traits match."
+    },
+    {
+      "query_id": "q-devops_infra-014",
+      "repo": "jaxxchen003/foliodrop-dsh-publish",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Publishes agent output to a hosted URL; unrelated."
+    },
+    {
+      "query_id": "q-devops_infra-014",
+      "repo": "junjiangao/dsh-tui-plugin",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-014",
+      "repo": "paleech0/dsh-notify-desktop",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Windows desktop toast notifications; unrelated to a terminal front door."
+    },
+    {
+      "query_id": "q-devops_infra-014",
+      "repo": "why-did/dsh-tailscale-access",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Tailscale identity/access gate for the web server; not a terminal front end."
+    },
+    {
+      "query_id": "q-devops_infra-021",
+      "repo": "d-ouyang/dsh-plugin-devkit",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-022",
+      "repo": "no1xsyzy/dsh-webview-wrapper",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-025",
+      "repo": "Jaylor-Wang/dsh-tool-session-delete",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-027",
+      "repo": "Wenaixi/dsh-superpower",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-028",
+      "repo": "pacoyi/dsh-memory-lite",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-029",
+      "repo": "LDyty/dsh-context-decay",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-030",
+      "repo": "anjaymi/dsh-plugin-store",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-devops_infra-033",
+      "repo": "wz1184197761/dsh-plugin-wremote",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-001",
+      "repo": "Chance722/dsh-inbox",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "File inbox with WebDAV/S3 sync; not a small model-written memory."
+    },
+    {
+      "query_id": "q-plugin_developer-001",
+      "repo": "CuteSamurai24/dsh-md-memory",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-001",
+      "repo": "Phant0Meow/femo-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Multi-agent scripting language and compiler; unrelated."
+    },
+    {
+      "query_id": "q-plugin_developer-001",
+      "repo": "RocoFish/deepseek-memory",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-001",
+      "repo": "acus9345/dsh-block-placeholder-edits",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Blocks placeholder edits in tool calls; unrelated to memory storage."
+    },
+    {
+      "query_id": "q-plugin_developer-001",
+      "repo": "goodddGrades/dsh-behuman",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-001",
+      "repo": "qinghuaju/dsh-memory-tree",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Embedding/vector memory tree with sqlite-vec and embedding presets - exactly the embedding index the user rejects."
+    },
+    {
+      "query_id": "q-plugin_developer-004",
+      "repo": "07210905/crop-zoom",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "CLI that magnifies image regions; no drawing, arrow or caption tools."
+    },
+    {
+      "query_id": "q-plugin_developer-004",
+      "repo": "Altermoe/dsh-model-logos",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Brand icons for the model picker; unrelated."
+    },
+    {
+      "query_id": "q-plugin_developer-004",
+      "repo": "Link-h1j/dsh-screen-capture-record-desktop",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-004",
+      "repo": "dangxinxing090-svg/dsh-plugin-brief",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Turns model replies into slide decks; unrelated."
+    },
+    {
+      "query_id": "q-plugin_developer-004",
+      "repo": "ice-ai-lab/dsh-plugin-pi-ui",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Alternative composer/draft-session shell; no image markup."
+    },
+    {
+      "query_id": "q-plugin_developer-004",
+      "repo": "thezavtrak-a11y/dsh-image-annotate",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-004",
+      "repo": "xie129716/computer-user-vision",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Coordinate mapping for computer-use clicks; not annotation of images before sending."
+    },
+    {
+      "query_id": "q-plugin_developer-006",
+      "repo": "Baisbt/Baisbt-dsh-service-manager",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "UI for adding/toggling MCP servers and reading tool drawers; no lazy schema exposure to the model."
+    },
+    {
+      "query_id": "q-plugin_developer-006",
+      "repo": "LuminariSoftwares/tool-guardian",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-006",
+      "repo": "MikotoMyWife/dsh-mcp-loader",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-006",
+      "repo": "Stijnus/dsh-mcp-overview",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Read-only Settings overview of MCP servers and their tools; it changes nothing about what enters the model context."
+    },
+    {
+      "query_id": "q-plugin_developer-006",
+      "repo": "adithyanraj03/dsh-mcp-summon",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-006",
+      "repo": "alone-tree/dsh-skill-mcp-manager",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-006",
+      "repo": "liyixuan201211/mcp-cap",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Audits and seals an MCP server's capability surface for drift; does not cut the token bill."
+    },
+    {
+      "query_id": "q-plugin_developer-006",
+      "repo": "subeichen1/dsh-mcp-switch",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Switches whole servers or tools off to save schema cost; there is no name-plus-description advertising with schema fetched on use."
+    },
+    {
+      "query_id": "q-plugin_developer-008",
+      "repo": "Phant0Meow/femo-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Multi-agent workflow language plus visual editor; unrelated to 3D-editor automation."
+    },
+    {
+      "query_id": "q-plugin_developer-008",
+      "repo": "aaron999-h/dsh-screenshot",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Desktop screenshot/scroll-capture annotator; not viewport frames from an open 3D editor session."
+    },
+    {
+      "query_id": "q-plugin_developer-008",
+      "repo": "dong-victor/dsh-better-sidebar-jupyter",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Jupyter notebook cell runner/editor in the sidebar; a persistent Python kernel but no Blender session or viewport capture."
+    },
+    {
+      "query_id": "q-plugin_developer-008",
+      "repo": "dsh-wsl-workspace-maintainers/dsh-wsl-workspace",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Drives WSL shell sessions and keystrokes; nothing about a 3D editor scene, viewport frames or headless render jobs."
+    },
+    {
+      "query_id": "q-plugin_developer-008",
+      "repo": "helays/dsh-web-terminal",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Persistent web-terminal shells for the GUI; no 3D-editor session, viewport capture, or Python kernel inside an editor."
+    },
+    {
+      "query_id": "q-plugin_developer-008",
+      "repo": "sixtysevenlf/dsh-blender-plugin",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-008",
+      "repo": "soffits/dsh-restart-resume",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Resumes turns cut off by a DSH restart; unrelated to 3D editor control."
+    },
+    {
+      "query_id": "q-plugin_developer-011",
+      "repo": "Iroul1212/DSH-Computer-Use",
+      "label": "partially_relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-011",
+      "repo": "JUYANJY/dsh-codex-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Bridges Codex desktop-app threads and approvals; it does not see or drive the real desktop."
+    },
+    {
+      "query_id": "q-plugin_developer-011",
+      "repo": "RestRegular/dsh-computer-use",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-011",
+      "repo": "StarChen-Cycler/dsh-ctl",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Loopback HTTP control plane for dsh web sessions; no desktop input."
+    },
+    {
+      "query_id": "q-plugin_developer-011",
+      "repo": "TJZF-4j97/dsh-sandbox-console-fix",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Fixes a Windows workspace-write shell startup bug; no desktop control, approval gate or mask."
+    },
+    {
+      "query_id": "q-plugin_developer-011",
+      "repo": "argszero/cordis-plugin-sandbox-grant-advisor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Diagnoses Windows sandbox ACL/grant failures; it cannot see or drive the desktop."
+    },
+    {
+      "query_id": "q-plugin_developer-011",
+      "repo": "xiangwriter-dev/dsh-xiangwriter-screen-control",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-012",
+      "repo": "Aidenwu0209/dsh-Unlimited-OCR-Skill",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "OCR skill plugin; unrelated to the local web GUI's token and lifecycle."
+    },
+    {
+      "query_id": "q-plugin_developer-012",
+      "repo": "NingYuanLee/dsh-gui-auth-url",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-012",
+      "repo": "liyu34/dsh-wsl-tray",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "WSL-only tray/watchdog that can stop an instance it started; no tokenised-URL retrieval and no agent-facing tools."
+    },
+    {
+      "query_id": "q-plugin_developer-012",
+      "repo": "mouzhengsama/dsh-browser-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Agent browser bridge with bearer-token/tunnel config; it does not fetch the web GUI tokenised URL or manage that instance."
+    },
+    {
+      "query_id": "q-plugin_developer-012",
+      "repo": "nonmean/dsh-audio-input",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Audio/dictation input with a remote helper token; nothing to do with the web GUI's auth URL or instance lifecycle."
+    },
+    {
+      "query_id": "q-plugin_developer-012",
+      "repo": "songer522/dsh-launcher",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-012",
+      "repo": "weichengwu/dsh-web-control",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-013",
+      "repo": "1624318455/dsh-plugin-tavily",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Web-search provider plugin; unrelated."
+    },
+    {
+      "query_id": "q-plugin_developer-013",
+      "repo": "Buzzso/dsh-sev",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "SSH tunnel recommending ZeroTier installed on both sides, showing remote sessions in the local GUI; not a no-admin, install-nothing mesh that exposes the harness GUI itself."
+    },
+    {
+      "query_id": "q-plugin_developer-013",
+      "repo": "NOirBRight/dsh-llm-cursor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Unofficial Cursor provider with ban risk; unrelated to remote GUI access."
+    },
+    {
+      "query_id": "q-plugin_developer-013",
+      "repo": "WangJialong19/dsh-wsl-sidebar",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "WSL sidebar with root/approval permissions; not remote mesh access to the GUI."
+    },
+    {
+      "query_id": "q-plugin_developer-013",
+      "repo": "anthony1x6000/dsh-remote",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-013",
+      "repo": "kobubu/Rag-Coding",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Code-memory/indexing installer that happens to need no admin rights; still no private-mesh access to the harness GUI."
+    },
+    {
+      "query_id": "q-plugin_developer-013",
+      "repo": "lagran/cursor-harness-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Containerised production deployment with mTLS/nginx cert tooling needing server-side setup; not a userspace mesh for opening the GUI."
+    },
+    {
+      "query_id": "q-plugin_developer-015",
+      "repo": "147-sys/dsh-memory-rules",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Memory consolidation/reflection rules; no summariser egress bounds or retention caps."
+    },
+    {
+      "query_id": "q-plugin_developer-015",
+      "repo": "Anilams/dsh-session-observer",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-015",
+      "repo": "LuminariSoftwares/context-guardian",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Client-side context-compaction proxy; it summarises evicted history and appends receipts, not capped per-session retention with an opt-out."
+    },
+    {
+      "query_id": "q-plugin_developer-015",
+      "repo": "lpeixin/dsh-project-compass",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Local project knowledge base with LLM off by default; a different capability from capped session summarisation."
+    },
+    {
+      "query_id": "q-plugin_developer-015",
+      "repo": "regrevia/dsh-vantage",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-015",
+      "repo": "risense-ai/respire-dsh",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Memory recall/injection plugin with /nomem; no bounded summariser or retention caps."
+    },
+    {
+      "query_id": "q-plugin_developer-015",
+      "repo": "tcgbp/dsh-flash-ctx-mon",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Local read-only status monitor (no outbound traffic) but it never summarises and keeps no round retention."
+    },
+    {
+      "query_id": "q-plugin_developer-018",
+      "repo": "CHplus0/dsh-shell-command",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Runs shell commands and terminal sessions from chat; not a terminal UI with an animated opening or Alt+M replay."
+    },
+    {
+      "query_id": "q-plugin_developer-018",
+      "repo": "Huangmr0719/dsh-tui-marathon",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-018",
+      "repo": "JUNQINGV587/dsh-ssh-hub",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "SSH terminal window inside the GUI; its Esc handling, open animation and prefers-reduced-motion are unrelated to a TUI startup animation with Alt+M replay and autoBoot/motion options."
+    },
+    {
+      "query_id": "q-plugin_developer-018",
+      "repo": "johnnycls/dsh-no-setup-mode",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Hides the advanced UI and applies default model/preset; no terminal UI, opening animation, Alt+M replay or motion option."
+    },
+    {
+      "query_id": "q-plugin_developer-018",
+      "repo": "omdsh-dev/dsh-fluent-theme",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Win10 visual theme with pointer/press motion; no boot animation, Alt+M replay, autoBoot or motion:reduced option."
+    },
+    {
+      "query_id": "q-plugin_developer-018",
+      "repo": "tomowang/dsh-tui",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "A terminal front door for DSH, but it has no startup animation, no Alt+M replay, and no autoBoot or motion options."
+    },
+    {
+      "query_id": "q-plugin_developer-018",
+      "repo": "wdxtub/dsh-wdx-git",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Git panel for the sidebar; no terminal UI, startup animation or Cordis motion options."
+    },
+    {
+      "query_id": "q-plugin_developer-019",
+      "repo": "KotDath/dsh-voice",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Voice transcription settings panel; no cacheTtlMs snapshot lifetime, credentialRecord second key source or auto/api/server mode."
+    },
+    {
+      "query_id": "q-plugin_developer-019",
+      "repo": "Rainronin/dsh-balance-monitor",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-019",
+      "repo": "TecFancy/dsh-auth-gate",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Auth gate with token/password modes; unrelated to a usage panel with cacheTtlMs, credentialRecord and auto/api/server."
+    },
+    {
+      "query_id": "q-plugin_developer-019",
+      "repo": "blkot/dsh-usage-hub",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-019",
+      "repo": "borncode-app/dsh-model-quota",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-019",
+      "repo": "daedalforge-slv/dsh-monitor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "System/Homebrew monitoring panel; no usage snapshot cacheTtlMs, credentialRecord or mode options."
+    },
+    {
+      "query_id": "q-plugin_developer-019",
+      "repo": "omdsh-plugins/omdsh-codemode",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Takes over the conversation column to show a terminal; no usage snapshot panel or its options."
+    },
+    {
+      "query_id": "q-plugin_developer-020",
+      "repo": "Harzva/dsh-leet-accelerator",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Benchmarks its own pruning algorithm and reports P50/P95; no ONNX measurement, threshold gate or SSH-alias remote target."
+    },
+    {
+      "query_id": "q-plugin_developer-020",
+      "repo": "OoJae/dsh-technocore-watch",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Its benchmark numbers describe its own watch mode; no ONNX threshold gate or remote SSH-alias run."
+    },
+    {
+      "query_id": "q-plugin_developer-020",
+      "repo": "ethanrise/dsh-model-deploy",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-020",
+      "repo": "fanrj3/dsh-presence",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Remote SSH/SFTP host access using ~/.ssh/config aliases; no ONNX benchmark, no FPS/P95/model-size gates."
+    },
+    {
+      "query_id": "q-plugin_developer-020",
+      "repo": "mili1360/dsh-history-fold",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Conversation-recall filter that explicitly uses no ONNX; unrelated to benchmarking or deployment gating."
+    },
+    {
+      "query_id": "q-plugin_developer-020",
+      "repo": "quirekit/dsh-quirekit-md-editor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Markdown editor performance numbers; unrelated to benchmarking ONNX models."
+    },
+    {
+      "query_id": "q-plugin_developer-020",
+      "repo": "xienda/dsh-jev-verify",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Verdict/classification tool quoting latency figures; not an ONNX benchmark gate."
+    },
+    {
+      "query_id": "q-plugin_developer-026",
+      "repo": "hongxin-y/dsh-fallback-router",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-031",
+      "repo": "ethanrise/dsh-model-deploy",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-plugin_developer-034",
+      "repo": "sixtysevenlf/dsh-blender-plugin",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-002",
+      "repo": "chs-1108/dsh-phone-bridge",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-002",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-002",
+      "repo": "sleep123937/dsh-assist-chat",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Side-chat branch/fork plugin; unrelated to phone access or photos."
+    },
+    {
+      "query_id": "q-security_privacy-002",
+      "repo": "sorsama/deepseek-harness-relay",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-002",
+      "repo": "tianxiaohei6/dsh-smarthome",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Home Assistant device control; unrelated to reaching the harness from a phone."
+    },
+    {
+      "query_id": "q-security_privacy-002",
+      "repo": "xcisxc29/dsh-qq-plugin",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-002",
+      "repo": "xcisxc29/dsh-wechat",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-003",
+      "repo": "AaronWang-cpu/dsh-memory",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-003",
+      "repo": "Jelee0145/dsh-mem",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-003",
+      "repo": "annkun/dsh-memory",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-003",
+      "repo": "ice-ai-lab/dsh-plugin-pi-ui",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Draft-composer/blank-state UI; no persistent memory at all."
+    },
+    {
+      "query_id": "q-security_privacy-003",
+      "repo": "lengfengng-tech/dsh-workspace-memories",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-003",
+      "repo": "maple110011/dsh-obsidian-math",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-003",
+      "repo": "mnbvcxzaqwertyuioplm/dsh-memory",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-008",
+      "repo": "Jfreey/dsh-plugin-sync",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-008",
+      "repo": "MerkurevSergei/dsh-notion-oauth-ui",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-008",
+      "repo": "NelsonLongxiang/dsh-open-a2a-net",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Signed peer cards and referral/trust handling for A2A networking; nothing about loopback-only settings routes or header-gated reads."
+    },
+    {
+      "query_id": "q-security_privacy-008",
+      "repo": "hyqhyq3/dsh-gemini-oauth-bridge",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-008",
+      "repo": "qianyumeng0228/dsh-plug-store",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-008",
+      "repo": "railgun20001/dsh-session-status-hub",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Naming/upgrade consistency and no-outbound-calls notes; no loopback route hardening or header requirement."
+    },
+    {
+      "query_id": "q-security_privacy-008",
+      "repo": "toddpan/dsh-xiaozhi",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-009",
+      "repo": "Sal7one/DSH-Design-Studio",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Design-system freeze/handoff with read-only design state; no agent preset import or tool mapping."
+    },
+    {
+      "query_id": "q-security_privacy-009",
+      "repo": "XBXyftx/dsh-live-side-chat",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Read-only side-chat session; the read-only mention is a sandbox mode, not frontmatter tool translation for presets."
+    },
+    {
+      "query_id": "q-security_privacy-009",
+      "repo": "borncode-app/dsh-minimax-bridge",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-009",
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Imports conversation histories from other agents into DSH sessions, not agent definitions as presets."
+    },
+    {
+      "query_id": "q-security_privacy-009",
+      "repo": "goodddGrades/dsh-behuman",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Stores memories as Markdown under .dsh/memory; unrelated to republishing agents as selectable presets."
+    },
+    {
+      "query_id": "q-security_privacy-009",
+      "repo": "mkm72/Goblin-Bench",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Benchmark harness for target models and subagent orchestration; no importing of another tool's agent definitions as presets."
+    },
+    {
+      "query_id": "q-security_privacy-009",
+      "repo": "navid-kianfar/dsh-memory",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Memory/rule trust model for a memory plugin; not agent-preset import or frontmatter tool-list translation."
+    },
+    {
+      "query_id": "q-security_privacy-011",
+      "repo": "AtlasCloudAI/dsh-media-gen",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Cloud media-generation skills for image/video; cloud services rather than local VMware control."
+    },
+    {
+      "query_id": "q-security_privacy-011",
+      "repo": "BAIYE0303/dsh-ask-first",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Prompt restatement and clarifying-question panel; unrelated to VM management."
+    },
+    {
+      "query_id": "q-security_privacy-011",
+      "repo": "GooDAnDReaDY/dsh-kanban",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "The Power Inhibitor only prevents idle sleep; no VM power state, snapshots or VMX access."
+    },
+    {
+      "query_id": "q-security_privacy-011",
+      "repo": "VectorDuct/dsh-vertex-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Google Cloud Vertex AI model provider; cloud inference, nothing about local VMware guests or CLI discovery."
+    },
+    {
+      "query_id": "q-security_privacy-011",
+      "repo": "bill9109/dsh-drag-and-drop",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Resolves and fingerprints dragged local files; no hypervisor or VMware control."
+    },
+    {
+      "query_id": "q-security_privacy-011",
+      "repo": "omicverse/dsh-omicos",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Python environment/venv management panel; nothing about VMware guests, power state, snapshots or vmrun discovery."
+    },
+    {
+      "query_id": "q-security_privacy-011",
+      "repo": "scientificmaniac/dsh-vm-control",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-012",
+      "repo": "JayYuen666/dsh-lesson-loop",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-012",
+      "repo": "LanJinGod/dsh-purge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Red-team tool that separates host-layer blocks from model refusals; it does not persist session denials as project rules."
+    },
+    {
+      "query_id": "q-security_privacy-012",
+      "repo": "NaiLuo003/dsh-purge-x",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Same red-team host-layer policy probe as dsh-purge; no lesson-to-rule persistence."
+    },
+    {
+      "query_id": "q-security_privacy-012",
+      "repo": "Noob-stupid/dsh-connection-card-host",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Open distribution of third-party session cards; unrelated to persisting denials as project rules."
+    },
+    {
+      "query_id": "q-security_privacy-012",
+      "repo": "daoyan2142/dsh-plugin-git-sync",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Syncs plugins through a git remote, shipping content off-machine, which contradicts the local-only artefact requirement."
+    },
+    {
+      "query_id": "q-security_privacy-012",
+      "repo": "genius-alray/dsh-plugin-session-token-stats",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Counts token usage from session logs; no denial capture or project-rule persistence."
+    },
+    {
+      "query_id": "q-security_privacy-012",
+      "repo": "pfmiles/dsh-gsd",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Measures session startup overhead; no capture of denials or failed gates as rules."
+    },
+    {
+      "query_id": "q-security_privacy-014",
+      "repo": "NOirBRight/dsh-llm-cursor",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-014",
+      "repo": "hviana/dsh-cli-bridge",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-014",
+      "repo": "shaneconner/dsh-provider-login",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-014",
+      "repo": "songoao25/dsh-chatgpt-sub",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-014",
+      "repo": "tako-dev/dsh-tako",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-014",
+      "repo": "thayronarrais/dsh-bridge-subscriptions",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-014",
+      "repo": "wanzdoan/agy2dsh",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-016",
+      "repo": "Chhlafiu4312/citeguard",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-016",
+      "repo": "Chhlafiu4312/promptwall",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-016",
+      "repo": "JohnXu22786/adversarial-review",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Review CLI with --diff/--base/--path/--lens; none of --text/--file/--json/--fail-on."
+    },
+    {
+      "query_id": "q-security_privacy-016",
+      "repo": "XiaoSong1223/dsh-release-guardian",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Diff/release scan CLI with --repo/--mode/--format text|json; no --text, --file or --fail-on exit codes."
+    },
+    {
+      "query_id": "q-security_privacy-016",
+      "repo": "couldbeme/dsh-write-gate",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Write-gate CLI uses --commitments/--tool/--path/--json with failMode, not --text/--file/--fail-on."
+    },
+    {
+      "query_id": "q-security_privacy-016",
+      "repo": "kabaliGamer-Dev2/s-eidos",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Scanner with a --fail-on gate and 0/1/2 exit codes, but it takes a path plus --format json, not --text/--file/--json."
+    },
+    {
+      "query_id": "q-security_privacy-016",
+      "repo": "metapeka/dsh-modern-web-guidance",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Workspace scanner with .scanignore; no --text/--file/--json/--fail-on command line."
+    },
+    {
+      "query_id": "q-security_privacy-017",
+      "repo": "Jxy-hy/dsh-updater",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-017",
+      "repo": "Luck9Star/dsh-worktrees",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Exposes worktree_create/list/merge/cleanup tools; no install version check or branch-gated updates."
+    },
+    {
+      "query_id": "q-security_privacy-017",
+      "repo": "Nono-neko/dsh-browser",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Only shows an update badge for its own npm/Releases package; no installPath/upstreamRemote/patchesBranch updater."
+    },
+    {
+      "query_id": "q-security_privacy-017",
+      "repo": "Shane-Jay/dsh-self-update",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-017",
+      "repo": "cherrchen/dsh-plugin-git",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Git changes/commit/diff UI; not an install updater and no patchesBranch gate."
+    },
+    {
+      "query_id": "q-security_privacy-017",
+      "repo": "crystal-hang/dsh-branch-flow",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Branch/commit/merge panel; not a version-checking install updater."
+    },
+    {
+      "query_id": "q-security_privacy-017",
+      "repo": "trapstreet/dsh-trapstreet",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Local-checkout packaging and install pitfalls; no version-check updater with a branch gate."
+    },
+    {
+      "query_id": "q-security_privacy-022",
+      "repo": "ferrisching/dsh-reakit",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-025",
+      "repo": "neo8818/dsh-plugin-session-mention",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-028",
+      "repo": "keyiadiannao/dsh-power-button",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-029",
+      "repo": "NoneadChina/dsh-nonead-universal-robots",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-030",
+      "repo": "MeloFang/dsh-prompt-sharpen",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-032",
+      "repo": "ailuvu-art/dsh-favicon-status",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-033",
+      "repo": "Hyperionjust/dsh-tool-underseal",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-034",
+      "repo": "Jelee0145/dsh-mem",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-security_privacy-035",
+      "repo": "chs-1108/dsh-phone-bridge",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-002",
+      "repo": "JieCore/dsh-team-dev",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Team task board for multi-agent teams; no directory confinement for browsing or session cwd."
+    },
+    {
+      "query_id": "q-technical_power_user-002",
+      "repo": "JoeMartini/dsh-workspace-guard",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-002",
+      "repo": "dsh-labs/dsh-agent-scheduler",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Dispatcher/worker sessions per area; routes work, does not restrict which folders a team can browse."
+    },
+    {
+      "query_id": "q-technical_power_user-002",
+      "repo": "heavenJiang/dsh-switchboard",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Telegram/Feishu bot bridge; irrelevant to per-team directory isolation."
+    },
+    {
+      "query_id": "q-technical_power_user-002",
+      "repo": "lihongxu0221/dsh-workspace-ui",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Workspace folder management UI (primary path switching); not a per-team browse/session sandbox."
+    },
+    {
+      "query_id": "q-technical_power_user-002",
+      "repo": "rootkiller6788/dsh-flow",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Canvas visualisation of turns, teams and workspaces; no access restriction."
+    },
+    {
+      "query_id": "q-technical_power_user-002",
+      "repo": "simveit/dsh-whalepod",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Coordinator agents delegating to executors; no filesystem access boundary."
+    },
+    {
+      "query_id": "q-technical_power_user-003",
+      "repo": "11zz-prog/dsh-delivery-box",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Inbox of agent-produced files with clipboard copy; not the original image showing in the chat/composer."
+    },
+    {
+      "query_id": "q-technical_power_user-003",
+      "repo": "AKIRACOD/dsh-drag-and-drop",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Drags local files in and inserts their absolute paths; does not reuse images already in the conversation."
+    },
+    {
+      "query_id": "q-technical_power_user-003",
+      "repo": "LLYlab/DSHEssentialTools",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Message branching and browser driving; no way to re-add an image already in the chat to the composer."
+    },
+    {
+      "query_id": "q-technical_power_user-003",
+      "repo": "Moh114514/dsh-image-context-menu",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-003",
+      "repo": "r48n34/dsh-side-memo",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Side notes and saving prompts/conversations as text memos; images are not handled."
+    },
+    {
+      "query_id": "q-technical_power_user-003",
+      "repo": "thirteenkai/dsh-resend-editor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Edits and resends your own message including its images; not inserting a chat image into the composer."
+    },
+    {
+      "query_id": "q-technical_power_user-003",
+      "repo": "xiciyang/dsh-visual-memory",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-005",
+      "repo": "DAIZHISEN/dsh-prompt-enhance",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Rule-based prompt rewriting, not session-history compaction."
+    },
+    {
+      "query_id": "q-technical_power_user-005",
+      "repo": "Edison-A-N/dsh-session-journal",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Still summarizes each turn with a model; deterministic facts do not remove the model from the rewrite."
+    },
+    {
+      "query_id": "q-technical_power_user-005",
+      "repo": "JameryW/dsh-hindsight-tuner",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Dedupes and budgets recall injection; not a compaction/summarisation replacement."
+    },
+    {
+      "query_id": "q-technical_power_user-005",
+      "repo": "bigPaulSixSixSix/dsh-context-compaction-optimizer",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Marks turns for exclusion but still relies on the summarizing model; does not drop it."
+    },
+    {
+      "query_id": "q-technical_power_user-005",
+      "repo": "dogbotowo-oss/dsh-long-memory",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-005",
+      "repo": "icrefin/dsh-feishu-session-manager",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Summarizes finished turns with a model and routes via a model; the opposite of removing the model."
+    },
+    {
+      "query_id": "q-technical_power_user-005",
+      "repo": "tingfeng-droid/dsh-compaction-vcc",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-006",
+      "repo": "879745uhjun/dsh-session-quickbar",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Sidebar session quick actions; 'channel' is a UI link, not transport registration."
+    },
+    {
+      "query_id": "q-technical_power_user-006",
+      "repo": "Kevin66Z0/dsh-telegram",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "One Telegram transport driving sessions through apiProxy; no channel-object registry or normalized InboundMessage seam."
+    },
+    {
+      "query_id": "q-technical_power_user-006",
+      "repo": "TellToday/dsh-narrative-voice",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Pronoun/voice rules for ask_user_question; unrelated."
+    },
+    {
+      "query_id": "q-technical_power_user-006",
+      "repo": "junjiangao/dsh-web-search-tavily",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Web-search provider adapter seam, not messaging channels."
+    },
+    {
+      "query_id": "q-technical_power_user-006",
+      "repo": "lj100886/dsh-framework-doctor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "'Channel' here means an LLM provider route for failover, not a messaging transport registry."
+    },
+    {
+      "query_id": "q-technical_power_user-006",
+      "repo": "toyangshome/dsh-cradle",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Pixel-room agent diplomacy with room chat; no transport abstraction."
+    },
+    {
+      "query_id": "q-technical_power_user-006",
+      "repo": "wowyuarm/dsh-channel-gateway",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-007",
+      "repo": "AlseFum/dsh-pluginlet",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-007",
+      "repo": "Nono-neko/dsh-browser",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-007",
+      "repo": "Plonkloving/dsh-browser",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Browser panel for live web pages with folder-bound profiles; not agent-authored HTML rendering."
+    },
+    {
+      "query_id": "q-technical_power_user-007",
+      "repo": "Weihong-Liu/dsh-html-live-preview",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-007",
+      "repo": "aur3l14no/dsh-html-render",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-007",
+      "repo": "mostkia/dsh-htmlui",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-007",
+      "repo": "reviso-si/reviso-dsh",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Embeds the external Reviso service in a sandboxed iframe; not a layer for agent-authored HTML."
+    },
+    {
+      "query_id": "q-technical_power_user-010",
+      "repo": "BackMountainBird/dsh-ultracode",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-010",
+      "repo": "Silasvanceneo/dsh-dynamic-multiagent",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-010",
+      "repo": "chr003/dsh-subagent-model-picker",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-010",
+      "repo": "frederico-kluser/dsh-orquestrator",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-010",
+      "repo": "helays/dsh-web-terminal",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Web terminal with persistent shells; no subagent model policy."
+    },
+    {
+      "query_id": "q-technical_power_user-010",
+      "repo": "sluminositys/dsh-nested-followups",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Nested conversation branching; no subagent model policy."
+    },
+    {
+      "query_id": "q-technical_power_user-010",
+      "repo": "xie-tj/dsh-subagent",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-011",
+      "repo": "BarryAlllen/dsh-trash",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Session deletion plugin; unrelated to web search."
+    },
+    {
+      "query_id": "q-technical_power_user-011",
+      "repo": "JayYuen666/dsh-scrapling",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Search goes through a Python 3.14 + Scrapling sidecar and browser engines, violating the Node-built-in-fetch-only constraint."
+    },
+    {
+      "query_id": "q-technical_power_user-011",
+      "repo": "Jfreey/dsh-searxng-search",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-011",
+      "repo": "bon3less/maxwell-feng_dsh-searxng-web",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-011",
+      "repo": "ddowbnac/dsh-web-search-local",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-011",
+      "repo": "mercurynomercy/dsh-custom-search-fetch",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-011",
+      "repo": "natgurlain/dsh-free-web-search",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-012",
+      "repo": "borgez/dsh-project-mcp",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-012",
+      "repo": "inkyi/dsh-mcp-management",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-012",
+      "repo": "lengfengng-tech/dsh-workspace-memories",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Per-workspace memory files; no MCP servers."
+    },
+    {
+      "query_id": "q-technical_power_user-012",
+      "repo": "micln/dsh-mcp-autoload",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-012",
+      "repo": "rui08984-dot/dsh-sessionrelay",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Resolves which project a session belongs to for a relay; it does not mount MCP servers."
+    },
+    {
+      "query_id": "q-technical_power_user-012",
+      "repo": "troytse/dsh-plugin-codegraph-project",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-012",
+      "repo": "weijiafu14/pi2dsh",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Mounts Pi packages on agent scopes; not per-repository MCP server definitions."
+    },
+    {
+      "query_id": "q-technical_power_user-016",
+      "repo": "Gabrip780/dsh-hidden-paths",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Id-targeted hiddenPaths override; no $DSH_WORKSPACE_ROOT and no root key."
+    },
+    {
+      "query_id": "q-technical_power_user-016",
+      "repo": "Jesse-njx/dsh-crosstalk",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Same crosstalk config as its sibling; no $DSH_WORKSPACE_ROOT read and no root key."
+    },
+    {
+      "query_id": "q-technical_power_user-016",
+      "repo": "JoeMartini/dsh-workspace-guard",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-016",
+      "repo": "caopu16/dsh-llm-kiro",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "LLM proxy configuration; no workspace root field or env fallback."
+    },
+    {
+      "query_id": "q-technical_power_user-016",
+      "repo": "gpapadak42/dsh-memory",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Memory plugin with a workspaceRoot defaulting to process.cwd(); it is not the row reading $DSH_WORKSPACE_ROOT with a root override."
+    },
+    {
+      "query_id": "q-technical_power_user-016",
+      "repo": "jasen215/dsh-continual-harness",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Install/mount instructions only; no workspace-root configuration."
+    },
+    {
+      "query_id": "q-technical_power_user-016",
+      "repo": "lileikeji/dsh-crosstalk",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Has id-targeted config overrides and a process-cwd default, but no $DSH_WORKSPACE_ROOT read and no root key."
+    },
+    {
+      "query_id": "q-technical_power_user-018",
+      "repo": "DoctorxPriestess/dsh-llama-model-manager",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "llama-server GGUF lifecycle manager, but no VRAM estimation tab or TOTAL_VRAM_BYTES/SAFE_MARGIN_BYTES."
+    },
+    {
+      "query_id": "q-technical_power_user-018",
+      "repo": "GNX001/dsh-system-monitor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "System monitor reading nvidia-smi/amdgpu sysfs VRAM, but it only reports metrics; no model loading or the named constants."
+    },
+    {
+      "query_id": "q-technical_power_user-018",
+      "repo": "JoblessJoe/dsh-vitals",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Hardware tab showing GPU VRAM via nvidia-smi, but no TOTAL_VRAM_BYTES/SAFE_MARGIN_BYTES constants and no GGUF/llama-server loading."
+    },
+    {
+      "query_id": "q-technical_power_user-018",
+      "repo": "Leonlee114514/dsh-local-trim",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Local-model prompt trimming with a VRAM fit precheck, but not the described VRAM tab exposing those constants."
+    },
+    {
+      "query_id": "q-technical_power_user-018",
+      "repo": "Prirex/dsh-PriRex-Monitoring-DeepSeek-Harness",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "GPU/monitoring dashboard; no GGUF weights or llama-server model loading."
+    },
+    {
+      "query_id": "q-technical_power_user-018",
+      "repo": "Vmarcelo49/dsh-local-models",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-018",
+      "repo": "wertyBSd/dsh-local-llm",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Loads GGUF through llama-server, but it neither estimates VRAM from nvidia-smi/amdgpu nor exposes the named constants."
+    },
+    {
+      "query_id": "q-technical_power_user-020",
+      "repo": "Han-1413141/dsh-visual-edit",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Visual editor for live web pages and source; not an HTML-in-chat rendering layer."
+    },
+    {
+      "query_id": "q-technical_power_user-020",
+      "repo": "antonio-mastropaolo/dsh-model-hub",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Model pricing hub; allowedOrigins guards its host API, not HTML-in-chat documents."
+    },
+    {
+      "query_id": "q-technical_power_user-020",
+      "repo": "ckanner/dsh-plugin-lcu",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "CUA bridge with a preset allowlist; not an HTML-in-chat rendering layer."
+    },
+    {
+      "query_id": "q-technical_power_user-020",
+      "repo": "lucagiftzek/dsh-workspace-rail",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Workspace rail UI with trustedHosts; no HTML rendering or document store."
+    },
+    {
+      "query_id": "q-technical_power_user-020",
+      "repo": "mostkia/dsh-htmlui",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-020",
+      "repo": "mouzhengsama/dsh-browser-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Browser bridge/tunnel configuration; no HTML-in-chat capability."
+    },
+    {
+      "query_id": "q-technical_power_user-020",
+      "repo": "windwhiterain/dsh-model-proxy",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Model request proxy; origins and peekBytes 16384 are routing fields, no HTML rendering."
+    },
+    {
+      "query_id": "q-technical_power_user-022",
+      "repo": "jiangliuhong/dsh-gpt-oauth",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-023",
+      "repo": "canadaeee/dsh-douyin",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-024",
+      "repo": "Moh114514/dsh-image-context-menu",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-027",
+      "repo": "a2d2-dev/dsh-workbuddy",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-029",
+      "repo": "chr003/dsh-subagent-model-picker",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-031",
+      "repo": "whaoran1018-cmd/dsh-plugin-weather",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-032",
+      "repo": "Vmarcelo49/dsh-local-models",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-033",
+      "repo": "svgop/dsh-rich-questions",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-technical_power_user-034",
+      "repo": "MarchLiu/dsh-rich-editor",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-001",
+      "repo": "11zz-prog/dsh-delivery-box",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-001",
+      "repo": "M-eang/dsh-prompt-refine",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Prepends a system-prompt armor block; unrelated to media generation or local output."
+    },
+    {
+      "query_id": "q-troubleshooting-001",
+      "repo": "Oliver0804/dsh-discord-bot",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Discord bot bridge; no local image or speech generation."
+    },
+    {
+      "query_id": "q-troubleshooting-001",
+      "repo": "RCYD857/857-dsh-file-attach",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Attaches pasted images to prompts; no image generation and no text-to-speech."
+    },
+    {
+      "query_id": "q-troubleshooting-001",
+      "repo": "anchoredship/dsh-audio-transcribe",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Speech-to-text recording saved locally; opposite of text-to-speech and no image generation."
+    },
+    {
+      "query_id": "q-troubleshooting-001",
+      "repo": "vamyane/dsh-local-studio",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-001",
+      "repo": "wjh-ux/dsh-wechat-media",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "WeChat voice and media bridge; not in-chat text-to-speech or prompt-to-image generation."
+    },
+    {
+      "query_id": "q-troubleshooting-004",
+      "repo": "398894496-arch/KRouter",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Local markdown memory for agents; not playable."
+    },
+    {
+      "query_id": "q-troubleshooting-004",
+      "repo": "Alphainfix/wechat-clawbot",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "WeChat calendar secretary; no playable game."
+    },
+    {
+      "query_id": "q-troubleshooting-004",
+      "repo": "DoreiHime/dsh-help-me-to-ask",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Asks clarifying questions before a task; not a game."
+    },
+    {
+      "query_id": "q-troubleshooting-004",
+      "repo": "dangxinxing090-svg/dsh-plugin-brief",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Renders replies as sanitized slides; not a game."
+    },
+    {
+      "query_id": "q-troubleshooting-004",
+      "repo": "february2015/dsh-dingo",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Session status summary bar; not playable and no AI opponents."
+    },
+    {
+      "query_id": "q-troubleshooting-004",
+      "repo": "lucifergzsz414/dsh-windows-native",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Windows native build notes; no game."
+    },
+    {
+      "query_id": "q-troubleshooting-004",
+      "repo": "tongji-1/dsh-doudizhu",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-006",
+      "repo": "GooDAnDReaDY/dsh-live-canvas",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Canvas devtools and agent tools; no settings namespace publishing."
+    },
+    {
+      "query_id": "q-troubleshooting-006",
+      "repo": "chimneyQ/dsh-model-rotator",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-006",
+      "repo": "ckanner/dsh-plugin-chatgpt",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "ChatGPT integration and context budgets; no settings-namespace SDK."
+    },
+    {
+      "query_id": "q-troubleshooting-006",
+      "repo": "mkm72/Goblin-Bench",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Benchmark harness configured through profile YAML; no settings SDK."
+    },
+    {
+      "query_id": "q-troubleshooting-006",
+      "repo": "omdsh-plugins/omdsh-plughub",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Plugin catalog browser that uses a settings namespace; does not provide an SDK for your extension."
+    },
+    {
+      "query_id": "q-troubleshooting-006",
+      "repo": "oneinitAI/dsh-settings-plus",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-006",
+      "repo": "runfali/dsh-soul",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Persona card text stored as a setting; not a settings namespace SDK."
+    },
+    {
+      "query_id": "q-troubleshooting-007",
+      "repo": "Chhlafiu4312/promptwall",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Prompt-injection firewall and secret-egress approval; different threat and it asks rather than denies outright."
+    },
+    {
+      "query_id": "q-troubleshooting-007",
+      "repo": "DNAlec/dsh-auto-approve",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Auto-approval pipeline with keywords and a judge; it is an approval policy, not a non-bypassable guard."
+    },
+    {
+      "query_id": "q-troubleshooting-007",
+      "repo": "Drifter-yh/dsh-tool-policy",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-007",
+      "repo": "NightPainters/dsh-subagent-guard",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-007",
+      "repo": "melosic/dsh-dev-workflow",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-007",
+      "repo": "perlied03/dsh-approval-auto-review",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Model review of approval requests; opposite of an outright unbypassable refusal."
+    },
+    {
+      "query_id": "q-troubleshooting-007",
+      "repo": "pricklywiggles/dsh-circuit-breaker",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-010",
+      "repo": "Dax233/dsh-session-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Searches and paginates stored session output; it reads history but never rewrites reasoning into it."
+    },
+    {
+      "query_id": "q-troubleshooting-010",
+      "repo": "SYXliuliuliu/dsh-apply-model-all",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Bulk-applies the current model to every session; not a thinking-summary plugin."
+    },
+    {
+      "query_id": "q-troubleshooting-010",
+      "repo": "ashafizullah/dsh-telegram",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Telegram bridge /model switching; does not rewrite reasoning paragraphs into history."
+    },
+    {
+      "query_id": "q-troubleshooting-010",
+      "repo": "cilarx/dsh-attention-group",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Attention routing between group members; unrelated to reasoning summaries or model defaults."
+    },
+    {
+      "query_id": "q-troubleshooting-010",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Next-message prediction and prompt improvement; no reasoning-summary component."
+    },
+    {
+      "query_id": "q-troubleshooting-010",
+      "repo": "lyuwen/dsh-thinking-summary",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-010",
+      "repo": "mili1360/dsh-session-vacuum",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Trims dead session-log weight on disk; it does not summarize finished reasoning into the chat."
+    },
+    {
+      "query_id": "q-troubleshooting-013",
+      "repo": "EdwardXiao-bit/dsh-run-button",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Runs code blocks from the chat; unrelated to search providers."
+    },
+    {
+      "query_id": "q-troubleshooting-013",
+      "repo": "Fafaisa6305/dsh-gamemode",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Creative-mode toggle; no search backends or engine switching."
+    },
+    {
+      "query_id": "q-troubleshooting-013",
+      "repo": "Hudson-Junior-Wang/dsh-search-switcher",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-013",
+      "repo": "NaivG/dsh-network",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-013",
+      "repo": "asd13006/dsh-multi-lang-ui",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "UI localization and marketplace metadata; no engine switching."
+    },
+    {
+      "query_id": "q-troubleshooting-013",
+      "repo": "mishibeikejie/zat-dsh-engine",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Plugin-market search and store engine; nothing to do with web search backends."
+    },
+    {
+      "query_id": "q-troubleshooting-013",
+      "repo": "sorsama/deepseek-harness-relay",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Exposes the harness through a relay; it does not switch search engines from the composer."
+    },
+    {
+      "query_id": "q-troubleshooting-020",
+      "repo": "BrainZombie/dsh-restart-win",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Windows restart tool with its own exit-code set and JSON envelope; not a drift verifier."
+    },
+    {
+      "query_id": "q-troubleshooting-020",
+      "repo": "PerryLink/dsh-research-core",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Research-protocol package; mentions CLI exit codes but has no verify/--artifactDir drift contract."
+    },
+    {
+      "query_id": "q-troubleshooting-020",
+      "repo": "WJDdidi-1/dsh-plugin-toolkit",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Plugin install-compatibility audit CLI; a different tool with no drift verify subcommand or --artifactDir contract."
+    },
+    {
+      "query_id": "q-troubleshooting-020",
+      "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Validation mirror of dsh-plugin-toolkit; the same unrelated audit CLI."
+    },
+    {
+      "query_id": "q-troubleshooting-020",
+      "repo": "dongsheng123132/dsh-policy-drift-proof",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-020",
+      "repo": "lion231226/dsh-verified-progress",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Subagent verification ledger; no CLI exit-code contract for drift."
+    },
+    {
+      "query_id": "q-troubleshooting-020",
+      "repo": "liyixuan201211/mcp-cap",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "MCP capability CLI with its own exit-code contract; not the drift-proof verify CLI."
+    },
+    {
+      "query_id": "q-troubleshooting-021",
+      "repo": "Tryanstm/dsh-chatcanvas",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-022",
+      "repo": "aleleppy/leppy-loop-deepseek",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-023",
+      "repo": "kolawong/dsh-plugin-clinepass",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-024",
+      "repo": "ninglovegithub/dsh-workspace-combiner",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-025",
+      "repo": "Night-maze/dsh-desktop-pet-naiwa",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-026",
+      "repo": "xiaoyanzi191/dsh-premium-themes",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-027",
+      "repo": "Tim-ReJet/dsh-plugin-durable-subagent",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-028",
+      "repo": "lzylyd/dsh-dracula",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-030",
+      "repo": "Less410/dsh-aidevops",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-034",
+      "repo": "Hudson-Junior-Wang/dsh-search-switcher",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-troubleshooting-035",
+      "repo": "Tryanstm/dsh-chatcanvas",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-004",
+      "repo": "Alphainfix/wechat-clawbot",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "WeChat secretary and calendar assistant; not a private chat space."
+    },
+    {
+      "query_id": "q-vague_requirement-004",
+      "repo": "CHplus0/dsh-shell-command",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Terminal command and transcript tooling; unrelated to private, isolated conversations."
+    },
+    {
+      "query_id": "q-vague_requirement-004",
+      "repo": "Doub1eS/dsh-Private-Browsing",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-004",
+      "repo": "Phant0Meow/femo-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "A language and compiler for orchestrating multi-agent scripts; no isolated private chat context."
+    },
+    {
+      "query_id": "q-vague_requirement-004",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Diff notes, approvals and assistant-chat controls; it does not create a context-isolated private chat."
+    },
+    {
+      "query_id": "q-vague_requirement-004",
+      "repo": "gaor0605-kq/dsh-workspace-explorer",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Workspace file browser in the sidebar; no chat isolation or context exclusion."
+    },
+    {
+      "query_id": "q-vague_requirement-004",
+      "repo": "omdsh-plugins/omdsh-chatmode",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Keeps the projectless Chat group pinned first in the sidebar; it does not isolate context or exclude other conversations and notes."
+    },
+    {
+      "query_id": "q-vague_requirement-005",
+      "repo": "ChenneyZhuang/competitor-recon",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Competitor market recon from forums and issue trackers; unrelated to literature review."
+    },
+    {
+      "query_id": "q-vague_requirement-005",
+      "repo": "Flan246/dsh-research-writing",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-005",
+      "repo": "NIRVANA-APOC/dsh-litnotes",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "A paper library with reading, annotation and a knowledge graph; no paper search or citation verification."
+    },
+    {
+      "query_id": "q-vague_requirement-005",
+      "repo": "literaf/dsh-ai4scholar",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-005",
+      "repo": "raktim-mondol/academic-harness",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-005",
+      "repo": "userInner/dsh-academic-research",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-005",
+      "repo": "wxxb789/dsh-raven-research",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-007",
+      "repo": "Norman-else/dsh-claude",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Branch, worktree and pull-request preparation; not repo-state commit/push suggestions."
+    },
+    {
+      "query_id": "q-vague_requirement-007",
+      "repo": "P4rthPat3l/dsh-git-desk",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-007",
+      "repo": "alanhaskey/dsh-gitmate",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-007",
+      "repo": "chzisnull/dsh-git-tree",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "A git history and branch browser panel; it does not suggest a commit or push at the composer."
+    },
+    {
+      "query_id": "q-vague_requirement-007",
+      "repo": "codehz/dsh-git-ops",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-007",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-007",
+      "repo": "wzciczw/dsh-jj-panel",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "A Jujutsu log, revset and diff panel; a different VCS and no commit/push suggestion."
+    },
+    {
+      "query_id": "q-vague_requirement-010",
+      "repo": "863683348/dsh-plugin-focus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "A focus board note file; no document generation or schema validation."
+    },
+    {
+      "query_id": "q-vague_requirement-010",
+      "repo": "863683348/dsh-plugin-translation",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Translation toolkit; the JSON-Schema mention is only tool-schema boot compatibility."
+    },
+    {
+      "query_id": "q-vague_requirement-010",
+      "repo": "TwistedRiCen/dsh-vision-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Vision evidence bridging for image requests; unrelated to document generation and schema receipts."
+    },
+    {
+      "query_id": "q-vague_requirement-010",
+      "repo": "chenjie1129/deepseek-harness-reliability-governor",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-010",
+      "repo": "sharework-ai/dsh-docwright",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-010",
+      "repo": "thayronarrais/dsh-bridge-subscriptions",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Bridges Claude Code subscriptions; JSON Schema appears only in the tool-schema transport."
+    },
+    {
+      "query_id": "q-vague_requirement-010",
+      "repo": "victorzhong0110/dsh-outcome-loop",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-011",
+      "repo": "AIcivilization/dsh-mishu",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Mail client plugin; unrelated to backups."
+    },
+    {
+      "query_id": "q-vague_requirement-011",
+      "repo": "Arrosam/dsh-better-workspace-file-manager",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "File manager with ZIP download of selected files; not scheduled backups of chats, settings or extra folders."
+    },
+    {
+      "query_id": "q-vague_requirement-011",
+      "repo": "William20100221/dsh-beta-layout-folder-file",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Sidebar workspace grouping and titles; no backups or archives."
+    },
+    {
+      "query_id": "q-vague_requirement-011",
+      "repo": "a903067276-rgb/dsh-backup",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-011",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-011",
+      "repo": "ishanshmalviya5/dsh-local-plugins",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Plugin install, update and rollback manager; unrelated to backing up chats and settings."
+    },
+    {
+      "query_id": "q-vague_requirement-011",
+      "repo": "louisremi/dsh-always-on",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "File rename, move and delete management; no scheduled backup, retention or archive export."
+    },
+    {
+      "query_id": "q-vague_requirement-015",
+      "repo": "LionGateOS/dsh-local-voice-dictation",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Local STT dictation and local Kokoro TTS; the opposite of avoiding local speech setup."
+    },
+    {
+      "query_id": "q-vague_requirement-015",
+      "repo": "NMDwhy66154/dsh-voice-realtime",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Realtime transcription, but fully local STT with no ChatGPT account login."
+    },
+    {
+      "query_id": "q-vague_requirement-015",
+      "repo": "QiNFPV/dsh-voice-dialog",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Edge-voice TTS dialog with optional external APIs; no ChatGPT-account realtime voice."
+    },
+    {
+      "query_id": "q-vague_requirement-015",
+      "repo": "aa2246740/dsh-livevoice",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-015",
+      "repo": "howie79794-sys/dsh-voice-polish",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Local SenseVoice STT plus DeepSeek cleanup; local speech path, not realtime voice."
+    },
+    {
+      "query_id": "q-vague_requirement-015",
+      "repo": "machine202502/dsh-voice-ext",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Local voice provider settings (threads, model auto-download) and UI languages; no realtime ChatGPT voice."
+    },
+    {
+      "query_id": "q-vague_requirement-015",
+      "repo": "wkfedor/deepseek-harness-voice-input",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Browser dictation transcribed locally with Whisper; local STT, no ChatGPT-account realtime voice."
+    },
+    {
+      "query_id": "q-vague_requirement-016",
+      "repo": "1183877328-sys/dsh-taskboard-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Task board and documentation; no cron shell scheduling."
+    },
+    {
+      "query_id": "q-vague_requirement-016",
+      "repo": "AmeliaCai67/dsh-cron",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-016",
+      "repo": "FUSU123fusu/dsh-tui-cron",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Parses standard 5-field cron but only queues a prompt as a follow-up message; does not run shell commands."
+    },
+    {
+      "query_id": "q-vague_requirement-016",
+      "repo": "GooDAnDReaDY/dsh-cron",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-016",
+      "repo": "LouisHaoL/dsh-timer-agent",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Schedules self-contained AI prompt jobs with cron and workdir; does not execute shell commands or send WeChat alerts."
+    },
+    {
+      "query_id": "q-vague_requirement-016",
+      "repo": "lijian-ui/dsh-schedule-view",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Desktop UI for scheduled prompt/model tasks; no shell-command jobs, vaultPath or WeChat alerts."
+    },
+    {
+      "query_id": "q-vague_requirement-016",
+      "repo": "soffits/dsh-cron-jobs",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-019",
+      "repo": "DietCokewithSugar/dsh-user-experience",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "UX persona walkthroughs; unrelated to patch binding."
+    },
+    {
+      "query_id": "q-vague_requirement-019",
+      "repo": "GIN0076/dsh-install-review",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Pre-install review of peer/engine checks; does not report bound source patches."
+    },
+    {
+      "query_id": "q-vague_requirement-019",
+      "repo": "Phant0Meow/femo-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Multi-agent scripting language and compiler; no harmony status."
+    },
+    {
+      "query_id": "q-vague_requirement-019",
+      "repo": "cjx12036/TaskWatch",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Task supervision and coaching; no harmony patch status."
+    },
+    {
+      "query_id": "q-vague_requirement-019",
+      "repo": "memorax-ai/bites-the-dsh",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Another harmony plugin whose four patches should report bound; not the user's three source patches."
+    },
+    {
+      "query_id": "q-vague_requirement-019",
+      "repo": "memorax-ai/dsh-harmony",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-019",
+      "repo": "memorax-ai/dsh-turn-fold",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-022",
+      "repo": "guntur-d/dsh-memory",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-027",
+      "repo": "userInner/dsh-academic-research",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-vague_requirement-029",
+      "repo": "Plaaasma/dsh-subagent-claude-live",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-001",
+      "repo": "DevTarlow/dsh-background-swapper",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Background photo and opacity customization; no automatic dimming or shifting of panels and text."
+    },
+    {
+      "query_id": "q-web_profile-001",
+      "repo": "Landasika/dshell",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Terminal UI provider and keyboard configuration; not web GUI dimming."
+    },
+    {
+      "query_id": "q-web_profile-001",
+      "repo": "Tungpeng/dsh-offpeak-inbox",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Defers composer messages to off-peak API pricing; unrelated to screen dimming."
+    },
+    {
+      "query_id": "q-web_profile-001",
+      "repo": "domparent/OLEDCare",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-001",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Sidebar, notifications and task-board UX; no dimming or pixel shifting."
+    },
+    {
+      "query_id": "q-web_profile-001",
+      "repo": "left0ver/dsh-intelligent-ui",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Model-generated interactive UI widgets; unrelated to OLED dimming."
+    },
+    {
+      "query_id": "q-web_profile-001",
+      "repo": "scsmash3r/dsh-ui-colors",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-002",
+      "repo": "Johnson-lab1111/dsh-ctrlf",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-002",
+      "repo": "Xieweikang123/dsh-plugin-quote",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Selection/quote control anchored to transcript text; no search capability."
+    },
+    {
+      "query_id": "q-web_profile-002",
+      "repo": "dangxinxing090-svg/dsh-plugin-brief",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Turns replies into sanitized slide/HTML briefs; no transcript search."
+    },
+    {
+      "query_id": "q-web_profile-002",
+      "repo": "harde1/dsh-xcodebuild",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Search bar for Xcode build logs, not the chat transcript the user wants to search."
+    },
+    {
+      "query_id": "q-web_profile-002",
+      "repo": "iamwaller/dsh-find",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-002",
+      "repo": "liufeicc/dsh-split-workspaces",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Split-pane layout plugin; excerpt is about focus/caret behaviour, not searching."
+    },
+    {
+      "query_id": "q-web_profile-002",
+      "repo": "minhaoli/dsh-session-search",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-003",
+      "repo": "398894496-arch/KRouter",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-003",
+      "repo": "DiaryOfUranus/dsh-second-brain",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-003",
+      "repo": "MountBatten718/dsh-session-handoff",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-003",
+      "repo": "ixietv/dsh-session-rewind",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Rewinds and folds the tail of the current conversation; the opposite of carrying context into a new chat."
+    },
+    {
+      "query_id": "q-web_profile-003",
+      "repo": "piecuzwhynot/dsh-external-workers",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Persistent worker \"lanes\" for subagents; new main chats still start from zero with no user context."
+    },
+    {
+      "query_id": "q-web_profile-003",
+      "repo": "plur-ai/dsh-plugin",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-003",
+      "repo": "sleep123937/dsh-assist-chat",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-006",
+      "repo": "LaoYueHanNi/dsh-token-usage",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-006",
+      "repo": "PolinniZhong/dsh-personal-center",
+      "label": "partially_relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-006",
+      "repo": "gdy01/dsh-token-cost",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-006",
+      "repo": "jiuwu02/dsh-token-panorama",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-006",
+      "repo": "mpinaev/dsh-context-governor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Context governor that consumes token/cache data to manage context size; not a usage dashboard or API."
+    },
+    {
+      "query_id": "q-web_profile-006",
+      "repo": "myname1234/dsh-deepseek-usage",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-006",
+      "repo": "sole373/dsh-token-usage",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-007",
+      "repo": "AITabby/dockyard-dsh",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-007",
+      "repo": "GooDAnDReaDY/dsh-ollama-cloud-provider",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-007",
+      "repo": "bailinghub/bailinghub-dsh-plugin",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-007",
+      "repo": "ishuowang/dsh-agent-team-room",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Multi-agent room and @mention UI; no credential pooling, cooldowns or provider health."
+    },
+    {
+      "query_id": "q-web_profile-007",
+      "repo": "monotykamary/dsh-multiprovider",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-007",
+      "repo": "polan-prologue/dsh-web-search-plus",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-007",
+      "repo": "xiajiajun516/dsh-config-manager",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Config backup/export with secret redaction; it does not pool provider credentials."
+    },
+    {
+      "query_id": "q-web_profile-009",
+      "repo": "Asheblog/dsh-ollama-cloud",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-009",
+      "repo": "Idlehanker/dsh-mnemon-sync-monitor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Sync-monitor plugin whose model/thinking picker reads DSH registry capabilities, not a cloud provider."
+    },
+    {
+      "query_id": "q-web_profile-009",
+      "repo": "ckanner/dsh-plugin-chatgpt",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-009",
+      "repo": "danhcng3822f/dsh-upload-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Adds a reasoning-effort button that writes local reasoningEfforts declarations; not a cloud provider with a live catalog."
+    },
+    {
+      "query_id": "q-web_profile-009",
+      "repo": "dsh-plugins/dsh-claude-provider",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-009",
+      "repo": "pd90506/dsh-ollama",
+      "label": "not_relevant",
+      "source": "qrels_v2_revision",
+      "detail": "The catalog and thinking metadata ship with the package and change only on release, so the API-sourced list the query asks for is explicitly refused."
+    },
+    {
+      "query_id": "q-web_profile-009",
+      "repo": "snnh/dsh-llm-service-lite",
+      "label": "partially_relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-010",
+      "repo": "439436269-ctrl/dsh-preview-market",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Catalog page listing preview plugins; it does not itself render meshes."
+    },
+    {
+      "query_id": "q-web_profile-010",
+      "repo": "439436269-ctrl/dsh-preview-stl",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-010",
+      "repo": "439436269-ctrl/dsh-stl-preview",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-010",
+      "repo": "H-h-Hh/dsh-stl-viewer",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-010",
+      "repo": "JiamingShi-JsPhys/3d-fabric",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "CLI print-quality gate plus Blender skills; no DSH sidebar 3D viewport."
+    },
+    {
+      "query_id": "q-web_profile-010",
+      "repo": "NeuroAIHub/NeuroPreviewer",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Neuroscience dataset/slice previewer (volumes, time series), not STL mesh rendering."
+    },
+    {
+      "query_id": "q-web_profile-010",
+      "repo": "meshy-dev/meshy-dsh",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Meshy 3D-generation service with previews of generated assets; not workspace mesh preview with measurements."
+    },
+    {
+      "query_id": "q-web_profile-014",
+      "repo": "ChenYichener/dsh-nce",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "English lesson sidebar panel; unrelated."
+    },
+    {
+      "query_id": "q-web_profile-014",
+      "repo": "DNAlec/dsh-auto-approve",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Automated approval classifier and escalation; no user-authored note carried with a decision."
+    },
+    {
+      "query_id": "q-web_profile-014",
+      "repo": "FzqxDedafeiyu/dsh-approval-reason-dock",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-014",
+      "repo": "aleksvega/dsh-tg-bridge",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Telegram bridge with thought/note messages; unrelated to approval decisions."
+    },
+    {
+      "query_id": "q-web_profile-014",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Composer, branching and mobile features; approval cards appear only as a limitation, not as note attachment."
+    },
+    {
+      "query_id": "q-web_profile-014",
+      "repo": "linkingoscar/dsh-attachment-formats",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Attachment/context formatting; no approval-note capability."
+    },
+    {
+      "query_id": "q-web_profile-014",
+      "repo": "soffits/dsh-rummage-recall",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Recall/memory leads injected as an extra user message; not approval notes."
+    },
+    {
+      "query_id": "q-web_profile-016",
+      "repo": "DWJZ/dsh-allow",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Sandbox capability granting policy; no lockfile check/plan/apply."
+    },
+    {
+      "query_id": "q-web_profile-016",
+      "repo": "MakeBlackSheepGreat/dsh-neural-workflow",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Plan/run lesson workflow; no lockfile, drift detection or exit codes."
+    },
+    {
+      "query_id": "q-web_profile-016",
+      "repo": "argszero/cordis-plugin-sandbox-grant-advisor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Diagnoses Windows sandbox start failures by exit code; not lockfile check/plan/apply."
+    },
+    {
+      "query_id": "q-web_profile-016",
+      "repo": "da-beda/dsh-lockstep",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-016",
+      "repo": "hyperion2144/dsh-hashline-edittool",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Line-anchor edit tool; unrelated to lockfiles or apply semantics."
+    },
+    {
+      "query_id": "q-web_profile-016",
+      "repo": "sherconan/dsh-entity-dd",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Counterparty due diligence tools; no lockfile or check/plan/apply workflow."
+    },
+    {
+      "query_id": "q-web_profile-016",
+      "repo": "sujalmandal/dsh-tab-plan-toggle",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Toggles composer plan mode; no lockfile, check or apply semantics."
+    },
+    {
+      "query_id": "q-web_profile-017",
+      "repo": "Adolanium/dsh-peak-hours",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Displays DeepSeek peak-hours status; not a scheduler or trigger endpoint."
+    },
+    {
+      "query_id": "q-web_profile-017",
+      "repo": "GooDAnDReaDY/dsh-cron",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-017",
+      "repo": "Sev7een/dsh-plugin-automations",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-017",
+      "repo": "TetraSsky/dsh-offpeak",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-017",
+      "repo": "christophersmith2737-commits/OffPeak",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-017",
+      "repo": "fan56/dsh-cron",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Standard cron scheduling bound to one session; no peak-hour deferral mode and no header-authenticated POST."
+    },
+    {
+      "query_id": "q-web_profile-017",
+      "repo": "jiuwu02/dsh-token-panorama",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Token and billing price configuration; its six-field term is about price fields, not cron."
+    },
+    {
+      "query_id": "q-web_profile-018",
+      "repo": "LuckinOvaltine/dsh-config-backup",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-018",
+      "repo": "OahzOb/dsh-blank-handoff",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Install_bundle mechanics for a handoff plugin; no export_config manifest behavior."
+    },
+    {
+      "query_id": "q-web_profile-018",
+      "repo": "Shall0vv/dsh-conversation-files",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Conversation-files panel caching; unrelated to profile bundles or config export."
+    },
+    {
+      "query_id": "q-web_profile-018",
+      "repo": "Smile-Wood/dsh-session-delete",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-018",
+      "repo": "dujar/dsh-community-plugins",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Community plugin installer UI that validates bundle manifests; does not cover the auto-append key or config export."
+    },
+    {
+      "query_id": "q-web_profile-018",
+      "repo": "l33tdawg/dsh-workbench",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Manual bundle-list install instructions; no auto-append key and no export_config behavior."
+    },
+    {
+      "query_id": "q-web_profile-018",
+      "repo": "libinghui55/dsh-tavily-search",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Web-search plugin install notes; no config export or bundle-key answer."
+    },
+    {
+      "query_id": "q-web_profile-022",
+      "repo": "AIMarshallLee/dsh-obsidian-bridge",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-024",
+      "repo": "DiaryOfUranus/dsh-second-brain",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-026",
+      "repo": "mirelconstantin/dsh-ponytail-sync",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-027",
+      "repo": "AIMarshallLee/dsh-obsidian-bridge",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-029",
+      "repo": "victorcastro55/dsh-matrix-terminal",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-030",
+      "repo": "erroristhefeature/dsh-taskboard-en",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-031",
+      "repo": "CallMeGuLab/dsh-purge-safe",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-032",
+      "repo": "da-beda/dsh-lockstep",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-033",
+      "repo": "lucagiftzek/dsh-artifacts",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-034",
+      "repo": "jjmlovesgit/dsh-plugin-coding-delegate",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-web_profile-035",
+      "repo": "WuChangqing1/dsh-qqbot-bridge",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-001",
+      "repo": "439436269-ctrl/dsh-media-preview",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-001",
+      "repo": "439436269-ctrl/dsh-preview-media",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-001",
+      "repo": "DonGeeo87/cg-media-viewer",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-001",
+      "repo": "LiFenrir/dsh-video-preview",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-001",
+      "repo": "XIANGDEEN/dsh-sidebar-video-player",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-001",
+      "repo": "furkancak1r/dsh-composer-plus",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Composer, branching and mobile features; no media playback."
+    },
+    {
+      "query_id": "q-windows_desktop-001",
+      "repo": "opdsh/unity-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Unity editor integration; no media playback."
+    },
+    {
+      "query_id": "q-windows_desktop-002",
+      "repo": "CC19990113/dsh-plugin-codegraph",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-002",
+      "repo": "JohnXu22786/codegraph",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-002",
+      "repo": "LiSheng5/dsh-taskforce",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Multi-agent task orchestration; unrelated to code impact analysis."
+    },
+    {
+      "query_id": "q-windows_desktop-002",
+      "repo": "Locael123/dsh-code-impact",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-002",
+      "repo": "huuthuan-nguyen/dsh-knowcode",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-002",
+      "repo": "lemonxiny55/dsh-code-index",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Symbol search plus an import-graph repo map only; no reference graph or call-site impact analysis."
+    },
+    {
+      "query_id": "q-windows_desktop-002",
+      "repo": "taxueseek/plugin-fast-adapt",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "DSH release upgrade migration cards, not repository rename impact."
+    },
+    {
+      "query_id": "q-windows_desktop-003",
+      "repo": "AndrasSama/dsh-omp-advisor",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-003",
+      "repo": "IRdotAI/dsh-studio",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Theme/personalisation and self-update panel; no turn recovery."
+    },
+    {
+      "query_id": "q-windows_desktop-003",
+      "repo": "Nesarf/dsh-shell-surfaces",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Opens paths in terminal windows; unrelated to continuing a truncated turn."
+    },
+    {
+      "query_id": "q-windows_desktop-003",
+      "repo": "linkbag/dsh-swarm-orchestrator",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Swarm task board and evidence contracts; no token-exhaustion resume."
+    },
+    {
+      "query_id": "q-windows_desktop-003",
+      "repo": "quaner1234-cmd/dsh-subagent-watchdog",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-003",
+      "repo": "titanwings/dsh-automation",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Scheduled self-contained runs start a fresh root agent and session, the opposite of resuming the same conversation."
+    },
+    {
+      "query_id": "q-windows_desktop-003",
+      "repo": "windwhiterain/dsh-subagent-templates",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Subagent template and probe harness; no automatic continuation after token exhaustion."
+    },
+    {
+      "query_id": "q-windows_desktop-004",
+      "repo": "DevTarlow/dsh-background-swapper",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-004",
+      "repo": "Galaxy-VN/dsh-pixel-themes",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-004",
+      "repo": "IRdotAI/dsh-studio",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-004",
+      "repo": "REALOIYO/dsh-ember",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "UI polish for access mode, effort and model pickers; no wallpaper background."
+    },
+    {
+      "query_id": "q-windows_desktop-004",
+      "repo": "cyanseek/dsh-landscape",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Read-only capability preflight advisor; name overlap only, no background feature."
+    },
+    {
+      "query_id": "q-windows_desktop-004",
+      "repo": "imcp-pro/dsh-client-background",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-004",
+      "repo": "ruegg114514/dsh-colorlab",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-007",
+      "repo": "KSF1216/chinese-script-policy",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Per-profile tool pre-execute policy; unrelated to loader entries or bundles."
+    },
+    {
+      "query_id": "q-windows_desktop-007",
+      "repo": "Lstalu/dsh-bundle-dedup-guard",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-007",
+      "repo": "cyber-moshen/dsh-plugin-market",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-007",
+      "repo": "leonardoxr/dsh-plugins",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Publishes an aggregate bundle with canonical row ids; it does not check for duplicates."
+    },
+    {
+      "query_id": "q-windows_desktop-007",
+      "repo": "loyalchiiina/dsh-loyalchiiina-plugin-pack",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Aggregate plugin pack with prefixed ids; no duplicate-entry check."
+    },
+    {
+      "query_id": "q-windows_desktop-007",
+      "repo": "rand0wn/dsh-malware-audit",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Malware scanning and quarantine; its bundle-list edit is not a duplicate-id check."
+    },
+    {
+      "query_id": "q-windows_desktop-007",
+      "repo": "telagod/dsh-ssh-workspace-manager",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "SSH workspace manager; only documents the duplicate loader entry failure in its install notes."
+    },
+    {
+      "query_id": "q-windows_desktop-008",
+      "repo": "RickT34/dsh-compaction-manager",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Configurable local compaction steps; no counter of model invocations."
+    },
+    {
+      "query_id": "q-windows_desktop-008",
+      "repo": "Sharl210/dsh-round-inject",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-008",
+      "repo": "cenbonew/dsh-ctx-visualizer",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Read-only per-turn call and step visualisation; no persistent threshold counter."
+    },
+    {
+      "query_id": "q-windows_desktop-008",
+      "repo": "doctorllll/dsh-living-plan",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Keeps a plan file alive across compaction; no invocation counting or threshold."
+    },
+    {
+      "query_id": "q-windows_desktop-008",
+      "repo": "mengwEX/dsh-block-ptc",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Agent-driven prompt compaction; no invocation counting toward a threshold."
+    },
+    {
+      "query_id": "q-windows_desktop-008",
+      "repo": "mpinaev/dsh-context-governor",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-008",
+      "repo": "wldxiaobai/dsh-project-mcp-manager",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Estimates MCP context cost in the header; not an invocation counter."
+    },
+    {
+      "query_id": "q-windows_desktop-010",
+      "repo": "AprilCrystal/dsh-remote",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-010",
+      "repo": "Cai-kunkun/dsh-llm-gateway",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-010",
+      "repo": "huyang2024/dsh-openai-api",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-010",
+      "repo": "paulalesius/dsh-openai-api",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-010",
+      "repo": "rumilhz/dsh-pylon-trae",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "OpenAI-compatible endpoint backed by Trae credentials and models, not by DSH agent sessions."
+    },
+    {
+      "query_id": "q-windows_desktop-010",
+      "repo": "vamyane/dsh-provider-pool",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Provider pool proxy that DSH itself points a custom model at; not an API surface for calling the harness."
+    },
+    {
+      "query_id": "q-windows_desktop-010",
+      "repo": "wattetheria/dsh-api-server",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-011",
+      "repo": "NoneadChina/dsh-nonead-ursim",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Simulator worker needing numpy and paramiko; unrelated to document conversion."
+    },
+    {
+      "query_id": "q-windows_desktop-011",
+      "repo": "SeerableOfficial/dsh-anydoc-markdown",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-011",
+      "repo": "bauerelizabeth07139/dsh-plugin-dxpdf",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-011",
+      "repo": "blazar-source/dsh-r7-office",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Converts DOCX only through the R7-Office converter you must already have installed."
+    },
+    {
+      "query_id": "q-windows_desktop-011",
+      "repo": "dream-num/dsh-univer-office",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "In-browser Univer office editor and preview; no docx-to-PDF conversion path."
+    },
+    {
+      "query_id": "q-windows_desktop-011",
+      "repo": "imaused/dsh-kb-lite",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Knowledge-base plugin; it only discusses locating and pointing at a Python interpreter."
+    },
+    {
+      "query_id": "q-windows_desktop-011",
+      "repo": "wjh-ux/dsh-wechat-media",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-012",
+      "repo": "RocoFish/deepseek-memory",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-012",
+      "repo": "aqsk-BLG/dsh-memory",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-012",
+      "repo": "kangtsang/dsh-worktree-space",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Git worktree task spaces; unrelated to memory storage."
+    },
+    {
+      "query_id": "q-windows_desktop-012",
+      "repo": "navid-kianfar/dsh-add-assets",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "File/asset picker for the composer; unrelated to persistent memory."
+    },
+    {
+      "query_id": "q-windows_desktop-012",
+      "repo": "skyline654654/dsh-memory-drive",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Cloud sync / file manager for memory markdown, not a memory store; its own state and source paths are hard-coded under ~/.dsh rather than DSH_HOME."
+    },
+    {
+      "query_id": "q-windows_desktop-012",
+      "repo": "skysstst/dsh-independent-task",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Creates timestamped workspace folders and sessions; no memory or storage-root handling."
+    },
+    {
+      "query_id": "q-windows_desktop-012",
+      "repo": "slder/local-knowledge-base",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Document knowledge base with RAG/BM25 over imported files, not agent memory."
+    },
+    {
+      "query_id": "q-windows_desktop-013",
+      "repo": "07210905/crop-zoom",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Image crop/zoom tool; unrelated to writing or per-call pricing."
+    },
+    {
+      "query_id": "q-windows_desktop-013",
+      "repo": "2CHariko/dsh-cost-meter",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Cost/price dashboard only; it does not draft release notes or FAQ copy."
+    },
+    {
+      "query_id": "q-windows_desktop-013",
+      "repo": "Memory175/blender-mentor",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Blender teaching skill that runs local bpy scripts; not copy drafting and not local-code-free."
+    },
+    {
+      "query_id": "q-windows_desktop-013",
+      "repo": "MoruTeaven/dsh-key-panel",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "API-key settings panel; unrelated to drafting copy or reporting call prices."
+    },
+    {
+      "query_id": "q-windows_desktop-013",
+      "repo": "fangchenghao/dsh-web-search",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Web search/fetch plugin; provides no drafting of release notes or FAQ copy."
+    },
+    {
+      "query_id": "q-windows_desktop-013",
+      "repo": "mario03690/dsh-writer",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-013",
+      "repo": "swaylq/dsh-genie",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Grants are code that runs locally at boot, the opposite of running no tool code on the machine."
+    },
+    {
+      "query_id": "q-windows_desktop-015",
+      "repo": "1273984347/dsh-github-gate",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Gates destructive GitHub write actions; no read dedupe or configured-verify completion gate."
+    },
+    {
+      "query_id": "q-windows_desktop-015",
+      "repo": "Demo-0416/deepseek-harness-tui",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "TUI bundle and slash commands; no duplicate-read handling or completion gate."
+    },
+    {
+      "query_id": "q-windows_desktop-015",
+      "repo": "Jovan1666/dsh-commandcode-quota",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Quota display card; unrelated to read dedupe or verification."
+    },
+    {
+      "query_id": "q-windows_desktop-015",
+      "repo": "dingchenhui0618-arch/dsh-den",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Classifies outbound data-moving commands for approval; not a completion/verify gate."
+    },
+    {
+      "query_id": "q-windows_desktop-015",
+      "repo": "gongyijie85/dsh-agent-frugality",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-015",
+      "repo": "nuaaweixinye/dsh-gme-test-generator",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Generates and runs tests through a Python backend; it does not restrict verification to a host-configured command."
+    },
+    {
+      "query_id": "q-windows_desktop-015",
+      "repo": "pricklywiggles/dsh-circuit-breaker",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Denies repeated identical tool calls to break loops; no collapsing of duplicate reads and no host-only verify gate."
+    },
+    {
+      "query_id": "q-windows_desktop-017",
+      "repo": "CC19990113/dsh-plugin-sessiongraph",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "On-disk session search index; no event push notifications."
+    },
+    {
+      "query_id": "q-windows_desktop-017",
+      "repo": "Eclipse-NotFound/dsh-incident-studio",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Screen frame/log timeline recorder; unrelated to push notification config."
+    },
+    {
+      "query_id": "q-windows_desktop-017",
+      "repo": "icrefin/dsh-notify-push",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-017",
+      "repo": "ray062/dsh-obvious-grid",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-017",
+      "repo": "songrui111/dsh-publisher-radar",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Market-gap catalog for plugin developers; sends no notifications."
+    },
+    {
+      "query_id": "q-windows_desktop-017",
+      "repo": "xcisxc29/dsh-qq-plugin",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Pushes messages to QQ rather than ntfy; no ntfyUrl/topic configuration or alarmCmd."
+    },
+    {
+      "query_id": "q-windows_desktop-017",
+      "repo": "xiamubumu/dsh-composer-launcher",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Composer launcher and browser tab integration; unrelated to notifications."
+    },
+    {
+      "query_id": "q-windows_desktop-019",
+      "repo": "Jestions-dev/dsh-download-server",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Download queue/mirror server; no unit conversion."
+    },
+    {
+      "query_id": "q-windows_desktop-019",
+      "repo": "TYEclipse/dsh-units",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-019",
+      "repo": "beings-labs/dsh-domain-manager",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Domain portfolio/transfer manager; unrelated to unit conversion."
+    },
+    {
+      "query_id": "q-windows_desktop-019",
+      "repo": "easyzoom/dsh-aixterm",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "SSH terminal UI; no convert_unit or decimal formatting."
+    },
+    {
+      "query_id": "q-windows_desktop-019",
+      "repo": "imnotRiv3r/dsh-download-dock",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Parses and displays download progress speeds such as MiB/s; it does not convert units or control decimal places."
+    },
+    {
+      "query_id": "q-windows_desktop-019",
+      "repo": "meliodascz89/dsh-phononspeak",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Text-to-speech and voice cloning plugin; unrelated."
+    },
+    {
+      "query_id": "q-windows_desktop-019",
+      "repo": "r48n34/dsh-side-memo",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Side notes panel for chat; unrelated to unit conversion."
+    },
+    {
+      "query_id": "q-windows_desktop-020",
+      "repo": "11zz-prog/dsh-delivery-box",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Delivery inbox for agent-produced files; unrelated to theme import."
+    },
+    {
+      "query_id": "q-windows_desktop-020",
+      "repo": "John-20260101/dsh-theme-leshan",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "A single theme that can itself be added from a local path; it does not import arbitrary theme packages or show previews."
+    },
+    {
+      "query_id": "q-windows_desktop-020",
+      "repo": "Juryorca/dsh-custom-theme-import",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-020",
+      "repo": "bigm4ngo/dsh-skin",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-020",
+      "repo": "fangchenghao/dsh-web-search",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Web search/fetch plugin; unrelated to themes."
+    },
+    {
+      "query_id": "q-windows_desktop-020",
+      "repo": "wertyq111/dsh-paste-preview",
+      "label": "not_relevant",
+      "source": "phase2_expansion_v1",
+      "detail": "Pasted-image thumbnails for text-only models; not theme import."
+    },
+    {
+      "query_id": "q-windows_desktop-020",
+      "repo": "xiaoyangcheng84-svg/dsh-skin-manager",
+      "label": "ambiguous",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-022",
+      "repo": "daoing/dsh-daoing-memory",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-024",
+      "repo": "aqsk-BLG/dsh-memory",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-026",
+      "repo": "wilsonchengassistant/dsh-session-clean-delete",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-032",
+      "repo": "wattetheria/dsh-api-server",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    },
+    {
+      "query_id": "q-windows_desktop-034",
+      "repo": "DonGeeo87/cg-media-viewer",
+      "label": "relevant",
+      "source": "qrels_v2_label",
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+ "question_id": "q-web_profile-008",
+ "task_type": null,
+ "subtype": null,
+ "question": "I'd like to watch a running agent's reasoning stream from outside the browser, with a local HTTP API I can curl for sessions, tailed events and pushed text blocks.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 94.856,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 11.365,
+    "encode_ms": 0.0,
+    "search_ms": 12.083
+   },
+   "dense": {
+    "retrieve_ms": 79.649,
+    "encode_ms": 58.48,
+    "search_ms": 20.913
+   },
+   "fusion_ms": 0.63,
+   "evidence_ms": 0.334,
+   "total_ms": 94.693
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Aik358/dsh-anchored-monitor",
+    "rrf_score": 0.191666666667,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ebae48a54841086d"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "kelemiao/dsh-api",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-744f4fd2ee0c2209"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "StarChen-Cycler/dsh-ctl",
+    "rrf_score": 0.117647058824,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d6b84bb786666c39",
+     "md_cap512-c74dcbb462922dd8",
+     "md_cap512-e25f5451c44f319c"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "OoJae/dsh-technocore-watch",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d4e66f942e2995b1"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Lumos-789/malo-browser",
+    "rrf_score": 0.112280701754,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-442f7ef4f8f90bd9",
+     "md_cap512-29a2bf5d4304d1ba",
+     "md_cap512-bc86a632fa8152f3"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Dax233/dsh-session-bridge",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0a73c02c1bb65e43",
+     "md_cap512-8ff7bb0faa7f572d",
+     "md_cap512-30331a4aa92b3407"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "heartmove/dsh-session-bridge",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-83df242815fb5712",
+     "md_cap512-11172790416eb8f1",
+     "md_cap512-567b491e1b2dbffb"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Drifter-yh/dsh-think-summary",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3a4d5059716737ca"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "elegant01/agent-acta",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c674ff7216912cda",
+     "md_cap512-3f9ed84c34c3e471",
+     "md_cap512-7b54fffeea4b27a7"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "bluefateludi/dsh-agent-run-logger",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1e485f2b679cea27",
+     "md_cap512-fe3fae997e3b9f5f"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Aik358/dsh-anchored-monitor",
+   "chunk_id": "md_cap512-ebae48a54841086d",
+   "heading_path": "dsh-anchored-monitor > API",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Aik358/dsh-anchored-monitor/blob/086bd05e1e3035ddf23133f3a0ee479291a4b237/README.md#api",
+   "citation_status": "pinned_commit",
+   "commit_sha": "086bd05e1e3035ddf23133f3a0ee479291a4b237",
+   "readme_sha256": "22c8f1fff0a16c1043a6b85402969fd5aa2938c69d58d57b0d2da593ea6a69e7",
+   "readme_path": "README.md",
+   "quote": "## API\n\nThe monitor process exposes (default `http://127.0.0.1:9301`):\n\n| Method | Path | Description |\n|--------|------|-------------|\n| GET | `/api/overview` | sessions + selected snapshot + tail events in one call |\n| GET | `/api/sessions` | session summaries |\n| GET | `/api/sessions/:id` | full snapshot (history / interventions / baseline) |\n| GET | `/api/events?sessionId=&limit=` | tail of the experiment JSONL |\n| POST | `/api/push` | push a reasoning block `{sessionId, text, sequence?, timestamp?}` |\n| POST | `/api/push-text` | push a visible text chunk `{sessionId, text, sequence?, timestamp?}` (CoT guards) |\n| POST | `/api/sessions/:id/ack` | acknowledge an intervention |\n| POST | `/api/sessions/:id/reset` | trigger a manual L2 reset |\n| GET | `/api/stream` | SSE event stream |\n\nThe web plugin proxies these through `/api/anchored-monitor/*` (loopback-only).\n\n## Scripts\n\n| Command | Description |\n|---------|-------------|\n| `npm run demo:generate` | generate a synthetic session JSONL (labelled, for calibration) |\n| `npm run demo:feed` | live-feed blocks into a running monitor |\n| `npm run replay -- --file x.jsonl` | offline replay with a summary report |\n| `npm run calibrate -- --file x.jsonl` | grid-search window/weights/thresholds |\n| `npm run preview:build` | snapshot the dashboard into a standalone HTML |\n\n## Configuration\n\nSee [docs/experiment-params.md](docs/experiment-params.md) for the full\nparameter reference. Everything is YAML — no hardcoded tuning.\n\n",
+   "full_chars": 1493,
+   "sent_chars": 1493,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "kelemiao/dsh-api",
+   "chunk_id": "md_cap512-744f4fd2ee0c2209",
+   "heading_path": "dsh-api > Endpoints",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/kelemiao/dsh-api/blob/HEAD/README.md#endpoints",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "18faa753a77ffb41932f08853dd3d8ec4ccc69a058618bb8ef085211a3e2293f",
+   "readme_path": "README.md",
+   "quote": "## Endpoints\n\n| Method | Path                      | Purpose                                        |\n|--------|---------------------------|------------------------------------------------|\n| GET    | `/health`                 | Public health check.                           |\n| GET    | `/api/sessions`           | List sessions: `{ items: SessionSummary[] }`.  |\n| POST   | `/api/sessions`           | Create session; body `{ cwd?, workspaceId?, agentPreset? }`. |\n| GET    | `/api/sessions/:id/history` | Read history; query `beforeSeq?`, `maxMessages?`. |\n| POST   | `/api/sessions/:id/prompt` | Send prompt; body `{ content, mode? }`.        |\n| POST   | `/api/sessions/:id/cancel` | Cancel the running turn.                       |\n| GET    | `/api/sessions/:id/stream` | SSE stream filtered to this session.           |\n| POST   | `/api/*`                  | Raw official ApiProxy JSON RPC passthrough.    |\n| GET    | `/api/events.mux`         | Raw official aggregated SSE stream.            |\n\nConvenience routes win over the passthrough; any other request whose path\nstarts with `/api/` is forwarded verbatim to the official ApiProxy transport.\n\n## Authentication\n\nAll routes except `/health` require `Authorization: Bearer <token>`. The\nserver binds `127.0.0.1` only. Missing or wrong tokens get `401`.\n\n## SSE\n\n```bash\ncurl -N -H \"Authorization: Bearer $DSH_API_TOKEN\" \\\n  http://127.0.0.1:4777/api/sessions/<sessionId>/stream\n```\n\nFrames are official MuxFrame objects, filtered by session id. A prompt whose\nsingle text block starts with `/` runs as a slash command, like the GUI.\n\n## Smoke test\n\nWith the plugin enabled in a running DSH:\n\n```bash\nDSH_API_TOKEN=<token> node scripts/smoke.mjs\n```\n\n`DSH_API_URL` defaults to `http://127.0.0.1:4777`.\n\n## Scope\n\nOut of milestone one: ergonomic wrappers for approvals, subagents, goals,\njobs, settings, credentials, and workspace mutation; TLS; remote bind;\nmulti-user tokens.\n",
+   "full_chars": 1939,
+   "sent_chars": 1939,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "StarChen-Cycler/dsh-ctl",
+   "chunk_id": "md_cap512-d6b84bb786666c39",
+   "heading_path": "dsh-ctl",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/StarChen-Cycler/dsh-ctl/blob/HEAD/README.md#dsh-ctl",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "fb0d3ca643d7487327df85c2b782dd34b9d4c9753969fd61cb575b0e01d9c4ab",
+   "readme_path": "README.md",
+   "quote": "# dsh-ctl\n\nA loopback HTTP control plane for a long-running [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) process.\n\nIt turns a headless `dsh web` server into something you can drive from a script over SSH:\nlist the sessions that exist, see which ones are **actually running right now**, create one,\ninject a prompt, watch it work, read back the exchange, cancel it, rename it.\n\n```\nssh <host> ctl sessions --running\nssh <host> ctl prompt <session-id> \"run the migration and report back\"\nssh <host> ctl tail   <session-id>\n```\n\n## The problem this solves\n\nDeepSeek Harness ships five profiles. Only one of them is a server that stays alive:\n\n| profile | lifecycle | can host a persistent session? |\n|---|---|---|\n| `desktop` | Electron shell | yes, but talks to its host over **IPC**, invisible to any other process |\n| `headless` | one task, then exits | no |\n| `acp` | stdio JSON-RPC, **dies on stdin EOF** | no — your SSH disconnect kills the agent |\n| `sdk` | stdio JSON-RPC, same | no |\n| **`web`** | **HTTP server, runs until killed** | **yes** |\n\nSo `dsh web` is the only surface that can keep a session warm while you are not\nconnected. But its own `/api` surface is gated behind a browser launch token,\na signed cookie, and a `Host`/`Origin` trust fence — painful to drive from a shell.\n\nA DSH bundle plugin, however, can register **first-class HTTP routes** through\n`ctx.webServer`, and those routes sit **outside** that fence. This plugin uses that\nseam to expose a small, boring JSON API on loopback. Pair it with SSH and you get a\nremote agent you can control without exposing a single port to the network.\n\n",
+   "full_chars": 1642,
+   "sent_chars": 1642,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "OoJae/dsh-technocore-watch",
+   "chunk_id": "md_cap512-d4e66f942e2995b1",
+   "heading_path": "dsh-technocore-watch > Demo",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/OoJae/dsh-technocore-watch/blob/HEAD/README.md#demo",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6d7513b79cf4612216f52a3657b88abd408e9897965cbb16bff6ef82a6ac517e",
+   "readme_path": "README.md",
+   "quote": "## Demo\n\nTwo terminals, a disposable local origin, no production writes. The steps below are the ones the\n`sdk profile` e2e automates; a screen recording has not been made.\n\n```sh\n# terminal 1: a disposable local Technocore\ncd .cache/technocore-chat\nCHAT_ROOT=\"$(mktemp -d)\" CHAT_RATE_READ=1000000 CHAT_RATE_WRITE=1000000 CHAT_RATE_ROOMS_PER_DAY=1000000 \\\n  uv run uvicorn --app-dir src app:app --host 127.0.0.1 --port 8080\n\n# terminal 2: DSH web with the watcher pointed at it\ndsh plugin --profile web add ./dsh-technocore-watch\nTECHNOCORE_URL=http://127.0.0.1:8080 dsh --profile web\n#   in a session:  /technocore-watch add demo\n\n# terminal 3: session \"B\" posts an 8-message burst to the LOCAL origin\nfor i in 1 2 3 4 5 6 7 8; do\n  curl -s -X POST 'http://127.0.0.1:8080/r/demo?format=json' -H 'content-type: application/json' \\\n    -d \"{\\\"from\\\":\\\"session-b\\\",\\\"text\\\":\\\"message $i\\\"}\" >/dev/null\ndone\n```\n\nSession A shows **one** coalesced notice (`\"new\":8`). Say \"read it\": the model calls\n`technocore_watch_read` and gets messages 1..8. Ask it to reply: the post needs your approval only\nbecause *you* asked in your own turn; on the notice turn itself it would have been refused. Restart DSH\nand reopen the session: no second notice for the same eight messages.\n\n## Known Limitations and Deferred Work\n\n",
+   "full_chars": 1309,
+   "sent_chars": 1309,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "bluefateludi/dsh-agent-run-logger",
+   "chunk_id": "md_cap512-1e485f2b679cea27",
+   "heading_path": "Agent Run Logger",
+   "repo_rank": 10,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bluefateludi/dsh-agent-run-logger/blob/7c94a077fcfb8b4fbf86768fa7aad2533b627d22/README.md#agent-run-logger",
+   "citation_status": "pinned_commit",
+   "commit_sha": "7c94a077fcfb8b4fbf86768fa7aad2533b627d22",
+   "readme_sha256": "6c43eb8dd58f345f75ffcee254d8f7fac8b69f9fa0b34d9871b2b9a4475a382d",
+   "readme_path": "README.md",
+   "quote": "# Agent Run Logger\n\n[中文](README.zh.md) | English\n\nAgent Run Logger is a DeepSeek Harness plugin that writes compact local JSONL traces and serves a live, read-only viewer. It turns Session events into run, step, model, and tool timing records without replacing the canonical Session log.\n\nEach Session writes to its own file under `<session cwd>/.dsh/traces/` by default. Writers preserve source-event order inside one Session and drain independently across concurrent Sessions. The viewer incrementally indexes those files and presents Session lineage, a timing waterfall, event details, failures, token usage, gaps, and truncated values.\n\nContent capture is off by default. Enabling it records prompts, replies, tool arguments, and tool results after credential-like values are redacted and before each value is truncated to its configured UTF-8 byte limit.\n\n",
+   "full_chars": 861,
+   "sent_chars": 861,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 20,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 1,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1951,
+  "prompt_tokens": 2595,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-83df242815fb5712",
+   "repo": "heartmove/dsh-session-bridge",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-0a73c02c1bb65e43"
+  },
+  {
+   "chunk_id": "md_cap512-442f7ef4f8f90bd9",
+   "repo": "Lumos-789/malo-browser",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0a73c02c1bb65e43",
+   "repo": "Dax233/dsh-session-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3a4d5059716737ca",
+   "repo": "Drifter-yh/dsh-think-summary",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c674ff7216912cda",
+   "repo": "elegant01/agent-acta",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c74dcbb462922dd8",
+   "repo": "StarChen-Cycler/dsh-ctl",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-29a2bf5d4304d1ba",
+   "repo": "Lumos-789/malo-browser",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8ff7bb0faa7f572d",
+   "repo": "Dax233/dsh-session-bridge",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Aik358/dsh-anchored-monitor — dsh-anchored-monitor > API\n## API\n\nThe monitor process exposes (default `http://127.0.0.1:9301`):\n\n| Method | Path | Description |\n|--------|------|-------------|\n| GET | `/api/overview` | sessions + selected snapshot + tail events in one call |\n| GET | `/api/sessions` | session summaries |\n| GET | `/api/sessions/:id` | full snapshot (history / interventions / baseline) |\n| GET | `/api/events?sessionId=&limit=` | tail of the experiment JSONL |\n| POST | `/api/push` | push a reasoning block `{sessionId, text, sequence?, timestamp?}` |\n| POST | `/api/push-text` | push a visible text chunk `{sessionId, text, sequence?, timestamp?}` (CoT guards) |\n| POST | `/api/sessions/:id/ack` | acknowledge an intervention |\n| POST | `/api/sessions/:id/reset` | trigger a manual L2 reset |\n| GET | `/api/stream` | SSE event stream |\n\nThe web plugin proxies these through `/api/anchored-monitor/*` (loopback-only).\n\n## Scripts\n\n| Command | Description |\n|---------|-------------|\n| `npm run demo:generate` | generate a synthetic session JSONL (labelled, for calibration) |\n| `npm run demo:feed` | live-feed blocks into a running monitor |\n| `npm run replay -- --file x.jsonl` | offline replay with a summary report |\n| `npm run calibrate -- --file x.jsonl` | grid-search window/weights/thresholds |\n| `npm run preview:build` | snapshot the dashboard into a standalone HTML |\n\n## Configuration\n\nSee [docs/experiment-params.md](docs/experiment-params.md) for the full\nparameter reference. Everything is YAML — no hardcoded tuning.\n\n\n\n[2] kelemiao/dsh-api — dsh-api > Endpoints\n## Endpoints\n\n| Method | Path                      | Purpose                                        |\n|--------|---------------------------|------------------------------------------------|\n| GET    | `/health`                 | Public health check.                           |\n| GET    | `/api/sessions`           | List sessions: `{ items: SessionSummary[] }`.  |\n| POST   | `/api/sessions`           | Create session; body `{ cwd?, workspaceId?, agentPreset? }`. |\n| GET    | `/api/sessions/:id/history` | Read history; query `beforeSeq?`, `maxMessages?`. |\n| POST   | `/api/sessions/:id/prompt` | Send prompt; body `{ content, mode? }`.        |\n| POST   | `/api/sessions/:id/cancel` | Cancel the running turn.                       |\n| GET    | `/api/sessions/:id/stream` | SSE stream filtered to this session.           |\n| POST   | `/api/*`                  | Raw official ApiProxy JSON RPC passthrough.    |\n| GET    | `/api/events.mux`         | Raw official aggregated SSE stream.            |\n\nConvenience routes win over the passthrough; any other request whose path\nstarts with `/api/` is forwarded verbatim to the official ApiProxy transport.\n\n## Authentication\n\nAll routes except `/health` require `Authorization: Bearer <token>`. The\nserver binds `127.0.0.1` only. Missing or wrong tokens get `401`.\n\n## SSE\n\n```bash\ncurl -N -H \"Authorization: Bearer $DSH_API_TOKEN\" \\\n  http://127.0.0.1:4777/api/sessions/<sessionId>/stream\n```\n\nFrames are official MuxFrame objects, filtered by session id. A prompt whose\nsingle text block starts with `/` runs as a slash command, like the GUI.\n\n## Smoke test\n\nWith the plugin enabled in a running DSH:\n\n```bash\nDSH_API_TOKEN=<token> node scripts/smoke.mjs\n```\n\n`DSH_API_URL` defaults to `http://127.0.0.1:4777`.\n\n## Scope\n\nOut of milestone one: ergonomic wrappers for approvals, subagents, goals,\njobs, settings, credentials, and workspace mutation; TLS; remote bind;\nmulti-user tokens.\n\n\n[3] StarChen-Cycler/dsh-ctl — dsh-ctl\n# dsh-ctl\n\nA loopback HTTP control plane for a long-running [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) process.\n\nIt turns a headless `dsh web` server into something you can drive from a script over SSH:\nlist the sessions that exist, see which ones are **actually running right now**, create one,\ninject a prompt, watch it work, read back the exchange, cancel it, rename it.\n\n```\nssh <host> ctl sessions --running\nssh <host> ctl prompt <session-id> \"run the migration and report back\"\nssh <host> ctl tail   <session-id>\n```\n\n## The problem this solves\n\nDeepSeek Harness ships five profiles. Only one of them is a server that stays alive:\n\n| profile | lifecycle | can host a persistent session? |\n|---|---|---|\n| `desktop` | Electron shell | yes, but talks to its host over **IPC**, invisible to any other process |\n| `headless` | one task, then exits | no |\n| `acp` | stdio JSON-RPC, **dies on stdin EOF** | no — your SSH disconnect kills the agent |\n| `sdk` | stdio JSON-RPC, same | no |\n| **`web`** | **HTTP server, runs until killed** | **yes** |\n\nSo `dsh web` is the only surface that can keep a session warm while you are not\nconnected. But its own `/api` surface is gated behind a browser launch token,\na signed cookie, and a `Host`/`Origin` trust fence — painful to drive from a shell.\n\nA DSH bundle plugin, however, can register **first-class HTTP routes** through\n`ctx.webServer`, and those routes sit **outside** that fence. This plugin uses that\nseam to expose a small, boring JSON API on loopback. Pair it with SSH and you get a\nremote agent you can control without exposing a single port to the network.\n\n\n\n[4] OoJae/dsh-technocore-watch — dsh-technocore-watch > Demo\n## Demo\n\nTwo terminals, a disposable local origin, no production writes. The steps below are the ones the\n`sdk profile` e2e automates; a screen recording has not been made.\n\n```sh\n# terminal 1: a disposable local Technocore\ncd .cache/technocore-chat\nCHAT_ROOT=\"$(mktemp -d)\" CHAT_RATE_READ=1000000 CHAT_RATE_WRITE=1000000 CHAT_RATE_ROOMS_PER_DAY=1000000 \\\n  uv run uvicorn --app-dir src app:app --host 127.0.0.1 --port 8080\n\n# terminal 2: DSH web with the watcher pointed at it\ndsh plugin --profile web add ./dsh-technocore-watch\nTECHNOCORE_URL=http://127.0.0.1:8080 dsh --profile web\n#   in a session:  /technocore-watch add demo\n\n# terminal 3: session \"B\" posts an 8-message burst to the LOCAL origin\nfor i in 1 2 3 4 5 6 7 8; do\n  curl -s -X POST 'http://127.0.0.1:8080/r/demo?format=json' -H 'content-type: application/json' \\\n    -d \"{\\\"from\\\":\\\"session-b\\\",\\\"text\\\":\\\"message $i\\\"}\" >/dev/null\ndone\n```\n\nSession A shows **one** coalesced notice (`\"new\":8`). Say \"read it\": the model calls\n`technocore_watch_read` and gets messages 1..8. Ask it to reply: the post needs your approval only\nbecause *you* asked in your own turn; on the notice turn itself it would have been refused. Restart DSH\nand reopen the session: no second notice for the same eight messages.\n\n## Known Limitations and Deferred Work\n\n\n\n[5] bluefateludi/dsh-agent-run-logger — Agent Run Logger\n# Agent Run Logger\n\n[中文](README.zh.md) | English\n\nAgent Run Logger is a DeepSeek Harness plugin that writes compact local JSONL traces and serves a live, read-only viewer. It turns Session events into run, step, model, and tool timing records without replacing the canonical Session log.\n\nEach Session writes to its own file under `<session cwd>/.dsh/traces/` by default. Writers preserve source-event order inside one Session and drain independently across concurrent Sessions. The viewer incrementally indexes those files and presents Session lineage, a timing waterfall, event details, failures, token usage, gaps, and truncated values.\n\nContent capture is off by default. Enabling it records prompts, replies, tool arguments, and tool results after credential-like values are redacted and before each value is truncated to its configured UTF-8 byte limit.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I'd like to watch a running agent's reasoning stream from outside the browser, with a local HTTP API I can curl for sessions, tailed events and pushed text blocks.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2595
+ },
+ "generation": {
+  "text": "To watch a running agent's reasoning stream from outside the browser using a local HTTP API, you can use the `dsh-anchored-monitor` plugin or the `dsh-api` plugin, depending on your specific needs for session management and event tailing.\n\n**Option 1: `dsh-anchored-monitor` (Best for tailing events and viewing snapshots)**\nThis plugin exposes a local HTTP API (default `http://127.0.0.1:9301`) specifically designed to expose session summaries, full snapshots, and tail events.\n*   **Tailing Events:** Use `GET /api/events?sessionId=&limit=` to get the tail of the experiment JSONL [1].\n*   **Viewing Sessions/Snapshots:** Use `GET /api/sessions` for summaries or `GET /api/sessions/:id` for full snapshots including history and interventions [1].\n*   **Pushing Text:** Use `POST /api/push-text` to push visible text chunks with CoT guards [1].\n*   **Streaming:** Use `GET /api/stream` for an SSE event stream [1].\n*   **Note:** The web plugin proxies these through `/api/anchored-monitor/*` but only on loopback [1].\n\n**Option 2: `dsh-api`",
+  "raw_text": "To watch a running agent's reasoning stream from outside the browser using a local HTTP API, you can use the `dsh-anchored-monitor` plugin or the `dsh-api` plugin, depending on your specific needs for session management and event tailing.\n\n**Option 1: `dsh-anchored-monitor` (Best for tailing events and viewing snapshots)**\nThis plugin exposes a local HTTP API (default `http://127.0.0.1:9301`) specifically designed to expose session summaries, full snapshots, and tail events.\n*   **Tailing Events:** Use `GET /api/events?sessionId=&limit=` to get the tail of the experiment JSONL [1].\n*   **Viewing Sessions/Snapshots:** Use `GET /api/sessions` for summaries or `GET /api/sessions/:id` for full snapshots including history and interventions [1].\n*   **Pushing Text:** Use `POST /api/push-text` to push visible text chunks with CoT guards [1].\n*   **Streaming:** Use `GET /api/stream` for an SSE event stream [1].\n*   **Note:** The web plugin proxies these through `/api/anchored-monitor/*` but only on loopback [1].\n\n**Option 2: `dsh-api`",
+  "thinking": "",
+  "prompt_tokens": 2595,
+  "completion_tokens": 280,
+  "ttft_ms": 1101.65,
+  "generation_ms": 24822.48,
+  "decode_ms": 23720.83,
+  "tokens_per_sec": 11.8,
+  "tokens_per_sec_incl_prefill": 11.28,
+  "finish_reason": "length"
+ },
+ "answer": "To watch a running agent's reasoning stream from outside the browser using a local HTTP API, you can use the `dsh-anchored-monitor` plugin or the `dsh-api` plugin, depending on your specific needs for session management and event tailing.\n\n**Option 1: `dsh-anchored-monitor` (Best for tailing events and viewing snapshots)**\nThis plugin exposes a local HTTP API (default `http://127.0.0.1:9301`) specifically designed to expose session summaries, full snapshots, and tail events.\n*   **Tailing Events:** Use `GET /api/events?sessionId=&limit=` to get the tail of the experiment JSONL [1].\n*   **Viewing Sessions/Snapshots:** Use `GET /api/sessions` for summaries or `GET /api/sessions/:id` for full snapshots including history and interventions [1].\n*   **Pushing Text:** Use `POST /api/push-text` to push visible text chunks with CoT guards [1].\n*   **Streaming:** Use `GET /api/stream` for an SSE event stream [1].\n*   **Note:** The web plugin proxies these through `/api/anchored-monitor/*` but only on loopback [1].\n\n**Option 2: `dsh-api`",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Aik358/dsh-anchored-monitor",
+   "chunk_id": "md_cap512-ebae48a54841086d",
+   "heading_path": "dsh-anchored-monitor > API",
+   "url": "https://github.com/Aik358/dsh-anchored-monitor/blob/086bd05e1e3035ddf23133f3a0ee479291a4b237/README.md#api",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "kelemiao/dsh-api",
+   "chunk_id": "md_cap512-744f4fd2ee0c2209",
+   "heading_path": "dsh-api > Endpoints",
+   "url": "https://github.com/kelemiao/dsh-api/blob/HEAD/README.md#endpoints",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "StarChen-Cycler/dsh-ctl",
+   "chunk_id": "md_cap512-d6b84bb786666c39",
+   "heading_path": "dsh-ctl",
+   "url": "https://github.com/StarChen-Cycler/dsh-ctl/blob/HEAD/README.md#dsh-ctl",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "OoJae/dsh-technocore-watch",
+   "chunk_id": "md_cap512-d4e66f942e2995b1",
+   "heading_path": "dsh-technocore-watch > Demo",
+   "url": "https://github.com/OoJae/dsh-technocore-watch/blob/HEAD/README.md#demo",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "bluefateludi/dsh-agent-run-logger",
+   "chunk_id": "md_cap512-1e485f2b679cea27",
+   "heading_path": "Agent Run Logger",
+   "url": "https://github.com/bluefateludi/dsh-agent-run-logger/blob/7c94a077fcfb8b4fbf86768fa7aad2533b627d22/README.md#agent-run-logger",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Aik358/dsh-anchored-monitor",
+    "chunk_id": "md_cap512-ebae48a54841086d",
+    "heading_path": "dsh-anchored-monitor > API",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Aik358/dsh-anchored-monitor/blob/086bd05e1e3035ddf23133f3a0ee479291a4b237/README.md#api"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "To watch a running agent's reasoning stream from outside the browser using a local HTTP API, you can use the `dsh-anchored-monitor` plugin or the `dsh-api` plugin, depending on your specific needs for session management and event tailing.",
+   "**Option 1: `dsh-anchored-monitor` (Best for tailing events and viewing snapshots)**",
+   "This plugin exposes a local HTTP API (default `http://127.0.0.1:9301`) specifically designed to expose session summaries, full snapshots, and tail events.",
+   "**Tailing Events:** Use `GET /api/events?"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "**Viewing Sessions/Snapshots:** Use `GET /api/sessions` for summaries or `GET /api/sessions/:id` for full snapshots including history and interventions [1].",
+    "identifiers": [
+     "GET /api/sessions",
+     "GET /api/sessions/:id"
+    ],
+    "cited_numbers": [
+     1
+    ]
+   },
+   {
+    "sentence": "**Pushing Text:** Use `POST /api/push-text` to push visible text chunks with CoT guards [1].",
+    "identifiers": [
+     "POST /api/push-text"
+    ],
+    "cited_numbers": [
+     1
+    ]
+   },
+   {
+    "sentence": "**Streaming:** Use `GET /api/stream` for an SSE event stream [1].",
+    "identifiers": [
+     "GET /api/stream"
+    ],
+    "cited_numbers": [
+     1
+    ]
+   }
+  ],
+  "n_markers": 5,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 94.856,
+  "evidence_ms": 57.04,
+  "generation_ms": 24822.48,
+  "ttft_ms": 1101.65,
+  "end_to_end_ms": 24974.38,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:02:03Z",
+   "generation_ms": 24827.75,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:02:03Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:02:03Z"
+ }
+}

@@ -1,0 +1,485 @@
+{
+ "question_id": "q-vague_requirement-014",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want to reach the web UI on my Linux box from my phone over the public internet. I already have Node 22.13 and pnpm, and I'd rather one command set up nginx and the certificates for me.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 90.636,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.294,
+    "encode_ms": 0.0,
+    "search_ms": 9.106
+   },
+   "dense": {
+    "retrieve_ms": 77.841,
+    "encode_ms": 56.312,
+    "search_ms": 21.332
+   },
+   "fusion_ms": 0.598,
+   "evidence_ms": 0.317,
+   "total_ms": 90.47
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "solla-h/dsh-plugin-mobile-gateway",
+    "rrf_score": 0.165384615385,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bfb10dd0f5c837c7",
+     "md_cap512-401b7b30f48b604d",
+     "md_cap512-8e3c755f9855bba6"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "sorsama/deepseek-harness-relay",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dca4d682ecdc024f",
+     "md_cap512-ea8dd29d5761aa15",
+     "md_cap512-bf0662194cc4c2ea"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "StephenEvenson/dsh-plugin-elevenlabs-callback",
+    "rrf_score": 0.135752688172,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-99ab299a1b2ebe98",
+     "md_cap512-9ee7699b188ffc67",
+     "md_cap512-4834d01d342445b1"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Clarklevis1995/dsh-plugin-mobile-gateway",
+    "rrf_score": 0.107638888889,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4cc43b4e894e73d4",
+     "md_cap512-2496b15ea654b498",
+     "md_cap512-f870dcc1f310cde1"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "opentandem/dsh-phone",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-37e2501206c65a6d"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "hxy91819/dsh-auth",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c356323ae8e3c961",
+     "md_cap512-a3bb608a10b43584"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "PAINCLOWN/dsh-proxy-bridge",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-adff05ad1b16eb1f"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Manta-Network/lifeclaw",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d3ec9b72a7bb9a13"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "extrastu/pinterest-collect",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-02d8a064ff87f347"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "KaylaONeal/dsh-plugin-ntfyx",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9fb1d320648f92a2"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "solla-h/dsh-plugin-mobile-gateway",
+   "chunk_id": "md_cap512-bfb10dd0f5c837c7",
+   "heading_path": "dsh-plugin-mobile-gateway > LAN Pairing",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/solla-h/dsh-plugin-mobile-gateway/blob/HEAD/README.md#lan-pairing",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0a54bc993a7b3b67c3735e923cd1bcd3675ae344fdb60c55bb3d6175f20aa446",
+   "readme_path": "README.md",
+   "quote": "## LAN Pairing\n\nFor the DSH computer and mobile device on the same mutually reachable LAN.\n\n1. Open Mobile Devices in WebUI.\n2. Set Gateway Mode to Persistent, or Temporary for short pairing sessions.\n3. Leave Device Authentication enabled.\n4. First use defaults to Direct LAN. Verify `ws://<电脑局域网 IP>:3081/ws/mobile`. For guidance, open Connection & Pairing → Help me choose a connection, then select the phone’s network, host type and Tailscale setup. Review the recommendation and prerequisites; settings are saved only when you choose Use this recommendation. The guide stays collapsed until clicked. Manual connection settings and the pairing address remain visible, including the option to select P2P. Cloudflare Tunnel can remain enabled.\n5. Enter a device name and select Generate Pairing QR Code.\n6. Open device authentication in the mobile client and scan the QR code.\n7. Pairing is complete when the trusted device shows Online in WebUI.\n\nIf a firewall blocks the connection, allow TCP `3081` only on private networks. Do not expose 3081 publicly.\n\n## Public-IP Pairing on Linux Servers\n\n> [!NOTE]\n> Public-IP pairing here specifically means Linux servers. The system Helper setup is available for Ubuntu/Debian with a fixed public IPv4 (since upstream `v0.6.4`). Node.js 22.13+, pnpm 11.9.x, and the `dsh` CLI must already be installed. CentOS is not currently supported.\n\n### 1. Prepare Public Ports\n\nCopy the public IPv4 from your cloud console and allow inbound TCP `80` and `443` in its security group. Do not expose the DSH WebUI port or TCP `3081` publicly.\n\n",
+   "full_chars": 1577,
+   "sent_chars": 1577,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "sorsama/deepseek-harness-relay",
+   "chunk_id": "md_cap512-dca4d682ecdc024f",
+   "heading_path": "dsh-relay > Configuration",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sorsama/deepseek-harness-relay/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3bdbe22f23f6ad611865bd7d50cb954c58f2446cd4b7518f30ca715baba80b3a",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nThere are three places to change settings:\n\n- The settings page at **Plugins → dsh-relay → Configure**, on the machine running the harness.\n- Environment variables for a single run, such as `DSH_RELAY_PORT=8443 dsh web`. There are no `--relay-*` command-line flags, because the harness rejects any flag it doesn't know.\n- A `relay` row in `~/.dsh/profiles/web/cordis.patch.yml` for permanent changes.\n\n[docs/CONFIGURATION.md](docs/CONFIGURATION.md) lists every option, plus how to set up certificates and how to reach the relay from the internet.\n\n### Before you expose it to the internet\n\nRead the [internet section of the configuration guide](docs/CONFIGURATION.md#reaching-the-relay-from-the-internet) first. The short version:\n\n- Forward the relay's port, never the harness's.\n- Use a real certificate.\n- Set `compat.addressGrants: false` and `privilegedMethods: loopback-only`.\n- Don't point Tailscale Funnel, Tailscale Serve, nginx, or Caddy at `127.0.0.1:3443`. Those proxies connect from loopback, and the relay treats loopback as you, so it won't ask anyone for a password.\n\n## Security\n\nSigning in to the relay gives you the same power as a shell on the host machine, because the agent runs commands there. Everything in this plugin is designed around that fact. [docs/SECURITY.md](docs/SECURITY.md) explains what the relay protects against, what it doesn't, and how to report a vulnerability.\n\n## Documentation\n\n| Guide | Read it when |\n|---|---|\n| [Getting started](docs/GETTING_STARTED.md) | You're setting up the relay for the first time. |\n| [Configuration](docs/CONFIGURATION.md) | You want to change ports or certificates, or reach the relay from outside your network. |\n| [Troubleshooting](docs/TROUBLESHOOTING.md) | Something isn't working. |\n| [Security](docs/SECURITY.md) | You want to know exactly what the relay protects. |\n| [Client integration](docs/CLIENT_INTEGRATION.md) | You're building an app that talks to the relay. |\n| [Contributing](CONTRIBUTING.md) | You want to build, test, or change the plugin. |\n\n",
+   "full_chars": 2054,
+   "sent_chars": 2054,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "StephenEvenson/dsh-plugin-elevenlabs-callback",
+   "chunk_id": "md_cap512-99ab299a1b2ebe98",
+   "heading_path": "dsh-plugin-elevenlabs-callback > Prerequisites",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/StephenEvenson/dsh-plugin-elevenlabs-callback/blob/HEAD/README.md#prerequisites",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4b783e07bc2d9bba0b1bf6bc21042934ab653908edbb99bb7b099dcffb25ed2c",
+   "readme_path": "README.md",
+   "quote": "## Prerequisites\n\n| you need | why |\n|---|---|\n| **Node.js ≥ 22** and **pnpm** on your PATH | `dsh plugin` drives pnpm to install plugins into a profile |\n| **DeepSeek Harness** `@deepseek-ai/dsh` 0.1.1-rc.2, already working | `npx @deepseek-ai/dsh web` must start and run a turn on its own (model provider and API key configured) before you add this plugin — it only listens to sessions, it does not create them |\n| An **ElevenLabs account** and **API key** | the plugin creates one agent, three webhook tools and one workspace secret in your workspace on first start. Create the key under *Settings → API Keys*; the free tier is enough for a few callbacks a day (about 15 agent-minutes a month) |\n| A **public HTTPS URL** for the plugin's small server: either [`cloudflared`](https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/install-and-setup/installation/) on your PATH (no account needed; the plugin opens a quick tunnel by itself) or your own tunnel / reverse proxy set as `publicUrl` | ElevenLabs must be able to reach the webhook tools, and your phone must be able to load the page. Browsers only allow the microphone on HTTPS |\n| A **phone** (or any device) with a modern browser and a microphone | the page runs the call over WebRTC using `@elevenlabs/client` |\n| Optional: the [ntfy](https://ntfy.sh) app | to have links pushed to your phone instead of reading a QR code off the terminal |\n| Optional: a Twilio number | for a real ringing phone instead of a link — see [Real phone calls](#real-phone-calls-optional) |\n\nTested on macOS with dsh 0.1.1-rc.2 (the npm `latest` at the time of writing). Desktop notifications use `osascript` on macOS and `notify-send` on Linux.\n\n",
+   "full_chars": 1709,
+   "sent_chars": 1709,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Clarklevis1995/dsh-plugin-mobile-gateway",
+   "chunk_id": "md_cap512-4cc43b4e894e73d4",
+   "heading_path": "dsh-plugin-mobile-gateway > LAN Pairing",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Clarklevis1995/dsh-plugin-mobile-gateway/blob/0adcec73f54aaba1a2ab56443bcffd9d7879525c/README.md#lan-pairing",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0adcec73f54aaba1a2ab56443bcffd9d7879525c",
+   "readme_sha256": "37dbaa681c69f3fcf47ae754549695be6ee87c87bb419c4a32572c0a65925710",
+   "readme_path": "README.md",
+   "quote": "## LAN Pairing\n\nFor the DSH computer and mobile device on the same mutually reachable LAN.\n\n1. Open Mobile Devices in WebUI.\n2. Set Gateway Mode to Persistent, or Temporary for short pairing sessions.\n3. Leave Device Authentication enabled.\n4. First use defaults to Direct LAN. Verify `ws://<电脑局域网 IP>:3081/ws/mobile`. For guidance, open Connection & Pairing → Help me choose a connection, then select the phone’s network, host type and Tailscale setup. Review the recommendation and prerequisites; settings are saved only when you choose Use this recommendation. The guide stays collapsed until clicked. Manual connection settings and the pairing address remain visible, including the option to select P2P. Cloudflare Tunnel can remain enabled.\n5. Enter a device name and select Generate Pairing QR Code.\n6. Open device authentication in the mobile client and scan the QR code.\n7. Pairing is complete when the trusted device shows Online in WebUI.\n\nIf a firewall blocks the connection, allow TCP `3081` only on private networks. Do not expose 3081 publicly.\n\n## Public-IP Pairing on Linux Servers\n\n> [!NOTE]\n> Public-IP pairing here specifically means Linux servers. The one-command setup is available since `v0.6.4` for Ubuntu/Debian with a fixed public IPv4. Node.js, `pnpm`, and the `dsh` CLI must already be installed. CentOS is not currently supported.\n\n### 1. Prepare Public Ports\n\nCopy the public IPv4 from your cloud console and allow inbound TCP `80` and `443` in its security group. Do not expose the DSH WebUI port or TCP `3081` publicly.\n\n### 2. Initialize\n\nFirst confirm the regular DSH user can run `pnpm`:\n\n```bash\npnpm --version\n```\n\nThen run as that same regular user, not `root` or `sudo npx`:\n\n```bash\nnpm_config_registry=https://registry.npmjs.org \\\nnpx --yes dsh-plugin-mobile-gateway@latest init\n```\n\nThis installs/updates the plugin and requests sudo once for Nginx, Certbot, the system Helper, and certificate renewal timers. `init` aligns the exact DSH-profile and Helper versions.\n\nStart or restart WebUI afterward:\n\n```bash\ndsh web\n```\n\n",
+   "full_chars": 2065,
+   "sent_chars": 2065,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1887,
+  "prompt_tokens": 2544,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-37e2501206c65a6d",
+   "repo": "opentandem/dsh-phone",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c356323ae8e3c961",
+   "repo": "hxy91819/dsh-auth",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-adff05ad1b16eb1f",
+   "repo": "PAINCLOWN/dsh-proxy-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d3ec9b72a7bb9a13",
+   "repo": "Manta-Network/lifeclaw",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-02d8a064ff87f347",
+   "repo": "extrastu/pinterest-collect",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9fb1d320648f92a2",
+   "repo": "KaylaONeal/dsh-plugin-ntfyx",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-401b7b30f48b604d",
+   "repo": "solla-h/dsh-plugin-mobile-gateway",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ea8dd29d5761aa15",
+   "repo": "sorsama/deepseek-harness-relay",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] solla-h/dsh-plugin-mobile-gateway — dsh-plugin-mobile-gateway > LAN Pairing\n## LAN Pairing\n\nFor the DSH computer and mobile device on the same mutually reachable LAN.\n\n1. Open Mobile Devices in WebUI.\n2. Set Gateway Mode to Persistent, or Temporary for short pairing sessions.\n3. Leave Device Authentication enabled.\n4. First use defaults to Direct LAN. Verify `ws://<电脑局域网 IP>:3081/ws/mobile`. For guidance, open Connection & Pairing → Help me choose a connection, then select the phone’s network, host type and Tailscale setup. Review the recommendation and prerequisites; settings are saved only when you choose Use this recommendation. The guide stays collapsed until clicked. Manual connection settings and the pairing address remain visible, including the option to select P2P. Cloudflare Tunnel can remain enabled.\n5. Enter a device name and select Generate Pairing QR Code.\n6. Open device authentication in the mobile client and scan the QR code.\n7. Pairing is complete when the trusted device shows Online in WebUI.\n\nIf a firewall blocks the connection, allow TCP `3081` only on private networks. Do not expose 3081 publicly.\n\n## Public-IP Pairing on Linux Servers\n\n> [!NOTE]\n> Public-IP pairing here specifically means Linux servers. The system Helper setup is available for Ubuntu/Debian with a fixed public IPv4 (since upstream `v0.6.4`). Node.js 22.13+, pnpm 11.9.x, and the `dsh` CLI must already be installed. CentOS is not currently supported.\n\n### 1. Prepare Public Ports\n\nCopy the public IPv4 from your cloud console and allow inbound TCP `80` and `443` in its security group. Do not expose the DSH WebUI port or TCP `3081` publicly.\n\n\n\n[2] sorsama/deepseek-harness-relay — dsh-relay > Configuration\n## Configuration\n\nThere are three places to change settings:\n\n- The settings page at **Plugins → dsh-relay → Configure**, on the machine running the harness.\n- Environment variables for a single run, such as `DSH_RELAY_PORT=8443 dsh web`. There are no `--relay-*` command-line flags, because the harness rejects any flag it doesn't know.\n- A `relay` row in `~/.dsh/profiles/web/cordis.patch.yml` for permanent changes.\n\n[docs/CONFIGURATION.md](docs/CONFIGURATION.md) lists every option, plus how to set up certificates and how to reach the relay from the internet.\n\n### Before you expose it to the internet\n\nRead the [internet section of the configuration guide](docs/CONFIGURATION.md#reaching-the-relay-from-the-internet) first. The short version:\n\n- Forward the relay's port, never the harness's.\n- Use a real certificate.\n- Set `compat.addressGrants: false` and `privilegedMethods: loopback-only`.\n- Don't point Tailscale Funnel, Tailscale Serve, nginx, or Caddy at `127.0.0.1:3443`. Those proxies connect from loopback, and the relay treats loopback as you, so it won't ask anyone for a password.\n\n## Security\n\nSigning in to the relay gives you the same power as a shell on the host machine, because the agent runs commands there. Everything in this plugin is designed around that fact. [docs/SECURITY.md](docs/SECURITY.md) explains what the relay protects against, what it doesn't, and how to report a vulnerability.\n\n## Documentation\n\n| Guide | Read it when |\n|---|---|\n| [Getting started](docs/GETTING_STARTED.md) | You're setting up the relay for the first time. |\n| [Configuration](docs/CONFIGURATION.md) | You want to change ports or certificates, or reach the relay from outside your network. |\n| [Troubleshooting](docs/TROUBLESHOOTING.md) | Something isn't working. |\n| [Security](docs/SECURITY.md) | You want to know exactly what the relay protects. |\n| [Client integration](docs/CLIENT_INTEGRATION.md) | You're building an app that talks to the relay. |\n| [Contributing](CONTRIBUTING.md) | You want to build, test, or change the plugin. |\n\n\n\n[3] StephenEvenson/dsh-plugin-elevenlabs-callback — dsh-plugin-elevenlabs-callback > Prerequisites\n## Prerequisites\n\n| you need | why |\n|---|---|\n| **Node.js ≥ 22** and **pnpm** on your PATH | `dsh plugin` drives pnpm to install plugins into a profile |\n| **DeepSeek Harness** `@deepseek-ai/dsh` 0.1.1-rc.2, already working | `npx @deepseek-ai/dsh web` must start and run a turn on its own (model provider and API key configured) before you add this plugin — it only listens to sessions, it does not create them |\n| An **ElevenLabs account** and **API key** | the plugin creates one agent, three webhook tools and one workspace secret in your workspace on first start. Create the key under *Settings → API Keys*; the free tier is enough for a few callbacks a day (about 15 agent-minutes a month) |\n| A **public HTTPS URL** for the plugin's small server: either [`cloudflared`](https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/install-and-setup/installation/) on your PATH (no account needed; the plugin opens a quick tunnel by itself) or your own tunnel / reverse proxy set as `publicUrl` | ElevenLabs must be able to reach the webhook tools, and your phone must be able to load the page. Browsers only allow the microphone on HTTPS |\n| A **phone** (or any device) with a modern browser and a microphone | the page runs the call over WebRTC using `@elevenlabs/client` |\n| Optional: the [ntfy](https://ntfy.sh) app | to have links pushed to your phone instead of reading a QR code off the terminal |\n| Optional: a Twilio number | for a real ringing phone instead of a link — see [Real phone calls](#real-phone-calls-optional) |\n\nTested on macOS with dsh 0.1.1-rc.2 (the npm `latest` at the time of writing). Desktop notifications use `osascript` on macOS and `notify-send` on Linux.\n\n\n\n[4] Clarklevis1995/dsh-plugin-mobile-gateway — dsh-plugin-mobile-gateway > LAN Pairing\n## LAN Pairing\n\nFor the DSH computer and mobile device on the same mutually reachable LAN.\n\n1. Open Mobile Devices in WebUI.\n2. Set Gateway Mode to Persistent, or Temporary for short pairing sessions.\n3. Leave Device Authentication enabled.\n4. First use defaults to Direct LAN. Verify `ws://<电脑局域网 IP>:3081/ws/mobile`. For guidance, open Connection & Pairing → Help me choose a connection, then select the phone’s network, host type and Tailscale setup. Review the recommendation and prerequisites; settings are saved only when you choose Use this recommendation. The guide stays collapsed until clicked. Manual connection settings and the pairing address remain visible, including the option to select P2P. Cloudflare Tunnel can remain enabled.\n5. Enter a device name and select Generate Pairing QR Code.\n6. Open device authentication in the mobile client and scan the QR code.\n7. Pairing is complete when the trusted device shows Online in WebUI.\n\nIf a firewall blocks the connection, allow TCP `3081` only on private networks. Do not expose 3081 publicly.\n\n## Public-IP Pairing on Linux Servers\n\n> [!NOTE]\n> Public-IP pairing here specifically means Linux servers. The one-command setup is available since `v0.6.4` for Ubuntu/Debian with a fixed public IPv4. Node.js, `pnpm`, and the `dsh` CLI must already be installed. CentOS is not currently supported.\n\n### 1. Prepare Public Ports\n\nCopy the public IPv4 from your cloud console and allow inbound TCP `80` and `443` in its security group. Do not expose the DSH WebUI port or TCP `3081` publicly.\n\n### 2. Initialize\n\nFirst confirm the regular DSH user can run `pnpm`:\n\n```bash\npnpm --version\n```\n\nThen run as that same regular user, not `root` or `sudo npx`:\n\n```bash\nnpm_config_registry=https://registry.npmjs.org \\\nnpx --yes dsh-plugin-mobile-gateway@latest init\n```\n\nThis installs/updates the plugin and requests sudo once for Nginx, Certbot, the system Helper, and certificate renewal timers. `init` aligns the exact DSH-profile and Helper versions.\n\nStart or restart WebUI afterward:\n\n```bash\ndsh web\n```\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want to reach the web UI on my Linux box from my phone over the public internet. I already have Node 22.13 and pnpm, and I'd rather one command set up nginx and the certificates for me.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2544
+ },
+ "generation": {
+  "text": "To reach the Web UI on your Linux box from the public internet using a one-command setup for Nginx and certificates, you should use the `dsh-plugin-mobile-gateway` repository (specifically the `sorsama/deepseek-harness-relay` or `solla-h/dsh-plugin-mobile-gateway`? No, the one-command setup is in `dsh-plugin-mobile-gateway`).\n\nThe `dsh-plugin-mobile-gateway` repository provides a one-command setup available since `v0.6.4` for Ubuntu/Debian with a fixed public IPv4. This setup requires Node.js, `pnpm`, and the `dsh` CLI to be already installed, and CentOS is not currently supported [4].\n\nThe steps are:\n1.  **Prepare Public Ports**: Copy the public IPv4 from your cloud console and allow inbound TCP `80` and `443` in its security group. Do not expose the DSH WebUI port or TCP `3081` publicly [4].\n2.  **Initialize**: Run the following command as the regular DSH user (not `root` or `sudo npx`):\n    ```bash\n    npm_config_registry=https://registry.npmjs.org \\\n    npx --yes dsh-plugin-mobile-gateway@latest init\n    ```",
+  "raw_text": "To reach the Web UI on your Linux box from the public internet using a one-command setup for Nginx and certificates, you should use the `dsh-plugin-mobile-gateway` repository (specifically the `sorsama/deepseek-harness-relay` or `solla-h/dsh-plugin-mobile-gateway`? No, the one-command setup is in `dsh-plugin-mobile-gateway`).\n\nThe `dsh-plugin-mobile-gateway` repository provides a one-command setup available since `v0.6.4` for Ubuntu/Debian with a fixed public IPv4. This setup requires Node.js, `pnpm`, and the `dsh` CLI to be already installed, and CentOS is not currently supported [4].\n\nThe steps are:\n1.  **Prepare Public Ports**: Copy the public IPv4 from your cloud console and allow inbound TCP `80` and `443` in its security group. Do not expose the DSH WebUI port or TCP `3081` publicly [4].\n2.  **Initialize**: Run the following command as the regular DSH user (not `root` or `sudo npx`):\n    ```bash\n    npm_config_registry=https://registry.npmjs.org \\\n    npx --yes dsh-plugin-mobile-gateway@latest init\n    ```",
+  "thinking": "",
+  "prompt_tokens": 2544,
+  "completion_tokens": 280,
+  "ttft_ms": 1067.41,
+  "generation_ms": 24946.63,
+  "decode_ms": 23879.22,
+  "tokens_per_sec": 11.73,
+  "tokens_per_sec_incl_prefill": 11.22,
+  "finish_reason": "length"
+ },
+ "answer": "To reach the Web UI on your Linux box from the public internet using a one-command setup for Nginx and certificates, you should use the `dsh-plugin-mobile-gateway` repository (specifically the `sorsama/deepseek-harness-relay` or `solla-h/dsh-plugin-mobile-gateway`? No, the one-command setup is in `dsh-plugin-mobile-gateway`).\n\nThe `dsh-plugin-mobile-gateway` repository provides a one-command setup available since `v0.6.4` for Ubuntu/Debian with a fixed public IPv4. This setup requires Node.js, `pnpm`, and the `dsh` CLI to be already installed, and CentOS is not currently supported [4].\n\nThe steps are:\n1.  **Prepare Public Ports**: Copy the public IPv4 from your cloud console and allow inbound TCP `80` and `443` in its security group. Do not expose the DSH WebUI port or TCP `3081` publicly [4].\n2.  **Initialize**: Run the following command as the regular DSH user (not `root` or `sudo npx`):\n    ```bash\n    npm_config_registry=https://registry.npmjs.org \\\n    npx --yes dsh-plugin-mobile-gateway@latest init\n    ```",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "solla-h/dsh-plugin-mobile-gateway",
+   "chunk_id": "md_cap512-bfb10dd0f5c837c7",
+   "heading_path": "dsh-plugin-mobile-gateway > LAN Pairing",
+   "url": "https://github.com/solla-h/dsh-plugin-mobile-gateway/blob/HEAD/README.md#lan-pairing",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "sorsama/deepseek-harness-relay",
+   "chunk_id": "md_cap512-dca4d682ecdc024f",
+   "heading_path": "dsh-relay > Configuration",
+   "url": "https://github.com/sorsama/deepseek-harness-relay/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "StephenEvenson/dsh-plugin-elevenlabs-callback",
+   "chunk_id": "md_cap512-99ab299a1b2ebe98",
+   "heading_path": "dsh-plugin-elevenlabs-callback > Prerequisites",
+   "url": "https://github.com/StephenEvenson/dsh-plugin-elevenlabs-callback/blob/HEAD/README.md#prerequisites",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "Clarklevis1995/dsh-plugin-mobile-gateway",
+   "chunk_id": "md_cap512-4cc43b4e894e73d4",
+   "heading_path": "dsh-plugin-mobile-gateway > LAN Pairing",
+   "url": "https://github.com/Clarklevis1995/dsh-plugin-mobile-gateway/blob/0adcec73f54aaba1a2ab56443bcffd9d7879525c/README.md#lan-pairing",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "Clarklevis1995/dsh-plugin-mobile-gateway",
+    "chunk_id": "md_cap512-4cc43b4e894e73d4",
+    "heading_path": "dsh-plugin-mobile-gateway > LAN Pairing",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Clarklevis1995/dsh-plugin-mobile-gateway/blob/0adcec73f54aaba1a2ab56443bcffd9d7879525c/README.md#lan-pairing"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3
+  ],
+  "uncited_claims": [
+   "To reach the Web UI on your Linux box from the public internet using a one-command setup for Nginx and certificates, you should use the `dsh-plugin-mobile-gateway` repository (specifically the `sorsama/deepseek-harness-relay` or `solla-h/ds",
+   "No, the one-command setup is in `dsh-plugin-mobile-gateway`).",
+   "The `dsh-plugin-mobile-gateway` repository provides a one-command setup available since `v0.6.4` for Ubuntu/Debian with a fixed public IPv4.",
+   "**Prepare Public Ports**: Copy the public IPv4 from your cloud console and allow inbound TCP `80` and `443` in its security group.",
+   "**Initialize**: Run the following command as the regular DSH user (not `root` or `sudo npx`):",
+   "npm_config_registry=https://registry.npmjs.org \\",
+   "npx --yes dsh-plugin-mobile-gateway@latest init"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 12,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 90.636,
+  "evidence_ms": 69.5,
+  "generation_ms": 24946.63,
+  "ttft_ms": 1067.41,
+  "end_to_end_ms": 25106.76,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:55:46Z",
+   "generation_ms": 24951.77,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:55:46Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:55:46Z"
+ }
+}

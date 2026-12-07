@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff"><title>DSH / README</title>
+<link rel="icon" href="/assets/dsh-black-whale.png"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head><body>
+<header class="bar"><button class="brand" id="home" aria-label="DSH README home">DSH<span>/</span>README</button>
+<button class="session-key" id="open-session"><span class="notebook" aria-hidden="true"></span>Session <span id="count">0</span></button></header>
+<main id="desk">
+<section id="landing">
+<div class="hero"><div><h1>Ask the README.</h1><p>Find DSH plugins and check the documentation behind each answer.</p></div><img class="orca" src="/assets/dsh-black-whale.png" alt="Black whale"></div>
+<form id="composer">
+<label for="question" class="sr-only">Question about DSH plugins</label>
+<textarea id="question" maxlength="4000" rows="2"></textarea>
+<div class="compose-tools"><span class="engine"><span class="status-light"></span>Qwen3.5-4B <span id="health" role="status">Connecting</span></span>
+<button class="primary" id="ask" disabled>Ask <span aria-hidden="true">↵</span></button></div>
+</form>
+<p id="notice" role="status" hidden></p>
+<section class="examples" aria-labelledby="examples-label"><h2 id="examples-label">Try a question</h2><div id="examples"></div></section>
+</section>
+<section id="result" hidden></section>
+</main>
+<footer><span>CS 6120 <b>/</b> Independent course project</span><span>24,339 indexed READMEs</span></footer>
+<dialog id="session"><div class="drawer-head"><h2>Session</h2><button id="close-session" class="text-btn">Close</button></div><div id="history"></div><button id="export" class="primary">Export notes</button></dialog>
+</body></html>

@@ -1,0 +1,583 @@
+{
+ "question_id": "q-devops_infra-026",
+ "task_type": null,
+ "subtype": null,
+ "question": "When web-forager is used from dsh, which file holds the MCP client entries — and what do the other plugin hosts read instead?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 95.965,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 12.067,
+    "encode_ms": 0.0,
+    "search_ms": 12.075
+   },
+   "dense": {
+    "retrieve_ms": 80.704,
+    "encode_ms": 58.422,
+    "search_ms": 22.068
+   },
+   "fusion_ms": 0.595,
+   "evidence_ms": 0.218,
+   "total_ms": 95.859
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "JiamingShi-JsPhys/web-forager",
+    "rrf_score": 0.213286713287,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cfb8aea71c53464d",
+     "md_cap512-27b2d10b1e1cb8fe",
+     "md_cap512-906fd2883d2c639c"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "hyqhyq3/dsh-mcp-manager",
+    "rrf_score": 0.15977443609,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-224bde6740d1473f",
+     "md_cap512-a980250cfb467a14",
+     "md_cap512-2e70d54c9cd1a833"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "navid-kianfar/dsh-add-assets",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b71b5133af10b096",
+     "md_cap512-cb07d227bfe94940"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "sheilacraig/dsh-windows-mcp-lite",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d3cd0d99db328e3a",
+     "md_cap512-13a2edecc91c8632"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "JayYuen666/dsh-scrapling",
+    "rrf_score": 0.106617647059,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d7a36450f0a87f95",
+     "md_cap512-756af7210b58e9e5",
+     "md_cap512-c445bf39da1b3576"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "caopu16/dsh-mcp-json",
+    "rrf_score": 0.105476673428,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-64cf6886b12bda82",
+     "md_cap512-f37a0a892f292013"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "subeichen1/dsh-mcp-switch",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-99a2cacef5955782",
+     "md_cap512-d0a08fb2c2a529bc",
+     "md_cap512-3b9674e3db20c326"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "linx2568/dsh-memory-curator",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d981f99e774d69a9"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "tang-123-1/dsh-web-scout",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-13fd5f7c88a4fc68",
+     "md_cap512-7136e277f2eee0b4",
+     "md_cap512-914aaeb914c22d8d"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "aikunx/dsh-mt-mcp",
+    "rrf_score": 0.086734693878,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a910dd42427d936f",
+     "md_cap512-aa59d333a2a4eab8",
+     "md_cap512-1be0e258eac451a2"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-ceb305251ba6b8b5",
+   "heading_path": "web-forager",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#web-forager",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ce7e5d1031b551aabbdbd1d8a1b09f5a071d2e9411d3ffc4b3c80eddf9fd05ab",
+   "readme_path": "README.md",
+   "quote": "# web-forager\n\n**Read the public web politely, and hand an agent one clean record it can trust.**\n\nSearch, fetch, extract and browse live in one engine: 360 / Bing / Sogou / Sogou WeChat for discovery; HTML, PDF, Office, EPUB, CSV, feeds and sitemaps for reading; a real browser for pages that only exist after scripts or a login. It refuses what it should not touch, and every record says what was skipped and why.\n\n**English** · [简体中文](README_zh.md)\n\n**Version:** 1.3.0 | **License:** MIT | **Python:** 3.10+ | **Node:** 18+ (browser mode)\n\n> For learning and information gathering only. Read the [full legal notice](#full-legal-notice) before relying on any output.\n\n",
+   "full_chars": 670,
+   "sent_chars": 670,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-56e344dedea436e1",
+   "heading_path": "web-forager > Contents",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#contents",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ce7e5d1031b551aabbdbd1d8a1b09f5a071d2e9411d3ffc4b3c80eddf9fd05ab",
+   "readme_path": "README.md",
+   "quote": "## Contents\n\n**Start**\n\n- [Why web-forager](#why-web-forager)\n- [Install and download](#install-and-download)\n- [Quick start](#quick-start)\n- [Things you can just ask](#things-you-can-just-ask)\n\n**Going deeper**\n\n- [Two modes, one record](#two-modes-one-record)\n- [How a run flows](#how-a-run-flows)\n- [What a run looks like](#what-a-run-looks-like)\n- [Repository layout](#repository-layout)\n- [Full reference](#full-reference)\n- [Security boundary](#security-boundary)\n- [Scope and compliance](#scope-and-compliance)\n\n**Other**\n\n- [Requirements](#requirements)\n- [Tests](#tests)\n- [Full legal notice](#full-legal-notice)\n- [Known limitations](#known-limitations)\n- [Issues and feedback](#issues-and-feedback)\n- [Acknowledgements](#acknowledgements)\n- [Trademarks](#trademarks)\n- [License and author](#license-and-author)\n\n",
+   "full_chars": 823,
+   "sent_chars": 823,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-0da555f8a70740d9",
+   "heading_path": "web-forager > Why web-forager",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#why-web-forager",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ce7e5d1031b551aabbdbd1d8a1b09f5a071d2e9411d3ffc4b3c80eddf9fd05ab",
+   "readme_path": "README.md",
+   "quote": "## Why web-forager\n\nA search API returns links and stops. A scraper reads pages and ignores the rules. An agent needs both halves, plus a contract it can trust. This repository puts all three in one engine, with no API key and no hosted index in the middle.\n\n- **One engine, every content type.** HTML, PDF, DOCX, XLSX, EPUB, CSV, RSS/Atom, sitemaps, Bilibili and rendered pages all come back as the same four fields — `metadata`, `markdown`, `tables`, `warnings` — so the caller never branches on the source.\n- **Compliance is inside the fetcher, not in a README promise.** robots.txt, a per-origin delay, response-size caps, redirect limits and a contactable User-Agent apply to every request, including each search, sitemap and surf hop.\n- **It degrades instead of crashing.** A missing bridge is exit 3, missing Playwright is exit 6, missing `pypdf` is exit 7, a site without a sitemap is an empty result with a note, and a verification page is reported as `verification_required` rather than recycled as content.\n- **It tells the truth about what it read.** `engine_report` names every engine tried with its latency and error, `skipped` names every result that could not be read, `degraded` means the page was read but the playbook found nothing, and fetched text carries `trust: \"untrusted\"` with `injection_flags` when it looks like a prompt.\n- **Results are ordered and diversified.** Coverage, title match, a small domain prior and snippet freshness decide the order; the list keeps at most two results per host and fills from the overflow when too few hosts answered; a thin first pass retries once with a simplified query.\n- **A script shell is rendered, within a budget.** When a server returns almost no HTML, `--render auto` renders it once with Playwright before extraction; `fetch --query` and `surf` cap that at two pages per run.\n\n",
+   "full_chars": 1849,
+   "sent_chars": 1849,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-a0b632729e3b17b8",
+   "heading_path": "web-forager > Install and download",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#install-and-download",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ce7e5d1031b551aabbdbd1d8a1b09f5a071d2e9411d3ffc4b3c80eddf9fd05ab",
+   "readme_path": "README.md",
+   "quote": "## Install and download\n\nInstall this repository as **one plugin**. The CLI, both MCP servers and `SKILL.md` share a single engine and a single robots/cache pipeline; splitting the tree breaks that.\n\n**Most people take method one: let an AI install it.** A host with a plugin marketplace takes method two; a terminal install, or several hosts at once, takes method three.\n\n## Method 1: let your AI install it\n\n```bash\nVisit the GitHub repository `https://github.com/JiamingShi-JsPhys/web-forager`, clone it, and run `python install.py --project . --global`. If your host has a plugin system, install the whole thing as a single plugin instead; that script covers the hosts that read rule files.\n```\n\n## Method 2: install from the plugin marketplace by URL\n\nEvery host below has its own plugin marketplace. Register this repository's Git URL, then install the plugin it lists. Registering the same URL twice is harmless — the second call reports that it is already known.\n\n```text\nhttps://github.com/JiamingShi-JsPhys/web-forager\n```\n\nAppend `#v1.3.0` to pin the install to this release. Drop it to follow the default branch.\n\n",
+   "full_chars": 1126,
+   "sent_chars": 1126,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-b0744990c46a5a4c",
+   "heading_path": "web-forager > Method 3: install with commands",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#method-3-install-with-commands",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ce7e5d1031b551aabbdbd1d8a1b09f5a071d2e9411d3ffc4b3c80eddf9fd05ab",
+   "readme_path": "README.md",
+   "quote": "## Method 3: install with commands\n\nClaude Code, Codex, dsh and CodeBuddy take a one-line plugin command; Cursor, Windsurf, Cline, Continue, Roo Code, GitHub Copilot and opencode read a rule file, and one script writes all of them. Every command, every flag and the optional dependencies live on one page: **[docs/INSTALL_COMMANDS.md](docs/INSTALL_COMMANDS.md)**.\n\nEach plugin host gets its own MCP launch file: Claude Code reads `.mcp.json`, Codex reads `.codex-plugin/mcp.json`, CodeBuddy reads the `mcpServers` block in `.codebuddy-plugin/plugin.json`, and dsh reads the two `dsh-mcp-client` entries in `cordis.patch.yml`. After installing in CodeBuddy or dsh, start a new session so the servers mount; `codebuddy mcp list` can run before plugins load and is not a health check.\n\n",
+   "full_chars": 783,
+   "sent_chars": 783,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-906fd2883d2c639c",
+   "heading_path": "web-forager > Method 3: install with commands > Keeping an installed copy current",
+   "repo_rank": 1,
+   "repo_slot": 5,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#keeping-an-installed-copy-current",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ce7e5d1031b551aabbdbd1d8a1b09f5a071d2e9411d3ffc4b3c80eddf9fd05ab",
+   "readme_path": "README.md",
+   "quote": "### Keeping an installed copy current\n\nA host copies the plugin into a cache of its own, and that copy is what actually runs. A fixed bug keeps running until the cache is refreshed — and a marketplace backed by a local folder may hold a snapshot rather than the live directory.\n\nFor ZCode, refresh the marketplace index first, then the plugin:\n\n```bash\nzcode plugins marketplace update web-forager-marketplace\nzcode plugins update web-forager@web-forager-marketplace\n```\n\nIf the version number did not change between two installs, `update` may treat the cache as current; reinstall it instead:\n\n```bash\nzcode plugins uninstall web-forager@web-forager-marketplace --force\nzcode plugins install web-forager@web-forager-marketplace --yes\n```\n\nClaude Code users can run `claude plugin update web-forager`. After any update, `python run.py --action doctor` reports what the running copy can actually see.\n\n## Quick start\n\nThree ways in, plus an optional browser mode. Pick the one that matches where you already are.\n\n",
+   "full_chars": 1013,
+   "sent_chars": 1013,
+   "truncated": false
+  },
+  {
+   "cite": 7,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-cfb8aea71c53464d",
+   "heading_path": "web-forager > Quick start > From the chat box",
+   "repo_rank": 1,
+   "repo_slot": 6,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#from-the-chat-box",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ce7e5d1031b551aabbdbd1d8a1b09f5a071d2e9411d3ffc4b3c80eddf9fd05ab",
+   "readme_path": "README.md",
+   "quote": "### From the chat box\n\nThe skill is registered under the `web-forager` namespace, so it is one `/` away:\n\n```text\n/web-forager:web-forager collect https://www.bilibili.com/video/BV1xx411c7mD as Markdown\n```\n\nSay what you need after the name; the skill picks the action and returns Markdown, metadata, tables and warnings. A page that robots.txt disallows is refused, not fetched.\n\nFive commands cover the usual jobs:\n\n| Command | Does |\n|---|---|\n| `/web-forager:fetch` | Fetch one URL, or search a keyword and read the results |\n| `/web-forager:surf` | Search or open a seed URL, then follow ranked in-page links with a resumable session |\n| `/web-forager:scholar` | Query arXiv, Crossref or PubMed, or resolve a DOI |\n| `/web-forager:map` | Discover page URLs from robots.txt Sitemap lines, sitemap indexes and `.xml.gz` files |\n| `/web-forager:browse` | Run a read-only browser playbook through the browser MCP server |\n\n```text\n/web-forager:fetch https://example.org/article\n/web-forager:scholar 10.1038/nature14539\n/web-forager:browse read this WeChat article: https://mp.weixin.qq.com/s/...\n```\n\n",
+   "full_chars": 1102,
+   "sent_chars": 1102,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "JiamingShi-JsPhys/web-forager"
+  ],
+  "expanded_from_readme": 19,
+  "unique_after_dedupe": 22,
+  "selected": 7,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 9,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "JiamingShi-JsPhys/web-forager"
+  ],
+  "sent_tokens": 1867,
+  "prompt_tokens": 2577,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-5b601b5249daabd4",
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-27b2d10b1e1cb8fe",
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a0473fdd6d9a5509",
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a965707d97308c2f",
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b9d4c1cdadda44d1",
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-78d4a6b84a68f35e",
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d988ed933fe36d1d",
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-889c0c116df2be54",
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8c8891a4116c654f",
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] JiamingShi-JsPhys/web-forager — web-forager\n# web-forager\n\n**Read the public web politely, and hand an agent one clean record it can trust.**\n\nSearch, fetch, extract and browse live in one engine: 360 / Bing / Sogou / Sogou WeChat for discovery; HTML, PDF, Office, EPUB, CSV, feeds and sitemaps for reading; a real browser for pages that only exist after scripts or a login. It refuses what it should not touch, and every record says what was skipped and why.\n\n**English** · [简体中文](README_zh.md)\n\n**Version:** 1.3.0 | **License:** MIT | **Python:** 3.10+ | **Node:** 18+ (browser mode)\n\n> For learning and information gathering only. Read the [full legal notice](#full-legal-notice) before relying on any output.\n\n\n\n[2] JiamingShi-JsPhys/web-forager — web-forager > Contents\n## Contents\n\n**Start**\n\n- [Why web-forager](#why-web-forager)\n- [Install and download](#install-and-download)\n- [Quick start](#quick-start)\n- [Things you can just ask](#things-you-can-just-ask)\n\n**Going deeper**\n\n- [Two modes, one record](#two-modes-one-record)\n- [How a run flows](#how-a-run-flows)\n- [What a run looks like](#what-a-run-looks-like)\n- [Repository layout](#repository-layout)\n- [Full reference](#full-reference)\n- [Security boundary](#security-boundary)\n- [Scope and compliance](#scope-and-compliance)\n\n**Other**\n\n- [Requirements](#requirements)\n- [Tests](#tests)\n- [Full legal notice](#full-legal-notice)\n- [Known limitations](#known-limitations)\n- [Issues and feedback](#issues-and-feedback)\n- [Acknowledgements](#acknowledgements)\n- [Trademarks](#trademarks)\n- [License and author](#license-and-author)\n\n\n\n[3] JiamingShi-JsPhys/web-forager — web-forager > Why web-forager\n## Why web-forager\n\nA search API returns links and stops. A scraper reads pages and ignores the rules. An agent needs both halves, plus a contract it can trust. This repository puts all three in one engine, with no API key and no hosted index in the middle.\n\n- **One engine, every content type.** HTML, PDF, DOCX, XLSX, EPUB, CSV, RSS/Atom, sitemaps, Bilibili and rendered pages all come back as the same four fields — `metadata`, `markdown`, `tables`, `warnings` — so the caller never branches on the source.\n- **Compliance is inside the fetcher, not in a README promise.** robots.txt, a per-origin delay, response-size caps, redirect limits and a contactable User-Agent apply to every request, including each search, sitemap and surf hop.\n- **It degrades instead of crashing.** A missing bridge is exit 3, missing Playwright is exit 6, missing `pypdf` is exit 7, a site without a sitemap is an empty result with a note, and a verification page is reported as `verification_required` rather than recycled as content.\n- **It tells the truth about what it read.** `engine_report` names every engine tried with its latency and error, `skipped` names every result that could not be read, `degraded` means the page was read but the playbook found nothing, and fetched text carries `trust: \"untrusted\"` with `injection_flags` when it looks like a prompt.\n- **Results are ordered and diversified.** Coverage, title match, a small domain prior and snippet freshness decide the order; the list keeps at most two results per host and fills from the overflow when too few hosts answered; a thin first pass retries once with a simplified query.\n- **A script shell is rendered, within a budget.** When a server returns almost no HTML, `--render auto` renders it once with Playwright before extraction; `fetch --query` and `surf` cap that at two pages per run.\n\n\n\n[4] JiamingShi-JsPhys/web-forager — web-forager > Install and download\n## Install and download\n\nInstall this repository as **one plugin**. The CLI, both MCP servers and `SKILL.md` share a single engine and a single robots/cache pipeline; splitting the tree breaks that.\n\n**Most people take method one: let an AI install it.** A host with a plugin marketplace takes method two; a terminal install, or several hosts at once, takes method three.\n\n## Method 1: let your AI install it\n\n```bash\nVisit the GitHub repository `https://github.com/JiamingShi-JsPhys/web-forager`, clone it, and run `python install.py --project . --global`. If your host has a plugin system, install the whole thing as a single plugin instead; that script covers the hosts that read rule files.\n```\n\n## Method 2: install from the plugin marketplace by URL\n\nEvery host below has its own plugin marketplace. Register this repository's Git URL, then install the plugin it lists. Registering the same URL twice is harmless — the second call reports that it is already known.\n\n```text\nhttps://github.com/JiamingShi-JsPhys/web-forager\n```\n\nAppend `#v1.3.0` to pin the install to this release. Drop it to follow the default branch.\n\n\n\n[5] JiamingShi-JsPhys/web-forager — web-forager > Method 3: install with commands\n## Method 3: install with commands\n\nClaude Code, Codex, dsh and CodeBuddy take a one-line plugin command; Cursor, Windsurf, Cline, Continue, Roo Code, GitHub Copilot and opencode read a rule file, and one script writes all of them. Every command, every flag and the optional dependencies live on one page: **[docs/INSTALL_COMMANDS.md](docs/INSTALL_COMMANDS.md)**.\n\nEach plugin host gets its own MCP launch file: Claude Code reads `.mcp.json`, Codex reads `.codex-plugin/mcp.json`, CodeBuddy reads the `mcpServers` block in `.codebuddy-plugin/plugin.json`, and dsh reads the two `dsh-mcp-client` entries in `cordis.patch.yml`. After installing in CodeBuddy or dsh, start a new session so the servers mount; `codebuddy mcp list` can run before plugins load and is not a health check.\n\n\n\n[6] JiamingShi-JsPhys/web-forager — web-forager > Method 3: install with commands > Keeping an installed copy current\n### Keeping an installed copy current\n\nA host copies the plugin into a cache of its own, and that copy is what actually runs. A fixed bug keeps running until the cache is refreshed — and a marketplace backed by a local folder may hold a snapshot rather than the live directory.\n\nFor ZCode, refresh the marketplace index first, then the plugin:\n\n```bash\nzcode plugins marketplace update web-forager-marketplace\nzcode plugins update web-forager@web-forager-marketplace\n```\n\nIf the version number did not change between two installs, `update` may treat the cache as current; reinstall it instead:\n\n```bash\nzcode plugins uninstall web-forager@web-forager-marketplace --force\nzcode plugins install web-forager@web-forager-marketplace --yes\n```\n\nClaude Code users can run `claude plugin update web-forager`. After any update, `python run.py --action doctor` reports what the running copy can actually see.\n\n## Quick start\n\nThree ways in, plus an optional browser mode. Pick the one that matches where you already are.\n\n\n\n[7] JiamingShi-JsPhys/web-forager — web-forager > Quick start > From the chat box\n### From the chat box\n\nThe skill is registered under the `web-forager` namespace, so it is one `/` away:\n\n```text\n/web-forager:web-forager collect https://www.bilibili.com/video/BV1xx411c7mD as Markdown\n```\n\nSay what you need after the name; the skill picks the action and returns Markdown, metadata, tables and warnings. A page that robots.txt disallows is refused, not fetched.\n\nFive commands cover the usual jobs:\n\n| Command | Does |\n|---|---|\n| `/web-forager:fetch` | Fetch one URL, or search a keyword and read the results |\n| `/web-forager:surf` | Search or open a seed URL, then follow ranked in-page links with a resumable session |\n| `/web-forager:scholar` | Query arXiv, Crossref or PubMed, or resolve a DOI |\n| `/web-forager:map` | Discover page URLs from robots.txt Sitemap lines, sitemap indexes and `.xml.gz` files |\n| `/web-forager:browse` | Run a read-only browser playbook through the browser MCP server |\n\n```text\n/web-forager:fetch https://example.org/article\n/web-forager:scholar 10.1038/nature14539\n/web-forager:browse read this WeChat article: https://mp.weixin.qq.com/s/...\n```\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: When web-forager is used from dsh, which file holds the MCP client entries — and what do the other plugin hosts read instead?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2577
+ },
+ "generation": {
+  "text": "When used from **dsh**, the MCP client entries are held in the `dsh-mcp-client` entries within the file **cordis.patch.yml** [5].\n\nThe other plugin hosts read different files:\n*   **Claude Code** reads the `.mcp.json` file [5].\n*   **Codex** reads the `.codex-plugin/mcp.json` file [5].\n*   **CodeBuddy** reads the `mcpServers` block in the `plugin.json` file [5].\n*   **Cursor, Windsurf, Cline, Continue, Roo Code, GitHub Copilot, and opencode** read a rule file [5].",
+  "raw_text": "When used from **dsh**, the MCP client entries are held in the `dsh-mcp-client` entries within the file **cordis.patch.yml** [5].\n\nThe other plugin hosts read different files:\n*   **Claude Code** reads the `.mcp.json` file [5].\n*   **Codex** reads the `.codex-plugin/mcp.json` file [5].\n*   **CodeBuddy** reads the `mcpServers` block in the `plugin.json` file [5].\n*   **Cursor, Windsurf, Cline, Continue, Roo Code, GitHub Copilot, and opencode** read a rule file [5].",
+  "thinking": "",
+  "prompt_tokens": 2577,
+  "completion_tokens": 142,
+  "ttft_ms": 1227.56,
+  "generation_ms": 15064.79,
+  "decode_ms": 13837.23,
+  "tokens_per_sec": 10.26,
+  "tokens_per_sec_incl_prefill": 9.43,
+  "finish_reason": "stop"
+ },
+ "answer": "When used from **dsh**, the MCP client entries are held in the `dsh-mcp-client` entries within the file **cordis.patch.yml** [5].\n\nThe other plugin hosts read different files:\n*   **Claude Code** reads the `.mcp.json` file [5].\n*   **Codex** reads the `.codex-plugin/mcp.json` file [5].\n*   **CodeBuddy** reads the `mcpServers` block in the `plugin.json` file [5].\n*   **Cursor, Windsurf, Cline, Continue, Roo Code, GitHub Copilot, and opencode** read a rule file [5].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-ceb305251ba6b8b5",
+   "heading_path": "web-forager",
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#web-forager",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-56e344dedea436e1",
+   "heading_path": "web-forager > Contents",
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#contents",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-0da555f8a70740d9",
+   "heading_path": "web-forager > Why web-forager",
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#why-web-forager",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-a0b632729e3b17b8",
+   "heading_path": "web-forager > Install and download",
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#install-and-download",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-b0744990c46a5a4c",
+   "heading_path": "web-forager > Method 3: install with commands",
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#method-3-install-with-commands",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-906fd2883d2c639c",
+   "heading_path": "web-forager > Method 3: install with commands > Keeping an installed copy current",
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#keeping-an-installed-copy-current",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 7,
+   "repo": "JiamingShi-JsPhys/web-forager",
+   "chunk_id": "md_cap512-cfb8aea71c53464d",
+   "heading_path": "web-forager > Quick start > From the chat box",
+   "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#from-the-chat-box",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 5,
+    "repo": "JiamingShi-JsPhys/web-forager",
+    "chunk_id": "md_cap512-b0744990c46a5a4c",
+    "heading_path": "web-forager > Method 3: install with commands",
+    "citation_status": "head_only",
+    "url": "https://github.com/JiamingShi-JsPhys/web-forager/blob/HEAD/README.md#method-3-install-with-commands"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7
+  ],
+  "uncited_claims": [
+   "The other plugin hosts read different files:"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 95.965,
+  "evidence_ms": 83.28,
+  "generation_ms": 15064.79,
+  "ttft_ms": 1227.56,
+  "end_to_end_ms": 15244.03,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:26:57Z",
+   "generation_ms": 15070.07,
+   "finish_reason": "stop",
+   "completion_tokens": 142
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:26:57Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:26:57Z"
+ }
+}

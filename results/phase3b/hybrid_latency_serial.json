@@ -1,0 +1,181 @@
+{
+  "bench_version": "phase3b-hybrid-latency/v1",
+  "generated_at": "2026-12-06T01:09:19Z",
+  "hardware": {
+    "torch": "2.13.0+cu130",
+    "torch_cuda_build": "13.0",
+    "cuda_available": true,
+    "torch_path": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.deps\\torch_cu130\\torch\\__init__.py",
+    "device_name": "NVIDIA GeForce RTX 5070",
+    "capability": "12.0",
+    "total_memory_gb": 12.79,
+    "multi_processor_count": 48
+  },
+  "cpu_cores": 16,
+  "config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "timing_source": "time.perf_counter, per-query wall clock",
+  "process_isolated": true,
+  "mode": "serial",
+  "result": {
+    "mode": "serial",
+    "passes": 3,
+    "queries_per_pass": 171,
+    "cold": {
+      "prepare_seconds": 9.551,
+      "first_query_ms": 15507.92,
+      "note": "prepare = BM25 index + dense index + model load; first query includes CUDA context and kernel warm-up"
+    },
+    "warm_total": {
+      "n": 513,
+      "mean_ms": 68.488,
+      "p50_ms": 68.37,
+      "p90_ms": 70.565,
+      "p95_ms": 71.563,
+      "p99_ms": 74.756,
+      "max_ms": 79.901,
+      "min_ms": 63.76
+    },
+    "warm_stages": {
+      "bm25_aggregate_ms": {
+        "n": 513,
+        "mean_ms": 0.589,
+        "p50_ms": 0.586,
+        "p90_ms": 0.665,
+        "p95_ms": 0.698,
+        "p99_ms": 0.84,
+        "max_ms": 0.936,
+        "min_ms": 0.408
+      },
+      "bm25_encode_ms": {
+        "n": 513,
+        "mean_ms": 0.0,
+        "p50_ms": 0.0,
+        "p90_ms": 0.0,
+        "p95_ms": 0.0,
+        "p99_ms": 0.0,
+        "max_ms": 0.0,
+        "min_ms": 0.0
+      },
+      "bm25_retrieve_ms": {
+        "n": 513,
+        "mean_ms": 7.412,
+        "p50_ms": 7.427,
+        "p90_ms": 9.239,
+        "p95_ms": 9.633,
+        "p99_ms": 10.686,
+        "max_ms": 11.691,
+        "min_ms": 3.441
+      },
+      "bm25_search_ms": {
+        "n": 513,
+        "mean_ms": 7.409,
+        "p50_ms": 7.506,
+        "p90_ms": 9.506,
+        "p95_ms": 9.509,
+        "p99_ms": 10.508,
+        "max_ms": 12.17,
+        "min_ms": 3.221
+      },
+      "dense_aggregate_ms": {
+        "n": 513,
+        "mean_ms": 0.67,
+        "p50_ms": 0.672,
+        "p90_ms": 0.788,
+        "p95_ms": 0.839,
+        "p99_ms": 0.973,
+        "max_ms": 1.045,
+        "min_ms": 0.379
+      },
+      "dense_encode_ms": {
+        "n": 513,
+        "mean_ms": 39.088,
+        "p50_ms": 38.815,
+        "p90_ms": 40.22,
+        "p95_ms": 40.819,
+        "p99_ms": 44.353,
+        "max_ms": 48.613,
+        "min_ms": 37.037
+      },
+      "dense_retrieve_ms": {
+        "n": 513,
+        "mean_ms": 58.895,
+        "p50_ms": 58.7,
+        "p90_ms": 59.95,
+        "p95_ms": 60.448,
+        "p99_ms": 64.534,
+        "max_ms": 69.151,
+        "min_ms": 57.197
+      },
+      "dense_search_ms": {
+        "n": 513,
+        "mean_ms": 19.799,
+        "p50_ms": 20.071,
+        "p90_ms": 20.203,
+        "p95_ms": 20.724,
+        "p99_ms": 21.181,
+        "max_ms": 21.631,
+        "min_ms": 18.589
+      },
+      "evidence_ms": {
+        "n": 513,
+        "mean_ms": 0.226,
+        "p50_ms": 0.221,
+        "p90_ms": 0.272,
+        "p95_ms": 0.284,
+        "p99_ms": 0.339,
+        "max_ms": 0.391,
+        "min_ms": 0.097
+      },
+      "fusion_ms": {
+        "n": 513,
+        "mean_ms": 0.433,
+        "p50_ms": 0.424,
+        "p90_ms": 0.506,
+        "p95_ms": 0.527,
+        "p99_ms": 0.596,
+        "max_ms": 0.651,
+        "min_ms": 0.302
+      },
+      "total_ms": {
+        "n": 513,
+        "mean_ms": 68.488,
+        "p50_ms": 68.37,
+        "p90_ms": 70.565,
+        "p95_ms": 71.563,
+        "p99_ms": 74.756,
+        "max_ms": 79.901,
+        "min_ms": 63.76
+      }
+    },
+    "peak_ram_mb": 3614.8,
+    "gpu": {
+      "peak_allocated_mb": 1240.5,
+      "peak_reserved_mb": 1264.6
+    },
+    "selection": {
+      "weights": {
+        "bm25": 1.5,
+        "dense": 1.0
+      },
+      "rrf_k": 10,
+      "label": "bm25_x1.5",
+      "source": "HYBRID_SELECTION.json"
+    },
+    "weights": {
+      "bm25": 1.5,
+      "dense": 1.0
+    },
+    "rrf_k": 10
+  },
+  "cached_fusion": {
+    "what": "RRF fusion + evidence selection only (rankings already cached)",
+    "n": 171,
+    "mean_ms": 0.454,
+    "p50_ms": 0.45,
+    "p90_ms": 0.484,
+    "p95_ms": 0.527,
+    "p99_ms": 0.631,
+    "max_ms": 0.733,
+    "min_ms": 0.323
+  }
+}

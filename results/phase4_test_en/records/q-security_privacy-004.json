@@ -1,0 +1,524 @@
+{
+ "question_id": "q-security_privacy-004",
+ "task_type": null,
+ "subtype": null,
+ "question": "Is there a study tutor I can host myself, where my notes and progress stay in my own database and there are no accounts or billing to think about?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 87.945,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.777,
+    "encode_ms": 0.0,
+    "search_ms": 6.999
+   },
+   "dense": {
+    "retrieve_ms": 77.132,
+    "encode_ms": 55.29,
+    "search_ms": 21.258
+   },
+   "fusion_ms": 0.425,
+   "evidence_ms": 0.188,
+   "total_ms": 87.847
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "SenmuuuuW/dsh-diagnostic-tutor",
+    "rrf_score": 0.166666666667,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-50dbd99b3b7fe714",
+     "md_cap512-615efcaa7c742abf",
+     "md_cap512-c976fb921f9cc5a0"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "orchivo/dsh-conversation-tree",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f1a0f101ef13731c"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "EricWang1358/dsh-web-studyhub",
+    "rrf_score": 0.131720430108,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-56b7f25803c6d879",
+     "md_cap512-8f0bdb87b920fa73",
+     "md_cap512-009d2f4b3c33ad86"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "ChenYichener/dsh-translate",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-edc45eaa3fcde66a",
+     "md_cap512-520510f464647b77",
+     "md_cap512-e2672d76ca08ece2"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Li-Evan/BloomTutor",
+    "rrf_score": 0.116515837104,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e002c7644d4036d2",
+     "md_cap512-59320949236eed67",
+     "md_cap512-9f83748fe1b42fa1"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "pricklywiggles/dsh-circuit-breaker",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6d2b0a920a34ce1f"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "TellToday/dsh-narrative-voice",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8d8f2f008c3e154b",
+     "md_cap512-4b9f89b2657ee90b"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Kaiji-Z/dsh-plugin-lookatstudy",
+    "rrf_score": 0.105909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-764033175e4e01ef",
+     "md_cap512-cb8202559bc21f63",
+     "md_cap512-8cda080095dea6a6"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Adolanium/dsh-peak-hours",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-28357db5685aded4"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "bocchii-the-code/dsh-nerd-mode",
+    "rrf_score": 0.090801886792,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0d71829bc7a195b2",
+     "md_cap512-137b700d07f96dd4",
+     "md_cap512-6952a21e9320acd9"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "SenmuuuuW/dsh-diagnostic-tutor",
+   "chunk_id": "md_cap512-50dbd99b3b7fe714",
+   "heading_path": "Universal Diagnostic Tutor for DeepSeek Harness > Status",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/SenmuuuuW/dsh-diagnostic-tutor/blob/HEAD/README.md#status",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "dd0ca24d3b4d3018b592aceadb62f370ea88adca9754265a6023f9d94208baa2",
+   "readme_path": "README.md",
+   "quote": "`v0.8.0` (development, **not published**) adds the first conservative production\nDynamic Lesson playback surface: an additive `scene` block, a bounded\napproved-scene player inside existing Study, presentation-only scene progress, and\na default-off feature flag. Only scenes in the code-reviewed approved registry\ncan render; AI-generated scenes are **not** approved and the generation pipeline\nremains research-only. See\n[`docs/planning/V0.8.0-SCENE-ENGINE.md`](docs/planning/V0.8.0-SCENE-ENGINE.md).\n\nEnable playback explicitly:\n`DSH_DIAGNOSTIC_TUTOR_DYNAMIC_SCENES=1`. It defaults to off; when off an existing\nscene block shows its static fallback and the model cannot write new scene blocks.\n\n`v0.6.0` (development, not published) adds one-block incremental lesson writes,\nlocal PDF text extraction with page citations, local PNG/JPEG/WebP course image\nassets, an `image` lesson block, and a clarified interaction/evidence contract.\nPDF extraction is text-only: scanned pages are not OCRed, and the model does not\nreceive image pixels through the image block.\n\nInstall it with\n`dsh plugin --profile web add dsh-diagnostic-tutor@1.1.0` — no clone, no\n`pnpm install`, no build step.\n\nAlso install the teaching Skill in the workspace where you use DSH:\n\n```bash\nmkdir -p .agents/skills\ngit clone https://github.com/SenmuuuuW/universal-diagnostic-tutor-skill /tmp/udt-skill\ncp -R /tmp/udt-skill/skills/universal-diagnostic-tutor .agents/skills/\n```\n\nCheck the installation with\n`npx -y -p dsh-diagnostic-tutor@1.1.0 dsh-diagnostic-tutor-doctor` or `pnpm doctor` in a checkout. A missing Skill is reported explicitly; the\nruntime still loads but the Tutor cannot write lessons. A checkout can be installed instead (see\n[Installing a checkout](#installing-a-checkout-instead-of-the-package)).\n\n",
+   "full_chars": 1791,
+   "sent_chars": 1791,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "orchivo/dsh-conversation-tree",
+   "chunk_id": "md_cap512-f1a0f101ef13731c",
+   "heading_path": "Conversation Tree (dsh-conversation-tree) > FAQ",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/orchivo/dsh-conversation-tree/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "bb7f4ba772be18c435e11b5a39e8a2b1dd457a5548e0a7b171e9d98386b36a72",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**Does it replace DSH's own conversation list?** No. It adds a band on the left; everything the product renders stays where it was.\n\n**Do I lose my tree if I uninstall?** No — the document lives in `$DSH_HOME/conversation-map/map.json` and is not deleted.\n\n**Does it work in a browser-only / CLI environment?** When the Host half is unavailable the plugin degrades to a browser-local mode and shows «Local mode» in the band.\n\n**Can it touch my files or run commands?** No. The tools only read/write the conversation tree document; there is no shell or filesystem access in the tools.\n\n**Where is the source?** <https://github.com/orchivo/dsh-conversation-tree>. Published to npm prebuilt; building from source needs a DSH source checkout because the project carries no npm dependencies (the bundler and type declarations are borrowed from that checkout).\n\n## License\n\nMIT, see [LICENSE](LICENSE).\n",
+   "full_chars": 905,
+   "sent_chars": 905,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "EricWang1358/dsh-web-studyhub",
+   "chunk_id": "md_cap512-56b7f25803c6d879",
+   "heading_path": "StudyHub",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/EricWang1358/dsh-web-studyhub/blob/c58cc7c69f15beb5d25780b02b40742f111482d5/README.md#studyhub",
+   "citation_status": "pinned_commit",
+   "commit_sha": "c58cc7c69f15beb5d25780b02b40742f111482d5",
+   "readme_sha256": "5c093fda3ca20835b65c8a98d803d507ec605238f9bc617111d184c430b35da9",
+   "readme_path": "README.md",
+   "quote": "# StudyHub\n\nEnglish · [简体中文](README.zh-CN.md)\n\nTurn your lecture slides into questions that each link back to their page; finish a round and see yourself getting it.\n\nFree and open source, your materials stay on your computer; pick your own model and pay for what you use.\n\nStudyHub is a plugin for [DeepSeek Harness (DSH)](https://www.deepseek.com/en/harness/), an AI agent app. DSH runs as a desktop app or as a web page served from your own computer, and StudyHub opens inside it.\n\n[Try the demo](https://daily-flashcard-demo.ziangw1358.chatgpt.site) · [Install guide](docs/install.md) · [Release 4.11.0](https://github.com/EricWang1358/dsh-web-studyhub/releases/tag/v4.11.0) · [Changelog](CHANGELOG.md)\n\nThe demo runs in your browser with sample questions, playable **Interactive Companions**, and prepared AI replies. It needs no install and no key, and your progress there stays in that browser.\n\n",
+   "full_chars": 903,
+   "sent_chars": 903,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "ChenYichener/dsh-translate",
+   "chunk_id": "md_cap512-edc45eaa3fcde66a",
+   "heading_path": "dsh-translate > How it works",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ChenYichener/dsh-translate/blob/8df3760ba0461daee2ca81404ec5248cdd2984bd/README.md#how-it-works",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8df3760ba0461daee2ca81404ec5248cdd2984bd",
+   "readme_sha256": "374668bcbee8a83e32dea26eac5af1309919a89af9ea7f5a334f6369912febe7",
+   "readme_path": "README.md",
+   "quote": ", `Sec-Fetch-Site: cross-site` and cross-origin `Origin` (DNS-rebinding / CSRF posture), and bounds request bodies and text fields.\n- **UI state.** Translation draft, current result and insight state, plus the tutor conversation, live in module-level stores so a sidebar switch does not lose them; user preferences are persisted in `localStorage`.\n\n## Data & privacy\n\n| What | Where it goes |\n| --- | --- |\n| Translation prompt, study notes and insight request | Sent to the model provider configured in DSH. |\n| Tutor questions and context | Sent to the model provider configured in DSH. |\n| Text you read aloud with an **online** voice | Sent to the **Microsoft Edge TTS endpoint**. |\n| Text read with the local voice | Stays on the machine (macOS `say`). |\n| History | `~/.dsh/dsh-translate/history.json` (last 500 records). |\n| History backups | `~/.dsh/dsh-translate/history.YYYY-MM-DD.bak.json` (up to 7). |\n| Read-aloud environment | `~/.dsh/dsh-translate/tts-venv/` — a plugin-private Python venv. |\n| Audio cache | `~/.dsh/dsh-translate/tts-cache/` — MP3/WAV keyed by engine + text + voice + speed. |\n| UI preferences | Browser `localStorage`, key `dsh-translate/prefs/v1`. |\n\nThe plugin has no telemetry, no analytics, no accounts and no API keys of its own. Tutor conversations are memory-only. Delete `tts-venv` and `tts-cache` to reset read-aloud (the next use prepares the venv again). Because the Edge voice is used by default, read-aloud text leaves the machine unless you stay on the local/browser voice (for example while offline).\n\nA saved record looks like this (abridged):\n\n",
+   "full_chars": 1595,
+   "sent_chars": 1595,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Li-Evan/BloomTutor",
+   "chunk_id": "md_cap512-e002c7644d4036d2",
+   "heading_path": "(preamble)",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Li-Evan/BloomTutor/blob/HEAD/README.md",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d63710a4e914b2aa7b578b4fc27fc98ab2a82fd8b6c4744844f800b835cc4e04",
+   "readme_path": "README.md",
+   "quote": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/logo-dark.svg\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/logo.svg\">\n    \n  </picture>\n</p>\n\n<p align=\"center\">\n  <strong>Hire a private AI tutor for anything you want to learn.</strong>\n</p>\n\n<p align=\"center\">\n  <em>Your AI reads how you actually learn — and teaches the next lesson just for you.<br>Built on Bloom's 2-Sigma research: 1-on-1 tutoring = top 2%.</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Li-Evan/BloomTutor/stargazers\"></a>\n  <a href=\"LICENSE\"></a>\n  \n  \n  \n  \n  \n</p>\n\n<p align=\"center\">\n  <a href=\"https://bloomtutor.app\"><strong>🌐 Website</strong></a> · <a href=\"./README.zh.md\">Chinese</a> · English\n</p>\n\n<p align=\"center\">\n  <a href=\"https://bloomtutor.app\"></a>\n</p>\n\nIn 1984, educational psychologist Benjamin Bloom discovered that students receiving **one-on-one tutoring** scored **2 standard deviations (+2σ)** above the classroom average — jumping to the **top 2%**. Bloom called this the \"2 Sigma Problem\": the effect is proven, but personal tutors don't scale.\n\n**Bloom solves this with AI.** It generates a structured syllabus, delivers lessons one at a time, reads your annotations and feedback, then tailors the next lesson to your exact understanding level — just like a real tutor would.\n\n## Two Ways to Use\n\n| Mode | Setup | Best for |\n|------|-------|----------|\n| **CLI** | Claude Code (or DeepSeek Harness) + terminal | Power users who like Markdown editors |\n| **Web** | Browser (Next.js + FastAPI), self-hosted | Visual learners, your own materials and PDFs |\n\nBoth follow the same flow: **syllabus → lesson → annotate → feedback → next lesson → evaluation → summary**.\n\n",
+   "full_chars": 1749,
+   "sent_chars": 1749,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 23,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 23,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1812,
+  "prompt_tokens": 2454,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-6d2b0a920a34ce1f",
+   "repo": "pricklywiggles/dsh-circuit-breaker",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8d8f2f008c3e154b",
+   "repo": "TellToday/dsh-narrative-voice",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-764033175e4e01ef",
+   "repo": "Kaiji-Z/dsh-plugin-lookatstudy",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-28357db5685aded4",
+   "repo": "Adolanium/dsh-peak-hours",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0d71829bc7a195b2",
+   "repo": "bocchii-the-code/dsh-nerd-mode",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-615efcaa7c742abf",
+   "repo": "SenmuuuuW/dsh-diagnostic-tutor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8f0bdb87b920fa73",
+   "repo": "EricWang1358/dsh-web-studyhub",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] SenmuuuuW/dsh-diagnostic-tutor — Universal Diagnostic Tutor for DeepSeek Harness > Status\n`v0.8.0` (development, **not published**) adds the first conservative production\nDynamic Lesson playback surface: an additive `scene` block, a bounded\napproved-scene player inside existing Study, presentation-only scene progress, and\na default-off feature flag. Only scenes in the code-reviewed approved registry\ncan render; AI-generated scenes are **not** approved and the generation pipeline\nremains research-only. See\n[`docs/planning/V0.8.0-SCENE-ENGINE.md`](docs/planning/V0.8.0-SCENE-ENGINE.md).\n\nEnable playback explicitly:\n`DSH_DIAGNOSTIC_TUTOR_DYNAMIC_SCENES=1`. It defaults to off; when off an existing\nscene block shows its static fallback and the model cannot write new scene blocks.\n\n`v0.6.0` (development, not published) adds one-block incremental lesson writes,\nlocal PDF text extraction with page citations, local PNG/JPEG/WebP course image\nassets, an `image` lesson block, and a clarified interaction/evidence contract.\nPDF extraction is text-only: scanned pages are not OCRed, and the model does not\nreceive image pixels through the image block.\n\nInstall it with\n`dsh plugin --profile web add dsh-diagnostic-tutor@1.1.0` — no clone, no\n`pnpm install`, no build step.\n\nAlso install the teaching Skill in the workspace where you use DSH:\n\n```bash\nmkdir -p .agents/skills\ngit clone https://github.com/SenmuuuuW/universal-diagnostic-tutor-skill /tmp/udt-skill\ncp -R /tmp/udt-skill/skills/universal-diagnostic-tutor .agents/skills/\n```\n\nCheck the installation with\n`npx -y -p dsh-diagnostic-tutor@1.1.0 dsh-diagnostic-tutor-doctor` or `pnpm doctor` in a checkout. A missing Skill is reported explicitly; the\nruntime still loads but the Tutor cannot write lessons. A checkout can be installed instead (see\n[Installing a checkout](#installing-a-checkout-instead-of-the-package)).\n\n\n\n[2] orchivo/dsh-conversation-tree — Conversation Tree (dsh-conversation-tree) > FAQ\n## FAQ\n\n**Does it replace DSH's own conversation list?** No. It adds a band on the left; everything the product renders stays where it was.\n\n**Do I lose my tree if I uninstall?** No — the document lives in `$DSH_HOME/conversation-map/map.json` and is not deleted.\n\n**Does it work in a browser-only / CLI environment?** When the Host half is unavailable the plugin degrades to a browser-local mode and shows «Local mode» in the band.\n\n**Can it touch my files or run commands?** No. The tools only read/write the conversation tree document; there is no shell or filesystem access in the tools.\n\n**Where is the source?** <https://github.com/orchivo/dsh-conversation-tree>. Published to npm prebuilt; building from source needs a DSH source checkout because the project carries no npm dependencies (the bundler and type declarations are borrowed from that checkout).\n\n## License\n\nMIT, see [LICENSE](LICENSE).\n\n\n[3] EricWang1358/dsh-web-studyhub — StudyHub\n# StudyHub\n\nEnglish · [简体中文](README.zh-CN.md)\n\nTurn your lecture slides into questions that each link back to their page; finish a round and see yourself getting it.\n\nFree and open source, your materials stay on your computer; pick your own model and pay for what you use.\n\nStudyHub is a plugin for [DeepSeek Harness (DSH)](https://www.deepseek.com/en/harness/), an AI agent app. DSH runs as a desktop app or as a web page served from your own computer, and StudyHub opens inside it.\n\n[Try the demo](https://daily-flashcard-demo.ziangw1358.chatgpt.site) · [Install guide](docs/install.md) · [Release 4.11.0](https://github.com/EricWang1358/dsh-web-studyhub/releases/tag/v4.11.0) · [Changelog](CHANGELOG.md)\n\nThe demo runs in your browser with sample questions, playable **Interactive Companions**, and prepared AI replies. It needs no install and no key, and your progress there stays in that browser.\n\n\n\n[4] ChenYichener/dsh-translate — dsh-translate > How it works\n, `Sec-Fetch-Site: cross-site` and cross-origin `Origin` (DNS-rebinding / CSRF posture), and bounds request bodies and text fields.\n- **UI state.** Translation draft, current result and insight state, plus the tutor conversation, live in module-level stores so a sidebar switch does not lose them; user preferences are persisted in `localStorage`.\n\n## Data & privacy\n\n| What | Where it goes |\n| --- | --- |\n| Translation prompt, study notes and insight request | Sent to the model provider configured in DSH. |\n| Tutor questions and context | Sent to the model provider configured in DSH. |\n| Text you read aloud with an **online** voice | Sent to the **Microsoft Edge TTS endpoint**. |\n| Text read with the local voice | Stays on the machine (macOS `say`). |\n| History | `~/.dsh/dsh-translate/history.json` (last 500 records). |\n| History backups | `~/.dsh/dsh-translate/history.YYYY-MM-DD.bak.json` (up to 7). |\n| Read-aloud environment | `~/.dsh/dsh-translate/tts-venv/` — a plugin-private Python venv. |\n| Audio cache | `~/.dsh/dsh-translate/tts-cache/` — MP3/WAV keyed by engine + text + voice + speed. |\n| UI preferences | Browser `localStorage`, key `dsh-translate/prefs/v1`. |\n\nThe plugin has no telemetry, no analytics, no accounts and no API keys of its own. Tutor conversations are memory-only. Delete `tts-venv` and `tts-cache` to reset read-aloud (the next use prepares the venv again). Because the Edge voice is used by default, read-aloud text leaves the machine unless you stay on the local/browser voice (for example while offline).\n\nA saved record looks like this (abridged):\n\n\n\n[5] Li-Evan/BloomTutor — (preamble)\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/logo-dark.svg\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/logo.svg\">\n    \n  </picture>\n</p>\n\n<p align=\"center\">\n  <strong>Hire a private AI tutor for anything you want to learn.</strong>\n</p>\n\n<p align=\"center\">\n  <em>Your AI reads how you actually learn — and teaches the next lesson just for you.<br>Built on Bloom's 2-Sigma research: 1-on-1 tutoring = top 2%.</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Li-Evan/BloomTutor/stargazers\"></a>\n  <a href=\"LICENSE\"></a>\n  \n  \n  \n  \n  \n</p>\n\n<p align=\"center\">\n  <a href=\"https://bloomtutor.app\"><strong>🌐 Website</strong></a> · <a href=\"./README.zh.md\">Chinese</a> · English\n</p>\n\n<p align=\"center\">\n  <a href=\"https://bloomtutor.app\"></a>\n</p>\n\nIn 1984, educational psychologist Benjamin Bloom discovered that students receiving **one-on-one tutoring** scored **2 standard deviations (+2σ)** above the classroom average — jumping to the **top 2%**. Bloom called this the \"2 Sigma Problem\": the effect is proven, but personal tutors don't scale.\n\n**Bloom solves this with AI.** It generates a structured syllabus, delivers lessons one at a time, reads your annotations and feedback, then tailors the next lesson to your exact understanding level — just like a real tutor would.\n\n## Two Ways to Use\n\n| Mode | Setup | Best for |\n|------|-------|----------|\n| **CLI** | Claude Code (or DeepSeek Harness) + terminal | Power users who like Markdown editors |\n| **Web** | Browser (Next.js + FastAPI), self-hosted | Visual learners, your own materials and PDFs |\n\nBoth follow the same flow: **syllabus → lesson → annotate → feedback → next lesson → evaluation → summary**.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Is there a study tutor I can host myself, where my notes and progress stay in my own database and there are no accounts or billing to think about?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2454
+ },
+ "generation": {
+  "text": "Yes, **StudyHub** ([EricWang1358/dsh-web-studyhub]) allows you to host yourself with your materials staying on your computer, no accounts, and no billing required [3]. It turns lecture slides into questions linked to their pages and lets you review your performance after each round.\n\n**BloomTutor** ([Li-Evan/BloomTutor]) also offers a self-hosted **Web** mode using Next.js and FastAPI where your own materials and PDFs are used, and it tailors lessons based on your annotations and feedback [5].\n\n**dsh-translate** ([ChenYichener/dsh-translate]) is a plugin that runs inside DSH and keeps your history locally in `~/.dsh/dsh-translate/history.json` and backups in `~/.dsh/dsh-translate/history.YYYY-MM-DD.bak.json`, with no telemetry, analytics, accounts, or API keys of its own [4].\n\n**dsh-diagnostic-tutor** ([SenmuuuuW/dsh-diagnostic-tutor]) requires installing a Skill in the workspace (cloning from `https://github.com/SenmuuuuW/universal-diagnostic-tutor-skill`) and does not explicitly state that it keeps all progress in a local database without any accounts or billing, though it is a plugin for DSH [",
+  "raw_text": "Yes, **StudyHub** ([EricWang1358/dsh-web-studyhub]) allows you to host yourself with your materials staying on your computer, no accounts, and no billing required [3]. It turns lecture slides into questions linked to their pages and lets you review your performance after each round.\n\n**BloomTutor** ([Li-Evan/BloomTutor]) also offers a self-hosted **Web** mode using Next.js and FastAPI where your own materials and PDFs are used, and it tailors lessons based on your annotations and feedback [5].\n\n**dsh-translate** ([ChenYichener/dsh-translate]) is a plugin that runs inside DSH and keeps your history locally in `~/.dsh/dsh-translate/history.json` and backups in `~/.dsh/dsh-translate/history.YYYY-MM-DD.bak.json`, with no telemetry, analytics, accounts, or API keys of its own [4].\n\n**dsh-diagnostic-tutor** ([SenmuuuuW/dsh-diagnostic-tutor]) requires installing a Skill in the workspace (cloning from `https://github.com/SenmuuuuW/universal-diagnostic-tutor-skill`) and does not explicitly state that it keeps all progress in a local database without any accounts or billing, though it is a plugin for DSH [",
+  "thinking": "",
+  "prompt_tokens": 2454,
+  "completion_tokens": 280,
+  "ttft_ms": 1110.65,
+  "generation_ms": 26337.68,
+  "decode_ms": 25227.03,
+  "tokens_per_sec": 11.1,
+  "tokens_per_sec_incl_prefill": 10.63,
+  "finish_reason": "length"
+ },
+ "answer": "Yes, **StudyHub** ([EricWang1358/dsh-web-studyhub]) allows you to host yourself with your materials staying on your computer, no accounts, and no billing required [3]. It turns lecture slides into questions linked to their pages and lets you review your performance after each round.\n\n**BloomTutor** ([Li-Evan/BloomTutor]) also offers a self-hosted **Web** mode using Next.js and FastAPI where your own materials and PDFs are used, and it tailors lessons based on your annotations and feedback [5].\n\n**dsh-translate** ([ChenYichener/dsh-translate]) is a plugin that runs inside DSH and keeps your history locally in `~/.dsh/dsh-translate/history.json` and backups in `~/.dsh/dsh-translate/history.YYYY-MM-DD.bak.json`, with no telemetry, analytics, accounts, or API keys of its own [4].\n\n**dsh-diagnostic-tutor** ([SenmuuuuW/dsh-diagnostic-tutor]) requires installing a Skill in the workspace (cloning from `https://github.com/SenmuuuuW/universal-diagnostic-tutor-skill`) and does not explicitly state that it keeps all progress in a local database without any accounts or billing, though it is a plugin for DSH [",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "SenmuuuuW/dsh-diagnostic-tutor",
+   "chunk_id": "md_cap512-50dbd99b3b7fe714",
+   "heading_path": "Universal Diagnostic Tutor for DeepSeek Harness > Status",
+   "url": "https://github.com/SenmuuuuW/dsh-diagnostic-tutor/blob/HEAD/README.md#status",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "orchivo/dsh-conversation-tree",
+   "chunk_id": "md_cap512-f1a0f101ef13731c",
+   "heading_path": "Conversation Tree (dsh-conversation-tree) > FAQ",
+   "url": "https://github.com/orchivo/dsh-conversation-tree/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "EricWang1358/dsh-web-studyhub",
+   "chunk_id": "md_cap512-56b7f25803c6d879",
+   "heading_path": "StudyHub",
+   "url": "https://github.com/EricWang1358/dsh-web-studyhub/blob/c58cc7c69f15beb5d25780b02b40742f111482d5/README.md#studyhub",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "ChenYichener/dsh-translate",
+   "chunk_id": "md_cap512-edc45eaa3fcde66a",
+   "heading_path": "dsh-translate > How it works",
+   "url": "https://github.com/ChenYichener/dsh-translate/blob/8df3760ba0461daee2ca81404ec5248cdd2984bd/README.md#how-it-works",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "Li-Evan/BloomTutor",
+   "chunk_id": "md_cap512-e002c7644d4036d2",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/Li-Evan/BloomTutor/blob/HEAD/README.md",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "EricWang1358/dsh-web-studyhub",
+    "chunk_id": "md_cap512-56b7f25803c6d879",
+    "heading_path": "StudyHub",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/EricWang1358/dsh-web-studyhub/blob/c58cc7c69f15beb5d25780b02b40742f111482d5/README.md#studyhub"
+   },
+   {
+    "number": 5,
+    "repo": "Li-Evan/BloomTutor",
+    "chunk_id": "md_cap512-e002c7644d4036d2",
+    "heading_path": "(preamble)",
+    "citation_status": "head_only",
+    "url": "https://github.com/Li-Evan/BloomTutor/blob/HEAD/README.md"
+   },
+   {
+    "number": 4,
+    "repo": "ChenYichener/dsh-translate",
+    "chunk_id": "md_cap512-edc45eaa3fcde66a",
+    "heading_path": "dsh-translate > How it works",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/ChenYichener/dsh-translate/blob/8df3760ba0461daee2ca81404ec5248cdd2984bd/README.md#how-it-works"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2
+  ],
+  "uncited_claims": [
+   "It turns lecture slides into questions linked to their pages and lets you review your performance after each round.",
+   "**dsh-diagnostic-tutor** ([SenmuuuuW/dsh-diagnostic-tutor]) requires installing a Skill in the workspace (cloning from `https://github.com/SenmuuuuW/universal-diagnostic-tutor-skill`) and does not explicitly state that it keeps all progress"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 87.945,
+  "evidence_ms": 62.39,
+  "generation_ms": 26337.68,
+  "ttft_ms": 1110.65,
+  "end_to_end_ms": 26488.01,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:36:12Z",
+   "generation_ms": 26342.99,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:36:12Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:36:12Z"
+ }
+}

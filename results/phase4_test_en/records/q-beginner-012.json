@@ -1,0 +1,493 @@
+{
+ "question_id": "q-beginner-012",
+ "task_type": null,
+ "subtype": null,
+ "question": "The machine I'm working on has no internet access, and I need the agent to pull text from PDFs inside the project folder. It must not upload anything or read paths outside the repo.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 93.38,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.574,
+    "encode_ms": 0.0,
+    "search_ms": 9.075
+   },
+   "dense": {
+    "retrieve_ms": 81.487,
+    "encode_ms": 59.412,
+    "search_ms": 22.115
+   },
+   "fusion_ms": 0.427,
+   "evidence_ms": 0.203,
+   "total_ms": 93.287
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "slder/local-knowledge-base",
+    "rrf_score": 0.177631578947,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e43d34f1ea6eca87",
+     "md_cap512-a5f427045588f2a8",
+     "md_cap512-2f0fa7c3f912c58c"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "khglobal/dsh-nocco",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f83ae2b0df4b5eee"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "alitrack/dsh-wechat-article",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-665b7d28f9b364b4"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Li-Evan/BloomTutor",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6a9eab76fb8e65ab"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "daoyan2142/dsh-repot",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f2acea47a95ac296"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "hasan-aghayev/dsh-pet-companion",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fbbbabc1d98de3ad"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "peanutcd2005/dsh-plugin-pdf-text",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1c32859bf16d8571",
+     "md_cap512-c089d441f7611e62",
+     "md_cap512-fa8abfbf1e249bd1"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "MYSTERY2019/dsh-skills-symlink",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7839caee20c24a73",
+     "md_cap512-d5c1a676378884f5",
+     "md_cap512-e1343a425ebdad1f"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "ralfsqual/dsh-pdf-reader",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-86e10548a92dc68f",
+     "md_cap512-25688cdfc8d35d94"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "MFJip612/dsh-remote-wsl",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4c3f2997dce2e76e"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "slder/local-knowledge-base",
+   "chunk_id": "md_cap512-e43d34f1ea6eca87",
+   "heading_path": "local-knowledge-base > Features",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/slder/local-knowledge-base/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7ecf2c43242a13081fd94b4d10201a4ea223cd7fec28633e199da41b6f0b0c9d",
+   "readme_path": "README.md",
+   "quote": "## Features\n\n- **Drag-and-drop import** — drop one or many files anywhere on the knowledge-base page. Large PDFs stream to the Host instead of being read into browser memory.\n- **PDF text extraction** — uses `pdfjs-dist`; the extracted text is cached under `%DSH_HOME%\\knowledge-base-cache`, so later searches are fast.\n- **Per-file RAG** — every searchable file has a `RAG` toggle. RAG files use local TF-IDF vector cosine retrieval; non-RAG files use BM25 keyword retrieval. Results are merged and tagged `[RAG]` or `[keyword]`.\n- **Agent tool** — registers `knowledge_base` with `list`, `search`, `read`, `add`, `import`, and `delete` actions. Search results include `path`, line range, snippet, and retrieval mode.\n- **Dedicated agent mode** — the bundle also installs the **知识库问答 / Knowledge Q&A** Agent Preset. In that mode the agent must search the library first, cite `path:startLine-endLine`, and must not invent an answer when nothing matches.\n- **Persistent folder** — documents stay in the configured folder between sessions; there is no need to re-import them each time.\n- **Live updates** — the directory is rescanned on every call; files added, edited, or deleted are reflected on the next search.\n- **Preview keeps format** — PDFs are served as the original file through a range-capable `/raw` route and rendered by the browser's PDF viewer; Markdown is rendered with headings, lists, code blocks, and links, with a source toggle.\n- **Custom directory** — change the folder from the management page; the choice is saved under `%DSH_HOME%\\knowledge-base-settings.json`. `DSH_KB_DIR` or the plugin row's `config.directory` takes precedence.\n- **Local only** — no cloud embedding service, no file upload to a third party. The Host reads files from disk.\n\n## Use\n\n",
+   "full_chars": 1776,
+   "sent_chars": 1776,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "khglobal/dsh-nocco",
+   "chunk_id": "md_cap512-f83ae2b0df4b5eee",
+   "heading_path": "Nocco: Web application developer workbench > Permissions",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/khglobal/dsh-nocco/blob/HEAD/README.md#permissions",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "29970fdf566a23aafe72f3ed9a7400c5cac6d72435b77ace205a2ce097b4067b",
+   "readme_path": "README.md",
+   "quote": "## Permissions\n\nNocco's tools work within the permissions of the session that calls them, the\nsame ones DSH applies to its own file and shell tools.\n\n- **Where files are written.** An app is created, checkpointed and given\n  imported rows only where the session may write. In DSH's workspace mode that\n  is the session's working directory and the folders DSH has granted it. A path\n  that reaches outside through a link is judged by where it leads.\n- **Programs.** Installing dependencies, the dev server, the database schema\n  step and checkpoints run inside DSH's process sandbox, limited to the same\n  place. The app's own code therefore cannot write outside its folder while it\n  is being previewed.\n- **Asking first.** Anything outside those limits needs your approval in DSH\n  for that one call, and the approval covers that one folder. This includes a\n  read-only session, and a machine where DSH cannot confine programs. When\n  approval is refused or cannot be asked for, nothing is written or started.\n- **Full access.** A session you have set to full access is not restricted, as\n  with DSH's own tools.\n\nReading a file you ask to import follows DSH, which lets a session read files\nanywhere on the machine.\n\n## Privacy\n\nSuggestions are generated by sending the names of files and folders at the\ntop of your workspaces, and the titles of recent sessions, to the model you\nhave configured in DSH. File contents are not read for suggestions. Enhance\nprompt sends the request you typed to the same model. Voice input is\ntranscribed by DSH's own speech service on your machine. A file you attach on the Nocco page is copied to a folder under your\nsystem's temporary directory so the agent can read it. A file\nyou ask the agent to import is read on your machine; what the model sees of\nit is described above. Nothing is sent anywhere else.\n\n## Limits\n\nProcess confinement has been tested on macOS. On Windows and Linux it relies on DSH's sandbox for those systems and has not been tested with Nocco.\n\nNo deploy or export. The generated app is ordinary code running a local dev\nserver bound to 127.0.0.1. Its writes are confined as described under\nPermissions; its network access is not restricted.\n\n",
+   "full_chars": 2204,
+   "sent_chars": 2204,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "alitrack/dsh-wechat-article",
+   "chunk_id": "md_cap512-665b7d28f9b364b4",
+   "heading_path": "dsh-wechat-article > Security model",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/alitrack/dsh-wechat-article/blob/5895428d33dcba48c58fcfe46b089b4e51b7373c/README.md#security-model",
+   "citation_status": "pinned_commit",
+   "commit_sha": "5895428d33dcba48c58fcfe46b089b4e51b7373c",
+   "readme_sha256": "f772560d98c6d99f555356f0f39a654b33593c6346b283afa6f47b1f8e82d06c",
+   "readme_path": "README.md",
+   "quote": "## Security model\n\n- **Workspace confinement.** Every path is absolute and must resolve inside the calling session's workspace (`exec.agent.session.header.cwd`). `..` traversal, symlinks pointing outside, absolute paths outside the root, directories and missing files are rejected with distinct error codes.\n- **No publish path.** Only `draft/add` and `draft/get` are implemented; `freepublish` is not.\n- **Idempotent pushes.** The same title+content hash is pushed once per workspace — a retrying agent cannot flood the draft box. State lives in `<workspace>/.dsh-wechat/state.json` (0600) and is capped at 200 entries.\n- **Deduplicated image uploads.** Content images are uploaded via `media/uploadimg` (they do not consume the permanent-material quota) and cached by the sha256 of their bytes, so re-pushing a revised draft does not re-upload unchanged figures. Missing or unresolvable image paths are reported as warnings, never silently dropped.\n- **Rate limiting.** Consecutive pushes are spaced by at least 2s, and the plugin never retries in a loop on `45009`.\n- **Read-back verification.** A 200 from `draft/add` means \"accepted\", not \"correct\". The plugin immediately fetches the draft and compares the title and the visible text length (5% tolerance, because WeChat rewrites HTML); `readback_ok` is `false` with a warning whenever they disagree. It never reports success it has not seen.\n- **Secret hygiene.** Error text is scrubbed of AppSecrets and access tokens before it reaches the model; the AppID is masked to `wx12***cd`.\n\n",
+   "full_chars": 1542,
+   "sent_chars": 1542,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Li-Evan/BloomTutor",
+   "chunk_id": "md_cap512-6a9eab76fb8e65ab",
+   "heading_path": "How It Works > Project files, web articles, PDF reading",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Li-Evan/BloomTutor/blob/HEAD/README.md#project-files-web-articles-pdf-reading",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d63710a4e914b2aa7b578b4fc27fc98ab2a82fd8b6c4744844f800b835cc4e04",
+   "readme_path": "README.md",
+   "quote": "### Project files, web articles, PDF reading\n\n```\nUpload files / a folder / a link / PDFs → each one becomes a page (no outline)\n                        ↓\n        Read → highlight and ask, or ask about the whole page → mark as read, archive\n                        ↓\n        What you read feeds the knowledge map and next-step suggestions\n```\n\n## Features\n\n**Ways to start a course**\n- **Topic** — describe what you want to learn; Bloom asks a few clarifying questions about your goal, then designs an outline at the depth you pick (simple / standard / deep)\n- **Your materials** — upload PDFs, Word, PowerPoint, Excel, EPUB, Markdown or text (or a ZIP); Bloom reads everything into a knowledge pack and grounds the outline and lessons in it, with source citations\n- **Project files** — upload files or a whole folder; each file becomes a page you can read and ask about, no outline needed\n- **Web articles** — paste a link to import the article text and images, or use the [browser clipper](./extension/) to save the page you are reading\n- **PDF reading** (experimental) — a vision model turns each PDF page into reflowable Markdown with formulas, tables and figures, next to the original PDF\n\n**Learning**\n- **Outline first** — review the outline before lesson 1; edit it or tell Bloom how to change it\n- **Adaptive lessons** — each lesson reviews your answers to the last one's questions, answers what you highlighted, and follows your feedback (shorter, more examples, slower…); the last lesson is an evaluation, then a course summary\n- **Highlight Q&A** — select any passage (also inside PDFs) to ask; keep asking follow-ups in the same thread; mark passages without asking\n- **Ask this lesson** — a chat about the whole lesson or file, no selection needed\n- **Selection translation** — translate a passage into the interface language, with what it means in context and the word roots of a term\n- **Teaching style** — presets (concise, analogy, rigorous…) or your own instructions, for every course\n- **Reading comfort** — table of contents, reading time, text size, fonts, light / dark theme, Chinese / English interface\n\n",
+   "full_chars": 2128,
+   "sent_chars": 2128,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 17,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 17,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1783,
+  "prompt_tokens": 2413,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-f2acea47a95ac296",
+   "repo": "daoyan2142/dsh-repot",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-fbbbabc1d98de3ad",
+   "repo": "hasan-aghayev/dsh-pet-companion",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1c32859bf16d8571",
+   "repo": "peanutcd2005/dsh-plugin-pdf-text",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7839caee20c24a73",
+   "repo": "MYSTERY2019/dsh-skills-symlink",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-86e10548a92dc68f",
+   "repo": "ralfsqual/dsh-pdf-reader",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4c3f2997dce2e76e",
+   "repo": "MFJip612/dsh-remote-wsl",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a5f427045588f2a8",
+   "repo": "slder/local-knowledge-base",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c089d441f7611e62",
+   "repo": "peanutcd2005/dsh-plugin-pdf-text",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] slder/local-knowledge-base — local-knowledge-base > Features\n## Features\n\n- **Drag-and-drop import** — drop one or many files anywhere on the knowledge-base page. Large PDFs stream to the Host instead of being read into browser memory.\n- **PDF text extraction** — uses `pdfjs-dist`; the extracted text is cached under `%DSH_HOME%\\knowledge-base-cache`, so later searches are fast.\n- **Per-file RAG** — every searchable file has a `RAG` toggle. RAG files use local TF-IDF vector cosine retrieval; non-RAG files use BM25 keyword retrieval. Results are merged and tagged `[RAG]` or `[keyword]`.\n- **Agent tool** — registers `knowledge_base` with `list`, `search`, `read`, `add`, `import`, and `delete` actions. Search results include `path`, line range, snippet, and retrieval mode.\n- **Dedicated agent mode** — the bundle also installs the **知识库问答 / Knowledge Q&A** Agent Preset. In that mode the agent must search the library first, cite `path:startLine-endLine`, and must not invent an answer when nothing matches.\n- **Persistent folder** — documents stay in the configured folder between sessions; there is no need to re-import them each time.\n- **Live updates** — the directory is rescanned on every call; files added, edited, or deleted are reflected on the next search.\n- **Preview keeps format** — PDFs are served as the original file through a range-capable `/raw` route and rendered by the browser's PDF viewer; Markdown is rendered with headings, lists, code blocks, and links, with a source toggle.\n- **Custom directory** — change the folder from the management page; the choice is saved under `%DSH_HOME%\\knowledge-base-settings.json`. `DSH_KB_DIR` or the plugin row's `config.directory` takes precedence.\n- **Local only** — no cloud embedding service, no file upload to a third party. The Host reads files from disk.\n\n## Use\n\n\n\n[2] khglobal/dsh-nocco — Nocco: Web application developer workbench > Permissions\n## Permissions\n\nNocco's tools work within the permissions of the session that calls them, the\nsame ones DSH applies to its own file and shell tools.\n\n- **Where files are written.** An app is created, checkpointed and given\n  imported rows only where the session may write. In DSH's workspace mode that\n  is the session's working directory and the folders DSH has granted it. A path\n  that reaches outside through a link is judged by where it leads.\n- **Programs.** Installing dependencies, the dev server, the database schema\n  step and checkpoints run inside DSH's process sandbox, limited to the same\n  place. The app's own code therefore cannot write outside its folder while it\n  is being previewed.\n- **Asking first.** Anything outside those limits needs your approval in DSH\n  for that one call, and the approval covers that one folder. This includes a\n  read-only session, and a machine where DSH cannot confine programs. When\n  approval is refused or cannot be asked for, nothing is written or started.\n- **Full access.** A session you have set to full access is not restricted, as\n  with DSH's own tools.\n\nReading a file you ask to import follows DSH, which lets a session read files\nanywhere on the machine.\n\n## Privacy\n\nSuggestions are generated by sending the names of files and folders at the\ntop of your workspaces, and the titles of recent sessions, to the model you\nhave configured in DSH. File contents are not read for suggestions. Enhance\nprompt sends the request you typed to the same model. Voice input is\ntranscribed by DSH's own speech service on your machine. A file you attach on the Nocco page is copied to a folder under your\nsystem's temporary directory so the agent can read it. A file\nyou ask the agent to import is read on your machine; what the model sees of\nit is described above. Nothing is sent anywhere else.\n\n## Limits\n\nProcess confinement has been tested on macOS. On Windows and Linux it relies on DSH's sandbox for those systems and has not been tested with Nocco.\n\nNo deploy or export. The generated app is ordinary code running a local dev\nserver bound to 127.0.0.1. Its writes are confined as described under\nPermissions; its network access is not restricted.\n\n\n\n[3] alitrack/dsh-wechat-article — dsh-wechat-article > Security model\n## Security model\n\n- **Workspace confinement.** Every path is absolute and must resolve inside the calling session's workspace (`exec.agent.session.header.cwd`). `..` traversal, symlinks pointing outside, absolute paths outside the root, directories and missing files are rejected with distinct error codes.\n- **No publish path.** Only `draft/add` and `draft/get` are implemented; `freepublish` is not.\n- **Idempotent pushes.** The same title+content hash is pushed once per workspace — a retrying agent cannot flood the draft box. State lives in `<workspace>/.dsh-wechat/state.json` (0600) and is capped at 200 entries.\n- **Deduplicated image uploads.** Content images are uploaded via `media/uploadimg` (they do not consume the permanent-material quota) and cached by the sha256 of their bytes, so re-pushing a revised draft does not re-upload unchanged figures. Missing or unresolvable image paths are reported as warnings, never silently dropped.\n- **Rate limiting.** Consecutive pushes are spaced by at least 2s, and the plugin never retries in a loop on `45009`.\n- **Read-back verification.** A 200 from `draft/add` means \"accepted\", not \"correct\". The plugin immediately fetches the draft and compares the title and the visible text length (5% tolerance, because WeChat rewrites HTML); `readback_ok` is `false` with a warning whenever they disagree. It never reports success it has not seen.\n- **Secret hygiene.** Error text is scrubbed of AppSecrets and access tokens before it reaches the model; the AppID is masked to `wx12***cd`.\n\n\n\n[4] Li-Evan/BloomTutor — How It Works > Project files, web articles, PDF reading\n### Project files, web articles, PDF reading\n\n```\nUpload files / a folder / a link / PDFs → each one becomes a page (no outline)\n                        ↓\n        Read → highlight and ask, or ask about the whole page → mark as read, archive\n                        ↓\n        What you read feeds the knowledge map and next-step suggestions\n```\n\n## Features\n\n**Ways to start a course**\n- **Topic** — describe what you want to learn; Bloom asks a few clarifying questions about your goal, then designs an outline at the depth you pick (simple / standard / deep)\n- **Your materials** — upload PDFs, Word, PowerPoint, Excel, EPUB, Markdown or text (or a ZIP); Bloom reads everything into a knowledge pack and grounds the outline and lessons in it, with source citations\n- **Project files** — upload files or a whole folder; each file becomes a page you can read and ask about, no outline needed\n- **Web articles** — paste a link to import the article text and images, or use the [browser clipper](./extension/) to save the page you are reading\n- **PDF reading** (experimental) — a vision model turns each PDF page into reflowable Markdown with formulas, tables and figures, next to the original PDF\n\n**Learning**\n- **Outline first** — review the outline before lesson 1; edit it or tell Bloom how to change it\n- **Adaptive lessons** — each lesson reviews your answers to the last one's questions, answers what you highlighted, and follows your feedback (shorter, more examples, slower…); the last lesson is an evaluation, then a course summary\n- **Highlight Q&A** — select any passage (also inside PDFs) to ask; keep asking follow-ups in the same thread; mark passages without asking\n- **Ask this lesson** — a chat about the whole lesson or file, no selection needed\n- **Selection translation** — translate a passage into the interface language, with what it means in context and the word roots of a term\n- **Teaching style** — presets (concise, analogy, rigorous…) or your own instructions, for every course\n- **Reading comfort** — table of contents, reading time, text size, fonts, light / dark theme, Chinese / English interface\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: The machine I'm working on has no internet access, and I need the agent to pull text from PDFs inside the project folder. It must not upload anything or read paths outside the repo.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2413
+ },
+ "generation": {
+  "text": "The **alice/dsh-foo** repository does not exist in the provided passages, so no capabilities, requirements, or configuration details can be attributed to it.\n\nThe **alice/dsh-kb** repository supports reading PDFs from a configured local directory but does not explicitly guarantee that it will not read paths outside the repo or that it operates without internet access, although it states it is \"Local only\" with no cloud embedding or third-party uploads [1]. It uses `pdfjs-dist` for text extraction and caches results locally [1].\n\nThe **alice/dsh-foo** repository is not mentioned in the passages, so its behavior cannot be compared or described.\n\nThe **alice/dsh-wechat-article** repository enforces strict workspace confinement where every path must resolve inside the calling session's workspace, rejecting `..` traversal, symlinks pointing outside, and absolute paths outside the root [3]. It does not mention PDF reading capabilities.\n\nThe **Li-Evan/BloomTutor** repository allows uploading PDFs, which become pages that can be read and asked about [4]. It does not explicitly state whether it reads paths outside the repo or requires internet access.\n\nBased on the provided passages, there is no explicit confirmation that any repository will strictly prevent reading paths outside the repo or operate without internet access for PDF text extraction.",
+  "raw_text": "The **alice/dsh-foo** repository does not exist in the provided passages, so no capabilities, requirements, or configuration details can be attributed to it.\n\nThe **alice/dsh-kb** repository supports reading PDFs from a configured local directory but does not explicitly guarantee that it will not read paths outside the repo or that it operates without internet access, although it states it is \"Local only\" with no cloud embedding or third-party uploads [1]. It uses `pdfjs-dist` for text extraction and caches results locally [1].\n\nThe **alice/dsh-foo** repository is not mentioned in the passages, so its behavior cannot be compared or described.\n\nThe **alice/dsh-wechat-article** repository enforces strict workspace confinement where every path must resolve inside the calling session's workspace, rejecting `..` traversal, symlinks pointing outside, and absolute paths outside the root [3]. It does not mention PDF reading capabilities.\n\nThe **Li-Evan/BloomTutor** repository allows uploading PDFs, which become pages that can be read and asked about [4]. It does not explicitly state whether it reads paths outside the repo or requires internet access.\n\nBased on the provided passages, there is no explicit confirmation that any repository will strictly prevent reading paths outside the repo or operate without internet access for PDF text extraction.",
+  "thinking": "",
+  "prompt_tokens": 2413,
+  "completion_tokens": 274,
+  "ttft_ms": 980.28,
+  "generation_ms": 25583.45,
+  "decode_ms": 24603.17,
+  "tokens_per_sec": 11.14,
+  "tokens_per_sec_incl_prefill": 10.71,
+  "finish_reason": "stop"
+ },
+ "answer": "The **alice/dsh-foo** repository does not exist in the provided passages, so no capabilities, requirements, or configuration details can be attributed to it.\n\nThe **alice/dsh-kb** repository supports reading PDFs from a configured local directory but does not explicitly guarantee that it will not read paths outside the repo or that it operates without internet access, although it states it is \"Local only\" with no cloud embedding or third-party uploads [1]. It uses `pdfjs-dist` for text extraction and caches results locally [1].\n\nThe **alice/dsh-foo** repository is not mentioned in the passages, so its behavior cannot be compared or described.\n\nThe **alice/dsh-wechat-article** repository enforces strict workspace confinement where every path must resolve inside the calling session's workspace, rejecting `..` traversal, symlinks pointing outside, and absolute paths outside the root [3]. It does not mention PDF reading capabilities.\n\nThe **Li-Evan/BloomTutor** repository allows uploading PDFs, which become pages that can be read and asked about [4]. It does not explicitly state whether it reads paths outside the repo or requires internet access.\n\nBased on the provided passages, there is no explicit confirmation that any repository will strictly prevent reading paths outside the repo or operate without internet access for PDF text extraction.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "slder/local-knowledge-base",
+   "chunk_id": "md_cap512-e43d34f1ea6eca87",
+   "heading_path": "local-knowledge-base > Features",
+   "url": "https://github.com/slder/local-knowledge-base/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "khglobal/dsh-nocco",
+   "chunk_id": "md_cap512-f83ae2b0df4b5eee",
+   "heading_path": "Nocco: Web application developer workbench > Permissions",
+   "url": "https://github.com/khglobal/dsh-nocco/blob/HEAD/README.md#permissions",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "alitrack/dsh-wechat-article",
+   "chunk_id": "md_cap512-665b7d28f9b364b4",
+   "heading_path": "dsh-wechat-article > Security model",
+   "url": "https://github.com/alitrack/dsh-wechat-article/blob/5895428d33dcba48c58fcfe46b089b4e51b7373c/README.md#security-model",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "Li-Evan/BloomTutor",
+   "chunk_id": "md_cap512-6a9eab76fb8e65ab",
+   "heading_path": "How It Works > Project files, web articles, PDF reading",
+   "url": "https://github.com/Li-Evan/BloomTutor/blob/HEAD/README.md#project-files-web-articles-pdf-reading",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "slder/local-knowledge-base",
+    "chunk_id": "md_cap512-e43d34f1ea6eca87",
+    "heading_path": "local-knowledge-base > Features",
+    "citation_status": "head_only",
+    "url": "https://github.com/slder/local-knowledge-base/blob/HEAD/README.md#features"
+   },
+   {
+    "number": 3,
+    "repo": "alitrack/dsh-wechat-article",
+    "chunk_id": "md_cap512-665b7d28f9b364b4",
+    "heading_path": "dsh-wechat-article > Security model",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/alitrack/dsh-wechat-article/blob/5895428d33dcba48c58fcfe46b089b4e51b7373c/README.md#security-model"
+   },
+   {
+    "number": 4,
+    "repo": "Li-Evan/BloomTutor",
+    "chunk_id": "md_cap512-6a9eab76fb8e65ab",
+    "heading_path": "How It Works > Project files, web articles, PDF reading",
+    "citation_status": "head_only",
+    "url": "https://github.com/Li-Evan/BloomTutor/blob/HEAD/README.md#project-files-web-articles-pdf-reading"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2
+  ],
+  "uncited_claims": [
+   "The **alice/dsh-foo** repository does not exist in the provided passages, so no capabilities, requirements, or configuration details can be attributed to it.",
+   "The **alice/dsh-foo** repository is not mentioned in the passages, so its behavior cannot be compared or described.",
+   "It does not mention PDF reading capabilities.",
+   "It does not explicitly state whether it reads paths outside the repo or requires internet access.",
+   "Based on the provided passages, there is no explicit confirmation that any repository will strictly prevent reading paths outside the repo or operate without internet access for PDF text extraction."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 9,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 93.38,
+  "evidence_ms": 70.83,
+  "generation_ms": 25583.45,
+  "ttft_ms": 980.28,
+  "end_to_end_ms": 25747.66,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:17:56Z",
+   "generation_ms": 25590.48,
+   "finish_reason": "stop",
+   "completion_tokens": 274
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:17:56Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:17:56Z"
+ }
+}

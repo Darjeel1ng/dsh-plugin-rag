@@ -1,0 +1,511 @@
+{
+ "question_id": "q-security_privacy-015",
+ "task_type": null,
+ "subtype": null,
+ "question": "A messenger bridge where every conversation scene is authorised on its own, the release is pinned by version with a checksum I can verify, and the default footing is observe only.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 98.566,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.351,
+    "encode_ms": 0.0,
+    "search_ms": 9.063
+   },
+   "dense": {
+    "retrieve_ms": 86.418,
+    "encode_ms": 65.421,
+    "search_ms": 21.019
+   },
+   "fusion_ms": 0.375,
+   "evidence_ms": 0.222,
+   "total_ms": 98.424
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "sheilacraig/dsh-rea-mcp",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2a2bdc4e8f738adc"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "bihangchi9-creator/lark-agent-bridge",
+    "rrf_score": 0.13144963145,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-86846c81ebd28c96",
+     "md_cap512-c87bf1d14b221fbd",
+     "md_cap512-0af2073dae90a4dc"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "borncode-app/dsh-agent-desktop",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5f37a83466e18f1e"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "OuQiL/dsh-pinned-panel",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-97af5ab19802300b"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "vitas/dsh-codex-review",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e475e6f95f88a8f9"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "lagran/cursor-harness-bridge",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2e62a15569dbe33c"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "William20100221/dsh-context-graph",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a0710e3f3071bcc4"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "harde1/dsh-xcodebuild",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-83d42921f6c79933",
+     "md_cap512-a97ed54e8614b18e"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "NattoCB/dsh-plugin-wechat-bridge",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-be0035fdbcdcbb5d",
+     "md_cap512-187e9f50066fc21e",
+     "md_cap512-70b34c13ec75593d"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d67583839d51e950",
+     "md_cap512-4a30513ed262c4b8",
+     "md_cap512-338fd28556755067"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "sheilacraig/dsh-rea-mcp",
+   "chunk_id": "md_cap512-2a2bdc4e8f738adc",
+   "heading_path": "dsh-rea-mcp > Security",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sheilacraig/dsh-rea-mcp/blob/HEAD/README.md#security",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "740dd421e528559a423ccf4e9d2b8e5f928a925aa0ebd3d2551955e942ba89fe",
+   "readme_path": "README.md",
+   "quote": "## Security\n\nThis hands an agent the ability to read and analyze binaries on your machine, and (for native analysis) to drive an installed Hopper/Ghidra/IDA.\n\n- **stdio, not a listening port.** The bridge spawns a pipe-connected child; nothing binds a socket.\n- **Least surprise by default.** `failOnStartupError: false` means a REA that cannot start logs the reason and leaves the rest of the harness working.\n- **The harness file sandbox does not govern the child.** MCP tool calls are ordinary tool calls — approval policy can intercept them; the sandbox implementation lives in the harness's own file and shell tools, not here.\n- **Investigate only what you own or are authorised to.** REA itself ships a responsible-use disclaimer; this bridge adds none of its own beyond that.\n- **Pinned upstream.** `rea-agents@6.4.0` is fixed; an upstream release cannot silently change what this bridge does. Bump it deliberately, then re-run `npm run prewarm`.\n- **Read [`cordis.patch.yml`](cordis.patch.yml) before installing.** That file *is* the plugin; everything else is metadata, docs, and tests.\n\n",
+   "full_chars": 1097,
+   "sent_chars": 1097,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "bihangchi9-creator/lark-agent-bridge",
+   "chunk_id": "md_cap512-86846c81ebd28c96",
+   "heading_path": "Lark Agent Bridge > What it does",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bihangchi9-creator/lark-agent-bridge/blob/5f5468ddf7a283f6f2f2111d105006cb5cfee60b/README.md#what-it-does",
+   "citation_status": "pinned_commit",
+   "commit_sha": "5f5468ddf7a283f6f2f2111d105006cb5cfee60b",
+   "readme_sha256": "072bcb49211db883c90ef49e90d76a02a619ad572785dc1935e7ee116abdf11c",
+   "readme_path": "README.md",
+   "quote": "## What it does\n\n- **Feishu ⇄ your agent.** Inbound Feishu messages drive a live agent; the reply streams back onto a live-updating Feishu message. The agent is whichever runtime this chat is pinned to (dsh / CLI / IDE / custom).\n- **Four host classes, one contract.** Every runtime implements the same `AgentAdapter`: dsh runs in-process as a plugin; CLI **spawns** `traex`/`codex`; IDE **attaches** a running window; custom loads your own module. They never silently replace each other.\n- **One group, one conversation, one pinned runtime.** Every chat id maps to a stable directory (`<workspaceRoot>/<chatId>`) and one runtime chosen with `/agent`. Different groups never touch each other's files, and a message is never broadcast to several agents. If the pinned runtime is down (e.g. an IDE window closed), that chat fails closed instead of retargeting.\n- **Persistent per-chat sessions.** A chat's conversation survives restarts (policy-fingerprint-gated resume-or-create; `/new` really clears it).\n- **Files and images.** Send them to the bot and the bridge stores each message in an isolated `.attachments/<messageId>/` folder, then gives the paths to the agent. Limits: 5 attachments per message, images ≤10 MB, other files ≤20 MB; names are sanitized and stale files are swept after 7 days. Whether an image can actually be interpreted depends on the selected model's vision support.\n- **Zero-config setup.** On first launch, if no credentials exist, a QR registration wizard runs — scan it in the Feishu app and it connects automatically. No portal spelunking.\n- **Slash commands.** `/help`, `/new`, `/where`, `/models`, `/agent`, and `/whoami` manage each chat locally; owner-only `/agent`, `/model`, `/preset`, `/allow`, and `/disallow` change shared chat state. `/agent` pins this chat to one installed runtime and never silently retargets.\n\n",
+   "full_chars": 1856,
+   "sent_chars": 1856,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "borncode-app/dsh-agent-desktop",
+   "chunk_id": "md_cap512-5f37a83466e18f1e",
+   "heading_path": "What it does",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/borncode-app/dsh-agent-desktop/blob/b96b66f72449fc1c9c027569c1a5975a3c7c7b1a/README.md#what-it-does",
+   "citation_status": "pinned_commit",
+   "commit_sha": "b96b66f72449fc1c9c027569c1a5975a3c7c7b1a",
+   "readme_sha256": "bacbb71b3cc9af637689d956c964b3d058377daee459415347681e9ee864af7d",
+   "readme_path": "README.md",
+   "quote": "## What it does\n\n[`agent-desktop`](https://github.com/vercel-labs/agent-desktop) is a CLI that reads the operating system's\naccessibility tree and acts on it â€” no screenshots, no pixel matching. This plugin owns that binary for you:\n\n- installs it into `~/.dsh/agent-desktop/<version>/` on first use,\n- checks for a newer release on every Harness launch and swaps it in,\n- exposes its commands as first-class tools the model can call,\n- and shows both on a Settings page.\n\nResult: \"open the calculator and type 42\" works without a terminal round trip.\n\n## Features\n\n- **Install-on-demand** â€” the right release for your platform is fetched, checksum-verified, and cached.\n- **Auto-update** â€” `autoUpdate: true` keeps the binary current; disable it to pin the version you have.\n- **First-class tools** â€” `desktop_snapshot`, `desktop_find`, `desktop_click`, `desktop_set_value`,\n  `desktop_press`, `desktop_wait`, `desktop_screenshot`, and friends, with refs instead of coordinates.\n- **Operating guide in the prompt** â€” `guideInPrompt` teaches the model the observe â†’ act â†’ observe loop,\n  so it does not guess element positions.\n- **Settings page** â€” installed version, update state, and the guide, all visible in the GUI.\n- **Bounded calls** â€” `toolTimeoutMs` stops a hung window from stalling the turn.\n\n## Requirements\n\n| | |\n|---|---|\n| DeepSeek Harness | 0.2.x (Web GUI) |\n| Runtime | Node 24, supplied by the Harness runtime |\n| Platform | Wherever [`agent-desktop`](https://github.com/vercel-labs/agent-desktop/releases) ships a release (Windows, macOS, Linux) |\n| OS permission | Accessibility / automation permission for the app hosting DSH |\n\n> The first `desktop_*` call on macOS asks for Accessibility permission. Deny it and every tool answers\n> with an error rather than silently doing nothing.\n\n",
+   "full_chars": 1827,
+   "sent_chars": 1827,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "OuQiL/dsh-pinned-panel",
+   "chunk_id": "md_cap512-97af5ab19802300b",
+   "heading_path": "dsh-pinned-panel > FAQ and troubleshooting",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/OuQiL/dsh-pinned-panel/blob/HEAD/README.md#faq-and-troubleshooting",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "74c9f614bb73a62ad7fd46894638287bda9c4bf40cefe1eb782aba75a940fc5a",
+   "readme_path": "README.md",
+   "quote": "## FAQ and troubleshooting\n\n**The group does not appear.**\nOpen the browser console. If it shows\n`[dsh-pinned-panel] sidebar list seam not found; the Pinned group cannot be placed.`,\nyour DSH build moved the sidebar list and the seam needs adapting — please open an issue with that line and your DSH version.\n\n**The group appears twice, or loading fails with `loaded without registering …`.**\nAn older copy under the pre-rename package id (`@local/dsh-pinned-panel`) is still installed. Uninstall it (Settings → Plugins) or restart the app; the bundle registers both ids so a leftover copy does not error out.\n\n**Clicking a row keeps ending on the same conversation.**\nFixed in `0.1.6`; make sure you are on `0.3.0`+ (console prints `[dsh-pinned-panel] active vX.Y.Z`).\n\n**How do I verify which version is loaded?**\nThe console line on page load, or the Plugins page entry.\n\n**Do I need to configure anything?**\nNo settings. The only stored value is your collapse choice, under the `dsh-pinned-panel.sidebar.collapsed` key.\n\n**Does it work across browsers?**\nPin state comes from the Host, so yes. The collapse preference is per browser.\n\n**Where do I unpin?**\nThe app's own 📌 action (as before), or the ✕ that appears on a row in the group.\n\n## Security and privacy\n\n- **No network requests, no telemetry, no credentials.** The Host half is an empty `apply()`.\n- **Reads** the Host workspace and session snapshots the sidebar already displays (titles, ids, timestamps, workspace membership).\n- **Writes** exactly one browser key: `localStorage['dsh-pinned-panel.sidebar.collapsed']`. Pin changes are the app's own actions through `uiWorkspace`.\n- **DOM**: inserts one host element as the first child of the sidebar list and renders into it with a React portal. Nothing else in the app is modified, hidden, or reordered.\n- **Styles**: an inline `<style>` element registered with the plugin's lifetime and using only DSH theme tokens.\n\n",
+   "full_chars": 1935,
+   "sent_chars": 1935,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "NattoCB/dsh-plugin-wechat-bridge",
+   "chunk_id": "md_cap512-be0035fdbcdcbb5d",
+   "heading_path": "dsh-plugin-wechat-bridge > Configuration > 单向会话通知(`notifyEnabled`,默认开启)",
+   "repo_rank": 9,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/NattoCB/dsh-plugin-wechat-bridge/blob/HEAD/README.md#单向会话通知notifyenabled默认开启",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "275ac33fc55d5385bf27401328430708b683c1c5c0e75da1229857c3b3f7d540",
+   "readme_path": "README.md",
+   "quote": "- **严格单向、互不污染**:通知只经微信 API 直发,不写入任何会话、不注入任何 agent——每日桥接会话完全看不到这些通知;你在微信里回信仍照常进入当天会话。桥接自身的 `wechat-*` 会话整体跳过(回复本来就直接发给对方,避免重复推送与「通知 → 回信 → 再通知」循环)。\n- **过滤规则**:子代理子会话(`origin=subagent` 或 `delegationDepth>0`)不推;崩溃日志重载时补写的 `interrupted` 回合关闭事件不推;回合无文本输出时按结束原因给固定占位(如 `⚠️ 回合失败: ...`)。\n- **送达条件**:微信 ilink 协议要求 `context_token`(来自对方最近一条入站消息),所以只推送给**至少发过一次消息**的白名单联系人;没聊过的联系人无法主动推送(协议限制)。桥接服务处于启用状态且 `notifyEnabled=true` 时才会推送。\n- `/wechat status` 会显示当前 notify 开关;HTTP 状态 API(`/wechat-bridge/status`)含 `notifyEnabled` 字段。\n\n",
+   "full_chars": 515,
+   "sent_chars": 515,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 17,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 17,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1885,
+  "prompt_tokens": 2548,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-e475e6f95f88a8f9",
+   "repo": "vitas/dsh-codex-review",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2e62a15569dbe33c",
+   "repo": "lagran/cursor-harness-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a0710e3f3071bcc4",
+   "repo": "William20100221/dsh-context-graph",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-83d42921f6c79933",
+   "repo": "harde1/dsh-xcodebuild",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d67583839d51e950",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c87bf1d14b221fbd",
+   "repo": "bihangchi9-creator/lark-agent-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a97ed54e8614b18e",
+   "repo": "harde1/dsh-xcodebuild",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] sheilacraig/dsh-rea-mcp — dsh-rea-mcp > Security\n## Security\n\nThis hands an agent the ability to read and analyze binaries on your machine, and (for native analysis) to drive an installed Hopper/Ghidra/IDA.\n\n- **stdio, not a listening port.** The bridge spawns a pipe-connected child; nothing binds a socket.\n- **Least surprise by default.** `failOnStartupError: false` means a REA that cannot start logs the reason and leaves the rest of the harness working.\n- **The harness file sandbox does not govern the child.** MCP tool calls are ordinary tool calls — approval policy can intercept them; the sandbox implementation lives in the harness's own file and shell tools, not here.\n- **Investigate only what you own or are authorised to.** REA itself ships a responsible-use disclaimer; this bridge adds none of its own beyond that.\n- **Pinned upstream.** `rea-agents@6.4.0` is fixed; an upstream release cannot silently change what this bridge does. Bump it deliberately, then re-run `npm run prewarm`.\n- **Read [`cordis.patch.yml`](cordis.patch.yml) before installing.** That file *is* the plugin; everything else is metadata, docs, and tests.\n\n\n\n[2] bihangchi9-creator/lark-agent-bridge — Lark Agent Bridge > What it does\n## What it does\n\n- **Feishu ⇄ your agent.** Inbound Feishu messages drive a live agent; the reply streams back onto a live-updating Feishu message. The agent is whichever runtime this chat is pinned to (dsh / CLI / IDE / custom).\n- **Four host classes, one contract.** Every runtime implements the same `AgentAdapter`: dsh runs in-process as a plugin; CLI **spawns** `traex`/`codex`; IDE **attaches** a running window; custom loads your own module. They never silently replace each other.\n- **One group, one conversation, one pinned runtime.** Every chat id maps to a stable directory (`<workspaceRoot>/<chatId>`) and one runtime chosen with `/agent`. Different groups never touch each other's files, and a message is never broadcast to several agents. If the pinned runtime is down (e.g. an IDE window closed), that chat fails closed instead of retargeting.\n- **Persistent per-chat sessions.** A chat's conversation survives restarts (policy-fingerprint-gated resume-or-create; `/new` really clears it).\n- **Files and images.** Send them to the bot and the bridge stores each message in an isolated `.attachments/<messageId>/` folder, then gives the paths to the agent. Limits: 5 attachments per message, images ≤10 MB, other files ≤20 MB; names are sanitized and stale files are swept after 7 days. Whether an image can actually be interpreted depends on the selected model's vision support.\n- **Zero-config setup.** On first launch, if no credentials exist, a QR registration wizard runs — scan it in the Feishu app and it connects automatically. No portal spelunking.\n- **Slash commands.** `/help`, `/new`, `/where`, `/models`, `/agent`, and `/whoami` manage each chat locally; owner-only `/agent`, `/model`, `/preset`, `/allow`, and `/disallow` change shared chat state. `/agent` pins this chat to one installed runtime and never silently retargets.\n\n\n\n[3] borncode-app/dsh-agent-desktop — What it does\n## What it does\n\n[`agent-desktop`](https://github.com/vercel-labs/agent-desktop) is a CLI that reads the operating system's\naccessibility tree and acts on it â€” no screenshots, no pixel matching. This plugin owns that binary for you:\n\n- installs it into `~/.dsh/agent-desktop/<version>/` on first use,\n- checks for a newer release on every Harness launch and swaps it in,\n- exposes its commands as first-class tools the model can call,\n- and shows both on a Settings page.\n\nResult: \"open the calculator and type 42\" works without a terminal round trip.\n\n## Features\n\n- **Install-on-demand** â€” the right release for your platform is fetched, checksum-verified, and cached.\n- **Auto-update** â€” `autoUpdate: true` keeps the binary current; disable it to pin the version you have.\n- **First-class tools** â€” `desktop_snapshot`, `desktop_find`, `desktop_click`, `desktop_set_value`,\n  `desktop_press`, `desktop_wait`, `desktop_screenshot`, and friends, with refs instead of coordinates.\n- **Operating guide in the prompt** â€” `guideInPrompt` teaches the model the observe â†’ act â†’ observe loop,\n  so it does not guess element positions.\n- **Settings page** â€” installed version, update state, and the guide, all visible in the GUI.\n- **Bounded calls** â€” `toolTimeoutMs` stops a hung window from stalling the turn.\n\n## Requirements\n\n| | |\n|---|---|\n| DeepSeek Harness | 0.2.x (Web GUI) |\n| Runtime | Node 24, supplied by the Harness runtime |\n| Platform | Wherever [`agent-desktop`](https://github.com/vercel-labs/agent-desktop/releases) ships a release (Windows, macOS, Linux) |\n| OS permission | Accessibility / automation permission for the app hosting DSH |\n\n> The first `desktop_*` call on macOS asks for Accessibility permission. Deny it and every tool answers\n> with an error rather than silently doing nothing.\n\n\n\n[4] OuQiL/dsh-pinned-panel — dsh-pinned-panel > FAQ and troubleshooting\n## FAQ and troubleshooting\n\n**The group does not appear.**\nOpen the browser console. If it shows\n`[dsh-pinned-panel] sidebar list seam not found; the Pinned group cannot be placed.`,\nyour DSH build moved the sidebar list and the seam needs adapting — please open an issue with that line and your DSH version.\n\n**The group appears twice, or loading fails with `loaded without registering …`.**\nAn older copy under the pre-rename package id (`@local/dsh-pinned-panel`) is still installed. Uninstall it (Settings → Plugins) or restart the app; the bundle registers both ids so a leftover copy does not error out.\n\n**Clicking a row keeps ending on the same conversation.**\nFixed in `0.1.6`; make sure you are on `0.3.0`+ (console prints `[dsh-pinned-panel] active vX.Y.Z`).\n\n**How do I verify which version is loaded?**\nThe console line on page load, or the Plugins page entry.\n\n**Do I need to configure anything?**\nNo settings. The only stored value is your collapse choice, under the `dsh-pinned-panel.sidebar.collapsed` key.\n\n**Does it work across browsers?**\nPin state comes from the Host, so yes. The collapse preference is per browser.\n\n**Where do I unpin?**\nThe app's own 📌 action (as before), or the ✕ that appears on a row in the group.\n\n## Security and privacy\n\n- **No network requests, no telemetry, no credentials.** The Host half is an empty `apply()`.\n- **Reads** the Host workspace and session snapshots the sidebar already displays (titles, ids, timestamps, workspace membership).\n- **Writes** exactly one browser key: `localStorage['dsh-pinned-panel.sidebar.collapsed']`. Pin changes are the app's own actions through `uiWorkspace`.\n- **DOM**: inserts one host element as the first child of the sidebar list and renders into it with a React portal. Nothing else in the app is modified, hidden, or reordered.\n- **Styles**: an inline `<style>` element registered with the plugin's lifetime and using only DSH theme tokens.\n\n\n\n[5] NattoCB/dsh-plugin-wechat-bridge — dsh-plugin-wechat-bridge > Configuration > 单向会话通知(`notifyEnabled`,默认开启)\n- **严格单向、互不污染**:通知只经微信 API 直发,不写入任何会话、不注入任何 agent——每日桥接会话完全看不到这些通知;你在微信里回信仍照常进入当天会话。桥接自身的 `wechat-*` 会话整体跳过(回复本来就直接发给对方,避免重复推送与「通知 → 回信 → 再通知」循环)。\n- **过滤规则**:子代理子会话(`origin=subagent` 或 `delegationDepth>0`)不推;崩溃日志重载时补写的 `interrupted` 回合关闭事件不推;回合无文本输出时按结束原因给固定占位(如 `⚠️ 回合失败: ...`)。\n- **送达条件**:微信 ilink 协议要求 `context_token`(来自对方最近一条入站消息),所以只推送给**至少发过一次消息**的白名单联系人;没聊过的联系人无法主动推送(协议限制)。桥接服务处于启用状态且 `notifyEnabled=true` 时才会推送。\n- `/wechat status` 会显示当前 notify 开关;HTTP 状态 API(`/wechat-bridge/status`)含 `notifyEnabled` 字段。\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: A messenger bridge where every conversation scene is authorised on its own, the release is pinned by version with a checksum I can verify, and the default footing is observe only.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2548
+ },
+ "generation": {
+  "text": "No provided passage describes a messenger bridge that meets all three criteria: authorization per conversation scene, a pinned release with a verifiable checksum, and a default \"observe only\" footing.\n\n*   **sheilacraig/dsh-rea-mcp** [1]:\n    *   **Authorization**: It allows an agent to read/analyze binaries and drive tools like Hopper/Ghidra/IDA, but it does not explicitly describe a mechanism for authorizing \"every conversation scene\" individually; it relies on an approval policy that can intercept MCP tool calls.\n    *   **Release Pinning & Checksum**: It pins the upstream `rea-agents` version to `6.4.0` [1], but it does not mention a checksum verification process for the bridge itself.\n    *   **Footing**: It does not specify a default \"observe only\" footing; it explicitly states it hands the agent the ability to \"drive\" installed tools [1].\n\n*   **bihangchi9-creator/lark-agent-bridge** [2]:\n    *   **Authorization**: It manages chat state locally and allows owner-only commands to change shared chat state, but it does not describe a per-scene authorization model.\n    *   **Release Pinning & Checksum**: It does not mention pinning a release version or using checksums.",
+  "raw_text": "No provided passage describes a messenger bridge that meets all three criteria: authorization per conversation scene, a pinned release with a verifiable checksum, and a default \"observe only\" footing.\n\n*   **sheilacraig/dsh-rea-mcp** [1]:\n    *   **Authorization**: It allows an agent to read/analyze binaries and drive tools like Hopper/Ghidra/IDA, but it does not explicitly describe a mechanism for authorizing \"every conversation scene\" individually; it relies on an approval policy that can intercept MCP tool calls.\n    *   **Release Pinning & Checksum**: It pins the upstream `rea-agents` version to `6.4.0` [1], but it does not mention a checksum verification process for the bridge itself.\n    *   **Footing**: It does not specify a default \"observe only\" footing; it explicitly states it hands the agent the ability to \"drive\" installed tools [1].\n\n*   **bihangchi9-creator/lark-agent-bridge** [2]:\n    *   **Authorization**: It manages chat state locally and allows owner-only commands to change shared chat state, but it does not describe a per-scene authorization model.\n    *   **Release Pinning & Checksum**: It does not mention pinning a release version or using checksums.",
+  "thinking": "",
+  "prompt_tokens": 2548,
+  "completion_tokens": 280,
+  "ttft_ms": 1212.16,
+  "generation_ms": 28116.74,
+  "decode_ms": 26904.59,
+  "tokens_per_sec": 10.41,
+  "tokens_per_sec_incl_prefill": 9.96,
+  "finish_reason": "length"
+ },
+ "answer": "No provided passage describes a messenger bridge that meets all three criteria: authorization per conversation scene, a pinned release with a verifiable checksum, and a default \"observe only\" footing.\n\n*   **sheilacraig/dsh-rea-mcp** [1]:\n    *   **Authorization**: It allows an agent to read/analyze binaries and drive tools like Hopper/Ghidra/IDA, but it does not explicitly describe a mechanism for authorizing \"every conversation scene\" individually; it relies on an approval policy that can intercept MCP tool calls.\n    *   **Release Pinning & Checksum**: It pins the upstream `rea-agents` version to `6.4.0` [1], but it does not mention a checksum verification process for the bridge itself.\n    *   **Footing**: It does not specify a default \"observe only\" footing; it explicitly states it hands the agent the ability to \"drive\" installed tools [1].\n\n*   **bihangchi9-creator/lark-agent-bridge** [2]:\n    *   **Authorization**: It manages chat state locally and allows owner-only commands to change shared chat state, but it does not describe a per-scene authorization model.\n    *   **Release Pinning & Checksum**: It does not mention pinning a release version or using checksums.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "sheilacraig/dsh-rea-mcp",
+   "chunk_id": "md_cap512-2a2bdc4e8f738adc",
+   "heading_path": "dsh-rea-mcp > Security",
+   "url": "https://github.com/sheilacraig/dsh-rea-mcp/blob/HEAD/README.md#security",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "bihangchi9-creator/lark-agent-bridge",
+   "chunk_id": "md_cap512-86846c81ebd28c96",
+   "heading_path": "Lark Agent Bridge > What it does",
+   "url": "https://github.com/bihangchi9-creator/lark-agent-bridge/blob/5f5468ddf7a283f6f2f2111d105006cb5cfee60b/README.md#what-it-does",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "borncode-app/dsh-agent-desktop",
+   "chunk_id": "md_cap512-5f37a83466e18f1e",
+   "heading_path": "What it does",
+   "url": "https://github.com/borncode-app/dsh-agent-desktop/blob/b96b66f72449fc1c9c027569c1a5975a3c7c7b1a/README.md#what-it-does",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "OuQiL/dsh-pinned-panel",
+   "chunk_id": "md_cap512-97af5ab19802300b",
+   "heading_path": "dsh-pinned-panel > FAQ and troubleshooting",
+   "url": "https://github.com/OuQiL/dsh-pinned-panel/blob/HEAD/README.md#faq-and-troubleshooting",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "NattoCB/dsh-plugin-wechat-bridge",
+   "chunk_id": "md_cap512-be0035fdbcdcbb5d",
+   "heading_path": "dsh-plugin-wechat-bridge > Configuration > 单向会话通知(`notifyEnabled`,默认开启)",
+   "url": "https://github.com/NattoCB/dsh-plugin-wechat-bridge/blob/HEAD/README.md#单向会话通知notifyenabled默认开启",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "sheilacraig/dsh-rea-mcp",
+    "chunk_id": "md_cap512-2a2bdc4e8f738adc",
+    "heading_path": "dsh-rea-mcp > Security",
+    "citation_status": "head_only",
+    "url": "https://github.com/sheilacraig/dsh-rea-mcp/blob/HEAD/README.md#security"
+   },
+   {
+    "number": 2,
+    "repo": "bihangchi9-creator/lark-agent-bridge",
+    "chunk_id": "md_cap512-86846c81ebd28c96",
+    "heading_path": "Lark Agent Bridge > What it does",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/bihangchi9-creator/lark-agent-bridge/blob/5f5468ddf7a283f6f2f2111d105006cb5cfee60b/README.md#what-it-does"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "No provided passage describes a messenger bridge that meets all three criteria: authorization per conversation scene, a pinned release with a verifiable checksum, and a default \"observe only\" footing.",
+   "**Authorization**: It allows an agent to read/analyze binaries and drive tools like Hopper/Ghidra/IDA, but it does not explicitly describe a mechanism for authorizing \"every conversation scene\" individually;",
+   "it relies on an approval policy that can intercept MCP tool calls.",
+   "**Footing**: It does not specify a default \"observe only\" footing;",
+   "**Authorization**: It manages chat state locally and allows owner-only commands to change shared chat state, but it does not describe a per-scene authorization model.",
+   "**Release Pinning & Checksum**: It does not mention pinning a release version or using checksums."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 98.566,
+  "evidence_ms": 61.78,
+  "generation_ms": 28116.74,
+  "ttft_ms": 1212.16,
+  "end_to_end_ms": 28277.09,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:38:52Z",
+   "generation_ms": 28122.51,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:38:52Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:38:52Z"
+ }
+}

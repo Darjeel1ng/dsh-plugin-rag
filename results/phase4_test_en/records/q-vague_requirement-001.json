@@ -1,0 +1,526 @@
+{
+ "question_id": "q-vague_requirement-001",
+ "task_type": null,
+ "subtype": null,
+ "question": "When I drag the window edge while I'm halfway through a long answer, everything shifts around and I lose the sentence I was reading. I'd like the text to just stay put.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 86.561,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 6.917,
+    "encode_ms": 0.0,
+    "search_ms": 6.073
+   },
+   "dense": {
+    "retrieve_ms": 76.267,
+    "encode_ms": 55.311,
+    "search_ms": 21.539
+   },
+   "fusion_ms": 0.491,
+   "evidence_ms": 0.303,
+   "total_ms": 86.386
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "nnnanann/Deepseek-harness-freeze-content-on-window-resize",
+    "rrf_score": 0.179144385027,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9fc17f2bb9f62a8d",
+     "md_cap512-74c89d92eece7fc3",
+     "md_cap512-ed7af28315ecdad2"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Alan2Z/dsh-speak",
+    "rrf_score": 0.153907496013,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-85e173de214a45f6"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "CN-Mg/dsh_infj_pet",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ba104f9cc9c5e29d"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "dangxinxing090-svg/dsh-plugin-brief",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9946f095c7f7b68f"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "NIRVANA-APOC/dsh-litnotes",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ab7032bb22115ed7"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "caparisen/dsh-notification",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-935b01a392a75497"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "soffits/dsh-fallback-models",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-48103dfdea367aeb"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "111xjyuan/dsh-desktop-sidecar",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-33e2af8767e34e26"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "ashafizullah/dsh-telegram",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6c55fe95eb677ab7",
+     "md_cap512-aad718f21929a765",
+     "md_cap512-8a01298ae820eba8"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "rex178178/dsh-turnbar",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7f68ccd3843a2416"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "nnnanann/Deepseek-harness-freeze-content-on-window-resize",
+   "chunk_id": "md_cap512-9fc17f2bb9f62a8d",
+   "heading_path": "Freeze content on window resize > The problem",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/nnnanann/Deepseek-harness-freeze-content-on-window-resize/blob/HEAD/README.md#the-problem",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "92834b7df9b9eb32ed25d097684d1879b895d253cfc999c8ff2d36ae20066c13",
+   "readme_path": "README.md",
+   "quote": "## The problem\n\nResize the window while reading a long answer and the text under your eyes changes: the\nparagraph you were on is gone and you have to find your place again.\n\nIt is not an illusion, and it is not your scroll wheel. The transcript column is:\n\n```css\n/* the column's shipped class name in DSH 0.2.0-rc.2 — an internal name, not an API */\n.xz4KEq_column {\n  width: 100%;\n  max-width: var(--dsh-chat-content-width);\n  margin: 0 auto;\n}\n```\n\n…inside a scrollport, while DSH derives that content width from the pane and republishes it\nfrom a `ResizeObserver` on every resize:\n\n| Stored width preference | Content width |\n| --- | --- |\n| none (a fresh install, or never dragged a width handle) | `clamp(680px, 0.64 × pane, 920px)` |\n| a width you dragged before (`localStorage[\"dsh.conversation.contentWidth\"]`) | `min(max(preference, 640px), max(640px, pane − 176px))` |\n\nSo with no stored preference the reading column **tracks the window** across the whole pane\nrange where that `clamp` is not saturated (roughly 1063–1438px): there is no threshold to\nstay above, and every resize step re-wraps the text. With a stored preference the width is\nfixed until the pane can no longer fit it, and only from there does it shrink with the window.\n\nMeanwhile the browser keeps `scrollTop` in pixels — a number that no longer points at the\nsame text. The Chat view's own resize handler only re-follows the tail or re-probes the\nactive turn; it never restores the reader's anchor.\n\nMeasured: forcing the re-wrap a narrower window produces — a 140px narrower column — moved\nthe reading line **2417px** away from where it was, and the anchor compensation put it back\nto a 0px offset. [How that is measured](docs/self-test.md) — you can run it yourself.\n\n",
+   "full_chars": 1751,
+   "sent_chars": 1751,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Alan2Z/dsh-speak",
+   "chunk_id": "md_cap512-85e173de214a45f6",
+   "heading_path": "dsh-speak 🔊 — Voice announcements for AI coding harnesses > Configuration > DSH plugin config > Option reference",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Alan2Z/dsh-speak/blob/a29bf66a88a9f775769da3f0d380112751efd76f/README.md#option-reference",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a29bf66a88a9f775769da3f0d380112751efd76f",
+   "readme_sha256": "a38a5f8cef24eb269cff83849ae38432f01328f0237f2140bdf9c6831a38bca6",
+   "readme_path": "README.md",
+   "quote": " (`todo/write`) |\n\n#### Long-text modes\n\nWhen cleaned text exceeds `maxChars`:\n\n- **`message`** (default): speak `longTextMessage` (`本次播报内容较长，请自行阅读。`,\n  editable in the UI or YAML).\n- **`heading`**: pick the *largest* markdown heading in the raw text — fewest `#`\n  wins, tie → first. When there is **no heading at all**, speak a coherent opening\n  instead of just the first line: the leading `maxChars` window, trimmed back to\n  its last sentence end, and kept whole when that would drop more than half the\n  window. Sentence ends are recognised bilingually: full-width `。！？；` and `…`\n  always count, while half-width `.!?;` only count when followed by whitespace, a\n  closing quote/bracket, or (for the very last character) one read past the window —\n  so an English `period + space` at the edge still lands, but a decimal point such\n  as `Version 0.1.` does not. (Before 1.8.0 this fallback spoke the first non-empty\n  line only, which sounded like the narration stopped after line 1.) The chosen\n  candidate is still cleaned and subject to the `maxChars` ceiling, falling back to\n  the message if it is itself too long.\n\nFull architecture and design rationale: [docs/DESIGN.md](docs/DESIGN.md).\n\n",
+   "full_chars": 1200,
+   "sent_chars": 1200,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "CN-Mg/dsh_infj_pet",
+   "chunk_id": "md_cap512-ba104f9cc9c5e29d",
+   "heading_path": "INFJ Sage · 老绿 > What it does",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/CN-Mg/dsh_infj_pet/blob/8895eebca0f8df5c1e8837b545c85fa0b627786f/README.md#what-it-does",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8895eebca0f8df5c1e8837b545c85fa0b627786f",
+   "readme_sha256": "1270de7ce8d50dac8cd884ef72f8c4ab24b84c1d56b2d511d250981618b87d07",
+   "readme_path": "README.md",
+   "quote": "## What it does\n\n|Pose|When it appears|Trait it expresses|\n|-|-|-|\n|静观 Observing|Nothing is running|独处即充电 — recharged alone|\n|阅读 Reading|At least one session is working, or a watched turn just finished|先看模式，再看任务 — patterns before tasks|\n|共情 Empathy|A session is waiting on your answer|先接住情绪 — feelings first|\n|充电 Recharging|Idle past the nap delay|独处即充电 — the quiet half|\n|受挫 Setback|A turn ended in an error|过载时向内自责 — overload turns inward|\n|带我去哪儿 Carried|While you are dragging it|理想主义的续航 — carried, not chasing|\n\nAround that core:\n\n* **Click** the sage and it says something in character.\n* **Drag** it anywhere; it snaps to the edge and remembers where you left it.\n* **It reads while you work** — an open book, eyes following the page, a quiet\npage turn. It never paces about on its own.\n* **It runs only when carried** — pick it up and it runs in the direction you\ntake it, turning around at the screen edge so it never looks like it is\nrunning out of the window.\n* **Right-click** for settings: session scope, size, nap delay, palette, motion,\nidle glances, auto-tips, position reset, tuck away, and a trait panel.\n* **Idle glances** — while resting, the sage looks around using the sheet's\nsixteen drawn head poses.\n* Follows DSH's language, light/dark theme, and reduce-motion preference.\n* No build step to install, no runtime dependencies, no network calls, no model\ncalls.\n\nThis is an **in-window** companion, not an operating-system desktop overlay.\n\n",
+   "full_chars": 1464,
+   "sent_chars": 1464,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "dangxinxing090-svg/dsh-plugin-brief",
+   "chunk_id": "md_cap512-9946f095c7f7b68f",
+   "heading_path": "brief > How it works",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/dangxinxing090-svg/dsh-plugin-brief/blob/5466b48c9b01b549fed3343ad451498cf09cf89d/README.md#how-it-works",
+   "citation_status": "pinned_commit",
+   "commit_sha": "5466b48c9b01b549fed3343ad451498cf09cf89d",
+   "readme_sha256": "1f4c27c9f89a59737ab7b17bdb29c4c84dcb402f02dbc3a145e8d69a0729b897",
+   "readme_path": "README.md",
+   "quote": "Model output is sanitized before rendering: only a small allow-list of bare text tags survives, every attribute is stripped, and `<script>`-like elements are removed whole.\n\n## FAQ\n\n**A slide is filler, like \"plugin updated\".**\nThe plugin already filters status-only and near-empty pages, and the rewrite prompt tells the model not to emit them. If one slips through, open an issue with that slide's text.\n\n**A table renders as a row of pipes.**\nThat turn did not go through the HTML path. Open an issue with the full reply.\n\n**I want the agent to answer plainly in the first place, not be translated afterwards.**\nThat is a different change — it belongs in the agent's prompt, not this plugin. This plugin deliberately leaves the agent's own words alone, because those words are also what it uses to keep working.\n\n**The reply was long. Did I lose content?**\nThe deck shows at most one conclusion slide plus five process slides. Everything else is in the full-original view.\n\n**Does this send my data anywhere?**\nNo. The rewrite uses the same model service your conversation already uses. This plugin has no network access of its own and collects nothing.\n\n",
+   "full_chars": 1158,
+   "sent_chars": 1158,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "NIRVANA-APOC/dsh-litnotes",
+   "chunk_id": "md_cap512-ab7032bb22115ed7",
+   "heading_path": "dsh-litnotes · The Margin Desk",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/NIRVANA-APOC/dsh-litnotes/blob/HEAD/README.md#dsh-litnotes-the-margin-desk",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3ea075e83965281c0a70a2d7338e4de48df0c372cff1c1ffe4f0bddfd8f29d15",
+   "readme_path": "README.md",
+   "quote": "# dsh-litnotes · The Margin Desk\n\n> **Put the AI in the margin, not in another window.**\n\nA local-first AI literature desk that plugs into the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) Web UI: a paper library, bilingual reading, annotations and AI conversation that sit on the page, and a knowledge graph grown out of your papers.\n\n<sub>[**English**](README.md) · [简体中文](README.zh.md)</sub>\n\n<sub>Every screenshot was captured from the plugin running for real; the sample paper is *Attention Is All You Need*, parsed by the local engine with no upload.</sub>\n\n## Why the margin\n\nMost AI reading tools put the conversation in a floating window: ask a question, switch back to the text, hunt for the quote — attention split in two. dsh-litnotes answers differently: **AI belongs in the margin, just as annotations always have.**\n\n- **Your eyes never leave the page.** The paper and the margin are two independent reading surfaces — scrolling one never drags the other. Annotations and AI answers are pinned to their place in the text, and a 1px tether ties each margin entry back to its sentence. Hover either end and the other lights up.\n- **Evidence before conclusions.** Every answer carries `[n]` citations: hover to preview the quoted sentence, click to jump back to it. Quotes are validated verbatim, then checked again for whether they actually support the claim; unverified citations never become annotations.\n- **Order is position.** Margin entries are ordered by where they sit in the text. Read the margin top to bottom, and you read the paper front to back.\n\n",
+   "full_chars": 1595,
+   "sent_chars": 1595,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 14,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 14,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1817,
+  "prompt_tokens": 2499,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-935b01a392a75497",
+   "repo": "caparisen/dsh-notification",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-48103dfdea367aeb",
+   "repo": "soffits/dsh-fallback-models",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-33e2af8767e34e26",
+   "repo": "111xjyuan/dsh-desktop-sidecar",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6c55fe95eb677ab7",
+   "repo": "ashafizullah/dsh-telegram",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7f68ccd3843a2416",
+   "repo": "rex178178/dsh-turnbar",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-74c89d92eece7fc3",
+   "repo": "nnnanann/Deepseek-harness-freeze-content-on-window-resize",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-aad718f21929a765",
+   "repo": "ashafizullah/dsh-telegram",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] nnnanann/Deepseek-harness-freeze-content-on-window-resize — Freeze content on window resize > The problem\n## The problem\n\nResize the window while reading a long answer and the text under your eyes changes: the\nparagraph you were on is gone and you have to find your place again.\n\nIt is not an illusion, and it is not your scroll wheel. The transcript column is:\n\n```css\n/* the column's shipped class name in DSH 0.2.0-rc.2 — an internal name, not an API */\n.xz4KEq_column {\n  width: 100%;\n  max-width: var(--dsh-chat-content-width);\n  margin: 0 auto;\n}\n```\n\n…inside a scrollport, while DSH derives that content width from the pane and republishes it\nfrom a `ResizeObserver` on every resize:\n\n| Stored width preference | Content width |\n| --- | --- |\n| none (a fresh install, or never dragged a width handle) | `clamp(680px, 0.64 × pane, 920px)` |\n| a width you dragged before (`localStorage[\"dsh.conversation.contentWidth\"]`) | `min(max(preference, 640px), max(640px, pane − 176px))` |\n\nSo with no stored preference the reading column **tracks the window** across the whole pane\nrange where that `clamp` is not saturated (roughly 1063–1438px): there is no threshold to\nstay above, and every resize step re-wraps the text. With a stored preference the width is\nfixed until the pane can no longer fit it, and only from there does it shrink with the window.\n\nMeanwhile the browser keeps `scrollTop` in pixels — a number that no longer points at the\nsame text. The Chat view's own resize handler only re-follows the tail or re-probes the\nactive turn; it never restores the reader's anchor.\n\nMeasured: forcing the re-wrap a narrower window produces — a 140px narrower column — moved\nthe reading line **2417px** away from where it was, and the anchor compensation put it back\nto a 0px offset. [How that is measured](docs/self-test.md) — you can run it yourself.\n\n\n\n[2] Alan2Z/dsh-speak — dsh-speak 🔊 — Voice announcements for AI coding harnesses > Configuration > DSH plugin config > Option reference\n (`todo/write`) |\n\n#### Long-text modes\n\nWhen cleaned text exceeds `maxChars`:\n\n- **`message`** (default): speak `longTextMessage` (`本次播报内容较长，请自行阅读。`,\n  editable in the UI or YAML).\n- **`heading`**: pick the *largest* markdown heading in the raw text — fewest `#`\n  wins, tie → first. When there is **no heading at all**, speak a coherent opening\n  instead of just the first line: the leading `maxChars` window, trimmed back to\n  its last sentence end, and kept whole when that would drop more than half the\n  window. Sentence ends are recognised bilingually: full-width `。！？；` and `…`\n  always count, while half-width `.!?;` only count when followed by whitespace, a\n  closing quote/bracket, or (for the very last character) one read past the window —\n  so an English `period + space` at the edge still lands, but a decimal point such\n  as `Version 0.1.` does not. (Before 1.8.0 this fallback spoke the first non-empty\n  line only, which sounded like the narration stopped after line 1.) The chosen\n  candidate is still cleaned and subject to the `maxChars` ceiling, falling back to\n  the message if it is itself too long.\n\nFull architecture and design rationale: [docs/DESIGN.md](docs/DESIGN.md).\n\n\n\n[3] CN-Mg/dsh_infj_pet — INFJ Sage · 老绿 > What it does\n## What it does\n\n|Pose|When it appears|Trait it expresses|\n|-|-|-|\n|静观 Observing|Nothing is running|独处即充电 — recharged alone|\n|阅读 Reading|At least one session is working, or a watched turn just finished|先看模式，再看任务 — patterns before tasks|\n|共情 Empathy|A session is waiting on your answer|先接住情绪 — feelings first|\n|充电 Recharging|Idle past the nap delay|独处即充电 — the quiet half|\n|受挫 Setback|A turn ended in an error|过载时向内自责 — overload turns inward|\n|带我去哪儿 Carried|While you are dragging it|理想主义的续航 — carried, not chasing|\n\nAround that core:\n\n* **Click** the sage and it says something in character.\n* **Drag** it anywhere; it snaps to the edge and remembers where you left it.\n* **It reads while you work** — an open book, eyes following the page, a quiet\npage turn. It never paces about on its own.\n* **It runs only when carried** — pick it up and it runs in the direction you\ntake it, turning around at the screen edge so it never looks like it is\nrunning out of the window.\n* **Right-click** for settings: session scope, size, nap delay, palette, motion,\nidle glances, auto-tips, position reset, tuck away, and a trait panel.\n* **Idle glances** — while resting, the sage looks around using the sheet's\nsixteen drawn head poses.\n* Follows DSH's language, light/dark theme, and reduce-motion preference.\n* No build step to install, no runtime dependencies, no network calls, no model\ncalls.\n\nThis is an **in-window** companion, not an operating-system desktop overlay.\n\n\n\n[4] dangxinxing090-svg/dsh-plugin-brief — brief > How it works\nModel output is sanitized before rendering: only a small allow-list of bare text tags survives, every attribute is stripped, and `<script>`-like elements are removed whole.\n\n## FAQ\n\n**A slide is filler, like \"plugin updated\".**\nThe plugin already filters status-only and near-empty pages, and the rewrite prompt tells the model not to emit them. If one slips through, open an issue with that slide's text.\n\n**A table renders as a row of pipes.**\nThat turn did not go through the HTML path. Open an issue with the full reply.\n\n**I want the agent to answer plainly in the first place, not be translated afterwards.**\nThat is a different change — it belongs in the agent's prompt, not this plugin. This plugin deliberately leaves the agent's own words alone, because those words are also what it uses to keep working.\n\n**The reply was long. Did I lose content?**\nThe deck shows at most one conclusion slide plus five process slides. Everything else is in the full-original view.\n\n**Does this send my data anywhere?**\nNo. The rewrite uses the same model service your conversation already uses. This plugin has no network access of its own and collects nothing.\n\n\n\n[5] NIRVANA-APOC/dsh-litnotes — dsh-litnotes · The Margin Desk\n# dsh-litnotes · The Margin Desk\n\n> **Put the AI in the margin, not in another window.**\n\nA local-first AI literature desk that plugs into the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) Web UI: a paper library, bilingual reading, annotations and AI conversation that sit on the page, and a knowledge graph grown out of your papers.\n\n<sub>[**English**](README.md) · [简体中文](README.zh.md)</sub>\n\n<sub>Every screenshot was captured from the plugin running for real; the sample paper is *Attention Is All You Need*, parsed by the local engine with no upload.</sub>\n\n## Why the margin\n\nMost AI reading tools put the conversation in a floating window: ask a question, switch back to the text, hunt for the quote — attention split in two. dsh-litnotes answers differently: **AI belongs in the margin, just as annotations always have.**\n\n- **Your eyes never leave the page.** The paper and the margin are two independent reading surfaces — scrolling one never drags the other. Annotations and AI answers are pinned to their place in the text, and a 1px tether ties each margin entry back to its sentence. Hover either end and the other lights up.\n- **Evidence before conclusions.** Every answer carries `[n]` citations: hover to preview the quoted sentence, click to jump back to it. Quotes are validated verbatim, then checked again for whether they actually support the claim; unverified citations never become annotations.\n- **Order is position.** Margin entries are ordered by where they sit in the text. Read the margin top to bottom, and you read the paper front to back.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: When I drag the window edge while I'm halfway through a long answer, everything shifts around and I lose the sentence I was reading. I'd like the text to just stay put.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2499
+ },
+ "generation": {
+  "text": "The provided passages do not contain a plugin or configuration that prevents text from shifting when the window is resized.\n\nPassage [1] explicitly describes the problem you are experiencing: resizing the window causes the text column to re-wrap, moving the reading line significantly (e.g., 2417px) because the Chat view's resize handler does not restore the reader's anchor. It notes that while a stored width preference (`localStorage[\"dsh.conversation.contentWidth\"]`) fixes the width until the pane can no longer fit it, the text still shifts relative to the viewport as the pane shrinks.\n\nPassage [2] describes `dsh-speak` for voice announcements and does not address window resizing behavior.\nPassage [3] describes `dsh_infj_pet`, an in-window companion that follows the user but does not mention fixing text layout on resize.\nPassage [4] describes `dsh-plugin-brief`, which sanitizes model output and does not address window resizing.\nPassage [5] describes `dsh-litnotes`, which pins annotations to text but does not claim to prevent the main content from shifting on window resize.\n\nNone of the referenced repositories offer a solution to keep the text fixed in place while the window is resized.",
+  "raw_text": "The provided passages do not contain a plugin or configuration that prevents text from shifting when the window is resized.\n\nPassage [1] explicitly describes the problem you are experiencing: resizing the window causes the text column to re-wrap, moving the reading line significantly (e.g., 2417px) because the Chat view's resize handler does not restore the reader's anchor. It notes that while a stored width preference (`localStorage[\"dsh.conversation.contentWidth\"]`) fixes the width until the pane can no longer fit it, the text still shifts relative to the viewport as the pane shrinks.\n\nPassage [2] describes `dsh-speak` for voice announcements and does not address window resizing behavior.\nPassage [3] describes `dsh_infj_pet`, an in-window companion that follows the user but does not mention fixing text layout on resize.\nPassage [4] describes `dsh-plugin-brief`, which sanitizes model output and does not address window resizing.\nPassage [5] describes `dsh-litnotes`, which pins annotations to text but does not claim to prevent the main content from shifting on window resize.\n\nNone of the referenced repositories offer a solution to keep the text fixed in place while the window is resized.",
+  "thinking": "",
+  "prompt_tokens": 2499,
+  "completion_tokens": 261,
+  "ttft_ms": 975.03,
+  "generation_ms": 23228.67,
+  "decode_ms": 22253.65,
+  "tokens_per_sec": 11.73,
+  "tokens_per_sec_incl_prefill": 11.24,
+  "finish_reason": "stop"
+ },
+ "answer": "The provided passages do not contain a plugin or configuration that prevents text from shifting when the window is resized.\n\nPassage [1] explicitly describes the problem you are experiencing: resizing the window causes the text column to re-wrap, moving the reading line significantly (e.g., 2417px) because the Chat view's resize handler does not restore the reader's anchor. It notes that while a stored width preference (`localStorage[\"dsh.conversation.contentWidth\"]`) fixes the width until the pane can no longer fit it, the text still shifts relative to the viewport as the pane shrinks.\n\nPassage [2] describes `dsh-speak` for voice announcements and does not address window resizing behavior.\nPassage [3] describes `dsh_infj_pet`, an in-window companion that follows the user but does not mention fixing text layout on resize.\nPassage [4] describes `dsh-plugin-brief`, which sanitizes model output and does not address window resizing.\nPassage [5] describes `dsh-litnotes`, which pins annotations to text but does not claim to prevent the main content from shifting on window resize.\n\nNone of the referenced repositories offer a solution to keep the text fixed in place while the window is resized.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "nnnanann/Deepseek-harness-freeze-content-on-window-resize",
+   "chunk_id": "md_cap512-9fc17f2bb9f62a8d",
+   "heading_path": "Freeze content on window resize > The problem",
+   "url": "https://github.com/nnnanann/Deepseek-harness-freeze-content-on-window-resize/blob/HEAD/README.md#the-problem",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Alan2Z/dsh-speak",
+   "chunk_id": "md_cap512-85e173de214a45f6",
+   "heading_path": "dsh-speak 🔊 — Voice announcements for AI coding harnesses > Configuration > DSH plugin config > Option reference",
+   "url": "https://github.com/Alan2Z/dsh-speak/blob/a29bf66a88a9f775769da3f0d380112751efd76f/README.md#option-reference",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "CN-Mg/dsh_infj_pet",
+   "chunk_id": "md_cap512-ba104f9cc9c5e29d",
+   "heading_path": "INFJ Sage · 老绿 > What it does",
+   "url": "https://github.com/CN-Mg/dsh_infj_pet/blob/8895eebca0f8df5c1e8837b545c85fa0b627786f/README.md#what-it-does",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "dangxinxing090-svg/dsh-plugin-brief",
+   "chunk_id": "md_cap512-9946f095c7f7b68f",
+   "heading_path": "brief > How it works",
+   "url": "https://github.com/dangxinxing090-svg/dsh-plugin-brief/blob/5466b48c9b01b549fed3343ad451498cf09cf89d/README.md#how-it-works",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "NIRVANA-APOC/dsh-litnotes",
+   "chunk_id": "md_cap512-ab7032bb22115ed7",
+   "heading_path": "dsh-litnotes · The Margin Desk",
+   "url": "https://github.com/NIRVANA-APOC/dsh-litnotes/blob/HEAD/README.md#dsh-litnotes-the-margin-desk",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "nnnanann/Deepseek-harness-freeze-content-on-window-resize",
+    "chunk_id": "md_cap512-9fc17f2bb9f62a8d",
+    "heading_path": "Freeze content on window resize > The problem",
+    "citation_status": "head_only",
+    "url": "https://github.com/nnnanann/Deepseek-harness-freeze-content-on-window-resize/blob/HEAD/README.md#the-problem"
+   },
+   {
+    "number": 2,
+    "repo": "Alan2Z/dsh-speak",
+    "chunk_id": "md_cap512-85e173de214a45f6",
+    "heading_path": "dsh-speak 🔊 — Voice announcements for AI coding harnesses > Configuration > DSH plugin config > Option reference",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Alan2Z/dsh-speak/blob/a29bf66a88a9f775769da3f0d380112751efd76f/README.md#option-reference"
+   },
+   {
+    "number": 3,
+    "repo": "CN-Mg/dsh_infj_pet",
+    "chunk_id": "md_cap512-ba104f9cc9c5e29d",
+    "heading_path": "INFJ Sage · 老绿 > What it does",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/CN-Mg/dsh_infj_pet/blob/8895eebca0f8df5c1e8837b545c85fa0b627786f/README.md#what-it-does"
+   },
+   {
+    "number": 4,
+    "repo": "dangxinxing090-svg/dsh-plugin-brief",
+    "chunk_id": "md_cap512-9946f095c7f7b68f",
+    "heading_path": "brief > How it works",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/dangxinxing090-svg/dsh-plugin-brief/blob/5466b48c9b01b549fed3343ad451498cf09cf89d/README.md#how-it-works"
+   },
+   {
+    "number": 5,
+    "repo": "NIRVANA-APOC/dsh-litnotes",
+    "chunk_id": "md_cap512-ab7032bb22115ed7",
+    "heading_path": "dsh-litnotes · The Margin Desk",
+    "citation_status": "head_only",
+    "url": "https://github.com/NIRVANA-APOC/dsh-litnotes/blob/HEAD/README.md#dsh-litnotes-the-margin-desk"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "The provided passages do not contain a plugin or configuration that prevents text from shifting when the window is resized.",
+   "It notes that while a stored width preference (`localStorage[\"dsh.conversation.contentWidth\"]`) fixes the width until the pane can no longer fit it, the text still shifts relative to the viewport as the pane shrinks.",
+   "None of the referenced repositories offer a solution to keep the text fixed in place while the window is resized."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 8,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 86.561,
+  "evidence_ms": 56.38,
+  "generation_ms": 23228.67,
+  "ttft_ms": 975.03,
+  "end_to_end_ms": 23371.62,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:52:33Z",
+   "generation_ms": 23233.94,
+   "finish_reason": "stop",
+   "completion_tokens": 261
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:52:33Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:52:33Z"
+ }
+}

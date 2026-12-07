@@ -1,0 +1,1229 @@
+{
+  "manifest_version": "phase3d-artifacts/v1",
+  "phase": "Phase 3D - final test protocol, 164-query blind judging, unified re-evaluation",
+  "generated_at": "2026-12-06T07:30:51Z",
+  "contracts": {
+    "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "split": "test",
+    "queries": 164,
+    "qrels_version": "dsh-readme-eval/v4-test",
+    "qrels_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+    "systems": "BM25 md_cap512 k1=2.0 b=0.75 max; dense qwen3_emb_06b_hctx; hybrid RRF k=10 w_bm25=1.5 w_dense=1.0",
+    "depth_rule": "discovery @10, docQA @5; overall = macro strict nDCG at task depth",
+    "bootstrap": "10000 paired resamples, seed 20261205, 95% percentile CI",
+    "prior_test_use": "Phase 2 reported BM25 on the same test split before Phase 3D"
+  },
+  "freeze": {
+    "frozen_at": "2026-12-06T06:21:39Z",
+    "protocol": {
+      "path": "reports/PHASE3D_PROTOCOL.md",
+      "bytes": 18081,
+      "sha256": "117f5f353b7b0283d705d42001960b136ed25df95b5b2680f86c878d71b16dea"
+    },
+    "config": {
+      "path": "configs/phase3d_test.json",
+      "bytes": 17117,
+      "sha256": "6dbcb38e4bbdf7c85ff015d91150b8a701ae0a3ee6f158e73a7b2f2137f45a01"
+    },
+    "all_checks_pass": true
+  },
+  "counts": {
+    "queries": 164,
+    "pooled_pairs": 2424,
+    "inherited_pairs": 723,
+    "new_pairs": 1738,
+    "judged_pairs": 2461,
+    "labels": {
+      "not_relevant": 1758,
+      "relevant": 358,
+      "ambiguous": 86,
+      "partially_relevant": 259
+    },
+    "evidence_spans": 1054,
+    "recheck_pairs": 174,
+    "recheck_kappa": 0.8048,
+    "qrels_checks": {
+      "queries_164": true,
+      "query_ids_match_v2": true,
+      "query_text_unchanged": true,
+      "seed_repos_unchanged": true,
+      "pool_pairs_all_judged": true,
+      "pairs_unique": true,
+      "labels_valid": true,
+      "inherited_pairs_723": true,
+      "new_pairs_1738": true,
+      "adjudication_applied": true,
+      "object_audit_applied": true,
+      "out_of_pool_positives_retained": true,
+      "positives_with_evidence_or_recorded_backfill": true,
+      "backfill_completion_recorded": true,
+      "qrels_hash_saved": true
+    }
+  },
+  "protocol": [
+    {
+      "path": "reports/PHASE3D_PROTOCOL.md",
+      "exists": true,
+      "bytes": 18081,
+      "sha256": "117f5f353b7b0283d705d42001960b136ed25df95b5b2680f86c878d71b16dea"
+    },
+    {
+      "path": "configs/phase3d_test.json",
+      "exists": true,
+      "bytes": 17117,
+      "sha256": "6dbcb38e4bbdf7c85ff015d91150b8a701ae0a3ee6f158e73a7b2f2137f45a01"
+    },
+    {
+      "path": "configs/phase3d_judge_prompt.md",
+      "exists": true,
+      "bytes": 6941,
+      "sha256": "a40ba72f73c256be5e8a7f3dab0040c5529650cb50f7c848fb143f8462bb32db"
+    },
+    {
+      "path": "results/phase3d_test/PROTOCOL_DEVIATIONS.md",
+      "exists": true,
+      "bytes": 2481,
+      "sha256": "8518f9a2c2ef2555a5d07105c27c627fa2b4fc844200636625e1c30b7f3900e4"
+    }
+  ],
+  "object_scope": [
+    {
+      "path": "data/phase3d_test/object_scope/FREEZE.json",
+      "exists": true,
+      "bytes": 1268,
+      "sha256": "9186e693e826d2b37e1ec8d1a9d086c056cd3cb72123396939d99f9fc1569e7f"
+    },
+    {
+      "path": "data/phase3d_test/object_scope/docqa_object_scope.jsonl",
+      "exists": true,
+      "bytes": 63721,
+      "sha256": "88a9ce0a16487e06a85dccb6366b2ce7fa032d1ac12ff7f8c8fad6d2a3e72078"
+    },
+    {
+      "path": "data/phase3d_test/object_scope/docqa_object_scope.md",
+      "exists": true,
+      "bytes": 13226,
+      "sha256": "e5c985868ee0ec8a5406c69fa51e2b905a50b3244d96712f66a3535b3aa148f8"
+    },
+    {
+      "path": "data/phase3d_test/object_scope/docqa_object_scope_summary.json",
+      "exists": true,
+      "bytes": 432,
+      "sha256": "7855ac7db1d0896ef676e6f8c0b9ce7898faca8770ce7b9205a56ccd7701922a"
+    }
+  ],
+  "calibration": [
+    {
+      "path": "data/phase3d_test/calibration/batch.json",
+      "exists": true,
+      "bytes": 31965,
+      "sha256": "a3db709fe4f8547b1e4e5f51cbbb1fa7c78fdfbf71c789f07c68589280d11ff0"
+    },
+    {
+      "path": "data/phase3d_test/calibration/out.jsonl",
+      "exists": true,
+      "bytes": 7370,
+      "sha256": "02f01d52ad0a5981d655bfd8488225d80b1dba7263b4ef8d4cfa4c101502dbbb"
+    },
+    {
+      "path": "results/phase3d_test/CALIBRATION.json",
+      "exists": true,
+      "bytes": 12736,
+      "sha256": "b86d7e2c5387b1aebd51bab649e6d072a9445a1bc0d2c31875d489ffa45f529f"
+    }
+  ],
+  "rankings": [
+    {
+      "path": "results/phase3d_test/rankings/RANKINGS_MANIFEST.json",
+      "exists": true,
+      "bytes": 1260,
+      "sha256": "e5f24f1688cf6b88bb1dd72a9ada23d7965bc94a56fd8ba95d50ed32e3b20df6"
+    },
+    {
+      "path": "results/phase3d_test/rankings/RANKING_VALIDATION.json",
+      "exists": true,
+      "bytes": 2424,
+      "sha256": "b70386a28e0433ea8d8bd032837932c7bc721e7abb470956ec92284407aaacc2"
+    },
+    {
+      "path": "results/phase3d_test/rankings/bm25_test_per_query.jsonl",
+      "exists": true,
+      "bytes": 2819236,
+      "sha256": "b79c9c1d6a8d5ed5ef604b62781cf8e5fc44945ad44f99efb3e54df633d30bc0"
+    },
+    {
+      "path": "results/phase3d_test/rankings/dense_test_per_query.jsonl",
+      "exists": true,
+      "bytes": 3613369,
+      "sha256": "2b4bb66b084247b0c5d0c4e9885adc047e31e2699cef22f2910760795803e9b9"
+    },
+    {
+      "path": "results/phase3d_test/rankings/hybrid_test_per_query.jsonl",
+      "exists": true,
+      "bytes": 3059901,
+      "sha256": "4d2cbe3cbb6a3216f3825f16e597542e6012a78573dcf0e5edf5c4b03290bd7d"
+    }
+  ],
+  "pool": [
+    {
+      "path": "results/phase3d_test/pool/POOL_VERIFICATION.json",
+      "exists": true,
+      "bytes": 463,
+      "sha256": "f5e91fa96edb3c6edb82d3d54bd2f41c4a4807f4fdddb1cd86875af70d6ae6d1"
+    },
+    {
+      "path": "results/phase3d_test/pool/out_of_pool_inherited.jsonl",
+      "exists": true,
+      "bytes": 17411,
+      "sha256": "3559f1f424aac8105e1ca0e213bde32997b23ac36f9098ab4a701a1169adad81"
+    },
+    {
+      "path": "results/phase3d_test/pool/phase3d_pool_manifest.json",
+      "exists": true,
+      "bytes": 3132,
+      "sha256": "194784d47cbf0d2d37859ce9fdaf158b016911ccbdbed1f17792be10a5a394fe"
+    },
+    {
+      "path": "results/phase3d_test/pool/phase3d_pool_test_v1.jsonl",
+      "exists": true,
+      "bytes": 7473263,
+      "sha256": "c92196cd69a605fb97f0150a38b266862b45f6ba0719a02e9fa708e7acf1e03b"
+    },
+    {
+      "path": "results/phase3d_test/pool/phase3d_pool_test_v1_blind.jsonl",
+      "exists": true,
+      "bytes": 3206999,
+      "sha256": "24aa8455dc089599b90c758dcebafc7f5e364c5dcdab3f925fce016d3eebd267"
+    }
+  ],
+  "inheritance": [
+    {
+      "path": "data/phase3d_test/inheritance/INHERITANCE_VERIFICATION.json",
+      "exists": true,
+      "bytes": 942,
+      "sha256": "6302e5df3b33e9cc1559f34b998310c359fd10a9983a7fe4c4a8181d2c0125b9"
+    },
+    {
+      "path": "data/phase3d_test/inheritance/inheritance_reconciliation.md",
+      "exists": true,
+      "bytes": 1064,
+      "sha256": "ac21999ce9bacadefcc5b774fc750748cf674408af4ef8f900e82881182df43d"
+    },
+    {
+      "path": "data/phase3d_test/inheritance/inheritance_summary.json",
+      "exists": true,
+      "bytes": 4228,
+      "sha256": "1a3db88ed1bd8ba4ba53dc9642faf52d2cbc7136be83a9ac01b5d05c7e5f8705"
+    },
+    {
+      "path": "data/phase3d_test/inheritance/inherited_pairs.jsonl",
+      "exists": true,
+      "bytes": 381207,
+      "sha256": "1b7853023c161612048f93ecc0d0fdc318aed7139d0abcf67f58385cb10f03ae"
+    }
+  ],
+  "batches": [
+    {
+      "path": "data/phase3d_test/batches/BATCH_MANIFEST.json",
+      "exists": true,
+      "bytes": 31418,
+      "sha256": "443d20772a32a1fc3d97f9ced84559761dcae6828ccbd4c48ec3d6aebf09e479"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_000.json",
+      "exists": true,
+      "bytes": 71349,
+      "sha256": "d62f6115121acea4a25698d2ae5dc2fba93bcc11c6bb7318c041597b2acd8dda"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_001.json",
+      "exists": true,
+      "bytes": 70008,
+      "sha256": "da4d8e420fe9a74851c0a734b5a011ab28be01b51c2964684963ae4fd0b9089c"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_002.json",
+      "exists": true,
+      "bytes": 77418,
+      "sha256": "a5edd78dca1d9e477fc398ecd66725260fd7390f28f9736b43356fc73ea91ac2"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_003.json",
+      "exists": true,
+      "bytes": 118812,
+      "sha256": "ee891dfc32cecacfde373bb340fff5bc177b4041f052545bd00214231147522e"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_004.json",
+      "exists": true,
+      "bytes": 67160,
+      "sha256": "4d2de61f6055610fcb66e67088f9d793d236aa2d5b5ea4e1a9677aca5d36cc4f"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_005.json",
+      "exists": true,
+      "bytes": 70156,
+      "sha256": "470a074b4b0068dfb24c59bf22ebab5323a4c0812a7d5e11b2b3d7adb89f8c86"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_006.json",
+      "exists": true,
+      "bytes": 124368,
+      "sha256": "7bdf49a03b162c30cac18eb1db16ea0afb95f4f726e4f8608bc6bbc0bc00ce26"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_007.json",
+      "exists": true,
+      "bytes": 68616,
+      "sha256": "a7ca411ec3c817e67fb86f31a187aced02696aa31b2c323cbe762f1d91edbb61"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_008.json",
+      "exists": true,
+      "bytes": 128267,
+      "sha256": "f7033d10570ba6dd52582d4c924447eb0fbdf28e7d2667095f7e71304a2b0da6"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_009.json",
+      "exists": true,
+      "bytes": 95181,
+      "sha256": "63a836feef98d5b2977acab4b851ef6be51c0fec2567ef4dd232d8af0b9c79d1"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_010.json",
+      "exists": true,
+      "bytes": 120104,
+      "sha256": "4be02dfccc7bdd78f83d10be0cf5698c2aa391f7fdb1efc8794df1aa679e9251"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_011.json",
+      "exists": true,
+      "bytes": 97446,
+      "sha256": "42b841c9cb1d40a3f47e2a9f46aa45ccd67ab13f1ebe4e2c6c8c286f2f84088b"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_012.json",
+      "exists": true,
+      "bytes": 56955,
+      "sha256": "257134b16a22766fdc7a56d6fedba074e38a70a9def4c9640404a039af9a362d"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_013.json",
+      "exists": true,
+      "bytes": 80298,
+      "sha256": "81c88942b6b0f1e20504618cc45d68a89e672a26b0e4d207a3a7749efd404b95"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_014.json",
+      "exists": true,
+      "bytes": 140314,
+      "sha256": "32064e40e4fca39a500b3ed8fa214ce6fa6915f9dd175b024192941b802b8cf6"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_015.json",
+      "exists": true,
+      "bytes": 98913,
+      "sha256": "9dcaf7a51a1336c4e4d6f3e39e2899c784396f9c625c9d94ffcac20c548ff4dd"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_016.json",
+      "exists": true,
+      "bytes": 133939,
+      "sha256": "7a9d7374d3f1a4d705fb29644a3bf9ad301b32481661593a5e823c8fbcae781c"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_017.json",
+      "exists": true,
+      "bytes": 103572,
+      "sha256": "56eca7fa07628ec16001b0a18a25fa1a02375240d3014b83e7d7a0e8e409e932"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_018.json",
+      "exists": true,
+      "bytes": 58641,
+      "sha256": "8fc121e801558c0b523c7349670e3c1aabd408e666c250a2e00900bba00ed9f0"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_019.json",
+      "exists": true,
+      "bytes": 63612,
+      "sha256": "17b36a09b18aeadc8b690b389f4e0c83a8ed6fd0f2f4bc0dc7966f9abef0e007"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_020.json",
+      "exists": true,
+      "bytes": 77816,
+      "sha256": "71052e6db6e7bfe2acd23208b9e7f6b4ef4f79e435339275cac14d20886bbdc4"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_021.json",
+      "exists": true,
+      "bytes": 134962,
+      "sha256": "156f83d06ed9023515a0b9d319c167a57e7e29be50e3f87b7eb923b913a9a478"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_022.json",
+      "exists": true,
+      "bytes": 131752,
+      "sha256": "96acda535a3550a4b96fe057323d0229f4db97c7676a8179474efaa170adff53"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_023.json",
+      "exists": true,
+      "bytes": 69553,
+      "sha256": "dab2fff66ffe8585cd73286ef46c3b170d2dd40effda320f85bda108d8208411"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_024.json",
+      "exists": true,
+      "bytes": 59765,
+      "sha256": "05e7c9e59a016bb2030eef51bee6da535f19be9ba3a7bb1967452d792cb8254a"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_025.json",
+      "exists": true,
+      "bytes": 117869,
+      "sha256": "2662afd0b6e1280d743e087f69d5b6ee8d3e69f0e7a4c3ffd1112f614ab8bb71"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_026.json",
+      "exists": true,
+      "bytes": 105300,
+      "sha256": "22e1e451323dee3b3923dc87a2ebd1a1740e082ca455b2da05e4e573a2d4d65c"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_027.json",
+      "exists": true,
+      "bytes": 104884,
+      "sha256": "47759741d05c66ae8300d5315a5f9f0e529fa776c29a9d928d97a1058b84e74d"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_028.json",
+      "exists": true,
+      "bytes": 112989,
+      "sha256": "53736dc50c67d6d14f422209a2b7fd87ee7931de47260b8a65bbe3f6baa5cc61"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_029.json",
+      "exists": true,
+      "bytes": 110332,
+      "sha256": "c199ca78a1d931061c86e0068ecf91a3a396ab2b4f57b0f20213593b0bce0340"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_030.json",
+      "exists": true,
+      "bytes": 62299,
+      "sha256": "8fb0deb88836e54cc564c5dffe254bc4884d4c228fcbe98e48e9f821e9e0284d"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_031.json",
+      "exists": true,
+      "bytes": 131864,
+      "sha256": "e2f3e969b9d97ebf901399fbfbb7aafc590ec3f2d110b70b7cd8362916a7f54d"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_032.json",
+      "exists": true,
+      "bytes": 151327,
+      "sha256": "bf528b988075530b68f1afcfa5c894a042d7df9be45233eb5f435e725257ad1b"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_033.json",
+      "exists": true,
+      "bytes": 134388,
+      "sha256": "decd5906b45371baffbe4874f31b99cbe3d6e676c7f0577681d819a55a308b93"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_034.json",
+      "exists": true,
+      "bytes": 92112,
+      "sha256": "6b9fb01263df7fde7924d738910a39efe53c310c20eba476dc6bd053c07be231"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_035.json",
+      "exists": true,
+      "bytes": 84962,
+      "sha256": "024ba6804794494ed4f24603b6c76182505abf944c8ef1e1428b7ca6f78a2c4e"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_036.json",
+      "exists": true,
+      "bytes": 91723,
+      "sha256": "d438a0d313b248a4b2bf007571cc8698401426ce893a86540fb03654a274cacc"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_037.json",
+      "exists": true,
+      "bytes": 92752,
+      "sha256": "0b7af9dbd96a57929f64a7310506ed9c94ec96a1b78c4c3dfdab3064fe3ae5ea"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_038.json",
+      "exists": true,
+      "bytes": 99882,
+      "sha256": "0f722ddca6988badd5ee7c5a1b52021db0737a3a5cc64c4263be3be059e90582"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_039.json",
+      "exists": true,
+      "bytes": 98434,
+      "sha256": "08a6147327e4a187161085e49966be91c4a84c7919ff1e7b4b45d71975550311"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_040.json",
+      "exists": true,
+      "bytes": 123794,
+      "sha256": "feea1eab79e7ce0e9402924204fbffc5883c121fe794b492973125da3d9f26f7"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_041.json",
+      "exists": true,
+      "bytes": 67207,
+      "sha256": "dc2ad4e3601da9f474c0db4d5790cfb5f3af0bccb538871e550f9db7feede9c1"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_042.json",
+      "exists": true,
+      "bytes": 72887,
+      "sha256": "bf728b23b73f31de7c659979b0f67e88e2dcf7a09520df9b5e8bcb9445ab910c"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_043.json",
+      "exists": true,
+      "bytes": 124330,
+      "sha256": "803b8b073fe2b0d4c7b04dcf502f8e9eb8f8adba253ad3cb940df2603ebad657"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_044.json",
+      "exists": true,
+      "bytes": 84622,
+      "sha256": "fcf93db1851e87c92f7ee66c342f2c6951c2544e173eb2b14b1213b28bdb90af"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_045.json",
+      "exists": true,
+      "bytes": 80702,
+      "sha256": "1a043ded7f95fc6a92a358cacf80142d367b275023aa36be535f92477d11a133"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_046.json",
+      "exists": true,
+      "bytes": 114455,
+      "sha256": "9aef02b00d7831aa422a41e3d9faa42f38e3a3ba17955e77e9132c5995ccbc27"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_047.json",
+      "exists": true,
+      "bytes": 107429,
+      "sha256": "303821ac291212ebbc6f6824c59d002a2031cf9aeb1408f2fa52f5644528c3e4"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_048.json",
+      "exists": true,
+      "bytes": 139293,
+      "sha256": "75a0fd7bb10f68bb3e98332e1b6b9148c8554339a165a7d422154473056672f4"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_049.json",
+      "exists": true,
+      "bytes": 75532,
+      "sha256": "a6809f361d05ced8d3ed5603850a6743c63432fd78afc78e10125a1ceafca7ae"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_050.json",
+      "exists": true,
+      "bytes": 62001,
+      "sha256": "8c5a6e1f49f738eda4814c9fb36287d4025c9f9d66f034f151aff0609881f333"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_051.json",
+      "exists": true,
+      "bytes": 124071,
+      "sha256": "74183e91ebd5ab475176bc65eb826fd466646765a7e138e0dea3bc6150e13dee"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_052.json",
+      "exists": true,
+      "bytes": 130568,
+      "sha256": "084cef11d4bd115f1a6a8ad1397888204a8f42d9c9924e9f04d54054a0ea4030"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_053.json",
+      "exists": true,
+      "bytes": 144768,
+      "sha256": "7da2f67c47046e7a9aaaa10e8109a3618e4d86a7bb25224a2b154e3c167242b8"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_054.json",
+      "exists": true,
+      "bytes": 117783,
+      "sha256": "ebb190974ae5e54bf648fd212e15c43142fc6595fb710111241021862e7096ca"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_055.json",
+      "exists": true,
+      "bytes": 98931,
+      "sha256": "238d7ca2fc0250539967ba6623442e3ae43ba0ecd7b424052fbe9f52ab91039a"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_056.json",
+      "exists": true,
+      "bytes": 94776,
+      "sha256": "5e196698abdad60b15ccc365367c1cb9472d1f7ff2f410f2ebc5fbbea8c648c2"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_057.json",
+      "exists": true,
+      "bytes": 117520,
+      "sha256": "603a4545f33c3199e2e2b4d1a9f20290393f18e9065d8814d8e295dbc0cf2e13"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_058.json",
+      "exists": true,
+      "bytes": 72507,
+      "sha256": "835426e482565877af538f51bb457f341a71aee675d323b4c06779235e44ba0b"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_059.json",
+      "exists": true,
+      "bytes": 129902,
+      "sha256": "f92abc8203f971a4fb2ce3cd6816405339bd6f3c865eb2c2f37a33e1b4a686f2"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_060.json",
+      "exists": true,
+      "bytes": 62313,
+      "sha256": "106023de19ad3314708b97ab28d7bb1e9790f90ac3332fa56c4f19423efbe9a0"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_061.json",
+      "exists": true,
+      "bytes": 84419,
+      "sha256": "49a54742d156800498e27c0f19ffe34af5a84f63a8ee9eb77805aa9fb253039a"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_062.json",
+      "exists": true,
+      "bytes": 112827,
+      "sha256": "6940e3ab3ecceffd5c2edf239c4dff0eba05ffccfd2d88a3968ef914ab7678f9"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_063.json",
+      "exists": true,
+      "bytes": 76568,
+      "sha256": "34a2186716c6955979fbc5dce3dc64718ac7020c5e7371b19b65f205e85eacf7"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_064.json",
+      "exists": true,
+      "bytes": 118897,
+      "sha256": "997f6ef2456ebd8d56a71108bdbf749ef5a8b184f3a9a5556503da82d650a1b9"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_065.json",
+      "exists": true,
+      "bytes": 97246,
+      "sha256": "5cebe47ef6fd0f4e0dea1f09604d097b1e6af4b8111490bf2e32851db8854ba8"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_066.json",
+      "exists": true,
+      "bytes": 126337,
+      "sha256": "c0552992f40f09f717da03610134c10ba1f7376eb5a1807d73a7e38fd0dbc3f6"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_067.json",
+      "exists": true,
+      "bytes": 74690,
+      "sha256": "f44d94a293de04cf0a074a7cbc0a3acfe7af7f2ecd6b14d32b0a1385da8f11b5"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_068.json",
+      "exists": true,
+      "bytes": 76420,
+      "sha256": "6d5a3fdf7823edeeb208d84ec61e4e5d2f0a128031c9fd94dd1165fbeb29b9e1"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_069.json",
+      "exists": true,
+      "bytes": 118446,
+      "sha256": "816324198ae3474c0d4cd394068f9f232353a588a201e6c997ce651f993049db"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_070.json",
+      "exists": true,
+      "bytes": 63141,
+      "sha256": "c9e52638c0d8aeeb9873e6de116897f1254031d74761070341f3e4ecb1a60831"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_071.json",
+      "exists": true,
+      "bytes": 106337,
+      "sha256": "3e4ca8d7babb8e32fcd153fdf62dcbd2d0a98151f3cc25eefd5da3a19fcbb926"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_072.json",
+      "exists": true,
+      "bytes": 66665,
+      "sha256": "9cedd917eade4b1eeab86df9ba3d0b20a7684fc36e0531863491d02b84f67ac6"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_073.json",
+      "exists": true,
+      "bytes": 70469,
+      "sha256": "6fb824cf1b20fd1c60837850e5f7ae6db66b623a2541a2a5ac0bf0050b462cf3"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_074.json",
+      "exists": true,
+      "bytes": 87163,
+      "sha256": "d513328b730ce660f468abf6574ce6290a6d46444bf867933afd3deb7637fd2f"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_075.json",
+      "exists": true,
+      "bytes": 91970,
+      "sha256": "249328f716e014fcd1f1d77222187913c1fee34d5f37c02e599ad6c4fe436493"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_076.json",
+      "exists": true,
+      "bytes": 118090,
+      "sha256": "61bf786dc482cbf4f301a0506a902aab4839c5f29fa3a7ec36773676ba986ab4"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_077.json",
+      "exists": true,
+      "bytes": 126160,
+      "sha256": "fb58194ad0da6100b196aa3b4d49388225590f0a93556aea2e8c40ece980c39b"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_078.json",
+      "exists": true,
+      "bytes": 84305,
+      "sha256": "8839d44f2e74f249922082835bfd58c6def766d072e41616e8129767b869a678"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_079.json",
+      "exists": true,
+      "bytes": 85622,
+      "sha256": "ce29b4f6a483b73073282fed8a0893d574c814bfd5953a32f94cb0c33e368de5"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_080.json",
+      "exists": true,
+      "bytes": 120769,
+      "sha256": "921e22c86cccee925953b7eef62b7a5b5d4e1a39729c96d2a38bbdb0656774f2"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_081.json",
+      "exists": true,
+      "bytes": 57477,
+      "sha256": "53ece1d49f3f6fb571780a5cff889eac8c71a115894644edb896e77daf53599c"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_082.json",
+      "exists": true,
+      "bytes": 63074,
+      "sha256": "324943e38f8f01bc12b62f0ceaef1ec8043f7c7fb1d93fcabd96d840a4a387a0"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_083.json",
+      "exists": true,
+      "bytes": 65041,
+      "sha256": "89bed56871d286f6889e5cd40c41d94247c985814e72301e67d27124251139f8"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_084.json",
+      "exists": true,
+      "bytes": 84877,
+      "sha256": "4a2fa2f4f64376c1a4700fb884660b7b4e034982ac7d54e3b0cc3244bf140f36"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_085.json",
+      "exists": true,
+      "bytes": 141583,
+      "sha256": "55da275a6a41c6f5828c3580cca9d43cdfef1ba70ebfc53c43e7409577d1c477"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_086.json",
+      "exists": true,
+      "bytes": 131873,
+      "sha256": "22e4b85101adb93ea0ab36d028c158624f16975c468a13f9963770d62217bd08"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_087.json",
+      "exists": true,
+      "bytes": 92592,
+      "sha256": "3c1be4cb181ea46150cf9fef1c853d554ca1c248caf784d3075d6f0e71c4194f"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_088.json",
+      "exists": true,
+      "bytes": 106251,
+      "sha256": "1235c680cd0d34c5619f93020a7a8b1f6990f83366f143b5ac7b32acc69ed4b3"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_089.json",
+      "exists": true,
+      "bytes": 110237,
+      "sha256": "4457d91c15ee6ef16046d650b9f0d3dccabd80572cc7925a7f0e995cf4ffecd6"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_090.json",
+      "exists": true,
+      "bytes": 141443,
+      "sha256": "ae06b8939dcbbb4e37944b08d8fb11ab4af92f11730e1d145813b461ab9af707"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_091.json",
+      "exists": true,
+      "bytes": 100215,
+      "sha256": "e6071d980ea569142d2cb426c0f45a6dbb681e67f4c3547433c24ce284aad843"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_092.json",
+      "exists": true,
+      "bytes": 100613,
+      "sha256": "e5d17436031dd6703b6aded6d6b32194a9c602f3975e04769167a0d6abd44908"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_093.json",
+      "exists": true,
+      "bytes": 83302,
+      "sha256": "4c68fd8417f0a3f4640422fc4900e9aadf1aa0fd334b193734107dcf34cdce0f"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_094.json",
+      "exists": true,
+      "bytes": 118134,
+      "sha256": "b8caacd7a5521ba111b73a57a668c45eed6aef64035c839961526dcdca7ed367"
+    },
+    {
+      "path": "data/phase3d_test/batches/batch_095.json",
+      "exists": true,
+      "bytes": 92750,
+      "sha256": "caf571c89b339fe718d48d16fe26fd28bf0598d2fa28c44937e4beb26c6ac53f"
+    }
+  ],
+  "judgments": [
+    {
+      "path": "data/phase3d_test/judgments/INGEST_REPORT.json",
+      "exists": true,
+      "bytes": 8745,
+      "sha256": "4484926bdb140d3cc839135866badb14949847e5b333e1f7d12c394b8e2944d8"
+    },
+    {
+      "path": "data/phase3d_test/judgments/JUDGMENT_SUMMARY.json",
+      "exists": true,
+      "bytes": 14844,
+      "sha256": "6b3d824cb47345321bdf2c16c472d2664a315eb63b2f259813ce29ac1cd2db24"
+    },
+    {
+      "path": "data/phase3d_test/judgments/QUOTE_VERIFICATION.json",
+      "exists": true,
+      "bytes": 121,
+      "sha256": "3006255a4afef2acc29a7ecf2122ef7f9c6b526347bfa94c7486917af4acc9e9"
+    },
+    {
+      "path": "data/phase3d_test/judgments/judgments_new.jsonl",
+      "exists": true,
+      "bytes": 1925424,
+      "sha256": "ab973b2c74e89f994d3ffbeb0e268fea0e74ffb6882ea8dac35d8e99175e891a"
+    }
+  ],
+  "recheck": [
+    {
+      "path": "data/phase3d_test/recheck/RECHECK_INGEST.json",
+      "exists": true,
+      "bytes": 97,
+      "sha256": "cc7e1a2393c58c804fa747becb809ad0bb032485cc223aa5b98e1cb19ff2e0f4"
+    },
+    {
+      "path": "data/phase3d_test/recheck/SAMPLE.json",
+      "exists": true,
+      "bytes": 10775,
+      "sha256": "3cdb140c5e684941dc932d102ebad9fdbdc71deea411bd759666d585967c556e"
+    },
+    {
+      "path": "data/phase3d_test/recheck/recheck.jsonl",
+      "exists": true,
+      "bytes": 189760,
+      "sha256": "e17125e7b9ddbd58d589ab56b579095266be66168d28bd86c9b98d92b057e1ef"
+    },
+    {
+      "path": "results/phase3d_test/recheck/AGREEMENT.json",
+      "exists": true,
+      "bytes": 2856,
+      "sha256": "df57258fda93fb30692e3c7f4d31ed5891ec26eec3a928d4448a115517c37697"
+    }
+  ],
+  "adjudication": [
+    {
+      "path": "data/phase3d_test/adjudication/ADJUDICATION_INGEST.json",
+      "exists": true,
+      "bytes": 61,
+      "sha256": "6f67a628635575c352f92e423aa28d63ec43a0c3f7281d0734c86a1fa0a3bf61"
+    },
+    {
+      "path": "data/phase3d_test/adjudication/ADJUDICATION_MANIFEST.json",
+      "exists": true,
+      "bytes": 109,
+      "sha256": "e479120c04ff2e2b80d487bffecaf204211176722ccc2e8b41229fe4d55a4eb2"
+    },
+    {
+      "path": "data/phase3d_test/adjudication/adjudication.jsonl",
+      "exists": true,
+      "bytes": 23161,
+      "sha256": "979dac39c7bb1e312bccf66fd7a48d0252bed43a0262ba913d3c42be7f244c07"
+    }
+  ],
+  "backfill": [
+    {
+      "path": "data/phase3d_test/backfill/BACKFILL_REPORT.json",
+      "exists": true,
+      "bytes": 112,
+      "sha256": "535202036b6fafa44b4ce96c36417d3387e821b6d36afa0260fa000abcc9d109"
+    },
+    {
+      "path": "data/phase3d_test/backfill/evidence_backfill.jsonl",
+      "exists": true,
+      "bytes": 98608,
+      "sha256": "30d976a612b9cfdefa00db5c305f1030f7e57837fe0a3eabf928a72c79df1227"
+    }
+  ],
+  "qrels": [
+    {
+      "path": "data/eval_reviewed/v4_test/EVAL_MANIFEST_V4_TEST.json",
+      "exists": true,
+      "bytes": 8721,
+      "sha256": "f81e3c3bd1ce7517592bbad382dda3eeaaa0ed22d04dde3b1d61bf50c3af13ce"
+    },
+    {
+      "path": "data/eval_reviewed/v4_test/V4_TEST_CHANGES.md",
+      "exists": true,
+      "bytes": 1443,
+      "sha256": "da631c114df080175c6a96b8891dfa05c45d2f3b03b1e35bb69a44ea616b6517"
+    },
+    {
+      "path": "data/eval_reviewed/v4_test/docqa_object_audit.json",
+      "exists": true,
+      "bytes": 5539,
+      "sha256": "f5b343b344bf9e5a58e08b13f9139493563d70b62c6d9f141ed8191881c9c0ee"
+    },
+    {
+      "path": "data/eval_reviewed/v4_test/eval_test.jsonl",
+      "exists": true,
+      "bytes": 827474,
+      "sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb"
+    },
+    {
+      "path": "data/eval_reviewed/v4_test/evidence_changes_v4_test.jsonl",
+      "exists": true,
+      "bytes": 425751,
+      "sha256": "192ffbbf034c81918da922cb0f0f6121692fae1e384148d73066c3c99f0f85c0"
+    },
+    {
+      "path": "data/eval_reviewed/v4_test/judged_pairs_v4_test.jsonl",
+      "exists": true,
+      "bytes": 1091136,
+      "sha256": "53089e77fa26e4279c3b3f14a883e898ee2b64162098d622762b6dd15dfb46de"
+    },
+    {
+      "path": "data/eval_reviewed/v4_test/label_transitions_v4_test.jsonl",
+      "exists": true,
+      "bytes": 571903,
+      "sha256": "e87163848431fff930c621bde657a6c4e6a4c7bd19ecb159de1db8f9f7494985"
+    }
+  ],
+  "results": [
+    {
+      "path": "results/phase3d_test/CALIBRATION.json",
+      "exists": true,
+      "bytes": 12736,
+      "sha256": "b86d7e2c5387b1aebd51bab649e6d072a9445a1bc0d2c31875d489ffa45f529f"
+    },
+    {
+      "path": "results/phase3d_test/PROTOCOL_FREEZE.json",
+      "exists": true,
+      "bytes": 2760,
+      "sha256": "8f17c81bf77974529a94cd83a4e11a0d7bc9732a9a4a8d3ec4b5eea91be7aa49"
+    },
+    {
+      "path": "results/phase3d_test/RECOMPUTE_CHECK.json",
+      "exists": true,
+      "bytes": 3374,
+      "sha256": "e84323466571ec81d7124d0b1a06d0803b8968a35e5b0ebd16b053a949a41f99"
+    },
+    {
+      "path": "results/phase3d_test/per_query_at10_bm25.jsonl",
+      "exists": true,
+      "bytes": 169901,
+      "sha256": "da6c549addd0ae386b3b4580789b1d910f60a0e459d825d04ff282f3fd66429d"
+    },
+    {
+      "path": "results/phase3d_test/per_query_at10_dense.jsonl",
+      "exists": true,
+      "bytes": 171733,
+      "sha256": "0326263378d73bc12d82c67c15a2d5cbb8f923f913b27c463bc63bd0f2dc3d6c"
+    },
+    {
+      "path": "results/phase3d_test/per_query_at10_hybrid.jsonl",
+      "exists": true,
+      "bytes": 170861,
+      "sha256": "dd2f6c6e26cc49601b929ec688f9b3f70f16b020fe803e9f52358c20e2cc7471"
+    },
+    {
+      "path": "results/phase3d_test/per_query_pool_bm25.jsonl",
+      "exists": true,
+      "bytes": 158963,
+      "sha256": "44ccd5e51ebf47d15f19efa535c5ec352ef9bf3c6643858c6750a4c8cf5afda5"
+    },
+    {
+      "path": "results/phase3d_test/per_query_pool_dense.jsonl",
+      "exists": true,
+      "bytes": 160753,
+      "sha256": "38f52dcb1b4a14c43aac34b199be5a051da7fd20dabb630c51fc4b66d7f00c3f"
+    },
+    {
+      "path": "results/phase3d_test/per_query_pool_hybrid.jsonl",
+      "exists": true,
+      "bytes": 160037,
+      "sha256": "fa0a882fc9bb49c769d725bc9a7cc44dfe54d9fb1b3d944b4954247e90cd18ea"
+    },
+    {
+      "path": "results/phase3d_test/phase3d_evaluation.json",
+      "exists": true,
+      "bytes": 63640,
+      "sha256": "3edcb360a41cba9902cbdf61a66c0405b4650f561662e41ab3d10980d1b421ea"
+    },
+    {
+      "path": "results/phase3d_test/phase3d_smoke_test.json",
+      "exists": true,
+      "bytes": 4520,
+      "sha256": "9b3c93522fb9ecef71946315adf5c055444cd369a30b33cbbda0cf7847b234b8"
+    },
+    {
+      "path": "results/phase3d_test/phase3d_tables.json",
+      "exists": true,
+      "bytes": 62920,
+      "sha256": "1f43d2a292ae4c0e06eec33f77736bc39c237c7f91576a0f2caae41a67d919b0"
+    },
+    {
+      "path": "results/phase3d_test/per_query_at10_bm25.jsonl",
+      "exists": true,
+      "bytes": 169901,
+      "sha256": "da6c549addd0ae386b3b4580789b1d910f60a0e459d825d04ff282f3fd66429d"
+    },
+    {
+      "path": "results/phase3d_test/per_query_at10_dense.jsonl",
+      "exists": true,
+      "bytes": 171733,
+      "sha256": "0326263378d73bc12d82c67c15a2d5cbb8f923f913b27c463bc63bd0f2dc3d6c"
+    },
+    {
+      "path": "results/phase3d_test/per_query_at10_hybrid.jsonl",
+      "exists": true,
+      "bytes": 170861,
+      "sha256": "dd2f6c6e26cc49601b929ec688f9b3f70f16b020fe803e9f52358c20e2cc7471"
+    },
+    {
+      "path": "results/phase3d_test/per_query_pool_bm25.jsonl",
+      "exists": true,
+      "bytes": 158963,
+      "sha256": "44ccd5e51ebf47d15f19efa535c5ec352ef9bf3c6643858c6750a4c8cf5afda5"
+    },
+    {
+      "path": "results/phase3d_test/per_query_pool_dense.jsonl",
+      "exists": true,
+      "bytes": 160753,
+      "sha256": "38f52dcb1b4a14c43aac34b199be5a051da7fd20dabb630c51fc4b66d7f00c3f"
+    },
+    {
+      "path": "results/phase3d_test/per_query_pool_hybrid.jsonl",
+      "exists": true,
+      "bytes": 160037,
+      "sha256": "fa0a882fc9bb49c769d725bc9a7cc44dfe54d9fb1b3d944b4954247e90cd18ea"
+    }
+  ],
+  "scripts": [
+    {
+      "path": "scripts/phase3d_freeze.py",
+      "exists": true,
+      "bytes": 5391,
+      "sha256": "ef28feca4291407b8d705d8d0eeb5c4a69e959d5b6845de7be3f0f206e84b759"
+    },
+    {
+      "path": "scripts/phase3d_object_scope.py",
+      "exists": true,
+      "bytes": 15538,
+      "sha256": "e71c6f68d9a792b1d5e23aacf7dd05e0bf5054a360593e74a54a9e3bb8fd0b9a"
+    },
+    {
+      "path": "scripts/phase3d_calibrate.py",
+      "exists": true,
+      "bytes": 7153,
+      "sha256": "3db7b0882668394064d90b6b65fb3b7222c8a27ccf60a41d4f8f64207a47e479"
+    },
+    {
+      "path": "scripts/phase3d_retrieve.py",
+      "exists": true,
+      "bytes": 15520,
+      "sha256": "b1c92719129d3ddafd31cdb877bd90847e44acf5cb9831b93599d183eb4f69fc"
+    },
+    {
+      "path": "scripts/phase3d_inherit.py",
+      "exists": true,
+      "bytes": 13130,
+      "sha256": "7182e99384035634704af0e47bf26d33c6e97bec830dc317ca71955b8ba5ac61"
+    },
+    {
+      "path": "scripts/phase3d_pool.py",
+      "exists": true,
+      "bytes": 12350,
+      "sha256": "029e23c9588a89f3dafc468423cb4bd1cdc6af84c88d1516a134e791b4fef802"
+    },
+    {
+      "path": "scripts/phase3d_batches.py",
+      "exists": true,
+      "bytes": 7561,
+      "sha256": "2af4827af208ce90ad0eb6af072c3549a26d855fc91173f11204581b00f3d056"
+    },
+    {
+      "path": "scripts/phase3d_tasks.py",
+      "exists": true,
+      "bytes": 4685,
+      "sha256": "7028520e5d5a9a646b532e2910eea1100302ea8bdb25f486012da3b8e943ef5b"
+    },
+    {
+      "path": "scripts/phase3d_ingest.py",
+      "exists": true,
+      "bytes": 15799,
+      "sha256": "7bb064e0acf753dec17ace4f1daedff5d9759c7daaec8f3b36fc7b4692b19820"
+    },
+    {
+      "path": "scripts/phase3d_recheck.py",
+      "exists": true,
+      "bytes": 13964,
+      "sha256": "bb43fff330ca57fb27a0f02e893fa595d796363f5ef6097d5310632696f80d64"
+    },
+    {
+      "path": "scripts/phase3d_backfill.py",
+      "exists": true,
+      "bytes": 9670,
+      "sha256": "48399378f0726f4ac90a8ad69068e96996540dbd12466de0b7b6d869e156f847"
+    },
+    {
+      "path": "scripts/phase3d_build_qrels.py",
+      "exists": true,
+      "bytes": 26060,
+      "sha256": "c4daf2d2ca42d05e65d6156bbe3478817a12fec3429f1c567db75d69f560b6c8"
+    },
+    {
+      "path": "scripts/phase3d_evaluate.py",
+      "exists": true,
+      "bytes": 14251,
+      "sha256": "d4295660bbd8e94b9de563408a9be6dca92fb71988cba6b8cbfbc529186875b1"
+    },
+    {
+      "path": "scripts/phase3d_tables.py",
+      "exists": true,
+      "bytes": 7799,
+      "sha256": "362a7334cf877e72f61466e1e27069ff6fed319b6e79bb37948dc90aa94f9926"
+    },
+    {
+      "path": "scripts/phase3d_recompute.py",
+      "exists": true,
+      "bytes": 6981,
+      "sha256": "e3fa2743438863f06c55b03786c09898ddfe0ab3d65130440d26e4281262bcd5"
+    },
+    {
+      "path": "scripts/make_phase3d_manifest.py",
+      "exists": true,
+      "bytes": 6810,
+      "sha256": "9cda8f1b833b7f64eeee02704018848527754ede0af122fbabede6d389b7d0e9"
+    },
+    {
+      "path": "scripts/smoke_test_phase3d.py",
+      "exists": true,
+      "bytes": 8471,
+      "sha256": "dbb132856a6d7238de87850e113a5e56b2f5665ce6b509974211e5f59f7816af"
+    },
+    {
+      "path": "scripts/verify_manifest.py",
+      "exists": true,
+      "bytes": 3580,
+      "sha256": "6b786aece1c6dcc6ad78944b256e5b24c6266036e19bcf3dc390ac9587dc5987"
+    },
+    {
+      "path": "scripts/content_store.py",
+      "exists": true,
+      "bytes": 12254,
+      "sha256": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f"
+    },
+    {
+      "path": "scripts/phase3c_judging.py",
+      "exists": true,
+      "bytes": 27262,
+      "sha256": "006587b62b0203079b87d9d4606e437cd64f34850401c7d3a8634699a7ff722b"
+    },
+    {
+      "path": "scripts/dense_metrics.py",
+      "exists": true,
+      "bytes": 9744,
+      "sha256": "22cfd433326fa3861a608afd1cc8e9db1c00d18933a2c4d6844c70b08670f1fc"
+    },
+    {
+      "path": "scripts/hybridlib.py",
+      "exists": true,
+      "bytes": 15798,
+      "sha256": "d16900c264ca0c9fd78c6540f7886350e064801f9745453872f3a5ff24dcfd6c"
+    },
+    {
+      "path": "scripts/hybrid_eval.py",
+      "exists": true,
+      "bytes": 12429,
+      "sha256": "1b148fd5eaafa73cb43b369b1a50405d3f86ec7e8374ce0918391edf3b815b99"
+    }
+  ],
+  "configs": [
+    {
+      "path": "configs/phase3d_test.json",
+      "exists": true,
+      "bytes": 17117,
+      "sha256": "6dbcb38e4bbdf7c85ff015d91150b8a701ae0a3ee6f158e73a7b2f2137f45a01"
+    },
+    {
+      "path": "configs/phase3d_judge_prompt.md",
+      "exists": true,
+      "bytes": 6941,
+      "sha256": "a40ba72f73c256be5e8a7f3dab0040c5529650cb50f7c848fb143f8462bb32db"
+    },
+    {
+      "path": "configs/hybrid_experiments.json",
+      "exists": true,
+      "bytes": 6331,
+      "sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6"
+    },
+    {
+      "path": "results/phase3b/HYBRID_SELECTION.json",
+      "exists": true,
+      "bytes": 649,
+      "sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea"
+    }
+  ],
+  "reports": [
+    {
+      "path": "reports/PHASE3D_TEST_REPORT.md",
+      "exists": true,
+      "bytes": 30460,
+      "sha256": "2397f441f637606cf22db587a9026bb7f782cc86f6a57a62c17b9ff81b9fb85a"
+    },
+    {
+      "path": "README.md",
+      "exists": true,
+      "bytes": 21520,
+      "sha256": "205c9874d2649c26b67a60f7e12c8345577d8af6b3ccedf5c8ab68de5ec4723a"
+    }
+  ]
+}

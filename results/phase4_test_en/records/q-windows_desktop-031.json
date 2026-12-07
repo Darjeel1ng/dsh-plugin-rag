@@ -1,0 +1,527 @@
+{
+ "question_id": "q-windows_desktop-031",
+ "task_type": null,
+ "subtype": null,
+ "question": "Which command installs the DSH Plugin Development bundle from its release tarball, and how do I verify the layer shows up in the dumped config?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 93.392,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.817,
+    "encode_ms": 0.0,
+    "search_ms": 10.081
+   },
+   "dense": {
+    "retrieve_ms": 79.546,
+    "encode_ms": 58.193,
+    "search_ms": 21.527
+   },
+   "fusion_ms": 0.358,
+   "evidence_ms": 0.199,
+   "total_ms": 93.314
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "jsoncode/dsh-search-model",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a206bc69ee8b0de4"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "korosu/dsh-web-search-ddg",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1f5960d55a6a14c0"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "Anguis-L/dsh-plugin-adoption",
+    "rrf_score": 0.121040723982,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9db71d08ae280e0b"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "RocoFish/deepseek-memory",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f1c9314c877e4ed4"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "cwbcheng/dsh-commandcode-provider-zdr",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b14401d84a768815",
+     "md_cap512-2556c82f4e52c7eb"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "StvLi/dsh-phoenix",
+    "rrf_score": 0.10641025641,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-845dc62b685876a4"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "WJDdidi-1/dsh-plugin-toolkit",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6333b226810dcf95",
+     "md_cap512-13045ca00d00fc06",
+     "md_cap512-643da7a5b1f85ba6"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6f59eeaf1ccbacaf",
+     "md_cap512-1f4f9cad665a0ca1",
+     "md_cap512-d439315f7b45d0ca"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "CHAAAAA/dsh-devbench-plugin",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0eb353f1223db49b",
+     "md_cap512-28dbdc8f2fd14009"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "PensiveFei/dsh-secure-audit",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-145840a1336d2974",
+     "md_cap512-03914cba39034442"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "jsoncode/dsh-search-model",
+   "chunk_id": "md_cap512-a206bc69ee8b0de4",
+   "heading_path": "dsh-search-model > Installation",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/jsoncode/dsh-search-model/blob/HEAD/README.md#installation",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "f51f0dcdc1121b639b99568db5df55bad103a46bb62e8c55e01dfdd7830c792d",
+   "readme_path": "README.md",
+   "quote": "## Installation\n\nRequires a DSH installation with the `web` profile.\n\n```sh\n# From npm (once published)\ndsh plugin --profile web add dsh-search-model\n\n# From a GitHub Release tarball\ndsh plugin --profile web add ./dsh-search-model-0.1.2.tgz\n\n# From a local checkout (development)\ndsh plugin --profile web add ./\n```\n\nVerify the bundle layer landed, then start / restart the host:\n\n```sh\ndsh --profile web --dump-config   # shows a \"# == dsh-search-model\" layer\ndsh --profile web                 # restart required to pick up lib/client.js\n```\n\n> Installing from source via `github:` direct add does **not** work for this\n> package (there is no `prepare` script by design): git installs fetch sources,\n> which have no built `lib/`. Download the release tarball instead, or install\n> from npm.\n\n## Usage\n\n1. Open any session in the DSH Web GUI.\n2. Click the **model chip** at the right end of the composer tool row (left of\n   the send button).\n3. In the **Model & reasoning effort** menu, open **模型 / Model**.\n4. Type in the search box on top — the list filters instantly (case ignored,\n   multiple keywords AND-ed).\n5. Pick a hit to select it; the selection syncs everywhere (trigger label,\n   `/model`, effort list).\n\nUninstall:\n\n```sh\ndsh plugin --profile web remove dsh-search-model\n```\n\n## Development\n\n```sh\npnpm install\npnpm check     # type-check (tsc -b --pretty false)\npnpm build     # rm lib && tsc -b && tsdown → lib/index.js (host ESM) + lib/client.js (browser factory)\npnpm watch     # rebuild client bundle on change\npnpm verify    # simulate the host __ModuleLoader__ boot against lib/client.js\n```\n\nRelease flow (maintainers):\n\n```sh\npnpm release       # check → build → verify → npm version patch → push tag\n                   # the v* tag triggers .github/workflows/publish.yml:\n                   # build → pack → GitHub Release → npm Trusted Publishing\npnpm publish:npm   # manual local publish channel (runs the full pre-flight)\n```\n\n",
+   "full_chars": 1955,
+   "sent_chars": 1955,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "korosu/dsh-web-search-ddg",
+   "chunk_id": "md_cap512-1f5960d55a6a14c0",
+   "heading_path": "dsh-web-search-ddg > Install",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/korosu/dsh-web-search-ddg/blob/HEAD/README.md#install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "eeb77df2f0df3af969cf89d6f02b69511c276c284f9acde3cec4715727f5ed49",
+   "readme_path": "README.md",
+   "quote": "## Install\n\nOne command. Nothing else needs editing.\n\n```bash\ndsh plugin --profile web add github:korosu/dsh-web-search-ddg\n```\n\nA local clone installs the same way — point the command at the checkout:\n\n```bash\ndsh plugin --profile web add /path/to/dsh-web-search-ddg\n```\n\nThe release tarball installs from a URL that never changes with the version, because every release attaches it under the same stable name:\n\n```bash\ndsh plugin --profile web add https://github.com/korosu/dsh-web-search-ddg/releases/latest/download/dsh-web-search-ddg.tgz\n```\n\nSwap `latest` for a tag to pin (`.../releases/download/v0.2.0/dsh-web-search-ddg.tgz`). All three forms install the same prebuilt `lib/`; only the source differs.\n\nThat is all of it, because `dsh plugin add` does the whole job on its own:\n\n1. It initializes the profile at `$DSH_HOME/profiles/web` if the profile does not exist yet.\n2. It forwards to `pnpm` in the profile directory, so the package and its runtime dependencies (`cheerio`, `@deepseek-ai/schemastery`) are installed.\n3. It reads this package's `dsh.bundle.patch` declaration and appends `dsh-web-search-ddg` to the profile's `dsh.profile.bundles` list.\n4. The loader then applies `cordis.patch.yml` as a patch layer, which mounts the provider and flips the search pin.\n\nYou do **not** edit the profile's own `cordis.patch.yml` — that would only shadow the bundle's layer. Verify without booting, then restart the host (host-side plugin rows do not hot-reload):\n\n```bash\ndsh --profile web --dump-config | grep -A2 searchProvider\ndsh web\n```\n\nYou should see a layer marked `# == dsh-web-search-ddg` and `searchProvider: ddg`.\n\n",
+   "full_chars": 1639,
+   "sent_chars": 1639,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "Anguis-L/dsh-plugin-adoption",
+   "chunk_id": "md_cap512-9db71d08ae280e0b",
+   "heading_path": "dsh-plugin-adoption > Install",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Anguis-L/dsh-plugin-adoption/blob/619e2f3056650d018edea8aae4ea3264b71918d5/README.md#install",
+   "citation_status": "pinned_commit",
+   "commit_sha": "619e2f3056650d018edea8aae4ea3264b71918d5",
+   "readme_sha256": "100b05bae989f3a4f07c9eba3300c959abc0dc36a7582e357a1ad36bf3a4306b",
+   "readme_path": "README.md",
+   "quote": "## Install\n\n**Recommended** 鈥?a prebuilt tarball, so there is no build step and no npm\npublish in the way:\n\n```bash\ndsh plugin --profile <your-profile> add \\\n  https://github.com/Anguis-L/dsh-plugin-adoption/releases/download/v0.2.0/dsh-plugin-adoption-0.2.0.tgz\n```\n\nVerified end to end on a real DSH host: the command above installs in ~4s, and\n`dsh --profile <profile> --dump-config` then shows the bundle layer:\n\n```\n# == dsh-plugin-adoption\n- id: plugin-adoption\n  name: dsh-plugin-adoption\n```\n\nInstalling from the repository also works, and that form is the one 1024Store's\ninstall analytics counts:\n\n```bash\ndsh plugin --profile <your-profile> add github:Anguis-L/dsh-plugin-adoption\n```\n\n```bash\ndsh plugin --profile <your-profile> add dsh-plugin-adoption\n```\n\nVersion **v0.2.0**. Restart `dsh` once after installing (the bundle layer is\nassembled at startup), then ask the agent to call `plugin_adoption`.\n\n",
+   "full_chars": 917,
+   "sent_chars": 917,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "RocoFish/deepseek-memory",
+   "chunk_id": "md_cap512-f1c9314c877e4ed4",
+   "heading_path": "deepseek-memory > Verify it works (3 steps, ~5 minutes)",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/RocoFish/deepseek-memory/blob/HEAD/README.md#verify-it-works-3-steps-5-minutes",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "54a3c49f6b62cbf4c24764a77b067fe4abc6d64445ecd6525a81d3dea50d757b",
+   "readme_path": "README.md",
+   "quote": "## Verify it works (3 steps, ~5 minutes)\n\n- [ ] **1. Install and restart the profile** (command above).\n- [ ] **2. Check the tiers** — ask the model to run `memory_status`. Each tier\n      reports its location and entry count; a tier that cannot be located is\n      reported as disabled, not hidden.\n- [ ] **3. Write, then recall in a fresh session** — say\n      \"Use `memory_add` to remember: I use pnpm, not npm.\" Confirm the entry\n      shows up in `memory_list`, then open a **new** session and ask\n      \"Which package manager do I use?\" It should answer from memory, unprompted.\n\nIf step 3 works, the plugin is installed correctly. If a step fails, see\n[Known limitations](#known-limitations).\n\n",
+   "full_chars": 701,
+   "sent_chars": 701,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "cwbcheng/dsh-commandcode-provider-zdr",
+   "chunk_id": "md_cap512-b14401d84a768815",
+   "heading_path": "dsh-commandcode-provider (ZDR fork) > Updating",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/cwbcheng/dsh-commandcode-provider-zdr/blob/92d22f759e8e854d1da1468dfd7a9ce4d1e36dcc/README.md#updating",
+   "citation_status": "pinned_commit",
+   "commit_sha": "92d22f759e8e854d1da1468dfd7a9ce4d1e36dcc",
+   "readme_sha256": "201f4ca72526b31779d89c0b5abf20b1eb18e17a27db730580edda4006131e54",
+   "readme_path": "README.md",
+   "quote": "## Updating\n\nThe bundle's patch layer is read from the **installed package** at every boot, so updating the package brings in the fixed patch row automatically — you do not need to hand-edit `cordis.patch.yml` unless you copied its contents into your own profile layer.\n\nUpdate according to how you installed it:\n\n```sh\n# From npm (recommended): always the latest published release\ndsh plugin --profile web update @mars-sea/dsh-commandcode-provider\n\n# From GitHub pinned to a tag: point at the new tag\n# (no need to uninstall first — pnpm swaps the pinned revision in place,\n# and the bundle layer is re-read from the installed package on next boot)\ndsh plugin --profile web add github:Mars-Sea/dsh-commandcode-provider#v0.2.1\n\n# From a local checkout: pull the new code, rebuild, restart\ngit -C /path/to/dsh-commandcode-provider pull\nnpm run build --prefix /path/to/dsh-commandcode-provider\ndsh web\n```\n\nThen restart the web app (`dsh web`, or restart the service). Verify the running version with `dsh --profile web --dump-config` — the layer should show `name: '@mars-sea/dsh-commandcode-provider'`.\n\n> **`update` says \"Already up to date\" but the version did not move (pnpm ≥ 11)?** pnpm 11's `minimumReleaseAge` supply-chain policy can refuse to update to a freshly published version and report \"Already up to date\" even though a newer release exists. Pin the exact version instead:\n>\n> ```sh\n> dsh plugin --profile web add @mars-sea/dsh-commandcode-provider@0.1.9\n> ```\n>\n> `add` with an explicit version installs it (and moves your spec to `^0.1.9`). If you trust your registry you can also disable the gate with `pnpm config set minimumReleaseAge 0 --location project` inside the profile directory (or delete the `minimumReleaseAgeExclude` entry pnpm wrote into `pnpm-workspace.yaml`).\n\n",
+   "full_chars": 1795,
+   "sent_chars": 1795,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 17,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 14,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 3,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1849,
+  "prompt_tokens": 2498,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-6f59eeaf1ccbacaf",
+   "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-6333b226810dcf95"
+  },
+  {
+   "chunk_id": "md_cap512-1f4f9cad665a0ca1",
+   "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-13045ca00d00fc06"
+  },
+  {
+   "chunk_id": "md_cap512-d439315f7b45d0ca",
+   "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-643da7a5b1f85ba6"
+  },
+  {
+   "chunk_id": "md_cap512-845dc62b685876a4",
+   "repo": "StvLi/dsh-phoenix",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6333b226810dcf95",
+   "repo": "WJDdidi-1/dsh-plugin-toolkit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0eb353f1223db49b",
+   "repo": "CHAAAAA/dsh-devbench-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-145840a1336d2974",
+   "repo": "PensiveFei/dsh-secure-audit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2556c82f4e52c7eb",
+   "repo": "cwbcheng/dsh-commandcode-provider-zdr",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-13045ca00d00fc06",
+   "repo": "WJDdidi-1/dsh-plugin-toolkit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-28dbdc8f2fd14009",
+   "repo": "CHAAAAA/dsh-devbench-plugin",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] jsoncode/dsh-search-model — dsh-search-model > Installation\n## Installation\n\nRequires a DSH installation with the `web` profile.\n\n```sh\n# From npm (once published)\ndsh plugin --profile web add dsh-search-model\n\n# From a GitHub Release tarball\ndsh plugin --profile web add ./dsh-search-model-0.1.2.tgz\n\n# From a local checkout (development)\ndsh plugin --profile web add ./\n```\n\nVerify the bundle layer landed, then start / restart the host:\n\n```sh\ndsh --profile web --dump-config   # shows a \"# == dsh-search-model\" layer\ndsh --profile web                 # restart required to pick up lib/client.js\n```\n\n> Installing from source via `github:` direct add does **not** work for this\n> package (there is no `prepare` script by design): git installs fetch sources,\n> which have no built `lib/`. Download the release tarball instead, or install\n> from npm.\n\n## Usage\n\n1. Open any session in the DSH Web GUI.\n2. Click the **model chip** at the right end of the composer tool row (left of\n   the send button).\n3. In the **Model & reasoning effort** menu, open **模型 / Model**.\n4. Type in the search box on top — the list filters instantly (case ignored,\n   multiple keywords AND-ed).\n5. Pick a hit to select it; the selection syncs everywhere (trigger label,\n   `/model`, effort list).\n\nUninstall:\n\n```sh\ndsh plugin --profile web remove dsh-search-model\n```\n\n## Development\n\n```sh\npnpm install\npnpm check     # type-check (tsc -b --pretty false)\npnpm build     # rm lib && tsc -b && tsdown → lib/index.js (host ESM) + lib/client.js (browser factory)\npnpm watch     # rebuild client bundle on change\npnpm verify    # simulate the host __ModuleLoader__ boot against lib/client.js\n```\n\nRelease flow (maintainers):\n\n```sh\npnpm release       # check → build → verify → npm version patch → push tag\n                   # the v* tag triggers .github/workflows/publish.yml:\n                   # build → pack → GitHub Release → npm Trusted Publishing\npnpm publish:npm   # manual local publish channel (runs the full pre-flight)\n```\n\n\n\n[2] korosu/dsh-web-search-ddg — dsh-web-search-ddg > Install\n## Install\n\nOne command. Nothing else needs editing.\n\n```bash\ndsh plugin --profile web add github:korosu/dsh-web-search-ddg\n```\n\nA local clone installs the same way — point the command at the checkout:\n\n```bash\ndsh plugin --profile web add /path/to/dsh-web-search-ddg\n```\n\nThe release tarball installs from a URL that never changes with the version, because every release attaches it under the same stable name:\n\n```bash\ndsh plugin --profile web add https://github.com/korosu/dsh-web-search-ddg/releases/latest/download/dsh-web-search-ddg.tgz\n```\n\nSwap `latest` for a tag to pin (`.../releases/download/v0.2.0/dsh-web-search-ddg.tgz`). All three forms install the same prebuilt `lib/`; only the source differs.\n\nThat is all of it, because `dsh plugin add` does the whole job on its own:\n\n1. It initializes the profile at `$DSH_HOME/profiles/web` if the profile does not exist yet.\n2. It forwards to `pnpm` in the profile directory, so the package and its runtime dependencies (`cheerio`, `@deepseek-ai/schemastery`) are installed.\n3. It reads this package's `dsh.bundle.patch` declaration and appends `dsh-web-search-ddg` to the profile's `dsh.profile.bundles` list.\n4. The loader then applies `cordis.patch.yml` as a patch layer, which mounts the provider and flips the search pin.\n\nYou do **not** edit the profile's own `cordis.patch.yml` — that would only shadow the bundle's layer. Verify without booting, then restart the host (host-side plugin rows do not hot-reload):\n\n```bash\ndsh --profile web --dump-config | grep -A2 searchProvider\ndsh web\n```\n\nYou should see a layer marked `# == dsh-web-search-ddg` and `searchProvider: ddg`.\n\n\n\n[3] Anguis-L/dsh-plugin-adoption — dsh-plugin-adoption > Install\n## Install\n\n**Recommended** 鈥?a prebuilt tarball, so there is no build step and no npm\npublish in the way:\n\n```bash\ndsh plugin --profile <your-profile> add \\\n  https://github.com/Anguis-L/dsh-plugin-adoption/releases/download/v0.2.0/dsh-plugin-adoption-0.2.0.tgz\n```\n\nVerified end to end on a real DSH host: the command above installs in ~4s, and\n`dsh --profile <profile> --dump-config` then shows the bundle layer:\n\n```\n# == dsh-plugin-adoption\n- id: plugin-adoption\n  name: dsh-plugin-adoption\n```\n\nInstalling from the repository also works, and that form is the one 1024Store's\ninstall analytics counts:\n\n```bash\ndsh plugin --profile <your-profile> add github:Anguis-L/dsh-plugin-adoption\n```\n\n```bash\ndsh plugin --profile <your-profile> add dsh-plugin-adoption\n```\n\nVersion **v0.2.0**. Restart `dsh` once after installing (the bundle layer is\nassembled at startup), then ask the agent to call `plugin_adoption`.\n\n\n\n[4] RocoFish/deepseek-memory — deepseek-memory > Verify it works (3 steps, ~5 minutes)\n## Verify it works (3 steps, ~5 minutes)\n\n- [ ] **1. Install and restart the profile** (command above).\n- [ ] **2. Check the tiers** — ask the model to run `memory_status`. Each tier\n      reports its location and entry count; a tier that cannot be located is\n      reported as disabled, not hidden.\n- [ ] **3. Write, then recall in a fresh session** — say\n      \"Use `memory_add` to remember: I use pnpm, not npm.\" Confirm the entry\n      shows up in `memory_list`, then open a **new** session and ask\n      \"Which package manager do I use?\" It should answer from memory, unprompted.\n\nIf step 3 works, the plugin is installed correctly. If a step fails, see\n[Known limitations](#known-limitations).\n\n\n\n[5] cwbcheng/dsh-commandcode-provider-zdr — dsh-commandcode-provider (ZDR fork) > Updating\n## Updating\n\nThe bundle's patch layer is read from the **installed package** at every boot, so updating the package brings in the fixed patch row automatically — you do not need to hand-edit `cordis.patch.yml` unless you copied its contents into your own profile layer.\n\nUpdate according to how you installed it:\n\n```sh\n# From npm (recommended): always the latest published release\ndsh plugin --profile web update @mars-sea/dsh-commandcode-provider\n\n# From GitHub pinned to a tag: point at the new tag\n# (no need to uninstall first — pnpm swaps the pinned revision in place,\n# and the bundle layer is re-read from the installed package on next boot)\ndsh plugin --profile web add github:Mars-Sea/dsh-commandcode-provider#v0.2.1\n\n# From a local checkout: pull the new code, rebuild, restart\ngit -C /path/to/dsh-commandcode-provider pull\nnpm run build --prefix /path/to/dsh-commandcode-provider\ndsh web\n```\n\nThen restart the web app (`dsh web`, or restart the service). Verify the running version with `dsh --profile web --dump-config` — the layer should show `name: '@mars-sea/dsh-commandcode-provider'`.\n\n> **`update` says \"Already up to date\" but the version did not move (pnpm ≥ 11)?** pnpm 11's `minimumReleaseAge` supply-chain policy can refuse to update to a freshly published version and report \"Already up to date\" even though a newer release exists. Pin the exact version instead:\n>\n> ```sh\n> dsh plugin --profile web add @mars-sea/dsh-commandcode-provider@0.1.9\n> ```\n>\n> `add` with an explicit version installs it (and moves your spec to `^0.1.9`). If you trust your registry you can also disable the gate with `pnpm config set minimumReleaseAge 0 --location project` inside the profile directory (or delete the `minimumReleaseAgeExclude` entry pnpm wrote into `pnpm-workspace.yaml`).\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Which command installs the DSH Plugin Development bundle from its release tarball, and how do I verify the layer shows up in the dumped config?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2498
+ },
+ "generation": {
+  "text": "The command to install the DSH Plugin Development bundle from its release tarball is:\n```sh\ndsh plugin --profile web add ./dsh-search-model-0.1.2.tgz\n```\nThis applies to the `dsh-search-model` repository [1].\n\nTo verify the layer shows up in the dumped config, run:\n```sh\ndsh --profile web --dump-config\n```\nYou should see a layer marked `# == dsh-search-model` [1].\n\n*Note: The provided passages do not contain a specific release tarball command or verification step for the `dsh-plugin-adoption` repository, though it mentions a similar verification pattern for its own bundle layer [3].*",
+  "raw_text": "The command to install the DSH Plugin Development bundle from its release tarball is:\n```sh\ndsh plugin --profile web add ./dsh-search-model-0.1.2.tgz\n```\nThis applies to the `dsh-search-model` repository [1].\n\nTo verify the layer shows up in the dumped config, run:\n```sh\ndsh --profile web --dump-config\n```\nYou should see a layer marked `# == dsh-search-model` [1].\n\n*Note: The provided passages do not contain a specific release tarball command or verification step for the `dsh-plugin-adoption` repository, though it mentions a similar verification pattern for its own bundle layer [3].*",
+  "thinking": "",
+  "prompt_tokens": 2498,
+  "completion_tokens": 151,
+  "ttft_ms": 1016.01,
+  "generation_ms": 10359.0,
+  "decode_ms": 9342.99,
+  "tokens_per_sec": 16.16,
+  "tokens_per_sec_incl_prefill": 14.58,
+  "finish_reason": "stop"
+ },
+ "answer": "The command to install the DSH Plugin Development bundle from its release tarball is:\n```sh\ndsh plugin --profile web add ./dsh-search-model-0.1.2.tgz\n```\nThis applies to the `dsh-search-model` repository [1].\n\nTo verify the layer shows up in the dumped config, run:\n```sh\ndsh --profile web --dump-config\n```\nYou should see a layer marked `# == dsh-search-model` [1].\n\n*Note: The provided passages do not contain a specific release tarball command or verification step for the `dsh-plugin-adoption` repository, though it mentions a similar verification pattern for its own bundle layer [3].*",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "jsoncode/dsh-search-model",
+   "chunk_id": "md_cap512-a206bc69ee8b0de4",
+   "heading_path": "dsh-search-model > Installation",
+   "url": "https://github.com/jsoncode/dsh-search-model/blob/HEAD/README.md#installation",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "korosu/dsh-web-search-ddg",
+   "chunk_id": "md_cap512-1f5960d55a6a14c0",
+   "heading_path": "dsh-web-search-ddg > Install",
+   "url": "https://github.com/korosu/dsh-web-search-ddg/blob/HEAD/README.md#install",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "Anguis-L/dsh-plugin-adoption",
+   "chunk_id": "md_cap512-9db71d08ae280e0b",
+   "heading_path": "dsh-plugin-adoption > Install",
+   "url": "https://github.com/Anguis-L/dsh-plugin-adoption/blob/619e2f3056650d018edea8aae4ea3264b71918d5/README.md#install",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "RocoFish/deepseek-memory",
+   "chunk_id": "md_cap512-f1c9314c877e4ed4",
+   "heading_path": "deepseek-memory > Verify it works (3 steps, ~5 minutes)",
+   "url": "https://github.com/RocoFish/deepseek-memory/blob/HEAD/README.md#verify-it-works-3-steps-5-minutes",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "cwbcheng/dsh-commandcode-provider-zdr",
+   "chunk_id": "md_cap512-b14401d84a768815",
+   "heading_path": "dsh-commandcode-provider (ZDR fork) > Updating",
+   "url": "https://github.com/cwbcheng/dsh-commandcode-provider-zdr/blob/92d22f759e8e854d1da1468dfd7a9ce4d1e36dcc/README.md#updating",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "jsoncode/dsh-search-model",
+    "chunk_id": "md_cap512-a206bc69ee8b0de4",
+    "heading_path": "dsh-search-model > Installation",
+    "citation_status": "head_only",
+    "url": "https://github.com/jsoncode/dsh-search-model/blob/HEAD/README.md#installation"
+   },
+   {
+    "number": 3,
+    "repo": "Anguis-L/dsh-plugin-adoption",
+    "chunk_id": "md_cap512-9db71d08ae280e0b",
+    "heading_path": "dsh-plugin-adoption > Install",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Anguis-L/dsh-plugin-adoption/blob/619e2f3056650d018edea8aae4ea3264b71918d5/README.md#install"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The command to install the DSH Plugin Development bundle from its release tarball is:",
+   "dsh plugin --profile web add ./dsh-search-model-0.1.2.tgz",
+   "To verify the layer shows up in the dumped config, run:"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 11,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 93.392,
+  "evidence_ms": 58.04,
+  "generation_ms": 10359.0,
+  "ttft_ms": 1016.01,
+  "end_to_end_ms": 10510.43,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:07:31Z",
+   "generation_ms": 10364.3,
+   "finish_reason": "stop",
+   "completion_tokens": 151
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:07:31Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:07:31Z"
+ }
+}

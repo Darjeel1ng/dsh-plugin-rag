@@ -1,0 +1,501 @@
+{
+ "question_id": "q-vague_requirement-006",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want my requests to fall through an ordered list of model and provider routes when one dies, with circuit breaking so a dead route doesn't get hammered again.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 88.383,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.358,
+    "encode_ms": 0.0,
+    "search_ms": 7.0
+   },
+   "dense": {
+    "retrieve_ms": 77.851,
+    "encode_ms": 57.193,
+    "search_ms": 20.45
+   },
+   "fusion_ms": 0.528,
+   "evidence_ms": 0.332,
+   "total_ms": 88.226
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Letter2025/dsh-model-failover",
+    "rrf_score": 0.198051948052,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a1a69de06558cf13",
+     "md_cap512-603cddfb06604a0c",
+     "md_cap512-3b5bc1a2a43abc15"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "ttmouse/dsh-model-picker",
+    "rrf_score": 0.158333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fa4db6e1d9ffefea",
+     "md_cap512-71bbf613ddf2476e",
+     "md_cap512-2ce7b2797c5a2dd5"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "elanski/dsh-failover-continue",
+    "rrf_score": 0.150062266501,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b658797fed0d4488",
+     "md_cap512-10050476dcd04530"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "orchispring/dsh-poor-router",
+    "rrf_score": 0.146739130435,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-637c843488b93cf3",
+     "md_cap512-a805cb338261b0bf",
+     "md_cap512-fe73737a02be90e8"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "gausszhou/dsh-web-search-local",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bfed53580be1f650"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "CanGeng/llm-fallback",
+    "rrf_score": 0.112121212121,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2bf3ce29a604142d"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "HuaimaoCy/dsh-agent-hub",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8b88621340f19597"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "borncode-app/dsh-minimax-model-sync",
+    "rrf_score": 0.09649122807,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-501bb46d3e0515f8"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "BEAVER-awa/dsh-model-source-picker",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4ff5bd4a3a788296"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "wxxb789/dsh-legion",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f1b27677782795cb",
+     "md_cap512-0c3b6de62400bc16",
+     "md_cap512-073f0c5ed78740e4"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Letter2025/dsh-model-failover",
+   "chunk_id": "md_cap512-a1a69de06558cf13",
+   "heading_path": "dsh-model-failover",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Letter2025/dsh-model-failover/blob/HEAD/README.md#dsh-model-failover",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "79675ba1a32826fe27c2df7cf2e501f5ec570cde8ae5dcc5f47465958f1da19f",
+   "readme_path": "README.md",
+   "quote": "# dsh-model-failover\n\nTwo-level model circuit breaker with failover for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). When a model (or a whole provider) starts failing repeatedly, the plugin opens a circuit and routes the next model request to a configured fallback — no core changes, installable with `dsh plugin`.\n\n## What it does\n\n- **Model circuit** — a `provider/model` route opens after `modelCircuitThreshold` failures inside `burstWindowMs`.\n- **Platform circuit** — a provider opens when `platformCircuitThreshold` distinct models under it are open at once (a platform outage usually takes down every model on it).\n- **Failover** — the next request goes to the first healthy fallback in `fallbacks`; the switch is recorded by the loop itself (`request/header` change) and optionally announced as a user-visible message.\n- **Recovery probes** — an open model circuit is probed after `modelCooldownMs` with a tiny real call; a successful probe closes the circuit, a failed one extends the cooldown.\n- **Composes with `llm-retry`** — per-request backoff retries stay owned by the bundled `llm-retry` policy; the breaker observes the failures that escape it, so transient blips that recover after a retry never trip a circuit.\n\n",
+   "full_chars": 1256,
+   "sent_chars": 1256,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "ttmouse/dsh-model-picker",
+   "chunk_id": "md_cap512-fa4db6e1d9ffefea",
+   "heading_path": "dsh-model-picker > Test",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ttmouse/dsh-model-picker/blob/HEAD/README.md#test",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4bfbb3bc821e4f93f7238dc0e00976920cc06d5ec733aeb3d72cf3bcf8c8a7ba",
+   "readme_path": "README.md",
+   "quote": " is the behaviour that keeps it out of the way without\n  any extra bookkeeping. Also pinned: a stale fallback route reports instead of\n  switching to nothing, a rejected submission is reported and stays retryable\n  rather than latching as done, the designation persists and clears on a second\n  click, a legacy `{route, enabled}` record still yields its route, and an\n  unreachable session leaves the picker listing models normally. The automatic\n  escalation is asserted on the same axis: a watched failure escalates, switches,\n  queues one repair and announces the new model **in place of** the button; a\n  failure found already in the log at attach, a user stop, and a failure with no\n  fallback designated each escalate nothing; a failure on the fallback itself\n  does not switch to itself; and a second failure after the session healed\n  escalates again, which is what keeps the loop breaker per-failure rather than\n  per-session.\n  The failure ledger is asserted end to end: a failed probe writes a timestamped\n  record that survives a remount and still shows on the model row, a probe that\n  answers clears it, a turn that fails stamps the model it failed on while a\n  failure only found in the log stamps nothing, and a stamp past the two-week\n  window never renders at all. The batch probe is asserted on the same axis: a\n  query probes exactly the models it found and nothing else; with no query it\n  probes one route per provider rather than the catalog, and the fixture lists\n  four times as many models as providers so the difference is visible; a starred\n  model — one no first-listed rule could pick — stands in for its provider; every\n  answer lands in the ledger; the button counts while it runs and hands itself\n  back when it ends; the receipt names the provider that failed; and a second\n  click stops the walk with the receipt saying `stopped` rather than `Checked`.\n- `scripts/host-route.mjs` drives the real route handler with a stub `llm`:\n  asserts the row shape, that a throwing provider/model is isolated, and that\n  the 30s cache answers without re-listing. The connection-test route is driven\n  the same way: a clean stream answers OK, while an error finish, an abort or a\n  thrown provider comes back as a failure carrying the reason — and both routes\n  are asserted",
+   "full_chars": 2296,
+   "sent_chars": 2296,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "elanski/dsh-failover-continue",
+   "chunk_id": "md_cap512-b658797fed0d4488",
+   "heading_path": "dsh-failover-continue",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#dsh-failover-continue",
+   "citation_status": "pinned_commit",
+   "commit_sha": "9510510f018702eed2492bca3146a26ddd859535",
+   "readme_sha256": "cd10fe042f4d5f7cb98eaeff55c5eeb9897249811d9158c2128ba1879e28e5c0",
+   "readme_path": "README.md",
+   "quote": "# dsh-failover-continue\n\n[English](#english) | [Русский](#russian)\n\n## English\n\nUnified **auto-continue + model failover** plugin for DeepSeek Harness (DSH).\n\nOne plugin owns the whole resilience loop instead of splitting it across an\nauto-continue plugin and a failover plugin:\n\n- **Ordered fallback chain** with two-level circuit breaking (model + provider).\n  The first failure opens the route (threshold 1); the next request leaves the\n  dead route. A provider that reports `Retry-After` (e.g. gateways answering\n  \"retry in 3594s\") is honoured instead of re-hammered after 60s.\n- **AUTH and BILLING switch the route instead of killing the session.** A\n  401/403 or a billing/check-in 402 opens the failed route and the turn\n  continues on the next healthy fallback. Stop-loss fires only when the whole\n  chain is open.\n- **`CONTEXT_WINDOW_EXCEEDED` is request-scoped**: the oversized request moves\n  to a larger-context candidate without parking the healthy route.\n- **Automatic continuation of failed turns**: live firehose + cold-session scan\n  (survives host restarts: orphaned turns wake up and continue), adaptive\n  backoff, loop guard.\n- **Safety valves**: `maxSwitchesPerStep` caps walk loops; `maxConsecutive`\n  bounds continue storms.\n- **Session-log safety by construction**: the plugin never writes custom event\n  types (the `Session.append` API cannot carry the `ignorable` envelope\n  marker). Switch notices go out as ordinary `user/message` rows; state lives\n  in the status route and the settings namespace.\n- **Bilingual RU/EN settings card**: every string via locale dictionaries\n  (the plugin registers a `ru` language pack — DSH ships only zh/en).\n\n",
+   "full_chars": 1673,
+   "sent_chars": 1673,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "orchispring/dsh-poor-router",
+   "chunk_id": "md_cap512-637c843488b93cf3",
+   "heading_path": "dsh-poor-router > The Broke Manifesto",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/orchispring/dsh-poor-router/blob/HEAD/README.md#the-broke-manifesto",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a0da86a3499e5b00442981789c34651b34ecea94cf57f372655fc6228c32dc0a",
+   "readme_path": "README.md",
+   "quote": "## The Broke Manifesto\n\nThis plugin is built for the broke. **If you can afford API bills, walk away.**\n\nIt is well known that the broke have two defining traits: being *poor*, and being a *ghost*.\n\nPoor: we glance at the pricing page and quietly close the tab. A ghost: wherever there is free quota, that is where we haunt. NVIDIA bonus credits, Qwen giveaway grants, GLM flash tiers, OpenRouter `:free` routes… free APIs are everywhere, yet every one of them dies halfway through the burn — you are mid-sentence when it flatlines; you scramble to another, and the next one is barely breathing too. By the end of the night you have spent hours conducting funerals for free APIs.\n\nAnd so the poor-router makes its grand entrance —\n\n- **It does not give alms; it keeps books.** How much each entry has burned, how many breaths remain, what hour it starts acting up — all on record.\n- **It does not pray; it samples.** Who is healthy right now and who is playing dead is decided by Beta posteriors and Thompson sampling. No superstition.\n- **It does not accept fate; it reroutes.** When this provider dies mid-stream, its same-tier peer steps in seamlessly — your session never knows anything happened.\n- **It does not spend money.** Only when every free model lies dead does the escape hatch release the cheapest capped paid model — and every cent it spends triggers an SMS to inform you of the loss.\n\nThe rich have budget alerts, account managers, SLAs.\n\nWhat do we have? We have **the entire free internet**.\n\n## Why\n\nFree-tier LLM quotas are scattered: NVIDIA's bonus credits, Qwen's giveaway grants, GLM flash tiers, OpenRouter `:free` routes… Each one dies at a different time of day. This plugin treats them as **one pooled resource**: it meters everything you actually send, learns which entries are healthy right now, and quietly swaps the model on failing requests so your run survives instead of dying with the quota.\n\n",
+   "full_chars": 1928,
+   "sent_chars": 1928,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1664,
+  "prompt_tokens": 2289,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-bfed53580be1f650",
+   "repo": "gausszhou/dsh-web-search-local",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2bf3ce29a604142d",
+   "repo": "CanGeng/llm-fallback",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8b88621340f19597",
+   "repo": "HuaimaoCy/dsh-agent-hub",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-501bb46d3e0515f8",
+   "repo": "borncode-app/dsh-minimax-model-sync",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4ff5bd4a3a788296",
+   "repo": "BEAVER-awa/dsh-model-source-picker",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f1b27677782795cb",
+   "repo": "wxxb789/dsh-legion",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-603cddfb06604a0c",
+   "repo": "Letter2025/dsh-model-failover",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-71bbf613ddf2476e",
+   "repo": "ttmouse/dsh-model-picker",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Letter2025/dsh-model-failover — dsh-model-failover\n# dsh-model-failover\n\nTwo-level model circuit breaker with failover for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). When a model (or a whole provider) starts failing repeatedly, the plugin opens a circuit and routes the next model request to a configured fallback — no core changes, installable with `dsh plugin`.\n\n## What it does\n\n- **Model circuit** — a `provider/model` route opens after `modelCircuitThreshold` failures inside `burstWindowMs`.\n- **Platform circuit** — a provider opens when `platformCircuitThreshold` distinct models under it are open at once (a platform outage usually takes down every model on it).\n- **Failover** — the next request goes to the first healthy fallback in `fallbacks`; the switch is recorded by the loop itself (`request/header` change) and optionally announced as a user-visible message.\n- **Recovery probes** — an open model circuit is probed after `modelCooldownMs` with a tiny real call; a successful probe closes the circuit, a failed one extends the cooldown.\n- **Composes with `llm-retry`** — per-request backoff retries stay owned by the bundled `llm-retry` policy; the breaker observes the failures that escape it, so transient blips that recover after a retry never trip a circuit.\n\n\n\n[2] ttmouse/dsh-model-picker — dsh-model-picker > Test\n is the behaviour that keeps it out of the way without\n  any extra bookkeeping. Also pinned: a stale fallback route reports instead of\n  switching to nothing, a rejected submission is reported and stays retryable\n  rather than latching as done, the designation persists and clears on a second\n  click, a legacy `{route, enabled}` record still yields its route, and an\n  unreachable session leaves the picker listing models normally. The automatic\n  escalation is asserted on the same axis: a watched failure escalates, switches,\n  queues one repair and announces the new model **in place of** the button; a\n  failure found already in the log at attach, a user stop, and a failure with no\n  fallback designated each escalate nothing; a failure on the fallback itself\n  does not switch to itself; and a second failure after the session healed\n  escalates again, which is what keeps the loop breaker per-failure rather than\n  per-session.\n  The failure ledger is asserted end to end: a failed probe writes a timestamped\n  record that survives a remount and still shows on the model row, a probe that\n  answers clears it, a turn that fails stamps the model it failed on while a\n  failure only found in the log stamps nothing, and a stamp past the two-week\n  window never renders at all. The batch probe is asserted on the same axis: a\n  query probes exactly the models it found and nothing else; with no query it\n  probes one route per provider rather than the catalog, and the fixture lists\n  four times as many models as providers so the difference is visible; a starred\n  model — one no first-listed rule could pick — stands in for its provider; every\n  answer lands in the ledger; the button counts while it runs and hands itself\n  back when it ends; the receipt names the provider that failed; and a second\n  click stops the walk with the receipt saying `stopped` rather than `Checked`.\n- `scripts/host-route.mjs` drives the real route handler with a stub `llm`:\n  asserts the row shape, that a throwing provider/model is isolated, and that\n  the 30s cache answers without re-listing. The connection-test route is driven\n  the same way: a clean stream answers OK, while an error finish, an abort or a\n  thrown provider comes back as a failure carrying the reason — and both routes\n  are asserted\n\n[3] elanski/dsh-failover-continue — dsh-failover-continue\n# dsh-failover-continue\n\n[English](#english) | [Русский](#russian)\n\n## English\n\nUnified **auto-continue + model failover** plugin for DeepSeek Harness (DSH).\n\nOne plugin owns the whole resilience loop instead of splitting it across an\nauto-continue plugin and a failover plugin:\n\n- **Ordered fallback chain** with two-level circuit breaking (model + provider).\n  The first failure opens the route (threshold 1); the next request leaves the\n  dead route. A provider that reports `Retry-After` (e.g. gateways answering\n  \"retry in 3594s\") is honoured instead of re-hammered after 60s.\n- **AUTH and BILLING switch the route instead of killing the session.** A\n  401/403 or a billing/check-in 402 opens the failed route and the turn\n  continues on the next healthy fallback. Stop-loss fires only when the whole\n  chain is open.\n- **`CONTEXT_WINDOW_EXCEEDED` is request-scoped**: the oversized request moves\n  to a larger-context candidate without parking the healthy route.\n- **Automatic continuation of failed turns**: live firehose + cold-session scan\n  (survives host restarts: orphaned turns wake up and continue), adaptive\n  backoff, loop guard.\n- **Safety valves**: `maxSwitchesPerStep` caps walk loops; `maxConsecutive`\n  bounds continue storms.\n- **Session-log safety by construction**: the plugin never writes custom event\n  types (the `Session.append` API cannot carry the `ignorable` envelope\n  marker). Switch notices go out as ordinary `user/message` rows; state lives\n  in the status route and the settings namespace.\n- **Bilingual RU/EN settings card**: every string via locale dictionaries\n  (the plugin registers a `ru` language pack — DSH ships only zh/en).\n\n\n\n[4] orchispring/dsh-poor-router — dsh-poor-router > The Broke Manifesto\n## The Broke Manifesto\n\nThis plugin is built for the broke. **If you can afford API bills, walk away.**\n\nIt is well known that the broke have two defining traits: being *poor*, and being a *ghost*.\n\nPoor: we glance at the pricing page and quietly close the tab. A ghost: wherever there is free quota, that is where we haunt. NVIDIA bonus credits, Qwen giveaway grants, GLM flash tiers, OpenRouter `:free` routes… free APIs are everywhere, yet every one of them dies halfway through the burn — you are mid-sentence when it flatlines; you scramble to another, and the next one is barely breathing too. By the end of the night you have spent hours conducting funerals for free APIs.\n\nAnd so the poor-router makes its grand entrance —\n\n- **It does not give alms; it keeps books.** How much each entry has burned, how many breaths remain, what hour it starts acting up — all on record.\n- **It does not pray; it samples.** Who is healthy right now and who is playing dead is decided by Beta posteriors and Thompson sampling. No superstition.\n- **It does not accept fate; it reroutes.** When this provider dies mid-stream, its same-tier peer steps in seamlessly — your session never knows anything happened.\n- **It does not spend money.** Only when every free model lies dead does the escape hatch release the cheapest capped paid model — and every cent it spends triggers an SMS to inform you of the loss.\n\nThe rich have budget alerts, account managers, SLAs.\n\nWhat do we have? We have **the entire free internet**.\n\n## Why\n\nFree-tier LLM quotas are scattered: NVIDIA's bonus credits, Qwen's giveaway grants, GLM flash tiers, OpenRouter `:free` routes… Each one dies at a different time of day. This plugin treats them as **one pooled resource**: it meters everything you actually send, learns which entries are healthy right now, and quietly swaps the model on failing requests so your run survives instead of dying with the quota.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want my requests to fall through an ordered list of model and provider routes when one dies, with circuit breaking so a dead route doesn't get hammered again.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2289
+ },
+ "generation": {
+  "text": "To achieve ordered fallback with circuit breaking when a route dies, you can use the following plugins:\n\n*   **elanski/dsh-failover-continue**: This plugin provides an **Ordered fallback chain** with two-level circuit breaking (model + provider). The first failure opens the route (threshold 1), and the next request leaves the dead route. It specifically handles cases where a provider reports `Retry-After` by honoring that header instead of re-hammering after 60s [3].\n*   **Letter2025/dsh-model-failover**: This plugin implements a **Two-level model circuit breaker** with failover. It opens a **Model circuit** after `modelCircuitThreshold` failures inside `burstWindowMs` and a **Platform circuit** when `platformCircuitThreshold` distinct models under a provider are open [1]. It routes the next request to a configured fallback in `fallbacks` and uses **Recovery probes** after `modelCooldownMs` to close the circuit on success [1].\n*   **ttmouse/dsh-model-picker**: This plugin manages model selection and failure escalation. It asserts that a watched failure escalates, switches, and queues a repair, announcing the new model **in place of** the button. It also handles a stale fallback route by reporting it instead of switching to nothing [2].",
+  "raw_text": "To achieve ordered fallback with circuit breaking when a route dies, you can use the following plugins:\n\n*   **elanski/dsh-failover-continue**: This plugin provides an **Ordered fallback chain** with two-level circuit breaking (model + provider). The first failure opens the route (threshold 1), and the next request leaves the dead route. It specifically handles cases where a provider reports `Retry-After` by honoring that header instead of re-hammering after 60s [3].\n*   **Letter2025/dsh-model-failover**: This plugin implements a **Two-level model circuit breaker** with failover. It opens a **Model circuit** after `modelCircuitThreshold` failures inside `burstWindowMs` and a **Platform circuit** when `platformCircuitThreshold` distinct models under a provider are open [1]. It routes the next request to a configured fallback in `fallbacks` and uses **Recovery probes** after `modelCooldownMs` to close the circuit on success [1].\n*   **ttmouse/dsh-model-picker**: This plugin manages model selection and failure escalation. It asserts that a watched failure escalates, switches, and queues a repair, announcing the new model **in place of** the button. It also handles a stale fallback route by reporting it instead of switching to nothing [2].",
+  "thinking": "",
+  "prompt_tokens": 2289,
+  "completion_tokens": 280,
+  "ttft_ms": 851.18,
+  "generation_ms": 24735.92,
+  "decode_ms": 23884.74,
+  "tokens_per_sec": 11.72,
+  "tokens_per_sec_incl_prefill": 11.32,
+  "finish_reason": "length"
+ },
+ "answer": "To achieve ordered fallback with circuit breaking when a route dies, you can use the following plugins:\n\n*   **elanski/dsh-failover-continue**: This plugin provides an **Ordered fallback chain** with two-level circuit breaking (model + provider). The first failure opens the route (threshold 1), and the next request leaves the dead route. It specifically handles cases where a provider reports `Retry-After` by honoring that header instead of re-hammering after 60s [3].\n*   **Letter2025/dsh-model-failover**: This plugin implements a **Two-level model circuit breaker** with failover. It opens a **Model circuit** after `modelCircuitThreshold` failures inside `burstWindowMs` and a **Platform circuit** when `platformCircuitThreshold` distinct models under a provider are open [1]. It routes the next request to a configured fallback in `fallbacks` and uses **Recovery probes** after `modelCooldownMs` to close the circuit on success [1].\n*   **ttmouse/dsh-model-picker**: This plugin manages model selection and failure escalation. It asserts that a watched failure escalates, switches, and queues a repair, announcing the new model **in place of** the button. It also handles a stale fallback route by reporting it instead of switching to nothing [2].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Letter2025/dsh-model-failover",
+   "chunk_id": "md_cap512-a1a69de06558cf13",
+   "heading_path": "dsh-model-failover",
+   "url": "https://github.com/Letter2025/dsh-model-failover/blob/HEAD/README.md#dsh-model-failover",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "ttmouse/dsh-model-picker",
+   "chunk_id": "md_cap512-fa4db6e1d9ffefea",
+   "heading_path": "dsh-model-picker > Test",
+   "url": "https://github.com/ttmouse/dsh-model-picker/blob/HEAD/README.md#test",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "elanski/dsh-failover-continue",
+   "chunk_id": "md_cap512-b658797fed0d4488",
+   "heading_path": "dsh-failover-continue",
+   "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#dsh-failover-continue",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "orchispring/dsh-poor-router",
+   "chunk_id": "md_cap512-637c843488b93cf3",
+   "heading_path": "dsh-poor-router > The Broke Manifesto",
+   "url": "https://github.com/orchispring/dsh-poor-router/blob/HEAD/README.md#the-broke-manifesto",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "elanski/dsh-failover-continue",
+    "chunk_id": "md_cap512-b658797fed0d4488",
+    "heading_path": "dsh-failover-continue",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#dsh-failover-continue"
+   },
+   {
+    "number": 1,
+    "repo": "Letter2025/dsh-model-failover",
+    "chunk_id": "md_cap512-a1a69de06558cf13",
+    "heading_path": "dsh-model-failover",
+    "citation_status": "head_only",
+    "url": "https://github.com/Letter2025/dsh-model-failover/blob/HEAD/README.md#dsh-model-failover"
+   },
+   {
+    "number": 2,
+    "repo": "ttmouse/dsh-model-picker",
+    "chunk_id": "md_cap512-fa4db6e1d9ffefea",
+    "heading_path": "dsh-model-picker > Test",
+    "citation_status": "head_only",
+    "url": "https://github.com/ttmouse/dsh-model-picker/blob/HEAD/README.md#test"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4
+  ],
+  "uncited_claims": [
+   "To achieve ordered fallback with circuit breaking when a route dies, you can use the following plugins:",
+   "**elanski/dsh-failover-continue**: This plugin provides an **Ordered fallback chain** with two-level circuit breaking (model + provider).",
+   "The first failure opens the route (threshold 1), and the next request leaves the dead route.",
+   "**Letter2025/dsh-model-failover**: This plugin implements a **Two-level model circuit breaker** with failover.",
+   "**ttmouse/dsh-model-picker**: This plugin manages model selection and failure escalation.",
+   "It asserts that a watched failure escalates, switches, and queues a repair, announcing the new model **in place of** the button."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 88.383,
+  "evidence_ms": 57.75,
+  "generation_ms": 24735.92,
+  "ttft_ms": 851.18,
+  "end_to_end_ms": 24882.06,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:53:47Z",
+   "generation_ms": 24740.76,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:53:47Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:53:47Z"
+ }
+}

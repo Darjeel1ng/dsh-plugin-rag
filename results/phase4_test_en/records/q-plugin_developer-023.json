@@ -1,0 +1,554 @@
+{
+ "question_id": "q-plugin_developer-023",
+ "task_type": null,
+ "subtype": null,
+ "question": "How do I point dsh-plugin-discourse at my own forum and keep it read-only - which keys go in the profile's cordis.patch.yml, and does a loader override replace the row's whole config or merge with the bundle defaults?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 101.996,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 17.097,
+    "encode_ms": 0.0,
+    "search_ms": 17.143
+   },
+   "dense": {
+    "retrieve_ms": 81.399,
+    "encode_ms": 59.425,
+    "search_ms": 22.201
+   },
+   "fusion_ms": 0.375,
+   "evidence_ms": 0.2,
+   "total_ms": 101.736
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "AkarinLiu/dsh-plugin-discourse",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-02b05ace623f2232",
+     "md_cap512-9feb5439ca8386dd",
+     "md_cap512-18014c585df223a5"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "modouai/dsh-pr-review-plugin",
+    "rrf_score": 0.177631578947,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7edc33e86de7ff6f"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "SodaMem/dsh-plugin-sodamem",
+    "rrf_score": 0.132478632479,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-942bcdc3c2728bd1"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "maci0/dsh-ponytail",
+    "rrf_score": 0.124730409777,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8cb38670ebb7c624",
+     "md_cap512-0f705c90b0b5610f"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "orfeomorello/dsh-websearch-stack",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7f9bd428c48ea721"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "lilinhua0413/dsh-webp-relabel",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-85317b717120e2f5"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "bonerush/dsh-obsidian-mem",
+    "rrf_score": 0.099726775956,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1516532bce67474a"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "grunmin/dsh-acp-enhanced",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5974d69250e6566a",
+     "md_cap512-ea48112208ec8182"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "helloHub1212/dsh-windows-mcp",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c94292fde76df773"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Mooling0602/dsh-mloader",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5bb672bd1692898b"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-9a1b1f6a0bccdaf7",
+   "heading_path": "dsh-plugin-discourse",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#dsh-plugin-discourse",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0e845580294eee81407ec56c9ed363c6a0d053fc",
+   "readme_sha256": "39970721e4549fbeb81bdba5ee7cdb8c5aa2e35d248aad39abc153a09e8f693d",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-discourse\n\n[![npm](https://img.shields.io/npm/v/dsh-plugin-discourse.svg?logo=npm&color=red)](https://www.npmjs.com/package/dsh-plugin-discourse/v/latest) ![NPM Downloads](https://img.shields.io/npm/dw/dsh-plugin-discourse?style=flat&logo=npm&color=red) [![Publish to npm](https://github.com/AkarinLiu/dsh-plugin-discourse/actions/workflows/publish.yml/badge.svg)](https://github.com/AkarinLiu/dsh-plugin-discourse/actions/workflows/publish.yml)\n\nDiscourse administration and agent tools for the [DeepSeek Harness](https://github.com/deepseek-ai).\n\nOne Host plugin registers 17 model-facing tools over the Discourse REST API: an agent can search a\nforum, read topics and profiles, publish posts, carry out the moderator and administrator work a\nstaff account would do in the web UI, and sign in through the user's browser with a scoped user API\nkey.\n\n```\nUser → DSH agent → discourse_* tools → Discourse REST API → forum\n```\n\n",
+   "full_chars": 939,
+   "sent_chars": 939,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-da0a4e6a9cd4ceff",
+   "heading_path": "dsh-plugin-discourse > Tools",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#tools",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0e845580294eee81407ec56c9ed363c6a0d053fc",
+   "readme_sha256": "39970721e4549fbeb81bdba5ee7cdb8c5aa2e35d248aad39abc153a09e8f693d",
+   "readme_path": "README.md",
+   "quote": "## Tools\n\n| Tool                      | Group    | What it does                                                                                                         | Key needed |\n| ------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |\n| `discourse_login`         | auth     | Start browser authorization, report the session, finish an older payload page, cancel a pending attempt, or sign out | no         |\n| `discourse_search`        | read     | Search topics, posts, and users                                                                                      | no         |\n| `discourse_topics`        | read     | List a feed (`latest`/`new`/`unread`/`top`) or one category                                                          | no         |\n| `discourse_topic`         | read     | Read a topic and a slice of its posts                                                                                | no         |\n| `discourse_categories`    | read     | List categories and subcategories with ids                                                                           | no         |\n| `discourse_user`          | read     | Read one profile with roles, trust level, and activity counts                                                        | no         |\n| `discourse_create_topic`  | author   | Create a topic with category and tags                                                                                | yes        |\n| `discourse_reply`         | author   | Reply to a topic, optionally to a specific post                                                                      | yes        |\n| `discourse_update_post`   | author   | Replace a post body                                                                                                  | yes        |\n| `discourse_flag_post`     | author   | Flag a post as spam, inappropriate, or off-topic                                                                     | yes        |\n| `discourse_review_queue`  | moderate | List flagged items awaiting a decision                                                                               | moderator  |\n| `discourse_delete_post`   | moderate | Delete or permanently destroy a post                                                                                 | moderator  |\n| `discourse_restore_post`  | moderate | Restore a deleted post                                                                                               | moderator  |\n| `discourse_admin_users`   | admin    | Search the user directory by status and order                                                                        | admin      |\n| `discourse_moderate_user` | admin    | Suspend, silence, lift a sanction, or activate an account                                                            | admin      |\n| `discourse_site_settings` | admin    | Read settings, or change one by name                                                                                 | admin      |\n| `discourse_admin_stats`   | admin    | Read a dashboard report as a time series                                                                             | admin      |\n\n",
+   "full_chars": 3298,
+   "sent_chars": 3298,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-18014c585df223a5",
+   "heading_path": "dsh-plugin-discourse > Tools",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#tools",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0e845580294eee81407ec56c9ed363c6a0d053fc",
+   "readme_sha256": "39970721e4549fbeb81bdba5ee7cdb8c5aa2e35d248aad39abc153a09e8f693d",
+   "readme_path": "README.md",
+   "quote": "Every listing is bounded (12 items by default, 50 maximum) and every post body is clipped, so a\nthread search never floods the model context. Results keep ids, so a follow-up call reads the detail.\n\n## Install\n\nThe bundle is a profile plugin: it is installed into one DSH profile and selected in that profile's\nbundle list. Install it through the Web UI when you can: DSH's bundle installer replaces an existing\ncopy or local link before it writes the package, while the CLI is a thin pnpm wrapper.\n\n**From the Web UI (recommended)** — open *Settings → Plugins → Install bundle* and enter\n`dsh-plugin-discourse` for the npm package, or `github:AkarinLiu/dsh-plugin-discourse`, or a local\nclone path. DSH installs the package, adds it to the profile's bundle list, and activates it.\n\n**From npm on the CLI** — the launcher passes everything after `plugin` to pnpm, so this is a plain\npnpm install rather than the bundle installer:\n\n```bash\ndsh plugin --profile desktop add dsh-plugin-discourse\n```\n\nAfter a CLI install, select `dsh-plugin-discourse` once in the Plugins page (or through the\n`plugin_manager` tool) so the profile records it as a bundle.\n\n**From a clone** — `gh repo clone AkarinLiu/dsh-plugin-discourse`, then\n`dsh plugin --profile desktop add ./dsh-plugin-discourse`. On Windows this creates a directory\njunction in the profile; read the next section before moving that profile to the npm package.\n\nTo remove it, uninstall the bundle from the Plugins page, which drops the dependency and the bundle\nentry together.\n\n> The plugin is Host-only: no build step, no dependencies, no client assets.\n\n",
+   "full_chars": 1610,
+   "sent_chars": 1610,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-b75c5ca279d1f75e",
+   "heading_path": "dsh-plugin-discourse > Install > Windows: EPERM when replacing a local link",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#windows-eperm-when-replacing-a-local-link",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0e845580294eee81407ec56c9ed363c6a0d053fc",
+   "readme_sha256": "39970721e4549fbeb81bdba5ee7cdb8c5aa2e35d248aad39abc153a09e8f693d",
+   "readme_path": "README.md",
+   "quote": "### Windows: EPERM when replacing a local link\n\nA clone install leaves `node_modules\\dsh-plugin-discourse` as a directory junction. pnpm's hoisted\nlinker does not always record or prune that junction, so a later npm install cannot replace it and\nWindows refuses the rename:\n\n```text\n[ERR_PNPM_EPERM] [importPackage ...\\node_modules\\dsh-plugin-discourse]\nEPERM: operation not permitted, rename '...dsh-plugin-discourse_tmp_...' -> '...dsh-plugin-discourse'\n```\n\nThe checkout is untouched; only the link is stale. From a clone of this repository, let the bundled\ndoctor remove the link and then reinstall:\n\n```bash\nnode scripts/doctor.mjs --profile desktop --fix\ndsh plugin --profile desktop add dsh-plugin-discourse\n```\n\nOr delete the junction by hand and retry:\n\n```powershell\n$link = \"$env:USERPROFILE\\.dsh\\profiles\\desktop\\node_modules\\dsh-plugin-discourse\"\nif ((Get-Item $link -Force -ErrorAction SilentlyContinue).LinkType -eq 'Junction') {\n  (Get-Item $link -Force).Delete()\n}\n```\n\nRestart the Harness after the package is replaced so the new module generation loads.\n\n",
+   "full_chars": 1074,
+   "sent_chars": 1074,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-02b05ace623f2232",
+   "heading_path": "dsh-plugin-discourse > Configure",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#configure",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0e845580294eee81407ec56c9ed363c6a0d053fc",
+   "readme_sha256": "39970721e4549fbeb81bdba5ee7cdb8c5aa2e35d248aad39abc153a09e8f693d",
+   "readme_path": "README.md",
+   "quote": "## Configure\n\nThe bundle ships its defaults in `cordis.patch.yml`, which DSH applies as the bundle layer. To point\nit at your forum, add an override to your **profile's** `cordis.patch.yml` (`$DSH_HOME/profiles/<name>/cordis.patch.yml`):\n\n```yaml\n- id: discourse\n  name: dsh-plugin-discourse\n  config:\n    baseUrl: https://forum.example.com\n    apiKey: ''\n    apiUsername: ''\n    readOnly: true\n    timeoutMs: 20000\n    maxItems: 12\n    authMode: auto\n    loginScopes: read,write,session_info\n    loginClientId: dsh-plugin-discourse\n    loginApplicationName: DeepSeek Harness\n    loginTimeoutMs: 600000\n```\n\nA loader override replaces the row's `config` wholesale, so restate every key you want to keep.\n\n",
+   "full_chars": 705,
+   "sent_chars": 705,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-e23431d986d7bd20",
+   "heading_path": "dsh-plugin-discourse > Configure > Credentials",
+   "repo_rank": 1,
+   "repo_slot": 6,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#credentials",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0e845580294eee81407ec56c9ed363c6a0d053fc",
+   "readme_sha256": "39970721e4549fbeb81bdba5ee7cdb8c5aa2e35d248aad39abc153a09e8f693d",
+   "readme_path": "README.md",
+   "quote": "### Credentials\n\nGenerate a key in Discourse under *Admin → API → API keys*. Two shapes work:\n\n- **Global key with an admin user** — full tool coverage, including `discourse_admin_*`.\n- **Granular key** — grant only the scopes you want (`topics:write`, `posts:write`, `users:moderate`,\n  and similar). Any tool whose scope is missing fails with the forum's own 403 message.\n\nRather than storing the secret in YAML, the plugin also reads it from the environment:\n\n```bash\nexport DISCOURSE_API_KEY=\"...\"\nexport DISCOURSE_API_USERNAME=\"staff-bot\"\n```\n\nRow config wins over the environment when both are present.\n\n",
+   "full_chars": 610,
+   "sent_chars": 610,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 13,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "AkarinLiu/dsh-plugin-discourse"
+  ],
+  "expanded_from_readme": 10,
+  "unique_after_dedupe": 13,
+  "selected": 6,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "AkarinLiu/dsh-plugin-discourse"
+  ],
+  "sent_tokens": 1764,
+  "prompt_tokens": 2458,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-9feb5439ca8386dd",
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-75e301c0c34d14c1",
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-457f18d274634eee",
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-706ed17f56cd5efb",
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5a98715b6c605370",
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-52e58e5e8e29fd47",
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-498808d4891adbcd",
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] AkarinLiu/dsh-plugin-discourse — dsh-plugin-discourse\n# dsh-plugin-discourse\n\n[![npm](https://img.shields.io/npm/v/dsh-plugin-discourse.svg?logo=npm&color=red)](https://www.npmjs.com/package/dsh-plugin-discourse/v/latest) ![NPM Downloads](https://img.shields.io/npm/dw/dsh-plugin-discourse?style=flat&logo=npm&color=red) [![Publish to npm](https://github.com/AkarinLiu/dsh-plugin-discourse/actions/workflows/publish.yml/badge.svg)](https://github.com/AkarinLiu/dsh-plugin-discourse/actions/workflows/publish.yml)\n\nDiscourse administration and agent tools for the [DeepSeek Harness](https://github.com/deepseek-ai).\n\nOne Host plugin registers 17 model-facing tools over the Discourse REST API: an agent can search a\nforum, read topics and profiles, publish posts, carry out the moderator and administrator work a\nstaff account would do in the web UI, and sign in through the user's browser with a scoped user API\nkey.\n\n```\nUser → DSH agent → discourse_* tools → Discourse REST API → forum\n```\n\n\n\n[2] AkarinLiu/dsh-plugin-discourse — dsh-plugin-discourse > Tools\n## Tools\n\n| Tool                      | Group    | What it does                                                                                                         | Key needed |\n| ------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |\n| `discourse_login`         | auth     | Start browser authorization, report the session, finish an older payload page, cancel a pending attempt, or sign out | no         |\n| `discourse_search`        | read     | Search topics, posts, and users                                                                                      | no         |\n| `discourse_topics`        | read     | List a feed (`latest`/`new`/`unread`/`top`) or one category                                                          | no         |\n| `discourse_topic`         | read     | Read a topic and a slice of its posts                                                                                | no         |\n| `discourse_categories`    | read     | List categories and subcategories with ids                                                                           | no         |\n| `discourse_user`          | read     | Read one profile with roles, trust level, and activity counts                                                        | no         |\n| `discourse_create_topic`  | author   | Create a topic with category and tags                                                                                | yes        |\n| `discourse_reply`         | author   | Reply to a topic, optionally to a specific post                                                                      | yes        |\n| `discourse_update_post`   | author   | Replace a post body                                                                                                  | yes        |\n| `discourse_flag_post`     | author   | Flag a post as spam, inappropriate, or off-topic                                                                     | yes        |\n| `discourse_review_queue`  | moderate | List flagged items awaiting a decision                                                                               | moderator  |\n| `discourse_delete_post`   | moderate | Delete or permanently destroy a post                                                                                 | moderator  |\n| `discourse_restore_post`  | moderate | Restore a deleted post                                                                                               | moderator  |\n| `discourse_admin_users`   | admin    | Search the user directory by status and order                                                                        | admin      |\n| `discourse_moderate_user` | admin    | Suspend, silence, lift a sanction, or activate an account                                                            | admin      |\n| `discourse_site_settings` | admin    | Read settings, or change one by name                                                                                 | admin      |\n| `discourse_admin_stats`   | admin    | Read a dashboard report as a time series                                                                             | admin      |\n\n\n\n[3] AkarinLiu/dsh-plugin-discourse — dsh-plugin-discourse > Tools\nEvery listing is bounded (12 items by default, 50 maximum) and every post body is clipped, so a\nthread search never floods the model context. Results keep ids, so a follow-up call reads the detail.\n\n## Install\n\nThe bundle is a profile plugin: it is installed into one DSH profile and selected in that profile's\nbundle list. Install it through the Web UI when you can: DSH's bundle installer replaces an existing\ncopy or local link before it writes the package, while the CLI is a thin pnpm wrapper.\n\n**From the Web UI (recommended)** — open *Settings → Plugins → Install bundle* and enter\n`dsh-plugin-discourse` for the npm package, or `github:AkarinLiu/dsh-plugin-discourse`, or a local\nclone path. DSH installs the package, adds it to the profile's bundle list, and activates it.\n\n**From npm on the CLI** — the launcher passes everything after `plugin` to pnpm, so this is a plain\npnpm install rather than the bundle installer:\n\n```bash\ndsh plugin --profile desktop add dsh-plugin-discourse\n```\n\nAfter a CLI install, select `dsh-plugin-discourse` once in the Plugins page (or through the\n`plugin_manager` tool) so the profile records it as a bundle.\n\n**From a clone** — `gh repo clone AkarinLiu/dsh-plugin-discourse`, then\n`dsh plugin --profile desktop add ./dsh-plugin-discourse`. On Windows this creates a directory\njunction in the profile; read the next section before moving that profile to the npm package.\n\nTo remove it, uninstall the bundle from the Plugins page, which drops the dependency and the bundle\nentry together.\n\n> The plugin is Host-only: no build step, no dependencies, no client assets.\n\n\n\n[4] AkarinLiu/dsh-plugin-discourse — dsh-plugin-discourse > Install > Windows: EPERM when replacing a local link\n### Windows: EPERM when replacing a local link\n\nA clone install leaves `node_modules\\dsh-plugin-discourse` as a directory junction. pnpm's hoisted\nlinker does not always record or prune that junction, so a later npm install cannot replace it and\nWindows refuses the rename:\n\n```text\n[ERR_PNPM_EPERM] [importPackage ...\\node_modules\\dsh-plugin-discourse]\nEPERM: operation not permitted, rename '...dsh-plugin-discourse_tmp_...' -> '...dsh-plugin-discourse'\n```\n\nThe checkout is untouched; only the link is stale. From a clone of this repository, let the bundled\ndoctor remove the link and then reinstall:\n\n```bash\nnode scripts/doctor.mjs --profile desktop --fix\ndsh plugin --profile desktop add dsh-plugin-discourse\n```\n\nOr delete the junction by hand and retry:\n\n```powershell\n$link = \"$env:USERPROFILE\\.dsh\\profiles\\desktop\\node_modules\\dsh-plugin-discourse\"\nif ((Get-Item $link -Force -ErrorAction SilentlyContinue).LinkType -eq 'Junction') {\n  (Get-Item $link -Force).Delete()\n}\n```\n\nRestart the Harness after the package is replaced so the new module generation loads.\n\n\n\n[5] AkarinLiu/dsh-plugin-discourse — dsh-plugin-discourse > Configure\n## Configure\n\nThe bundle ships its defaults in `cordis.patch.yml`, which DSH applies as the bundle layer. To point\nit at your forum, add an override to your **profile's** `cordis.patch.yml` (`$DSH_HOME/profiles/<name>/cordis.patch.yml`):\n\n```yaml\n- id: discourse\n  name: dsh-plugin-discourse\n  config:\n    baseUrl: https://forum.example.com\n    apiKey: ''\n    apiUsername: ''\n    readOnly: true\n    timeoutMs: 20000\n    maxItems: 12\n    authMode: auto\n    loginScopes: read,write,session_info\n    loginClientId: dsh-plugin-discourse\n    loginApplicationName: DeepSeek Harness\n    loginTimeoutMs: 600000\n```\n\nA loader override replaces the row's `config` wholesale, so restate every key you want to keep.\n\n\n\n[6] AkarinLiu/dsh-plugin-discourse — dsh-plugin-discourse > Configure > Credentials\n### Credentials\n\nGenerate a key in Discourse under *Admin → API → API keys*. Two shapes work:\n\n- **Global key with an admin user** — full tool coverage, including `discourse_admin_*`.\n- **Granular key** — grant only the scopes you want (`topics:write`, `posts:write`, `users:moderate`,\n  and similar). Any tool whose scope is missing fails with the forum's own 403 message.\n\nRather than storing the secret in YAML, the plugin also reads it from the environment:\n\n```bash\nexport DISCOURSE_API_KEY=\"...\"\nexport DISCOURSE_API_USERNAME=\"staff-bot\"\n```\n\nRow config wins over the environment when both are present.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: How do I point dsh-plugin-discourse at my own forum and keep it read-only - which keys go in the profile's cordis.patch.yml, and does a loader override replace the row's whole config or merge with the bundle defaults?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2458
+ },
+ "generation": {
+  "text": "To point `dsh-plugin-discourse` at your forum and set it to read-only, add the following configuration to your profile's `cordis.patch.yml` (located at `$DSH_HOME/profiles/<name>/cordis.patch.yml`):\n\n```yaml\n- id: discourse\n  name: dsh-plugin-discourse\n  config:\n    baseUrl: https://your-forum-url.com\n    apiKey: ''\n    apiUsername: ''\n    readOnly: true\n    timeoutMs: 20000\n    maxItems: 12\n    authMode: auto\n    loginScopes: read,write,session_info\n    loginClientId: dsh-plugin-discourse\n    loginApplicationName: DeepSeek Harness\n    loginTimeoutMs: 600000\n```\n\nRegarding the configuration merge behavior: a loader override replaces the row's `config` wholesale, meaning you must restate every key you want to keep rather than merging with the bundle defaults [5].\n\nNote: While the `config` section in the example above includes `apiKey` and `apiUsername` as empty strings, the plugin also reads credentials from the environment variables `DISCOURSE_API_KEY` and `DISCOURSE_API_USERNAME` if they are set, and the row config wins over the environment when both are present [6].",
+  "raw_text": "To point `dsh-plugin-discourse` at your forum and set it to read-only, add the following configuration to your profile's `cordis.patch.yml` (located at `$DSH_HOME/profiles/<name>/cordis.patch.yml`):\n\n```yaml\n- id: discourse\n  name: dsh-plugin-discourse\n  config:\n    baseUrl: https://your-forum-url.com\n    apiKey: ''\n    apiUsername: ''\n    readOnly: true\n    timeoutMs: 20000\n    maxItems: 12\n    authMode: auto\n    loginScopes: read,write,session_info\n    loginClientId: dsh-plugin-discourse\n    loginApplicationName: DeepSeek Harness\n    loginTimeoutMs: 600000\n```\n\nRegarding the configuration merge behavior: a loader override replaces the row's `config` wholesale, meaning you must restate every key you want to keep rather than merging with the bundle defaults [5].\n\nNote: While the `config` section in the example above includes `apiKey` and `apiUsername` as empty strings, the plugin also reads credentials from the environment variables `DISCOURSE_API_KEY` and `DISCOURSE_API_USERNAME` if they are set, and the row config wins over the environment when both are present [6].",
+  "thinking": "",
+  "prompt_tokens": 2458,
+  "completion_tokens": 280,
+  "ttft_ms": 1152.27,
+  "generation_ms": 28194.77,
+  "decode_ms": 27042.5,
+  "tokens_per_sec": 10.35,
+  "tokens_per_sec_incl_prefill": 9.93,
+  "finish_reason": "length"
+ },
+ "answer": "To point `dsh-plugin-discourse` at your forum and set it to read-only, add the following configuration to your profile's `cordis.patch.yml` (located at `$DSH_HOME/profiles/<name>/cordis.patch.yml`):\n\n```yaml\n- id: discourse\n  name: dsh-plugin-discourse\n  config:\n    baseUrl: https://your-forum-url.com\n    apiKey: ''\n    apiUsername: ''\n    readOnly: true\n    timeoutMs: 20000\n    maxItems: 12\n    authMode: auto\n    loginScopes: read,write,session_info\n    loginClientId: dsh-plugin-discourse\n    loginApplicationName: DeepSeek Harness\n    loginTimeoutMs: 600000\n```\n\nRegarding the configuration merge behavior: a loader override replaces the row's `config` wholesale, meaning you must restate every key you want to keep rather than merging with the bundle defaults [5].\n\nNote: While the `config` section in the example above includes `apiKey` and `apiUsername` as empty strings, the plugin also reads credentials from the environment variables `DISCOURSE_API_KEY` and `DISCOURSE_API_USERNAME` if they are set, and the row config wins over the environment when both are present [6].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-9a1b1f6a0bccdaf7",
+   "heading_path": "dsh-plugin-discourse",
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#dsh-plugin-discourse",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-da0a4e6a9cd4ceff",
+   "heading_path": "dsh-plugin-discourse > Tools",
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#tools",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-18014c585df223a5",
+   "heading_path": "dsh-plugin-discourse > Tools",
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#tools",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-b75c5ca279d1f75e",
+   "heading_path": "dsh-plugin-discourse > Install > Windows: EPERM when replacing a local link",
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#windows-eperm-when-replacing-a-local-link",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-02b05ace623f2232",
+   "heading_path": "dsh-plugin-discourse > Configure",
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#configure",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 6,
+   "repo": "AkarinLiu/dsh-plugin-discourse",
+   "chunk_id": "md_cap512-e23431d986d7bd20",
+   "heading_path": "dsh-plugin-discourse > Configure > Credentials",
+   "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#credentials",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 5,
+    "repo": "AkarinLiu/dsh-plugin-discourse",
+    "chunk_id": "md_cap512-02b05ace623f2232",
+    "heading_path": "dsh-plugin-discourse > Configure",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#configure"
+   },
+   {
+    "number": 6,
+    "repo": "AkarinLiu/dsh-plugin-discourse",
+    "chunk_id": "md_cap512-e23431d986d7bd20",
+    "heading_path": "dsh-plugin-discourse > Configure > Credentials",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/AkarinLiu/dsh-plugin-discourse/blob/0e845580294eee81407ec56c9ed363c6a0d053fc/README.md#credentials"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "To point `dsh-plugin-discourse` at your forum and set it to read-only, add the following configuration to your profile's `cordis.patch.yml` (located at `$DSH_HOME/profiles/<name>/cordis.patch.yml`):",
+   "baseUrl: https://your-forum-url.com",
+   "loginScopes: read,write,session_info",
+   "loginApplicationName: DeepSeek Harness"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "Note: While the `config` section in the example above includes `apiKey` and `apiUsername` as empty strings, the plugin also reads credentials from the environment variables `DISCOURSE_API_KEY` and `DISCOURSE_API_USERNAME` if they are set, a",
+    "identifiers": [
+     "apiKey",
+     "apiUsername"
+    ],
+    "cited_numbers": [
+     6
+    ]
+   }
+  ],
+  "n_markers": 2,
+  "n_sentences": 19,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 101.996,
+  "evidence_ms": 68.44,
+  "generation_ms": 28194.77,
+  "ttft_ms": 1152.27,
+  "end_to_end_ms": 28365.21,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:33:15Z",
+   "generation_ms": 28201.02,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:33:15Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:33:15Z"
+ }
+}

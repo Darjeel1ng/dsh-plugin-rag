@@ -1,0 +1,518 @@
+{
+ "question_id": "q-devops_infra-011",
+ "task_type": null,
+ "subtype": null,
+ "question": "Windows box only, and no third-party relay is allowed: mirror one native application window into a sidebar panel, keep the frames coming straight from a capture service on localhost, and replay my mouse and keystrokes into the real window.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 85.016,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.686,
+    "encode_ms": 0.0,
+    "search_ms": 9.08
+   },
+   "dense": {
+    "retrieve_ms": 73.434,
+    "encode_ms": 52.351,
+    "search_ms": 21.17
+   },
+   "fusion_ms": 0.479,
+   "evidence_ms": 0.304,
+   "total_ms": 84.876
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "wz1184197761/dsh-plugin-wremote",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8bf9a793eeddb979",
+     "md_cap512-a3263d92c54aada4",
+     "md_cap512-17226f8f7060dffd"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "1jiegejiayouxuewangan1/dsh-desktop-uia",
+    "rrf_score": 0.145,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ba0e09c04abfdc49",
+     "md_cap512-611b32e407d6d0de",
+     "md_cap512-29ccf1a704c601d8"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "asun-labs/dsh-plugin-computer-user",
+    "rrf_score": 0.119047619048,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b2889f70a021c2bf",
+     "md_cap512-13596fa7ec3c0292",
+     "md_cap512-e7f85ee0ada7624a"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Eclipse-NotFound/dsh-incident-studio",
+    "rrf_score": 0.118506493506,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9b9c46ef7af6532b",
+     "md_cap512-9e3fc74877f9eb41",
+     "md_cap512-4759533fa4e6fba4"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "LXinH3RT/dsh-auto-relay",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b14c4e3b7bdaf76a"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "1azybug/dsh-real-time-computer-use",
+    "rrf_score": 0.104364326376,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5fa1e712264d9680",
+     "md_cap512-f95ed2c4536f279b",
+     "md_cap512-8e273d66c235bd91"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Moyumole/dsh-plugin-updates",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6aad74e27fde1ac9"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "TenDollars-ag/dsh-screenshot",
+    "rrf_score": 0.093968531469,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7bf3744e05587f2e",
+     "md_cap512-a2af15b2b10a5fde"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Max-Null/dsh-quick-toolbar",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8e853d3bb3a81ef0"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "wjh-ux/dsh-wechat-media",
+    "rrf_score": 0.088381330685,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a9c405f62454546b",
+     "md_cap512-8e5d275f75032020"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "wz1184197761/dsh-plugin-wremote",
+   "chunk_id": "md_cap512-8bf9a793eeddb979",
+   "heading_path": "dsh-plugin-wremote",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wz1184197761/dsh-plugin-wremote/blob/HEAD/README.md#dsh-plugin-wremote",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2b39e7db8b2fc9dbcda498f82c8d960f2056b45b75b8106ccdbe0d50e38c1671",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-wremote\n\nMirror a **single window** of a Windows desktop app (built for WeChat) into a DSH sidebar panel,\nwith mouse, wheel, keyboard and text going back to the real window — plus six agent tools so the\nmodel can look at the screen and act on it.\n\nThe screen is not re-rendered, re-encoded or proxied through a third-party service: the panel shows\nthe same MJPEG frames the standalone `wremote` page shows, and clicks are replayed into the real\nwindow through `SendInput`.\n\n> **Windows only.** Capture uses Windows Graphics Capture and input goes through `user32!SendInput`.\n> There is no macOS or Linux path.\n\n## What it looks like\n\n- Sidebar icon **WeChat mirror** → main-column panel with the live window.\n- Click / double click / right click / drag / wheel act on the remote window.\n- Whitelisted keys (arrows, Enter, Esc, Tab, Backspace, Delete, PgUp/PgDn, Home/End, F1–F12) pass through.\n- Text box sends unicode directly — Chinese and emoji work without an IME.\n- Fullscreen uses the **browser Fullscreen API** and renegotiates the source window to the size of\n  your screen, so the picture is 1:1 instead of letterboxed.\n- Save the current frame as an image file from the panel.\n\n## Install\n\n",
+   "full_chars": 1213,
+   "sent_chars": 1213,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "1jiegejiayouxuewangan1/dsh-desktop-uia",
+   "chunk_id": "md_cap512-ba0e09c04abfdc49",
+   "heading_path": "dsh-desktop-uia",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/1jiegejiayouxuewangan1/dsh-desktop-uia/blob/8237631e1dc7d1aaf37466e9682bf3299ad53cd0/README.md#dsh-desktop-uia",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8237631e1dc7d1aaf37466e9682bf3299ad53cd0",
+   "readme_sha256": "60c3611e746706eea393a8ac5a31fca937feadaba0095c5ad2c66d8fd1dd6e57",
+   "readme_path": "README.md",
+   "quote": "# dsh-desktop-uia\n\n**Windows desktop control for [DeepSeek Harness](https://github.com/deepseek-ai) (DSH) through UI Automation: read a window's control tree, drive elements by id, approve every write, and watch it all in the settings panel.**\n\nNo screenshots, no guessed coordinates. The control tree comes straight from Windows UI Automation (UIA), so every element has a stable id, a control type, a name, a rectangle, and the list of UIA patterns it supports. Clicking prefers the element's own Invoke/Value/Selection pattern, which means **covered windows still work and your mouse never moves**.\n\n```\nAgent ──▶ desktop_* tools (host plugin: approval + audit + rendering)\n        ──▶ UiaSidecar.exe (C#/.NET: UI Automation + input injection + GDI capture)\n        ──▶ target application\n                 │\n                 └─▶ browser panel (Settings → Desktop control): windows / tree / action log / policy\n```\n\n> Docs: **[English user guide](GUIDE.md)** · [中文使用说明](使用说明.md) · [中文技术说明](README.zh-CN.md)\n\n*Settings → Desktop control: service state, the live window list, the control tree with element details, and the action log.*\n\n## Requirements\n\n| | |\n| --- | --- |\n| OS | Windows 10 or 11 (x64) |\n| DSH | a profile-based install that accepts third-party bundles (verified against the `0.1.2‑rc.1` / `0.1.5‑rc.1` plugin contracts) |\n| Toolchain | **none** — the sidecar is compiled by the in-box .NET Framework C# compiler (`%WINDIR%\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe`). No .NET SDK, no NuGet, no MSVC, no network. |\n\n",
+   "full_chars": 1537,
+   "sent_chars": 1537,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "asun-labs/dsh-plugin-computer-user",
+   "chunk_id": "md_cap512-b2889f70a021c2bf",
+   "heading_path": "dsh-plugin-computer-user > Architecture",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/asun-labs/dsh-plugin-computer-user/blob/a7b4d36023a8d33264db3c6a1c54c55e3f3c40c1/README.md#architecture",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a7b4d36023a8d33264db3c6a1c54c55e3f3c40c1",
+   "readme_sha256": "31baea8c33eea1b38cc12ea4cae1a99a601903a46c396f2563c52a312f981511",
+   "readme_path": "README.md",
+   "quote": "## Architecture\n\n```\nsrc/\n  index.ts         plugin body — tools, routes, capture loop, settings, /computer\n  tools.ts         the 12 computer_* tools, the mode gate\n  session.ts       VirtualSession — the board the panel renders (frames, overlays, hints)\n  ports.ts         DesktopPort: real (SendInput) vs virtual (record only)\n  geometry.ts      screen ↔ frame ↔ panel transforms (pure, shared by both halves)\n  client.tsx       the sidebar panel + the settings card\n  ps.ts            bundled PowerShell runner (base64 JSON payload)\n  capture.ps1      DPI-aware multi-monitor screenshot  (upstream, unmodified)\n  input.ps1        Win32 SendInput mouse + keyboard    (upstream, unmodified)\ntests/             geometry, session, tools, gate, output guard\n```\n\nThe split that makes the fork work is `ports.ts`: a tool asks a `DesktopPort` to\nclick, and whether that means \"really click\" or \"draw a click on the panel\" is\none swap. `link_mode` changes which port is returned; nothing else in the tool\nlayer knows the difference. It also means the whole tool set is testable without\ntouching a real desktop — the tests do exactly that. The Host keeps only the\nlatest 24 generated panel previews and removes its generated screenshots on an\norderly shutdown. A screenshot path supplied explicitly by a tool caller is not\nmanaged by this cleanup.\n\n`geometry.ts` is shared verbatim by both halves, which is why a click you make on\nthe panel and a click the agent makes through `computer_click` resolve to the\nsame screen pixel instead of merely close to it.\n\n## Requirements\n\nWindows. Tested with DSH `0.2.1-alpha.2`; the package also declares the earlier\n`0.1.5` and `0.1.7` lines. Capture uses `System.Windows.Forms`/`System.Drawing` and input uses Win32\n`SendInput`, both through the bundled PowerShell — no native module, no build\nstep, no external API. On other platforms the panel loads and reports that\ncapture and injection are unavailable.\n\n",
+   "full_chars": 1945,
+   "sent_chars": 1945,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Eclipse-NotFound/dsh-incident-studio",
+   "chunk_id": "md_cap512-9b9c46ef7af6532b",
+   "heading_path": "Incident Studio · dsh-incident-studio > Privacy and boundaries",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Eclipse-NotFound/dsh-incident-studio/blob/97592e6ce14527a323f42ec7fa9d50d8ff1d2f8f/README.md#privacy-and-boundaries",
+   "citation_status": "pinned_commit",
+   "commit_sha": "97592e6ce14527a323f42ec7fa9d50d8ff1d2f8f",
+   "readme_sha256": "a56932935699df1da2dcecc416efeacd4202e22458c814014bd6daac10d4b081",
+   "readme_path": "README.md",
+   "quote": "## Privacy and boundaries\n\n- **Frames are captured only after you press Start recording, and stop when you stop.** The GDI path grabs the whole virtual desktop — move sensitive windows away first.\n- **Key/mouse recording runs only during a recording and, by default, only while a target process is in front.** It records *which key went down/up and where the mouse clicked* — **no text at all** (no layout translation, no `ToUnicode`) — and installs no keyboard hooks. The plugin host process is always excluded, so typing into the panel or the chat is never recorded.\n- Frames, GIFs, the raw key/mouse record and the note are written **only** into the session workspace's `.dsh-incidents/`; `profiles.json` and the three receipts (`client-boot.json`, `capture-capability.json`, `input-capability.json`) live in `$DSH_HOME/storages/dsh-incident-studio/`. The recorder's temporary JSONL lives in the system temp folder and is deleted right after being archived into the incident folder.\n- **No network calls, no telemetry.** Data reaches a model only after you press Fill composer / Send — through DSH's normal message path, exactly like typing it yourself.\n- Every `/dsh-incident-studio/api/*` route goes through the host's same-origin check; other local processes can only push events with the per-process `x-incident-token`. `/open` may only open paths inside this session's `.dsh-incidents/`.\n- The self-check receipts record counts and stages only (`client-boot.json`: how far the page got; `capture-capability.json`: how many screens/windows exist; `input-capability.json`: key-table size and timing). No window titles, no pixels, no keystrokes.\n\n",
+   "full_chars": 1652,
+   "sent_chars": 1652,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "TenDollars-ag/dsh-screenshot",
+   "chunk_id": "md_cap512-7bf3744e05587f2e",
+   "heading_path": "dsh-screenshot",
+   "repo_rank": 8,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/TenDollars-ag/dsh-screenshot/blob/HEAD/README.md#dsh-screenshot",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "38866c0353cfd5eb843bbce4f06fc5b2ae187db24b15549f09f6b78eb91c24b1",
+   "readme_path": "README.md",
+   "quote": "# dsh-screenshot\n\nA screenshot button for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) composer: capture the whole screen or one chosen window, save it as a PNG, and copy it to the clipboard so it can be pasted into the message box.\n\n输入框旁的截图按钮：截取整个屏幕或指定窗口，存成 PNG 并复制到剪贴板，按 `Ctrl+V` 直接粘贴成附件。\n\n## Features\n\n- **Target picker** — one menu lists the whole screen plus every open window (title, process, size).\n- **Window capture via `PrintWindow`** — a window still captures its own content while covered by another window.\n- **DPI aware** — declares per-monitor DPI awareness before measuring, so a 150%-scaled 2560×1600 panel yields a full 2560×1600 capture instead of the top-left crop a DPI-unaware helper produces.\n- **Warm window list** — cached with stale-while-revalidate and prefetched after page load, so the menu opens instantly instead of waiting on a PowerShell start-up.\n- **No build step, no dependencies** — a Host route plus a Client button; nothing to compile.\n\n",
+   "full_chars": 1003,
+   "sent_chars": 1003,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1854,
+  "prompt_tokens": 2528,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-b14c4e3b7bdaf76a",
+   "repo": "LXinH3RT/dsh-auto-relay",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5fa1e712264d9680",
+   "repo": "1azybug/dsh-real-time-computer-use",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6aad74e27fde1ac9",
+   "repo": "Moyumole/dsh-plugin-updates",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8e853d3bb3a81ef0",
+   "repo": "Max-Null/dsh-quick-toolbar",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a9c405f62454546b",
+   "repo": "wjh-ux/dsh-wechat-media",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a3263d92c54aada4",
+   "repo": "wz1184197761/dsh-plugin-wremote",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-611b32e407d6d0de",
+   "repo": "1jiegejiayouxuewangan1/dsh-desktop-uia",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] wz1184197761/dsh-plugin-wremote — dsh-plugin-wremote\n# dsh-plugin-wremote\n\nMirror a **single window** of a Windows desktop app (built for WeChat) into a DSH sidebar panel,\nwith mouse, wheel, keyboard and text going back to the real window — plus six agent tools so the\nmodel can look at the screen and act on it.\n\nThe screen is not re-rendered, re-encoded or proxied through a third-party service: the panel shows\nthe same MJPEG frames the standalone `wremote` page shows, and clicks are replayed into the real\nwindow through `SendInput`.\n\n> **Windows only.** Capture uses Windows Graphics Capture and input goes through `user32!SendInput`.\n> There is no macOS or Linux path.\n\n## What it looks like\n\n- Sidebar icon **WeChat mirror** → main-column panel with the live window.\n- Click / double click / right click / drag / wheel act on the remote window.\n- Whitelisted keys (arrows, Enter, Esc, Tab, Backspace, Delete, PgUp/PgDn, Home/End, F1–F12) pass through.\n- Text box sends unicode directly — Chinese and emoji work without an IME.\n- Fullscreen uses the **browser Fullscreen API** and renegotiates the source window to the size of\n  your screen, so the picture is 1:1 instead of letterboxed.\n- Save the current frame as an image file from the panel.\n\n## Install\n\n\n\n[2] 1jiegejiayouxuewangan1/dsh-desktop-uia — dsh-desktop-uia\n# dsh-desktop-uia\n\n**Windows desktop control for [DeepSeek Harness](https://github.com/deepseek-ai) (DSH) through UI Automation: read a window's control tree, drive elements by id, approve every write, and watch it all in the settings panel.**\n\nNo screenshots, no guessed coordinates. The control tree comes straight from Windows UI Automation (UIA), so every element has a stable id, a control type, a name, a rectangle, and the list of UIA patterns it supports. Clicking prefers the element's own Invoke/Value/Selection pattern, which means **covered windows still work and your mouse never moves**.\n\n```\nAgent ──▶ desktop_* tools (host plugin: approval + audit + rendering)\n        ──▶ UiaSidecar.exe (C#/.NET: UI Automation + input injection + GDI capture)\n        ──▶ target application\n                 │\n                 └─▶ browser panel (Settings → Desktop control): windows / tree / action log / policy\n```\n\n> Docs: **[English user guide](GUIDE.md)** · [中文使用说明](使用说明.md) · [中文技术说明](README.zh-CN.md)\n\n*Settings → Desktop control: service state, the live window list, the control tree with element details, and the action log.*\n\n## Requirements\n\n| | |\n| --- | --- |\n| OS | Windows 10 or 11 (x64) |\n| DSH | a profile-based install that accepts third-party bundles (verified against the `0.1.2‑rc.1` / `0.1.5‑rc.1` plugin contracts) |\n| Toolchain | **none** — the sidecar is compiled by the in-box .NET Framework C# compiler (`%WINDIR%\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe`). No .NET SDK, no NuGet, no MSVC, no network. |\n\n\n\n[3] asun-labs/dsh-plugin-computer-user — dsh-plugin-computer-user > Architecture\n## Architecture\n\n```\nsrc/\n  index.ts         plugin body — tools, routes, capture loop, settings, /computer\n  tools.ts         the 12 computer_* tools, the mode gate\n  session.ts       VirtualSession — the board the panel renders (frames, overlays, hints)\n  ports.ts         DesktopPort: real (SendInput) vs virtual (record only)\n  geometry.ts      screen ↔ frame ↔ panel transforms (pure, shared by both halves)\n  client.tsx       the sidebar panel + the settings card\n  ps.ts            bundled PowerShell runner (base64 JSON payload)\n  capture.ps1      DPI-aware multi-monitor screenshot  (upstream, unmodified)\n  input.ps1        Win32 SendInput mouse + keyboard    (upstream, unmodified)\ntests/             geometry, session, tools, gate, output guard\n```\n\nThe split that makes the fork work is `ports.ts`: a tool asks a `DesktopPort` to\nclick, and whether that means \"really click\" or \"draw a click on the panel\" is\none swap. `link_mode` changes which port is returned; nothing else in the tool\nlayer knows the difference. It also means the whole tool set is testable without\ntouching a real desktop — the tests do exactly that. The Host keeps only the\nlatest 24 generated panel previews and removes its generated screenshots on an\norderly shutdown. A screenshot path supplied explicitly by a tool caller is not\nmanaged by this cleanup.\n\n`geometry.ts` is shared verbatim by both halves, which is why a click you make on\nthe panel and a click the agent makes through `computer_click` resolve to the\nsame screen pixel instead of merely close to it.\n\n## Requirements\n\nWindows. Tested with DSH `0.2.1-alpha.2`; the package also declares the earlier\n`0.1.5` and `0.1.7` lines. Capture uses `System.Windows.Forms`/`System.Drawing` and input uses Win32\n`SendInput`, both through the bundled PowerShell — no native module, no build\nstep, no external API. On other platforms the panel loads and reports that\ncapture and injection are unavailable.\n\n\n\n[4] Eclipse-NotFound/dsh-incident-studio — Incident Studio · dsh-incident-studio > Privacy and boundaries\n## Privacy and boundaries\n\n- **Frames are captured only after you press Start recording, and stop when you stop.** The GDI path grabs the whole virtual desktop — move sensitive windows away first.\n- **Key/mouse recording runs only during a recording and, by default, only while a target process is in front.** It records *which key went down/up and where the mouse clicked* — **no text at all** (no layout translation, no `ToUnicode`) — and installs no keyboard hooks. The plugin host process is always excluded, so typing into the panel or the chat is never recorded.\n- Frames, GIFs, the raw key/mouse record and the note are written **only** into the session workspace's `.dsh-incidents/`; `profiles.json` and the three receipts (`client-boot.json`, `capture-capability.json`, `input-capability.json`) live in `$DSH_HOME/storages/dsh-incident-studio/`. The recorder's temporary JSONL lives in the system temp folder and is deleted right after being archived into the incident folder.\n- **No network calls, no telemetry.** Data reaches a model only after you press Fill composer / Send — through DSH's normal message path, exactly like typing it yourself.\n- Every `/dsh-incident-studio/api/*` route goes through the host's same-origin check; other local processes can only push events with the per-process `x-incident-token`. `/open` may only open paths inside this session's `.dsh-incidents/`.\n- The self-check receipts record counts and stages only (`client-boot.json`: how far the page got; `capture-capability.json`: how many screens/windows exist; `input-capability.json`: key-table size and timing). No window titles, no pixels, no keystrokes.\n\n\n\n[5] TenDollars-ag/dsh-screenshot — dsh-screenshot\n# dsh-screenshot\n\nA screenshot button for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) composer: capture the whole screen or one chosen window, save it as a PNG, and copy it to the clipboard so it can be pasted into the message box.\n\n输入框旁的截图按钮：截取整个屏幕或指定窗口，存成 PNG 并复制到剪贴板，按 `Ctrl+V` 直接粘贴成附件。\n\n## Features\n\n- **Target picker** — one menu lists the whole screen plus every open window (title, process, size).\n- **Window capture via `PrintWindow`** — a window still captures its own content while covered by another window.\n- **DPI aware** — declares per-monitor DPI awareness before measuring, so a 150%-scaled 2560×1600 panel yields a full 2560×1600 capture instead of the top-left crop a DPI-unaware helper produces.\n- **Warm window list** — cached with stale-while-revalidate and prefetched after page load, so the menu opens instantly instead of waiting on a PowerShell start-up.\n- **No build step, no dependencies** — a Host route plus a Client button; nothing to compile.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Windows box only, and no third-party relay is allowed: mirror one native application window into a sidebar panel, keep the frames coming straight from a capture service on localhost, and replay my mouse and keystrokes into the real window.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2528
+ },
+ "generation": {
+  "text": "Two repositories meet your criteria of mirroring a single native application window into a sidebar panel with local capture and direct input replay on Windows, while explicitly excluding third-party relays:\n\n*   **alice/dsh-plugin-wremote**: This plugin mirrors a single window of a Windows desktop app (built for WeChat) into a DSH sidebar panel, with mouse, wheel, keyboard, and text going back to the real window [1]. It explicitly states: \"The screen is not re-rendered, re-encoded or proxied through a third-party service: the panel shows the same MJPEG frames the standalone `wremote` page shows, and clicks are replayed into the real window through `SendInput`\" [1]. It uses Windows Graphics Capture for capture and `user32!SendInput` for input, with no macOS or Linux path [1].\n*   **asun-labs/dsh-plugin-computer-user**: This plugin uses a `DesktopPort` to handle clicks, where the \"real\" port uses `SendInput` to replay input into the actual window, and the \"virtual\" port draws on the panel [3]. It captures using `System.Windows.Forms`/`System.Drawing` and input uses Win32 `SendInput` through bundled PowerShell, with no native module, build step, or external API [3]. It explicitly states that on",
+  "raw_text": "Two repositories meet your criteria of mirroring a single native application window into a sidebar panel with local capture and direct input replay on Windows, while explicitly excluding third-party relays:\n\n*   **alice/dsh-plugin-wremote**: This plugin mirrors a single window of a Windows desktop app (built for WeChat) into a DSH sidebar panel, with mouse, wheel, keyboard, and text going back to the real window [1]. It explicitly states: \"The screen is not re-rendered, re-encoded or proxied through a third-party service: the panel shows the same MJPEG frames the standalone `wremote` page shows, and clicks are replayed into the real window through `SendInput`\" [1]. It uses Windows Graphics Capture for capture and `user32!SendInput` for input, with no macOS or Linux path [1].\n*   **asun-labs/dsh-plugin-computer-user**: This plugin uses a `DesktopPort` to handle clicks, where the \"real\" port uses `SendInput` to replay input into the actual window, and the \"virtual\" port draws on the panel [3]. It captures using `System.Windows.Forms`/`System.Drawing` and input uses Win32 `SendInput` through bundled PowerShell, with no native module, build step, or external API [3]. It explicitly states that on",
+  "thinking": "",
+  "prompt_tokens": 2528,
+  "completion_tokens": 280,
+  "ttft_ms": 1017.37,
+  "generation_ms": 26267.41,
+  "decode_ms": 25250.04,
+  "tokens_per_sec": 11.09,
+  "tokens_per_sec_incl_prefill": 10.66,
+  "finish_reason": "length"
+ },
+ "answer": "Two repositories meet your criteria of mirroring a single native application window into a sidebar panel with local capture and direct input replay on Windows, while explicitly excluding third-party relays:\n\n*   **alice/dsh-plugin-wremote**: This plugin mirrors a single window of a Windows desktop app (built for WeChat) into a DSH sidebar panel, with mouse, wheel, keyboard, and text going back to the real window [1]. It explicitly states: \"The screen is not re-rendered, re-encoded or proxied through a third-party service: the panel shows the same MJPEG frames the standalone `wremote` page shows, and clicks are replayed into the real window through `SendInput`\" [1]. It uses Windows Graphics Capture for capture and `user32!SendInput` for input, with no macOS or Linux path [1].\n*   **asun-labs/dsh-plugin-computer-user**: This plugin uses a `DesktopPort` to handle clicks, where the \"real\" port uses `SendInput` to replay input into the actual window, and the \"virtual\" port draws on the panel [3]. It captures using `System.Windows.Forms`/`System.Drawing` and input uses Win32 `SendInput` through bundled PowerShell, with no native module, build step, or external API [3]. It explicitly states that on",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "wz1184197761/dsh-plugin-wremote",
+   "chunk_id": "md_cap512-8bf9a793eeddb979",
+   "heading_path": "dsh-plugin-wremote",
+   "url": "https://github.com/wz1184197761/dsh-plugin-wremote/blob/HEAD/README.md#dsh-plugin-wremote",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "1jiegejiayouxuewangan1/dsh-desktop-uia",
+   "chunk_id": "md_cap512-ba0e09c04abfdc49",
+   "heading_path": "dsh-desktop-uia",
+   "url": "https://github.com/1jiegejiayouxuewangan1/dsh-desktop-uia/blob/8237631e1dc7d1aaf37466e9682bf3299ad53cd0/README.md#dsh-desktop-uia",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "asun-labs/dsh-plugin-computer-user",
+   "chunk_id": "md_cap512-b2889f70a021c2bf",
+   "heading_path": "dsh-plugin-computer-user > Architecture",
+   "url": "https://github.com/asun-labs/dsh-plugin-computer-user/blob/a7b4d36023a8d33264db3c6a1c54c55e3f3c40c1/README.md#architecture",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "Eclipse-NotFound/dsh-incident-studio",
+   "chunk_id": "md_cap512-9b9c46ef7af6532b",
+   "heading_path": "Incident Studio · dsh-incident-studio > Privacy and boundaries",
+   "url": "https://github.com/Eclipse-NotFound/dsh-incident-studio/blob/97592e6ce14527a323f42ec7fa9d50d8ff1d2f8f/README.md#privacy-and-boundaries",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "TenDollars-ag/dsh-screenshot",
+   "chunk_id": "md_cap512-7bf3744e05587f2e",
+   "heading_path": "dsh-screenshot",
+   "url": "https://github.com/TenDollars-ag/dsh-screenshot/blob/HEAD/README.md#dsh-screenshot",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "wz1184197761/dsh-plugin-wremote",
+    "chunk_id": "md_cap512-8bf9a793eeddb979",
+    "heading_path": "dsh-plugin-wremote",
+    "citation_status": "head_only",
+    "url": "https://github.com/wz1184197761/dsh-plugin-wremote/blob/HEAD/README.md#dsh-plugin-wremote"
+   },
+   {
+    "number": 3,
+    "repo": "asun-labs/dsh-plugin-computer-user",
+    "chunk_id": "md_cap512-b2889f70a021c2bf",
+    "heading_path": "dsh-plugin-computer-user > Architecture",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/asun-labs/dsh-plugin-computer-user/blob/a7b4d36023a8d33264db3c6a1c54c55e3f3c40c1/README.md#architecture"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "Two repositories meet your criteria of mirroring a single native application window into a sidebar panel with local capture and direct input replay on Windows, while explicitly excluding third-party relays:",
+   "It uses Windows Graphics Capture for capture and `user32!"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 8,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 85.016,
+  "evidence_ms": 62.4,
+  "generation_ms": 26267.41,
+  "ttft_ms": 1017.37,
+  "end_to_end_ms": 26414.83,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:25:09Z",
+   "generation_ms": 26273.14,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:25:09Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:25:09Z"
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "phase": "4B",
+  "amendment": "two-phase-run-and-output-cap/v4",
+  "recorded_at": "2026-12-06T12:05:00Z",
+  "recorded_before_batch": true,
+  "supersedes": "prompt-budget-cap/v3",
+  "changes": [
+    "The experiment runs in two phases: retrieval for all 36 questions first (retriever alone on the GPU, results cached to results/phase4b/retrieval/), then generation with only the 4B model resident.",
+    "max_new_tokens for both arms is 400 (was 900)."
+  ],
+  "why": [
+    "Running the retriever and the generator in one process degraded over questions: d4b_disc_01 generated 500 tokens in 36 s for v1, then d4b_disc_02 had not finished after ~6 minutes.",
+    "With the retriever and its 0.6 B encoder fully removed before the generator loads, the same questions decode at 13.5-17.0 tok/s (measured: 4 arms across 2 questions).",
+    "Splitting the phases also makes the latency numbers comparable: both arms now see the same empty-GPU state, and retrieval time is measured separately (76-91 ms per question).",
+    "The 400-token output cap bounds the batch: at 13-17 tok/s a 400-token answer is ~25-30 s per arm. finish_reason is recorded per answer so truncation is visible and is applied equally to both arms."
+  ],
+  "effect_on_fairness": "Both arms use the same prompt budget (4000), the same max_new_tokens (400), the same generator and the same cached retrieval. The only difference remains rAGlib.assemble_evidence(strategy). Truncated answers (finish_reason=length) are reported per arm.",
+  "unchanged": ["dev set and annotations", "metrics protocol", "model and decode parameters", "system prompt", "user prompt template", "per-chunk token cap 900", "retrieval cache"],
+  "evidence": [
+    "results/phase4b/records_smoke/d4b_disc_01_cap4000.json",
+    "results/phase4b/records/d4b_disc_01.json (two-phase)",
+    "results/phase4b/records/d4b_disc_02.json (two-phase)"
+  ]
+}

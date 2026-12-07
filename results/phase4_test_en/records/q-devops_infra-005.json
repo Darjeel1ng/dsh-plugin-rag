@@ -1,0 +1,510 @@
+{
+ "question_id": "q-devops_infra-005",
+ "task_type": null,
+ "subtype": null,
+ "question": "We keep re-solving the same incidents. I want to mine the records of past agent work into reviewed, citable know-how that later sessions can pull in as reusable artefacts instead of re-deriving everything.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 85.523,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.136,
+    "encode_ms": 0.0,
+    "search_ms": 6.001
+   },
+   "dense": {
+    "retrieve_ms": 75.617,
+    "encode_ms": 54.314,
+    "search_ms": 21.92
+   },
+   "fusion_ms": 0.384,
+   "evidence_ms": 0.337,
+   "total_ms": 85.33
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "reshuibuduo/tmcra-plugin-deepseek-harness",
+    "rrf_score": 0.159090909091,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-53f2e7e6c8966928",
+     "md_cap512-fdc0b6a6f5da5bad",
+     "md_cap512-9b3a1658ed650385"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "knopki/dsh-prompt-profiles",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-09316f5d00ac4e6e",
+     "md_cap512-b433b007297d783e"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "funcpn/volens",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-493f44abc1656eea"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "luyy9apples/dsh-workspace-memory",
+    "rrf_score": 0.115591397849,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-072a4b47638ea5d6",
+     "md_cap512-9b1d41e1c38e91fc"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "lpeixin/dsh-qualityforge",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d4af37c5749e94f5"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "CaveNightingale/dsh-rcon",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c711a97794f173b6"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Nesarf/dsh-shell-surfaces",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a7066d89f33ef1ca"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "freehul/sgme",
+    "rrf_score": 0.096875,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b32f555dc4ffbf85",
+     "md_cap512-1e3ebdf780e4f6ce",
+     "md_cap512-7481f42705f11645"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Noob-stupid/dsh-connection-card-host",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2d4949c244fa9f82"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "omdsh-plugins/omdsh-chatmode",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7d928211566962a4"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "reshuibuduo/tmcra-plugin-deepseek-harness",
+   "chunk_id": "md_cap512-53f2e7e6c8966928",
+   "heading_path": "TMCRA for DeepSeek Harness — Cross-App, Cross-Conversation Project Memory > Turn every project collaboration into knowledge you can keep using",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/reshuibuduo/tmcra-plugin-deepseek-harness/blob/HEAD/README.md#turn-every-project-collaboration-into-knowledge-you-can-keep-using",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "216b7a5ce2b77aa25402a90a80887733af241d67cef98473b08f6728aeaa8d10",
+   "readme_path": "README.md",
+   "quote": "## Turn every project collaboration into knowledge you can keep using\n\nThe most valuable context in a long-running project is usually scattered across many conversations: why a requirement was chosen, which constraints shaped a design, what has already failed, where the implementation stopped, what the tests showed, and what should happen next. When a conversation ends, that context is easy to lose. Returning to the work often means explaining the project again, repeating investigations, or acting on conclusions that are no longer current.\n\nWith TMCRA connected, Harness records the goals, requirements, decisions, corrections, and working preferences expressed by the user. It also records the Agent's investigations, implementations, tests, diagnoses, and progress. User statements and Agent work remain distinct, so later conversations can tell the difference between a user decision, an Agent recommendation, and a result that was actually completed and verified.\n\nAs the project develops, those collaboration records are organized into:\n\n- **Current project state:** goals, requirements, constraints, completed work, active problems, unfinished tasks, and suggested next steps;\n- **Decision and implementation history:** why an approach was selected, important changes, experiments and test results, failed attempts, incident causes, and the solution that worked;\n- **Reusable experience:** methods validated in real work, debugging paths, design principles, research notes, domain knowledge, and recurring pitfalls;\n- **Personal working context:** explicitly stated preferences, habits, tools, collaboration patterns, and long-term interests.\n\nThis knowledge continues to change with the project. New conclusions update the current view while the earlier reasoning and history remain available. Separate projects stay separate, while conversations within the same project can share what has already been learned. At the start of a new conversation, the Agent can retrieve the project knowledge relevant to the current request before it answers or takes action.\n\nUsers can browse and search the memory library and knowledge graph in the TMCRA web or desktop app, return to the original conversation to verify an item, and delete memories that are incorrect, outdated, or no longer wanted. When local knowledge-base sync is enabled, stable project knowledge can also be organized into Obsidian for long-term personal use.\n\nThis is designed for development, research, product work, and multi-Agent collaboration that continues for weeks or months. It reduces repeated explanation, duplicated investigation, and repeated trial and error. Project progress can continue across conversations, and experience gained in one piece of work remains useful in the next.\n\n",
+   "full_chars": 2770,
+   "sent_chars": 2770,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "knopki/dsh-prompt-profiles",
+   "chunk_id": "md_cap512-09316f5d00ac4e6e",
+   "heading_path": "📦 @knopki/dsh-prompt-profiles > Why it is archived",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/knopki/dsh-prompt-profiles/blob/HEAD/README.md#why-it-is-archived",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a5f860026748d9f6c237adb5d5ef53e043c5586d26a856d599e2c005184a1942",
+   "readme_path": "README.md",
+   "quote": "## Why it is archived\n\n**The platform grew the same axis.** This bundle added a \"how the agent is told to work\" dimension next to agent presets. Agent presets have since become the first-party home for exactly that: `@deepseek-ai/dsh-agent-preset` declares an agent's child rows as ordinary YAML, and `@deepseek-ai/dsh-persona` owns the persona prefix and suffix slots inside a preset. One preset per voice does what one profile did, and it does it through the platform's own loader, prompt registry, and documentation instead of a second implementation of each.\n\n**What that buys over this plugin.** The bundle has to shadow the assembled prompt, keep sealed per-session snapshots under `$DSH_HOME/storages/prompt_profiles/`, and write its own definition rows into `cordis.patch.yml`. It also pins a peer window (`>=0.1.7-rc.2 <0.2.2-0`) and needs `dsh plugin allow-version` outside it, and it injects two client packages to draw the composer chip and the editor. A preset composition declares the package it mounts and nothing else: no version exemption, no storage to reap, no client injection, and the persona text sits in the same YAML block as the tools and permissions it goes with, so \"what the agent is\" and \"how it is told to work\" are read and reviewed in one place.\n\n**It found no users.** The npm registry reports zero downloads for the package, and the only installation I know of is mine. A bundle nobody installs costs a re-verification pass on every DSH release window and returns nothing. Archiving is the honest outcome; a fork is one `git clone` away if you disagree.\n\n## Migrating from prompt profiles to an agent preset\n\nThe mapping is nearly mechanical: one profile becomes one preset, its sections become that preset's persona `prefix` (or its `suffix`, for text that belonged after the first-party guidance rather than before it), and the preset is picked when a session starts instead of in the composer chip.\n\n",
+   "full_chars": 1937,
+   "sent_chars": 1937,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "funcpn/volens",
+   "chunk_id": "md_cap512-493f44abc1656eea",
+   "heading_path": "volens (如意)",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/funcpn/volens/blob/HEAD/README.md#volens-如意",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a59e65cc77712f42f249e43dc319da7ead3e3dd44dce3459d65ace204ab31e2a",
+   "readme_path": "README.md",
+   "quote": "# volens (如意)\n\n> English | [中文](README_zh.md)\n\n**volens** is a plugin for coding agents. It maintains a structure that keeps a project's documentation in step with its decisions and permanently fresh — the design doc follows every decision you make, and you never have to think about it. And you only need to set it up once in a project: the spell stays cast, with no need to cast it again each time you change your mind.\n\nWorks with:\n\n- Claude Code\n- Codex CLI, the ChatGPT desktop app\n- DeepSeek Harness (DSH)\n\n> More agent support is planned.\n\n## Why you need volens\n\nThanks to how quickly models improve and how mature agent products have become, our ideas can go from thought to working code with an agent's help, without being shut out by technical know-how we don't have. But on the way from a rough idea to a finished piece of work, something else happens. As we flesh the idea out, pick apart each detail, and learn and choose between technologies while building, the blueprint in our head keeps changing — changes that can overturn earlier decisions, or leave us going back and forth on the same one. And over time, hand-maintained design docs drift quietly out of date: they mislead us, they leave the project messy, and they make the model more likely to hallucinate.\n\nvolens is a plugin built to solve exactly that:\n\n- It maintains an **append-only decision log** (`docs/DECISION-LOG.md`), recording every decision we make so that each one is traceable;\n\n- It **derives the design doc from that log** (`docs/DESIGN.md`) and can update it automatically, keeping the design doc in step with decisions and permanently fresh, without us having to care;\n\n- Whether you're landing a new idea or iterating on an existing project, volens can help — it keeps the design snapshot following your decisions.\n\nvolens keeps the design doc in step with your thinking. Let your agent implement code from the design doc, and the project comes out the way you want it.\n\n",
+   "full_chars": 1965,
+   "sent_chars": 1965,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "luyy9apples/dsh-workspace-memory",
+   "chunk_id": "md_cap512-072a4b47638ea5d6",
+   "heading_path": "dsh-workspace-memory",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/luyy9apples/dsh-workspace-memory/blob/HEAD/README.md#dsh-workspace-memory",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e15c86bb99e73e3aa7497127980cf83f7050ab8e82a1d8493388cc84a3b13cb3",
+   "readme_path": "README.md",
+   "quote": "# dsh-workspace-memory\n\n> An approval-gated assistant for maintaining shared workspace instructions and project memory.\n\nEnglish | [简体中文](README.zh-CN.md)\n\n`dsh-workspace-memory` helps users deliberately maintain two kinds of context shared by conversations in the same workspace.\n\nReusable working agreements can be curated in `AGENTS.md`, while stable project facts and decisions are kept separately in `.dsh-memory.md`. This separation helps keep behavioral instructions focused while preserving factual context that later conversations may need.\n\nWhen the model identifies a possible long-term instruction or memory, it can propose a precise update to the existing document. The user reviews a focused diff and decides whether the change should be applied.\n\n| File | What belongs there |\n|---|---|\n| `AGENTS.md` | Reusable rules for how agents should work, write, format, validate, and use tools |\n| `.dsh-memory.md` | Stable facts, decisions, terminology, constraints, and unresolved risks that agents should know but not treat as behavioral rules |\n\nBoth are ordinary Markdown files in the session's current working directory. They remain readable, reviewable, and versionable without a database, embeddings, or a cloud service.\n\n",
+   "full_chars": 1236,
+   "sent_chars": 1236,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "reshuibuduo/tmcra-plugin-deepseek-harness",
+   "chunk_id": "md_cap512-fdc0b6a6f5da5bad",
+   "heading_path": "TMCRA for DeepSeek Harness — Cross-App, Cross-Conversation Project Memory > Continue the same project across apps and conversations",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/reshuibuduo/tmcra-plugin-deepseek-harness/blob/HEAD/README.md#continue-the-same-project-across-apps-and-conversations",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "216b7a5ce2b77aa25402a90a80887733af241d67cef98473b08f6728aeaa8d10",
+   "readme_path": "README.md",
+   "quote": "## Continue the same project across apps and conversations\n\nTMCRA gives every account a global memory scope and every project an isolated project scope. When two supported tools use the same TMCRA account and resolve the same project identity, they read and update the same project memory. Work completed in Harness can therefore be recalled in a later Codex session, and progress written by Codex can be recalled after switching back to Harness.\n\nBefore the Agent answers, TMCRA retrieves the relevant user requirements, decisions, preferences, Agent progress, implementation results, tests, unresolved problems, and next steps. After the turn completes, the new human prompt and Agent result update the shared memory as separate role-labelled records with their source metadata preserved. Switching software or opening a new conversation no longer requires a fresh project introduction.\n\nCross-app continuity applies to memories that have reached TMCRA and requires both connectors to resolve the same project identity. TMCRA does not merge unrelated projects: `.tmcra/project.json`, Git identity, and the account-issued project-scope prefix keep project boundaries stable, while `session_id` remains provenance inside the project rather than a separate recall silo.\n\n",
+   "full_chars": 1270,
+   "sent_chars": 1270,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 16,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 16,
+  "selected": 5,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1869,
+  "prompt_tokens": 2580,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-d4af37c5749e94f5",
+   "repo": "lpeixin/dsh-qualityforge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c711a97794f173b6",
+   "repo": "CaveNightingale/dsh-rcon",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a7066d89f33ef1ca",
+   "repo": "Nesarf/dsh-shell-surfaces",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b32f555dc4ffbf85",
+   "repo": "freehul/sgme",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2d4949c244fa9f82",
+   "repo": "Noob-stupid/dsh-connection-card-host",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7d928211566962a4",
+   "repo": "omdsh-plugins/omdsh-chatmode",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b433b007297d783e",
+   "repo": "knopki/dsh-prompt-profiles",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] reshuibuduo/tmcra-plugin-deepseek-harness — TMCRA for DeepSeek Harness — Cross-App, Cross-Conversation Project Memory > Turn every project collaboration into knowledge you can keep using\n## Turn every project collaboration into knowledge you can keep using\n\nThe most valuable context in a long-running project is usually scattered across many conversations: why a requirement was chosen, which constraints shaped a design, what has already failed, where the implementation stopped, what the tests showed, and what should happen next. When a conversation ends, that context is easy to lose. Returning to the work often means explaining the project again, repeating investigations, or acting on conclusions that are no longer current.\n\nWith TMCRA connected, Harness records the goals, requirements, decisions, corrections, and working preferences expressed by the user. It also records the Agent's investigations, implementations, tests, diagnoses, and progress. User statements and Agent work remain distinct, so later conversations can tell the difference between a user decision, an Agent recommendation, and a result that was actually completed and verified.\n\nAs the project develops, those collaboration records are organized into:\n\n- **Current project state:** goals, requirements, constraints, completed work, active problems, unfinished tasks, and suggested next steps;\n- **Decision and implementation history:** why an approach was selected, important changes, experiments and test results, failed attempts, incident causes, and the solution that worked;\n- **Reusable experience:** methods validated in real work, debugging paths, design principles, research notes, domain knowledge, and recurring pitfalls;\n- **Personal working context:** explicitly stated preferences, habits, tools, collaboration patterns, and long-term interests.\n\nThis knowledge continues to change with the project. New conclusions update the current view while the earlier reasoning and history remain available. Separate projects stay separate, while conversations within the same project can share what has already been learned. At the start of a new conversation, the Agent can retrieve the project knowledge relevant to the current request before it answers or takes action.\n\nUsers can browse and search the memory library and knowledge graph in the TMCRA web or desktop app, return to the original conversation to verify an item, and delete memories that are incorrect, outdated, or no longer wanted. When local knowledge-base sync is enabled, stable project knowledge can also be organized into Obsidian for long-term personal use.\n\nThis is designed for development, research, product work, and multi-Agent collaboration that continues for weeks or months. It reduces repeated explanation, duplicated investigation, and repeated trial and error. Project progress can continue across conversations, and experience gained in one piece of work remains useful in the next.\n\n\n\n[2] knopki/dsh-prompt-profiles — 📦 @knopki/dsh-prompt-profiles > Why it is archived\n## Why it is archived\n\n**The platform grew the same axis.** This bundle added a \"how the agent is told to work\" dimension next to agent presets. Agent presets have since become the first-party home for exactly that: `@deepseek-ai/dsh-agent-preset` declares an agent's child rows as ordinary YAML, and `@deepseek-ai/dsh-persona` owns the persona prefix and suffix slots inside a preset. One preset per voice does what one profile did, and it does it through the platform's own loader, prompt registry, and documentation instead of a second implementation of each.\n\n**What that buys over this plugin.** The bundle has to shadow the assembled prompt, keep sealed per-session snapshots under `$DSH_HOME/storages/prompt_profiles/`, and write its own definition rows into `cordis.patch.yml`. It also pins a peer window (`>=0.1.7-rc.2 <0.2.2-0`) and needs `dsh plugin allow-version` outside it, and it injects two client packages to draw the composer chip and the editor. A preset composition declares the package it mounts and nothing else: no version exemption, no storage to reap, no client injection, and the persona text sits in the same YAML block as the tools and permissions it goes with, so \"what the agent is\" and \"how it is told to work\" are read and reviewed in one place.\n\n**It found no users.** The npm registry reports zero downloads for the package, and the only installation I know of is mine. A bundle nobody installs costs a re-verification pass on every DSH release window and returns nothing. Archiving is the honest outcome; a fork is one `git clone` away if you disagree.\n\n## Migrating from prompt profiles to an agent preset\n\nThe mapping is nearly mechanical: one profile becomes one preset, its sections become that preset's persona `prefix` (or its `suffix`, for text that belonged after the first-party guidance rather than before it), and the preset is picked when a session starts instead of in the composer chip.\n\n\n\n[3] funcpn/volens — volens (如意)\n# volens (如意)\n\n> English | [中文](README_zh.md)\n\n**volens** is a plugin for coding agents. It maintains a structure that keeps a project's documentation in step with its decisions and permanently fresh — the design doc follows every decision you make, and you never have to think about it. And you only need to set it up once in a project: the spell stays cast, with no need to cast it again each time you change your mind.\n\nWorks with:\n\n- Claude Code\n- Codex CLI, the ChatGPT desktop app\n- DeepSeek Harness (DSH)\n\n> More agent support is planned.\n\n## Why you need volens\n\nThanks to how quickly models improve and how mature agent products have become, our ideas can go from thought to working code with an agent's help, without being shut out by technical know-how we don't have. But on the way from a rough idea to a finished piece of work, something else happens. As we flesh the idea out, pick apart each detail, and learn and choose between technologies while building, the blueprint in our head keeps changing — changes that can overturn earlier decisions, or leave us going back and forth on the same one. And over time, hand-maintained design docs drift quietly out of date: they mislead us, they leave the project messy, and they make the model more likely to hallucinate.\n\nvolens is a plugin built to solve exactly that:\n\n- It maintains an **append-only decision log** (`docs/DECISION-LOG.md`), recording every decision we make so that each one is traceable;\n\n- It **derives the design doc from that log** (`docs/DESIGN.md`) and can update it automatically, keeping the design doc in step with decisions and permanently fresh, without us having to care;\n\n- Whether you're landing a new idea or iterating on an existing project, volens can help — it keeps the design snapshot following your decisions.\n\nvolens keeps the design doc in step with your thinking. Let your agent implement code from the design doc, and the project comes out the way you want it.\n\n\n\n[4] luyy9apples/dsh-workspace-memory — dsh-workspace-memory\n# dsh-workspace-memory\n\n> An approval-gated assistant for maintaining shared workspace instructions and project memory.\n\nEnglish | [简体中文](README.zh-CN.md)\n\n`dsh-workspace-memory` helps users deliberately maintain two kinds of context shared by conversations in the same workspace.\n\nReusable working agreements can be curated in `AGENTS.md`, while stable project facts and decisions are kept separately in `.dsh-memory.md`. This separation helps keep behavioral instructions focused while preserving factual context that later conversations may need.\n\nWhen the model identifies a possible long-term instruction or memory, it can propose a precise update to the existing document. The user reviews a focused diff and decides whether the change should be applied.\n\n| File | What belongs there |\n|---|---|\n| `AGENTS.md` | Reusable rules for how agents should work, write, format, validate, and use tools |\n| `.dsh-memory.md` | Stable facts, decisions, terminology, constraints, and unresolved risks that agents should know but not treat as behavioral rules |\n\nBoth are ordinary Markdown files in the session's current working directory. They remain readable, reviewable, and versionable without a database, embeddings, or a cloud service.\n\n\n\n[5] reshuibuduo/tmcra-plugin-deepseek-harness — TMCRA for DeepSeek Harness — Cross-App, Cross-Conversation Project Memory > Continue the same project across apps and conversations\n## Continue the same project across apps and conversations\n\nTMCRA gives every account a global memory scope and every project an isolated project scope. When two supported tools use the same TMCRA account and resolve the same project identity, they read and update the same project memory. Work completed in Harness can therefore be recalled in a later Codex session, and progress written by Codex can be recalled after switching back to Harness.\n\nBefore the Agent answers, TMCRA retrieves the relevant user requirements, decisions, preferences, Agent progress, implementation results, tests, unresolved problems, and next steps. After the turn completes, the new human prompt and Agent result update the shared memory as separate role-labelled records with their source metadata preserved. Switching software or opening a new conversation no longer requires a fresh project introduction.\n\nCross-app continuity applies to memories that have reached TMCRA and requires both connectors to resolve the same project identity. TMCRA does not merge unrelated projects: `.tmcra/project.json`, Git identity, and the account-issued project-scope prefix keep project boundaries stable, while `session_id` remains provenance inside the project rather than a separate recall silo.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: We keep re-solving the same incidents. I want to mine the records of past agent work into reviewed, citable know-how that later sessions can pull in as reusable artefacts instead of re-deriving everything.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2580
+ },
+ "generation": {
+  "text": "To turn past agent work into reusable, citable know-how that later sessions can pull in, the **reshuibuduo/tmcra-plugin-deepseek-harness** plugin is designed for this purpose. It records the Agent's investigations, implementations, tests, diagnoses, and progress separately from user statements, organizing them into a knowledge graph and memory library that includes \"Reusable experience\" such as debugging paths, design principles, research notes, and recurring pitfalls [1]. Users can browse and search this memory library, return to original conversations to verify items, and delete outdated memories. When local knowledge-base sync is enabled, this stable project knowledge can also be organized into Obsidian for long-term personal use [1].\n\nIn contrast, the **luyy9apples/dsh-workspace-memory** plugin maintains shared workspace instructions and project memory through two ordinary Markdown files (`AGENTS.md` for reusable rules and `.dsh-memory.md` for stable facts and decisions) within the session's current working directory [4]. It does not explicitly mention a knowledge graph, a memory library for browsing/searching, or Obsidian integration, and it relies on user review of diffs rather than an automated retrieval system for \"reusable experience\" artifacts.\n\nThe **funcpn/volens** plugin maintains an append-only decision log and derives a design doc from it to keep the design in step with decisions",
+  "raw_text": "To turn past agent work into reusable, citable know-how that later sessions can pull in, the **reshuibuduo/tmcra-plugin-deepseek-harness** plugin is designed for this purpose. It records the Agent's investigations, implementations, tests, diagnoses, and progress separately from user statements, organizing them into a knowledge graph and memory library that includes \"Reusable experience\" such as debugging paths, design principles, research notes, and recurring pitfalls [1]. Users can browse and search this memory library, return to original conversations to verify items, and delete outdated memories. When local knowledge-base sync is enabled, this stable project knowledge can also be organized into Obsidian for long-term personal use [1].\n\nIn contrast, the **luyy9apples/dsh-workspace-memory** plugin maintains shared workspace instructions and project memory through two ordinary Markdown files (`AGENTS.md` for reusable rules and `.dsh-memory.md` for stable facts and decisions) within the session's current working directory [4]. It does not explicitly mention a knowledge graph, a memory library for browsing/searching, or Obsidian integration, and it relies on user review of diffs rather than an automated retrieval system for \"reusable experience\" artifacts.\n\nThe **funcpn/volens** plugin maintains an append-only decision log and derives a design doc from it to keep the design in step with decisions",
+  "thinking": "",
+  "prompt_tokens": 2580,
+  "completion_tokens": 280,
+  "ttft_ms": 1036.64,
+  "generation_ms": 25858.65,
+  "decode_ms": 24822.02,
+  "tokens_per_sec": 11.28,
+  "tokens_per_sec_incl_prefill": 10.83,
+  "finish_reason": "length"
+ },
+ "answer": "To turn past agent work into reusable, citable know-how that later sessions can pull in, the **reshuibuduo/tmcra-plugin-deepseek-harness** plugin is designed for this purpose. It records the Agent's investigations, implementations, tests, diagnoses, and progress separately from user statements, organizing them into a knowledge graph and memory library that includes \"Reusable experience\" such as debugging paths, design principles, research notes, and recurring pitfalls [1]. Users can browse and search this memory library, return to original conversations to verify items, and delete outdated memories. When local knowledge-base sync is enabled, this stable project knowledge can also be organized into Obsidian for long-term personal use [1].\n\nIn contrast, the **luyy9apples/dsh-workspace-memory** plugin maintains shared workspace instructions and project memory through two ordinary Markdown files (`AGENTS.md` for reusable rules and `.dsh-memory.md` for stable facts and decisions) within the session's current working directory [4]. It does not explicitly mention a knowledge graph, a memory library for browsing/searching, or Obsidian integration, and it relies on user review of diffs rather than an automated retrieval system for \"reusable experience\" artifacts.\n\nThe **funcpn/volens** plugin maintains an append-only decision log and derives a design doc from it to keep the design in step with decisions",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "reshuibuduo/tmcra-plugin-deepseek-harness",
+   "chunk_id": "md_cap512-53f2e7e6c8966928",
+   "heading_path": "TMCRA for DeepSeek Harness — Cross-App, Cross-Conversation Project Memory > Turn every project collaboration into knowledge you can keep using",
+   "url": "https://github.com/reshuibuduo/tmcra-plugin-deepseek-harness/blob/HEAD/README.md#turn-every-project-collaboration-into-knowledge-you-can-keep-using",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "knopki/dsh-prompt-profiles",
+   "chunk_id": "md_cap512-09316f5d00ac4e6e",
+   "heading_path": "📦 @knopki/dsh-prompt-profiles > Why it is archived",
+   "url": "https://github.com/knopki/dsh-prompt-profiles/blob/HEAD/README.md#why-it-is-archived",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "funcpn/volens",
+   "chunk_id": "md_cap512-493f44abc1656eea",
+   "heading_path": "volens (如意)",
+   "url": "https://github.com/funcpn/volens/blob/HEAD/README.md#volens-如意",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "luyy9apples/dsh-workspace-memory",
+   "chunk_id": "md_cap512-072a4b47638ea5d6",
+   "heading_path": "dsh-workspace-memory",
+   "url": "https://github.com/luyy9apples/dsh-workspace-memory/blob/HEAD/README.md#dsh-workspace-memory",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "reshuibuduo/tmcra-plugin-deepseek-harness",
+   "chunk_id": "md_cap512-fdc0b6a6f5da5bad",
+   "heading_path": "TMCRA for DeepSeek Harness — Cross-App, Cross-Conversation Project Memory > Continue the same project across apps and conversations",
+   "url": "https://github.com/reshuibuduo/tmcra-plugin-deepseek-harness/blob/HEAD/README.md#continue-the-same-project-across-apps-and-conversations",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "reshuibuduo/tmcra-plugin-deepseek-harness",
+    "chunk_id": "md_cap512-53f2e7e6c8966928",
+    "heading_path": "TMCRA for DeepSeek Harness — Cross-App, Cross-Conversation Project Memory > Turn every project collaboration into knowledge you can keep using",
+    "citation_status": "head_only",
+    "url": "https://github.com/reshuibuduo/tmcra-plugin-deepseek-harness/blob/HEAD/README.md#turn-every-project-collaboration-into-knowledge-you-can-keep-using"
+   },
+   {
+    "number": 4,
+    "repo": "luyy9apples/dsh-workspace-memory",
+    "chunk_id": "md_cap512-072a4b47638ea5d6",
+    "heading_path": "dsh-workspace-memory",
+    "citation_status": "head_only",
+    "url": "https://github.com/luyy9apples/dsh-workspace-memory/blob/HEAD/README.md#dsh-workspace-memory"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   5
+  ],
+  "uncited_claims": [
+   "To turn past agent work into reusable, citable know-how that later sessions can pull in, the **reshuibuduo/tmcra-plugin-deepseek-harness** plugin is designed for this purpose.",
+   "Users can browse and search this memory library, return to original conversations to verify items, and delete outdated memories.",
+   "It does not explicitly mention a knowledge graph, a memory library for browsing/searching, or Obsidian integration, and it relies on user review of diffs rather than an automated retrieval system for \"reusable experience\" artifacts.",
+   "The **funcpn/volens** plugin maintains an append-only decision log and derives a design doc from it to keep the design in step with decisions"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 85.523,
+  "evidence_ms": 64.96,
+  "generation_ms": 25858.65,
+  "ttft_ms": 1036.64,
+  "end_to_end_ms": 26009.13,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:22:58Z",
+   "generation_ms": 25865.33,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:22:58Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:22:58Z"
+ }
+}

@@ -1,0 +1,515 @@
+{
+ "question_id": "q-security_privacy-010",
+ "task_type": null,
+ "subtype": null,
+ "question": "Two harness instances on the same machine: I want one to message the other by port and find the other side's rotating web token on its own, instead of me copying it across every restart.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 89.036,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.31,
+    "encode_ms": 0.0,
+    "search_ms": 10.067
+   },
+   "dense": {
+    "retrieve_ms": 75.396,
+    "encode_ms": 53.543,
+    "search_ms": 21.553
+   },
+   "fusion_ms": 0.625,
+   "evidence_ms": 0.345,
+   "total_ms": 88.89
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "daetz-coder/dsh-multi-chat",
+    "rrf_score": 0.198717948718,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0c5c085721f4ca65",
+     "md_cap512-d4eb6da8bde65525",
+     "md_cap512-a549e7b5054cf6a0"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Kewnn/dsh-peer-chat",
+    "rrf_score": 0.180555555556,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-61953204a7890b35"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "thayronarrais/dsh-bridge-subscriptions",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d220cb87181db637"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "1032740078/dsh-web-url-view",
+    "rrf_score": 0.130681818182,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-93f4839daef7ba5b",
+     "md_cap512-7516d94674b86671"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "sorsama/deepseek-harness-relay",
+    "rrf_score": 0.114285714286,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5619628469b718a1",
+     "md_cap512-c86f43c6316b419f",
+     "md_cap512-bf0662194cc4c2ea"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "ranxianglei/billion-context",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5837c014dc84f85b",
+     "md_cap512-b4a7f3206c0c3718"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "greyhackintoch-dev/dsh-month-tokens",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-989502846d1a965b",
+     "md_cap512-4d3d5439525e75ae"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "xcisxc29/dsh-qq-plugin",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d40718a503a890fd",
+     "md_cap512-cdc1ff887de0426a"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "omdsh-plugins/omdsh-remdev",
+    "rrf_score": 0.092258064516,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6dae21a6272df4d4",
+     "md_cap512-8ba1c324784a923a",
+     "md_cap512-276a9fddcc71c5a7"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "vantoo/dsh-share-webui",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-03bcd834a14c1958",
+     "md_cap512-8e5addd3ea50765b"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "daetz-coder/dsh-multi-chat",
+   "chunk_id": "md_cap512-0c5c085721f4ca65",
+   "heading_path": "💬 dsh-multi-chat — Multi-chat, one screen > Launch tokens (DSH 0.2)",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/daetz-coder/dsh-multi-chat/blob/84db110f6f70cf3309a4e2d683f00f767084d4ae/README.md#launch-tokens-dsh-02",
+   "citation_status": "pinned_commit",
+   "commit_sha": "84db110f6f70cf3309a4e2d683f00f767084d4ae",
+   "readme_sha256": "2cc7caafb0de9fe3ade80d5616e20fa638cde2f6f00c17375373c3092ae4c13c",
+   "readme_path": "README.md",
+   "quote": "## Launch tokens (DSH 0.2)\n\nSince DSH 0.2, every `dsh web` process mints a **launch token**, answers an unauthenticated `/` with **401**, and only then serves the shell. An unauthenticated liveness probe therefore sees every real instance as dead, and the wall stays empty.\n\nThe wall presents the token automatically. `dsh-multi-chat start` reads each instance's token off its console and records it in `$DSH_HOME/multi-wall-instances.json`, which the node half picks up — no configuration needed:\n\n```bash\ndsh-multi-chat start --ports 3080,3081   # tokens captured automatically\n```\n\nInstances you start **some other way** must be listed by hand, either by editing that same JSON file or via the profile patch:\n\n```yaml\n- id: ui-multi-wall\n  name: dsh-multi-chat\n  config:\n    tokens:\n      \"3085\": \"<the token dsh web printed>\"\n      \"3086\": \"<the token dsh web printed>\"\n```\n\nTokens are per-process: restarting an instance mints a new one, so re-read it from that instance's startup output. `dsh-multi-chat start` also keeps each instance's full console log in `$DSH_HOME/multi-wall-logs/instance-<port>.log`.\n\n",
+   "full_chars": 1114,
+   "sent_chars": 1114,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Kewnn/dsh-peer-chat",
+   "chunk_id": "md_cap512-61953204a7890b35",
+   "heading_path": "dsh-peer-chat",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Kewnn/dsh-peer-chat/blob/HEAD/README.md#dsh-peer-chat",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d8d03cf4bdf3372e45e75f73f8f610f52e7776738097e1e457f662ffc049cace",
+   "readme_path": "README.md",
+   "quote": "# dsh-peer-chat\n\n<p align=\"center\"><b>English</b> ｜ <a href=\"README.zh-CN.md\">中文</a></p>\n\n> **Let one DSH instance talk to another.** No token copying, no extra process — peers are addressed by port.\n\n## What it is\n\nEach DSH process listens on its own port and knows nothing about its neighbours. This plugin connects them:\nsend a message to another instance, wait for its reply, or talk into a turn that is already running.\n\nThe plugin carries everything the path needs: session creation, preset mounting and steering come with it, so one\ninstall is enough.\n\n## Features\n\n- **Peers by port.** `peer: '<port>'` — stable across restarts, no alias bookkeeping.\n- **Automatic token discovery.** The web token rotates on every restart; the plugin reads it from the peer's own\n  logs and retries once if it turns out stale.\n- **Ask or fire-and-forget.** `peer_ask` waits for the reply; `peer_send` returns on delivery; `peer_steer` drops\n  the message at the next step boundary.\n- **Chains.** `peer_chain` runs multiple hops and passes each reply forward. Steps that target the same peer **steer into the session opened by the first step** instead of starting a new turn (override per step with `deliver: 'ask'`).\n- **Panel.** A sidebar entry to pick a peer, pick a mode, type a message and send — or build a chain visually.\n- **Self-contained.** Session creation, preset mounting and steering ship with the plugin.\n\n",
+   "full_chars": 1412,
+   "sent_chars": 1412,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "thayronarrais/dsh-bridge-subscriptions",
+   "chunk_id": "md_cap512-d220cb87181db637",
+   "heading_path": "dsh-bridge-subscriptions > How it works > What it costs",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/thayronarrais/dsh-bridge-subscriptions/blob/HEAD/README.md#what-it-costs",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "41e2f88d1ce02b8c136520e49df15909d92ca3bb23cabbe8b5c92690c2f545d7",
+   "readme_path": "README.md",
+   "quote": "### What it costs\n\n**Token usage does not double.** Two harnesses are not two models: there is one agent loop and one model call per step.\n\nThere is real fixed overhead, though. Measured on this setup, with the system prompt replaced and no tools published:\n\n| | tokens |\n|---|---|\n| Claude Code's own context, first call | 28,098 (cache write) |\n| The same context, next call | 28,021 (cache read) |\n| Our own fresh input | 2 |\n\nThat block cannot be removed. It is server-side prompt-cached and survives across process boundaries — the two measurements above come from separate `claude` invocations, and the second already arrived as a cache read.\n\nWhat matters in practice is that **every loop step is a fresh call**: a task with eight tool calls means eight `claude` invocations, each carrying that block (usually cached, never free) plus a process spawn.\n\nRe-sending the whole conversation on every step is *not* part of this overhead — that is how every agent loop works, Claude Code's own included.\n\n### What you actually gain\n\n**You pay a flat subscription instead of per-token API billing.** That is the entire benefit: the harness you want to use, its UI, plugins, tools, and session model, driven by Claude, without pay-as-you-go charges.\n\nIt is worth being equally clear about the other side. **On raw efficiency, using Claude Code directly wins.** It keeps a warm session with an optimized context, no fixed overhead per step, no flattening of a structured message array into one text document. If the goal were to spend fewer tokens per task, this bridge would be the wrong tool.\n\nThe bridge earns its place when DeepSeek Harness is the harness you want — for what surrounds the model — and a subscription is how you want to pay for it.\n\n",
+   "full_chars": 1751,
+   "sent_chars": 1751,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "1032740078/dsh-web-url-view",
+   "chunk_id": "md_cap512-93f4839daef7ba5b",
+   "heading_path": "dsh-web-url-view > Verify the install",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/1032740078/dsh-web-url-view/blob/193343093186016080a81c5512c6936809daff25/README.md#verify-the-install",
+   "citation_status": "pinned_commit",
+   "commit_sha": "193343093186016080a81c5512c6936809daff25",
+   "readme_sha256": "6cd41c5ab2cae94b4aaa210001dda3cfe566905aa257e467843c6f67dec1d953",
+   "readme_path": "README.md",
+   "quote": "## Verify the install\n\nOpen **Settings → View URL**; you should see two rows:\n\n| Row | Expected |\n| --- | --- |\n| Fixed address | `http://<your-LAN-IP>:47524/`, unchanged after restarting the desktop |\n| Current address (one-time) | `http://127.0.0.1:<random-port>/?token=<random>`, new on every restart |\n\nCopy the fixed address onto your phone or another device on the same LAN — the\nWeb GUI should open.\n\n## How it works\n\nThe **fixed address is an in-process fixed-port forwarder**\n(`FixedEntryServer`), running entirely inside the plugin's host half:\n\n- It binds `0.0.0.0:47524` (configurable) as a reverse proxy and advertises the\n  machine's LAN IP.\n- It targets the CURRENT harness instance: on the first request it performs the\n  same `?token=` handshake a browser would, using the in-process launch token,\n  and holds the browser-session cookie internally — tokens and cookies never\n  leave the process or reach a browser.\n- After a desktop restart the new harness process rebinds the SAME fixed port\n  and refreshes the session against the new launch token, so the address never\n  changes from a browser's point of view.\n- Both plain HTTP and WebSocket upgrades (`/api/remote.mux`, the live session\n  channel) are forwarded; `Host`/`Origin` are rewritten per the harness trust\n  fence, and response `Set-Cookie` headers are absorbed by the forwarder so they\n  never pollute the browser's cookie jar.\n- The one-time address still uses the original `webUrlView/current` RPC backed\n  by the host's `connection.authenticatedUrl()` — the same function the `dsh web`\n  supervisor uses to print its startup URL.\n\n",
+   "full_chars": 1616,
+   "sent_chars": 1616,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "sorsama/deepseek-harness-relay",
+   "chunk_id": "md_cap512-5619628469b718a1",
+   "heading_path": "dsh-relay > Why this exists",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sorsama/deepseek-harness-relay/blob/HEAD/README.md#why-this-exists",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3bdbe22f23f6ad611865bd7d50cb954c58f2446cd4b7518f30ca715baba80b3a",
+   "readme_path": "README.md",
+   "quote": "## Why this exists\n\nThe harness web app only listens on `127.0.0.1`, so only the computer running it can open it. That's deliberate. The harness is a coding agent that runs commands on your machine, and its authors refuse `dsh web --host 0.0.0.0` because it \"would expose remote code execution to the network\".\n\nThe common workaround is a config patch that binds the harness to `0.0.0.0` with no sign-in at all. After that, anyone on the same Wi-Fi can drive your agent and run commands on your computer.\n\ndsh-relay is the safer way to do it. The harness stays on loopback, and the relay runs as a second listener next to it. Every request gets TLS and a credential check before the relay forwards it.\n\n```\nphone / browser ──TLS──▶ relay :3443 ──plain HTTP──▶ harness 127.0.0.1:3080\n                          ├─ /relay/password\n                          ├─ /relay/login\n                          ├─ /relay/pair\n                          ├─ /relay/devices\n                          └─ everything else ─proxy─▶ /api · WebSocket downlinks · web UI\n```\n\nBecause the harness never leaves loopback, a relay that crashes or is misconfigured leaves the harness unreachable from the network, never open to it. The relay also refuses to start if it finds the harness already listening on a network address.\n\nHarness 0.1.2 and later have a sign-in of their own (a browser session cookie). They still refuse to bind to the network, still have no TLS, and only hand out that cookie on their own page, so a phone still has no safe way in without something like this relay.\n\n",
+   "full_chars": 1560,
+   "sent_chars": 1560,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 21,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1848,
+  "prompt_tokens": 2529,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-5837c014dc84f85b",
+   "repo": "ranxianglei/billion-context",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-989502846d1a965b",
+   "repo": "greyhackintoch-dev/dsh-month-tokens",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d40718a503a890fd",
+   "repo": "xcisxc29/dsh-qq-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6dae21a6272df4d4",
+   "repo": "omdsh-plugins/omdsh-remdev",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-03bcd834a14c1958",
+   "repo": "vantoo/dsh-share-webui",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d4eb6da8bde65525",
+   "repo": "daetz-coder/dsh-multi-chat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7516d94674b86671",
+   "repo": "1032740078/dsh-web-url-view",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] daetz-coder/dsh-multi-chat — 💬 dsh-multi-chat — Multi-chat, one screen > Launch tokens (DSH 0.2)\n## Launch tokens (DSH 0.2)\n\nSince DSH 0.2, every `dsh web` process mints a **launch token**, answers an unauthenticated `/` with **401**, and only then serves the shell. An unauthenticated liveness probe therefore sees every real instance as dead, and the wall stays empty.\n\nThe wall presents the token automatically. `dsh-multi-chat start` reads each instance's token off its console and records it in `$DSH_HOME/multi-wall-instances.json`, which the node half picks up — no configuration needed:\n\n```bash\ndsh-multi-chat start --ports 3080,3081   # tokens captured automatically\n```\n\nInstances you start **some other way** must be listed by hand, either by editing that same JSON file or via the profile patch:\n\n```yaml\n- id: ui-multi-wall\n  name: dsh-multi-chat\n  config:\n    tokens:\n      \"3085\": \"<the token dsh web printed>\"\n      \"3086\": \"<the token dsh web printed>\"\n```\n\nTokens are per-process: restarting an instance mints a new one, so re-read it from that instance's startup output. `dsh-multi-chat start` also keeps each instance's full console log in `$DSH_HOME/multi-wall-logs/instance-<port>.log`.\n\n\n\n[2] Kewnn/dsh-peer-chat — dsh-peer-chat\n# dsh-peer-chat\n\n<p align=\"center\"><b>English</b> ｜ <a href=\"README.zh-CN.md\">中文</a></p>\n\n> **Let one DSH instance talk to another.** No token copying, no extra process — peers are addressed by port.\n\n## What it is\n\nEach DSH process listens on its own port and knows nothing about its neighbours. This plugin connects them:\nsend a message to another instance, wait for its reply, or talk into a turn that is already running.\n\nThe plugin carries everything the path needs: session creation, preset mounting and steering come with it, so one\ninstall is enough.\n\n## Features\n\n- **Peers by port.** `peer: '<port>'` — stable across restarts, no alias bookkeeping.\n- **Automatic token discovery.** The web token rotates on every restart; the plugin reads it from the peer's own\n  logs and retries once if it turns out stale.\n- **Ask or fire-and-forget.** `peer_ask` waits for the reply; `peer_send` returns on delivery; `peer_steer` drops\n  the message at the next step boundary.\n- **Chains.** `peer_chain` runs multiple hops and passes each reply forward. Steps that target the same peer **steer into the session opened by the first step** instead of starting a new turn (override per step with `deliver: 'ask'`).\n- **Panel.** A sidebar entry to pick a peer, pick a mode, type a message and send — or build a chain visually.\n- **Self-contained.** Session creation, preset mounting and steering ship with the plugin.\n\n\n\n[3] thayronarrais/dsh-bridge-subscriptions — dsh-bridge-subscriptions > How it works > What it costs\n### What it costs\n\n**Token usage does not double.** Two harnesses are not two models: there is one agent loop and one model call per step.\n\nThere is real fixed overhead, though. Measured on this setup, with the system prompt replaced and no tools published:\n\n| | tokens |\n|---|---|\n| Claude Code's own context, first call | 28,098 (cache write) |\n| The same context, next call | 28,021 (cache read) |\n| Our own fresh input | 2 |\n\nThat block cannot be removed. It is server-side prompt-cached and survives across process boundaries — the two measurements above come from separate `claude` invocations, and the second already arrived as a cache read.\n\nWhat matters in practice is that **every loop step is a fresh call**: a task with eight tool calls means eight `claude` invocations, each carrying that block (usually cached, never free) plus a process spawn.\n\nRe-sending the whole conversation on every step is *not* part of this overhead — that is how every agent loop works, Claude Code's own included.\n\n### What you actually gain\n\n**You pay a flat subscription instead of per-token API billing.** That is the entire benefit: the harness you want to use, its UI, plugins, tools, and session model, driven by Claude, without pay-as-you-go charges.\n\nIt is worth being equally clear about the other side. **On raw efficiency, using Claude Code directly wins.** It keeps a warm session with an optimized context, no fixed overhead per step, no flattening of a structured message array into one text document. If the goal were to spend fewer tokens per task, this bridge would be the wrong tool.\n\nThe bridge earns its place when DeepSeek Harness is the harness you want — for what surrounds the model — and a subscription is how you want to pay for it.\n\n\n\n[4] 1032740078/dsh-web-url-view — dsh-web-url-view > Verify the install\n## Verify the install\n\nOpen **Settings → View URL**; you should see two rows:\n\n| Row | Expected |\n| --- | --- |\n| Fixed address | `http://<your-LAN-IP>:47524/`, unchanged after restarting the desktop |\n| Current address (one-time) | `http://127.0.0.1:<random-port>/?token=<random>`, new on every restart |\n\nCopy the fixed address onto your phone or another device on the same LAN — the\nWeb GUI should open.\n\n## How it works\n\nThe **fixed address is an in-process fixed-port forwarder**\n(`FixedEntryServer`), running entirely inside the plugin's host half:\n\n- It binds `0.0.0.0:47524` (configurable) as a reverse proxy and advertises the\n  machine's LAN IP.\n- It targets the CURRENT harness instance: on the first request it performs the\n  same `?token=` handshake a browser would, using the in-process launch token,\n  and holds the browser-session cookie internally — tokens and cookies never\n  leave the process or reach a browser.\n- After a desktop restart the new harness process rebinds the SAME fixed port\n  and refreshes the session against the new launch token, so the address never\n  changes from a browser's point of view.\n- Both plain HTTP and WebSocket upgrades (`/api/remote.mux`, the live session\n  channel) are forwarded; `Host`/`Origin` are rewritten per the harness trust\n  fence, and response `Set-Cookie` headers are absorbed by the forwarder so they\n  never pollute the browser's cookie jar.\n- The one-time address still uses the original `webUrlView/current` RPC backed\n  by the host's `connection.authenticatedUrl()` — the same function the `dsh web`\n  supervisor uses to print its startup URL.\n\n\n\n[5] sorsama/deepseek-harness-relay — dsh-relay > Why this exists\n## Why this exists\n\nThe harness web app only listens on `127.0.0.1`, so only the computer running it can open it. That's deliberate. The harness is a coding agent that runs commands on your machine, and its authors refuse `dsh web --host 0.0.0.0` because it \"would expose remote code execution to the network\".\n\nThe common workaround is a config patch that binds the harness to `0.0.0.0` with no sign-in at all. After that, anyone on the same Wi-Fi can drive your agent and run commands on your computer.\n\ndsh-relay is the safer way to do it. The harness stays on loopback, and the relay runs as a second listener next to it. Every request gets TLS and a credential check before the relay forwards it.\n\n```\nphone / browser ──TLS──▶ relay :3443 ──plain HTTP──▶ harness 127.0.0.1:3080\n                          ├─ /relay/password\n                          ├─ /relay/login\n                          ├─ /relay/pair\n                          ├─ /relay/devices\n                          └─ everything else ─proxy─▶ /api · WebSocket downlinks · web UI\n```\n\nBecause the harness never leaves loopback, a relay that crashes or is misconfigured leaves the harness unreachable from the network, never open to it. The relay also refuses to start if it finds the harness already listening on a network address.\n\nHarness 0.1.2 and later have a sign-in of their own (a browser session cookie). They still refuse to bind to the network, still have no TLS, and only hand out that cookie on their own page, so a phone still has no safe way in without something like this relay.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Two harness instances on the same machine: I want one to message the other by port and find the other side's rotating web token on its own, instead of me copying it across every restart.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2529
+ },
+ "generation": {
+  "text": "To message one DSH instance to another by port and automatically discover the rotating web token, use the **Kewnn/dsh-peer-chat** plugin.\n\n*   **Port-based addressing**: Peers are addressed by port using `peer: '<port>'`, which is stable across restarts without needing alias bookkeeping [2].\n*   **Automatic token discovery**: The plugin reads the rotating web token from the peer's own logs and retries once if the token turns out to be stale, eliminating the need to copy tokens manually [2].\n*   **Message modes**: You can use `peer_ask` to wait for a reply, `peer_send` for fire-and-forget delivery, or `peer_steer` to drop the message at the next step boundary [2].\n*   **Chaining**: Multiple hops can be run with `peer_chain`, passing each reply forward; steps targeting the same peer steer into the session opened by the first step [2].\n\nIn contrast, **daetz-coder/dsh-multi-chat** is designed for a multi-chat wall interface where tokens are captured automatically by `dsh-multi-chat start` and stored in `$DSH_HOME/multi-wall-instances.json` for a UI to manage multiple instances, rather than direct peer-to-peer messaging between two specific harness instances [1]. The **sorsama/deepseek-harness",
+  "raw_text": "To message one DSH instance to another by port and automatically discover the rotating web token, use the **Kewnn/dsh-peer-chat** plugin.\n\n*   **Port-based addressing**: Peers are addressed by port using `peer: '<port>'`, which is stable across restarts without needing alias bookkeeping [2].\n*   **Automatic token discovery**: The plugin reads the rotating web token from the peer's own logs and retries once if the token turns out to be stale, eliminating the need to copy tokens manually [2].\n*   **Message modes**: You can use `peer_ask` to wait for a reply, `peer_send` for fire-and-forget delivery, or `peer_steer` to drop the message at the next step boundary [2].\n*   **Chaining**: Multiple hops can be run with `peer_chain`, passing each reply forward; steps targeting the same peer steer into the session opened by the first step [2].\n\nIn contrast, **daetz-coder/dsh-multi-chat** is designed for a multi-chat wall interface where tokens are captured automatically by `dsh-multi-chat start` and stored in `$DSH_HOME/multi-wall-instances.json` for a UI to manage multiple instances, rather than direct peer-to-peer messaging between two specific harness instances [1]. The **sorsama/deepseek-harness",
+  "thinking": "",
+  "prompt_tokens": 2529,
+  "completion_tokens": 280,
+  "ttft_ms": 1190.35,
+  "generation_ms": 27535.44,
+  "decode_ms": 26345.08,
+  "tokens_per_sec": 10.63,
+  "tokens_per_sec_incl_prefill": 10.17,
+  "finish_reason": "length"
+ },
+ "answer": "To message one DSH instance to another by port and automatically discover the rotating web token, use the **Kewnn/dsh-peer-chat** plugin.\n\n*   **Port-based addressing**: Peers are addressed by port using `peer: '<port>'`, which is stable across restarts without needing alias bookkeeping [2].\n*   **Automatic token discovery**: The plugin reads the rotating web token from the peer's own logs and retries once if the token turns out to be stale, eliminating the need to copy tokens manually [2].\n*   **Message modes**: You can use `peer_ask` to wait for a reply, `peer_send` for fire-and-forget delivery, or `peer_steer` to drop the message at the next step boundary [2].\n*   **Chaining**: Multiple hops can be run with `peer_chain`, passing each reply forward; steps targeting the same peer steer into the session opened by the first step [2].\n\nIn contrast, **daetz-coder/dsh-multi-chat** is designed for a multi-chat wall interface where tokens are captured automatically by `dsh-multi-chat start` and stored in `$DSH_HOME/multi-wall-instances.json` for a UI to manage multiple instances, rather than direct peer-to-peer messaging between two specific harness instances [1]. The **sorsama/deepseek-harness",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "daetz-coder/dsh-multi-chat",
+   "chunk_id": "md_cap512-0c5c085721f4ca65",
+   "heading_path": "💬 dsh-multi-chat — Multi-chat, one screen > Launch tokens (DSH 0.2)",
+   "url": "https://github.com/daetz-coder/dsh-multi-chat/blob/84db110f6f70cf3309a4e2d683f00f767084d4ae/README.md#launch-tokens-dsh-02",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "Kewnn/dsh-peer-chat",
+   "chunk_id": "md_cap512-61953204a7890b35",
+   "heading_path": "dsh-peer-chat",
+   "url": "https://github.com/Kewnn/dsh-peer-chat/blob/HEAD/README.md#dsh-peer-chat",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "thayronarrais/dsh-bridge-subscriptions",
+   "chunk_id": "md_cap512-d220cb87181db637",
+   "heading_path": "dsh-bridge-subscriptions > How it works > What it costs",
+   "url": "https://github.com/thayronarrais/dsh-bridge-subscriptions/blob/HEAD/README.md#what-it-costs",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "1032740078/dsh-web-url-view",
+   "chunk_id": "md_cap512-93f4839daef7ba5b",
+   "heading_path": "dsh-web-url-view > Verify the install",
+   "url": "https://github.com/1032740078/dsh-web-url-view/blob/193343093186016080a81c5512c6936809daff25/README.md#verify-the-install",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "sorsama/deepseek-harness-relay",
+   "chunk_id": "md_cap512-5619628469b718a1",
+   "heading_path": "dsh-relay > Why this exists",
+   "url": "https://github.com/sorsama/deepseek-harness-relay/blob/HEAD/README.md#why-this-exists",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "Kewnn/dsh-peer-chat",
+    "chunk_id": "md_cap512-61953204a7890b35",
+    "heading_path": "dsh-peer-chat",
+    "citation_status": "head_only",
+    "url": "https://github.com/Kewnn/dsh-peer-chat/blob/HEAD/README.md#dsh-peer-chat"
+   },
+   {
+    "number": 1,
+    "repo": "daetz-coder/dsh-multi-chat",
+    "chunk_id": "md_cap512-0c5c085721f4ca65",
+    "heading_path": "💬 dsh-multi-chat — Multi-chat, one screen > Launch tokens (DSH 0.2)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/daetz-coder/dsh-multi-chat/blob/84db110f6f70cf3309a4e2d683f00f767084d4ae/README.md#launch-tokens-dsh-02"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "To message one DSH instance to another by port and automatically discover the rotating web token, use the **Kewnn/dsh-peer-chat** plugin.",
+   "**Chaining**: Multiple hops can be run with `peer_chain`, passing each reply forward;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 8,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 89.036,
+  "evidence_ms": 63.48,
+  "generation_ms": 27535.44,
+  "ttft_ms": 1190.35,
+  "end_to_end_ms": 27687.96,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:37:56Z",
+   "generation_ms": 27541.09,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:37:56Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:37:56Z"
+ }
+}

@@ -1,0 +1,385 @@
+{
+  "manifest_version": "phase3c-artifacts/v1",
+  "phase": "Phase 3C - dev blind judging, v3-dev qrels, re-evaluation",
+  "generated_at": "2026-12-06T03:28:57Z",
+  "contracts": {
+    "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "split": "dev",
+    "queries": 171,
+    "parent_qrels": "dsh-readme-eval/v2 (unchanged)",
+    "new_qrels": "dsh-readme-eval/v3",
+    "v3_dev_sha256": "13369c9b7581bb77d6a6c1b2c153c637bf17818a984ef3690f1831ea3255afbe",
+    "hybrid_selection": "results/phase3b/HYBRID_SELECTION.json (rrf_k=10, w_bm25=1.5)",
+    "test_policy": "test split never retrieved in Phase 3C"
+  },
+  "counts": {
+    "pool_pairs": 2493,
+    "new_pairs_judged": 1789,
+    "new_labels_final": {
+      "not_relevant": 1097,
+      "partially_relevant": 483,
+      "relevant": 206,
+      "ambiguous": 3
+    },
+    "v3_strict_relevant_pairs": 466,
+    "v3_judged_pairs": 2532,
+    "v3_evidence_spans": 1788,
+    "double_judged": 179,
+    "adjudicated": 37,
+    "evidence_backfilled": 95
+  },
+  "judge": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "batches": 75,
+    "cards_per_batch": 24,
+    "prompt": "configs/phase3c_judge_prompt.md",
+    "rubric": "configs/phase3c_judging.json",
+    "human_review": "none — all judgments are machine judgments"
+  },
+  "scripts": [
+    {
+      "path": "scripts/dense_metrics.py",
+      "exists": true,
+      "bytes": 9744,
+      "sha256": "22cfd433326fa3861a608afd1cc8e9db1c00d18933a2c4d6844c70b08670f1fc"
+    },
+    {
+      "path": "scripts/evidence_eval.py",
+      "exists": true,
+      "bytes": 7925,
+      "sha256": "ba88bbf1f07e51466e47463fbf7e6f6be8a979e42930ffb0a13dcaedfb799098"
+    },
+    {
+      "path": "scripts/content_store.py",
+      "exists": true,
+      "bytes": 12254,
+      "sha256": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f"
+    },
+    {
+      "path": "scripts/phase3c_judging.py",
+      "exists": true,
+      "bytes": 27262,
+      "sha256": "006587b62b0203079b87d9d4606e437cd64f34850401c7d3a8634699a7ff722b"
+    },
+    {
+      "path": "scripts/phase3c_recheck.py",
+      "exists": true,
+      "bytes": 12179,
+      "sha256": "5eec4329337eda80fd6861e2837511b18c82ce102b2a79b69b08af2467d6280b"
+    },
+    {
+      "path": "scripts/phase3c_build_v3.py",
+      "exists": true,
+      "bytes": 18254,
+      "sha256": "7ee634c54781542177be8c933fb2ba0ad966bf6c9a92e7e05831c002352570f4"
+    },
+    {
+      "path": "scripts/phase3c_evaluate.py",
+      "exists": true,
+      "bytes": 14622,
+      "sha256": "d9070ab45765a81b5a5aab147dd527d5d69266a2be14ee27129f936f9d718f95"
+    },
+    {
+      "path": "scripts/phase3c_analyze.py",
+      "exists": true,
+      "bytes": 7982,
+      "sha256": "ea91a3d9a616e0870bbe9e30ce557fedc136e749003b4c55a1112788e94e4f4d"
+    },
+    {
+      "path": "scripts/bench_query_entry.py",
+      "exists": true,
+      "bytes": 6274,
+      "sha256": "0af5f63385343af16abc95291b060f606d3d1f0b7768560cbaf8116f5f95f146"
+    },
+    {
+      "path": "scripts/make_phase3c_tables.py",
+      "exists": true,
+      "bytes": 12822,
+      "sha256": "ac0077d156727aadd72b99bb2faac9c4aae3aed9a455ab063b504c3dc217f72f"
+    },
+    {
+      "path": "scripts/smoke_test_phase3c.py",
+      "exists": true,
+      "bytes": 12532,
+      "sha256": "fb6b767361e9b54b58d511641ae45d4430be0c66693573876ebb7250eb2c0a1e"
+    },
+    {
+      "path": "scripts/make_phase3c_manifest.py",
+      "exists": true,
+      "bytes": 6023,
+      "sha256": "6d27873162c813ef8adb4ff12affbd2100d7a757b20130d2644bf65fe6ef62d5"
+    },
+    {
+      "path": "scripts/judgments.py",
+      "exists": true,
+      "bytes": 10054,
+      "sha256": "758f4d767216906737deae1f85f5ed3fa46a15a6e0c1c9b5a250cf74b80bb98d"
+    },
+    {
+      "path": "scripts/hybridlib.py",
+      "exists": true,
+      "bytes": 15798,
+      "sha256": "d16900c264ca0c9fd78c6540f7886350e064801f9745453872f3a5ff24dcfd6c"
+    },
+    {
+      "path": "scripts/query_hybrid.py",
+      "exists": true,
+      "bytes": 6703,
+      "sha256": "94de6632ca7e896bbad66abdcd889abaf508ac16af06e3fb3a8cb7e5703ebd7d"
+    }
+  ],
+  "configs": [
+    {
+      "path": "configs/phase3c_judging.json",
+      "exists": true,
+      "bytes": 6258,
+      "sha256": "bf2a1bad5a12017d281df611e02caf7ca4cf89125a2e703c2ff768b399e6af12"
+    },
+    {
+      "path": "configs/phase3c_judge_prompt.md",
+      "exists": true,
+      "bytes": 4395,
+      "sha256": "bddaecac4b67d65fe70d5e1ef894bba028c3be325019058f42723597559cfc8b"
+    },
+    {
+      "path": "configs/hybrid_experiments.json",
+      "exists": true,
+      "bytes": 6331,
+      "sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "data/eval_reviewed/v2/eval_dev.jsonl",
+      "exists": true,
+      "bytes": 391991,
+      "sha256": "1ba92e1d522db6f2f08202af1a2973288cc87df22b0cceddf16bfa7e6c498451"
+    },
+    {
+      "path": "data/chunks/md_cap512.jsonl.gz",
+      "exists": true,
+      "bytes": 130043801,
+      "sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd"
+    },
+    {
+      "path": "data/work/index/md_cap512.npz",
+      "exists": true,
+      "bytes": 65672468,
+      "sha256": "4d33f1b33758f480a55598a54096c9166360e8d38f310da510d7ed0c60b9155c"
+    },
+    {
+      "path": "data/dense/index/qwen3_emb_06b_hctx.npy",
+      "exists": true,
+      "bytes": 489547904,
+      "sha256": "4262f66635eec3466d31e00f261ddf5241157d05ef40716f1ff976e7980df0dd"
+    },
+    {
+      "path": "results/phase3b/phase3c_pool_dev_v1.jsonl",
+      "exists": true,
+      "bytes": 3860089,
+      "sha256": "d9a165230b63ceb5f675d8efe425cff3fbd6ede9da1398ae4f62e51f0b3ec1a5"
+    },
+    {
+      "path": "results/phase3b/HYBRID_SELECTION.json",
+      "exists": true,
+      "bytes": 649,
+      "sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea"
+    }
+  ],
+  "v3_qrels": [
+    {
+      "path": "data/eval_reviewed/v3/CHANGELOG.jsonl",
+      "bytes": 296,
+      "sha256": "678d39cdeb222fcc91cb239248a48fecf8e144a2979c8a819771aa48f7096d1a"
+    },
+    {
+      "path": "data/eval_reviewed/v3/EVAL_MANIFEST_V3.json",
+      "bytes": 2695,
+      "sha256": "75500672c2da0d5d47368e076dd05b97ef12bb5c8d768b3ac4ea83c8a1a21381"
+    },
+    {
+      "path": "data/eval_reviewed/v3/V3_CHANGES.md",
+      "bytes": 1210,
+      "sha256": "83457fbe5e8c760ce443b71e2c00e86c80ed40244f40355859649f7933963f12"
+    },
+    {
+      "path": "data/eval_reviewed/v3/eval_dev.jsonl",
+      "bytes": 1615467,
+      "sha256": "13369c9b7581bb77d6a6c1b2c153c637bf17818a984ef3690f1831ea3255afbe"
+    },
+    {
+      "path": "data/eval_reviewed/v3/evidence_v3_added.jsonl",
+      "bytes": 992278,
+      "sha256": "ea3dc53f0326656187cce25638360ac54a4dec9131db8b7a72ac01f40a0982e7"
+    },
+    {
+      "path": "data/eval_reviewed/v3/judged_pairs_v3.jsonl",
+      "bytes": 873336,
+      "sha256": "40bdd593d80fbeaa7b7d003edce5d4bfb6572776979899543428fa5c7c33cbbf"
+    }
+  ],
+  "blind_cards": [
+    {
+      "path": "results/phase3c/blind_cards_dev_v1.jsonl",
+      "bytes": 9252557,
+      "sha256": "4ba476f5bad4dff417f2297f4a2e4c6a04eb6bbb05a3529e143041be9579458e"
+    }
+  ],
+  "judgments": [
+    {
+      "path": "data/phase3c/out/batch_000.jsonl",
+      "bytes": 27050,
+      "sha256": "4b3fc53d15e7392e1e2bfd6123f0f0c9f3d9d02eb3093a5860f273196b524226"
+    },
+    {
+      "path": "data/phase3c/out/batch_001.jsonl",
+      "bytes": 32681,
+      "sha256": "6c774e43912ee6c4f49e0322b73bc0e3f57829f3e42040e87eabc40e53fa0732"
+    },
+    {
+      "path": "data/phase3c/out/batch_002.jsonl",
+      "bytes": 31523,
+      "sha256": "400b6b585e682a33238807ea8c969cee569cdb1c648cf6ab85dd1f73d7902332"
+    },
+    {
+      "path": "results/phase3c/judgments_new.jsonl",
+      "exists": true,
+      "bytes": 2489724,
+      "sha256": "3b1c857f9f981815bbad0b8723f356423ef37942db82b29e545d9c8be2833297"
+    },
+    {
+      "path": "results/phase3c/recheck.jsonl",
+      "exists": true,
+      "bytes": 244674,
+      "sha256": "1683617638e656e46ff8e4c8cd00cc71a4296a35cb7f32982ba37fc5617b6bd5"
+    },
+    {
+      "path": "results/phase3c/adjudication.jsonl",
+      "exists": true,
+      "bytes": 67362,
+      "sha256": "4b6022a986854fd0f2f2166b58ada8f7719b22123ae4a824d4b5f78429885ede"
+    },
+    {
+      "path": "results/phase3c/evidence_backfill.jsonl",
+      "exists": true,
+      "bytes": 132155,
+      "sha256": "1f3338850d2769f846a09ea20df6ba7da01fad9171b1f15c443a3261a27df146"
+    },
+    {
+      "path": "results/phase3c/judge_agreement.json",
+      "exists": true,
+      "bytes": 10224,
+      "sha256": "81d22d3d234fee7e04f2e94e099e03a70a9390e93fd0517c3f2c10e99e8f0e1e"
+    }
+  ],
+  "results": [
+    {
+      "path": "results/phase3c/adjudication.jsonl",
+      "bytes": 67362,
+      "sha256": "4b6022a986854fd0f2f2166b58ada8f7719b22123ae4a824d4b5f78429885ede"
+    },
+    {
+      "path": "results/phase3c/analysis.json",
+      "bytes": 163095,
+      "sha256": "6a7bd0a1b4812d51e8f110443b8cabc0e7f8e42ff2eaebe4008f618aa09d6a50"
+    },
+    {
+      "path": "results/phase3c/blind_cards_dev_v1.jsonl",
+      "bytes": 9252557,
+      "sha256": "4ba476f5bad4dff417f2297f4a2e4c6a04eb6bbb05a3529e143041be9579458e"
+    },
+    {
+      "path": "results/phase3c/content_store_verify.json",
+      "bytes": 907,
+      "sha256": "c14eec2ddc137e0050be17ab9121a3ca2796a3a8d5fd17c69bdb37643555ac07"
+    },
+    {
+      "path": "results/phase3c/evaluation.json",
+      "bytes": 39793,
+      "sha256": "bcd6723873bf9fd91563995a5b3bd2bdf7a33559323bda51ddf2b0186b817a52"
+    },
+    {
+      "path": "results/phase3c/evidence_backfill.jsonl",
+      "bytes": 132155,
+      "sha256": "1f3338850d2769f846a09ea20df6ba7da01fad9171b1f15c443a3261a27df146"
+    },
+    {
+      "path": "results/phase3c/judge_agreement.json",
+      "bytes": 10224,
+      "sha256": "81d22d3d234fee7e04f2e94e099e03a70a9390e93fd0517c3f2c10e99e8f0e1e"
+    },
+    {
+      "path": "results/phase3c/judgments_new.jsonl",
+      "bytes": 2489724,
+      "sha256": "3b1c857f9f981815bbad0b8723f356423ef37942db82b29e545d9c8be2833297"
+    },
+    {
+      "path": "results/phase3c/per_query_v2_corrected_bm25.jsonl",
+      "bytes": 166503,
+      "sha256": "1d50772c58f3ed0931e017cc2c00d3b01f276aea742191f0c90d3cdbc83beeeb"
+    },
+    {
+      "path": "results/phase3c/per_query_v2_corrected_dense.jsonl",
+      "bytes": 168114,
+      "sha256": "64a517964bf7f7af8a9a1c440f2380bc7f89d1e3cf29de2fcc90ff2294d076b5"
+    },
+    {
+      "path": "results/phase3c/per_query_v2_corrected_hybrid.jsonl",
+      "bytes": 166531,
+      "sha256": "26204dd1ac1bbf6b81ad694c949bfd7467231074dff8d03b60bbcc8bfeac0113"
+    },
+    {
+      "path": "results/phase3c/per_query_v3_bm25.jsonl",
+      "bytes": 177455,
+      "sha256": "0a39b1ce5a90078026397720e2625e0644b4c59a070212af97f3628f00ab48dd"
+    },
+    {
+      "path": "results/phase3c/per_query_v3_dense.jsonl",
+      "bytes": 177905,
+      "sha256": "7976cc69622f0efca102e2f7ca5c27832e0a8846cab384814e95afa65ad08857"
+    },
+    {
+      "path": "results/phase3c/per_query_v3_hybrid.jsonl",
+      "bytes": 178007,
+      "sha256": "e1d8e0971c522c4417b7fbbceaf4baa69b6bf3e8deedf819a04393c9f6530626"
+    },
+    {
+      "path": "results/phase3c/phase3c_smoke_test.json",
+      "bytes": 2894,
+      "sha256": "8ee051075b7b43ea62017dca78bd115ce1d9cfbb09f02c3e19c0e24b9229736b"
+    },
+    {
+      "path": "results/phase3c/phase3c_tables.json",
+      "bytes": 176985,
+      "sha256": "a264e0ead574663b3ed593919a1b66dca21c01b60ca283f263aefc04dcf62a5b"
+    },
+    {
+      "path": "results/phase3c/phase3c_tables.md",
+      "bytes": 9482,
+      "sha256": "c6a31d113db83971c597c2d1b6881b28fdc9e98620a30a542d84a2a8da123fdc"
+    },
+    {
+      "path": "results/phase3c/query_entry_latency.json",
+      "bytes": 1866,
+      "sha256": "4eb9cfa5fab22261f77b7781aea455538657e95c294cd07d9a76be3628f0c83b"
+    },
+    {
+      "path": "results/phase3c/quote_verification.json",
+      "bytes": 248,
+      "sha256": "08baeafb9a7670c9c24609110055c4a298a8df9963bf6b2a4e6ab55573ef83e7"
+    },
+    {
+      "path": "results/phase3c/recheck.jsonl",
+      "bytes": 244674,
+      "sha256": "1683617638e656e46ff8e4c8cd00cc71a4296a35cb7f32982ba37fc5617b6bd5"
+    }
+  ],
+  "reports": [
+    {
+      "path": "reports/PHASE3C_REPORT.md",
+      "bytes": 29413,
+      "sha256": "5557b35d1f32c27b536f027ac18d5fd964647a1cada21bff1602b371d68c2615"
+    }
+  ]
+}

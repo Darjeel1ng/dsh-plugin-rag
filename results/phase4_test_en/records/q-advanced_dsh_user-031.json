@@ -1,0 +1,479 @@
+{
+ "question_id": "q-advanced_dsh_user-031",
+ "task_type": null,
+ "subtype": null,
+ "question": "Which commands do I run after installing mimo-agent-tools to put the python driver where the plugin looks for it by default?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 104.808,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.135,
+    "encode_ms": 0.0,
+    "search_ms": 9.068
+   },
+   "dense": {
+    "retrieve_ms": 91.081,
+    "encode_ms": 67.496,
+    "search_ms": 23.19
+   },
+   "fusion_ms": 0.715,
+   "evidence_ms": 0.399,
+   "total_ms": 104.626
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "ch1bug/dsh-mimo-agent-tools",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-31711ded2a3f138b",
+     "md_cap512-811405f1dc0dc2ee",
+     "md_cap512-9138de79afc29b76"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Abeskandr/dsh-ue-db",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-418727887785b942"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "alotop/dsh-matlab",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0e47fd6e15193fcb"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Wldpm/dsh-fileguard",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f608ef3d09e3a9bf",
+     "md_cap512-360d3574cb81273e"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "ch1bug/dsh-voice-mimo",
+    "rrf_score": 0.105392156863,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2c9477ef7ccac6f2"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "albertgranados/dsh-run-environment",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-99842d28e81aa6e8"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-23a7a3da4f90b95f",
+     "md_cap512-6c804f2336067211",
+     "md_cap512-ee10c601c87b8bda"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "fishcg/cua-computer-use",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-142250a942c509d2",
+     "md_cap512-b077b1d1787ebc4c",
+     "md_cap512-df25d704897933b1"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Chillizu/miopiik",
+    "rrf_score": 0.086363636364,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d53859246120dbbd",
+     "md_cap512-8f6c527ae6ea734e",
+     "md_cap512-c518eef8c901aaae"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "William20100221/dsh-clear-conversation",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2e4032098bca53b7"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "ch1bug/dsh-mimo-agent-tools",
+   "chunk_id": "md_cap512-31711ded2a3f138b",
+   "heading_path": "mimo-agent-tools > Requirements",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ch1bug/dsh-mimo-agent-tools/blob/38a7985d25090a4b87b987c2d99613a5c6b318d7/README.md#requirements",
+   "citation_status": "pinned_commit",
+   "commit_sha": "38a7985d25090a4b87b987c2d99613a5c6b318d7",
+   "readme_sha256": "35e1992242abdf03e8cb8309b3e9871a2cdcc347057f389064f100ee69dfcdb0",
+   "readme_path": "README.md",
+   "quote": "## Requirements\n\n- A [MiMo API key](https://mimo.mi.com) — the `web_search` tool requires the\n  connected-search plugin enabled in the MiMo console.\n- `python3` on the host (used by `driver/mimo_driver.py`).\n- DSH host with the `shell` and `sandboxPolicy` services.\n\n## Configuration\n\nThe API key is resolved at tool-call time from the **DSH credentials\nservice** first (key name `XIAOMI_API_KEY` — the web Models page writes keys\nthere), falling back to the environment. **Nothing is hardcoded**:\n\n| Source | Key | Priority |\n|---|---|---|\n| DSH credentials service (`~/.dsh/.credentials.yaml`, web Models page) | `XIAOMI_API_KEY` | 1 |\n| Environment | `XIAOMI_API_KEY` or `MIMO_API_KEY` | 2 |\n\nOther options (environment, read at apply time):\n\n| Env var | Purpose | Default |\n|---|---|---|\n| `MIMO_DRIVER` | path to `driver/mimo_driver.py` | `~/.local/lib/mimo-agent-tools/driver/mimo_driver.py` |\n| `MIMO_TMP` | temp dir for spec/response files | `/tmp` |\n\nInstall the driver at the default path (or point `MIMO_DRIVER` at it):\n\n```bash\nmkdir -p ~/.local/lib/mimo-agent-tools/driver\ncp driver/mimo_driver.py ~/.local/lib/mimo-agent-tools/driver/\n```\n\n## Why a python driver?\n\nMultimodal payloads are multi-megabyte base64 strings. Agent shells commonly\ncap captured stdout (DSH's bash seam caps at 64KB), which silently truncates\nlarge payloads. The driver therefore does ALL file reading, body assembly and\nHTTP POSTing inside one python3 process, using spec/response files on disk —\nnothing large ever crosses the shell.\n\n",
+   "full_chars": 1527,
+   "sent_chars": 1527,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Abeskandr/dsh-ue-db",
+   "chunk_id": "md_cap512-418727887785b942",
+   "heading_path": "dsh-ue-db — offline Unreal Engine 5.8 database for DeepSeek Harness",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Abeskandr/dsh-ue-db/blob/e3eb0e739fb11ba39a00279424db7be550629d40/README.md#dsh-ue-db-offline-unreal-engine-58-database-for-deepseek-harness",
+   "citation_status": "pinned_commit",
+   "commit_sha": "e3eb0e739fb11ba39a00279424db7be550629d40",
+   "readme_sha256": "669a5e744bd7cc9fd818c703c6812cc250b28662bcb15d402feb89f561b28039",
+   "readme_path": "README.md",
+   "quote": "# dsh-ue-db — offline Unreal Engine 5.8 database for DeepSeek Harness\n\nAsk your agent about Unreal Engine and it answers **from a local corpus**, without\ntouching the network. Blueprint nodes, the C++ API, the Python API and the full\nEpic documentation are searchable through four tools registered in DSH.\n\n```\nYou:    \"how do I cast to another blueprint class\"\nAgent:  [ue_db_search] → Cast To Class (with pin types)\n\nYou:    \"AActor\"\nAgent:  [ue_db_get] → header path, include line, full class signature\n```\n\n## ⏱ Read this before installing\n\n**The first download takes hours, not minutes.**\n\nThe corpus is ~324 MB of documentation that is deliberately **not** shipped in\nthis package (GitHub rejects files over 100 MB, and a bundled corpus would go\nstale). It is fetched from Epic on first use.\n\nEpic rate-limits public documentation to roughly **4 requests per second**\nbefore blocking the IP for 15–20 minutes. A complete first download therefore\nruns overnight:\n\n| Scope | Rough time |\n|---|---|\n| `pyapi` — Python API (plain HTTP, no Cloudflare) | ~15 min |\n| `guides` — 3 600 documentation pages | ~45 min |\n| `bpapi` — 52 000 Blueprint nodes | several hours |\n| `cppapi` — C++ core modules | ~2.5 h |\n| everything | leave it running overnight |\n\n**You do not have to do it in one sitting.** Every step resumes: stop whenever\nyou like, call `ue_db_update` again later, and it continues from where it\nstopped without re-downloading anything. Each step also prints its expected\nduration before starting, so a long run never looks like a hang.\n\nIf you only need the answer to \"which node / which function\", a partial download\nis already useful — start with `pyapi`, then add what you need.\n\n",
+   "full_chars": 1696,
+   "sent_chars": 1696,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "alotop/dsh-matlab",
+   "chunk_id": "md_cap512-0e47fd6e15193fcb",
+   "heading_path": "@alotop/dsh-matlab-bridge > Commands",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/alotop/dsh-matlab/blob/208973e6b528ea1e6cad36ca4219f91f09317ad5/README.md#commands",
+   "citation_status": "pinned_commit",
+   "commit_sha": "208973e6b528ea1e6cad36ca4219f91f09317ad5",
+   "readme_sha256": "e721f52b2c11095d05d63df9ee81c3d3f5d20d606c2fe85c93ed7e7f48a4ab9f",
+   "readme_path": "README.md",
+   "quote": "## Commands\n\nFour human entry points, for the operations that do not belong on the model's\ntool surface:\n\n| Command | Does |\n|---|---|\n| `/matlab-status` | The same report as `matlab_session status`. |\n| `/matlab-start` | Start the persistent engine session. |\n| `/matlab-stop` | Quit MATLAB and stop the driver. |\n| `/matlab-setup` | Lay out the engine runtime from the local MATLAB install. |\n\n`/matlab-setup` runs the layout script through the same unconfined subprocess\nseam as everything else, so it can write into the installed package directory —\nwhich lies outside every session workspace — without you opening a separate\nterminal.\n\n### Quitting MATLAB when DSH exits\n\n`shutdownEngineOnExit` (default `true`) decides whether shutting DSH down also\nquits MATLAB. It is on by default because the driver is a child process: killing\nit outright leaves the MATLAB engine it started with no owner.\n\nTwo mechanisms cover both ways DSH can go away:\n\n- a normal plugin disposal writes the shutdown request and closes the driver's\n  stdin, so the driver quits MATLAB and exits on its own;\n- if DSH exits without disposing the plugin at all, that closed pipe reaches the\n  driver as EOF, and the driver quits MATLAB and exits anyway.\n\nSet it to `false` to leave MATLAB running when DSH exits. Without a shared engine\nsession nothing can reattach to it, so it becomes an orphan process — useful for\ninspecting a live session, not a way to keep one.\n\n## How it works\n\n| File | Role |\n|---|---|\n| `src/plugin.mjs` | The Cordis plugin: locates its own files, owns the driver process, registers the tools |\n| `python/ml_driver.py` | Persistent driver. Newline-delimited JSON on stdin/stdout, owning one MATLAB Engine session |\n| `python/mfiles/dsh_evalbase.m` | Evaluates in the base workspace and reproduces command-window echo semantics |\n| `python/mfiles/dsh_figure_*.m` | List and export figures as JSON |\n| `scripts/setup-engine.mjs` | Lays out the engine runtime from a local MATLAB |\n| `python/selftest.py` | End-to-end self-test against a real MATLAB |\n\n",
+   "full_chars": 2054,
+   "sent_chars": 2054,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Wldpm/dsh-fileguard",
+   "chunk_id": "md_cap512-f608ef3d09e3a9bf",
+   "heading_path": "English > Installation > Verify the installation",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Wldpm/dsh-fileguard/blob/HEAD/README.md#verify-the-installation",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b4b4cfbf2fd77e285ba676a109eeb42fff04c420f42bc8d76f81d57064802bd1",
+   "readme_path": "README.md",
+   "quote": "### Verify the installation\n\nAfter restarting, check the log (default `%TEMP%\\dsh-fileguard.log`); there should be two lines:\n\n```\napply; tools=object enabled=true policy=default\ncommands: /guard-low /guard-default /guard-high /guard-readonly /guard-temp /guard-gettoken /guard-cleantoken /guard-dev\n```\n\nOnly the first line = the plugin loaded but commands weren't registered (the `commands` service became ready after 20 seconds); neither line = the plugin didn't load.\n\nA \"**File Guard**\" entry should appear on the left side of the settings page.\n\n## Let an agent install it for you\n\nSend the following straight to the agent:\n\n> Install the dsh-fileguard plugin for me:\n> 1. Put the repo at `~/.dsh/plugins/dsh-fileguard`.\n> 2. In the profile's `package.json`, add `\"dsh-fileguard\": \"link:<path>\"` to dependencies, and append `\"dsh-fileguard\"` to the end of `dsh.profile.bundles`.\n> 3. If there is no `node_modules/@deepseek-ai` under the plugin directory, create a junction pointing to the same directory in the profile.\n> 4. Run `pnpm install` in the profile directory.\n> 5. Don't mount it via `cordis.patch.yml`'s `- insert:`; that would make the config unwritable.\n> 6. Let me restart DSH, then check whether the log has the two lines `apply;` and `commands:`.\n>\n> **When done, tell me:**\n> - The settings page has a new \"File Guard\" section on the left, where I can change the switches, tier, temporary-file exemption window, prompt reset, and developer mode.\n> - When a command is blocked normally, I need to type `/guard-gettoken` in the chat box to get a token for it.\n> - The tier can be switched anytime with `/guard-low` `/guard-default` `/guard-high` `/guard-readonly`, or directly from the settings page.\n> - For debugging I can temporarily loosen it with `/guard-dev on` (drive roots and system directories are still blocked); remember to `/guard-dev off` afterwards.\n> - This is a soft constraint, not a security boundary; don't expect it to stop a model determined to delete something.\n\n",
+   "full_chars": 2007,
+   "sent_chars": 2007,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1897,
+  "prompt_tokens": 2523,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-2c9477ef7ccac6f2",
+   "repo": "ch1bug/dsh-voice-mimo",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-99842d28e81aa6e8",
+   "repo": "albertgranados/dsh-run-environment",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-23a7a3da4f90b95f",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-142250a942c509d2",
+   "repo": "fishcg/cua-computer-use",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d53859246120dbbd",
+   "repo": "Chillizu/miopiik",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2e4032098bca53b7",
+   "repo": "William20100221/dsh-clear-conversation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-811405f1dc0dc2ee",
+   "repo": "ch1bug/dsh-mimo-agent-tools",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-360d3574cb81273e",
+   "repo": "Wldpm/dsh-fileguard",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] ch1bug/dsh-mimo-agent-tools — mimo-agent-tools > Requirements\n## Requirements\n\n- A [MiMo API key](https://mimo.mi.com) — the `web_search` tool requires the\n  connected-search plugin enabled in the MiMo console.\n- `python3` on the host (used by `driver/mimo_driver.py`).\n- DSH host with the `shell` and `sandboxPolicy` services.\n\n## Configuration\n\nThe API key is resolved at tool-call time from the **DSH credentials\nservice** first (key name `XIAOMI_API_KEY` — the web Models page writes keys\nthere), falling back to the environment. **Nothing is hardcoded**:\n\n| Source | Key | Priority |\n|---|---|---|\n| DSH credentials service (`~/.dsh/.credentials.yaml`, web Models page) | `XIAOMI_API_KEY` | 1 |\n| Environment | `XIAOMI_API_KEY` or `MIMO_API_KEY` | 2 |\n\nOther options (environment, read at apply time):\n\n| Env var | Purpose | Default |\n|---|---|---|\n| `MIMO_DRIVER` | path to `driver/mimo_driver.py` | `~/.local/lib/mimo-agent-tools/driver/mimo_driver.py` |\n| `MIMO_TMP` | temp dir for spec/response files | `/tmp` |\n\nInstall the driver at the default path (or point `MIMO_DRIVER` at it):\n\n```bash\nmkdir -p ~/.local/lib/mimo-agent-tools/driver\ncp driver/mimo_driver.py ~/.local/lib/mimo-agent-tools/driver/\n```\n\n## Why a python driver?\n\nMultimodal payloads are multi-megabyte base64 strings. Agent shells commonly\ncap captured stdout (DSH's bash seam caps at 64KB), which silently truncates\nlarge payloads. The driver therefore does ALL file reading, body assembly and\nHTTP POSTing inside one python3 process, using spec/response files on disk —\nnothing large ever crosses the shell.\n\n\n\n[2] Abeskandr/dsh-ue-db — dsh-ue-db — offline Unreal Engine 5.8 database for DeepSeek Harness\n# dsh-ue-db — offline Unreal Engine 5.8 database for DeepSeek Harness\n\nAsk your agent about Unreal Engine and it answers **from a local corpus**, without\ntouching the network. Blueprint nodes, the C++ API, the Python API and the full\nEpic documentation are searchable through four tools registered in DSH.\n\n```\nYou:    \"how do I cast to another blueprint class\"\nAgent:  [ue_db_search] → Cast To Class (with pin types)\n\nYou:    \"AActor\"\nAgent:  [ue_db_get] → header path, include line, full class signature\n```\n\n## ⏱ Read this before installing\n\n**The first download takes hours, not minutes.**\n\nThe corpus is ~324 MB of documentation that is deliberately **not** shipped in\nthis package (GitHub rejects files over 100 MB, and a bundled corpus would go\nstale). It is fetched from Epic on first use.\n\nEpic rate-limits public documentation to roughly **4 requests per second**\nbefore blocking the IP for 15–20 minutes. A complete first download therefore\nruns overnight:\n\n| Scope | Rough time |\n|---|---|\n| `pyapi` — Python API (plain HTTP, no Cloudflare) | ~15 min |\n| `guides` — 3 600 documentation pages | ~45 min |\n| `bpapi` — 52 000 Blueprint nodes | several hours |\n| `cppapi` — C++ core modules | ~2.5 h |\n| everything | leave it running overnight |\n\n**You do not have to do it in one sitting.** Every step resumes: stop whenever\nyou like, call `ue_db_update` again later, and it continues from where it\nstopped without re-downloading anything. Each step also prints its expected\nduration before starting, so a long run never looks like a hang.\n\nIf you only need the answer to \"which node / which function\", a partial download\nis already useful — start with `pyapi`, then add what you need.\n\n\n\n[3] alotop/dsh-matlab — @alotop/dsh-matlab-bridge > Commands\n## Commands\n\nFour human entry points, for the operations that do not belong on the model's\ntool surface:\n\n| Command | Does |\n|---|---|\n| `/matlab-status` | The same report as `matlab_session status`. |\n| `/matlab-start` | Start the persistent engine session. |\n| `/matlab-stop` | Quit MATLAB and stop the driver. |\n| `/matlab-setup` | Lay out the engine runtime from the local MATLAB install. |\n\n`/matlab-setup` runs the layout script through the same unconfined subprocess\nseam as everything else, so it can write into the installed package directory —\nwhich lies outside every session workspace — without you opening a separate\nterminal.\n\n### Quitting MATLAB when DSH exits\n\n`shutdownEngineOnExit` (default `true`) decides whether shutting DSH down also\nquits MATLAB. It is on by default because the driver is a child process: killing\nit outright leaves the MATLAB engine it started with no owner.\n\nTwo mechanisms cover both ways DSH can go away:\n\n- a normal plugin disposal writes the shutdown request and closes the driver's\n  stdin, so the driver quits MATLAB and exits on its own;\n- if DSH exits without disposing the plugin at all, that closed pipe reaches the\n  driver as EOF, and the driver quits MATLAB and exits anyway.\n\nSet it to `false` to leave MATLAB running when DSH exits. Without a shared engine\nsession nothing can reattach to it, so it becomes an orphan process — useful for\ninspecting a live session, not a way to keep one.\n\n## How it works\n\n| File | Role |\n|---|---|\n| `src/plugin.mjs` | The Cordis plugin: locates its own files, owns the driver process, registers the tools |\n| `python/ml_driver.py` | Persistent driver. Newline-delimited JSON on stdin/stdout, owning one MATLAB Engine session |\n| `python/mfiles/dsh_evalbase.m` | Evaluates in the base workspace and reproduces command-window echo semantics |\n| `python/mfiles/dsh_figure_*.m` | List and export figures as JSON |\n| `scripts/setup-engine.mjs` | Lays out the engine runtime from a local MATLAB |\n| `python/selftest.py` | End-to-end self-test against a real MATLAB |\n\n\n\n[4] Wldpm/dsh-fileguard — English > Installation > Verify the installation\n### Verify the installation\n\nAfter restarting, check the log (default `%TEMP%\\dsh-fileguard.log`); there should be two lines:\n\n```\napply; tools=object enabled=true policy=default\ncommands: /guard-low /guard-default /guard-high /guard-readonly /guard-temp /guard-gettoken /guard-cleantoken /guard-dev\n```\n\nOnly the first line = the plugin loaded but commands weren't registered (the `commands` service became ready after 20 seconds); neither line = the plugin didn't load.\n\nA \"**File Guard**\" entry should appear on the left side of the settings page.\n\n## Let an agent install it for you\n\nSend the following straight to the agent:\n\n> Install the dsh-fileguard plugin for me:\n> 1. Put the repo at `~/.dsh/plugins/dsh-fileguard`.\n> 2. In the profile's `package.json`, add `\"dsh-fileguard\": \"link:<path>\"` to dependencies, and append `\"dsh-fileguard\"` to the end of `dsh.profile.bundles`.\n> 3. If there is no `node_modules/@deepseek-ai` under the plugin directory, create a junction pointing to the same directory in the profile.\n> 4. Run `pnpm install` in the profile directory.\n> 5. Don't mount it via `cordis.patch.yml`'s `- insert:`; that would make the config unwritable.\n> 6. Let me restart DSH, then check whether the log has the two lines `apply;` and `commands:`.\n>\n> **When done, tell me:**\n> - The settings page has a new \"File Guard\" section on the left, where I can change the switches, tier, temporary-file exemption window, prompt reset, and developer mode.\n> - When a command is blocked normally, I need to type `/guard-gettoken` in the chat box to get a token for it.\n> - The tier can be switched anytime with `/guard-low` `/guard-default` `/guard-high` `/guard-readonly`, or directly from the settings page.\n> - For debugging I can temporarily loosen it with `/guard-dev on` (drive roots and system directories are still blocked); remember to `/guard-dev off` afterwards.\n> - This is a soft constraint, not a security boundary; don't expect it to stop a model determined to delete something.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Which commands do I run after installing mimo-agent-tools to put the python driver where the plugin looks for it by default?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2523
+ },
+ "generation": {
+  "text": "To install the Python driver for `mimo-agent-tools` at the default path, run the following commands:\n\n```bash\nmkdir -p ~/.local/lib/mimo-agent-tools/driver\ncp driver/mimo_driver.py ~/.local/lib/mimo-agent-tools/driver/\n```\n\nThis places the driver at the default path specified by the `MIMO_DRIVER` environment variable, which defaults to `~/.local/lib/mimo-agent-tools/driver/mimo_driver.py` [1].",
+  "raw_text": "To install the Python driver for `mimo-agent-tools` at the default path, run the following commands:\n\n```bash\nmkdir -p ~/.local/lib/mimo-agent-tools/driver\ncp driver/mimo_driver.py ~/.local/lib/mimo-agent-tools/driver/\n```\n\nThis places the driver at the default path specified by the `MIMO_DRIVER` environment variable, which defaults to `~/.local/lib/mimo-agent-tools/driver/mimo_driver.py` [1].",
+  "thinking": "",
+  "prompt_tokens": 2523,
+  "completion_tokens": 100,
+  "ttft_ms": 1237.58,
+  "generation_ms": 10241.84,
+  "decode_ms": 9004.26,
+  "tokens_per_sec": 11.11,
+  "tokens_per_sec_incl_prefill": 9.76,
+  "finish_reason": "stop"
+ },
+ "answer": "To install the Python driver for `mimo-agent-tools` at the default path, run the following commands:\n\n```bash\nmkdir -p ~/.local/lib/mimo-agent-tools/driver\ncp driver/mimo_driver.py ~/.local/lib/mimo-agent-tools/driver/\n```\n\nThis places the driver at the default path specified by the `MIMO_DRIVER` environment variable, which defaults to `~/.local/lib/mimo-agent-tools/driver/mimo_driver.py` [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "ch1bug/dsh-mimo-agent-tools",
+   "chunk_id": "md_cap512-31711ded2a3f138b",
+   "heading_path": "mimo-agent-tools > Requirements",
+   "url": "https://github.com/ch1bug/dsh-mimo-agent-tools/blob/38a7985d25090a4b87b987c2d99613a5c6b318d7/README.md#requirements",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "Abeskandr/dsh-ue-db",
+   "chunk_id": "md_cap512-418727887785b942",
+   "heading_path": "dsh-ue-db — offline Unreal Engine 5.8 database for DeepSeek Harness",
+   "url": "https://github.com/Abeskandr/dsh-ue-db/blob/e3eb0e739fb11ba39a00279424db7be550629d40/README.md#dsh-ue-db-offline-unreal-engine-58-database-for-deepseek-harness",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "alotop/dsh-matlab",
+   "chunk_id": "md_cap512-0e47fd6e15193fcb",
+   "heading_path": "@alotop/dsh-matlab-bridge > Commands",
+   "url": "https://github.com/alotop/dsh-matlab/blob/208973e6b528ea1e6cad36ca4219f91f09317ad5/README.md#commands",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "Wldpm/dsh-fileguard",
+   "chunk_id": "md_cap512-f608ef3d09e3a9bf",
+   "heading_path": "English > Installation > Verify the installation",
+   "url": "https://github.com/Wldpm/dsh-fileguard/blob/HEAD/README.md#verify-the-installation",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "ch1bug/dsh-mimo-agent-tools",
+    "chunk_id": "md_cap512-31711ded2a3f138b",
+    "heading_path": "mimo-agent-tools > Requirements",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/ch1bug/dsh-mimo-agent-tools/blob/38a7985d25090a4b87b987c2d99613a5c6b318d7/README.md#requirements"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "To install the Python driver for `mimo-agent-tools` at the default path, run the following commands:"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 1,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 104.808,
+  "evidence_ms": 63.74,
+  "generation_ms": 10241.84,
+  "ttft_ms": 1237.58,
+  "end_to_end_ms": 10410.39,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:16:16Z",
+   "generation_ms": 10246.68,
+   "finish_reason": "stop",
+   "completion_tokens": 100
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:16:16Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:16:16Z"
+ }
+}

@@ -1,0 +1,556 @@
+{
+ "question_id": "q-windows_desktop-014",
+ "task_type": null,
+ "subtype": null,
+ "question": "On Windows I want several candidate patches generated and filtered by my tests before I apply one, but only in a clean git checkout - nothing dirty, no submodules, and no assumption that this isolates anything.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 98.246,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.988,
+    "encode_ms": 0.0,
+    "search_ms": 9.085
+   },
+   "dense": {
+    "retrieve_ms": 85.68,
+    "encode_ms": 64.418,
+    "search_ms": 21.477
+   },
+   "fusion_ms": 0.629,
+   "evidence_ms": 0.334,
+   "total_ms": 98.077
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Web0926/dsh-llm-verifier",
+    "rrf_score": 0.213286713287,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8695a3e99d9504d4",
+     "md_cap512-e081e7508b544e33",
+     "md_cap512-38017e6049c1640c"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "ethanweave/dsh-vision-better",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d6e73cfbd097a3f6"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "sleep123937/dsh-assist-chat",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1c5b85bcde6a0d44"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "wplct/dsh-codex-style-worktree",
+    "rrf_score": 0.114158163265,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5f6221be6faf7aed",
+     "md_cap512-e88ec721e9fce5d0",
+     "md_cap512-8b53213c6e2be215"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "WJDdidi-1/dsh-plugin-toolkit",
+    "rrf_score": 0.107392607393,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2d84d49f4c1c5fd8",
+     "md_cap512-df71af8ee7e92a15",
+     "md_cap512-ce622539995ef7cf"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Noob-stupid/dsh-connection-card-host",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2d4949c244fa9f82"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "miiy/dsh-review",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ddb91ff93dc62a11",
+     "md_cap512-b4f0406283c1ab20"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+    "rrf_score": 0.099637681159,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dbac56f4003de511",
+     "md_cap512-0268cf2c9abac4bb",
+     "md_cap512-84b49e14a601c4c2"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "wzciczw/dsh-worktree-toggle",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1122c250f821e544"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Athosoo/dsh-git-graph-sidebar",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-269a474e883d9460",
+     "md_cap512-c4175b22d1dbccb7"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Web0926/dsh-llm-verifier",
+   "chunk_id": "md_cap512-8695a3e99d9504d4",
+   "heading_path": "dsh-llm-verifier > Automatic validation detection",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Web0926/dsh-llm-verifier/blob/HEAD/README.md#automatic-validation-detection",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9a73a6ce3d4c98721f3f159726bb24197b958bff5bac8fe508d80f51ddc67502",
+   "readme_path": "README.md",
+   "quote": "## Automatic validation detection\n\nExplicit validation commands always take precedence. Without them, the plugin accepts exactly one recognized root project type:\n\n| Root markers | Command |\n|---|---|\n| `package.json`, one JavaScript package manager, and a `test` script | That package manager's `test` command |\n| `pyproject.toml` | `uv run pytest` |\n| `Cargo.toml` | `cargo test` |\n| `go.mod` | `go test ./...` |\n| `Makefile` with a `test` target | `make test` |\n\nIf several project types match, several JavaScript package managers are present, or no supported type can be identified, the run fails fast and asks for explicit commands.\n\n## Security boundaries\n\nThe plugin is deliberately conservative about repository mutation, credentials, and artifacts, but the current public version is **not a container boundary**.\n\n- It accepts only a normal, clean Git repository root.\n- It rejects submodules, sparse checkouts, linked worktrees, and uncommitted changes.\n- Candidate edits live under `$DSH_HOME/llm-verifier/runs/<runId>` in detached worktrees.\n- Candidate Harness processes use the explicit `workspace-write` permission mode and do not inherit the host `DSH_PERMISSION_MODE`.\n- Validation commands execute repository code on the host. Use this version only with repositories and validation commands you trust.\n- Validation processes do not receive the API key.\n- If a candidate writes the exact credential into text, binary content, or a symbolic-link target, that candidate is invalidated.\n- Binary data is never sent to the verifier; complete binary patches remain local.\n- Cancellation and timeout handling terminate the candidate process group and attempt to clean up plugin-created worktrees.\n- An apply failure is left in place for inspection; the plugin does not run `git reset` as an automatic rollback.\n\nReview every approval prompt, especially the validation commands shown before execution.\n\n",
+   "full_chars": 1913,
+   "sent_chars": 1913,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "ethanweave/dsh-vision-better",
+   "chunk_id": "md_cap512-d6e73cfbd097a3f6",
+   "heading_path": "dsh-vision-better > Requirements > Core extension (required)",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ethanweave/dsh-vision-better/blob/25ed478bc720f160f6fc096615eb6771bc391404/README.md#core-extension-required",
+   "citation_status": "pinned_commit",
+   "commit_sha": "25ed478bc720f160f6fc096615eb6771bc391404",
+   "readme_sha256": "72dda4882db7a57fdcf8d7e984be895a66af01aeb84ceaddd2fc7034b83981de",
+   "readme_path": "README.md",
+   "quote": "### Core extension (required)\n\nStock DSH rejects a prompt that carries an image *before* the message is stored, whenever the active model\ndoes not declare image support\n(`@deepseek-ai/dsh-api-session-controller/lib/index.js:870-874`). No public plugin hook can influence that\ncheck, and pretending the model supports images is deliberately out of bounds.\n\nThis repository therefore ships one small, separate core patch that adds a single public waterfall -\n`session/image-admission` - around that check:\n\n```\npatches/0001-session-image-admission.patch\n```\n\n- Default behaviour is unchanged when no plugin answers (verified: see [Testing](#testing)).\n- The plugin answers `{ admit: true }` only when the relay is enabled **and** an API key is configured.\n- From a source checkout: `git apply -p1 patches/0001-session-image-admission.patch`\n- On an installed desktop app (no source tree): run `patches/apply-core-patch.cmd`, then close DeepSeek\n  Harness so it can swap the archive, then start it again. `patches/restore-core-patch.cmd` puts the original\n  back. Both stage and verify before touching anything.\n- Verify without applying anything: `node patches/verify-patch.mjs <dsh-src-root>`\n\nUntil this extension ships upstream, the hidden-vision-context half still works on a stock install (nothing\nbreaks) but images never reach a text-only session. **Minimum DSH version for the full experience: 0.2.0-rc.2\n+ this patch**, or the first release that provides `session/image-admission`.\n\n",
+   "full_chars": 1490,
+   "sent_chars": 1490,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "heading_path": "dsh-assist-chat > FAQ",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5967bf1fb7c4c83dc32d04defbaa383ddb4d794f5269a682e4bbce015dcd2faa",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**Why can I not find it in the left session list?**\nBy design. The branch exists as a real Session (it has to, to have its own agent), but its catalog row is hidden while the tab is open, so your list stays clean. Close the tab and it is archived.\n\n**Does it see what I say in the main thread afterwards?**\nNo. A fork is a snapshot: the branch knows the conversation up to the moment you opened it. If you want the newer context, close the tab and open a fresh one.\n\n**Does anything I ask here pollute the main conversation?**\nNo. Separate Session, separate transcript. The main thread is byte-for-byte unchanged.\n\n**Can I keep several open?**\nYes — the dock supports tabs and split panes. Each branch is tied to the conversation it was forked from, and `Ctrl+Shift+B` opens or focuses the side chat of the conversation on screen. The single instance is scoped per conversation: sessions A and B each keep their own side-chat tab, while pressing the shortcut again in the same conversation only focuses the tab that is already open.\n\n**Why did my message disappear once?**\nIf a branch gets archived while its tab is still open, DSH rejects its model steps silently. This plugin only archives on tab close, and attempts to restore a branch that is somehow still archived. If you ever see it, reopen the tab.\n\n",
+   "full_chars": 1316,
+   "sent_chars": 1316,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "wplct/dsh-codex-style-worktree",
+   "chunk_id": "md_cap512-5f6221be6faf7aed",
+   "heading_path": "Codex-style Worktree (dsh-codex-style-worktree) > 6. Worktree management > 6.3 Archive cleanup (`cleanupOnArchive`, off by default)",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wplct/dsh-codex-style-worktree/blob/HEAD/README.md#63-archive-cleanup-cleanuponarchive-off-by-default",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "303a516ee7cafd595ad12bdd345e3b76a02694828171fce8b5f97c0f738603c2",
+   "readme_path": "README.md",
+   "quote": "### 6.3 Archive cleanup (`cleanupOnArchive`, off by default)\n\n- Setting `cleanupOnArchive` (boolean, default `false`): after a session is **archived**, delete its **clean** worktree.\n- It is a **non-polling lazy sweep** that runs opportunistically when: a new session is created successfully, the worktree management page is opened (a `list` request), a `prune` request runs, or about 1 second after the archive strip stops (`workspace` / `session-stop`, via an unref'd timer that never keeps the process alive).\n- Only checkouts that are both clean (dirty ones are skipped) and unused (in-use ones are skipped) are removed; the snapshot rules from 6.2 still apply before deleting.\n- Why off by default: it preserves the Codex-style \"do not delete on session end\" behavior; enable it when you want disk reclaimed automatically (or clean manually with `/wt-clean` / prune).\n\n### 6.4 Automatic pruning and manual prune\n\n- With `autoPrune: true` (the default), every successful creation prunes the repository's oldest checkouts beyond `autoPruneKeep` in the background; dirty checkouts and anything younger than `pruneGraceMs` are left alone.\n- A manual prune (the settings page's *Prune now*, or the `prune` endpoint) runs immediately for one or all repositories and returns the removed entries plus the snapshots it created.\n- A pruned detached commit gets a `refs/dsh-codex-style-worktree/<name>` snapshot first (see 6.2), recoverable with `/wt-restore` or `git branch <name> <ref>`; uncommitted changes cannot be recovered.\n\n## 7. RPC and state sync\n\n",
+   "full_chars": 1552,
+   "sent_chars": 1552,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "WJDdidi-1/dsh-plugin-toolkit",
+   "chunk_id": "md_cap512-2d84d49f4c1c5fd8",
+   "heading_path": "dsh-plugin-toolkit > Check a plugin you have not cloned > The 3 November list",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/WJDdidi-1/dsh-plugin-toolkit/blob/HEAD/README.md#the-3-november-list",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c4ec469676ceba12df83fe92ffb4a8281501f911015bf00ddfa5a94f7c59cf06",
+   "readme_path": "README.md",
+   "quote": "Each patch file is named after the repository, so the one for\n`PrismLean/dsh-run-guard` is\n`/tmp/repairs/PrismLean__dsh-run-guard.patch`. To apply it, clone the\nrepository and apply the file in the checkout:\n\n```sh\n$ git clone https://github.com/PrismLean/dsh-run-guard /tmp/dsh-run-guard\n$ cd /tmp/dsh-run-guard\n$ git apply --check /tmp/repairs/PrismLean__dsh-run-guard.patch\n$ git apply /tmp/repairs/PrismLean__dsh-run-guard.patch\n$ npx dsh-plugin-toolkit@latest doctor .\n```\n\n`git apply --check` is the dry run; it changes nothing and exits non-zero before\nwriting if `package.json` moved since the audit. If that happens, run `fix\n<owner>/<repo> --remote --patch` to regenerate the diff from the current\ndefault branch. [Repair a repository you have not\ncloned](#repair-a-repository-you-have-not-cloned) below shows the same loop with\nthe diff in the terminal.\n\n",
+   "full_chars": 866,
+   "sent_chars": 866,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 20,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 17,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 3,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1694,
+  "prompt_tokens": 2414,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-dbac56f4003de511",
+   "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-2d84d49f4c1c5fd8"
+  },
+  {
+   "chunk_id": "md_cap512-0268cf2c9abac4bb",
+   "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-df71af8ee7e92a15"
+  },
+  {
+   "chunk_id": "md_cap512-84b49e14a601c4c2",
+   "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-ce622539995ef7cf"
+  },
+  {
+   "chunk_id": "md_cap512-2d4949c244fa9f82",
+   "repo": "Noob-stupid/dsh-connection-card-host",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ddb91ff93dc62a11",
+   "repo": "miiy/dsh-review",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1122c250f821e544",
+   "repo": "wzciczw/dsh-worktree-toggle",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-269a474e883d9460",
+   "repo": "Athosoo/dsh-git-graph-sidebar",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e081e7508b544e33",
+   "repo": "Web0926/dsh-llm-verifier",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e88ec721e9fce5d0",
+   "repo": "wplct/dsh-codex-style-worktree",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-df71af8ee7e92a15",
+   "repo": "WJDdidi-1/dsh-plugin-toolkit",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Web0926/dsh-llm-verifier — dsh-llm-verifier > Automatic validation detection\n## Automatic validation detection\n\nExplicit validation commands always take precedence. Without them, the plugin accepts exactly one recognized root project type:\n\n| Root markers | Command |\n|---|---|\n| `package.json`, one JavaScript package manager, and a `test` script | That package manager's `test` command |\n| `pyproject.toml` | `uv run pytest` |\n| `Cargo.toml` | `cargo test` |\n| `go.mod` | `go test ./...` |\n| `Makefile` with a `test` target | `make test` |\n\nIf several project types match, several JavaScript package managers are present, or no supported type can be identified, the run fails fast and asks for explicit commands.\n\n## Security boundaries\n\nThe plugin is deliberately conservative about repository mutation, credentials, and artifacts, but the current public version is **not a container boundary**.\n\n- It accepts only a normal, clean Git repository root.\n- It rejects submodules, sparse checkouts, linked worktrees, and uncommitted changes.\n- Candidate edits live under `$DSH_HOME/llm-verifier/runs/<runId>` in detached worktrees.\n- Candidate Harness processes use the explicit `workspace-write` permission mode and do not inherit the host `DSH_PERMISSION_MODE`.\n- Validation commands execute repository code on the host. Use this version only with repositories and validation commands you trust.\n- Validation processes do not receive the API key.\n- If a candidate writes the exact credential into text, binary content, or a symbolic-link target, that candidate is invalidated.\n- Binary data is never sent to the verifier; complete binary patches remain local.\n- Cancellation and timeout handling terminate the candidate process group and attempt to clean up plugin-created worktrees.\n- An apply failure is left in place for inspection; the plugin does not run `git reset` as an automatic rollback.\n\nReview every approval prompt, especially the validation commands shown before execution.\n\n\n\n[2] ethanweave/dsh-vision-better — dsh-vision-better > Requirements > Core extension (required)\n### Core extension (required)\n\nStock DSH rejects a prompt that carries an image *before* the message is stored, whenever the active model\ndoes not declare image support\n(`@deepseek-ai/dsh-api-session-controller/lib/index.js:870-874`). No public plugin hook can influence that\ncheck, and pretending the model supports images is deliberately out of bounds.\n\nThis repository therefore ships one small, separate core patch that adds a single public waterfall -\n`session/image-admission` - around that check:\n\n```\npatches/0001-session-image-admission.patch\n```\n\n- Default behaviour is unchanged when no plugin answers (verified: see [Testing](#testing)).\n- The plugin answers `{ admit: true }` only when the relay is enabled **and** an API key is configured.\n- From a source checkout: `git apply -p1 patches/0001-session-image-admission.patch`\n- On an installed desktop app (no source tree): run `patches/apply-core-patch.cmd`, then close DeepSeek\n  Harness so it can swap the archive, then start it again. `patches/restore-core-patch.cmd` puts the original\n  back. Both stage and verify before touching anything.\n- Verify without applying anything: `node patches/verify-patch.mjs <dsh-src-root>`\n\nUntil this extension ships upstream, the hidden-vision-context half still works on a stock install (nothing\nbreaks) but images never reach a text-only session. **Minimum DSH version for the full experience: 0.2.0-rc.2\n+ this patch**, or the first release that provides `session/image-admission`.\n\n\n\n[3] sleep123937/dsh-assist-chat — dsh-assist-chat > FAQ\n## FAQ\n\n**Why can I not find it in the left session list?**\nBy design. The branch exists as a real Session (it has to, to have its own agent), but its catalog row is hidden while the tab is open, so your list stays clean. Close the tab and it is archived.\n\n**Does it see what I say in the main thread afterwards?**\nNo. A fork is a snapshot: the branch knows the conversation up to the moment you opened it. If you want the newer context, close the tab and open a fresh one.\n\n**Does anything I ask here pollute the main conversation?**\nNo. Separate Session, separate transcript. The main thread is byte-for-byte unchanged.\n\n**Can I keep several open?**\nYes — the dock supports tabs and split panes. Each branch is tied to the conversation it was forked from, and `Ctrl+Shift+B` opens or focuses the side chat of the conversation on screen. The single instance is scoped per conversation: sessions A and B each keep their own side-chat tab, while pressing the shortcut again in the same conversation only focuses the tab that is already open.\n\n**Why did my message disappear once?**\nIf a branch gets archived while its tab is still open, DSH rejects its model steps silently. This plugin only archives on tab close, and attempts to restore a branch that is somehow still archived. If you ever see it, reopen the tab.\n\n\n\n[4] wplct/dsh-codex-style-worktree — Codex-style Worktree (dsh-codex-style-worktree) > 6. Worktree management > 6.3 Archive cleanup (`cleanupOnArchive`, off by default)\n### 6.3 Archive cleanup (`cleanupOnArchive`, off by default)\n\n- Setting `cleanupOnArchive` (boolean, default `false`): after a session is **archived**, delete its **clean** worktree.\n- It is a **non-polling lazy sweep** that runs opportunistically when: a new session is created successfully, the worktree management page is opened (a `list` request), a `prune` request runs, or about 1 second after the archive strip stops (`workspace` / `session-stop`, via an unref'd timer that never keeps the process alive).\n- Only checkouts that are both clean (dirty ones are skipped) and unused (in-use ones are skipped) are removed; the snapshot rules from 6.2 still apply before deleting.\n- Why off by default: it preserves the Codex-style \"do not delete on session end\" behavior; enable it when you want disk reclaimed automatically (or clean manually with `/wt-clean` / prune).\n\n### 6.4 Automatic pruning and manual prune\n\n- With `autoPrune: true` (the default), every successful creation prunes the repository's oldest checkouts beyond `autoPruneKeep` in the background; dirty checkouts and anything younger than `pruneGraceMs` are left alone.\n- A manual prune (the settings page's *Prune now*, or the `prune` endpoint) runs immediately for one or all repositories and returns the removed entries plus the snapshots it created.\n- A pruned detached commit gets a `refs/dsh-codex-style-worktree/<name>` snapshot first (see 6.2), recoverable with `/wt-restore` or `git branch <name> <ref>`; uncommitted changes cannot be recovered.\n\n## 7. RPC and state sync\n\n\n\n[5] WJDdidi-1/dsh-plugin-toolkit — dsh-plugin-toolkit > Check a plugin you have not cloned > The 3 November list\nEach patch file is named after the repository, so the one for\n`PrismLean/dsh-run-guard` is\n`/tmp/repairs/PrismLean__dsh-run-guard.patch`. To apply it, clone the\nrepository and apply the file in the checkout:\n\n```sh\n$ git clone https://github.com/PrismLean/dsh-run-guard /tmp/dsh-run-guard\n$ cd /tmp/dsh-run-guard\n$ git apply --check /tmp/repairs/PrismLean__dsh-run-guard.patch\n$ git apply /tmp/repairs/PrismLean__dsh-run-guard.patch\n$ npx dsh-plugin-toolkit@latest doctor .\n```\n\n`git apply --check` is the dry run; it changes nothing and exits non-zero before\nwriting if `package.json` moved since the audit. If that happens, run `fix\n<owner>/<repo> --remote --patch` to regenerate the diff from the current\ndefault branch. [Repair a repository you have not\ncloned](#repair-a-repository-you-have-not-cloned) below shows the same loop with\nthe diff in the terminal.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: On Windows I want several candidate patches generated and filtered by my tests before I apply one, but only in a clean git checkout - nothing dirty, no submodules, and no assumption that this isolates anything.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2414
+ },
+ "generation": {
+  "text": "The provided passages do not describe a mechanism to generate and filter multiple candidate patches within a clean git checkout on Windows before applying one, nor do they mention a \"candidate patch\" generation or filtering workflow that respects the constraints of \"nothing dirty, no submodules.\"\n\nPassage [1] (Web0926/dsh-llm-verifier) describes a plugin that *executes* validation commands on a clean repository (rejecting submodules, dirty states, etc.) and runs code on the host, but it does not generate or filter patches; it validates existing code.\n\nPassage [4] (wplct/dsh-codex-style-worktree) describes worktree management, including archiving and pruning checkouts, but it does not offer a feature to generate multiple candidate patches for filtering in a clean checkout.\n\nPassage [5] (WJDdidi-1/dsh-plugin-toolkit) mentions applying patches to a repository and using `dsh-plugin-toolkit doctor`, but it does not describe a process of generating and filtering several candidate patches before application.\n\nPassage [2] (ethanweave/dsh-vision-better) describes applying a single core patch to modify DSH behavior, not generating and filtering multiple candidate patches.\n\nNone of the passages describe a workflow where a user generates several candidate patches, filters them via tests in",
+  "raw_text": "The provided passages do not describe a mechanism to generate and filter multiple candidate patches within a clean git checkout on Windows before applying one, nor do they mention a \"candidate patch\" generation or filtering workflow that respects the constraints of \"nothing dirty, no submodules.\"\n\nPassage [1] (Web0926/dsh-llm-verifier) describes a plugin that *executes* validation commands on a clean repository (rejecting submodules, dirty states, etc.) and runs code on the host, but it does not generate or filter patches; it validates existing code.\n\nPassage [4] (wplct/dsh-codex-style-worktree) describes worktree management, including archiving and pruning checkouts, but it does not offer a feature to generate multiple candidate patches for filtering in a clean checkout.\n\nPassage [5] (WJDdidi-1/dsh-plugin-toolkit) mentions applying patches to a repository and using `dsh-plugin-toolkit doctor`, but it does not describe a process of generating and filtering several candidate patches before application.\n\nPassage [2] (ethanweave/dsh-vision-better) describes applying a single core patch to modify DSH behavior, not generating and filtering multiple candidate patches.\n\nNone of the passages describe a workflow where a user generates several candidate patches, filters them via tests in",
+  "thinking": "",
+  "prompt_tokens": 2414,
+  "completion_tokens": 280,
+  "ttft_ms": 976.93,
+  "generation_ms": 17294.87,
+  "decode_ms": 16317.94,
+  "tokens_per_sec": 17.16,
+  "tokens_per_sec_incl_prefill": 16.19,
+  "finish_reason": "length"
+ },
+ "answer": "The provided passages do not describe a mechanism to generate and filter multiple candidate patches within a clean git checkout on Windows before applying one, nor do they mention a \"candidate patch\" generation or filtering workflow that respects the constraints of \"nothing dirty, no submodules.\"\n\nPassage [1] (Web0926/dsh-llm-verifier) describes a plugin that *executes* validation commands on a clean repository (rejecting submodules, dirty states, etc.) and runs code on the host, but it does not generate or filter patches; it validates existing code.\n\nPassage [4] (wplct/dsh-codex-style-worktree) describes worktree management, including archiving and pruning checkouts, but it does not offer a feature to generate multiple candidate patches for filtering in a clean checkout.\n\nPassage [5] (WJDdidi-1/dsh-plugin-toolkit) mentions applying patches to a repository and using `dsh-plugin-toolkit doctor`, but it does not describe a process of generating and filtering several candidate patches before application.\n\nPassage [2] (ethanweave/dsh-vision-better) describes applying a single core patch to modify DSH behavior, not generating and filtering multiple candidate patches.\n\nNone of the passages describe a workflow where a user generates several candidate patches, filters them via tests in",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Web0926/dsh-llm-verifier",
+   "chunk_id": "md_cap512-8695a3e99d9504d4",
+   "heading_path": "dsh-llm-verifier > Automatic validation detection",
+   "url": "https://github.com/Web0926/dsh-llm-verifier/blob/HEAD/README.md#automatic-validation-detection",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "ethanweave/dsh-vision-better",
+   "chunk_id": "md_cap512-d6e73cfbd097a3f6",
+   "heading_path": "dsh-vision-better > Requirements > Core extension (required)",
+   "url": "https://github.com/ethanweave/dsh-vision-better/blob/25ed478bc720f160f6fc096615eb6771bc391404/README.md#core-extension-required",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "heading_path": "dsh-assist-chat > FAQ",
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "wplct/dsh-codex-style-worktree",
+   "chunk_id": "md_cap512-5f6221be6faf7aed",
+   "heading_path": "Codex-style Worktree (dsh-codex-style-worktree) > 6. Worktree management > 6.3 Archive cleanup (`cleanupOnArchive`, off by default)",
+   "url": "https://github.com/wplct/dsh-codex-style-worktree/blob/HEAD/README.md#63-archive-cleanup-cleanuponarchive-off-by-default",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "WJDdidi-1/dsh-plugin-toolkit",
+   "chunk_id": "md_cap512-2d84d49f4c1c5fd8",
+   "heading_path": "dsh-plugin-toolkit > Check a plugin you have not cloned > The 3 November list",
+   "url": "https://github.com/WJDdidi-1/dsh-plugin-toolkit/blob/HEAD/README.md#the-3-november-list",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Web0926/dsh-llm-verifier",
+    "chunk_id": "md_cap512-8695a3e99d9504d4",
+    "heading_path": "dsh-llm-verifier > Automatic validation detection",
+    "citation_status": "head_only",
+    "url": "https://github.com/Web0926/dsh-llm-verifier/blob/HEAD/README.md#automatic-validation-detection"
+   },
+   {
+    "number": 4,
+    "repo": "wplct/dsh-codex-style-worktree",
+    "chunk_id": "md_cap512-5f6221be6faf7aed",
+    "heading_path": "Codex-style Worktree (dsh-codex-style-worktree) > 6. Worktree management > 6.3 Archive cleanup (`cleanupOnArchive`, off by default)",
+    "citation_status": "head_only",
+    "url": "https://github.com/wplct/dsh-codex-style-worktree/blob/HEAD/README.md#63-archive-cleanup-cleanuponarchive-off-by-default"
+   },
+   {
+    "number": 5,
+    "repo": "WJDdidi-1/dsh-plugin-toolkit",
+    "chunk_id": "md_cap512-2d84d49f4c1c5fd8",
+    "heading_path": "dsh-plugin-toolkit > Check a plugin you have not cloned > The 3 November list",
+    "citation_status": "head_only",
+    "url": "https://github.com/WJDdidi-1/dsh-plugin-toolkit/blob/HEAD/README.md#the-3-november-list"
+   },
+   {
+    "number": 2,
+    "repo": "ethanweave/dsh-vision-better",
+    "chunk_id": "md_cap512-d6e73cfbd097a3f6",
+    "heading_path": "dsh-vision-better > Requirements > Core extension (required)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/ethanweave/dsh-vision-better/blob/25ed478bc720f160f6fc096615eb6771bc391404/README.md#core-extension-required"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3
+  ],
+  "uncited_claims": [
+   "The provided passages do not describe a mechanism to generate and filter multiple candidate patches within a clean git checkout on Windows before applying one, nor do they mention a \"candidate patch\" generation or filtering workflow that re",
+   "it validates existing code.",
+   "None of the passages describe a workflow where a user generates several candidate patches, filters them via tests in"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "Passage [5] (WJDdidi-1/dsh-plugin-toolkit) mentions applying patches to a repository and using `dsh-plugin-toolkit doctor`, but it does not describe a process of generating and filtering several candidate patches before application.",
+    "identifiers": [
+     "dsh-plugin-toolkit doctor"
+    ],
+    "cited_numbers": [
+     5
+    ]
+   }
+  ],
+  "n_markers": 4,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 98.246,
+  "evidence_ms": 61.65,
+  "generation_ms": 17294.87,
+  "ttft_ms": 976.93,
+  "end_to_end_ms": 17454.76,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:05:42Z",
+   "generation_ms": 17300.47,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:05:42Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:05:42Z"
+ }
+}

@@ -1,0 +1,562 @@
+{
+ "question_id": "q-devops_infra-006",
+ "task_type": null,
+ "subtype": null,
+ "question": "In code mode a program fans out to a dozen tools and the model only ever sees the final return value. I need every sub-dispatch recorded at both dispatch boundaries, with its arguments and its outcome.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 89.685,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.865,
+    "encode_ms": 0.0,
+    "search_ms": 9.0
+   },
+   "dense": {
+    "retrieve_ms": 76.65,
+    "encode_ms": 55.33,
+    "search_ms": 21.001
+   },
+   "fusion_ms": 0.373,
+   "evidence_ms": 0.339,
+   "total_ms": 89.483
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "lisycotana/dsh-code-lens",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-542ebc03e99aa48d"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "CNSeniorious000/dsh-py-codeact",
+    "rrf_score": 0.183333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-48311fda4a482866",
+     "md_cap512-6f349ec87884392f",
+     "md_cap512-d1858e9ca45e8d5d"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "litefuse/dsh-litefuse-plugin",
+    "rrf_score": 0.138095238095,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2e740f054f6b745b",
+     "md_cap512-89f6694923b19b3b",
+     "md_cap512-81399211a6fedd94"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Calcium-Ion/dsh-ptc-moejs",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cc2de2499fd6b641",
+     "md_cap512-be92e1a0006da278",
+     "md_cap512-2f28cd425d937d13"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "wxxb789/dsh-raven-research",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4f31784b41aaaa1d",
+     "md_cap512-259443a07d3fcdd1"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Rhymer-Lcy/dsh-plugin-loud-failure",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-400fcb88017113cc",
+     "md_cap512-12799cc6c678a06c",
+     "md_cap512-218005614c1f7c73"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Senguk520/dsh-multitask",
+    "rrf_score": 0.102564102564,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9171d592f8d6b23c",
+     "md_cap512-d8fe4590c8ebc6ec",
+     "md_cap512-4746076bd129aeaa"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "muzyLink/dsh-subagent-profile",
+    "rrf_score": 0.099364069952,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-39e35552138e0053",
+     "md_cap512-da658446412615f2",
+     "md_cap512-6ab953bcf39eaf71"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "vilicvane/dsh-plugin-turn-memory",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f5eafcc4c805e0fe"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Napstablooky233/dsh-agent-dispatch",
+    "rrf_score": 0.092803030303,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-47988f53c7aa09ee",
+     "md_cap512-6c227fcac72cec8f",
+     "md_cap512-7bb262134a6d7c93"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-542ebc03e99aa48d",
+   "heading_path": "dsh-code-lens",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#dsh-code-lens",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1fc116cae8e3624dc409ad9363415444cf8f3e0fb9d4f1b56ef42b585f7c4107",
+   "readme_path": "README.md",
+   "quote": "# dsh-code-lens\n\nObservability for DeepSeek Harness **code-mode sub-dispatches** — the tool calls a\n`run_code` program makes that the model never sees.\n\n## The gap this fills\n\nIn code mode the model writes a TypeScript program that orchestrates tool calls.\nThe program receives every result in full. The model receives none of them —\nonly whatever the program finally returns. Both dispatch boundaries are still\nrecorded on the session log.\n\nThat produces a three-way split with no equivalent outside code mode:\n\n| | program | model | session log |\n|---|---|---|---|\n| sub-call arguments | ✅ | ❌ | ✅ |\n| sub-call results | ✅ | ❌ | ✅ |\n\ndsh is the only harness that draws this distinction, because it is the only one\nwhere a tool call can happen *inside a program the model wrote*. The data is\nrecorded and nothing surfaces it. This plugin does.\n\n",
+   "full_chars": 846,
+   "sent_chars": 846,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "CNSeniorious000/dsh-py-codeact",
+   "chunk_id": "md_cap512-48311fda4a482866",
+   "heading_path": "dsh-py-codeact > SUBTOOL rows come free",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/CNSeniorious000/dsh-py-codeact/blob/c1ac0539e52cafe21740652e5c53e27db71fc26a/README.md#subtool-rows-come-free",
+   "citation_status": "pinned_commit",
+   "commit_sha": "c1ac0539e52cafe21740652e5c53e27db71fc26a",
+   "readme_sha256": "6608167df9a520a018f3417a9b692f89daf0e5dab2691faba052f358adb5da1b",
+   "readme_path": "README.md",
+   "quote": "Both types are in `KNOWN_SESSION_EVENT_TYPES`, so reusing them is supported. Note that an out-of-repo plugin cannot invent a *new* event type: the persistence read path refuses a log containing a type outside that set unless the event is marked `ignorable`, and a registration surface for downstream events is explicitly deferred upstream.\n\nSub-dispatches carry the outer execution's `parent` token, so they re-enter the complete `pre-execute → guards → execute → post-execute → result` pipeline. The sandbox and approval stack still gate every tool call made from inside a cell. Settled sub-calls also use the public `tools/ptc-dispatch-log` waterfall and preserve result metadata and structured errors.\n\n## What the model gets\n\n",
+   "full_chars": 730,
+   "sent_chars": 730,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "litefuse/dsh-litefuse-plugin",
+   "chunk_id": "md_cap512-2e740f054f6b745b",
+   "heading_path": "dsh-litefuse-plugin > How it works",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/litefuse/dsh-litefuse-plugin/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "78cf08f1bbc1e5d47460605290ac8e5dd6bfe86c24f9d98bcc2accd9991e5862",
+   "readme_path": "README.md",
+   "quote": "Each span is written **once, when it ends** — OTel spans are immutable, so an in-flight step is deliberately invisible until it closes. Trace-level attributes ride on every span, which is what lets a trace appear before its root does.\n\n### Code mode\n\nA `run_code` program calls tools directly, so those calls never appear as `tool/call` and a whole program's work would otherwise collapse into one opaque span. They mount as nested `tool` spans under the call that ran them — the bridge drains every in-flight dispatch before the parent returns, so the enclosure is structural rather than inferred. They carry no `#N`: the step counter numbers the model's calls and the tools it requested, and a dispatch is neither. `agent_tool_calls` therefore keeps counting only what the model asked for, with `agent_code_dispatches` beside it.\n\n",
+   "full_chars": 833,
+   "sent_chars": 833,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Calcium-Ion/dsh-ptc-moejs",
+   "chunk_id": "md_cap512-cc2de2499fd6b641",
+   "heading_path": "dsh-ptc-moejs > What a program sees",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Calcium-Ion/dsh-ptc-moejs/blob/0050a61073f4d542484265f9e89cec32dbed0e19/README.md#what-a-program-sees",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0050a61073f4d542484265f9e89cec32dbed0e19",
+   "readme_sha256": "bc259e8787ba9a44a943f317e382baf0d2599e7bb3acb722553b50c35c217a3f",
+   "readme_path": "README.md",
+   "quote": "## What a program sees\n\nA program is the body of an async function. Its parameters are the binding namespaces dsh passes (`tools` in PTC mode), the error class of each namespace (`ToolCallError`, which carries the tool's name in `toolName`) and `console` with `log`, `info`, `warn`, `error` and `debug`. `console` is also a global, as are `setTimeout`, `setInterval`, `setImmediate` and their clear functions, so the modules a program imports can use them; the binding namespaces are not. The rest is the JavaScript standard library, which in moejs includes `TextEncoder`, `TextDecoder`, `atob`, `btoa`, `structuredClone` and `queueMicrotask`.\n\nThe model writes a program like this one, and the runtime hands the returned value to dsh:\n\n```ts\nconst head = await tools.bash({ description: \"Read the last commit\", command: \"git log -1 --oneline\" });\nreturn { head: head.stdout?.text };\n```\n\nThe returned value goes back to dsh as lossless JSON: plain objects, arrays, strings, finite numbers, booleans and `null`. A value that holds `undefined`, a function, a `BigInt`, a cycle, `NaN`, `Infinity`, `-0`, a `Date`, a `Map` or a class instance fails the run with `invalid-output`, and the message gives the path of the first such member, for example `a BigInt at $.items[3].size`. A program that returns nothing completes with no value. Tool arguments follow the same rule, and a call with arguments that are not lossless JSON rejects inside the program before dsh sees it.\n\n",
+   "full_chars": 1471,
+   "sent_chars": 1471,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "wxxb789/dsh-raven-research",
+   "chunk_id": "md_cap512-4f31784b41aaaa1d",
+   "heading_path": "dsh-raven-research > How it works (under the hood) > One Task book, two durability paths",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wxxb789/dsh-raven-research/blob/HEAD/README.md#one-task-book-two-durability-paths",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a275c6bc003a3cb9c46463ea77d206854396af6d35c590a93dab86256d769df0",
+   "readme_path": "README.md",
+   "quote": "### One Task book, two durability paths\n\nRaven keeps one Task book per owning Agent identity — or per successfully detected Agent Team identity — and rebuilds\nit from the durable records carried by the owning Harness sessions rather than from storage of its own:\n\n- A **direct tool call** carries the Task record as durable result metadata (`tool/result.meta`, kind\n  `dsh-raven-research/task-state`).\n- A call made **inside a PTC mode `run_code` program** is a nested sub-call with no result card, so the Harness\n  computes no presentation metadata for it. Raven attaches the same record to the durable copy of that sub-dispatch\n  instead, through the `tools/ptc-dispatch-log` waterfall, as an HTML comment on the Harness-owned\n  `tool/code-dispatch` event.\n\n> [!IMPORTANT]\n> Raven writes **no plugin-owned session event type**. The Harness persistence read path accepts only its generated\n> known-event set and exposes no event-name registration seam to out-of-repo plugins. A private event would therefore\n> make the session unloadable; riding the existing `tool/code-dispatch` event keeps it loadable by construction. If a\n> spill policy replaces an oversized log copy, that one step is simply not restored, and the next direct call\n> republishes the whole record.\n\nThe latest successfully persisted snapshot restores the book when a session resumes. A spilled nested PTC mode log\ncan omit that one step; the session still loads, and a later direct state-changing call republishes a full snapshot.\n\nRaven derives the fields it reads from the official augmented `SessionEventMap['tool/code-dispatch']` instead of\ncopying a payload shape. Because the published compile package predates `PtcDispatchLog`, `pnpm test:dsh` closes the\nruntime half against the exact target checkout: it composes the official `run_code`, executes a real `raven_task`\nsub-call through `tools/ptc-dispatch-log`, and verifies the resulting `tool/code-dispatch` replay.\n\n",
+   "full_chars": 1947,
+   "sent_chars": 1947,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "Rhymer-Lcy/dsh-plugin-loud-failure",
+   "chunk_id": "md_cap512-400fcb88017113cc",
+   "heading_path": "dsh-plugin-loud-failure > Model Experience > Request context and condition > Token effect",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Rhymer-Lcy/dsh-plugin-loud-failure/blob/HEAD/README.md#token-effect",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c8d275cf164d538cba81eaf79faab55bc46a806b03f6757f6d84a682cbb07058",
+   "readme_path": "README.md",
+   "quote": "#### Token effect\n\nConditional. Zero when nothing matches. On a match: the header plus, per matched rule, its message and up to `excerptChars` characters of excerpt. A block adds only that header; the original blocks that follow are the same bytes the model would have received anyway.\n\n#### KV Cache effect\n\nAppend-only. The plugin contributes no system-prompt section and never rewrites earlier history; a block changes the content of the current tool result before it is first recorded, and a notice is appended after that batch's tool results. Neither invalidates any previously reusable prefix.\n\n## Known Limitations and Deferred Work\n\n- **Text only.** The listener inspects text blocks (and, with `scanValue`, the JSON of a successful value). A failure that leaves no trace in the output, such as a library returning a negative status that the script never prints, cannot be caught here; the pattern for those is to print the value and let a rule catch it.\n- **Regular expressions can false-positive.** The `context` rules are broad by design; disable one with `action: off` if it is noisy in your workload. A blocked result still carries the original output, so a false `error` costs the model one corrective step, not the information.\n- **Only three failure markers are recognized.** `[exit code: N]`, a `[status: ...]` trailer with a non-zero exit code, and the sandbox denial notice. Other ways a shell tool can report failure in text (signal names, timeouts) are not yet treated as failed outcomes, so a `success` rule can still fire on them.\n- **Whole-text scan.** Very large tool outputs are scanned once per rule; the shipped shell tools already truncate long output, so this has not been a cost in practice, but there is no size cap yet.\n- **`run_code` aggregate output.** Code Mode sub-dispatches each pass through post-execute and are inspected individually; the outer `run_code` result (program logs and return value) is inspected as ordinary text when `run_code` is listed in `shellTools`, which it is not by default.\n- **No per-agent scoping.** The listener is registered on the plugin context and sees every agent's calls. Scoping to a subagent preset is a Cordis-level exercise not attempted here.\n\n",
+   "full_chars": 2221,
+   "sent_chars": 2221,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 25,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 25,
+  "selected": 6,
+  "selected_repos": 6,
+  "dropped_duplicates": 0,
+  "dropped_budget": 6,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1821,
+  "prompt_tokens": 2543,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-9171d592f8d6b23c",
+   "repo": "Senguk520/dsh-multitask",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-39e35552138e0053",
+   "repo": "muzyLink/dsh-subagent-profile",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f5eafcc4c805e0fe",
+   "repo": "vilicvane/dsh-plugin-turn-memory",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-47988f53c7aa09ee",
+   "repo": "Napstablooky233/dsh-agent-dispatch",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6f349ec87884392f",
+   "repo": "CNSeniorious000/dsh-py-codeact",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-89f6694923b19b3b",
+   "repo": "litefuse/dsh-litefuse-plugin",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] lisycotana/dsh-code-lens — dsh-code-lens\n# dsh-code-lens\n\nObservability for DeepSeek Harness **code-mode sub-dispatches** — the tool calls a\n`run_code` program makes that the model never sees.\n\n## The gap this fills\n\nIn code mode the model writes a TypeScript program that orchestrates tool calls.\nThe program receives every result in full. The model receives none of them —\nonly whatever the program finally returns. Both dispatch boundaries are still\nrecorded on the session log.\n\nThat produces a three-way split with no equivalent outside code mode:\n\n| | program | model | session log |\n|---|---|---|---|\n| sub-call arguments | ✅ | ❌ | ✅ |\n| sub-call results | ✅ | ❌ | ✅ |\n\ndsh is the only harness that draws this distinction, because it is the only one\nwhere a tool call can happen *inside a program the model wrote*. The data is\nrecorded and nothing surfaces it. This plugin does.\n\n\n\n[2] CNSeniorious000/dsh-py-codeact — dsh-py-codeact > SUBTOOL rows come free\nBoth types are in `KNOWN_SESSION_EVENT_TYPES`, so reusing them is supported. Note that an out-of-repo plugin cannot invent a *new* event type: the persistence read path refuses a log containing a type outside that set unless the event is marked `ignorable`, and a registration surface for downstream events is explicitly deferred upstream.\n\nSub-dispatches carry the outer execution's `parent` token, so they re-enter the complete `pre-execute → guards → execute → post-execute → result` pipeline. The sandbox and approval stack still gate every tool call made from inside a cell. Settled sub-calls also use the public `tools/ptc-dispatch-log` waterfall and preserve result metadata and structured errors.\n\n## What the model gets\n\n\n\n[3] litefuse/dsh-litefuse-plugin — dsh-litefuse-plugin > How it works\nEach span is written **once, when it ends** — OTel spans are immutable, so an in-flight step is deliberately invisible until it closes. Trace-level attributes ride on every span, which is what lets a trace appear before its root does.\n\n### Code mode\n\nA `run_code` program calls tools directly, so those calls never appear as `tool/call` and a whole program's work would otherwise collapse into one opaque span. They mount as nested `tool` spans under the call that ran them — the bridge drains every in-flight dispatch before the parent returns, so the enclosure is structural rather than inferred. They carry no `#N`: the step counter numbers the model's calls and the tools it requested, and a dispatch is neither. `agent_tool_calls` therefore keeps counting only what the model asked for, with `agent_code_dispatches` beside it.\n\n\n\n[4] Calcium-Ion/dsh-ptc-moejs — dsh-ptc-moejs > What a program sees\n## What a program sees\n\nA program is the body of an async function. Its parameters are the binding namespaces dsh passes (`tools` in PTC mode), the error class of each namespace (`ToolCallError`, which carries the tool's name in `toolName`) and `console` with `log`, `info`, `warn`, `error` and `debug`. `console` is also a global, as are `setTimeout`, `setInterval`, `setImmediate` and their clear functions, so the modules a program imports can use them; the binding namespaces are not. The rest is the JavaScript standard library, which in moejs includes `TextEncoder`, `TextDecoder`, `atob`, `btoa`, `structuredClone` and `queueMicrotask`.\n\nThe model writes a program like this one, and the runtime hands the returned value to dsh:\n\n```ts\nconst head = await tools.bash({ description: \"Read the last commit\", command: \"git log -1 --oneline\" });\nreturn { head: head.stdout?.text };\n```\n\nThe returned value goes back to dsh as lossless JSON: plain objects, arrays, strings, finite numbers, booleans and `null`. A value that holds `undefined`, a function, a `BigInt`, a cycle, `NaN`, `Infinity`, `-0`, a `Date`, a `Map` or a class instance fails the run with `invalid-output`, and the message gives the path of the first such member, for example `a BigInt at $.items[3].size`. A program that returns nothing completes with no value. Tool arguments follow the same rule, and a call with arguments that are not lossless JSON rejects inside the program before dsh sees it.\n\n\n\n[5] wxxb789/dsh-raven-research — dsh-raven-research > How it works (under the hood) > One Task book, two durability paths\n### One Task book, two durability paths\n\nRaven keeps one Task book per owning Agent identity — or per successfully detected Agent Team identity — and rebuilds\nit from the durable records carried by the owning Harness sessions rather than from storage of its own:\n\n- A **direct tool call** carries the Task record as durable result metadata (`tool/result.meta`, kind\n  `dsh-raven-research/task-state`).\n- A call made **inside a PTC mode `run_code` program** is a nested sub-call with no result card, so the Harness\n  computes no presentation metadata for it. Raven attaches the same record to the durable copy of that sub-dispatch\n  instead, through the `tools/ptc-dispatch-log` waterfall, as an HTML comment on the Harness-owned\n  `tool/code-dispatch` event.\n\n> [!IMPORTANT]\n> Raven writes **no plugin-owned session event type**. The Harness persistence read path accepts only its generated\n> known-event set and exposes no event-name registration seam to out-of-repo plugins. A private event would therefore\n> make the session unloadable; riding the existing `tool/code-dispatch` event keeps it loadable by construction. If a\n> spill policy replaces an oversized log copy, that one step is simply not restored, and the next direct call\n> republishes the whole record.\n\nThe latest successfully persisted snapshot restores the book when a session resumes. A spilled nested PTC mode log\ncan omit that one step; the session still loads, and a later direct state-changing call republishes a full snapshot.\n\nRaven derives the fields it reads from the official augmented `SessionEventMap['tool/code-dispatch']` instead of\ncopying a payload shape. Because the published compile package predates `PtcDispatchLog`, `pnpm test:dsh` closes the\nruntime half against the exact target checkout: it composes the official `run_code`, executes a real `raven_task`\nsub-call through `tools/ptc-dispatch-log`, and verifies the resulting `tool/code-dispatch` replay.\n\n\n\n[6] Rhymer-Lcy/dsh-plugin-loud-failure — dsh-plugin-loud-failure > Model Experience > Request context and condition > Token effect\n#### Token effect\n\nConditional. Zero when nothing matches. On a match: the header plus, per matched rule, its message and up to `excerptChars` characters of excerpt. A block adds only that header; the original blocks that follow are the same bytes the model would have received anyway.\n\n#### KV Cache effect\n\nAppend-only. The plugin contributes no system-prompt section and never rewrites earlier history; a block changes the content of the current tool result before it is first recorded, and a notice is appended after that batch's tool results. Neither invalidates any previously reusable prefix.\n\n## Known Limitations and Deferred Work\n\n- **Text only.** The listener inspects text blocks (and, with `scanValue`, the JSON of a successful value). A failure that leaves no trace in the output, such as a library returning a negative status that the script never prints, cannot be caught here; the pattern for those is to print the value and let a rule catch it.\n- **Regular expressions can false-positive.** The `context` rules are broad by design; disable one with `action: off` if it is noisy in your workload. A blocked result still carries the original output, so a false `error` costs the model one corrective step, not the information.\n- **Only three failure markers are recognized.** `[exit code: N]`, a `[status: ...]` trailer with a non-zero exit code, and the sandbox denial notice. Other ways a shell tool can report failure in text (signal names, timeouts) are not yet treated as failed outcomes, so a `success` rule can still fire on them.\n- **Whole-text scan.** Very large tool outputs are scanned once per rule; the shipped shell tools already truncate long output, so this has not been a cost in practice, but there is no size cap yet.\n- **`run_code` aggregate output.** Code Mode sub-dispatches each pass through post-execute and are inspected individually; the outer `run_code` result (program logs and return value) is inspected as ordinary text when `run_code` is listed in `shellTools`, which it is not by default.\n- **No per-agent scoping.** The listener is registered on the plugin context and sees every agent's calls. Scoping to a subagent preset is a Cordis-level exercise not attempted here.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: In code mode a program fans out to a dozen tools and the model only ever sees the final return value. I need every sub-dispatch recorded at both dispatch boundaries, with its arguments and its outcome.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2543
+ },
+ "generation": {
+  "text": "The DeepSeek Harness architecture inherently records sub-dispatch arguments and results at both the dispatch boundaries while keeping them hidden from the model in code mode.\n\n*   **Recording at Dispatch Boundaries**: In code mode, the model writes a program that orchestrates tool calls. The program receives every result in full, while the model receives none of them—only the final return value. Both dispatch boundaries (the call and the result) are still recorded on the session log [1].\n*   **Data Split**: This creates a three-way split where sub-call arguments and sub-call results are visible to the program and the session log, but hidden from the model [1].\n*   **Sub-dispatch Pipeline**: Sub-dispatches carry the outer execution's `parent` token and re-enter the complete `pre-execute → guards → execute → post-execute → result` pipeline [2].\n*   **Sandbox and Approval**: The sandbox and approval stack still gate every tool call made from inside a cell, and settled sub-calls use the public `tools/ptc-dispatch-log` waterfall to preserve result metadata and structured errors [2].\n*   **Span Visibility**: In code mode, tool calls made by a `run_code` program mount as nested `tool` spans under the call that ran them. The bridge drains every in-flight dispatch before the parent returns,",
+  "raw_text": "The DeepSeek Harness architecture inherently records sub-dispatch arguments and results at both the dispatch boundaries while keeping them hidden from the model in code mode.\n\n*   **Recording at Dispatch Boundaries**: In code mode, the model writes a program that orchestrates tool calls. The program receives every result in full, while the model receives none of them—only the final return value. Both dispatch boundaries (the call and the result) are still recorded on the session log [1].\n*   **Data Split**: This creates a three-way split where sub-call arguments and sub-call results are visible to the program and the session log, but hidden from the model [1].\n*   **Sub-dispatch Pipeline**: Sub-dispatches carry the outer execution's `parent` token and re-enter the complete `pre-execute → guards → execute → post-execute → result` pipeline [2].\n*   **Sandbox and Approval**: The sandbox and approval stack still gate every tool call made from inside a cell, and settled sub-calls use the public `tools/ptc-dispatch-log` waterfall to preserve result metadata and structured errors [2].\n*   **Span Visibility**: In code mode, tool calls made by a `run_code` program mount as nested `tool` spans under the call that ran them. The bridge drains every in-flight dispatch before the parent returns,",
+  "thinking": "",
+  "prompt_tokens": 2543,
+  "completion_tokens": 280,
+  "ttft_ms": 1030.44,
+  "generation_ms": 26252.18,
+  "decode_ms": 25221.74,
+  "tokens_per_sec": 11.1,
+  "tokens_per_sec_incl_prefill": 10.67,
+  "finish_reason": "length"
+ },
+ "answer": "The DeepSeek Harness architecture inherently records sub-dispatch arguments and results at both the dispatch boundaries while keeping them hidden from the model in code mode.\n\n*   **Recording at Dispatch Boundaries**: In code mode, the model writes a program that orchestrates tool calls. The program receives every result in full, while the model receives none of them—only the final return value. Both dispatch boundaries (the call and the result) are still recorded on the session log [1].\n*   **Data Split**: This creates a three-way split where sub-call arguments and sub-call results are visible to the program and the session log, but hidden from the model [1].\n*   **Sub-dispatch Pipeline**: Sub-dispatches carry the outer execution's `parent` token and re-enter the complete `pre-execute → guards → execute → post-execute → result` pipeline [2].\n*   **Sandbox and Approval**: The sandbox and approval stack still gate every tool call made from inside a cell, and settled sub-calls use the public `tools/ptc-dispatch-log` waterfall to preserve result metadata and structured errors [2].\n*   **Span Visibility**: In code mode, tool calls made by a `run_code` program mount as nested `tool` spans under the call that ran them. The bridge drains every in-flight dispatch before the parent returns,",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "lisycotana/dsh-code-lens",
+   "chunk_id": "md_cap512-542ebc03e99aa48d",
+   "heading_path": "dsh-code-lens",
+   "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#dsh-code-lens",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "CNSeniorious000/dsh-py-codeact",
+   "chunk_id": "md_cap512-48311fda4a482866",
+   "heading_path": "dsh-py-codeact > SUBTOOL rows come free",
+   "url": "https://github.com/CNSeniorious000/dsh-py-codeact/blob/c1ac0539e52cafe21740652e5c53e27db71fc26a/README.md#subtool-rows-come-free",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "litefuse/dsh-litefuse-plugin",
+   "chunk_id": "md_cap512-2e740f054f6b745b",
+   "heading_path": "dsh-litefuse-plugin > How it works",
+   "url": "https://github.com/litefuse/dsh-litefuse-plugin/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "Calcium-Ion/dsh-ptc-moejs",
+   "chunk_id": "md_cap512-cc2de2499fd6b641",
+   "heading_path": "dsh-ptc-moejs > What a program sees",
+   "url": "https://github.com/Calcium-Ion/dsh-ptc-moejs/blob/0050a61073f4d542484265f9e89cec32dbed0e19/README.md#what-a-program-sees",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "wxxb789/dsh-raven-research",
+   "chunk_id": "md_cap512-4f31784b41aaaa1d",
+   "heading_path": "dsh-raven-research > How it works (under the hood) > One Task book, two durability paths",
+   "url": "https://github.com/wxxb789/dsh-raven-research/blob/HEAD/README.md#one-task-book-two-durability-paths",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "Rhymer-Lcy/dsh-plugin-loud-failure",
+   "chunk_id": "md_cap512-400fcb88017113cc",
+   "heading_path": "dsh-plugin-loud-failure > Model Experience > Request context and condition > Token effect",
+   "url": "https://github.com/Rhymer-Lcy/dsh-plugin-loud-failure/blob/HEAD/README.md#token-effect",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "lisycotana/dsh-code-lens",
+    "chunk_id": "md_cap512-542ebc03e99aa48d",
+    "heading_path": "dsh-code-lens",
+    "citation_status": "head_only",
+    "url": "https://github.com/lisycotana/dsh-code-lens/blob/HEAD/README.md#dsh-code-lens"
+   },
+   {
+    "number": 2,
+    "repo": "CNSeniorious000/dsh-py-codeact",
+    "chunk_id": "md_cap512-48311fda4a482866",
+    "heading_path": "dsh-py-codeact > SUBTOOL rows come free",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/CNSeniorious000/dsh-py-codeact/blob/c1ac0539e52cafe21740652e5c53e27db71fc26a/README.md#subtool-rows-come-free"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "uncited_claims": [
+   "The DeepSeek Harness architecture inherently records sub-dispatch arguments and results at both the dispatch boundaries while keeping them hidden from the model in code mode.",
+   "**Recording at Dispatch Boundaries**: In code mode, the model writes a program that orchestrates tool calls.",
+   "The program receives every result in full, while the model receives none of them—only the final return value.",
+   "**Span Visibility**: In code mode, tool calls made by a `run_code` program mount as nested `tool` spans under the call that ran them.",
+   "The bridge drains every in-flight dispatch before the parent returns,"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [
+   {
+    "sentence": "Both dispatch boundaries (the call and the result) are still recorded on the session log [1].",
+    "cited_repos": [
+     "lisycotana/dsh-code-lens"
+    ],
+    "evidence_repos": [
+     "CNSeniorious000/dsh-py-codeact",
+     "Calcium-Ion/dsh-ptc-moejs",
+     "Rhymer-Lcy/dsh-plugin-loud-failure",
+     "lisycotana/dsh-code-lens",
+     "litefuse/dsh-litefuse-plugin",
+     "wxxb789/dsh-raven-research"
+    ]
+   }
+  ],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 9,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 89.685,
+  "evidence_ms": 61.5,
+  "generation_ms": 26252.18,
+  "ttft_ms": 1030.44,
+  "end_to_end_ms": 26403.36,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:23:24Z",
+   "generation_ms": 26258.48,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:23:24Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:23:24Z"
+ }
+}

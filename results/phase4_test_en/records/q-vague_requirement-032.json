@@ -1,0 +1,511 @@
+{
+ "question_id": "q-vague_requirement-032",
+ "task_type": null,
+ "subtype": null,
+ "question": "What settings does CallAI expose, and what happens if I leave the API key field empty?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 92.891,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 5.483,
+    "encode_ms": 0.0,
+    "search_ms": 5.998
+   },
+   "dense": {
+    "retrieve_ms": 84.263,
+    "encode_ms": 60.507,
+    "search_ms": 23.365
+   },
+   "fusion_ms": 0.501,
+   "evidence_ms": 0.343,
+   "total_ms": 92.716
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "hanshengcc/callai-seo-mcp",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-05590ab05e8f0e74",
+     "md_cap512-bb834a11244608a4",
+     "md_cap512-bfb8655cd529742e"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Astervolans/dsh-literature-search",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3f63ecca3b45be1c"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "jackxu925/dsh-pwa",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e13910a2ec3b4205"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "A3Boy/dsh-web-tools",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-79c7108eb7dad65f"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Freewind72/dsh-msapi",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7e2051fcccee90df",
+     "md_cap512-20b0934194eea2ed",
+     "md_cap512-639cfc7766a360ba"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "adithyanraj03/dsh-video-gen-plugin",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e3bee52a131033b2"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "loveandbeepbrother/dsh-tts-service",
+    "rrf_score": 0.090296495957,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8fec6d15ac31c36c",
+     "md_cap512-49de94d5e9bda1fa"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "runfali/dsh-web-search-custom",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0d088d147298d35d",
+     "md_cap512-dc6c44683db8dbf0",
+     "md_cap512-e0e717a3aadb2d8c"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "lucagiftzek/dsh-voice",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f2a2be3e5186bff7",
+     "md_cap512-bf245b15ab4b010d",
+     "md_cap512-687e7cee5c35e95e"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "DevTarlow/dsh-response-chime",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9f757e25b7016302",
+     "md_cap512-f50b20c332f9f49f"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "hanshengcc/callai-seo-mcp",
+   "chunk_id": "md_cap512-05590ab05e8f0e74",
+   "heading_path": "CallAI — live SEO data for AI agents > 8. Troubleshooting",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/hanshengcc/callai-seo-mcp/blob/HEAD/README.md#8-troubleshooting",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "fdf71efea6c309d7c101a2070760683abc89dd897b8318bafa271b707fa44d95",
+   "readme_path": "README.md",
+   "quote": "## 8. Troubleshooting\n\n| Problem | Fix |\n|---|---|\n| No `mcp__callai__` tools in dsh | Restart dsh after installing. Check the key is set ([section 2](#give-the-plugin-your-key)); without a key the plugin logs `[callai-seo] No API key` and adds no tools |\n| `401` / \"Invalid or inactive API key\" | Use the full key including `sk-live-`; check it is active in the console |\n| `429` \"spend limit reached\" | Raise the key's spend limit or use another key |\n| \"Insufficient CallAI balance\" | Top up at <https://callaiapi.com/portal?tab=topup> |\n| `Task failed (40501): Invalid Field …` | A parameter is wrong (for example an unsupported language for that market). Ask the agent to retry with corrected values |\n| A call times out | Lower `depth` or `limit`, or raise `toolCallTimeoutMs` |\n| dsh says the plugin is incompatible | Update dsh: `npm i -g @deepseek-ai/dsh` |\n\n",
+   "full_chars": 868,
+   "sent_chars": 868,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Astervolans/dsh-literature-search",
+   "chunk_id": "md_cap512-3f63ecca3b45be1c",
+   "heading_path": "@astervolans/dsh-literature-search > Configuration page > How keys are stored, and how their state is decided",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Astervolans/dsh-literature-search/blob/ce28917c589a3e13715729c0d91e5dc129f5ee1c/README.md#how-keys-are-stored-and-how-their-state-is-decided",
+   "citation_status": "pinned_commit",
+   "commit_sha": "ce28917c589a3e13715729c0d91e5dc129f5ee1c",
+   "readme_sha256": "0dbda4c6bb5330bf86c6c918b05f78a543b024964bc1aaa895bcedde043c8e41",
+   "readme_path": "README.md",
+   "quote": "### How keys are stored, and how their state is decided\n\nEach key slot is judged by **independent probes**, and a non-sensitive\ndiagnostic line (`ref=` / `describe=` / `resolve=` / `settings-secret=` /\n`error=`) is printed under the badge:\n\n1. **The credential service** (`ctx.credentials`, writing\n   `$DSH_HOME/.credentials.yaml`) — preferred;\n2. **The in-settings key fields** (`pubmedApiKey` / `scholarSerpApiKey`,\n   marked `role('secret')` and redacted on read) — used automatically when the\n   current composition has **no** credential service. `resolveSecret` prefers\n   it too.\n\nSo whether or not a credential service is present, a key lands somewhere the\nplugin genuinely reads. If the credential probes disagree — `describe` says\nunconfigured while `resolve` returns a value — the page shows \"configured\" and\nkeeps both raw conclusions in the diagnostic line.\n\nThe host's `describe({ redactSecrets: true })` reports `secrets[].set: true` for\na `role('secret')` field whenever it is merely *present* in the projected value,\nand this namespace declares `default('')` — so an empty key reads as \"set\" too.\nThat flag is therefore printed for diagnosis (`settings-secret=set` /\n`settings-secret=declared/empty`) but never decides the badge on its own; only a\nnon-empty inline value counts, which is what `resolveSecret` reads. Treating it\nas configured is what used to leave a cleared slot claiming\n已配置（保存在设置中）— \"configured, saved in settings\". Clearing a slot empties\nboth layers: the credential store *and* the inline field, which outranks it.\n\nThe server also writes the verdict, **without any key values**, to:\n\n```\n$DSH_HOME/.dsh-literature-search/diagnostics.json\n```\n\n`GET /config`, `POST /credential` and `POST /test` each refresh it. It holds\nthe raw `describe`/`resolve` conclusions, error text, `DSH_HOME` and `cwd`, and\nbooleans for whether a same-named environment variable exists. If you saved a\nkey and the page still says unconfigured, read this file first.\n\n",
+   "full_chars": 1981,
+   "sent_chars": 1981,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "jackxu925/dsh-pwa",
+   "chunk_id": "md_cap512-e13910a2ec3b4205",
+   "heading_path": "dsh-pwa > Contributing",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/jackxu925/dsh-pwa/blob/HEAD/README.md#contributing",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "01a9e0fad9f4247873b1dcd60d1d5ff258c5670e8bf6c274a3d678dba5da8af2",
+   "readme_path": "README.md",
+   "quote": "## Contributing\n\nVanilla JS, no build step, no framework. `web/` is the app, `lib/` is the mount, `client/` injects the desktop settings entry. Details in [CONTRIBUTING.md](CONTRIBUTING.md). PRs welcome — especially the roadmap items above.\n\n## FAQ\n\n**Does it work on iPhone?** Yes — that's the point. Safari → Share → Add to Home Screen.\n\n**Do I install anything on the phone?** No. It's a web page.\n\n**Is it safe to expose?** Same threat model as `dsh web` itself: anyone who can reach the URL (your tailnet / LAN) can drive your agent. Keep it inside a trusted network; don't put it on the public internet.\n\n**Does it work offline?** No — it needs a live connection to your `dsh` server.\n\n**What happens when auth expires?** The page shows a \"re-login\" dialog: paste the startup link `dsh web` printed on your Mac (or the bare token) and the app mints a fresh login in place — no reinstall required.\n\n**Will a DSH update break it?** The page speaks the same `/api` as the desktop GUI and ships no protocol logic of its own, so it moves with your DSH version. That said, DSH is still in developer preview and its API may change in breaking ways — if that happens, the plugin will need a matching update.\n\n## License\n\nMIT — see [LICENSE](LICENSE).\n",
+   "full_chars": 1249,
+   "sent_chars": 1249,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "A3Boy/dsh-web-tools",
+   "chunk_id": "md_cap512-79c7108eb7dad65f",
+   "heading_path": "dsh-web-tools > Frequently Asked Questions > Self-Hosted SearXNG Configuration & Troubleshooting",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/A3Boy/dsh-web-tools/blob/686d87bdf688e18966733c3d070fd3698779c255/README.md#self-hosted-searxng-configuration-troubleshooting",
+   "citation_status": "pinned_commit",
+   "commit_sha": "686d87bdf688e18966733c3d070fd3698779c255",
+   "readme_sha256": "57e52598525db4a5317f91d17b5533e76d5271bd95d74708e5fef8f3c59b34d0",
+   "readme_path": "README.md",
+   "quote": "### Self-Hosted SearXNG Configuration & Troubleshooting\n\nWhen using Docker or self-hosted SearXNG, if you encounter `no usable provider` or HTTP 403 Forbidden errors, check the following:\n\n1. **Enable JSON Output Format**: SearXNG defaults to HTML-only output for privacy. Edit your SearXNG `settings.yml` and add `- json` under `search.formats`:\n   ```yaml\n   search:\n     formats:\n       - html\n       - json # Required for API queries\n   ```\n   Restart your SearXNG container (`docker restart searxng`) to apply changes.\n2. **Keyless Setup**: SearXNG is keyless by default — leave the API Key field empty in the settings card. Enter your instance URL in the `Base URL` field (e.g. `http://127.0.0.1:8080`) and click \"Test Search\" to verify connectivity.\n\n### Cache & Reinstallation\n\nIf cache issues occur after upgrading via local path or symlinks, reinstall from the profile directory:\n\n```bash\ncd ~/.dsh/profiles/web && pnpm install\n\n```\n\nExa and Parallel balances are checked in their provider dashboards; Brave quota information comes from actual search response headers. Quota display is informational and does not affect routing or fallback.\n\nXiaohongshu and Twitter / X each use a dedicated local browser profile. The plugin does not export raw cookies to configuration, logs, or third-party relays; the browser sends them through normal authenticated requests to the corresponding platform domains.\n\n## License\n\n[MIT](LICENSE) © A3Boy\n",
+   "full_chars": 1446,
+   "sent_chars": 1446,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Freewind72/dsh-msapi",
+   "chunk_id": "md_cap512-7e2051fcccee90df",
+   "heading_path": "dsh-msapi",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Freewind72/dsh-msapi/blob/HEAD/README.md#dsh-msapi",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "22357b4d7113a6c31a26b69cca3a3383d2b808d87438c5cf2a8d58af7449e637",
+   "readme_path": "README.md",
+   "quote": "# dsh-msapi\n\nEnglish | [中文](README.zh.md)\n\nEmbeds the [Msapi](https://msapi.bmwy72.top) music player into DeepSeek Harness. Fill in two\nfields on **Settings → Music Player** — a site URL and an API key — and the player docks onto the\ncurrent window. No extra browser tab, no window switching, no separate player to babysit.\n\n```\n┌─ Music Player ────────────────────────────────────────┐\n│  Site URL                                             │\n│  ┌─────────────────────────────────────────────────┐  │\n│  │ https://msapi.bmwy72.top                        │  │\n│  └─────────────────────────────────────────────────┘  │\n│  Leave empty to use the official site                 │\n│                                                       │\n│  API key                                              │\n│  ┌─────────────────────────────────────────────────┐  │\n│  │ ••••••••••••••••••••••••                        │  │\n│  └─────────────────────────────────────────────────┘  │\n│  Stored · fingerprint a1b2c3d4 · 32 chars             │\n│                                                       │\n│  ● Connected · 3 playlists · 128 songs · 182ms        │\n│                            [Save] [Test] [Turn off]   │\n└───────────────────────────────────────────────────────┘\n```\n\n## Contents\n\n- [What it does](#what-it-does)\n- [Install](#install)\n- [Configuration](#configuration)\n- [Where state lives](#where-state-lives)\n- [How it works](#how-it-works)\n- [Security](#security)\n- [Known limits](#known-limits)\n- [Troubleshooting](#troubleshooting)\n- [Development](#development)\n- [License](#license)\n\n",
+   "full_chars": 1584,
+   "sent_chars": 1584,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 20,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 20,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1875,
+  "prompt_tokens": 2545,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-e3bee52a131033b2",
+   "repo": "adithyanraj03/dsh-video-gen-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8fec6d15ac31c36c",
+   "repo": "loveandbeepbrother/dsh-tts-service",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0d088d147298d35d",
+   "repo": "runfali/dsh-web-search-custom",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f2a2be3e5186bff7",
+   "repo": "lucagiftzek/dsh-voice",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9f757e25b7016302",
+   "repo": "DevTarlow/dsh-response-chime",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-bb834a11244608a4",
+   "repo": "hanshengcc/callai-seo-mcp",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-20b0934194eea2ed",
+   "repo": "Freewind72/dsh-msapi",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] hanshengcc/callai-seo-mcp — CallAI — live SEO data for AI agents > 8. Troubleshooting\n## 8. Troubleshooting\n\n| Problem | Fix |\n|---|---|\n| No `mcp__callai__` tools in dsh | Restart dsh after installing. Check the key is set ([section 2](#give-the-plugin-your-key)); without a key the plugin logs `[callai-seo] No API key` and adds no tools |\n| `401` / \"Invalid or inactive API key\" | Use the full key including `sk-live-`; check it is active in the console |\n| `429` \"spend limit reached\" | Raise the key's spend limit or use another key |\n| \"Insufficient CallAI balance\" | Top up at <https://callaiapi.com/portal?tab=topup> |\n| `Task failed (40501): Invalid Field …` | A parameter is wrong (for example an unsupported language for that market). Ask the agent to retry with corrected values |\n| A call times out | Lower `depth` or `limit`, or raise `toolCallTimeoutMs` |\n| dsh says the plugin is incompatible | Update dsh: `npm i -g @deepseek-ai/dsh` |\n\n\n\n[2] Astervolans/dsh-literature-search — @astervolans/dsh-literature-search > Configuration page > How keys are stored, and how their state is decided\n### How keys are stored, and how their state is decided\n\nEach key slot is judged by **independent probes**, and a non-sensitive\ndiagnostic line (`ref=` / `describe=` / `resolve=` / `settings-secret=` /\n`error=`) is printed under the badge:\n\n1. **The credential service** (`ctx.credentials`, writing\n   `$DSH_HOME/.credentials.yaml`) — preferred;\n2. **The in-settings key fields** (`pubmedApiKey` / `scholarSerpApiKey`,\n   marked `role('secret')` and redacted on read) — used automatically when the\n   current composition has **no** credential service. `resolveSecret` prefers\n   it too.\n\nSo whether or not a credential service is present, a key lands somewhere the\nplugin genuinely reads. If the credential probes disagree — `describe` says\nunconfigured while `resolve` returns a value — the page shows \"configured\" and\nkeeps both raw conclusions in the diagnostic line.\n\nThe host's `describe({ redactSecrets: true })` reports `secrets[].set: true` for\na `role('secret')` field whenever it is merely *present* in the projected value,\nand this namespace declares `default('')` — so an empty key reads as \"set\" too.\nThat flag is therefore printed for diagnosis (`settings-secret=set` /\n`settings-secret=declared/empty`) but never decides the badge on its own; only a\nnon-empty inline value counts, which is what `resolveSecret` reads. Treating it\nas configured is what used to leave a cleared slot claiming\n已配置（保存在设置中）— \"configured, saved in settings\". Clearing a slot empties\nboth layers: the credential store *and* the inline field, which outranks it.\n\nThe server also writes the verdict, **without any key values**, to:\n\n```\n$DSH_HOME/.dsh-literature-search/diagnostics.json\n```\n\n`GET /config`, `POST /credential` and `POST /test` each refresh it. It holds\nthe raw `describe`/`resolve` conclusions, error text, `DSH_HOME` and `cwd`, and\nbooleans for whether a same-named environment variable exists. If you saved a\nkey and the page still says unconfigured, read this file first.\n\n\n\n[3] jackxu925/dsh-pwa — dsh-pwa > Contributing\n## Contributing\n\nVanilla JS, no build step, no framework. `web/` is the app, `lib/` is the mount, `client/` injects the desktop settings entry. Details in [CONTRIBUTING.md](CONTRIBUTING.md). PRs welcome — especially the roadmap items above.\n\n## FAQ\n\n**Does it work on iPhone?** Yes — that's the point. Safari → Share → Add to Home Screen.\n\n**Do I install anything on the phone?** No. It's a web page.\n\n**Is it safe to expose?** Same threat model as `dsh web` itself: anyone who can reach the URL (your tailnet / LAN) can drive your agent. Keep it inside a trusted network; don't put it on the public internet.\n\n**Does it work offline?** No — it needs a live connection to your `dsh` server.\n\n**What happens when auth expires?** The page shows a \"re-login\" dialog: paste the startup link `dsh web` printed on your Mac (or the bare token) and the app mints a fresh login in place — no reinstall required.\n\n**Will a DSH update break it?** The page speaks the same `/api` as the desktop GUI and ships no protocol logic of its own, so it moves with your DSH version. That said, DSH is still in developer preview and its API may change in breaking ways — if that happens, the plugin will need a matching update.\n\n## License\n\nMIT — see [LICENSE](LICENSE).\n\n\n[4] A3Boy/dsh-web-tools — dsh-web-tools > Frequently Asked Questions > Self-Hosted SearXNG Configuration & Troubleshooting\n### Self-Hosted SearXNG Configuration & Troubleshooting\n\nWhen using Docker or self-hosted SearXNG, if you encounter `no usable provider` or HTTP 403 Forbidden errors, check the following:\n\n1. **Enable JSON Output Format**: SearXNG defaults to HTML-only output for privacy. Edit your SearXNG `settings.yml` and add `- json` under `search.formats`:\n   ```yaml\n   search:\n     formats:\n       - html\n       - json # Required for API queries\n   ```\n   Restart your SearXNG container (`docker restart searxng`) to apply changes.\n2. **Keyless Setup**: SearXNG is keyless by default — leave the API Key field empty in the settings card. Enter your instance URL in the `Base URL` field (e.g. `http://127.0.0.1:8080`) and click \"Test Search\" to verify connectivity.\n\n### Cache & Reinstallation\n\nIf cache issues occur after upgrading via local path or symlinks, reinstall from the profile directory:\n\n```bash\ncd ~/.dsh/profiles/web && pnpm install\n\n```\n\nExa and Parallel balances are checked in their provider dashboards; Brave quota information comes from actual search response headers. Quota display is informational and does not affect routing or fallback.\n\nXiaohongshu and Twitter / X each use a dedicated local browser profile. The plugin does not export raw cookies to configuration, logs, or third-party relays; the browser sends them through normal authenticated requests to the corresponding platform domains.\n\n## License\n\n[MIT](LICENSE) © A3Boy\n\n\n[5] Freewind72/dsh-msapi — dsh-msapi\n# dsh-msapi\n\nEnglish | [中文](README.zh.md)\n\nEmbeds the [Msapi](https://msapi.bmwy72.top) music player into DeepSeek Harness. Fill in two\nfields on **Settings → Music Player** — a site URL and an API key — and the player docks onto the\ncurrent window. No extra browser tab, no window switching, no separate player to babysit.\n\n```\n┌─ Music Player ────────────────────────────────────────┐\n│  Site URL                                             │\n│  ┌─────────────────────────────────────────────────┐  │\n│  │ https://msapi.bmwy72.top                        │  │\n│  └─────────────────────────────────────────────────┘  │\n│  Leave empty to use the official site                 │\n│                                                       │\n│  API key                                              │\n│  ┌─────────────────────────────────────────────────┐  │\n│  │ ••••••••••••••••••••••••                        │  │\n│  └─────────────────────────────────────────────────┘  │\n│  Stored · fingerprint a1b2c3d4 · 32 chars             │\n│                                                       │\n│  ● Connected · 3 playlists · 128 songs · 182ms        │\n│                            [Save] [Test] [Turn off]   │\n└───────────────────────────────────────────────────────┘\n```\n\n## Contents\n\n- [What it does](#what-it-does)\n- [Install](#install)\n- [Configuration](#configuration)\n- [Where state lives](#where-state-lives)\n- [How it works](#how-it-works)\n- [Security](#security)\n- [Known limits](#known-limits)\n- [Troubleshooting](#troubleshooting)\n- [Development](#development)\n- [License](#license)\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What settings does CallAI expose, and what happens if I leave the API key field empty?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2545
+ },
+ "generation": {
+  "text": "The CallAI plugin exposes two settings fields on the configuration page: a site URL (specifically for the CallAI portal) and an API key [1].\n\nIf you leave the API key field empty, the plugin will not add any tools because it requires a key to function. Specifically, without a key, the plugin logs `[callai-seo] No API key` and adds no tools [1]. Additionally, if a key is present but empty, the host's diagnostic report may show `settings-secret=set` or `settings-secret=declared/empty`, but this does not count as configured; only a non-empty inline value is required for the plugin to work [2].",
+  "raw_text": "The CallAI plugin exposes two settings fields on the configuration page: a site URL (specifically for the CallAI portal) and an API key [1].\n\nIf you leave the API key field empty, the plugin will not add any tools because it requires a key to function. Specifically, without a key, the plugin logs `[callai-seo] No API key` and adds no tools [1]. Additionally, if a key is present but empty, the host's diagnostic report may show `settings-secret=set` or `settings-secret=declared/empty`, but this does not count as configured; only a non-empty inline value is required for the plugin to work [2].",
+  "thinking": "",
+  "prompt_tokens": 2545,
+  "completion_tokens": 140,
+  "ttft_ms": 938.5,
+  "generation_ms": 12738.31,
+  "decode_ms": 11799.81,
+  "tokens_per_sec": 11.86,
+  "tokens_per_sec_incl_prefill": 10.99,
+  "finish_reason": "stop"
+ },
+ "answer": "The CallAI plugin exposes two settings fields on the configuration page: a site URL (specifically for the CallAI portal) and an API key [1].\n\nIf you leave the API key field empty, the plugin will not add any tools because it requires a key to function. Specifically, without a key, the plugin logs `[callai-seo] No API key` and adds no tools [1]. Additionally, if a key is present but empty, the host's diagnostic report may show `settings-secret=set` or `settings-secret=declared/empty`, but this does not count as configured; only a non-empty inline value is required for the plugin to work [2].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "hanshengcc/callai-seo-mcp",
+   "chunk_id": "md_cap512-05590ab05e8f0e74",
+   "heading_path": "CallAI — live SEO data for AI agents > 8. Troubleshooting",
+   "url": "https://github.com/hanshengcc/callai-seo-mcp/blob/HEAD/README.md#8-troubleshooting",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Astervolans/dsh-literature-search",
+   "chunk_id": "md_cap512-3f63ecca3b45be1c",
+   "heading_path": "@astervolans/dsh-literature-search > Configuration page > How keys are stored, and how their state is decided",
+   "url": "https://github.com/Astervolans/dsh-literature-search/blob/ce28917c589a3e13715729c0d91e5dc129f5ee1c/README.md#how-keys-are-stored-and-how-their-state-is-decided",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "jackxu925/dsh-pwa",
+   "chunk_id": "md_cap512-e13910a2ec3b4205",
+   "heading_path": "dsh-pwa > Contributing",
+   "url": "https://github.com/jackxu925/dsh-pwa/blob/HEAD/README.md#contributing",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "A3Boy/dsh-web-tools",
+   "chunk_id": "md_cap512-79c7108eb7dad65f",
+   "heading_path": "dsh-web-tools > Frequently Asked Questions > Self-Hosted SearXNG Configuration & Troubleshooting",
+   "url": "https://github.com/A3Boy/dsh-web-tools/blob/686d87bdf688e18966733c3d070fd3698779c255/README.md#self-hosted-searxng-configuration-troubleshooting",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "Freewind72/dsh-msapi",
+   "chunk_id": "md_cap512-7e2051fcccee90df",
+   "heading_path": "dsh-msapi",
+   "url": "https://github.com/Freewind72/dsh-msapi/blob/HEAD/README.md#dsh-msapi",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "hanshengcc/callai-seo-mcp",
+    "chunk_id": "md_cap512-05590ab05e8f0e74",
+    "heading_path": "CallAI — live SEO data for AI agents > 8. Troubleshooting",
+    "citation_status": "head_only",
+    "url": "https://github.com/hanshengcc/callai-seo-mcp/blob/HEAD/README.md#8-troubleshooting"
+   },
+   {
+    "number": 2,
+    "repo": "Astervolans/dsh-literature-search",
+    "chunk_id": "md_cap512-3f63ecca3b45be1c",
+    "heading_path": "@astervolans/dsh-literature-search > Configuration page > How keys are stored, and how their state is decided",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Astervolans/dsh-literature-search/blob/ce28917c589a3e13715729c0d91e5dc129f5ee1c/README.md#how-keys-are-stored-and-how-their-state-is-decided"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "If you leave the API key field empty, the plugin will not add any tools because it requires a key to function.",
+   "Additionally, if a key is present but empty, the host's diagnostic report may show `settings-secret=set` or `settings-secret=declared/empty`, but this does not count as configured;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 92.891,
+  "evidence_ms": 55.84,
+  "generation_ms": 12738.31,
+  "ttft_ms": 938.5,
+  "end_to_end_ms": 12887.04,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:59:47Z",
+   "generation_ms": 12743.25,
+   "finish_reason": "stop",
+   "completion_tokens": 140
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:59:47Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:59:47Z"
+ }
+}

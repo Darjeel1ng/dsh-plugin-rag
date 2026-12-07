@@ -1,0 +1,497 @@
+{
+ "question_id": "q-technical_power_user-008",
+ "task_type": null,
+ "subtype": null,
+ "question": "Looking for something that can bound a tool call which never declared a timeout, given that `ToolDefinition.timeoutMs` is optional and handled cooperatively rather than as a hard race.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 77.606,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 6.58,
+    "encode_ms": 0.0,
+    "search_ms": 6.0
+   },
+   "dense": {
+    "retrieve_ms": 68.308,
+    "encode_ms": 47.278,
+    "search_ms": 20.592
+   },
+   "fusion_ms": 0.383,
+   "evidence_ms": 0.191,
+   "total_ms": 77.528
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "argszero/cordis-plugin-tool-deadline-guard",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c248603201c948ea",
+     "md_cap512-20b4be4221d80f85",
+     "md_cap512-a10d98f5488210b9"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "guanhaisen/dsh-agent-browser",
+    "rrf_score": 0.146276595745,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f216d04fa999d8fb",
+     "md_cap512-0c642b0c5e99597f",
+     "md_cap512-2727cd32cbe065f9"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "troytse/dsh-plugin-subagent-roles",
+    "rrf_score": 0.128571428571,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c6b5b5039f1080c3",
+     "md_cap512-ae468fea1eec18a1",
+     "md_cap512-f53127bc1360891b"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "artorias-zj/dsh-opencode-free-model",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-63ab6bb425442a4e",
+     "md_cap512-ef6ca8383cb0875b"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "xiaolizi0v0/dsh-web-search-serper",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-11564166bb770706"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "mkm72/Goblin-Bench",
+    "rrf_score": 0.102380952381,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-70eb86de33caa40c"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "omdsh-plugins/omdsh-plughub",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-beca77cbd852e98a"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "iimaguest/dsh-sandbox-escalation-guard",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a51855446a9a349b",
+     "md_cap512-845c8cde987e66ef",
+     "md_cap512-8db8ce62f0ed3ff9"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "hyqhyq3/dsh-mcp-manager",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-43ba13e1f7d12ce5"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "AprilCrystal/dsh-remote",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ac8a84db407c957d",
+     "md_cap512-98dec9400245f1a0",
+     "md_cap512-b2052c8a87b14b78"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "argszero/cordis-plugin-tool-deadline-guard",
+   "chunk_id": "md_cap512-c248603201c948ea",
+   "heading_path": "@argszero/cordis-plugin-tool-deadline-guard",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/argszero/cordis-plugin-tool-deadline-guard/blob/2ba9b629ffc3c3507058efe185d80e58bb21a42b/README.md#argszerocordis-plugin-tool-deadline-guard",
+   "citation_status": "pinned_commit",
+   "commit_sha": "2ba9b629ffc3c3507058efe185d80e58bb21a42b",
+   "readme_sha256": "4454b1f325f7051f11a0cb0920ecff5861afc249a515c9bdae17a70ce9b1064f",
+   "readme_path": "README.md",
+   "quote": "# @argszero/cordis-plugin-tool-deadline-guard\n\nA cordis plugin for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`)\nthat puts a deadline on tool calls that declare none — the calls for which\nnothing in the harness arms anything today.\n\n```\ninput:  user        \"keep working on the migration until it is done\"\n        assistant   tool_calls: [subagent(prompt=\"...\") id=call-1]\n        ⋯           nothing in the log, nothing on screen, turn still \"running\"\n```\n\nA tool call is bounded exactly when its own definition says so.\n`ToolDefinition.timeoutMs` is optional (\"Cooperative tool-call timeout budget in\nmilliseconds. Omit for no deadline\"), and the core enforcer\n(`@deepseek-ai/dsh-tool-call-timeout-policy`, mounted by the base bundle) opens\nwith `if (timeoutMs === undefined) return next()`. Omit the field and *nothing\narms anything* — not a timer, not a signal, not a diagnostic.\n\nThat omission is the norm rather than the exception. Of the 40 non-test source\nfiles calling `defineTool(` at `dsh-v0.1.6-alpha.2`, **26 contain no `timeoutMs`\nat all** — 25 shipped tool modules plus the test fixture helper — among them\n`tool-subagent` (delegation), `mcp-resources` (tools owned by someone else's\nserver), `tool-terminal`, `tool-ask-user`, the fs read/write/edit tools, and\n`tool-workflow` / `tool-ralph` / `tool-todo` / `plan-mode`. Two of those are\nexactly where a long-horizon run spends its time: a delegation whose child never\nsettles, and a tool on the far side of a network boundary.\n\n",
+   "full_chars": 1528,
+   "sent_chars": 1528,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "guanhaisen/dsh-agent-browser",
+   "chunk_id": "md_cap512-f216d04fa999d8fb",
+   "heading_path": "dsh-agent-browser > Waiting for the page",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/guanhaisen/dsh-agent-browser/blob/HEAD/README.md#waiting-for-the-page",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "f454f666a7345c2a1cf1b6a5812ee8f5d9ac98dc92fdb5059f196ffbb8f9ce11",
+   "readme_path": "README.md",
+   "quote": "## Waiting for the page\n\n`browser_act { action: \"wait\" }` has two forms, and the difference matters on any\npage a framework renders.\n\n**A fixed sleep** — `{ action: \"wait\", timeoutMs: 2500 }` — sleeps and returns.\nRarely what you want, for a reason worth stating: the plugin's own notion of \"the\npage has loaded\" is Electron's **navigation** state, which a single-page app\nclears as soon as its HTML and scripts arrive, long before React (or anything\nelse) has mounted and painted. So the page reports itself loaded while the screen\nis still empty, and a sleep is a guess that is too short on a slow machine and\nwasted on a fast one. A report measured exactly that: a 2500 ms guess in a loop\nthat ran ten times.\n\n**A named condition** waits for something observable instead:\n\n```\nbrowser_act { action: \"wait\", selector: \".todo-list\", state: \"visible\" }\n```\n\n- `state: \"visible\"` (the default) — the element is **drawn**. This is what \"the\n  app has rendered\" usually means.\n- `state: \"attached\"` — the element merely **exists**. Weaker, and worth knowing\n  about: an element can exist while `display: none`. A report counted hidden rows\n  as present and concluded a layout had no overflow, so the two are kept distinct.\n- `state: \"hidden\"` — satisfied by **absent as well as invisible**, so it works for\n  waiting out a spinner that gets removed rather than hidden.\n\nOmit `timeoutMs` and the wait uses the rest of the call's own budget (still\nbounded, never longer than the call).\n\nThe condition is polled **inside the page**, so one tool call watches for it\ninstead of a loop of calls and results. The poll uses `setTimeout` rather than\n`requestAnimationFrame` deliberately: rAF does not fire while a document is\nhidden, and a wait that silently never completes in a background tab would be a\nworse trap than a coarse poll.\n\n",
+   "full_chars": 1826,
+   "sent_chars": 1826,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "troytse/dsh-plugin-subagent-roles",
+   "chunk_id": "md_cap512-c6b5b5039f1080c3",
+   "heading_path": "dsh-plugin-subagent-roles > Limitations",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/troytse/dsh-plugin-subagent-roles/blob/HEAD/README.md#limitations",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5c61617277f61dd257a1841cfc7374c31e57c9687d9a2e31326fca1384484461",
+   "readme_path": "README.md",
+   "quote": "- Tools registered into a child's own scope are not affected by a role's tool policy; the core applies restrictions to inherited tools only. The delegation runtime and some tool plugins register per agent, so a child can end up with a small number of tools beyond its allow list.\n- Hiding a tool removes its schema and any scope-aware prompt guidance. Prompt sections with static text stay in the child's prompt — which is what `childPromptTrim` removes, and why `tools` mode needs no maintenance while `full` mode matches section names that a future core release may rename (a renamed section stops being trimmed; nothing breaks).\n- A role persona replaces the deployment persona prefix for the child. The persona suffix, such as the working-directory line, is kept.\n- `respectModelSelection` prefers the policy a Session captured (the same durable projection the official delegation tool writes) and falls back to the live `subagent-model-selection` setting, which is what seeds a fresh Session. A change therefore applies to Sessions that have not captured a policy yet.\n- `childPromptTrim` applies to EVERY subagent assembly the host plane observes, not only to children this plugin started: the runtime records no role marker on a child, so `subagent` and counterpart rows benefit too. Tools registered in an agent's own scope (`subagent`, `list_agents`) are absent from the registry's global view, so their guidance is never trimmed — a child that really can call one keeps its instructions.\n- The delegation tool declares no `timeoutMs` unless you set one; an unbounded foreground delegation can outlive the conversation that started it. Bound long runs with `timeoutMs`, `maxDepth`, or the dispatch prompt.\n- The tool-call budget is enforced **reactively**: the call that crosses the limit is already in the session log, so the child is stopped before that call finishes rather than being prevented from starting it. The count itself is exact.\n- A remote transport that publishes no local child agent (`SubagentRun.localAgent` is undefined, as with an out-of-process provider) runs its child outside this process, so its `tool/call` events never reach the guard: the budget can neither count nor stop that child, and the notice cannot be delivered. The plugin warns at delegation time rather than reporting a role as guarded when it is not. In-process transports are unaffected.\n- `timeoutMs` and the budget are independent, and so are the ways they surface — but if a budget stop has already begun",
+   "full_chars": 2506,
+   "sent_chars": 2506,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "artorias-zj/dsh-opencode-free-model",
+   "chunk_id": "md_cap512-63ab6bb425442a4e",
+   "heading_path": "dsh-opencode-free-model > What it does",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/artorias-zj/dsh-opencode-free-model/blob/abb954865eae916fa4bd360b12c3b65eee8250f3/README.md#what-it-does",
+   "citation_status": "pinned_commit",
+   "commit_sha": "abb954865eae916fa4bd360b12c3b65eee8250f3",
+   "readme_sha256": "905cd174552efe9547951f4d249541597973a4f58ad8ccae244d2327d2298f94",
+   "readme_path": "README.md",
+   "quote": "| 🧹 **Tool history is repaired, not just renamed** | The free tier refuses a body that still carries tool vocabulary the shaped request does not declare, and a history written before the shaping is full of it. So the pass is a repair: an emptied `tool_calls: []` field is removed outright (upstream measured a 400 for exactly that array), a call to a tool this request never declared is dropped *together with the result paired to it* so no orphan `role: 'tool'` row is left dangling, an assistant row with nothing left to say goes with the calls it lost, and a `tool_choice` naming a tool the shaped body no longer serves is removed rather than asking the model for a tool it was never given. All three wire shapes are covered — `tool_calls` / `function_call`, `function_call` / `function_call_output`, and `tool_use` / `tool_result`. Toolless replays are untouched: a body that declared no tools of its own has no gate to satisfy, and a forwarding client's context is not this lane's to delete. |\n| ✂️ **A split tool name does not become a ghost tool** | Some gateways split `tool_calls[].function.name` across delta frames, and resolving each fragment on arrival folds half a name into a wrong or unknown tool — the harness then executes a ghost call, or reports a call to `deep` that no tool answers to. The name is buffered instead and resolved once, right before its first consumer needs it (the first argument delta, or the block close), so the deltas before that simply carry no name, which downstream consumers already tolerate. Both real shapes are handled: a server that repeats the complete name on every delta extends rather than double-concatenates, and one that genuinely splits it concatenates — a naive join turns three repeats of `read` into `readreadread`, and a naive replacement keeps only the last fragment of a split name. |\n| 🫀 **A keepalive cannot keep a dead turn alive** | A comment frame (`: ping`) is something SSE says to ignore, so it must not wind the idle clock either. When a per-read timer reset on every byte, a gateway pinging every 10-15s held a wedged, token-less turn open indefinitely: the request never timed out, it just held a connection until the gateway itself gave up. The clock is now a rolling deadline that only real content re-arms",
+   "full_chars": 2282,
+   "sent_chars": 2282,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 21,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1908,
+  "prompt_tokens": 2554,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-11564166bb770706",
+   "repo": "xiaolizi0v0/dsh-web-search-serper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-70eb86de33caa40c",
+   "repo": "mkm72/Goblin-Bench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-beca77cbd852e98a",
+   "repo": "omdsh-plugins/omdsh-plughub",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a51855446a9a349b",
+   "repo": "iimaguest/dsh-sandbox-escalation-guard",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-43ba13e1f7d12ce5",
+   "repo": "hyqhyq3/dsh-mcp-manager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ac8a84db407c957d",
+   "repo": "AprilCrystal/dsh-remote",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-20b4be4221d80f85",
+   "repo": "argszero/cordis-plugin-tool-deadline-guard",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0c642b0c5e99597f",
+   "repo": "guanhaisen/dsh-agent-browser",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] argszero/cordis-plugin-tool-deadline-guard — @argszero/cordis-plugin-tool-deadline-guard\n# @argszero/cordis-plugin-tool-deadline-guard\n\nA cordis plugin for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`)\nthat puts a deadline on tool calls that declare none — the calls for which\nnothing in the harness arms anything today.\n\n```\ninput:  user        \"keep working on the migration until it is done\"\n        assistant   tool_calls: [subagent(prompt=\"...\") id=call-1]\n        ⋯           nothing in the log, nothing on screen, turn still \"running\"\n```\n\nA tool call is bounded exactly when its own definition says so.\n`ToolDefinition.timeoutMs` is optional (\"Cooperative tool-call timeout budget in\nmilliseconds. Omit for no deadline\"), and the core enforcer\n(`@deepseek-ai/dsh-tool-call-timeout-policy`, mounted by the base bundle) opens\nwith `if (timeoutMs === undefined) return next()`. Omit the field and *nothing\narms anything* — not a timer, not a signal, not a diagnostic.\n\nThat omission is the norm rather than the exception. Of the 40 non-test source\nfiles calling `defineTool(` at `dsh-v0.1.6-alpha.2`, **26 contain no `timeoutMs`\nat all** — 25 shipped tool modules plus the test fixture helper — among them\n`tool-subagent` (delegation), `mcp-resources` (tools owned by someone else's\nserver), `tool-terminal`, `tool-ask-user`, the fs read/write/edit tools, and\n`tool-workflow` / `tool-ralph` / `tool-todo` / `plan-mode`. Two of those are\nexactly where a long-horizon run spends its time: a delegation whose child never\nsettles, and a tool on the far side of a network boundary.\n\n\n\n[2] guanhaisen/dsh-agent-browser — dsh-agent-browser > Waiting for the page\n## Waiting for the page\n\n`browser_act { action: \"wait\" }` has two forms, and the difference matters on any\npage a framework renders.\n\n**A fixed sleep** — `{ action: \"wait\", timeoutMs: 2500 }` — sleeps and returns.\nRarely what you want, for a reason worth stating: the plugin's own notion of \"the\npage has loaded\" is Electron's **navigation** state, which a single-page app\nclears as soon as its HTML and scripts arrive, long before React (or anything\nelse) has mounted and painted. So the page reports itself loaded while the screen\nis still empty, and a sleep is a guess that is too short on a slow machine and\nwasted on a fast one. A report measured exactly that: a 2500 ms guess in a loop\nthat ran ten times.\n\n**A named condition** waits for something observable instead:\n\n```\nbrowser_act { action: \"wait\", selector: \".todo-list\", state: \"visible\" }\n```\n\n- `state: \"visible\"` (the default) — the element is **drawn**. This is what \"the\n  app has rendered\" usually means.\n- `state: \"attached\"` — the element merely **exists**. Weaker, and worth knowing\n  about: an element can exist while `display: none`. A report counted hidden rows\n  as present and concluded a layout had no overflow, so the two are kept distinct.\n- `state: \"hidden\"` — satisfied by **absent as well as invisible**, so it works for\n  waiting out a spinner that gets removed rather than hidden.\n\nOmit `timeoutMs` and the wait uses the rest of the call's own budget (still\nbounded, never longer than the call).\n\nThe condition is polled **inside the page**, so one tool call watches for it\ninstead of a loop of calls and results. The poll uses `setTimeout` rather than\n`requestAnimationFrame` deliberately: rAF does not fire while a document is\nhidden, and a wait that silently never completes in a background tab would be a\nworse trap than a coarse poll.\n\n\n\n[3] troytse/dsh-plugin-subagent-roles — dsh-plugin-subagent-roles > Limitations\n- Tools registered into a child's own scope are not affected by a role's tool policy; the core applies restrictions to inherited tools only. The delegation runtime and some tool plugins register per agent, so a child can end up with a small number of tools beyond its allow list.\n- Hiding a tool removes its schema and any scope-aware prompt guidance. Prompt sections with static text stay in the child's prompt — which is what `childPromptTrim` removes, and why `tools` mode needs no maintenance while `full` mode matches section names that a future core release may rename (a renamed section stops being trimmed; nothing breaks).\n- A role persona replaces the deployment persona prefix for the child. The persona suffix, such as the working-directory line, is kept.\n- `respectModelSelection` prefers the policy a Session captured (the same durable projection the official delegation tool writes) and falls back to the live `subagent-model-selection` setting, which is what seeds a fresh Session. A change therefore applies to Sessions that have not captured a policy yet.\n- `childPromptTrim` applies to EVERY subagent assembly the host plane observes, not only to children this plugin started: the runtime records no role marker on a child, so `subagent` and counterpart rows benefit too. Tools registered in an agent's own scope (`subagent`, `list_agents`) are absent from the registry's global view, so their guidance is never trimmed — a child that really can call one keeps its instructions.\n- The delegation tool declares no `timeoutMs` unless you set one; an unbounded foreground delegation can outlive the conversation that started it. Bound long runs with `timeoutMs`, `maxDepth`, or the dispatch prompt.\n- The tool-call budget is enforced **reactively**: the call that crosses the limit is already in the session log, so the child is stopped before that call finishes rather than being prevented from starting it. The count itself is exact.\n- A remote transport that publishes no local child agent (`SubagentRun.localAgent` is undefined, as with an out-of-process provider) runs its child outside this process, so its `tool/call` events never reach the guard: the budget can neither count nor stop that child, and the notice cannot be delivered. The plugin warns at delegation time rather than reporting a role as guarded when it is not. In-process transports are unaffected.\n- `timeoutMs` and the budget are independent, and so are the ways they surface — but if a budget stop has already begun\n\n[4] artorias-zj/dsh-opencode-free-model — dsh-opencode-free-model > What it does\n| 🧹 **Tool history is repaired, not just renamed** | The free tier refuses a body that still carries tool vocabulary the shaped request does not declare, and a history written before the shaping is full of it. So the pass is a repair: an emptied `tool_calls: []` field is removed outright (upstream measured a 400 for exactly that array), a call to a tool this request never declared is dropped *together with the result paired to it* so no orphan `role: 'tool'` row is left dangling, an assistant row with nothing left to say goes with the calls it lost, and a `tool_choice` naming a tool the shaped body no longer serves is removed rather than asking the model for a tool it was never given. All three wire shapes are covered — `tool_calls` / `function_call`, `function_call` / `function_call_output`, and `tool_use` / `tool_result`. Toolless replays are untouched: a body that declared no tools of its own has no gate to satisfy, and a forwarding client's context is not this lane's to delete. |\n| ✂️ **A split tool name does not become a ghost tool** | Some gateways split `tool_calls[].function.name` across delta frames, and resolving each fragment on arrival folds half a name into a wrong or unknown tool — the harness then executes a ghost call, or reports a call to `deep` that no tool answers to. The name is buffered instead and resolved once, right before its first consumer needs it (the first argument delta, or the block close), so the deltas before that simply carry no name, which downstream consumers already tolerate. Both real shapes are handled: a server that repeats the complete name on every delta extends rather than double-concatenates, and one that genuinely splits it concatenates — a naive join turns three repeats of `read` into `readreadread`, and a naive replacement keeps only the last fragment of a split name. |\n| 🫀 **A keepalive cannot keep a dead turn alive** | A comment frame (`: ping`) is something SSE says to ignore, so it must not wind the idle clock either. When a per-read timer reset on every byte, a gateway pinging every 10-15s held a wedged, token-less turn open indefinitely: the request never timed out, it just held a connection until the gateway itself gave up. The clock is now a rolling deadline that only real content re-arms\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Looking for something that can bound a tool call which never declared a timeout, given that `ToolDefinition.timeoutMs` is optional and handled cooperatively rather than as a hard race.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2554
+ },
+ "generation": {
+  "text": "The `@argszero/cordis-plugin-tool-deadline-guard` plugin bounds tool calls that omit `ToolDefinition.timeoutMs` by enforcing a deadline on calls where nothing in the harness arms anything today [1]. It operates on the principle that a tool call is bounded exactly when its own definition specifies a timeout; if `timeoutMs` is omitted, the core enforcer (`@deepseek-ai/dsh-tool-call-timeout-policy`) returns early without arming a timer, signal, or diagnostic [1].\n\nIn contrast, the `dsh-plugin-subagent-roles` plugin explicitly states that the delegation tool declares no `timeoutMs` unless set, meaning an unbounded foreground delegation can outlive the conversation [3]. It enforces a tool-call budget reactively (stopping a call after it crosses the limit) but does not provide a mechanism to bound a call that lacks a defined timeout, as the budget and timeout are independent [3].\n\nThe `dsh-agent-browser` plugin handles waiting for page elements using a named condition (e.g., `selector`, `state`) rather than a fixed sleep, and if `timeoutMs` is omitted, it uses the rest of the call's own budget [2]. However, this plugin does not address the specific requirement of bounding a tool call that never declared a timeout in the context of the harness's cooperative tool",
+  "raw_text": "The `@argszero/cordis-plugin-tool-deadline-guard` plugin bounds tool calls that omit `ToolDefinition.timeoutMs` by enforcing a deadline on calls where nothing in the harness arms anything today [1]. It operates on the principle that a tool call is bounded exactly when its own definition specifies a timeout; if `timeoutMs` is omitted, the core enforcer (`@deepseek-ai/dsh-tool-call-timeout-policy`) returns early without arming a timer, signal, or diagnostic [1].\n\nIn contrast, the `dsh-plugin-subagent-roles` plugin explicitly states that the delegation tool declares no `timeoutMs` unless set, meaning an unbounded foreground delegation can outlive the conversation [3]. It enforces a tool-call budget reactively (stopping a call after it crosses the limit) but does not provide a mechanism to bound a call that lacks a defined timeout, as the budget and timeout are independent [3].\n\nThe `dsh-agent-browser` plugin handles waiting for page elements using a named condition (e.g., `selector`, `state`) rather than a fixed sleep, and if `timeoutMs` is omitted, it uses the rest of the call's own budget [2]. However, this plugin does not address the specific requirement of bounding a tool call that never declared a timeout in the context of the harness's cooperative tool",
+  "thinking": "",
+  "prompt_tokens": 2554,
+  "completion_tokens": 280,
+  "ttft_ms": 1256.7,
+  "generation_ms": 27609.16,
+  "decode_ms": 26352.46,
+  "tokens_per_sec": 10.63,
+  "tokens_per_sec_incl_prefill": 10.14,
+  "finish_reason": "length"
+ },
+ "answer": "The `@argszero/cordis-plugin-tool-deadline-guard` plugin bounds tool calls that omit `ToolDefinition.timeoutMs` by enforcing a deadline on calls where nothing in the harness arms anything today [1]. It operates on the principle that a tool call is bounded exactly when its own definition specifies a timeout; if `timeoutMs` is omitted, the core enforcer (`@deepseek-ai/dsh-tool-call-timeout-policy`) returns early without arming a timer, signal, or diagnostic [1].\n\nIn contrast, the `dsh-plugin-subagent-roles` plugin explicitly states that the delegation tool declares no `timeoutMs` unless set, meaning an unbounded foreground delegation can outlive the conversation [3]. It enforces a tool-call budget reactively (stopping a call after it crosses the limit) but does not provide a mechanism to bound a call that lacks a defined timeout, as the budget and timeout are independent [3].\n\nThe `dsh-agent-browser` plugin handles waiting for page elements using a named condition (e.g., `selector`, `state`) rather than a fixed sleep, and if `timeoutMs` is omitted, it uses the rest of the call's own budget [2]. However, this plugin does not address the specific requirement of bounding a tool call that never declared a timeout in the context of the harness's cooperative tool",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "argszero/cordis-plugin-tool-deadline-guard",
+   "chunk_id": "md_cap512-c248603201c948ea",
+   "heading_path": "@argszero/cordis-plugin-tool-deadline-guard",
+   "url": "https://github.com/argszero/cordis-plugin-tool-deadline-guard/blob/2ba9b629ffc3c3507058efe185d80e58bb21a42b/README.md#argszerocordis-plugin-tool-deadline-guard",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "guanhaisen/dsh-agent-browser",
+   "chunk_id": "md_cap512-f216d04fa999d8fb",
+   "heading_path": "dsh-agent-browser > Waiting for the page",
+   "url": "https://github.com/guanhaisen/dsh-agent-browser/blob/HEAD/README.md#waiting-for-the-page",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "troytse/dsh-plugin-subagent-roles",
+   "chunk_id": "md_cap512-c6b5b5039f1080c3",
+   "heading_path": "dsh-plugin-subagent-roles > Limitations",
+   "url": "https://github.com/troytse/dsh-plugin-subagent-roles/blob/HEAD/README.md#limitations",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "artorias-zj/dsh-opencode-free-model",
+   "chunk_id": "md_cap512-63ab6bb425442a4e",
+   "heading_path": "dsh-opencode-free-model > What it does",
+   "url": "https://github.com/artorias-zj/dsh-opencode-free-model/blob/abb954865eae916fa4bd360b12c3b65eee8250f3/README.md#what-it-does",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "argszero/cordis-plugin-tool-deadline-guard",
+    "chunk_id": "md_cap512-c248603201c948ea",
+    "heading_path": "@argszero/cordis-plugin-tool-deadline-guard",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/argszero/cordis-plugin-tool-deadline-guard/blob/2ba9b629ffc3c3507058efe185d80e58bb21a42b/README.md#argszerocordis-plugin-tool-deadline-guard"
+   },
+   {
+    "number": 3,
+    "repo": "troytse/dsh-plugin-subagent-roles",
+    "chunk_id": "md_cap512-c6b5b5039f1080c3",
+    "heading_path": "dsh-plugin-subagent-roles > Limitations",
+    "citation_status": "head_only",
+    "url": "https://github.com/troytse/dsh-plugin-subagent-roles/blob/HEAD/README.md#limitations"
+   },
+   {
+    "number": 2,
+    "repo": "guanhaisen/dsh-agent-browser",
+    "chunk_id": "md_cap512-f216d04fa999d8fb",
+    "heading_path": "dsh-agent-browser > Waiting for the page",
+    "citation_status": "head_only",
+    "url": "https://github.com/guanhaisen/dsh-agent-browser/blob/HEAD/README.md#waiting-for-the-page"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4
+  ],
+  "uncited_claims": [
+   "It operates on the principle that a tool call is bounded exactly when its own definition specifies a timeout;",
+   "However, this plugin does not address the specific requirement of bounding a tool call that never declared a timeout in the context of the harness's cooperative tool"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 77.606,
+  "evidence_ms": 87.97,
+  "generation_ms": 27609.16,
+  "ttft_ms": 1256.7,
+  "end_to_end_ms": 27774.74,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:43:11Z",
+   "generation_ms": 27615.27,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:43:11Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:43:11Z"
+ }
+}

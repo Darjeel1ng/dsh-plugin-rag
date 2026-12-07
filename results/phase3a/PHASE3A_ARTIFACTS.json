@@ -1,0 +1,682 @@
+{
+  "manifest_version": "phase3a-artifacts/v1",
+  "phase": "Phase 3A - dense retrieval implementation and benchmark",
+  "generated_at": "2026-12-04T11:38:09Z",
+  "contracts": {
+    "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "dataset_records": 24339,
+    "eval_version": "dsh-readme-eval/v2",
+    "qrels_dev_sha256": "1ba92e1d522db6f2f08202af1a2973288cc87df22b0cceddf16bfa7e6c498451",
+    "qrels_test_sha256": "b7243585c7c88299ac50aee25b55e7c135014520518099cda14c5ea10fb31152",
+    "chunk_config": "md_cap512",
+    "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae",
+    "note": "test split was never retrieved in Phase 3A; only dev was used for model selection, per configs/dense_experiments.json"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.4.4",
+    "torch": "2.13.0+cu130",
+    "torch_cuda": "13.0",
+    "transformers": "5.14.1",
+    "device": {
+      "torch": "2.13.0+cu130",
+      "torch_cuda_build": "13.0",
+      "cuda_available": true,
+      "torch_path": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.deps\\torch_cu130\\torch\\__init__.py",
+      "device_name": "NVIDIA GeForce RTX 5070",
+      "capability": "12.0",
+      "total_memory_gb": 12.79,
+      "multi_processor_count": 48
+    },
+    "torch_build_note": "workspace-local CUDA build at .deps/torch_cu130; the ambient interpreter ships torch+cpu"
+  },
+  "scripts": [
+    {
+      "path": "scripts/denselib.py",
+      "exists": true,
+      "bytes": 34336,
+      "sha256": "8431c3d94e9f375fdb72d93bdbc867dd7bcfe770d9103857d9c8ffcf19d8a4b2"
+    },
+    {
+      "path": "scripts/dense_metrics.py",
+      "exists": true,
+      "bytes": 8521,
+      "sha256": "c6f054f321bf812b17860fdfc4b9a438bccc846a481acb1aa290fef6f8a6187e"
+    },
+    {
+      "path": "scripts/build_dense_index.py",
+      "exists": true,
+      "bytes": 8621,
+      "sha256": "635bb39f7e1f3c37837f7fc4348cf656fdb8d83e679aed1a6f78ee72a5d4a79f"
+    },
+    {
+      "path": "scripts/benchmark_dense.py",
+      "exists": true,
+      "bytes": 7019,
+      "sha256": "b725ecaae7e64cedecd81f2c276bdbc6458d625a80b0a900450072c03832f750"
+    },
+    {
+      "path": "scripts/evaluate_dense.py",
+      "exists": true,
+      "bytes": 21894,
+      "sha256": "e8ea6066d53e7b672ce7e6f316f4d1c69581f8c073ae9117cf6d281dbc3b4c28"
+    },
+    {
+      "path": "scripts/compare_systems.py",
+      "exists": true,
+      "bytes": 19546,
+      "sha256": "7cf57361ad7215f1503cb6851b1fdcc2908f228557bcec8034fa267f03382b07"
+    },
+    {
+      "path": "scripts/enrich_queries.py",
+      "exists": true,
+      "bytes": 7132,
+      "sha256": "9581a46e017ed3ab3fe7f33b7c6bbc7155bf1a18d08e58122efdde92821d2992"
+    },
+    {
+      "path": "scripts/smoke_test_phase3a.py",
+      "exists": true,
+      "bytes": 12787,
+      "sha256": "53f2f24730f1159dc674a4f6835b80b27d21f5fb0cf2038fa2bd7514ce6e3c38"
+    },
+    {
+      "path": "scripts/make_phase3a_manifest.py",
+      "exists": true,
+      "bytes": 6680,
+      "sha256": "ec7e5a0e8e9763274bdf73cd313b03c38f2dedf36cb27f011298744ae061ee3b"
+    }
+  ],
+  "configs": [
+    {
+      "path": "configs/dense_models.json",
+      "exists": true,
+      "bytes": 7688,
+      "sha256": "4821554a7165c811e2d81b0947afbbb0f0a70bd2df8f5e239e335617cff5dfeb"
+    },
+    {
+      "path": "configs/dense_experiments.json",
+      "exists": true,
+      "bytes": 1961,
+      "sha256": "54f8cc52f9372ca49d36ccf503f583ec96ac4603a1a125cc17292857a6575d45"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "datasets/FROZEN_DATASET_MANIFEST.json",
+      "exists": true,
+      "bytes": 4694,
+      "sha256": "67de75c9e4f013acdb8373289e34e33e5f016429f9db3dcc867be3bfc6126a2c"
+    },
+    {
+      "path": "data/processed/tier_a_corpus.jsonl",
+      "exists": true,
+      "bytes": 311717830,
+      "sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c"
+    },
+    {
+      "path": "data/eval_reviewed/v2/EVAL_MANIFEST_V2.json",
+      "exists": true,
+      "bytes": 20261,
+      "sha256": "34df2aebc9fa8b43500237ff365bfdd259e79df3f559f9df6e74ff123e35be4a"
+    },
+    {
+      "path": "data/eval_reviewed/v2/eval_dev.jsonl",
+      "exists": true,
+      "bytes": 391991,
+      "sha256": "1ba92e1d522db6f2f08202af1a2973288cc87df22b0cceddf16bfa7e6c498451"
+    },
+    {
+      "path": "data/eval_reviewed/v2/V2_CHANGES.md",
+      "exists": true,
+      "bytes": 3514,
+      "sha256": "1839ddffc820d97fa97b1f0969cf3ed535cfcab2a4887f4e46faeceb070a660e"
+    },
+    {
+      "path": "data/chunks/md_cap512.jsonl.gz",
+      "exists": true,
+      "bytes": 130043801,
+      "sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd"
+    },
+    {
+      "path": "data/chunks/md_cap512.stats.json",
+      "exists": true,
+      "bytes": 844,
+      "sha256": "a40e0f29b0084c24011e972e74ccebf4732efa724ee91f093ee07de1e9fad155"
+    },
+    {
+      "path": "data/work/index/md_cap512.npz",
+      "exists": true,
+      "bytes": 65672468,
+      "sha256": "4d33f1b33758f480a55598a54096c9166360e8d38f310da510d7ed0c60b9155c"
+    },
+    {
+      "path": "data/work/index/md_cap512.meta.json",
+      "exists": true,
+      "bytes": 8987089,
+      "sha256": "02ee2046c121611c7cf6abefb7c29311280188696032052cb1a15a80932beb60"
+    }
+  ],
+  "models": {
+    "bge_small_en_v15": {
+      "hf_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "params_m": 33,
+      "embedding_dim": 384,
+      "max_seq_length": 512,
+      "native_max_seq_length": 512,
+      "pooling": "cls",
+      "normalize": true,
+      "dtype": "bfloat16",
+      "query_prefix": "Represent this sentence for searching relevant passages: ",
+      "doc_prefix": "",
+      "license": "MIT",
+      "embeddings": {
+        "dir": "data/dense/embeddings/bge_small_en_v15",
+        "chunks": 239037,
+        "shards": 48,
+        "shard_size": 5000,
+        "n_tokens": 87935933,
+        "truncation": {
+          "max_length": 512,
+          "truncated_chunks": 29433,
+          "truncated_rate": 0.123132,
+          "record_file": "truncated_chunks.jsonl",
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "embedding_bytes_fp16": 183580416,
+        "timing": {
+          "wall_seconds_this_run": 393.5,
+          "shards_written": 48,
+          "shards_reused": 0
+        },
+        "gpu_peak": {
+          "peak_allocated_mb": 249.0,
+          "peak_reserved_mb": 1224.7
+        },
+        "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae"
+      },
+      "index": {
+        "npy": "data/dense/index/bge_small_en_v15.npy",
+        "meta": "data/dense/index/bge_small_en_v15.meta.json",
+        "bytes": 183580544,
+        "sha256": "b5c8ace9c1a4101b7b3ba287fd3c9d5b121b631f9b7550bdbb7ea581204edf07",
+        "n_docs": 239037,
+        "dim": 384,
+        "dtype": "float16",
+        "metric": "cosine (vectors L2-normalized at encode time)",
+        "index_type": "exact brute-force (no ANN)",
+        "chunk_ids_sha256": "208a5fd3f5bc78124a1c5f6348901d2a7aa085bb1204bc9c5ee779f5decbcd94",
+        "build_seconds": 5.79
+      }
+    },
+    "bge_m3": {
+      "hf_id": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "params_m": 568,
+      "embedding_dim": 1024,
+      "max_seq_length": 1024,
+      "native_max_seq_length": 8192,
+      "pooling": "cls",
+      "normalize": true,
+      "dtype": "bfloat16",
+      "query_prefix": "",
+      "doc_prefix": "",
+      "license": "MIT",
+      "embeddings": {
+        "dir": "data/dense/embeddings/bge_m3",
+        "chunks": 239037,
+        "shards": 48,
+        "shard_size": 5000,
+        "n_tokens": 83348516,
+        "truncation": {
+          "max_length": 1024,
+          "truncated_chunks": 0,
+          "truncated_rate": 0.0,
+          "record_file": null,
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "embedding_bytes_fp16": 489547776,
+        "timing": {
+          "wall_seconds_this_run": 1499.55,
+          "shards_written": 48,
+          "shards_reused": 0
+        },
+        "gpu_peak": {
+          "peak_allocated_mb": 1463.4,
+          "peak_reserved_mb": 6195.0
+        },
+        "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae"
+      },
+      "index": {
+        "npy": "data/dense/index/bge_m3.npy",
+        "meta": "data/dense/index/bge_m3.meta.json",
+        "bytes": 489547904,
+        "sha256": "6057d190d8ce21179951937b0659c4ef357b0a2e2c9050437b4532d1630b636e",
+        "n_docs": 239037,
+        "dim": 1024,
+        "dtype": "float16",
+        "metric": "cosine (vectors L2-normalized at encode time)",
+        "index_type": "exact brute-force (no ANN)",
+        "chunk_ids_sha256": "208a5fd3f5bc78124a1c5f6348901d2a7aa085bb1204bc9c5ee779f5decbcd94",
+        "build_seconds": 6.29
+      }
+    },
+    "qwen3_emb_06b": {
+      "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "params_m": 595,
+      "embedding_dim": 1024,
+      "max_seq_length": 2048,
+      "native_max_seq_length": 32768,
+      "pooling": "lasttoken",
+      "normalize": true,
+      "dtype": "bfloat16",
+      "query_prefix": "Instruct: Given a plugin requirement or a documentation question, retrieve README passages that satisfy it\nQuery: ",
+      "doc_prefix": "",
+      "license": "Apache-2.0",
+      "embeddings": {
+        "dir": "data/dense/embeddings/qwen3_emb_06b",
+        "chunks": 239037,
+        "shards": 48,
+        "shard_size": 5000,
+        "n_tokens": 73331745,
+        "truncation": {
+          "max_length": 2048,
+          "truncated_chunks": 0,
+          "truncated_rate": 0.0,
+          "record_file": null,
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "embedding_bytes_fp16": 489547776,
+        "timing": {
+          "wall_seconds_this_run": 3183.65,
+          "shards_written": 48,
+          "shards_reused": 0
+        },
+        "gpu_peak": {
+          "peak_allocated_mb": 3239.5,
+          "peak_reserved_mb": 6652.2
+        },
+        "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae"
+      },
+      "index": {
+        "npy": "data/dense/index/qwen3_emb_06b.npy",
+        "meta": "data/dense/index/qwen3_emb_06b.meta.json",
+        "bytes": 489547904,
+        "sha256": "e47c37611b58e9abd921601df78cee51103ac446e5557fc9d5ea6028da6d7195",
+        "n_docs": 239037,
+        "dim": 1024,
+        "dtype": "float16",
+        "metric": "cosine (vectors L2-normalized at encode time)",
+        "index_type": "exact brute-force (no ANN)",
+        "chunk_ids_sha256": "208a5fd3f5bc78124a1c5f6348901d2a7aa085bb1204bc9c5ee779f5decbcd94",
+        "build_seconds": 5.73
+      }
+    },
+    "bge_small_en_v15_hctx": {
+      "hf_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "params_m": 33,
+      "embedding_dim": 384,
+      "max_seq_length": 512,
+      "native_max_seq_length": 512,
+      "pooling": "cls",
+      "normalize": true,
+      "dtype": "bfloat16",
+      "query_prefix": "Represent this sentence for searching relevant passages: ",
+      "doc_prefix": "",
+      "license": "MIT",
+      "embeddings": {
+        "dir": "data/dense/embeddings/bge_small_en_v15_hctx",
+        "chunks": 239037,
+        "shards": 48,
+        "shard_size": 5000,
+        "n_tokens": 91893145,
+        "truncation": {
+          "max_length": 512,
+          "truncated_chunks": 40472,
+          "truncated_rate": 0.169313,
+          "record_file": "truncated_chunks.jsonl",
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "embedding_bytes_fp16": 183580416,
+        "timing": {
+          "wall_seconds_this_run": 593.53,
+          "shards_written": 48,
+          "shards_reused": 0
+        },
+        "gpu_peak": {
+          "peak_allocated_mb": 249.0,
+          "peak_reserved_mb": 1222.6
+        },
+        "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae"
+      },
+      "index": {
+        "npy": "data/dense/index/bge_small_en_v15_hctx.npy",
+        "meta": "data/dense/index/bge_small_en_v15_hctx.meta.json",
+        "bytes": 183580544,
+        "sha256": "5e385b70d7851d8d0e46173cbaab80a08325d468ef3bc8e648301e0c60cedc96",
+        "n_docs": 239037,
+        "dim": 384,
+        "dtype": "float16",
+        "metric": "cosine (vectors L2-normalized at encode time)",
+        "index_type": "exact brute-force (no ANN)",
+        "chunk_ids_sha256": "208a5fd3f5bc78124a1c5f6348901d2a7aa085bb1204bc9c5ee779f5decbcd94",
+        "build_seconds": 4.91
+      }
+    },
+    "bge_m3_hctx": {
+      "hf_id": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "params_m": 568,
+      "embedding_dim": 1024,
+      "max_seq_length": 1024,
+      "native_max_seq_length": 8192,
+      "pooling": "cls",
+      "normalize": true,
+      "dtype": "bfloat16",
+      "query_prefix": "",
+      "doc_prefix": "",
+      "license": "MIT",
+      "embeddings": {
+        "dir": "data/dense/embeddings/bge_m3_hctx",
+        "chunks": 239037,
+        "shards": 48,
+        "shard_size": 5000,
+        "n_tokens": 87302467,
+        "truncation": {
+          "max_length": 1024,
+          "truncated_chunks": 0,
+          "truncated_rate": 0.0,
+          "record_file": null,
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "embedding_bytes_fp16": 489547776,
+        "timing": {
+          "wall_seconds_this_run": 1585.18,
+          "shards_written": 48,
+          "shards_reused": 0
+        },
+        "gpu_peak": {
+          "peak_allocated_mb": 1468.4,
+          "peak_reserved_mb": 6016.7
+        },
+        "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae"
+      },
+      "index": {
+        "npy": "data/dense/index/bge_m3_hctx.npy",
+        "meta": "data/dense/index/bge_m3_hctx.meta.json",
+        "bytes": 489547904,
+        "sha256": "893aa71e4e63e837c4767e22070264e18d3a7cea93bf6631cadf2bbe9e8e1652",
+        "n_docs": 239037,
+        "dim": 1024,
+        "dtype": "float16",
+        "metric": "cosine (vectors L2-normalized at encode time)",
+        "index_type": "exact brute-force (no ANN)",
+        "chunk_ids_sha256": "208a5fd3f5bc78124a1c5f6348901d2a7aa085bb1204bc9c5ee779f5decbcd94",
+        "build_seconds": 5.52
+      }
+    },
+    "qwen3_emb_06b_hctx": {
+      "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "params_m": 595,
+      "embedding_dim": 1024,
+      "max_seq_length": 2048,
+      "native_max_seq_length": 32768,
+      "pooling": "lasttoken",
+      "normalize": true,
+      "dtype": "bfloat16",
+      "query_prefix": "Instruct: Given a plugin requirement or a documentation question, retrieve README passages that satisfy it\nQuery: ",
+      "doc_prefix": "",
+      "license": "Apache-2.0",
+      "embeddings": {
+        "dir": "data/dense/embeddings/qwen3_emb_06b_hctx",
+        "chunks": 239037,
+        "shards": 48,
+        "shard_size": 5000,
+        "n_tokens": 77086379,
+        "truncation": {
+          "max_length": 2048,
+          "truncated_chunks": 0,
+          "truncated_rate": 0.0,
+          "record_file": null,
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "embedding_bytes_fp16": 489547776,
+        "timing": {
+          "wall_seconds_this_run": 2842.36,
+          "shards_written": 48,
+          "shards_reused": 0
+        },
+        "gpu_peak": {
+          "peak_allocated_mb": 3321.8,
+          "peak_reserved_mb": 8764.0
+        },
+        "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae"
+      },
+      "index": {
+        "npy": "data/dense/index/qwen3_emb_06b_hctx.npy",
+        "meta": "data/dense/index/qwen3_emb_06b_hctx.meta.json",
+        "bytes": 489547904,
+        "sha256": "4262f66635eec3466d31e00f261ddf5241157d05ef40716f1ff976e7980df0dd",
+        "n_docs": 239037,
+        "dim": 1024,
+        "dtype": "float16",
+        "metric": "cosine (vectors L2-normalized at encode time)",
+        "index_type": "exact brute-force (no ANN)",
+        "chunk_ids_sha256": "208a5fd3f5bc78124a1c5f6348901d2a7aa085bb1204bc9c5ee779f5decbcd94",
+        "build_seconds": 4.98
+      }
+    }
+  },
+  "results": [
+    {
+      "path": "results/phase3a/PHASE3A_ARTIFACTS.json",
+      "bytes": 24251,
+      "sha256": "8468a165c3b277d638f5ef7a2543f8f36892e6df613373c567cd8f25173a2ef3"
+    },
+    {
+      "path": "results/phase3a/bm25_md_cap512_dev_v2.json",
+      "bytes": 23375,
+      "sha256": "e68ed6276c482dc6e4ca75660b08febfd38a84ea1b03be48a4ed02efa4d441da"
+    },
+    {
+      "path": "results/phase3a/bm25_md_cap512_dev_v2__phase2evaluator.json",
+      "bytes": 4608,
+      "sha256": "77132cd5b06b309fe6e59a4a5fdbced644151e4e41815d8d5c7f9d32ff8d8309"
+    },
+    {
+      "path": "results/phase3a/bm25_md_cap512_dev_v2_per_query.jsonl",
+      "bytes": 11919554,
+      "sha256": "a553dbe9aee6b26518280c74a56fc770cbdc9a7d120885c2e77dca03397af3da"
+    },
+    {
+      "path": "results/phase3a/dense_benchmark.json",
+      "bytes": 10085,
+      "sha256": "2e3026973eaf6c14bce17665019b29d0dda50793a8cbeca52fb9fc41023e6310"
+    },
+    {
+      "path": "results/phase3a/dense_bge_m3_dev_v2.json",
+      "bytes": 24152,
+      "sha256": "eef0398fb19df9288d91053b43aca450ee8b531a064a8ee05bce51f051223fcc"
+    },
+    {
+      "path": "results/phase3a/dense_bge_m3_dev_v2_per_query.jsonl",
+      "bytes": 13677488,
+      "sha256": "389f9027efca68d8b5f9c50188fa1335326fdef57a93ad88e712e15ff49456b0"
+    },
+    {
+      "path": "results/phase3a/dense_bge_m3_hctx_dev_v2.json",
+      "bytes": 24185,
+      "sha256": "1977795ce79d328de4b5886b082c7ad431bc456e6d26cb712282e1042aa9eb70"
+    },
+    {
+      "path": "results/phase3a/dense_bge_m3_hctx_dev_v2_per_query.jsonl",
+      "bytes": 13736449,
+      "sha256": "4bac594705825541e54c31520c75b077d08580d55a2bbf8af90ee2752c2a2c13"
+    },
+    {
+      "path": "results/phase3a/dense_bge_small_en_v15_dev_v2.json",
+      "bytes": 24272,
+      "sha256": "d1cf656b8bc467cfccb8ec02c7806d1308b49f3aa1dc7e82a2610df0ab3ffa2a"
+    },
+    {
+      "path": "results/phase3a/dense_bge_small_en_v15_dev_v2_per_query.jsonl",
+      "bytes": 12365087,
+      "sha256": "da3276fc7b6174e6edc5ab409ba7033b45f64ceb04c30396598250a86a373d7d"
+    },
+    {
+      "path": "results/phase3a/dense_bge_small_en_v15_hctx_dev_v2.json",
+      "bytes": 24295,
+      "sha256": "c356ab9074e26d0e481ade336201b234e182a5775bb22895b5780b51f256b9e3"
+    },
+    {
+      "path": "results/phase3a/dense_bge_small_en_v15_hctx_dev_v2_per_query.jsonl",
+      "bytes": 12608390,
+      "sha256": "279c39b865f90e7c9433cdbef64266d3940b54adc7870e8490f3e2c9f9e62b1e"
+    },
+    {
+      "path": "results/phase3a/dense_build_report.json",
+      "bytes": 16462,
+      "sha256": "daf03e2a29f088b055126e378e142c703f4e0df7104a1b3412fc26fd8756812c"
+    },
+    {
+      "path": "results/phase3a/dense_error_analysis.json",
+      "bytes": 185092,
+      "sha256": "f3523df89d2cabf79ef8b6345dc2275e901458dbce37ce34b0991608cf6ad8e5"
+    },
+    {
+      "path": "results/phase3a/dense_qwen3_emb_06b_dev_v2.json",
+      "bytes": 24302,
+      "sha256": "f2613667be3e872f18882f7ff644d4f5dcf266f6721156978bfb8670f94e6665"
+    },
+    {
+      "path": "results/phase3a/dense_qwen3_emb_06b_dev_v2_per_query.jsonl",
+      "bytes": 13477249,
+      "sha256": "80c0dbfe2684468eacfcc6723c8101ad7ee6068efe09f13c65367507025da72c"
+    },
+    {
+      "path": "results/phase3a/dense_qwen3_emb_06b_hctx_dev_v2.json",
+      "bytes": 24332,
+      "sha256": "c7b046558a7c6ec8328c782d7cd0375aeef866a0cb48d11aef6b8cc67d609006"
+    },
+    {
+      "path": "results/phase3a/dense_qwen3_emb_06b_hctx_dev_v2_per_query.jsonl",
+      "bytes": 13337225,
+      "sha256": "4e1f1bfdc5911e0c99a02b20370398387aafc48a64d44644f0b2489f89e43fff"
+    },
+    {
+      "path": "results/phase3a/diagnose_bge_m3.json",
+      "bytes": 4422,
+      "sha256": "bcecc85a04f185c743386fb1f75c14de5b7920c95b0744f4276446cdaa8a22e1"
+    },
+    {
+      "path": "results/phase3a/diagnose_qwen3_emb_06b_hctx.json",
+      "bytes": 4436,
+      "sha256": "22048c7eda1b363a23d670b90dac6a84f6bdfd62fdc987835f1b13b02f94897a"
+    },
+    {
+      "path": "results/phase3a/error_cases.json",
+      "bytes": 228231,
+      "sha256": "f2d4341e8dc87f70ab8ca1b2b816f007c312099f539028d033b96c44071bc95d"
+    },
+    {
+      "path": "results/phase3a/phase3a_smoke_test.json",
+      "bytes": 3568,
+      "sha256": "9b75f7f0b87e8227a7ed77d25b987754bda35d7bdbd233f1128105a42d0457fa"
+    },
+    {
+      "path": "results/phase3a/phase3a_tables.json",
+      "bytes": 506269,
+      "sha256": "28cb5bbc8645d35dd836d3cf2c3a7d8ed5a1c5cf3102679115ce3b56d962a769"
+    },
+    {
+      "path": "results/phase3a/phase3a_tables.md",
+      "bytes": 20609,
+      "sha256": "c6888e7b0b2eb5002b1499ee88e31e89ec59701465fa0318def96f68bbbe01b7"
+    },
+    {
+      "path": "results/phase3a/phase3c_unjudged_candidates.jsonl",
+      "bytes": 2546896,
+      "sha256": "987b9537a267ac746fddbcf5082b2c5ab73c0068938c3c0e8cc507a1cb859791"
+    },
+    {
+      "path": "results/phase3a/sibling_analysis.json",
+      "bytes": 2330,
+      "sha256": "004eeb04eebaead5d663dae41e5e401aee7850f40e6e8c67e6119f5670e19ab7"
+    },
+    {
+      "path": "data/dense/query_features_dev_v2.jsonl",
+      "bytes": 102374,
+      "sha256": "9ab7cd5e7840a515fa7dbbf3d732f490c3f76228f5709ad16f9111458a25ab23"
+    }
+  ],
+  "reports": [
+    {
+      "path": "reports/DENSE_BENCHMARK.md",
+      "bytes": 25502,
+      "sha256": "71251ae793058a50837790f469df6a88df9745f4418b7ae717fdecd15e9bd485"
+    },
+    {
+      "path": "reports/DENSE_ERROR_ANALYSIS.md",
+      "bytes": 18003,
+      "sha256": "50e5946207c29f914436fc11b7d025114af5d05b29b0e6383226aa47096708ad"
+    },
+    {
+      "path": "reports/ERROR_ANALYSIS.md",
+      "bytes": 3512,
+      "sha256": "f6dbfb24ed8a138d5aa124df09b4e587c4239295bbb54ff2509c55d3e3eacc33"
+    },
+    {
+      "path": "reports/EVAL_AUDIT_REPORT.md",
+      "bytes": 37471,
+      "sha256": "f04e43d3428da82511c596d14c3c4d752cb0009338f914a18fc6b941ecfc2eb6"
+    },
+    {
+      "path": "reports/EVAL_DECISION_LIST.md",
+      "bytes": 152516,
+      "sha256": "bc5db713dfc3c68e4d6ebad395e96a36bc47c6d5017cff0f0d8f6f1639657317"
+    },
+    {
+      "path": "reports/EVAL_FULL_REVIEW.md",
+      "bytes": 519515,
+      "sha256": "14d6531b79c02cebcb39f62e2ad0d88a77db5d88086b4318a586027e6df89def"
+    },
+    {
+      "path": "reports/INSPECTION_REPORT.md",
+      "bytes": 13441,
+      "sha256": "9970c1585e07defe907828b0ad8985aa5abda9ba5b1efed79e50e238e16f33dd"
+    },
+    {
+      "path": "reports/PHASE2_REPORT.md",
+      "bytes": 17619,
+      "sha256": "f91fde1f30508cd6f4921ec0be6632996e5ed9d824cef9ac6804a5ba89b5170b"
+    },
+    {
+      "path": "reports/PHASE3A_REPORT.md",
+      "bytes": 25327,
+      "sha256": "531d5b458e6af93853114c83a3d67cb15b379dd9671c489991b62e9103317575"
+    },
+    {
+      "path": "reports/PHASE3_EVALUATION_PROTOCOL.md",
+      "bytes": 14146,
+      "sha256": "b53f4dedbecd069570d2da98ea3128301f295669145ac1e2fe16159b2c4e54e4"
+    },
+    {
+      "path": "reports/RESULTS_TABLES.md",
+      "bytes": 2513,
+      "sha256": "4183c014fbb60a268e3358f91179adeff699c835de5259f45b767ca8cb9bf11c"
+    },
+    {
+      "path": "reports/eval_sample_for_human_review.md",
+      "bytes": 31067,
+      "sha256": "4e888649012e684be5526c08bacbca6da04b6e694b1773637332ab4b2bf28881"
+    },
+    {
+      "path": "reports/inspection_stats.json",
+      "bytes": 7654,
+      "sha256": "2bb62f6aff83f493746e841cf17036453955de3dfc25d6fc09a2c2f27b0389f0"
+    }
+  ]
+}

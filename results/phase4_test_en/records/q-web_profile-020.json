@@ -1,0 +1,494 @@
+{
+ "question_id": "q-web_profile-020",
+ "task_type": null,
+ "subtype": null,
+ "question": "What is node scripts/build.mjs for versus scripts/build-node.mjs, and do I have to restart dsh web after touching anything under server/*.py?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 84.633,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.527,
+    "encode_ms": 0.0,
+    "search_ms": 11.069
+   },
+   "dense": {
+    "retrieve_ms": 71.439,
+    "encode_ms": 50.277,
+    "search_ms": 21.458
+   },
+   "fusion_ms": 0.503,
+   "evidence_ms": 0.205,
+   "total_ms": 84.541
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "lucagiftzek/dsh-artifacts",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f8e0aec1614af73c",
+     "md_cap512-b42d7283def66756"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "wefio/dsh-engineering-services",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8f6ddd00c74cdc0d"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "burning-frappuccino/dsh-turbo",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-063619da447c75e3"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "96274zxc/vscode-pet",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-30d70d3d9f84afd5"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Ansellwan/DeepSeekHarness-Session-Delete",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-941196f0116cf941"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "RaditPasya/dsh-web-git-sidebar",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-db782436077fbe90"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "IRdotAI/dsh-studio",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-308bfaea53c4c5b6"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "18518182595-cell/dsh-arknights-splash",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ce67d6e503c0b08d"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "bill9109/dsh-101",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-161efd5eda278c91",
+     "md_cap512-c9285f8cd56ff18b"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "2002XiaoYu/dsh-session-diff",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-90813143e32ba0d1"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "lucagiftzek/dsh-artifacts",
+   "chunk_id": "md_cap512-f8e0aec1614af73c",
+   "heading_path": "dsh-artifacts 2 > Install / operate",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lucagiftzek/dsh-artifacts/blob/HEAD/README.md#install-operate",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e9c5369e46657c01f93e28a9b47cb424577b4934d4525218e2d2326fb275ae7c",
+   "readme_path": "README.md",
+   "quote": "## Install / operate\n\n- Client: node scripts/build.mjs (ESBUILD_MAIN=<sibling esbuild>); hot-reloaded by the GUI.\n- Node half (template engine + agent tools): node scripts/build-node.mjs (src/*.ts → lib/, committed); type check with tsc -p tsconfig.json. Loads at the next dsh web start.\n- Server: your DSH reverse proxy imports server/artifacts_server.py (falls back to its legacy\n  /report/ handlers if the import fails) and spawns the indexer.\n  Changes to server/*.py need restart that proxy (seconds; dsh-web\n  is untouched). artifact-kit and bridge.js are reloaded on change automatically.\n- Libraries: scripts/vendor.sh (vendor/ is git-ignored).\n- Tests: node test/run.mjs (client SSR smoke, server/indexer unit tests, kit tests, template engine, agent tools on a mock host, parity with the Python reference engine).\n\nSecurity: same auth as the GUI (your login proxy, for example a forward-auth gate, plus the dsh cookie/token); closed extension\nallowlist; dotfiles and .artifacts/ never served; API writes require a custom\nheader (forces a CORS preflight that is never answered). Artifacts are same-origin\nwith the GUI by design: they are written by your own agents.\n\nMIT © Loukas \"Luca\" Tzekos\n\n## More plugins by the same author\n\nAll of them are open source and run on DeepSeek Harness 0.2.x (several on 0.1.5 too).\n\n",
+   "full_chars": 1327,
+   "sent_chars": 1327,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "wefio/dsh-engineering-services",
+   "chunk_id": "md_cap512-8f6ddd00c74cdc0d",
+   "heading_path": "dsh-engineering-services > Install",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wefio/dsh-engineering-services/blob/HEAD/README.md#install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7a77079cfd05347e2b5359ade404be57302a4cde663998e33bff82b15bf7d1ff",
+   "readme_path": "README.md",
+   "quote": "## Install\n\n```bash\n# from a local checkout (dev iteration)\ncd dsh-engineering-services-dsh\nnpm i -D typescript      # dev typecheck/build tooling (typescript)\nnpm run build            # scripts/build.mjs → tsc emits lib/ + copies vendored dap assets\ndsh plugin --profile web add link:$PWD\n# restart dsh web + hard refresh, then in a new session:\n#   lsp_diagnostics on a .ts/.js/.py file\n#   task list / task run name=...\n#   debug launch program=... (needs debugpy / js-debug runtimes, see below)\n```\n\n> Build tooling note: this package uses a **plain Node ESM build** (`scripts/build.mjs` →\n> `tsc` + copy vendored `dap/js-debug`/`dap/debugpy` into `lib/`). There is **no tsdown/bundler**.\n> For tsserver to work, the workspace must resolve a `typescript@5` with `lib/tsserver.js`;\n> see the runbook skill (section *tsserver 的标准修法*).\n\nThe plugin's node half registers the tools through the `tools` registry and the IDE-tooling\nguidance section through the system-prompt registry (both probed at runtime, mirroring dsh-genui).\n\n",
+   "full_chars": 1030,
+   "sent_chars": 1030,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "burning-frappuccino/dsh-turbo",
+   "chunk_id": "md_cap512-063619da447c75e3",
+   "heading_path": "DSH OVERDRIVE > Install > 4. Updating to a new version (the common case)",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/burning-frappuccino/dsh-turbo/blob/e47d8b787544fff5dcea65beb53f21bed4348fb1/README.md#4-updating-to-a-new-version-the-common-case",
+   "citation_status": "pinned_commit",
+   "commit_sha": "e47d8b787544fff5dcea65beb53f21bed4348fb1",
+   "readme_sha256": "7db3f19c31effde37938c21054920b08e1283cbfebbdae49c80a32ad59c507ac",
+   "readme_path": "README.md",
+   "quote": "### 4. Updating to a new version (the common case)\n\nA version update is install + restart, in that order, and nothing else:\n\n```powershell\npowershell -NoProfile -ExecutionPolicy Bypass -File scripts/install.ps1 -Profile desktop\n# then restart DeepSeek Harness\n```\n\nWhy the restart is not optional: a running process holds the module it imported\nonce (Cordis/Node cache by resolved path), so new `lib/` behaviour cannot take\neffect in place. Versions through 0.2.1 could also deactivate when a new patch\nintroduced an unknown config key; the current source warns and ignores future\nkeys, but a process already running the older module still needs one restart.\n`install.ps1` reports when the row is not active and asks for that restart.\n\nPractical rules:\n\n- bump `version` in `package.json` **and** `src/version.ts` together\n  (`node scripts/build.mjs --check` enforces it);\n- run `node scripts/build.mjs` before installing, so `lib/` matches `src/`;\n- after the restart, `Invoke-RestMethod http://127.0.0.1:19387/api/dsh-turbo/health`\n  must report the new `version`.\n\n",
+   "full_chars": 1068,
+   "sent_chars": 1068,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "96274zxc/vscode-pet",
+   "chunk_id": "md_cap512-30d70d3d9f84afd5",
+   "heading_path": "Blobby — VS Code Pet for DSH > Install in a DSH profile",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/96274zxc/vscode-pet/blob/8955827284e86dfedcdc5cc601dea392aeca41ce/README.md#install-in-a-dsh-profile",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8955827284e86dfedcdc5cc601dea392aeca41ce",
+   "readme_sha256": "9c408ed9d84e843a88bdd1e37cfbed97a6f942b94a16f02042a25dcc1d92f7f9",
+   "readme_path": "README.md",
+   "quote": "## Install in a DSH profile\n\nFrom the public npm package (after release):\n\n```bash\ndsh plugin --profile web add vscode-pet\n```\n\nSource install from the public repository (always available):\n\n```bash\ndsh plugin --profile web add github:96274zxc/vscode-pet\n```\n\nFor the Electron desktop app, use **Plugins → Add plugin → `vscode-pet`**, or the same CLI with\n`--profile desktop` where the CLI is allowed to manage that profile.\n\nFor development from this checkout, link the package into a profile:\n\n```powershell\n$node = \"$env:USERPROFILE\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe\"\n$pnpm = \"$env:USERPROFILE\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\pnpm\\bin\\pnpm.mjs\"\n$profile = \"$env:USERPROFILE\\.dsh\\profiles\\desktop\"\n& $node $pnpm --dir $profile add \"vscode-pet@link:C:/path/to/vscode-pet\"\n```\n\nThen add `vscode-pet` to the profile's `dsh.profile.bundles` (or enable it in Plugins). Reload the\npage; if the Electron app does not recompose the loader live, restart it. To uninstall, remove the\ndependency and the bundle selection.\n\n## Build and test\n\n```powershell\nnode scripts/fetch-assets.mjs   # re-download the pinned VS Code assets\nnode scripts/build.mjs          # validate dimensions and build client.js\nnode --test test/*.test.mjs\n```\n\n`client.js` is generated. Edit files under `src/` and rebuild; do not edit `client.js` directly.\nAssets are embedded as PNG data URLs so the plugin works under both `http://` and the desktop\n`dsh-app://` scheme without cross-origin canvas issues. The test suite also compiles and runs the\nWindows desktop helper's deterministic self-test (`desktop/blobby-desktop.ps1 -SelfTest`); the\nhelper is a local PowerShell/.NET WPF process that the host half starts only in the Windows desktop\napp.\n\n",
+   "full_chars": 1770,
+   "sent_chars": 1770,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Ansellwan/DeepSeekHarness-Session-Delete",
+   "chunk_id": "md_cap512-941196f0116cf941",
+   "heading_path": "DeepSeekHarness Session Delete / DSH 删除会话 > English > FAQ",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Ansellwan/DeepSeekHarness-Session-Delete/blob/505f05b988898a93c481d10d68683b5fa47e66a4/README.md#faq",
+   "citation_status": "pinned_commit",
+   "commit_sha": "505f05b988898a93c481d10d68683b5fa47e66a4",
+   "readme_sha256": "1470b0a7b9d7e3c890b30f1232217cd68adbfdad533700d3aa850c43a89abc90",
+   "readme_path": "README.md",
+   "quote": "### FAQ\n\n- **Can I get a deleted session back?** No. There is no undo.\n- **Can I delete a session that is replying right now?** No — the action is blocked until it stops, and it tells you why.\n- **It said \"hidden for now\" — what does that mean?** That DSH build does not allow a full removal, so the plugin hid the session instead of lying to you. The row disappears for good after you restart DSH.\n- **What if I delete the session I am looking at?** It works; the window is simply empty until you open another session.\n- **Can it damage another conversation?** No. Only files belonging to that one session are touched.\n- **Do I have to restart after deleting?** No.\n- **Does it talk to the internet?** No network calls, no telemetry.\n\n### Permissions & privacy\n\n- Opens one **local-only** HTTP route inside your own DSH process, behind DSH's own connection trust check — outside connections cannot reach it.\n- Deletes only that one session's own files: `~/.dsh/sessions/…`, `~/.dsh/storages/session_projcache/…`, and its spilled-output folder inside the temp directory.\n- No network calls, no telemetry, no external services.\n\n### Compatibility\n\n| | |\n|---|---|\n| DeepSeek Harness | desktop `0.2.0-rc.2` — the tested target |\n| Profile | **desktop: tested and supported.** Web-surface profiles (browser-form `dsh web`): expected to work (only web-surface APIs are used, no desktop-only calls) but **not separately tested — try at your own risk and report back** |\n| Node | ≥ 18 (ships with the DSH runtime) |\n| Capability class | 界面与体验 (UI & experience) |\n\n",
+   "full_chars": 1558,
+   "sent_chars": 1558,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 12,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 12,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1780,
+  "prompt_tokens": 2464,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-db782436077fbe90",
+   "repo": "RaditPasya/dsh-web-git-sidebar",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-308bfaea53c4c5b6",
+   "repo": "IRdotAI/dsh-studio",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ce67d6e503c0b08d",
+   "repo": "18518182595-cell/dsh-arknights-splash",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-161efd5eda278c91",
+   "repo": "bill9109/dsh-101",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-90813143e32ba0d1",
+   "repo": "2002XiaoYu/dsh-session-diff",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b42d7283def66756",
+   "repo": "lucagiftzek/dsh-artifacts",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c9285f8cd56ff18b",
+   "repo": "bill9109/dsh-101",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] lucagiftzek/dsh-artifacts — dsh-artifacts 2 > Install / operate\n## Install / operate\n\n- Client: node scripts/build.mjs (ESBUILD_MAIN=<sibling esbuild>); hot-reloaded by the GUI.\n- Node half (template engine + agent tools): node scripts/build-node.mjs (src/*.ts → lib/, committed); type check with tsc -p tsconfig.json. Loads at the next dsh web start.\n- Server: your DSH reverse proxy imports server/artifacts_server.py (falls back to its legacy\n  /report/ handlers if the import fails) and spawns the indexer.\n  Changes to server/*.py need restart that proxy (seconds; dsh-web\n  is untouched). artifact-kit and bridge.js are reloaded on change automatically.\n- Libraries: scripts/vendor.sh (vendor/ is git-ignored).\n- Tests: node test/run.mjs (client SSR smoke, server/indexer unit tests, kit tests, template engine, agent tools on a mock host, parity with the Python reference engine).\n\nSecurity: same auth as the GUI (your login proxy, for example a forward-auth gate, plus the dsh cookie/token); closed extension\nallowlist; dotfiles and .artifacts/ never served; API writes require a custom\nheader (forces a CORS preflight that is never answered). Artifacts are same-origin\nwith the GUI by design: they are written by your own agents.\n\nMIT © Loukas \"Luca\" Tzekos\n\n## More plugins by the same author\n\nAll of them are open source and run on DeepSeek Harness 0.2.x (several on 0.1.5 too).\n\n\n\n[2] wefio/dsh-engineering-services — dsh-engineering-services > Install\n## Install\n\n```bash\n# from a local checkout (dev iteration)\ncd dsh-engineering-services-dsh\nnpm i -D typescript      # dev typecheck/build tooling (typescript)\nnpm run build            # scripts/build.mjs → tsc emits lib/ + copies vendored dap assets\ndsh plugin --profile web add link:$PWD\n# restart dsh web + hard refresh, then in a new session:\n#   lsp_diagnostics on a .ts/.js/.py file\n#   task list / task run name=...\n#   debug launch program=... (needs debugpy / js-debug runtimes, see below)\n```\n\n> Build tooling note: this package uses a **plain Node ESM build** (`scripts/build.mjs` →\n> `tsc` + copy vendored `dap/js-debug`/`dap/debugpy` into `lib/`). There is **no tsdown/bundler**.\n> For tsserver to work, the workspace must resolve a `typescript@5` with `lib/tsserver.js`;\n> see the runbook skill (section *tsserver 的标准修法*).\n\nThe plugin's node half registers the tools through the `tools` registry and the IDE-tooling\nguidance section through the system-prompt registry (both probed at runtime, mirroring dsh-genui).\n\n\n\n[3] burning-frappuccino/dsh-turbo — DSH OVERDRIVE > Install > 4. Updating to a new version (the common case)\n### 4. Updating to a new version (the common case)\n\nA version update is install + restart, in that order, and nothing else:\n\n```powershell\npowershell -NoProfile -ExecutionPolicy Bypass -File scripts/install.ps1 -Profile desktop\n# then restart DeepSeek Harness\n```\n\nWhy the restart is not optional: a running process holds the module it imported\nonce (Cordis/Node cache by resolved path), so new `lib/` behaviour cannot take\neffect in place. Versions through 0.2.1 could also deactivate when a new patch\nintroduced an unknown config key; the current source warns and ignores future\nkeys, but a process already running the older module still needs one restart.\n`install.ps1` reports when the row is not active and asks for that restart.\n\nPractical rules:\n\n- bump `version` in `package.json` **and** `src/version.ts` together\n  (`node scripts/build.mjs --check` enforces it);\n- run `node scripts/build.mjs` before installing, so `lib/` matches `src/`;\n- after the restart, `Invoke-RestMethod http://127.0.0.1:19387/api/dsh-turbo/health`\n  must report the new `version`.\n\n\n\n[4] 96274zxc/vscode-pet — Blobby — VS Code Pet for DSH > Install in a DSH profile\n## Install in a DSH profile\n\nFrom the public npm package (after release):\n\n```bash\ndsh plugin --profile web add vscode-pet\n```\n\nSource install from the public repository (always available):\n\n```bash\ndsh plugin --profile web add github:96274zxc/vscode-pet\n```\n\nFor the Electron desktop app, use **Plugins → Add plugin → `vscode-pet`**, or the same CLI with\n`--profile desktop` where the CLI is allowed to manage that profile.\n\nFor development from this checkout, link the package into a profile:\n\n```powershell\n$node = \"$env:USERPROFILE\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe\"\n$pnpm = \"$env:USERPROFILE\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\pnpm\\bin\\pnpm.mjs\"\n$profile = \"$env:USERPROFILE\\.dsh\\profiles\\desktop\"\n& $node $pnpm --dir $profile add \"vscode-pet@link:C:/path/to/vscode-pet\"\n```\n\nThen add `vscode-pet` to the profile's `dsh.profile.bundles` (or enable it in Plugins). Reload the\npage; if the Electron app does not recompose the loader live, restart it. To uninstall, remove the\ndependency and the bundle selection.\n\n## Build and test\n\n```powershell\nnode scripts/fetch-assets.mjs   # re-download the pinned VS Code assets\nnode scripts/build.mjs          # validate dimensions and build client.js\nnode --test test/*.test.mjs\n```\n\n`client.js` is generated. Edit files under `src/` and rebuild; do not edit `client.js` directly.\nAssets are embedded as PNG data URLs so the plugin works under both `http://` and the desktop\n`dsh-app://` scheme without cross-origin canvas issues. The test suite also compiles and runs the\nWindows desktop helper's deterministic self-test (`desktop/blobby-desktop.ps1 -SelfTest`); the\nhelper is a local PowerShell/.NET WPF process that the host half starts only in the Windows desktop\napp.\n\n\n\n[5] Ansellwan/DeepSeekHarness-Session-Delete — DeepSeekHarness Session Delete / DSH 删除会话 > English > FAQ\n### FAQ\n\n- **Can I get a deleted session back?** No. There is no undo.\n- **Can I delete a session that is replying right now?** No — the action is blocked until it stops, and it tells you why.\n- **It said \"hidden for now\" — what does that mean?** That DSH build does not allow a full removal, so the plugin hid the session instead of lying to you. The row disappears for good after you restart DSH.\n- **What if I delete the session I am looking at?** It works; the window is simply empty until you open another session.\n- **Can it damage another conversation?** No. Only files belonging to that one session are touched.\n- **Do I have to restart after deleting?** No.\n- **Does it talk to the internet?** No network calls, no telemetry.\n\n### Permissions & privacy\n\n- Opens one **local-only** HTTP route inside your own DSH process, behind DSH's own connection trust check — outside connections cannot reach it.\n- Deletes only that one session's own files: `~/.dsh/sessions/…`, `~/.dsh/storages/session_projcache/…`, and its spilled-output folder inside the temp directory.\n- No network calls, no telemetry, no external services.\n\n### Compatibility\n\n| | |\n|---|---|\n| DeepSeek Harness | desktop `0.2.0-rc.2` — the tested target |\n| Profile | **desktop: tested and supported.** Web-surface profiles (browser-form `dsh web`): expected to work (only web-surface APIs are used, no desktop-only calls) but **not separately tested — try at your own risk and report back** |\n| Node | ≥ 18 (ships with the DSH runtime) |\n| Capability class | 界面与体验 (UI & experience) |\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What is node scripts/build.mjs for versus scripts/build-node.mjs, and do I have to restart dsh web after touching anything under server/*.py?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2464
+ },
+ "generation": {
+  "text": "The `scripts/build.mjs` script is used to build the client half (template engine + agent tools) and is hot-reloaded by the GUI, whereas `scripts/build-node.mjs` compiles TypeScript source files (`src/*.ts`) into a `lib/` directory that is committed and loaded at the next dsh web start [1].\n\nYes, you must restart the DSH reverse proxy after touching files under `server/*.py` because changes to those files require a restart of the proxy (which takes seconds); the `dsh-web` component itself is untouched by these changes [1].\n\nNote: The provided passages do not state whether `scripts/build.mjs` or `scripts/build-node.mjs` require a restart of `dsh web` after modification, only that `dsh web` is untouched when `server/*.py` changes occur [1].",
+  "raw_text": "The `scripts/build.mjs` script is used to build the client half (template engine + agent tools) and is hot-reloaded by the GUI, whereas `scripts/build-node.mjs` compiles TypeScript source files (`src/*.ts`) into a `lib/` directory that is committed and loaded at the next dsh web start [1].\n\nYes, you must restart the DSH reverse proxy after touching files under `server/*.py` because changes to those files require a restart of the proxy (which takes seconds); the `dsh-web` component itself is untouched by these changes [1].\n\nNote: The provided passages do not state whether `scripts/build.mjs` or `scripts/build-node.mjs` require a restart of `dsh web` after modification, only that `dsh web` is untouched when `server/*.py` changes occur [1].",
+  "thinking": "",
+  "prompt_tokens": 2464,
+  "completion_tokens": 180,
+  "ttft_ms": 907.0,
+  "generation_ms": 15227.62,
+  "decode_ms": 14320.62,
+  "tokens_per_sec": 12.57,
+  "tokens_per_sec_incl_prefill": 11.82,
+  "finish_reason": "stop"
+ },
+ "answer": "The `scripts/build.mjs` script is used to build the client half (template engine + agent tools) and is hot-reloaded by the GUI, whereas `scripts/build-node.mjs` compiles TypeScript source files (`src/*.ts`) into a `lib/` directory that is committed and loaded at the next dsh web start [1].\n\nYes, you must restart the DSH reverse proxy after touching files under `server/*.py` because changes to those files require a restart of the proxy (which takes seconds); the `dsh-web` component itself is untouched by these changes [1].\n\nNote: The provided passages do not state whether `scripts/build.mjs` or `scripts/build-node.mjs` require a restart of `dsh web` after modification, only that `dsh web` is untouched when `server/*.py` changes occur [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "lucagiftzek/dsh-artifacts",
+   "chunk_id": "md_cap512-f8e0aec1614af73c",
+   "heading_path": "dsh-artifacts 2 > Install / operate",
+   "url": "https://github.com/lucagiftzek/dsh-artifacts/blob/HEAD/README.md#install-operate",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "wefio/dsh-engineering-services",
+   "chunk_id": "md_cap512-8f6ddd00c74cdc0d",
+   "heading_path": "dsh-engineering-services > Install",
+   "url": "https://github.com/wefio/dsh-engineering-services/blob/HEAD/README.md#install",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "burning-frappuccino/dsh-turbo",
+   "chunk_id": "md_cap512-063619da447c75e3",
+   "heading_path": "DSH OVERDRIVE > Install > 4. Updating to a new version (the common case)",
+   "url": "https://github.com/burning-frappuccino/dsh-turbo/blob/e47d8b787544fff5dcea65beb53f21bed4348fb1/README.md#4-updating-to-a-new-version-the-common-case",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "96274zxc/vscode-pet",
+   "chunk_id": "md_cap512-30d70d3d9f84afd5",
+   "heading_path": "Blobby — VS Code Pet for DSH > Install in a DSH profile",
+   "url": "https://github.com/96274zxc/vscode-pet/blob/8955827284e86dfedcdc5cc601dea392aeca41ce/README.md#install-in-a-dsh-profile",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "Ansellwan/DeepSeekHarness-Session-Delete",
+   "chunk_id": "md_cap512-941196f0116cf941",
+   "heading_path": "DeepSeekHarness Session Delete / DSH 删除会话 > English > FAQ",
+   "url": "https://github.com/Ansellwan/DeepSeekHarness-Session-Delete/blob/505f05b988898a93c481d10d68683b5fa47e66a4/README.md#faq",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "lucagiftzek/dsh-artifacts",
+    "chunk_id": "md_cap512-f8e0aec1614af73c",
+    "heading_path": "dsh-artifacts 2 > Install / operate",
+    "citation_status": "head_only",
+    "url": "https://github.com/lucagiftzek/dsh-artifacts/blob/HEAD/README.md#install-operate"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "Yes, you must restart the DSH reverse proxy after touching files under `server/*.py` because changes to those files require a restart of the proxy (which takes seconds);"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 84.633,
+  "evidence_ms": 55.15,
+  "generation_ms": 15227.62,
+  "ttft_ms": 907.0,
+  "end_to_end_ms": 15367.41,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:03:55Z",
+   "generation_ms": 15232.3,
+   "finish_reason": "stop",
+   "completion_tokens": 180
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:03:55Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:03:55Z"
+ }
+}

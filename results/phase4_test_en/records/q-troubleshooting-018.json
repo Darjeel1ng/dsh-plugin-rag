@@ -1,0 +1,479 @@
+{
+ "question_id": "q-troubleshooting-018",
+ "task_type": null,
+ "subtype": null,
+ "question": "A preset row gets rejected when the preset mounts and new sessions won't start at all. Is a missing `allowParallelInProgress` the culprit, and which script proves the whole preset is valid?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 79.959,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 6.451,
+    "encode_ms": 0.0,
+    "search_ms": 6.07
+   },
+   "dense": {
+    "retrieve_ms": 71.008,
+    "encode_ms": 50.289,
+    "search_ms": 21.155
+   },
+   "fusion_ms": 0.391,
+   "evidence_ms": 0.371,
+   "total_ms": 79.778
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "summersummer-liu/dsh-socratic-mode",
+    "rrf_score": 0.149696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0fbd4234963fba2f"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "mrbeandev/dsh-hypercompact",
+    "rrf_score": 0.134345794393,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ec7fa423782a4782",
+     "md_cap512-63191cba08b7dd87"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "gwsbhqt/dsh-insight",
+    "rrf_score": 0.11978021978,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9afcbbe193220cdc"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "loyalchiiina/dsh-console-sentinel",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fdfef0fc89e2ea45"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "snailium/dsh-command-context-trim",
+    "rrf_score": 0.111969111969,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-01da5df370e53472",
+     "md_cap512-5416ffa422f56c94",
+     "md_cap512-cdd03b88091c4f8a"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "HakureiMonika/dsh-sandbox-escalation-fix",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-996ad32683fe8e95",
+     "md_cap512-08683e3488c47e96"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Tkingxiao/I-am-Yuike",
+    "rrf_score": 0.103337612323,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7f17b10a1e8aa37d",
+     "md_cap512-fd02bc4655475cc9"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "anchoredship/dsh-audio-transcribe",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5ac1b4baa13ea75f"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Dantwz7/dsh-doc-router",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fa2c42a86ac8a847"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "CatLollipop/dsh-parallel-sessions",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cd7554e4bee23a01",
+     "md_cap512-ce66676ca77edb59",
+     "md_cap512-850a81b6ce24e038"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "summersummer-liu/dsh-socratic-mode",
+   "chunk_id": "md_cap512-0fbd4234963fba2f",
+   "heading_path": "dsh-socratic-mode > Troubleshooting",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/summersummer-liu/dsh-socratic-mode/blob/HEAD/README.md#troubleshooting",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c4becb15618a6b1f649014f4e6fdcce6d2fdfa8c8be9a40ab8a177a4b756d807",
+   "readme_path": "README.md",
+   "quote": "## Troubleshooting\n\n**The preset card shows 加载失败 (failed to load) and new sessions refuse to start.**\nChild rows are validated when the preset mounts; one invalid child fails the whole preset. The toast or card diagnostic names the row. Run `npm run check`. A known trap: `@deepseek-ai/dsh-tool-todo` requires `allowParallelInProgress` with no default — omitting it fails the preset. The check script asserts it.\n\n**The mode doesn't appear in the picker.**\nRefresh the page. Confirm the bundle is listed in the profile, and that the preset row is active (`plugin_manager` → `list_plugins` → `preset-socratic`).\n\n**The tutor slides back into quizzing.**\nReload the skill and re-read rule 1 and rule 15 in `persona.prefix`: give-then-ask, and “直接讲吧” means deliver a complete explanation, not another fill-in-the-blank.\n\n## Uninstall\n\n1. `plugin_manager` → `action: remove_bundle` → `target: dsh-socratic-mode`\n2. Remove the skill: `rm -r ~/.dsh/skills/socratic-tutor`\n3. Delete the cloned directory\n\n## License\n\nMIT — see [LICENSE](LICENSE).\n",
+   "full_chars": 1040,
+   "sent_chars": 1040,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "mrbeandev/dsh-hypercompact",
+   "chunk_id": "md_cap512-ec7fa423782a4782",
+   "heading_path": "dsh-hypercompact > Installation > The preset does not appear in the picker",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/mrbeandev/dsh-hypercompact/blob/HEAD/README.md#the-preset-does-not-appear-in-the-picker",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "cf6195a6fd13c65c7bf7f63a1df30695903a8ede9ef9a123b6dddebe7b69ff2d",
+   "readme_path": "README.md",
+   "quote": "### The preset does not appear in the picker\n\nOn DSH 0.1.7 and later, your profile's own `~/.dsh/profiles/web/cordis.patch.yml`\napplies **after** every bundle. If it still contains a `preset-hypercompact`\nrow, typically `disabled: true` left behind when the preset was disabled or\nuninstalled, or an inline declaration from an older version of the script,\nthat row hides the preset.\n\nUpgrade to dsh-hypercompact `0.2.3` or later and run the script again with\n`--force`. It removes those stale rows, keeps the previous file as\n`cordis.patch.yml.bak-hypercompact`, and prints what it removed:\n\n```sh\ndsh plugin --profile web add dsh-hypercompact@latest\nnode ~/.dsh/profiles/web/node_modules/dsh-hypercompact/scripts/create-preset.mjs --force\n```\n\nThen restart DSH. To fix it by hand instead, delete every `preset-hypercompact`\nrow from that file (the preset bundle declares the preset itself).\n\n### Check that it is working\n\nIn the session, type:\n\n```text\n/hypercompact\n```\n\n- **It prints a status report** (request size, trigger values, last\n  compaction): the session is using dsh-hypercompact.\n- **The command is unknown:** the session is on another preset. Start a new\n  session and pick **Hypercompact (standard)** before the first message.\n\nCompaction then happens on its own when the request grows past 5 MB. You can\nalso run `/compact` at any time.\n\n### Which sessions use it?\n\n| Session | Uses dsh-hypercompact? |\n|---|---|\n| New session with **Hypercompact (standard)** picked before the first message | **Yes** |\n| Any new session, after you make Hypercompact the default preset | **Yes** |\n| New session on another preset (`standard`, `ptc`, …) | No |\n| **Existing session** (already has messages) | **No.** DSH fixes a session's preset after its first message, so it can't switch compaction engines mid-conversation. |\n\n**Moving an existing conversation over:** start a new Hypercompact session and\nmention the old one with `@` (pick it from the list). DSH inserts a size-limited\nsnapshot of that session so the agent can continue from it.\n\n",
+   "full_chars": 2052,
+   "sent_chars": 2052,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "gwsbhqt/dsh-insight",
+   "chunk_id": "md_cap512-9afcbbe193220cdc",
+   "heading_path": "洞察 · dsh-insight > The six axes > 按预设 · By preset — who handed the session its toolkit",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/gwsbhqt/dsh-insight/blob/HEAD/README.md#按预设-by-preset-who-handed-the-session-its-toolkit",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6cefa8d08b25284504f182b257e169d06ca9b49471829469fe1416b53cf8afe2",
+   "readme_path": "README.md",
+   "quote": "### 按预设 · By preset — who handed the session its toolkit\n\nA preset is one agent-plane plugin composition. A session picks one when it starts, and that decides which tools it holds and which prompt sections it sees. One row per preset, answering four things:\n\n- **How many, which is the default, and how many sessions are on it right now.** Usage follows upstream's `resolveSessionPreset` rule: the creation header names the starting preset, every later switch is a logged event, and **the last one wins** — reading the header alone would count a switched session under the preset it was created with. When live session data is unavailable the panel says so rather than reporting \"nobody\".\n- **Shipped / third-party / local.** Upstream records only `system` (shipped with the deployment) and `user` (authored locally), which cannot separate \"brought in by a third-party plugin\". This axis classifies again by where the root directory sits on disk — the same rule every other axis uses — and names **which package** supplied it. A locally authored preset carries the same trust as shell access: it decides what tools the model holds.\n- **What the configuration actually is.** The composition (`agent.cordis.yml`) is listed row by row: private realms on container rows, explicitly disabled rows, and rows whose switch is a `!!js` expression are all marked. **Expressions are never evaluated**: the panel knows an expression exists and refuses to claim the row is on or off. Both files open for reading.\n- **They are not the plugins in the host tree.** A preset is mounted only when a session starts, so its rows never appear on the By plugin axis — the detail pane says so, rather than letting you assume something went missing.\n\nA broken preset stays on the roster with its reason: hiding it would leave its directory occupying the id with nothing to see or delete.\n\n",
+   "full_chars": 1865,
+   "sent_chars": 1865,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "loyalchiiina/dsh-console-sentinel",
+   "chunk_id": "md_cap512-fdfef0fc89e2ea45",
+   "heading_path": "dsh-console-sentinel > Features > Provenance: who spawned this console",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/loyalchiiina/dsh-console-sentinel/blob/HEAD/README.md#provenance-who-spawned-this-console",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6de53e26899711e3df5516f943df72034d6b3907b6f013c77a6168c40f75a449",
+   "readme_path": "README.md",
+   "quote": "### Provenance: who spawned this console\n\nEvery console row now carries a second line besides `src=` (source type):\n\n`← WmiPrvSE.exe(10384) ← svchost.exe(4144) · script monitor_writer_xxx.ps1 · since 11-06 10:47:36`\n\n* **Parent chain** — up to 6 levels upward from the window's own process (full chain on hover).\n  Seeing `← WmiPrvSE.exe` means it was created through WMI's `Win32_Process.Create`, the usual path for\n  background/boot-time scripts. Seeing `← explorer.exe` means a human double-clicked it.\n* **Script** — recognised from the command line (`-File <x>.ps1` or a drive-absolute\n  `.(ps1|bat|cmd|py|vbs|js)` path). The row shows the file name; hover shows the absolute path and the\n  **full command line** (truncated past 600 chars).\n* **Start time** — when the process was created, so \"is this the same one that has been running since\n  10:47\" becomes a fact instead of a guess.\n\n**Boundary:** `src=wmi-detached` only proves the parent is WmiPrvSE; **\"which caller invoked WMI\" is not\nretrievable** — the `Microsoft-Windows-WMI-Activity/Operational` record carrying `ClientProcessId` gets\nflushed by high-frequency query traffic. To find the culprit, read the **script path in the command line**:\nthat is the fingerprint the caller leaves behind.\n\n",
+   "full_chars": 1261,
+   "sent_chars": 1261,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 17,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 17,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1566,
+  "prompt_tokens": 2236,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-01da5df370e53472",
+   "repo": "snailium/dsh-command-context-trim",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-996ad32683fe8e95",
+   "repo": "HakureiMonika/dsh-sandbox-escalation-fix",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7f17b10a1e8aa37d",
+   "repo": "Tkingxiao/I-am-Yuike",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5ac1b4baa13ea75f",
+   "repo": "anchoredship/dsh-audio-transcribe",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-fa2c42a86ac8a847",
+   "repo": "Dantwz7/dsh-doc-router",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cd7554e4bee23a01",
+   "repo": "CatLollipop/dsh-parallel-sessions",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-63191cba08b7dd87",
+   "repo": "mrbeandev/dsh-hypercompact",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5416ffa422f56c94",
+   "repo": "snailium/dsh-command-context-trim",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] summersummer-liu/dsh-socratic-mode — dsh-socratic-mode > Troubleshooting\n## Troubleshooting\n\n**The preset card shows 加载失败 (failed to load) and new sessions refuse to start.**\nChild rows are validated when the preset mounts; one invalid child fails the whole preset. The toast or card diagnostic names the row. Run `npm run check`. A known trap: `@deepseek-ai/dsh-tool-todo` requires `allowParallelInProgress` with no default — omitting it fails the preset. The check script asserts it.\n\n**The mode doesn't appear in the picker.**\nRefresh the page. Confirm the bundle is listed in the profile, and that the preset row is active (`plugin_manager` → `list_plugins` → `preset-socratic`).\n\n**The tutor slides back into quizzing.**\nReload the skill and re-read rule 1 and rule 15 in `persona.prefix`: give-then-ask, and “直接讲吧” means deliver a complete explanation, not another fill-in-the-blank.\n\n## Uninstall\n\n1. `plugin_manager` → `action: remove_bundle` → `target: dsh-socratic-mode`\n2. Remove the skill: `rm -r ~/.dsh/skills/socratic-tutor`\n3. Delete the cloned directory\n\n## License\n\nMIT — see [LICENSE](LICENSE).\n\n\n[2] mrbeandev/dsh-hypercompact — dsh-hypercompact > Installation > The preset does not appear in the picker\n### The preset does not appear in the picker\n\nOn DSH 0.1.7 and later, your profile's own `~/.dsh/profiles/web/cordis.patch.yml`\napplies **after** every bundle. If it still contains a `preset-hypercompact`\nrow, typically `disabled: true` left behind when the preset was disabled or\nuninstalled, or an inline declaration from an older version of the script,\nthat row hides the preset.\n\nUpgrade to dsh-hypercompact `0.2.3` or later and run the script again with\n`--force`. It removes those stale rows, keeps the previous file as\n`cordis.patch.yml.bak-hypercompact`, and prints what it removed:\n\n```sh\ndsh plugin --profile web add dsh-hypercompact@latest\nnode ~/.dsh/profiles/web/node_modules/dsh-hypercompact/scripts/create-preset.mjs --force\n```\n\nThen restart DSH. To fix it by hand instead, delete every `preset-hypercompact`\nrow from that file (the preset bundle declares the preset itself).\n\n### Check that it is working\n\nIn the session, type:\n\n```text\n/hypercompact\n```\n\n- **It prints a status report** (request size, trigger values, last\n  compaction): the session is using dsh-hypercompact.\n- **The command is unknown:** the session is on another preset. Start a new\n  session and pick **Hypercompact (standard)** before the first message.\n\nCompaction then happens on its own when the request grows past 5 MB. You can\nalso run `/compact` at any time.\n\n### Which sessions use it?\n\n| Session | Uses dsh-hypercompact? |\n|---|---|\n| New session with **Hypercompact (standard)** picked before the first message | **Yes** |\n| Any new session, after you make Hypercompact the default preset | **Yes** |\n| New session on another preset (`standard`, `ptc`, …) | No |\n| **Existing session** (already has messages) | **No.** DSH fixes a session's preset after its first message, so it can't switch compaction engines mid-conversation. |\n\n**Moving an existing conversation over:** start a new Hypercompact session and\nmention the old one with `@` (pick it from the list). DSH inserts a size-limited\nsnapshot of that session so the agent can continue from it.\n\n\n\n[3] gwsbhqt/dsh-insight — 洞察 · dsh-insight > The six axes > 按预设 · By preset — who handed the session its toolkit\n### 按预设 · By preset — who handed the session its toolkit\n\nA preset is one agent-plane plugin composition. A session picks one when it starts, and that decides which tools it holds and which prompt sections it sees. One row per preset, answering four things:\n\n- **How many, which is the default, and how many sessions are on it right now.** Usage follows upstream's `resolveSessionPreset` rule: the creation header names the starting preset, every later switch is a logged event, and **the last one wins** — reading the header alone would count a switched session under the preset it was created with. When live session data is unavailable the panel says so rather than reporting \"nobody\".\n- **Shipped / third-party / local.** Upstream records only `system` (shipped with the deployment) and `user` (authored locally), which cannot separate \"brought in by a third-party plugin\". This axis classifies again by where the root directory sits on disk — the same rule every other axis uses — and names **which package** supplied it. A locally authored preset carries the same trust as shell access: it decides what tools the model holds.\n- **What the configuration actually is.** The composition (`agent.cordis.yml`) is listed row by row: private realms on container rows, explicitly disabled rows, and rows whose switch is a `!!js` expression are all marked. **Expressions are never evaluated**: the panel knows an expression exists and refuses to claim the row is on or off. Both files open for reading.\n- **They are not the plugins in the host tree.** A preset is mounted only when a session starts, so its rows never appear on the By plugin axis — the detail pane says so, rather than letting you assume something went missing.\n\nA broken preset stays on the roster with its reason: hiding it would leave its directory occupying the id with nothing to see or delete.\n\n\n\n[4] loyalchiiina/dsh-console-sentinel — dsh-console-sentinel > Features > Provenance: who spawned this console\n### Provenance: who spawned this console\n\nEvery console row now carries a second line besides `src=` (source type):\n\n`← WmiPrvSE.exe(10384) ← svchost.exe(4144) · script monitor_writer_xxx.ps1 · since 11-06 10:47:36`\n\n* **Parent chain** — up to 6 levels upward from the window's own process (full chain on hover).\n  Seeing `← WmiPrvSE.exe` means it was created through WMI's `Win32_Process.Create`, the usual path for\n  background/boot-time scripts. Seeing `← explorer.exe` means a human double-clicked it.\n* **Script** — recognised from the command line (`-File <x>.ps1` or a drive-absolute\n  `.(ps1|bat|cmd|py|vbs|js)` path). The row shows the file name; hover shows the absolute path and the\n  **full command line** (truncated past 600 chars).\n* **Start time** — when the process was created, so \"is this the same one that has been running since\n  10:47\" becomes a fact instead of a guess.\n\n**Boundary:** `src=wmi-detached` only proves the parent is WmiPrvSE; **\"which caller invoked WMI\" is not\nretrievable** — the `Microsoft-Windows-WMI-Activity/Operational` record carrying `ClientProcessId` gets\nflushed by high-frequency query traffic. To find the culprit, read the **script path in the command line**:\nthat is the fingerprint the caller leaves behind.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: A preset row gets rejected when the preset mounts and new sessions won't start at all. Is a missing `allowParallelInProgress` the culprit, and which script proves the whole preset is valid?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2236
+ },
+ "generation": {
+  "text": "Yes, a missing `allowParallelInProgress` can be the culprit when a preset row is rejected during mount and new sessions refuse to start [1]. Specifically, the plugin `@deepseek-ai/dsh-tool-todo` requires `allowParallelInProgress` with no default value; omitting it causes the preset to fail validation [1].\n\nThe script that proves the whole preset is valid is `npm run check`, which asserts that required fields like `allowParallelInProgress` are present [1].",
+  "raw_text": "Yes, a missing `allowParallelInProgress` can be the culprit when a preset row is rejected during mount and new sessions refuse to start [1]. Specifically, the plugin `@deepseek-ai/dsh-tool-todo` requires `allowParallelInProgress` with no default value; omitting it causes the preset to fail validation [1].\n\nThe script that proves the whole preset is valid is `npm run check`, which asserts that required fields like `allowParallelInProgress` are present [1].",
+  "thinking": "",
+  "prompt_tokens": 2236,
+  "completion_tokens": 102,
+  "ttft_ms": 1062.99,
+  "generation_ms": 9548.05,
+  "decode_ms": 8485.06,
+  "tokens_per_sec": 12.02,
+  "tokens_per_sec_incl_prefill": 10.68,
+  "finish_reason": "stop"
+ },
+ "answer": "Yes, a missing `allowParallelInProgress` can be the culprit when a preset row is rejected during mount and new sessions refuse to start [1]. Specifically, the plugin `@deepseek-ai/dsh-tool-todo` requires `allowParallelInProgress` with no default value; omitting it causes the preset to fail validation [1].\n\nThe script that proves the whole preset is valid is `npm run check`, which asserts that required fields like `allowParallelInProgress` are present [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "summersummer-liu/dsh-socratic-mode",
+   "chunk_id": "md_cap512-0fbd4234963fba2f",
+   "heading_path": "dsh-socratic-mode > Troubleshooting",
+   "url": "https://github.com/summersummer-liu/dsh-socratic-mode/blob/HEAD/README.md#troubleshooting",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "mrbeandev/dsh-hypercompact",
+   "chunk_id": "md_cap512-ec7fa423782a4782",
+   "heading_path": "dsh-hypercompact > Installation > The preset does not appear in the picker",
+   "url": "https://github.com/mrbeandev/dsh-hypercompact/blob/HEAD/README.md#the-preset-does-not-appear-in-the-picker",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "gwsbhqt/dsh-insight",
+   "chunk_id": "md_cap512-9afcbbe193220cdc",
+   "heading_path": "洞察 · dsh-insight > The six axes > 按预设 · By preset — who handed the session its toolkit",
+   "url": "https://github.com/gwsbhqt/dsh-insight/blob/HEAD/README.md#按预设-by-preset-who-handed-the-session-its-toolkit",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "loyalchiiina/dsh-console-sentinel",
+   "chunk_id": "md_cap512-fdfef0fc89e2ea45",
+   "heading_path": "dsh-console-sentinel > Features > Provenance: who spawned this console",
+   "url": "https://github.com/loyalchiiina/dsh-console-sentinel/blob/HEAD/README.md#provenance-who-spawned-this-console",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "summersummer-liu/dsh-socratic-mode",
+    "chunk_id": "md_cap512-0fbd4234963fba2f",
+    "heading_path": "dsh-socratic-mode > Troubleshooting",
+    "citation_status": "head_only",
+    "url": "https://github.com/summersummer-liu/dsh-socratic-mode/blob/HEAD/README.md#troubleshooting"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "Specifically, the plugin `@deepseek-ai/dsh-tool-todo` requires `allowParallelInProgress` with no default value;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 79.959,
+  "evidence_ms": 54.99,
+  "generation_ms": 9548.05,
+  "ttft_ms": 1062.99,
+  "end_to_end_ms": 9683.0,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:51:07Z",
+   "generation_ms": 9552.31,
+   "finish_reason": "stop",
+   "completion_tokens": 102
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:51:07Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:51:07Z"
+ }
+}

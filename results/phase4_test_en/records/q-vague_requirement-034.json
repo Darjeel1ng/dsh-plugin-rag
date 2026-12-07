@@ -1,0 +1,452 @@
+{
+ "question_id": "q-vague_requirement-034",
+ "task_type": null,
+ "subtype": null,
+ "question": "I already run an auto-continue plugin and a separate failover plugin. Can I add dsh-failover-continue alongside them or will they conflict?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 93.971,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.452,
+    "encode_ms": 0.0,
+    "search_ms": 10.066
+   },
+   "dense": {
+    "retrieve_ms": 80.257,
+    "encode_ms": 58.413,
+    "search_ms": 21.306
+   },
+   "fusion_ms": 0.537,
+   "evidence_ms": 0.325,
+   "total_ms": 93.817
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "elanski/dsh-failover-continue",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-65536a93c04bdf77",
+     "md_cap512-b658797fed0d4488",
+     "md_cap512-7ad426969a24145b"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "HelloQingTao/dsh-model-fallback-queue",
+    "rrf_score": 0.159482758621,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-95fcd31c0f06730b",
+     "md_cap512-7ea733027a4bb212"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "spix18/dsh-auto-continue",
+    "rrf_score": 0.152597402597,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c3885cfb3b10574f",
+     "md_cap512-0a4b9cc0663a2384",
+     "md_cap512-5e8ce4c4deb7dd10"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "HsiangNianian/dsh-auto-continue",
+    "rrf_score": 0.140384615385,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-400f9f9b4342d034",
+     "md_cap512-faea53fbfc457fcf",
+     "md_cap512-cfd679236166892f"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "JuwanXu/dsh-continue",
+    "rrf_score": 0.114583333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d1fe771aceb44498",
+     "md_cap512-f14c34dcd598d1e3",
+     "md_cap512-304a4583252358f2"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Meowrium/dsh-auto-continue",
+    "rrf_score": 0.106570512821,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b06699b169ae776f",
+     "md_cap512-5f35dde3767fc8a4"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Wepoi9/dsh-max-token-auto-continue",
+    "rrf_score": 0.105779153767,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6e263b331cf83109",
+     "md_cap512-309ab64c2fec884a",
+     "md_cap512-567936d7ba3738b4"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "d86e/dsh-doctor",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-09108b9f4b799ca4"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "ganningniang/dsh-offpeak-job",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-54c2232d4cf06604"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "tcgbp/dsh-flash-ctx-mon",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5f7726d312939ad9",
+     "md_cap512-dd0a8fa5176588c2",
+     "md_cap512-1fd5e21aad532fbe"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "elanski/dsh-failover-continue",
+   "chunk_id": "md_cap512-b658797fed0d4488",
+   "heading_path": "dsh-failover-continue",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#dsh-failover-continue",
+   "citation_status": "pinned_commit",
+   "commit_sha": "9510510f018702eed2492bca3146a26ddd859535",
+   "readme_sha256": "cd10fe042f4d5f7cb98eaeff55c5eeb9897249811d9158c2128ba1879e28e5c0",
+   "readme_path": "README.md",
+   "quote": "# dsh-failover-continue\n\n[English](#english) | [Русский](#russian)\n\n## English\n\nUnified **auto-continue + model failover** plugin for DeepSeek Harness (DSH).\n\nOne plugin owns the whole resilience loop instead of splitting it across an\nauto-continue plugin and a failover plugin:\n\n- **Ordered fallback chain** with two-level circuit breaking (model + provider).\n  The first failure opens the route (threshold 1); the next request leaves the\n  dead route. A provider that reports `Retry-After` (e.g. gateways answering\n  \"retry in 3594s\") is honoured instead of re-hammered after 60s.\n- **AUTH and BILLING switch the route instead of killing the session.** A\n  401/403 or a billing/check-in 402 opens the failed route and the turn\n  continues on the next healthy fallback. Stop-loss fires only when the whole\n  chain is open.\n- **`CONTEXT_WINDOW_EXCEEDED` is request-scoped**: the oversized request moves\n  to a larger-context candidate without parking the healthy route.\n- **Automatic continuation of failed turns**: live firehose + cold-session scan\n  (survives host restarts: orphaned turns wake up and continue), adaptive\n  backoff, loop guard.\n- **Safety valves**: `maxSwitchesPerStep` caps walk loops; `maxConsecutive`\n  bounds continue storms.\n- **Session-log safety by construction**: the plugin never writes custom event\n  types (the `Session.append` API cannot carry the `ignorable` envelope\n  marker). Switch notices go out as ordinary `user/message` rows; state lives\n  in the status route and the settings namespace.\n- **Bilingual RU/EN settings card**: every string via locale dictionaries\n  (the plugin registers a `ru` language pack — DSH ships only zh/en).\n\n",
+   "full_chars": 1673,
+   "sent_chars": 1673,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "elanski/dsh-failover-continue",
+   "chunk_id": "md_cap512-65536a93c04bdf77",
+   "heading_path": "dsh-failover-continue > English > Install",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#install",
+   "citation_status": "pinned_commit",
+   "commit_sha": "9510510f018702eed2492bca3146a26ddd859535",
+   "readme_sha256": "cd10fe042f4d5f7cb98eaeff55c5eeb9897249811d9158c2128ba1879e28e5c0",
+   "readme_path": "README.md",
+   "quote": "### Install\n\n```sh\ndsh plugin --profile web add link:/path/to/dsh-failover-continue\n# or: dsh plugin --profile web add github:<you>/dsh-failover-continue\n```\n\nDisable the plugins it replaces (exactly one owner per waterfall), migrate\nsettings, restart the host:\n\n```sh\nnode scripts/migrate-settings.mjs --apply\n```\n\n```yaml\n# ~/.dsh/profiles/web/cordis.patch.yml\n- id: auto-continue\n  disabled: true\n- id: model-failover\n  disabled: true\n- id: model-failover-settings\n  disabled: true\n```\n\n### Configuration\n\nSingle `failover-continue:` namespace in `settings.yaml`, fully editable from\nSettings → Plugins → Failover + auto-continue: ordered `fallbacks`\n(provider/model), `tripCodes`, thresholds/cooldowns, continue text/timing,\nbackoff, loop guard. See `.kiro/specs/failover-continue/` (design repo) for\nthe full requirements/design/tasks.\n\n### Verify\n\n```sh\nnpm run typecheck && npm test && npm run build\n```\n\n### License\n\nMIT — see [LICENSE](LICENSE). Donor code and ideas are attributed in\n[NOTICE.md](NOTICE.md).\n\n## Russian\n\nЕдиный плагин **автопродолжения + фолбэка моделей** для DeepSeek Harness.\n\nОдин плагин владеет всем контуром устойчивости вместо связки\n«auto-continue + model-failover»:\n\n",
+   "full_chars": 1202,
+   "sent_chars": 1202,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "elanski/dsh-failover-continue",
+   "chunk_id": "md_cap512-10050476dcd04530",
+   "heading_path": "dsh-failover-continue > Russian",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#russian",
+   "citation_status": "pinned_commit",
+   "commit_sha": "9510510f018702eed2492bca3146a26ddd859535",
+   "readme_sha256": "cd10fe042f4d5f7cb98eaeff55c5eeb9897249811d9158c2128ba1879e28e5c0",
+   "readme_path": "README.md",
+   "quote": "- **Упорядоченная цепочка резервов** с двухуровневым предохранителем\n  (маршрут + провайдер). Первое падение открывает маршрут (порог 1);\n  следующий запрос уходит с мёртвого маршрута. `Retry-After` от провайдера\n  (например «retry in 3594s») соблюдается, а не забивается повторами.\n- **AUTH и BILLING переключают, а не хоронят.** 401/403 или биллинговый 402\n  открывают маршрут, терн продолжается на следующем живом резерве. Стоп — лишь\n  когда открыта вся цепочка.\n- **`CONTEXT_WINDOW_EXCEEDED` — request-scoped**: тяжёлый запрос уходит на\n  модель с большим окном без парковки здорового маршрута.\n- **Автопродолжение упавших тернов**: живой поток событий + скан холодных\n  сессий (переживает рестарты хоста: сессии-«сироты» будятся и продолжаются),\n  адаптивный бэкофф, сторож зацикливаний.\n- **Предохранители**: `maxSwitchesPerStep` режет петли ходьбы по цепочке,\n  `maxConsecutive` — штормы продолжений.\n- **Безопасность лога по построению**: своих типов событий не пишем вовсе\n  (`Session.append` не умеет маркер `ignorable`). Уведомления — обычными\n  `user/message`; состояние — в статус-роуте и неймспейсе настроек.\n",
+   "full_chars": 1124,
+   "sent_chars": 1124,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "elanski/dsh-failover-continue",
+   "chunk_id": "md_cap512-7ad426969a24145b",
+   "heading_path": "dsh-failover-continue > Russian",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#russian",
+   "citation_status": "pinned_commit",
+   "commit_sha": "9510510f018702eed2492bca3146a26ddd859535",
+   "readme_sha256": "cd10fe042f4d5f7cb98eaeff55c5eeb9897249811d9158c2128ba1879e28e5c0",
+   "readme_path": "README.md",
+   "quote": "- **Двуязычная карточка RU/EN**: все строки через словари (плагин\n  регистрирует языковой пакет `ru` — в DSH из коробки только zh/en).\n\n### Установка\n\n```sh\ndsh plugin --profile web add link:/path/to/dsh-failover-continue\n# или: dsh plugin --profile web add github:<you>/dsh-failover-continue\n```\n\nОтключить заменяемые плагины (ровно один владелец на waterfall), смигрировать\nнастройки, перезапустить хост (см. выше). Миграция настроек:\n\n```sh\nnode scripts/migrate-settings.mjs --apply\n```\n\n### Проверка\n\n```sh\nnpm run typecheck && npm test && npm run build\n```\n\n### Лицензия\n\nMIT — см. [LICENSE](LICENSE). Доноры кода и идей — в [NOTICE.md](NOTICE.md).\n",
+   "full_chars": 654,
+   "sent_chars": 654,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 4,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "elanski/dsh-failover-continue"
+  ],
+  "expanded_from_readme": 1,
+  "unique_after_dedupe": 4,
+  "selected": 4,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "elanski/dsh-failover-continue"
+  ],
+  "sent_tokens": 1325,
+  "prompt_tokens": 1957,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] elanski/dsh-failover-continue — dsh-failover-continue\n# dsh-failover-continue\n\n[English](#english) | [Русский](#russian)\n\n## English\n\nUnified **auto-continue + model failover** plugin for DeepSeek Harness (DSH).\n\nOne plugin owns the whole resilience loop instead of splitting it across an\nauto-continue plugin and a failover plugin:\n\n- **Ordered fallback chain** with two-level circuit breaking (model + provider).\n  The first failure opens the route (threshold 1); the next request leaves the\n  dead route. A provider that reports `Retry-After` (e.g. gateways answering\n  \"retry in 3594s\") is honoured instead of re-hammered after 60s.\n- **AUTH and BILLING switch the route instead of killing the session.** A\n  401/403 or a billing/check-in 402 opens the failed route and the turn\n  continues on the next healthy fallback. Stop-loss fires only when the whole\n  chain is open.\n- **`CONTEXT_WINDOW_EXCEEDED` is request-scoped**: the oversized request moves\n  to a larger-context candidate without parking the healthy route.\n- **Automatic continuation of failed turns**: live firehose + cold-session scan\n  (survives host restarts: orphaned turns wake up and continue), adaptive\n  backoff, loop guard.\n- **Safety valves**: `maxSwitchesPerStep` caps walk loops; `maxConsecutive`\n  bounds continue storms.\n- **Session-log safety by construction**: the plugin never writes custom event\n  types (the `Session.append` API cannot carry the `ignorable` envelope\n  marker). Switch notices go out as ordinary `user/message` rows; state lives\n  in the status route and the settings namespace.\n- **Bilingual RU/EN settings card**: every string via locale dictionaries\n  (the plugin registers a `ru` language pack — DSH ships only zh/en).\n\n\n\n[2] elanski/dsh-failover-continue — dsh-failover-continue > English > Install\n### Install\n\n```sh\ndsh plugin --profile web add link:/path/to/dsh-failover-continue\n# or: dsh plugin --profile web add github:<you>/dsh-failover-continue\n```\n\nDisable the plugins it replaces (exactly one owner per waterfall), migrate\nsettings, restart the host:\n\n```sh\nnode scripts/migrate-settings.mjs --apply\n```\n\n```yaml\n# ~/.dsh/profiles/web/cordis.patch.yml\n- id: auto-continue\n  disabled: true\n- id: model-failover\n  disabled: true\n- id: model-failover-settings\n  disabled: true\n```\n\n### Configuration\n\nSingle `failover-continue:` namespace in `settings.yaml`, fully editable from\nSettings → Plugins → Failover + auto-continue: ordered `fallbacks`\n(provider/model), `tripCodes`, thresholds/cooldowns, continue text/timing,\nbackoff, loop guard. See `.kiro/specs/failover-continue/` (design repo) for\nthe full requirements/design/tasks.\n\n### Verify\n\n```sh\nnpm run typecheck && npm test && npm run build\n```\n\n### License\n\nMIT — see [LICENSE](LICENSE). Donor code and ideas are attributed in\n[NOTICE.md](NOTICE.md).\n\n## Russian\n\nЕдиный плагин **автопродолжения + фолбэка моделей** для DeepSeek Harness.\n\nОдин плагин владеет всем контуром устойчивости вместо связки\n«auto-continue + model-failover»:\n\n\n\n[3] elanski/dsh-failover-continue — dsh-failover-continue > Russian\n- **Упорядоченная цепочка резервов** с двухуровневым предохранителем\n  (маршрут + провайдер). Первое падение открывает маршрут (порог 1);\n  следующий запрос уходит с мёртвого маршрута. `Retry-After` от провайдера\n  (например «retry in 3594s») соблюдается, а не забивается повторами.\n- **AUTH и BILLING переключают, а не хоронят.** 401/403 или биллинговый 402\n  открывают маршрут, терн продолжается на следующем живом резерве. Стоп — лишь\n  когда открыта вся цепочка.\n- **`CONTEXT_WINDOW_EXCEEDED` — request-scoped**: тяжёлый запрос уходит на\n  модель с большим окном без парковки здорового маршрута.\n- **Автопродолжение упавших тернов**: живой поток событий + скан холодных\n  сессий (переживает рестарты хоста: сессии-«сироты» будятся и продолжаются),\n  адаптивный бэкофф, сторож зацикливаний.\n- **Предохранители**: `maxSwitchesPerStep` режет петли ходьбы по цепочке,\n  `maxConsecutive` — штормы продолжений.\n- **Безопасность лога по построению**: своих типов событий не пишем вовсе\n  (`Session.append` не умеет маркер `ignorable`). Уведомления — обычными\n  `user/message`; состояние — в статус-роуте и неймспейсе настроек.\n\n\n[4] elanski/dsh-failover-continue — dsh-failover-continue > Russian\n- **Двуязычная карточка RU/EN**: все строки через словари (плагин\n  регистрирует языковой пакет `ru` — в DSH из коробки только zh/en).\n\n### Установка\n\n```sh\ndsh plugin --profile web add link:/path/to/dsh-failover-continue\n# или: dsh plugin --profile web add github:<you>/dsh-failover-continue\n```\n\nОтключить заменяемые плагины (ровно один владелец на waterfall), смигрировать\nнастройки, перезапустить хост (см. выше). Миграция настроек:\n\n```sh\nnode scripts/migrate-settings.mjs --apply\n```\n\n### Проверка\n\n```sh\nnpm run typecheck && npm test && npm run build\n```\n\n### Лицензия\n\nMIT — см. [LICENSE](LICENSE). Доноры кода и идей — в [NOTICE.md](NOTICE.md).\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I already run an auto-continue plugin and a separate failover plugin. Can I add dsh-failover-continue alongside them or will they conflict?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 1957
+ },
+ "generation": {
+  "text": "No, you cannot add `elanski/dsh-failover-continue` alongside existing `auto-continue` and `model-failover` plugins because it is designed to replace them, not coexist. The documentation explicitly states that you must disable the plugins it replaces, noting that \"exactly one owner per waterfall\" is required [2].\n\nTo integrate `elanski/dsh-failover-continue`, you must:\n1.  Disable the conflicting plugins (`auto-continue`, `model-failover`, and `model-failover-settings`) in your profile configuration [2].\n2.  Run the migration script to move settings: `node scripts/migrate-settings.mjs --apply` [2].\n3.  Restart the host [2].\n\nThe evidence does not state whether `elanski/dsh-failover-continue` can be installed alongside other plugins that do not conflict with its specific `auto-continue` and `model-failover` functions, but it explicitly requires disabling those specific ones.",
+  "raw_text": "No, you cannot add `elanski/dsh-failover-continue` alongside existing `auto-continue` and `model-failover` plugins because it is designed to replace them, not coexist. The documentation explicitly states that you must disable the plugins it replaces, noting that \"exactly one owner per waterfall\" is required [2].\n\nTo integrate `elanski/dsh-failover-continue`, you must:\n1.  Disable the conflicting plugins (`auto-continue`, `model-failover`, and `model-failover-settings`) in your profile configuration [2].\n2.  Run the migration script to move settings: `node scripts/migrate-settings.mjs --apply` [2].\n3.  Restart the host [2].\n\nThe evidence does not state whether `elanski/dsh-failover-continue` can be installed alongside other plugins that do not conflict with its specific `auto-continue` and `model-failover` functions, but it explicitly requires disabling those specific ones.",
+  "thinking": "",
+  "prompt_tokens": 1957,
+  "completion_tokens": 213,
+  "ttft_ms": 988.32,
+  "generation_ms": 19368.05,
+  "decode_ms": 18379.73,
+  "tokens_per_sec": 11.59,
+  "tokens_per_sec_incl_prefill": 11.0,
+  "finish_reason": "stop"
+ },
+ "answer": "No, you cannot add `elanski/dsh-failover-continue` alongside existing `auto-continue` and `model-failover` plugins because it is designed to replace them, not coexist. The documentation explicitly states that you must disable the plugins it replaces, noting that \"exactly one owner per waterfall\" is required [2].\n\nTo integrate `elanski/dsh-failover-continue`, you must:\n1.  Disable the conflicting plugins (`auto-continue`, `model-failover`, and `model-failover-settings`) in your profile configuration [2].\n2.  Run the migration script to move settings: `node scripts/migrate-settings.mjs --apply` [2].\n3.  Restart the host [2].\n\nThe evidence does not state whether `elanski/dsh-failover-continue` can be installed alongside other plugins that do not conflict with its specific `auto-continue` and `model-failover` functions, but it explicitly requires disabling those specific ones.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "elanski/dsh-failover-continue",
+   "chunk_id": "md_cap512-b658797fed0d4488",
+   "heading_path": "dsh-failover-continue",
+   "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#dsh-failover-continue",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "elanski/dsh-failover-continue",
+   "chunk_id": "md_cap512-65536a93c04bdf77",
+   "heading_path": "dsh-failover-continue > English > Install",
+   "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#install",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "elanski/dsh-failover-continue",
+   "chunk_id": "md_cap512-10050476dcd04530",
+   "heading_path": "dsh-failover-continue > Russian",
+   "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#russian",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "elanski/dsh-failover-continue",
+   "chunk_id": "md_cap512-7ad426969a24145b",
+   "heading_path": "dsh-failover-continue > Russian",
+   "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#russian",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "elanski/dsh-failover-continue",
+    "chunk_id": "md_cap512-65536a93c04bdf77",
+    "heading_path": "dsh-failover-continue > English > Install",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/elanski/dsh-failover-continue/blob/9510510f018702eed2492bca3146a26ddd859535/README.md#install"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "No, you cannot add `elanski/dsh-failover-continue` alongside existing `auto-continue` and `model-failover` plugins because it is designed to replace them, not coexist.",
+   "The evidence does not state whether `elanski/dsh-failover-continue` can be installed alongside other plugins that do not conflict with its specific `auto-continue` and `model-failover` functions, but it explicitly requires disabling those s"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 93.971,
+  "evidence_ms": 18.27,
+  "generation_ms": 19368.05,
+  "ttft_ms": 988.32,
+  "end_to_end_ms": 19480.29,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:00:31Z",
+   "generation_ms": 19372.91,
+   "finish_reason": "stop",
+   "completion_tokens": 213
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:00:31Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:00:31Z"
+ }
+}

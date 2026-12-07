@@ -1,0 +1,488 @@
+{
+ "question_id": "q-vague_requirement-028",
+ "task_type": null,
+ "subtype": null,
+ "question": "Can I use dsh-seesion-copy-enhance from my phone or another computer if the page is served over plain http on my LAN?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 93.998,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.33,
+    "encode_ms": 0.0,
+    "search_ms": 8.069
+   },
+   "dense": {
+    "retrieve_ms": 82.332,
+    "encode_ms": 61.485,
+    "search_ms": 20.65
+   },
+   "fusion_ms": 0.554,
+   "evidence_ms": 0.339,
+   "total_ms": 93.853
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "JMILI/dsh-seesion-copy-enhance",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8112f1811fd0a67c",
+     "md_cap512-843d27e67ece7871",
+     "md_cap512-41f3cbb6ec3e40a6"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "billyu01/dsh-lan-access",
+    "rrf_score": 0.136627906977,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-426879d762ce9929",
+     "md_cap512-67971c7059bd6311"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "MacilyDots/dsh-mobile-access",
+    "rrf_score": 0.130952380952,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e37c81bb6ff16481",
+     "md_cap512-5d728e75f486dd3e",
+     "md_cap512-0626c278b18b9999"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "opentandem/dsh-phone",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-236b1d2ec092c239",
+     "md_cap512-37e2501206c65a6d"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "donoteatme/dsh-local-link",
+    "rrf_score": 0.107207207207,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-47e2d72089c5343d",
+     "md_cap512-94e210b6af48868b",
+     "md_cap512-7af512d8bad8028d"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Def1ce/dsh-lan-bridge",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b7908b4d12d7fb18",
+     "md_cap512-bd182c27ac006c5b"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "w2112515/dsh-remote-host",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-37023fbffa308a1c",
+     "md_cap512-f4826305ed5a8d64"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "KyoMio/dsh-zen-remote",
+    "rrf_score": 0.091293047433,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3f4f929b3884c39c",
+     "md_cap512-5ef9702d510cc67a",
+     "md_cap512-c5abb7d5db429907"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Li-Mingshuang/dsh-secure-context-fix",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4c7ff868279b8b5c"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "jimku233/dsh-copy-file",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a3172a036adaa4bf",
+     "md_cap512-17f0a014f34de1f7"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "chunk_id": "md_cap512-8112f1811fd0a67c",
+   "heading_path": "dsh-seesion-copy-enhance",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#dsh-seesion-copy-enhance",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ec5580ab56071063e9c9fdf7a68b49d6f528a4207415f4258ffb310b0abda1a2",
+   "readme_path": "README.md",
+   "quote": "# dsh-seesion-copy-enhance\n\nCopy a **whole** chat message in DeepSeek Harness - text, images, videos and files - and paste it back into **any** session with the attachments still there.\n\nDSH's built-in copy button writes `text` only, so a message with screenshots or files arrives elsewhere as bare text. This plugin takes over that button, puts the complete message on the clipboard, and rebuilds the attachments as real composer drafts when you paste - ready to send.\n\n- Package: `dsh-seesion-copy-enhance` (spelling follows the original request, `seesion`; use it verbatim when installing)\n- Version: `0.2.0`\n- License: MIT, source on [GitHub](https://github.com/JMILI/dsh-seesion-copy-enhance)\n\n## What it does\n\n| Action | Stock DSH | With this plugin |\n| --- | --- | --- |\n| Copy a message with images | text only | text + every image |\n| Copy a message with files/videos | text only | text + every attachment |\n| Paste into another session | plain text | text + attachment cards, ready to send |\n| Paste into the same session | plain text | text + attachment cards |\n| Paste into a rich-text app (Word, Notion, mail) | plain text | text + inline images |\n| Paste after a page reload | plain text | text + attachments (restored through the Host bridge) |\n\nThe clipboard carries two flavours: `text/plain` (clean text - pasting into a terminal still works)\nand `text/html` (a hidden media token plus inline `data:` images). On paste the client reads the\ntoken, asks the Host for the full bundle, turns every entry back into a real `File`, and hands it to\nthe session's draft-attachment channel - the same path drag-and-drop uploads use. The attachments are\ngenuine drafts: they upload and send normally. Nothing is a fake card.\n\n",
+   "full_chars": 1733,
+   "sent_chars": 1733,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "chunk_id": "md_cap512-41f3cbb6ec3e40a6",
+   "heading_path": "dsh-seesion-copy-enhance > Supported versions",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#supported-versions",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ec5580ab56071063e9c9fdf7a68b49d6f528a4207415f4258ffb310b0abda1a2",
+   "readme_path": "README.md",
+   "quote": "## Supported versions\n\n| DSH version | Status | Notes |\n| --- | --- | --- |\n| `0.2.1-rc.5` | ✅ Verified | End-to-end on this machine: capture / resolve / clipboard write / draft restore |\n| `>=0.2.0 <0.3.0` | ✅ Declared | `engines.dsh` in `package.json`; the market and the installer check it |\n| other `0.2.x` rc builds | ⚠️ Expected | Uses public 0.2 slots and services, not verified per rc |\n| `0.1.x` | ❌ Unsupported | No `conversation.composer.dock` slot and no `createDrafts` draft channel |\n| `>=0.3.0` | ❌ Not declared | Re-verify before widening the range |\n\nThe plugin also self-checks at runtime: `GET /dsh-seesion-copy-enhance/health` reports `version` and\n`capabilities` (whether `readImage` / `readFileStream` / `imageHostPath` / `fileHostPath` exist). If a\ncapability is missing, the plugin does **not** throw - it degrades to a text-only copy, says so in the\ntoast, and leaves the stock copy/paste behaviour untouched.\n\n## Install\n\n### 1. Plugin market (recommended)\n\nOpen **Plugins → Discover** in DSH, search for `dsh-seesion-copy-enhance`, install, then restart or\nrefresh as prompted.\n\n### 2. Command line\n\n```powershell\ndsh plugin --profile desktop add dsh-seesion-copy-enhance\n```\n\nUse your real profile name (`desktop` on the desktop app, often `web` on a web install).\n\n",
+   "full_chars": 1294,
+   "sent_chars": 1294,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "chunk_id": "md_cap512-2805476ce2178135",
+   "heading_path": "dsh-seesion-copy-enhance > Install > 3. In-app plugin manager (local package)",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#3-in-app-plugin-manager-local-package",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ec5580ab56071063e9c9fdf7a68b49d6f528a4207415f4258ffb310b0abda1a2",
+   "readme_path": "README.md",
+   "quote": "### 3. In-app plugin manager (local package)\n\nPack first, then install the `.tgz`:\n\n```powershell\npnpm pack --pack-destination C:\\Users\\<you>\\.dsh\\staging\n# then, in Plugins → install bundle, pick:\n#   file:C:/Users/<you>/.dsh/staging/dsh-seesion-copy-enhance-0.2.0.tgz\n```\n\nInstalling from a `file:` **directory** only works on ordinary Windows paths. A package living on a\nUNC path such as `\\\\wsl.localhost\\...` fails with `ERR_PNPM_LINKED_PKG_DIR_NOT_FOUND` because pnpm\nrewrites the leading `\\\\`. Packing to `.tgz` makes pnpm copy real files into the profile, which is the\nmost reliable route.\n\n### 4. From source\n\n```powershell\ngit clone https://github.com/JMILI/dsh-seesion-copy-enhance.git\ndsh plugin --profile desktop add .\\dsh-seesion-copy-enhance\n```\n\nEditing `lib/index.js` (Host half) needs a reinstall or an app restart; `lib/client.js` (client half)\nreloads with the page.\n\n",
+   "full_chars": 888,
+   "sent_chars": 888,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "chunk_id": "md_cap512-843d27e67ece7871",
+   "heading_path": "dsh-seesion-copy-enhance > How it works",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ec5580ab56071063e9c9fdf7a68b49d6f528a4207415f4258ffb310b0abda1a2",
+   "readme_path": "README.md",
+   "quote": "## How it works\n\n```\ncopy   ──►  client: POST /dsh-seesion-copy-enhance/capture { sessionId, seq, text }\n            Host:   reads the live session log (ctx.sessions) and the attachment\n                    store (ctx.attachments); returns text + base64 media\n            client: writes { text/plain, text/html } to the clipboard\npaste  ──►  client: sees the media token in text/html\n            Host:   POST /resolve returns the bundle (when this page forgot it)\n            client: createDrafts() → addAttachments() → insertText()\n```\n\n* **Host half** (`lib/index.js`) registers four same-origin routes on `ctx.webServer`:\n  `GET /health`, `GET /inspect`, `POST /capture`, `POST /resolve`. Everything comes from existing\n  services; nothing is written to disk and no schema changes. A request carrying a foreign `Origin`\n  gets `403 cross-origin` before it can read a session.\n* **Client half** (`lib/client.js`) mounts an invisible component on `conversation.composer.dock` to\n  receive the current `sessionId` and the composer's `inputActions`, then listens for copy and paste in\n  the document capture phase.\n* Media never leaves memory as a URL: the clipboard itself carries the bytes, so pasting works across\n  sessions, across windows, and after a reload.\n\n## Requirements\n\n* DSH Web UI 0.2.x (the desktop app uses the same UI and works identically).\n* A secure context for the clipboard APIs: `http://127.0.0.1` and `http://localhost` both qualify.\n\n## Configuration\n\nAll optional, set on the plugin entry in `cordis.patch.yml`:\n\n```yaml\n- insert:\n    - id: seesion-copy-enhance\n      name: 'dsh-seesion-copy-enhance'\n      config:\n        maxAttachmentBytes: 25165824   # skip a single attachment above this size\n        maxBundleBytes: 25165824       # ceiling for the whole message\n        history: 32                    # how many captured messages stay resolvable in memory\n```\n\nAttachments that are skipped appear in the response's `warnings` and in the browser console; the rest\nof the message is still copied.\n\n",
+   "full_chars": 2027,
+   "sent_chars": 2027,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "chunk_id": "md_cap512-081e5132cbdcf56a",
+   "heading_path": "dsh-seesion-copy-enhance > Privacy and security",
+   "repo_rank": 1,
+   "repo_slot": 5,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#privacy-and-security",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ec5580ab56071063e9c9fdf7a68b49d6f528a4207415f4258ffb310b0abda1a2",
+   "readme_path": "README.md",
+   "quote": "## Privacy and security\n\n* Bridge routes accept same-origin requests only. `/inspect` returns shapes only (session id, message\n  seq, text length, block types) and never lifts message text out of a session.\n* Captured bundles stay in Host memory (the most recent 32 by default) and vanish when the plugin\n  unloads or the Host restarts. Nothing is written to disk.\n* The clipboard is written only when you click copy; the plugin never reads it and never uploads it\n  anywhere.\n\n## Known limits\n\n* It copies the attachments the message really holds; media already garbage-collected by the Host\n  cannot be restored.\n* 24 MB per attachment and per message by default, to keep the clipboard write responsive. Raise it if\n  you routinely move large videos.\n* It copies the message source text, not the rendered markdown.\n* Videos and audio travel as ordinary file cards; they are not previewed inline in the composer (DSH\n  itself does not preview them there either).\n\n",
+   "full_chars": 965,
+   "sent_chars": 965,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 7,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "JMILI/dsh-seesion-copy-enhance"
+  ],
+  "expanded_from_readme": 4,
+  "unique_after_dedupe": 7,
+  "selected": 5,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 2,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "JMILI/dsh-seesion-copy-enhance"
+  ],
+  "sent_tokens": 1799,
+  "prompt_tokens": 2465,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-ebb4c0a03f51ff27",
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3d6fa375779d4643",
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] JMILI/dsh-seesion-copy-enhance — dsh-seesion-copy-enhance\n# dsh-seesion-copy-enhance\n\nCopy a **whole** chat message in DeepSeek Harness - text, images, videos and files - and paste it back into **any** session with the attachments still there.\n\nDSH's built-in copy button writes `text` only, so a message with screenshots or files arrives elsewhere as bare text. This plugin takes over that button, puts the complete message on the clipboard, and rebuilds the attachments as real composer drafts when you paste - ready to send.\n\n- Package: `dsh-seesion-copy-enhance` (spelling follows the original request, `seesion`; use it verbatim when installing)\n- Version: `0.2.0`\n- License: MIT, source on [GitHub](https://github.com/JMILI/dsh-seesion-copy-enhance)\n\n## What it does\n\n| Action | Stock DSH | With this plugin |\n| --- | --- | --- |\n| Copy a message with images | text only | text + every image |\n| Copy a message with files/videos | text only | text + every attachment |\n| Paste into another session | plain text | text + attachment cards, ready to send |\n| Paste into the same session | plain text | text + attachment cards |\n| Paste into a rich-text app (Word, Notion, mail) | plain text | text + inline images |\n| Paste after a page reload | plain text | text + attachments (restored through the Host bridge) |\n\nThe clipboard carries two flavours: `text/plain` (clean text - pasting into a terminal still works)\nand `text/html` (a hidden media token plus inline `data:` images). On paste the client reads the\ntoken, asks the Host for the full bundle, turns every entry back into a real `File`, and hands it to\nthe session's draft-attachment channel - the same path drag-and-drop uploads use. The attachments are\ngenuine drafts: they upload and send normally. Nothing is a fake card.\n\n\n\n[2] JMILI/dsh-seesion-copy-enhance — dsh-seesion-copy-enhance > Supported versions\n## Supported versions\n\n| DSH version | Status | Notes |\n| --- | --- | --- |\n| `0.2.1-rc.5` | ✅ Verified | End-to-end on this machine: capture / resolve / clipboard write / draft restore |\n| `>=0.2.0 <0.3.0` | ✅ Declared | `engines.dsh` in `package.json`; the market and the installer check it |\n| other `0.2.x` rc builds | ⚠️ Expected | Uses public 0.2 slots and services, not verified per rc |\n| `0.1.x` | ❌ Unsupported | No `conversation.composer.dock` slot and no `createDrafts` draft channel |\n| `>=0.3.0` | ❌ Not declared | Re-verify before widening the range |\n\nThe plugin also self-checks at runtime: `GET /dsh-seesion-copy-enhance/health` reports `version` and\n`capabilities` (whether `readImage` / `readFileStream` / `imageHostPath` / `fileHostPath` exist). If a\ncapability is missing, the plugin does **not** throw - it degrades to a text-only copy, says so in the\ntoast, and leaves the stock copy/paste behaviour untouched.\n\n## Install\n\n### 1. Plugin market (recommended)\n\nOpen **Plugins → Discover** in DSH, search for `dsh-seesion-copy-enhance`, install, then restart or\nrefresh as prompted.\n\n### 2. Command line\n\n```powershell\ndsh plugin --profile desktop add dsh-seesion-copy-enhance\n```\n\nUse your real profile name (`desktop` on the desktop app, often `web` on a web install).\n\n\n\n[3] JMILI/dsh-seesion-copy-enhance — dsh-seesion-copy-enhance > Install > 3. In-app plugin manager (local package)\n### 3. In-app plugin manager (local package)\n\nPack first, then install the `.tgz`:\n\n```powershell\npnpm pack --pack-destination C:\\Users\\<you>\\.dsh\\staging\n# then, in Plugins → install bundle, pick:\n#   file:C:/Users/<you>/.dsh/staging/dsh-seesion-copy-enhance-0.2.0.tgz\n```\n\nInstalling from a `file:` **directory** only works on ordinary Windows paths. A package living on a\nUNC path such as `\\\\wsl.localhost\\...` fails with `ERR_PNPM_LINKED_PKG_DIR_NOT_FOUND` because pnpm\nrewrites the leading `\\\\`. Packing to `.tgz` makes pnpm copy real files into the profile, which is the\nmost reliable route.\n\n### 4. From source\n\n```powershell\ngit clone https://github.com/JMILI/dsh-seesion-copy-enhance.git\ndsh plugin --profile desktop add .\\dsh-seesion-copy-enhance\n```\n\nEditing `lib/index.js` (Host half) needs a reinstall or an app restart; `lib/client.js` (client half)\nreloads with the page.\n\n\n\n[4] JMILI/dsh-seesion-copy-enhance — dsh-seesion-copy-enhance > How it works\n## How it works\n\n```\ncopy   ──►  client: POST /dsh-seesion-copy-enhance/capture { sessionId, seq, text }\n            Host:   reads the live session log (ctx.sessions) and the attachment\n                    store (ctx.attachments); returns text + base64 media\n            client: writes { text/plain, text/html } to the clipboard\npaste  ──►  client: sees the media token in text/html\n            Host:   POST /resolve returns the bundle (when this page forgot it)\n            client: createDrafts() → addAttachments() → insertText()\n```\n\n* **Host half** (`lib/index.js`) registers four same-origin routes on `ctx.webServer`:\n  `GET /health`, `GET /inspect`, `POST /capture`, `POST /resolve`. Everything comes from existing\n  services; nothing is written to disk and no schema changes. A request carrying a foreign `Origin`\n  gets `403 cross-origin` before it can read a session.\n* **Client half** (`lib/client.js`) mounts an invisible component on `conversation.composer.dock` to\n  receive the current `sessionId` and the composer's `inputActions`, then listens for copy and paste in\n  the document capture phase.\n* Media never leaves memory as a URL: the clipboard itself carries the bytes, so pasting works across\n  sessions, across windows, and after a reload.\n\n## Requirements\n\n* DSH Web UI 0.2.x (the desktop app uses the same UI and works identically).\n* A secure context for the clipboard APIs: `http://127.0.0.1` and `http://localhost` both qualify.\n\n## Configuration\n\nAll optional, set on the plugin entry in `cordis.patch.yml`:\n\n```yaml\n- insert:\n    - id: seesion-copy-enhance\n      name: 'dsh-seesion-copy-enhance'\n      config:\n        maxAttachmentBytes: 25165824   # skip a single attachment above this size\n        maxBundleBytes: 25165824       # ceiling for the whole message\n        history: 32                    # how many captured messages stay resolvable in memory\n```\n\nAttachments that are skipped appear in the response's `warnings` and in the browser console; the rest\nof the message is still copied.\n\n\n\n[5] JMILI/dsh-seesion-copy-enhance — dsh-seesion-copy-enhance > Privacy and security\n## Privacy and security\n\n* Bridge routes accept same-origin requests only. `/inspect` returns shapes only (session id, message\n  seq, text length, block types) and never lifts message text out of a session.\n* Captured bundles stay in Host memory (the most recent 32 by default) and vanish when the plugin\n  unloads or the Host restarts. Nothing is written to disk.\n* The clipboard is written only when you click copy; the plugin never reads it and never uploads it\n  anywhere.\n\n## Known limits\n\n* It copies the attachments the message really holds; media already garbage-collected by the Host\n  cannot be restored.\n* 24 MB per attachment and per message by default, to keep the clipboard write responsive. Raise it if\n  you routinely move large videos.\n* It copies the message source text, not the rendered markdown.\n* Videos and audio travel as ordinary file cards; they are not previewed inline in the composer (DSH\n  itself does not preview them there either).\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Can I use dsh-seesion-copy-enhance from my phone or another computer if the page is served over plain http on my LAN?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2465
+ },
+ "generation": {
+  "text": "The plugin does not explicitly state whether it works on mobile devices or other computers, but it does confirm that the desktop app uses the same UI and works identically to the web UI [4]. Regarding the network requirement, the plugin requires a secure context for clipboard APIs, and the passages explicitly state that `http://127.0.0.1` and `http://localhost` qualify [4]. However, the plugin also enforces same-origin requests for its bridge routes, returning a `403 cross-origin` error for any request with a foreign `Origin` [4]. Since a phone or another computer on your LAN would likely have a different origin than the host machine serving the page, the plugin would likely block the connection unless the origins match exactly.",
+  "raw_text": "The plugin does not explicitly state whether it works on mobile devices or other computers, but it does confirm that the desktop app uses the same UI and works identically to the web UI [4]. Regarding the network requirement, the plugin requires a secure context for clipboard APIs, and the passages explicitly state that `http://127.0.0.1` and `http://localhost` qualify [4]. However, the plugin also enforces same-origin requests for its bridge routes, returning a `403 cross-origin` error for any request with a foreign `Origin` [4]. Since a phone or another computer on your LAN would likely have a different origin than the host machine serving the page, the plugin would likely block the connection unless the origins match exactly.",
+  "thinking": "",
+  "prompt_tokens": 2465,
+  "completion_tokens": 157,
+  "ttft_ms": 912.28,
+  "generation_ms": 14335.15,
+  "decode_ms": 13422.87,
+  "tokens_per_sec": 11.7,
+  "tokens_per_sec_incl_prefill": 10.95,
+  "finish_reason": "stop"
+ },
+ "answer": "The plugin does not explicitly state whether it works on mobile devices or other computers, but it does confirm that the desktop app uses the same UI and works identically to the web UI [4]. Regarding the network requirement, the plugin requires a secure context for clipboard APIs, and the passages explicitly state that `http://127.0.0.1` and `http://localhost` qualify [4]. However, the plugin also enforces same-origin requests for its bridge routes, returning a `403 cross-origin` error for any request with a foreign `Origin` [4]. Since a phone or another computer on your LAN would likely have a different origin than the host machine serving the page, the plugin would likely block the connection unless the origins match exactly.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "chunk_id": "md_cap512-8112f1811fd0a67c",
+   "heading_path": "dsh-seesion-copy-enhance",
+   "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#dsh-seesion-copy-enhance",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "chunk_id": "md_cap512-41f3cbb6ec3e40a6",
+   "heading_path": "dsh-seesion-copy-enhance > Supported versions",
+   "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#supported-versions",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "chunk_id": "md_cap512-2805476ce2178135",
+   "heading_path": "dsh-seesion-copy-enhance > Install > 3. In-app plugin manager (local package)",
+   "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#3-in-app-plugin-manager-local-package",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "chunk_id": "md_cap512-843d27e67ece7871",
+   "heading_path": "dsh-seesion-copy-enhance > How it works",
+   "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "JMILI/dsh-seesion-copy-enhance",
+   "chunk_id": "md_cap512-081e5132cbdcf56a",
+   "heading_path": "dsh-seesion-copy-enhance > Privacy and security",
+   "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#privacy-and-security",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "JMILI/dsh-seesion-copy-enhance",
+    "chunk_id": "md_cap512-843d27e67ece7871",
+    "heading_path": "dsh-seesion-copy-enhance > How it works",
+    "citation_status": "head_only",
+    "url": "https://github.com/JMILI/dsh-seesion-copy-enhance/blob/HEAD/README.md#how-it-works"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "uncited_claims": [
+   "Since a phone or another computer on your LAN would likely have a different origin than the host machine serving the page, the plugin would likely block the connection unless the origins match exactly."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 93.998,
+  "evidence_ms": 32.47,
+  "generation_ms": 14335.15,
+  "ttft_ms": 912.28,
+  "end_to_end_ms": 14461.61,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:59:05Z",
+   "generation_ms": 14339.83,
+   "finish_reason": "stop",
+   "completion_tokens": 157
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:59:05Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:59:05Z"
+ }
+}

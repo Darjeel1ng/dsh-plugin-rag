@@ -1,0 +1,380 @@
+{
+ "question_id": "q-plugin_developer-028",
+ "task_type": null,
+ "subtype": null,
+ "question": "What does changelog-capture admit it will miss - when might a user-facing change end up with no entry, and why can't it reconcile a squashed or amended history?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 85.042,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.438,
+    "encode_ms": 0.0,
+    "search_ms": 7.999
+   },
+   "dense": {
+    "retrieve_ms": 73.837,
+    "encode_ms": 53.314,
+    "search_ms": 20.642
+   },
+   "fusion_ms": 0.593,
+   "evidence_ms": 0.361,
+   "total_ms": 84.886
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "ChenneyZhuang/changelog-capture",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5b7c237beb13386c",
+     "md_cap512-51052f1c84ab534e"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "light-cheng/DSH-Mem0",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b754d9bde72f03c9"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "timsok-shit/dsh-preset-switch",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b94f5890f7e93c39"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "melosic/dsh-dev-workflow",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-23ac25b60bd157b2",
+     "md_cap512-3c0eeb75fd689381"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "SilenZerOrz/obsidian-dsh-acp",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-65b51bbcab751d73"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "hoyyang/dsh-concise",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8ab7bc4de5a42eb4"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "aujurd22/dsh-flymemory",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5a259fba884ed923"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "wdxtub/dsh-wdx-git",
+    "rrf_score": 0.085416666667,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ec0ba985ce67a0e0",
+     "md_cap512-9b33d7a594195f47"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "gxinxing/dsh-tool-git",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ab60c62c8638669c",
+     "md_cap512-a3d10b1f26da0984",
+     "md_cap512-d21f516e25660550"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "sakanamaru/dsh-minato",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0740bcbe3f5e1740"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "ChenneyZhuang/changelog-capture",
+   "chunk_id": "md_cap512-51052f1c84ab534e",
+   "heading_path": "changelog-capture 变更日志捕获",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ChenneyZhuang/changelog-capture/blob/44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8/README.md#changelog-capture-变更日志捕获",
+   "citation_status": "pinned_commit",
+   "commit_sha": "44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8",
+   "readme_sha256": "0d41edddcea62465161b28d54fcb4219db2d84f86f5ad6b7cd02d05e072c6929",
+   "readme_path": "README.md",
+   "quote": "# changelog-capture 变更日志捕获\n\nThe changelog nobody writes costs everyone: the teammate who misses a breaking change, the user who cannot tell whether to upgrade, and you, six weeks later, reconstructing what a release changed.\n\n没人写的 changelog 让所有人买单：错过 breaking change 的同事、不知道该不该升级的用户、六周后重建\"这版到底改了啥\"的你自己。\n\n## Why / 为什么\n\nCommit messages serve the code; changelogs serve the **people the code changed things for**. The failure mode is writing the log from memory at release time — memory that has already blurred which changes mattered. Capture at change time: one entry while the diff is still in hand costs a minute; the release note assembles itself.\n\ncommit message 服务代码；changelog 服务**被代码改变了生活的人**。失败模式是发版时凭记忆补写——而记忆早就分不清哪些改动要紧。在改动当下捕获：diff 还在手边时写一条只要一分钟，发版说明自己就组装好了。\n\n## The entry shape / 条目形状\n\n```\n### Changed — CSV import now maps date columns automatically (was: manual mapping)\nWho: everyone importing CSV exports from other tools\nUpgrade: re-run the import preview once; check the mapped dates before confirming\n```\n\n- **Who** — which users the change touches (or \"everyone\")\n- **What** — one sentence, behavior stated\n- **How to upgrade** — the action required, or \"nothing\"\n\n## The rules that keep it honest / 保持诚实的规则\n\n- **Separate Added / Changed / Fixed / Breaking** — a \"fix\" that changes behavior is a Changed, and a Breaking section sits at the top, never buried.\n- **Verify against the diff.** At release time, each entry is checked against the actual changes: the log claims what the diff does, and anything in the diff that touches users gets an entry.\n- **No log for no behavior change.** Internal refactors get a line only if someone outside the code can tell the difference.\n\n",
+   "full_chars": 1695,
+   "sent_chars": 1695,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "ChenneyZhuang/changelog-capture",
+   "chunk_id": "md_cap512-5b7c237beb13386c",
+   "heading_path": "changelog-capture 变更日志捕获 > Honest limitations / 如实说明局限",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ChenneyZhuang/changelog-capture/blob/44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8/README.md#honest-limitations-如实说明局限",
+   "citation_status": "pinned_commit",
+   "commit_sha": "44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8",
+   "readme_sha256": "0d41edddcea62465161b28d54fcb4219db2d84f86f5ad6b7cd02d05e072c6929",
+   "readme_path": "README.md",
+   "quote": "## Honest limitations / 如实说明局限\n\n- \"User-facing\" is a judgment call; internal API changes that leak into SDKs will occasionally surface without an entry until reported.\n- The diff-reconciliation is only as complete as the diff — squashed or amended histories need the real change list.\n\n\"用户可见\"是个判断题；内部 API 变更漏进 SDK 时，偶尔会在被报告前没有条目。diff 对账只与 diff 一样完整——被 squash 的历史需要真正的变更清单。\n\n## Install / 安装\n\n```bash\nnpx skills add ChenneyZhuang/changelog-capture\n```\n\nPer-agent paths: [COMPATIBILITY.md](COMPATIBILITY.md). MIT. v0.1.0.\n\n各 agent 安装路径见 COMPATIBILITY.md。MIT 许可，v0.1.0。\n",
+   "full_chars": 566,
+   "sent_chars": 566,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 2,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "ChenneyZhuang/changelog-capture"
+  ],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 2,
+  "selected": 2,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "ChenneyZhuang/changelog-capture"
+  ],
+  "sent_tokens": 618,
+  "prompt_tokens": 1214,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] ChenneyZhuang/changelog-capture — changelog-capture 变更日志捕获\n# changelog-capture 变更日志捕获\n\nThe changelog nobody writes costs everyone: the teammate who misses a breaking change, the user who cannot tell whether to upgrade, and you, six weeks later, reconstructing what a release changed.\n\n没人写的 changelog 让所有人买单：错过 breaking change 的同事、不知道该不该升级的用户、六周后重建\"这版到底改了啥\"的你自己。\n\n## Why / 为什么\n\nCommit messages serve the code; changelogs serve the **people the code changed things for**. The failure mode is writing the log from memory at release time — memory that has already blurred which changes mattered. Capture at change time: one entry while the diff is still in hand costs a minute; the release note assembles itself.\n\ncommit message 服务代码；changelog 服务**被代码改变了生活的人**。失败模式是发版时凭记忆补写——而记忆早就分不清哪些改动要紧。在改动当下捕获：diff 还在手边时写一条只要一分钟，发版说明自己就组装好了。\n\n## The entry shape / 条目形状\n\n```\n### Changed — CSV import now maps date columns automatically (was: manual mapping)\nWho: everyone importing CSV exports from other tools\nUpgrade: re-run the import preview once; check the mapped dates before confirming\n```\n\n- **Who** — which users the change touches (or \"everyone\")\n- **What** — one sentence, behavior stated\n- **How to upgrade** — the action required, or \"nothing\"\n\n## The rules that keep it honest / 保持诚实的规则\n\n- **Separate Added / Changed / Fixed / Breaking** — a \"fix\" that changes behavior is a Changed, and a Breaking section sits at the top, never buried.\n- **Verify against the diff.** At release time, each entry is checked against the actual changes: the log claims what the diff does, and anything in the diff that touches users gets an entry.\n- **No log for no behavior change.** Internal refactors get a line only if someone outside the code can tell the difference.\n\n\n\n[2] ChenneyZhuang/changelog-capture — changelog-capture 变更日志捕获 > Honest limitations / 如实说明局限\n## Honest limitations / 如实说明局限\n\n- \"User-facing\" is a judgment call; internal API changes that leak into SDKs will occasionally surface without an entry until reported.\n- The diff-reconciliation is only as complete as the diff — squashed or amended histories need the real change list.\n\n\"用户可见\"是个判断题；内部 API 变更漏进 SDK 时，偶尔会在被报告前没有条目。diff 对账只与 diff 一样完整——被 squash 的历史需要真正的变更清单。\n\n## Install / 安装\n\n```bash\nnpx skills add ChenneyZhuang/changelog-capture\n```\n\nPer-agent paths: [COMPATIBILITY.md](COMPATIBILITY.md). MIT. v0.1.0.\n\n各 agent 安装路径见 COMPATIBILITY.md。MIT 许可，v0.1.0。\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What does changelog-capture admit it will miss - when might a user-facing change end up with no entry, and why can't it reconcile a squashed or amended history?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 1214
+ },
+ "generation": {
+  "text": "changelog-capture admits it may miss user-facing changes in two specific scenarios:\n\n1.  **Internal API changes leaking into SDKs:** Changes that are internal to an API but leak into SDKs may occasionally surface without an entry until they are reported, as \"user-facing\" is a judgment call [2].\n2.  **Squashed or amended histories:** The diff-reconciliation process is only as complete as the diff itself; therefore, it cannot reconcile histories that have been squashed or amended because the tool relies on the actual diff to generate entries [2].",
+  "raw_text": "changelog-capture admits it may miss user-facing changes in two specific scenarios:\n\n1.  **Internal API changes leaking into SDKs:** Changes that are internal to an API but leak into SDKs may occasionally surface without an entry until they are reported, as \"user-facing\" is a judgment call [2].\n2.  **Squashed or amended histories:** The diff-reconciliation process is only as complete as the diff itself; therefore, it cannot reconcile histories that have been squashed or amended because the tool relies on the actual diff to generate entries [2].",
+  "thinking": "",
+  "prompt_tokens": 1214,
+  "completion_tokens": 118,
+  "ttft_ms": 810.3,
+  "generation_ms": 9521.46,
+  "decode_ms": 8711.16,
+  "tokens_per_sec": 13.55,
+  "tokens_per_sec_incl_prefill": 12.39,
+  "finish_reason": "stop"
+ },
+ "answer": "changelog-capture admits it may miss user-facing changes in two specific scenarios:\n\n1.  **Internal API changes leaking into SDKs:** Changes that are internal to an API but leak into SDKs may occasionally surface without an entry until they are reported, as \"user-facing\" is a judgment call [2].\n2.  **Squashed or amended histories:** The diff-reconciliation process is only as complete as the diff itself; therefore, it cannot reconcile histories that have been squashed or amended because the tool relies on the actual diff to generate entries [2].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "ChenneyZhuang/changelog-capture",
+   "chunk_id": "md_cap512-51052f1c84ab534e",
+   "heading_path": "changelog-capture 变更日志捕获",
+   "url": "https://github.com/ChenneyZhuang/changelog-capture/blob/44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8/README.md#changelog-capture-变更日志捕获",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "ChenneyZhuang/changelog-capture",
+   "chunk_id": "md_cap512-5b7c237beb13386c",
+   "heading_path": "changelog-capture 变更日志捕获 > Honest limitations / 如实说明局限",
+   "url": "https://github.com/ChenneyZhuang/changelog-capture/blob/44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8/README.md#honest-limitations-如实说明局限",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "ChenneyZhuang/changelog-capture",
+    "chunk_id": "md_cap512-5b7c237beb13386c",
+    "heading_path": "changelog-capture 变更日志捕获 > Honest limitations / 如实说明局限",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/ChenneyZhuang/changelog-capture/blob/44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8/README.md#honest-limitations-如实说明局限"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1
+  ],
+  "uncited_claims": [
+   "changelog-capture admits it may miss user-facing changes in two specific scenarios:",
+   "**Squashed or amended histories:** The diff-reconciliation process is only as complete as the diff itself;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 85.042,
+  "evidence_ms": 10.09,
+  "generation_ms": 9521.46,
+  "ttft_ms": 810.3,
+  "end_to_end_ms": 9616.59,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:34:24Z",
+   "generation_ms": 9524.83,
+   "finish_reason": "stop",
+   "completion_tokens": 118
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:34:24Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:34:24Z"
+ }
+}

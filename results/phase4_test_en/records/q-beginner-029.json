@@ -1,0 +1,445 @@
+{
+ "question_id": "q-beginner-029",
+ "task_type": null,
+ "subtype": null,
+ "question": "What are the known weak spots of dsh-secrets? For instance, can a clever agent still get around the redaction, and is there an 'always allow' option?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 90.542,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 13.212,
+    "encode_ms": 0.0,
+    "search_ms": 13.202
+   },
+   "dense": {
+    "retrieve_ms": 74.038,
+    "encode_ms": 52.384,
+    "search_ms": 20.87
+   },
+   "fusion_ms": 0.498,
+   "evidence_ms": 0.277,
+   "total_ms": 90.385
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "SiyuQian/dsh-secrets",
+    "rrf_score": 0.160173160173,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1a6c6e61b76c0faf",
+     "md_cap512-4e69722986a8c650",
+     "md_cap512-c9b614d5d19a2e11"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "jwilson411/dsh-secret-scrub",
+    "rrf_score": 0.15,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3bfc90b884bc31e8",
+     "md_cap512-0b7b558ae2242369"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "0xshahriar/dsh-pii-secrets",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-105a4f72a9434f95",
+     "md_cap512-ce7e796c2da81f4e",
+     "md_cap512-bad8e4e5b24edf43"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "2nd1st/dsh-plugin-open-app",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2efc12108f60e1ec",
+     "md_cap512-3d54872cdb8a290f"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "quberi/dsh-quberi",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a0c5e27d38ef78c9"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "lpeixin/dsh-qualityforge",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d4af37c5749e94f5"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "gythialy/dsh-sensitive-guard",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7fa456e648508574",
+     "md_cap512-5b436fed5e3c5d61"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "ckanner/dsh-plugin-lcu",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-aea3e4e72b52625d"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "wangxy496/dsh-sensitive-guard",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-baf08b3858db2188",
+     "md_cap512-a797bd57279a42d9",
+     "md_cap512-15eed363c13b2214"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "antonio-mastropaolo/dsh-model-hub",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3786c293b6fba0f3"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "SiyuQian/dsh-secrets",
+   "chunk_id": "md_cap512-c9b614d5d19a2e11",
+   "heading_path": "dsh-secrets",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/SiyuQian/dsh-secrets/blob/HEAD/README.md#dsh-secrets",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e7740cf14ec028d43240154375ac16f11e531ee8c046a2a8eaeb3294011466e1",
+   "readme_path": "README.md",
+   "quote": "# dsh-secrets\n\nEnglish | [简体中文](./README.zh-CN.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that lets the agent ask you for API keys, passwords, and tokens through a secure form, without the values ever reaching the model.\n\n## How it works\n\n1. The agent calls `request_secret` with the variable names, a purpose, and a dotenv file.\n2. A password form opens above the chat input and focuses the first field. It stays accessible even when the conversation's work details are collapsed; the tool row shows the request status.\n3. You type the values. They travel over an authenticated `/api/dsh-secrets.*` route straight to the Host. They are never a tool argument, a tool result, or a session event.\n4. The values are written to the dotenv file with mode `0600`. Existing lines, comments, and line endings are kept.\n5. The agent receives only `{ status, path, names, added, updated, unchanged, kept }`.\n\nThe bundled `secrets` skill teaches the agent when and how to call the tool.\n\nDocumentation is available in English and Simplified Chinese, with English as the default entry point. The interface and approval prompts support both languages and follow the Harness locale setting, with English as the fallback.\n\n",
+   "full_chars": 1247,
+   "sent_chars": 1247,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "SiyuQian/dsh-secrets",
+   "chunk_id": "md_cap512-1a6c6e61b76c0faf",
+   "heading_path": "dsh-secrets > Defences",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/SiyuQian/dsh-secrets/blob/HEAD/README.md#defences",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e7740cf14ec028d43240154375ac16f11e531ee8c046a2a8eaeb3294011466e1",
+   "readme_path": "README.md",
+   "quote": "## Defences\n\n| Layer | Mechanism | What it does |\n|---|---|---|\n| L1 read guard | `ctx.tools.guard()` | Denies `read`/`edit`/`write`/`grep`, and shell commands that read a managed file (`cat`, `cp`, `source`, `python -c open(...)`, …). Other plugins cannot override the denial. |\n| L2 redaction | `tools/post-execute` | Replaces managed values in every tool result with `[REDACTED:NAME]`, including base64 (all alignments, e.g. inside Basic auth), URL encoding, JSON escaping, and hex. If redaction fails, the output is withheld. |\n| L3 approval | `tools/pre-execute` → `ask` | A shell command that uses a managed variable together with `curl`, `echo`, `printenv`, `ssh`, … asks you first. |\n| No values in logs | Separate fetch route | The session log records only names, path, and counts. `registry.json` stores names, paths, and an 8-char fingerprint. |\n\nOther rules:\n\n- `env_file` must be inside the working directory.\n- Subagents and `run_code` (PTC) programs cannot open the form.\n- After you cancel, the same names cannot be requested again in that turn.\n\n**Settings → Secrets** lists each managed variable in a responsive card, with its full file path, fingerprint, update time, and actions. Long names and paths wrap within the panel instead of requiring horizontal scrolling. You can stop managing a variable, or delete it from its file. The page does not show values.\n\n## Known limits\n\n- An agent that writes its own program to read the file and transform the value arbitrarily before sending it can get past L1–L3. Use it in workspaces you trust. These defences raise the bar; they are not a sandbox.\n- Values shorter than 6 characters cannot be redacted. The settings page flags them.\n- Approval (L3) is per command. There is no \"always allow for this session\" button yet.\n- Only dotenv files are supported (no Keychain, no environment injection).\n\n",
+   "full_chars": 1862,
+   "sent_chars": 1862,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "SiyuQian/dsh-secrets",
+   "chunk_id": "md_cap512-4e69722986a8c650",
+   "heading_path": "dsh-secrets > Install",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/SiyuQian/dsh-secrets/blob/HEAD/README.md#install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e7740cf14ec028d43240154375ac16f11e531ee8c046a2a8eaeb3294011466e1",
+   "readme_path": "README.md",
+   "quote": "## Install\n\nRequires DeepSeek Harness 0.2.x and Node 22 or later.\n\nFrom inside a Harness session, ask the agent to install the bundle:\n\n```\nplugin_manager install_bundle  target: https://github.com/SiyuQian/dsh-secrets.git\n```\n\nOr clone the repo and install from the local directory:\n\n```\ngit clone https://github.com/SiyuQian/dsh-secrets.git\n# then in Harness: plugin_manager install_bundle  target: /absolute/path/to/dsh-secrets\n```\n\nRefresh the Web GUI after installing.\n\n## Configuration\n\nOptional. Set these in your profile `cordis.patch.yml`:\n\n```yaml\n- id: dsh-secrets\n  name: dsh-secrets\n  config:\n    timeoutMs: 600000        # form timeout, default 10 min\n    dataDir: /abs/path       # registry location, default $DSH_HOME/plugins/dsh-secrets\n    allowOutsideCwd: false   # allow env_file outside the working directory\n```\n\n",
+   "full_chars": 835,
+   "sent_chars": 835,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "SiyuQian/dsh-secrets",
+   "chunk_id": "md_cap512-dbd81273e2435400",
+   "heading_path": "dsh-secrets > Development",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/SiyuQian/dsh-secrets/blob/HEAD/README.md#development",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e7740cf14ec028d43240154375ac16f11e531ee8c046a2a8eaeb3294011466e1",
+   "readme_path": "README.md",
+   "quote": "## Development\n\n```\nnpm ci --ignore-scripts\nnpm test   # node:test; Client tests use React and react-test-renderer\n```\n\n| File | Contents |\n|---|---|\n| `lib/index.js` | Host: tool, routes, guard, hooks, skill provider |\n| `lib/dotenv.js` | Dotenv reconcile, parse, and remove |\n| `lib/redactor.js` | Value-variant redaction |\n| `lib/policy.js` | L1 and L3 rules |\n| `lib/store.js` | Atomic `0600` writes with sha256 conflict retry, and the registry |\n| `client/client.js` | Credential input dock, tool status, and settings cards (plain JS, no build step) |\n| [API findings](./docs/api-findings.md) / [API 调研结论](./docs/api-findings.zh-CN.md) | The Harness APIs this plugin relies on, with sources |\n\nKeep both documentation editions in sync when changing behavior, commands, or security limits. Code identifiers, protocol fields, and shared command examples remain in English. The bundled agent skill uses one English source so agents receive the same safety instructions in either UI language.\n\n## License\n\nMIT\n",
+   "full_chars": 1011,
+   "sent_chars": 1011,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 4,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "SiyuQian/dsh-secrets"
+  ],
+  "expanded_from_readme": 1,
+  "unique_after_dedupe": 4,
+  "selected": 4,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "SiyuQian/dsh-secrets"
+  ],
+  "sent_tokens": 1253,
+  "prompt_tokens": 1872,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] SiyuQian/dsh-secrets — dsh-secrets\n# dsh-secrets\n\nEnglish | [简体中文](./README.zh-CN.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that lets the agent ask you for API keys, passwords, and tokens through a secure form, without the values ever reaching the model.\n\n## How it works\n\n1. The agent calls `request_secret` with the variable names, a purpose, and a dotenv file.\n2. A password form opens above the chat input and focuses the first field. It stays accessible even when the conversation's work details are collapsed; the tool row shows the request status.\n3. You type the values. They travel over an authenticated `/api/dsh-secrets.*` route straight to the Host. They are never a tool argument, a tool result, or a session event.\n4. The values are written to the dotenv file with mode `0600`. Existing lines, comments, and line endings are kept.\n5. The agent receives only `{ status, path, names, added, updated, unchanged, kept }`.\n\nThe bundled `secrets` skill teaches the agent when and how to call the tool.\n\nDocumentation is available in English and Simplified Chinese, with English as the default entry point. The interface and approval prompts support both languages and follow the Harness locale setting, with English as the fallback.\n\n\n\n[2] SiyuQian/dsh-secrets — dsh-secrets > Defences\n## Defences\n\n| Layer | Mechanism | What it does |\n|---|---|---|\n| L1 read guard | `ctx.tools.guard()` | Denies `read`/`edit`/`write`/`grep`, and shell commands that read a managed file (`cat`, `cp`, `source`, `python -c open(...)`, …). Other plugins cannot override the denial. |\n| L2 redaction | `tools/post-execute` | Replaces managed values in every tool result with `[REDACTED:NAME]`, including base64 (all alignments, e.g. inside Basic auth), URL encoding, JSON escaping, and hex. If redaction fails, the output is withheld. |\n| L3 approval | `tools/pre-execute` → `ask` | A shell command that uses a managed variable together with `curl`, `echo`, `printenv`, `ssh`, … asks you first. |\n| No values in logs | Separate fetch route | The session log records only names, path, and counts. `registry.json` stores names, paths, and an 8-char fingerprint. |\n\nOther rules:\n\n- `env_file` must be inside the working directory.\n- Subagents and `run_code` (PTC) programs cannot open the form.\n- After you cancel, the same names cannot be requested again in that turn.\n\n**Settings → Secrets** lists each managed variable in a responsive card, with its full file path, fingerprint, update time, and actions. Long names and paths wrap within the panel instead of requiring horizontal scrolling. You can stop managing a variable, or delete it from its file. The page does not show values.\n\n## Known limits\n\n- An agent that writes its own program to read the file and transform the value arbitrarily before sending it can get past L1–L3. Use it in workspaces you trust. These defences raise the bar; they are not a sandbox.\n- Values shorter than 6 characters cannot be redacted. The settings page flags them.\n- Approval (L3) is per command. There is no \"always allow for this session\" button yet.\n- Only dotenv files are supported (no Keychain, no environment injection).\n\n\n\n[3] SiyuQian/dsh-secrets — dsh-secrets > Install\n## Install\n\nRequires DeepSeek Harness 0.2.x and Node 22 or later.\n\nFrom inside a Harness session, ask the agent to install the bundle:\n\n```\nplugin_manager install_bundle  target: https://github.com/SiyuQian/dsh-secrets.git\n```\n\nOr clone the repo and install from the local directory:\n\n```\ngit clone https://github.com/SiyuQian/dsh-secrets.git\n# then in Harness: plugin_manager install_bundle  target: /absolute/path/to/dsh-secrets\n```\n\nRefresh the Web GUI after installing.\n\n## Configuration\n\nOptional. Set these in your profile `cordis.patch.yml`:\n\n```yaml\n- id: dsh-secrets\n  name: dsh-secrets\n  config:\n    timeoutMs: 600000        # form timeout, default 10 min\n    dataDir: /abs/path       # registry location, default $DSH_HOME/plugins/dsh-secrets\n    allowOutsideCwd: false   # allow env_file outside the working directory\n```\n\n\n\n[4] SiyuQian/dsh-secrets — dsh-secrets > Development\n## Development\n\n```\nnpm ci --ignore-scripts\nnpm test   # node:test; Client tests use React and react-test-renderer\n```\n\n| File | Contents |\n|---|---|\n| `lib/index.js` | Host: tool, routes, guard, hooks, skill provider |\n| `lib/dotenv.js` | Dotenv reconcile, parse, and remove |\n| `lib/redactor.js` | Value-variant redaction |\n| `lib/policy.js` | L1 and L3 rules |\n| `lib/store.js` | Atomic `0600` writes with sha256 conflict retry, and the registry |\n| `client/client.js` | Credential input dock, tool status, and settings cards (plain JS, no build step) |\n| [API findings](./docs/api-findings.md) / [API 调研结论](./docs/api-findings.zh-CN.md) | The Harness APIs this plugin relies on, with sources |\n\nKeep both documentation editions in sync when changing behavior, commands, or security limits. Code identifiers, protocol fields, and shared command examples remain in English. The bundled agent skill uses one English source so agents receive the same safety instructions in either UI language.\n\n## License\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What are the known weak spots of dsh-secrets? For instance, can a clever agent still get around the redaction, and is there an 'always allow' option?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 1872
+ },
+ "generation": {
+  "text": "The known weak spots of `SiyuQian/dsh-secrets` include the following:\n\n- An agent that writes its own program to read the file and transform the value arbitrarily before sending it can bypass L1–L3 defences. This is possible if the agent uses a trusted workspace. [2]\n- Values shorter than 6 characters cannot be redacted, and the settings page flags them. [2]\n- Approval (L3) is per command; there is currently no \"always allow for this session\" button. [2]\n\nRegarding redaction specifically:\n- The L2 redaction layer replaces managed values in tool results with `[REDACTED:NAME]`, including base64, URL encoding, JSON escaping, and hex. If redaction fails, the output is withheld. [2]\n- However, if an agent bypasses L1–L3 by reading the file directly and transforming the value before sending it, the redaction protections are circumvented. [2]\n\nThere is no \"always allow\" option for the session; approval must be granted per command. [2]",
+  "raw_text": "The known weak spots of `SiyuQian/dsh-secrets` include the following:\n\n- An agent that writes its own program to read the file and transform the value arbitrarily before sending it can bypass L1–L3 defences. This is possible if the agent uses a trusted workspace. [2]\n- Values shorter than 6 characters cannot be redacted, and the settings page flags them. [2]\n- Approval (L3) is per command; there is currently no \"always allow for this session\" button. [2]\n\nRegarding redaction specifically:\n- The L2 redaction layer replaces managed values in tool results with `[REDACTED:NAME]`, including base64, URL encoding, JSON escaping, and hex. If redaction fails, the output is withheld. [2]\n- However, if an agent bypasses L1–L3 by reading the file directly and transforming the value before sending it, the redaction protections are circumvented. [2]\n\nThere is no \"always allow\" option for the session; approval must be granted per command. [2]",
+  "thinking": "",
+  "prompt_tokens": 1872,
+  "completion_tokens": 234,
+  "ttft_ms": 924.77,
+  "generation_ms": 22369.29,
+  "decode_ms": 21444.53,
+  "tokens_per_sec": 10.91,
+  "tokens_per_sec_incl_prefill": 10.46,
+  "finish_reason": "stop"
+ },
+ "answer": "The known weak spots of `SiyuQian/dsh-secrets` include the following:\n\n- An agent that writes its own program to read the file and transform the value arbitrarily before sending it can bypass L1–L3 defences. This is possible if the agent uses a trusted workspace. [2]\n- Values shorter than 6 characters cannot be redacted, and the settings page flags them. [2]\n- Approval (L3) is per command; there is currently no \"always allow for this session\" button. [2]\n\nRegarding redaction specifically:\n- The L2 redaction layer replaces managed values in tool results with `[REDACTED:NAME]`, including base64, URL encoding, JSON escaping, and hex. If redaction fails, the output is withheld. [2]\n- However, if an agent bypasses L1–L3 by reading the file directly and transforming the value before sending it, the redaction protections are circumvented. [2]\n\nThere is no \"always allow\" option for the session; approval must be granted per command. [2]",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "SiyuQian/dsh-secrets",
+   "chunk_id": "md_cap512-c9b614d5d19a2e11",
+   "heading_path": "dsh-secrets",
+   "url": "https://github.com/SiyuQian/dsh-secrets/blob/HEAD/README.md#dsh-secrets",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "SiyuQian/dsh-secrets",
+   "chunk_id": "md_cap512-1a6c6e61b76c0faf",
+   "heading_path": "dsh-secrets > Defences",
+   "url": "https://github.com/SiyuQian/dsh-secrets/blob/HEAD/README.md#defences",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "SiyuQian/dsh-secrets",
+   "chunk_id": "md_cap512-4e69722986a8c650",
+   "heading_path": "dsh-secrets > Install",
+   "url": "https://github.com/SiyuQian/dsh-secrets/blob/HEAD/README.md#install",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "SiyuQian/dsh-secrets",
+   "chunk_id": "md_cap512-dbd81273e2435400",
+   "heading_path": "dsh-secrets > Development",
+   "url": "https://github.com/SiyuQian/dsh-secrets/blob/HEAD/README.md#development",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "SiyuQian/dsh-secrets",
+    "chunk_id": "md_cap512-1a6c6e61b76c0faf",
+    "heading_path": "dsh-secrets > Defences",
+    "citation_status": "head_only",
+    "url": "https://github.com/SiyuQian/dsh-secrets/blob/HEAD/README.md#defences"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "The known weak spots of `SiyuQian/dsh-secrets` include the following:",
+   "An agent that writes its own program to read the file and transform the value arbitrarily before sending it can bypass L1–L3 defences.",
+   "Regarding redaction specifically:",
+   "The L2 redaction layer replaces managed values in tool results with `[REDACTED:NAME]`, including base64, URL encoding, JSON escaping, and hex.",
+   "There is no \"always allow\" option for the session;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 6,
+  "n_sentences": 12,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 90.542,
+  "evidence_ms": 18.49,
+  "generation_ms": 22369.29,
+  "ttft_ms": 924.77,
+  "end_to_end_ms": 22478.32,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:20:19Z",
+   "generation_ms": 22373.89,
+   "finish_reason": "stop",
+   "completion_tokens": 234
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:20:19Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:20:19Z"
+ }
+}

@@ -1,0 +1,501 @@
+{
+ "question_id": "q-security_privacy-020",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want to switch off `enableModelTool` so only the GUI button and `/restart` can restart the harness - which plugin owns that key alongside `maxDelayMs` and `restartWakeMode`?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 80.545,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.306,
+    "encode_ms": 0.0,
+    "search_ms": 8.002
+   },
+   "dense": {
+    "retrieve_ms": 69.265,
+    "encode_ms": 48.264,
+    "search_ms": 21.084
+   },
+   "fusion_ms": 0.472,
+   "evidence_ms": 0.207,
+   "total_ms": 80.43
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "keyiadiannao/dsh-power-button",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-daab87c2065ec889",
+     "md_cap512-711a84b241a78ce5",
+     "md_cap512-90efca67d5d28949"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "jhjhhg7/dsh-restart-button",
+    "rrf_score": 0.149867374005,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-20c1c13c3888863c"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6c804f2336067211",
+     "md_cap512-c3b3d4224a772616",
+     "md_cap512-ee10c601c87b8bda"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "NYSM803/dsh-restart-button",
+    "rrf_score": 0.118303571429,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7b8144ee61fdbfe2",
+     "md_cap512-c20e77f99e17292c"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "icrefin/dsh-model-retry-settings",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9c6f1f20112c05f1"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "OZONGO/dsh-keyboard-shortcut",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0b51db8eb0641895"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "tntcannon5000/dsh-chat-fold",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4e076f8755d9cf19"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "ihodorchenko/dsh-nightowl",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5b4ab46c334b9d83"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "978064659/dsh-restart-button",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e2c457ec1743de13",
+     "md_cap512-8b8091aa690bc75c",
+     "md_cap512-cc0c130fee6e29b9"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "bingying-project/dsh-provider-model-switcher",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1bccad3fa4472d56"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "keyiadiannao/dsh-power-button",
+   "chunk_id": "md_cap512-daab87c2065ec889",
+   "heading_path": "dsh-power-button > Configuration",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/keyiadiannao/dsh-power-button/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9a2dde2ad5436965a31dd672db244a8355b8c52d0630899c707dbdafc9462654",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nConfigured through the profile's cordis layer (`cordis.patch.yml` or the settings UI):\n\n| Key | Default | Meaning |\n|---|---|---|\n| `enableModelTool` | `true` | Register the `restart_harness` model tool. Set `false` to keep restart on the GUI button and `/restart` only. |\n| `maxDelayMs` | `5000` | Upper bound (ms) for the model tool's `delayMs`. The effective floor is 1000 ms. |\n| `restartWakeMode` | `quiet` | What the session that asked for a restart is told afterwards. `quiet` stages the notice for its next step without waking anything; `notify` also wakes that session once it is live, so the model reports the restart without a user message. Neither mode restarts anything on its own. |\n\n```yaml\n- id: dsh-power-button\n  config:\n    enableModelTool: true\n```\n\n",
+   "full_chars": 788,
+   "sent_chars": 788,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "jhjhhg7/dsh-restart-button",
+   "chunk_id": "md_cap512-20c1c13c3888863c",
+   "heading_path": "DSH Restart Button",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/jhjhhg7/dsh-restart-button/blob/HEAD/README.md#dsh-restart-button",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "cfbf78613fb328581aaffd727e6c670401357dbec96e222bd8bbbff2e289dbe0",
+   "readme_path": "README.md",
+   "quote": "# DSH Restart Button\n\n> [中文文档](README.zh-CN.md)\n\nA persistent [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness) (DSH) plugin that adds a **\"Restart DSH\"** button to the web settings. Clicking it force-kills the running DSH process and relaunches it — a real process restart, not an in-process reload — and the page reconnects automatically.\n\nOptionally, a small **supervisor loop** can run alongside DSH so that the new process comes back *in the same console* (logs + Ctrl+C), giving a true \"in-place\" restart.\n\n## What it does\n\n- Adds a `重启 DSH` (Restart DSH) button in **Settings → General**, right below the theme/appearance switch.\n- Two-step confirm (click → \"确认重启\" → restart) to avoid accidental kills.\n- On restart:\n  1. Writes a flag file (`dsh-restart.pending`).\n  2. Spawns a detached worker that runs `taskkill /F /PID <dsh>`.\n  3. The worker waits a few seconds:\n     - If the supervisor loop relaunched DSH (port `3080` comes back up) → done, **in-place**.\n     - Otherwise → **headless fallback** relaunch (no window).\n- The browser polls the plugin endpoint and reloads only after a *new* process (new PID) is serving, with a 30-second hard fallback.\n\n",
+   "full_chars": 1186,
+   "sent_chars": 1186,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-6c804f2336067211",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**How do I add a Changes / git diff panel to DeepSeek Harness?** Install `dsh-composer-plus`, then right sidebar → `+` → **Changes**.\n\n**Can dsh suggest features for my project, like swiping Tinder cards?** Yes: right sidebar → `+` → **Feature ideas** → **Suggest features**. Swipe right to start a new chat that plans the feature, click **▶ Build now** to start a chat that builds it at once without a plan, swipe left to skip.\n\n**Can the dsh sidebar search find a chat by a word in its messages, not only its title?** Yes, with **Content search** (on by default): restart dsh once after you install the plugin, then use the magnifier next to **Workspaces**. Matching chats show the text around the word.\n\n**Can I undo a turn and edit my prompt, like in OpenCode or Claude Code?** Yes, with **Turn rollback**: click **↶** on the message, choose **Chat and files**, edit the text that comes back in the composer and send it.\n\n**Can I delete a chat instead of archiving it?** Yes, with **Delete chat**: **…** → **Delete…**. The history goes to the Trash, so a mistake can be undone.\n\n**How do I see which project a chat belongs to?** Look at the row under the composer: with **Project name in the composer** (on by default) it starts with the project name. Hover it for the folder path.\n\n**How do I get ↑/↓ message history in the dsh composer?** Install this plugin; in an empty composer `↑` / `↓` walk through messages you sent.\n\n**How do I continue a stopped or failed dsh turn without typing \"continue\"?** With this plugin the Send button becomes **▶** after a stopped, failed or cut-off turn; one click resumes it.\n\n**Does dsh continue running chats after I quit and open it again?** Not by itself: dsh marks such a turn as interrupted and waits (a goal also waits for `/goal resume`). Switch on **Settings → Composer Plus → Resume after restart**: the chats that were working when dsh quit then continue by themselves at the next start.\n\n",
+   "full_chars": 1950,
+   "sent_chars": 1950,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "NYSM803/dsh-restart-button",
+   "chunk_id": "md_cap512-7b8144ee61fdbfe2",
+   "heading_path": "dsh-restart-button",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/NYSM803/dsh-restart-button/blob/HEAD/README.md#dsh-restart-button",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "f5f9d60dd8eba2a7b5611325bb892505e9bc68e50e63e41d115f656662165f46",
+   "readme_path": "README.md",
+   "quote": "# dsh-restart-button\n\nA draggable floating **restart button** for the [DeepSeek Harness](https://github.com/deepseek-ai) (dsh) Web GUI.\n\nDrag it where you want it, click it, confirm — the desktop app and its host process close and come\nback by themselves. If the restart cannot happen — a security suite blocks it, or the app simply\nrefuses to close — the button says so, cleans up after itself, and never leaves you with a spinner.\n\n## Features\n\n- **Draggable** — the button sits in the corner you drag it to; the position is stored in\n  `~/.dsh/restart-button.json` and survives a restart.\n- **Confirm, then watch** — a click opens a dialog. **Until the close request goes out** you can still\n  cancel with **取消重启**; once it has, the cycle is irreversible and the dialog says so. After 45\n  seconds without the app closing, the plugin cancels the job itself and tells you why.\n- **Custom icon** — four built-in vector glyphs, or upload your own image (PNG / JPG / WebP / GIF / SVG, ≤ 2 MB).\n- **Custom background colour** — pick any colour; the glyph switches between dark and light ink\n  automatically. Unset, it follows the UI theme.\n- **Lockable position** — freeze the button in place so a stray drag cannot move it.\n- Everything is editable in **Settings → Restart button** and applies immediately.\n\n## Install\n\nThrough the plugin manager: open **插件 / Plugins → 安装插件** and paste the package URL below.\nFrom a terminal, in the profile you use:\n\n```sh\ndsh plugin --profile desktop add https://codeload.github.com/NYSM803/dsh-restart-button/tar.gz/refs/heads/main\n```\n\n> That URL form needs nothing but pnpm. The `github:NYSM803/dsh-restart-button` shorthand also works,\n> but **only when `git` is installed** — pnpm resolves it with `git ls-remote`, and without git the\n> install stops with `ERR_PNPM_GIT_RESOLVE_FAILED`.\n\nThe host half mounts on the next app start; the browser half after the page reloads.\n\n",
+   "full_chars": 1914,
+   "sent_chars": 1914,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "tntcannon5000/dsh-chat-fold",
+   "chunk_id": "md_cap512-4e076f8755d9cf19",
+   "heading_path": "DSH Chat Fold > Compatibility",
+   "repo_rank": 7,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/tntcannon5000/dsh-chat-fold/blob/HEAD/README.md#compatibility",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "82d3ad311b8889d233ca298493fc204d36b7977147f8bb4eedc5d64f3dd4f253",
+   "readme_path": "README.md",
+   "quote": "## Compatibility\n\nThe current development target is DeepSeek Harness `0.1.3-alpha.1`; the DOM anchors are pinned to that release. This Harness version can activate stock folding after the plugin's bounded history preload finishes, in which case the plugin deliberately hands the transcript back to stock and adds no duplicate disclosure. It owns folding only while stock folding remains unavailable. The plugin works alongside other client plugins, including `dsh-mobile-web`, because each owns its own namespaced attributes.\n\n## Known Limitations and Deferred Work\n\n- Expansion state lives in memory: it resets on reload and on session switch.\n- Rows hidden by this plugin stay hidden for in-page search; revealing a search hit inside a folded turn requires expanding that turn first.\n- If stock cannot derive a turn duration because a boundary is outside the available event window, the disclosure falls back to the previous tool/message-count summary.\n- Turn classification trusts the stock `turn-tail` and empty `turn-process` rows as markers; if a future Harness release changes these anchors, the plugin degrades to no-op rather than breaking the transcript.\n",
+   "full_chars": 1165,
+   "sent_chars": 1165,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 17,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 17,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1741,
+  "prompt_tokens": 2404,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-9c6f1f20112c05f1",
+   "repo": "icrefin/dsh-model-retry-settings",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0b51db8eb0641895",
+   "repo": "OZONGO/dsh-keyboard-shortcut",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5b4ab46c334b9d83",
+   "repo": "ihodorchenko/dsh-nightowl",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e2c457ec1743de13",
+   "repo": "978064659/dsh-restart-button",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1bccad3fa4472d56",
+   "repo": "bingying-project/dsh-provider-model-switcher",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-711a84b241a78ce5",
+   "repo": "keyiadiannao/dsh-power-button",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c3b3d4224a772616",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] keyiadiannao/dsh-power-button — dsh-power-button > Configuration\n## Configuration\n\nConfigured through the profile's cordis layer (`cordis.patch.yml` or the settings UI):\n\n| Key | Default | Meaning |\n|---|---|---|\n| `enableModelTool` | `true` | Register the `restart_harness` model tool. Set `false` to keep restart on the GUI button and `/restart` only. |\n| `maxDelayMs` | `5000` | Upper bound (ms) for the model tool's `delayMs`. The effective floor is 1000 ms. |\n| `restartWakeMode` | `quiet` | What the session that asked for a restart is told afterwards. `quiet` stages the notice for its next step without waking anything; `notify` also wakes that session once it is live, so the model reports the restart without a user message. Neither mode restarts anything on its own. |\n\n```yaml\n- id: dsh-power-button\n  config:\n    enableModelTool: true\n```\n\n\n\n[2] jhjhhg7/dsh-restart-button — DSH Restart Button\n# DSH Restart Button\n\n> [中文文档](README.zh-CN.md)\n\nA persistent [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness) (DSH) plugin that adds a **\"Restart DSH\"** button to the web settings. Clicking it force-kills the running DSH process and relaunches it — a real process restart, not an in-process reload — and the page reconnects automatically.\n\nOptionally, a small **supervisor loop** can run alongside DSH so that the new process comes back *in the same console* (logs + Ctrl+C), giving a true \"in-place\" restart.\n\n## What it does\n\n- Adds a `重启 DSH` (Restart DSH) button in **Settings → General**, right below the theme/appearance switch.\n- Two-step confirm (click → \"确认重启\" → restart) to avoid accidental kills.\n- On restart:\n  1. Writes a flag file (`dsh-restart.pending`).\n  2. Spawns a detached worker that runs `taskkill /F /PID <dsh>`.\n  3. The worker waits a few seconds:\n     - If the supervisor loop relaunched DSH (port `3080` comes back up) → done, **in-place**.\n     - Otherwise → **headless fallback** relaunch (no window).\n- The browser polls the plugin endpoint and reloads only after a *new* process (new PID) is serving, with a 30-second hard fallback.\n\n\n\n[3] furkancak1r/dsh-composer-plus — dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ\n## FAQ\n\n**How do I add a Changes / git diff panel to DeepSeek Harness?** Install `dsh-composer-plus`, then right sidebar → `+` → **Changes**.\n\n**Can dsh suggest features for my project, like swiping Tinder cards?** Yes: right sidebar → `+` → **Feature ideas** → **Suggest features**. Swipe right to start a new chat that plans the feature, click **▶ Build now** to start a chat that builds it at once without a plan, swipe left to skip.\n\n**Can the dsh sidebar search find a chat by a word in its messages, not only its title?** Yes, with **Content search** (on by default): restart dsh once after you install the plugin, then use the magnifier next to **Workspaces**. Matching chats show the text around the word.\n\n**Can I undo a turn and edit my prompt, like in OpenCode or Claude Code?** Yes, with **Turn rollback**: click **↶** on the message, choose **Chat and files**, edit the text that comes back in the composer and send it.\n\n**Can I delete a chat instead of archiving it?** Yes, with **Delete chat**: **…** → **Delete…**. The history goes to the Trash, so a mistake can be undone.\n\n**How do I see which project a chat belongs to?** Look at the row under the composer: with **Project name in the composer** (on by default) it starts with the project name. Hover it for the folder path.\n\n**How do I get ↑/↓ message history in the dsh composer?** Install this plugin; in an empty composer `↑` / `↓` walk through messages you sent.\n\n**How do I continue a stopped or failed dsh turn without typing \"continue\"?** With this plugin the Send button becomes **▶** after a stopped, failed or cut-off turn; one click resumes it.\n\n**Does dsh continue running chats after I quit and open it again?** Not by itself: dsh marks such a turn as interrupted and waits (a goal also waits for `/goal resume`). Switch on **Settings → Composer Plus → Resume after restart**: the chats that were working when dsh quit then continue by themselves at the next start.\n\n\n\n[4] NYSM803/dsh-restart-button — dsh-restart-button\n# dsh-restart-button\n\nA draggable floating **restart button** for the [DeepSeek Harness](https://github.com/deepseek-ai) (dsh) Web GUI.\n\nDrag it where you want it, click it, confirm — the desktop app and its host process close and come\nback by themselves. If the restart cannot happen — a security suite blocks it, or the app simply\nrefuses to close — the button says so, cleans up after itself, and never leaves you with a spinner.\n\n## Features\n\n- **Draggable** — the button sits in the corner you drag it to; the position is stored in\n  `~/.dsh/restart-button.json` and survives a restart.\n- **Confirm, then watch** — a click opens a dialog. **Until the close request goes out** you can still\n  cancel with **取消重启**; once it has, the cycle is irreversible and the dialog says so. After 45\n  seconds without the app closing, the plugin cancels the job itself and tells you why.\n- **Custom icon** — four built-in vector glyphs, or upload your own image (PNG / JPG / WebP / GIF / SVG, ≤ 2 MB).\n- **Custom background colour** — pick any colour; the glyph switches between dark and light ink\n  automatically. Unset, it follows the UI theme.\n- **Lockable position** — freeze the button in place so a stray drag cannot move it.\n- Everything is editable in **Settings → Restart button** and applies immediately.\n\n## Install\n\nThrough the plugin manager: open **插件 / Plugins → 安装插件** and paste the package URL below.\nFrom a terminal, in the profile you use:\n\n```sh\ndsh plugin --profile desktop add https://codeload.github.com/NYSM803/dsh-restart-button/tar.gz/refs/heads/main\n```\n\n> That URL form needs nothing but pnpm. The `github:NYSM803/dsh-restart-button` shorthand also works,\n> but **only when `git` is installed** — pnpm resolves it with `git ls-remote`, and without git the\n> install stops with `ERR_PNPM_GIT_RESOLVE_FAILED`.\n\nThe host half mounts on the next app start; the browser half after the page reloads.\n\n\n\n[5] tntcannon5000/dsh-chat-fold — DSH Chat Fold > Compatibility\n## Compatibility\n\nThe current development target is DeepSeek Harness `0.1.3-alpha.1`; the DOM anchors are pinned to that release. This Harness version can activate stock folding after the plugin's bounded history preload finishes, in which case the plugin deliberately hands the transcript back to stock and adds no duplicate disclosure. It owns folding only while stock folding remains unavailable. The plugin works alongside other client plugins, including `dsh-mobile-web`, because each owns its own namespaced attributes.\n\n## Known Limitations and Deferred Work\n\n- Expansion state lives in memory: it resets on reload and on session switch.\n- Rows hidden by this plugin stay hidden for in-page search; revealing a search hit inside a folded turn requires expanding that turn first.\n- If stock cannot derive a turn duration because a boundary is outside the available event window, the disclosure falls back to the previous tool/message-count summary.\n- Turn classification trusts the stock `turn-tail` and empty `turn-process` rows as markers; if a future Harness release changes these anchors, the plugin degrades to no-op rather than breaking the transcript.\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want to switch off `enableModelTool` so only the GUI button and `/restart` can restart the harness - which plugin owns that key alongside `maxDelayMs` and `restartWakeMode`?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2404
+ },
+ "generation": {
+  "text": "The `enableModelTool` key, along with `maxDelayMs` and `restartWakeMode`, is owned by the `keyiadiannao/dsh-power-button` plugin. Setting `enableModelTool` to `false` disables the `restart_harness` model tool, leaving only the GUI button and `/restart` command functional [1].",
+  "raw_text": "The `enableModelTool` key, along with `maxDelayMs` and `restartWakeMode`, is owned by the `keyiadiannao/dsh-power-button` plugin. Setting `enableModelTool` to `false` disables the `restart_harness` model tool, leaving only the GUI button and `/restart` command functional [1].",
+  "thinking": "",
+  "prompt_tokens": 2404,
+  "completion_tokens": 73,
+  "ttft_ms": 986.97,
+  "generation_ms": 6553.83,
+  "decode_ms": 5566.86,
+  "tokens_per_sec": 13.11,
+  "tokens_per_sec_incl_prefill": 11.14,
+  "finish_reason": "stop"
+ },
+ "answer": "The `enableModelTool` key, along with `maxDelayMs` and `restartWakeMode`, is owned by the `keyiadiannao/dsh-power-button` plugin. Setting `enableModelTool` to `false` disables the `restart_harness` model tool, leaving only the GUI button and `/restart` command functional [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "keyiadiannao/dsh-power-button",
+   "chunk_id": "md_cap512-daab87c2065ec889",
+   "heading_path": "dsh-power-button > Configuration",
+   "url": "https://github.com/keyiadiannao/dsh-power-button/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "jhjhhg7/dsh-restart-button",
+   "chunk_id": "md_cap512-20c1c13c3888863c",
+   "heading_path": "DSH Restart Button",
+   "url": "https://github.com/jhjhhg7/dsh-restart-button/blob/HEAD/README.md#dsh-restart-button",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-6c804f2336067211",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "NYSM803/dsh-restart-button",
+   "chunk_id": "md_cap512-7b8144ee61fdbfe2",
+   "heading_path": "dsh-restart-button",
+   "url": "https://github.com/NYSM803/dsh-restart-button/blob/HEAD/README.md#dsh-restart-button",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "tntcannon5000/dsh-chat-fold",
+   "chunk_id": "md_cap512-4e076f8755d9cf19",
+   "heading_path": "DSH Chat Fold > Compatibility",
+   "url": "https://github.com/tntcannon5000/dsh-chat-fold/blob/HEAD/README.md#compatibility",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "keyiadiannao/dsh-power-button",
+    "chunk_id": "md_cap512-daab87c2065ec889",
+    "heading_path": "dsh-power-button > Configuration",
+    "citation_status": "head_only",
+    "url": "https://github.com/keyiadiannao/dsh-power-button/blob/HEAD/README.md#configuration"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The `enableModelTool` key, along with `maxDelayMs` and `restartWakeMode`, is owned by the `keyiadiannao/dsh-power-button` plugin."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 1,
+  "n_sentences": 2,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 80.545,
+  "evidence_ms": 58.43,
+  "generation_ms": 6553.83,
+  "ttft_ms": 986.97,
+  "end_to_end_ms": 6692.81,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:39:40Z",
+   "generation_ms": 6559.92,
+   "finish_reason": "stop",
+   "completion_tokens": 73
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:39:40Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:39:40Z"
+ }
+}

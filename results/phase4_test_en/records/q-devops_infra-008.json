@@ -1,0 +1,529 @@
+{
+ "question_id": "q-devops_infra-008",
+ "task_type": null,
+ "subtype": null,
+ "question": "The MCP client here only accepts a URL plus static headers, so I want a pure patch row pointing at a managed memory endpoint that reads the bearer token from the environment when the profile loads, with no plugin code shipped.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 98.203,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 12.169,
+    "encode_ms": 0.0,
+    "search_ms": 12.0
+   },
+   "dense": {
+    "retrieve_ms": 83.03,
+    "encode_ms": 62.406,
+    "search_ms": 20.401
+   },
+   "fusion_ms": 0.49,
+   "evidence_ms": 0.304,
+   "total_ms": 98.103
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "shutongX/dsh-mcp-console",
+    "rrf_score": 0.190476190476,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a18f43d6b4103ebf"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "artorias-zj/dsh-skill-mcp-tool",
+    "rrf_score": 0.174208144796,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-eb4c8bba43447569",
+     "md_cap512-a377129208f5ed90"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "renorai/dsh-renor",
+    "rrf_score": 0.150252525253,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-37547b3992343c8b",
+     "md_cap512-2f3b8926146200ee",
+     "md_cap512-56a9460023e8464e"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "tyrantblue/dsh-trek-mcp",
+    "rrf_score": 0.15,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0972f375007e5e35",
+     "md_cap512-5ab9c24ff3cfe5c6",
+     "md_cap512-1c0453a5ddc44fbe"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "CorgiCorner/bisibility-dsh-plugin",
+    "rrf_score": 0.135416666667,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6625e88796ddfe67"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "moreWax/dsh-mcp-manager",
+    "rrf_score": 0.129120879121,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e021bf6d5327d778"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "hyqhyq3/dsh-mcp-manager",
+    "rrf_score": 0.118947368421,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cc44564a7b035894",
+     "md_cap512-2e70d54c9cd1a833",
+     "md_cap512-f2ef31f84d362e5b"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "KitanWang/dsh-figma-plugin",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4f013ece8764bbbe",
+     "md_cap512-37dce3774323a2a7"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "JayYuen666/dsh-scrapling",
+    "rrf_score": 0.099390243902,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-af490e5001687729",
+     "md_cap512-c445bf39da1b3576",
+     "md_cap512-ab3c1697f359d61e"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "hualiong/dsh-oauth-mcp-client",
+    "rrf_score": 0.097037037037,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d5cd56a6eba013e5",
+     "md_cap512-c9f20a99da7d21ec",
+     "md_cap512-3e817c9c694cf0d0"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "shutongX/dsh-mcp-console",
+   "chunk_id": "md_cap512-a18f43d6b4103ebf",
+   "heading_path": "dsh-mcp-console > Notes and limits",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/shutongX/dsh-mcp-console/blob/HEAD/README.md#notes-and-limits",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d71cd6a078fde68fb52322d9591ea19e993d2109e71e490609fbfd8331a4f5ae",
+   "readme_path": "README.md",
+   "quote": "## Notes and limits\n\n- OAuth tokens are stored in clear text inside `cordis.patch.yml`, because the official MCP client only accepts static headers. Keep that file to yourself.\n- No token refresh yet. When a token expires the row returns to \"needs sign-in\"; clicking the button again re-authorizes (the first round trip registers a client, later ones reuse it).\n- Servers are written into a marker-delimited block (`# >>> dsh-mcp-console:begin`). Other entries in that file are left untouched, including rows written by other plugins.\n- Tested with DSH 0.2.1 on Windows (the desktop build does not hot-apply profile config, so installs and upgrades need an app restart).\n\n## Development\n\nPure ESM JavaScript, no build step.\n\n| File | Role |\n| --- | --- |\n| `lib/index.js` | host half: patch block I/O, status probe, OAuth routes, import/export, diagnostics |\n| `lib/oauth.js` | discovery, DCR, PKCE, loopback callback, token exchange |\n| `lib/client.js` | web bundle, wrapped in `window.__ModuleLoader__.load` |\n| `node_modules/yaml` | vendored, shipped through `bundledDependencies` |\n\nTo hack on it, link the folder into a profile (`\"dsh-mcp-console\": \"link:<path>\"` + `bundles`) and restart.\n\n## License\n\nBSD-3-Clause.\n",
+   "full_chars": 1222,
+   "sent_chars": 1222,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "artorias-zj/dsh-skill-mcp-tool",
+   "chunk_id": "md_cap512-eb4c8bba43447569",
+   "heading_path": "dsh-skill-mcp-tool > Features",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/artorias-zj/dsh-skill-mcp-tool/blob/afc12b112cac21246dd8b0857e491b8d6f73ca4f/README.md#features",
+   "citation_status": "pinned_commit",
+   "commit_sha": "afc12b112cac21246dd8b0857e491b8d6f73ca4f",
+   "readme_sha256": "7654bb8c3e48fa36ff3378d61cd4fd614119911a7b951f21ee0103e996ff7c91",
+   "readme_path": "README.md",
+   "quote": "- **Why the plugin has to do it.** `@deepseek-ai/dsh-mcp-client` builds its transport as `new StreamableHTTPClientTransport(url, { requestInit: { headers } })` — its config schema has only `url` and `headers`, **no `authProvider`**, and it never surfaces `UnauthorizedError`. So there is no hook to hand DSH an OAuth provider. The plugin runs the authorization-code flow itself and writes the resulting token into that row's `Authorization` header, which DSH then sends like any static bearer.\n- **Standards-based, no secrets to register.** It discovers the protected-resource metadata (RFC 9728) and authorization-server metadata (RFC 8414 / OIDC), registers itself as a public client (RFC 7591), and uses **PKCE S256** with no client secret. `resource` is sent per RFC 8707 so the token is scoped to that server.\n- **The browser does the login.** The callback listener binds **only `127.0.0.1`** on a random port, validates `state` with a constant-time compare, and shuts down as soon as the code arrives (5-minute timeout).\n- **Tokens never reach the browser.** The UI sees only \"authorized / expired\", the expiry time, and whether a refresh token exists. `refresh_token` lives in `<dshHome>/skill-mcp-tool/oauth.json` (mode 600); only the access token is written into `cordis.patch.yml`.\n- **Refresh is explicit.** A *Refresh token* button rotates the access token and rewrites the row, which makes DSH remount it. Servers without a refresh token say so up front — they need re-authorization when they expire.\n- **Disconnect cleans up.** It deletes the stored record *and* removes the `Authorization` header it wrote, so the row does not keep a dead token.\n- A hand-written static `Authorization` header is recognised and reported as such — that row needs no OAuth flow.\n\n**Backup: export / import your setup (for moving machines)**\n\nThe **Backup** tab packs everything this plugin manages — **Skills + MCP servers + Git source records** — into a single JSON file you can import on a new machine.\n\nTwo payload modes, chosen at export time:\n\n",
+   "full_chars": 2045,
+   "sent_chars": 2045,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "renorai/dsh-renor",
+   "chunk_id": "md_cap512-37547b3992343c8b",
+   "heading_path": "dsh-renor > Why an API key and not a browser sign-in",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/renorai/dsh-renor/blob/HEAD/README.md#why-an-api-key-and-not-a-browser-sign-in",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "85f5fab3a30d57cdfa82ac7510591047e14c38131837b65861829e2c883207c5",
+   "readme_path": "README.md",
+   "quote": "## Why an API key and not a browser sign-in\n\nRenor also supports OAuth for MCP clients that implement it. The `@deepseek-ai/dsh-mcp-client` version checked when this was written (0.2.2-rc.1) has no OAuth option: its streamable-http config accepts a URL and static headers only. So this plugin sends your Renor API key as `Authorization: Bearer <key>`. The key is read from `RENOR_API_KEY` when DSH loads the profile; it is not written to `cordis.patch.yml`. If a later DSH release adds OAuth for MCP servers, this plugin should switch to it.\n\nIf `RENOR_API_KEY` is not set, the plugin sends an empty `Authorization` header. Renor answers 401, the Renor tools do not appear, an error is logged, and DSH still starts.\n\n",
+   "full_chars": 717,
+   "sent_chars": 717,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "tyrantblue/dsh-trek-mcp",
+   "chunk_id": "md_cap512-0972f375007e5e35",
+   "heading_path": "dsh-trek-mcp > Configuration reference",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/tyrantblue/dsh-trek-mcp/blob/HEAD/README.md#configuration-reference",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6003129d21174445c8fb888f7203430db2de689468309cd0ca289a6d24b8f771",
+   "readme_path": "README.md",
+   "quote": "## Configuration reference\n\nThe `trek-mcp-broker` row accepts (all optional except where noted):\n\n| Key | Default | Meaning |\n|---|---|---|\n| `endpoint` | `http://127.0.0.1:3000/mcp` | MCP endpoint of the TREK instance |\n| `tokenUrl` | `<endpoint origin>/oauth/token` | OAuth token endpoint |\n| `clientId` | — | machine client id (filled from Settings) |\n| `clientSecret` | — | machine client secret (filled from Settings, or `TREK_MCP_CLIENT_SECRET` in the environment) |\n| `listenPort` | `17890` | loopback proxy port; keep the `trek-mcp` row URL in sync |\n| `scope` | client's allowed scopes | optional space-separated scope narrowing |\n\nA plain-HTTP endpoint gets `X-Forwarded-Proto: https` added, because TREK runs\nwith `FORCE_HTTPS=true` behind a proxy and would otherwise redirect a POST to\nits public HTTPS URL. Point `endpoint` at the public URL instead if you prefer\nthe Cloudflare/reverse-proxy path.\n\n## Security\n\n- The secret is stored in the harness profile patch (mode `600`), written by the\n  settings page; it is never returned to the browser, logged, or sent to the model.\n- The proxy binds `127.0.0.1` only. Anything local that can reach that port can\n  use the token's scopes — the same trust boundary as the profile directory.\n- The machine client acts as the TREK user who created it, limited to the scopes\n  you selected. Grant only what the agent needs.\n- Delete the TREK OAuth client (or rotate its secret) to revoke access; rotate in\n  TREK and paste the new secret into Settings.\n\n",
+   "full_chars": 1508,
+   "sent_chars": 1508,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "moreWax/dsh-mcp-manager",
+   "chunk_id": "md_cap512-e021bf6d5327d778",
+   "heading_path": "dsh-mcp-manager",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/moreWax/dsh-mcp-manager/blob/HEAD/README.md#dsh-mcp-manager",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b139b61dac934bec5cc93f6a015278def3b5a76751f86c07743aa484436aa192",
+   "readme_path": "README.md",
+   "quote": "# dsh-mcp-manager\n\n**MCP server profile-management building blocks.** The host logic can add, list,\nand remove server rows while keeping API keys in the managed credential store.\n\nThe host registers a Typert Remote service and the browser client mounts its\nRemote contribution before placing the button in `conversation.input.left`.\n\n```\n┌──────────────────────────────────────────┐\n│  composer                     [+ Add]    │\n└──────────────────────────────────────────┘\n      ↓ click → modal\n  Name / Command-or-URL / API key (optional)\n      ↓ Add\n  key → managed credential store (never in config)\n  row → profile cordis.patch.yml (reference only)\n      ↓ profile reload\n  server connection row becomes available\n```\n\n## Transport\n\nBoth transports target the **current MCP protocol**:\n\n- `stdio` — local process, unchanged across spec revisions.\n- `streamable-http` — the Streamable HTTP transport. The MCP **2026-07-28\n  specification** made the protocol core **stateless**: no `initialize`\n  handshake, no `Mcp-Session-Id` header, every request self-describing with\n  `Mcp-Method`/`Mcp-Name` headers, plus MRTR (multi round-trip requests) for\n  mid-call input and cacheable `tools/list` results. The v2 TypeScript SDK\n  (`@modelcontextprotocol/client@2.x`) implements it natively, with era\n  negotiation so modern clients still work with 2025-era servers (and vice\n  versa) during the spec's twelve-month deprecation windows.\n\nGenerated rows name **`@morewax/dsh-mcp-client`** — our drop-in client built\non the v2 SDK that speaks the 2026-07-28 stateless protocol natively (with\nautomatic era fallback to 2025-era servers). This plugin only writes the\nconnection row; the protocol code lives in that package. The deprecated\nHTTP+SSE transport is not used anywhere.\n\n",
+   "full_chars": 1773,
+   "sent_chars": 1773,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1857,
+  "prompt_tokens": 2524,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-6625e88796ddfe67",
+   "repo": "CorgiCorner/bisibility-dsh-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cc44564a7b035894",
+   "repo": "hyqhyq3/dsh-mcp-manager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4f013ece8764bbbe",
+   "repo": "KitanWang/dsh-figma-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-af490e5001687729",
+   "repo": "JayYuen666/dsh-scrapling",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d5cd56a6eba013e5",
+   "repo": "hualiong/dsh-oauth-mcp-client",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a377129208f5ed90",
+   "repo": "artorias-zj/dsh-skill-mcp-tool",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2f3b8926146200ee",
+   "repo": "renorai/dsh-renor",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] shutongX/dsh-mcp-console — dsh-mcp-console > Notes and limits\n## Notes and limits\n\n- OAuth tokens are stored in clear text inside `cordis.patch.yml`, because the official MCP client only accepts static headers. Keep that file to yourself.\n- No token refresh yet. When a token expires the row returns to \"needs sign-in\"; clicking the button again re-authorizes (the first round trip registers a client, later ones reuse it).\n- Servers are written into a marker-delimited block (`# >>> dsh-mcp-console:begin`). Other entries in that file are left untouched, including rows written by other plugins.\n- Tested with DSH 0.2.1 on Windows (the desktop build does not hot-apply profile config, so installs and upgrades need an app restart).\n\n## Development\n\nPure ESM JavaScript, no build step.\n\n| File | Role |\n| --- | --- |\n| `lib/index.js` | host half: patch block I/O, status probe, OAuth routes, import/export, diagnostics |\n| `lib/oauth.js` | discovery, DCR, PKCE, loopback callback, token exchange |\n| `lib/client.js` | web bundle, wrapped in `window.__ModuleLoader__.load` |\n| `node_modules/yaml` | vendored, shipped through `bundledDependencies` |\n\nTo hack on it, link the folder into a profile (`\"dsh-mcp-console\": \"link:<path>\"` + `bundles`) and restart.\n\n## License\n\nBSD-3-Clause.\n\n\n[2] artorias-zj/dsh-skill-mcp-tool — dsh-skill-mcp-tool > Features\n- **Why the plugin has to do it.** `@deepseek-ai/dsh-mcp-client` builds its transport as `new StreamableHTTPClientTransport(url, { requestInit: { headers } })` — its config schema has only `url` and `headers`, **no `authProvider`**, and it never surfaces `UnauthorizedError`. So there is no hook to hand DSH an OAuth provider. The plugin runs the authorization-code flow itself and writes the resulting token into that row's `Authorization` header, which DSH then sends like any static bearer.\n- **Standards-based, no secrets to register.** It discovers the protected-resource metadata (RFC 9728) and authorization-server metadata (RFC 8414 / OIDC), registers itself as a public client (RFC 7591), and uses **PKCE S256** with no client secret. `resource` is sent per RFC 8707 so the token is scoped to that server.\n- **The browser does the login.** The callback listener binds **only `127.0.0.1`** on a random port, validates `state` with a constant-time compare, and shuts down as soon as the code arrives (5-minute timeout).\n- **Tokens never reach the browser.** The UI sees only \"authorized / expired\", the expiry time, and whether a refresh token exists. `refresh_token` lives in `<dshHome>/skill-mcp-tool/oauth.json` (mode 600); only the access token is written into `cordis.patch.yml`.\n- **Refresh is explicit.** A *Refresh token* button rotates the access token and rewrites the row, which makes DSH remount it. Servers without a refresh token say so up front — they need re-authorization when they expire.\n- **Disconnect cleans up.** It deletes the stored record *and* removes the `Authorization` header it wrote, so the row does not keep a dead token.\n- A hand-written static `Authorization` header is recognised and reported as such — that row needs no OAuth flow.\n\n**Backup: export / import your setup (for moving machines)**\n\nThe **Backup** tab packs everything this plugin manages — **Skills + MCP servers + Git source records** — into a single JSON file you can import on a new machine.\n\nTwo payload modes, chosen at export time:\n\n\n\n[3] renorai/dsh-renor — dsh-renor > Why an API key and not a browser sign-in\n## Why an API key and not a browser sign-in\n\nRenor also supports OAuth for MCP clients that implement it. The `@deepseek-ai/dsh-mcp-client` version checked when this was written (0.2.2-rc.1) has no OAuth option: its streamable-http config accepts a URL and static headers only. So this plugin sends your Renor API key as `Authorization: Bearer <key>`. The key is read from `RENOR_API_KEY` when DSH loads the profile; it is not written to `cordis.patch.yml`. If a later DSH release adds OAuth for MCP servers, this plugin should switch to it.\n\nIf `RENOR_API_KEY` is not set, the plugin sends an empty `Authorization` header. Renor answers 401, the Renor tools do not appear, an error is logged, and DSH still starts.\n\n\n\n[4] tyrantblue/dsh-trek-mcp — dsh-trek-mcp > Configuration reference\n## Configuration reference\n\nThe `trek-mcp-broker` row accepts (all optional except where noted):\n\n| Key | Default | Meaning |\n|---|---|---|\n| `endpoint` | `http://127.0.0.1:3000/mcp` | MCP endpoint of the TREK instance |\n| `tokenUrl` | `<endpoint origin>/oauth/token` | OAuth token endpoint |\n| `clientId` | — | machine client id (filled from Settings) |\n| `clientSecret` | — | machine client secret (filled from Settings, or `TREK_MCP_CLIENT_SECRET` in the environment) |\n| `listenPort` | `17890` | loopback proxy port; keep the `trek-mcp` row URL in sync |\n| `scope` | client's allowed scopes | optional space-separated scope narrowing |\n\nA plain-HTTP endpoint gets `X-Forwarded-Proto: https` added, because TREK runs\nwith `FORCE_HTTPS=true` behind a proxy and would otherwise redirect a POST to\nits public HTTPS URL. Point `endpoint` at the public URL instead if you prefer\nthe Cloudflare/reverse-proxy path.\n\n## Security\n\n- The secret is stored in the harness profile patch (mode `600`), written by the\n  settings page; it is never returned to the browser, logged, or sent to the model.\n- The proxy binds `127.0.0.1` only. Anything local that can reach that port can\n  use the token's scopes — the same trust boundary as the profile directory.\n- The machine client acts as the TREK user who created it, limited to the scopes\n  you selected. Grant only what the agent needs.\n- Delete the TREK OAuth client (or rotate its secret) to revoke access; rotate in\n  TREK and paste the new secret into Settings.\n\n\n\n[5] moreWax/dsh-mcp-manager — dsh-mcp-manager\n# dsh-mcp-manager\n\n**MCP server profile-management building blocks.** The host logic can add, list,\nand remove server rows while keeping API keys in the managed credential store.\n\nThe host registers a Typert Remote service and the browser client mounts its\nRemote contribution before placing the button in `conversation.input.left`.\n\n```\n┌──────────────────────────────────────────┐\n│  composer                     [+ Add]    │\n└──────────────────────────────────────────┘\n      ↓ click → modal\n  Name / Command-or-URL / API key (optional)\n      ↓ Add\n  key → managed credential store (never in config)\n  row → profile cordis.patch.yml (reference only)\n      ↓ profile reload\n  server connection row becomes available\n```\n\n## Transport\n\nBoth transports target the **current MCP protocol**:\n\n- `stdio` — local process, unchanged across spec revisions.\n- `streamable-http` — the Streamable HTTP transport. The MCP **2026-07-28\n  specification** made the protocol core **stateless**: no `initialize`\n  handshake, no `Mcp-Session-Id` header, every request self-describing with\n  `Mcp-Method`/`Mcp-Name` headers, plus MRTR (multi round-trip requests) for\n  mid-call input and cacheable `tools/list` results. The v2 TypeScript SDK\n  (`@modelcontextprotocol/client@2.x`) implements it natively, with era\n  negotiation so modern clients still work with 2025-era servers (and vice\n  versa) during the spec's twelve-month deprecation windows.\n\nGenerated rows name **`@morewax/dsh-mcp-client`** — our drop-in client built\non the v2 SDK that speaks the 2026-07-28 stateless protocol natively (with\nautomatic era fallback to 2025-era servers). This plugin only writes the\nconnection row; the protocol code lives in that package. The deprecated\nHTTP+SSE transport is not used anywhere.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: The MCP client here only accepts a URL plus static headers, so I want a pure patch row pointing at a managed memory endpoint that reads the bearer token from the environment when the profile loads, with no plugin code shipped.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2524
+ },
+ "generation": {
+  "text": "The provided passages do not describe a \"pure patch row\" that automatically reads a bearer token from the environment without any plugin code or configuration logic.\n\n*   **dsh-mcp-console** [1] stores OAuth tokens in clear text inside `cordis.patch.yml` because the official MCP client only accepts static headers, but it requires a plugin (`dsh-mcp-console`) to handle the OAuth flow, client registration, and token management. It does not support reading tokens from the environment to populate a static header automatically.\n*   **dsh-skill-mcp-tool** [2] runs the authorization-code flow itself and writes the resulting token into the row's `Authorization` header, but this requires the plugin code to perform the discovery, PKCE, and callback handling. It does not use an environment variable to supply the token for a static header.\n*   **dsh-renor** [3] explicitly states that the `@deepseek-ai/dsh-mcp-client` version checked (0.2.2-rc.1) has no OAuth option and accepts a URL and static headers only. It reads the API key from the `RENOR_API_KEY` environment variable when DSH loads the profile and sends it as `Authorization: Bearer <key>`, but this is done by the **dsh-renor** plugin code, not by",
+  "raw_text": "The provided passages do not describe a \"pure patch row\" that automatically reads a bearer token from the environment without any plugin code or configuration logic.\n\n*   **dsh-mcp-console** [1] stores OAuth tokens in clear text inside `cordis.patch.yml` because the official MCP client only accepts static headers, but it requires a plugin (`dsh-mcp-console`) to handle the OAuth flow, client registration, and token management. It does not support reading tokens from the environment to populate a static header automatically.\n*   **dsh-skill-mcp-tool** [2] runs the authorization-code flow itself and writes the resulting token into the row's `Authorization` header, but this requires the plugin code to perform the discovery, PKCE, and callback handling. It does not use an environment variable to supply the token for a static header.\n*   **dsh-renor** [3] explicitly states that the `@deepseek-ai/dsh-mcp-client` version checked (0.2.2-rc.1) has no OAuth option and accepts a URL and static headers only. It reads the API key from the `RENOR_API_KEY` environment variable when DSH loads the profile and sends it as `Authorization: Bearer <key>`, but this is done by the **dsh-renor** plugin code, not by",
+  "thinking": "",
+  "prompt_tokens": 2524,
+  "completion_tokens": 280,
+  "ttft_ms": 1045.17,
+  "generation_ms": 25986.55,
+  "decode_ms": 24941.37,
+  "tokens_per_sec": 11.23,
+  "tokens_per_sec_incl_prefill": 10.77,
+  "finish_reason": "length"
+ },
+ "answer": "The provided passages do not describe a \"pure patch row\" that automatically reads a bearer token from the environment without any plugin code or configuration logic.\n\n*   **dsh-mcp-console** [1] stores OAuth tokens in clear text inside `cordis.patch.yml` because the official MCP client only accepts static headers, but it requires a plugin (`dsh-mcp-console`) to handle the OAuth flow, client registration, and token management. It does not support reading tokens from the environment to populate a static header automatically.\n*   **dsh-skill-mcp-tool** [2] runs the authorization-code flow itself and writes the resulting token into the row's `Authorization` header, but this requires the plugin code to perform the discovery, PKCE, and callback handling. It does not use an environment variable to supply the token for a static header.\n*   **dsh-renor** [3] explicitly states that the `@deepseek-ai/dsh-mcp-client` version checked (0.2.2-rc.1) has no OAuth option and accepts a URL and static headers only. It reads the API key from the `RENOR_API_KEY` environment variable when DSH loads the profile and sends it as `Authorization: Bearer <key>`, but this is done by the **dsh-renor** plugin code, not by",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "shutongX/dsh-mcp-console",
+   "chunk_id": "md_cap512-a18f43d6b4103ebf",
+   "heading_path": "dsh-mcp-console > Notes and limits",
+   "url": "https://github.com/shutongX/dsh-mcp-console/blob/HEAD/README.md#notes-and-limits",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "artorias-zj/dsh-skill-mcp-tool",
+   "chunk_id": "md_cap512-eb4c8bba43447569",
+   "heading_path": "dsh-skill-mcp-tool > Features",
+   "url": "https://github.com/artorias-zj/dsh-skill-mcp-tool/blob/afc12b112cac21246dd8b0857e491b8d6f73ca4f/README.md#features",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "renorai/dsh-renor",
+   "chunk_id": "md_cap512-37547b3992343c8b",
+   "heading_path": "dsh-renor > Why an API key and not a browser sign-in",
+   "url": "https://github.com/renorai/dsh-renor/blob/HEAD/README.md#why-an-api-key-and-not-a-browser-sign-in",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "tyrantblue/dsh-trek-mcp",
+   "chunk_id": "md_cap512-0972f375007e5e35",
+   "heading_path": "dsh-trek-mcp > Configuration reference",
+   "url": "https://github.com/tyrantblue/dsh-trek-mcp/blob/HEAD/README.md#configuration-reference",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "moreWax/dsh-mcp-manager",
+   "chunk_id": "md_cap512-e021bf6d5327d778",
+   "heading_path": "dsh-mcp-manager",
+   "url": "https://github.com/moreWax/dsh-mcp-manager/blob/HEAD/README.md#dsh-mcp-manager",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "shutongX/dsh-mcp-console",
+    "chunk_id": "md_cap512-a18f43d6b4103ebf",
+    "heading_path": "dsh-mcp-console > Notes and limits",
+    "citation_status": "head_only",
+    "url": "https://github.com/shutongX/dsh-mcp-console/blob/HEAD/README.md#notes-and-limits"
+   },
+   {
+    "number": 2,
+    "repo": "artorias-zj/dsh-skill-mcp-tool",
+    "chunk_id": "md_cap512-eb4c8bba43447569",
+    "heading_path": "dsh-skill-mcp-tool > Features",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/artorias-zj/dsh-skill-mcp-tool/blob/afc12b112cac21246dd8b0857e491b8d6f73ca4f/README.md#features"
+   },
+   {
+    "number": 3,
+    "repo": "renorai/dsh-renor",
+    "chunk_id": "md_cap512-37547b3992343c8b",
+    "heading_path": "dsh-renor > Why an API key and not a browser sign-in",
+    "citation_status": "head_only",
+    "url": "https://github.com/renorai/dsh-renor/blob/HEAD/README.md#why-an-api-key-and-not-a-browser-sign-in"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The provided passages do not describe a \"pure patch row\" that automatically reads a bearer token from the environment without any plugin code or configuration logic.",
+   "It does not support reading tokens from the environment to populate a static header automatically.",
+   "It does not use an environment variable to supply the token for a static header.",
+   "It reads the API key from the `RENOR_API_KEY` environment variable when DSH loads the profile and sends it as `Authorization: Bearer <key>`, but this is done by the **dsh-renor** plugin code, not by"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 98.203,
+  "evidence_ms": 62.64,
+  "generation_ms": 25986.55,
+  "ttft_ms": 1045.17,
+  "end_to_end_ms": 26147.4,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:23:51Z",
+   "generation_ms": 25992.22,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:23:51Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:23:51Z"
+ }
+}

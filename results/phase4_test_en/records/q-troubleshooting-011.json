@@ -1,0 +1,515 @@
+{
+ "question_id": "q-troubleshooting-011",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want a still image or a looping video sitting behind translucent panels in the chat UI, but I'm limited to the web profile, my host build is a 0.2.2 release candidate, and there's no compiler installed on this machine.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 97.698,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 14.132,
+    "encode_ms": 0.0,
+    "search_ms": 15.074
+   },
+   "dense": {
+    "retrieve_ms": 79.617,
+    "encode_ms": 57.307,
+    "search_ms": 22.454
+   },
+   "fusion_ms": 0.595,
+   "evidence_ms": 0.39,
+   "total_ms": 97.547
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "whiskypr1est/dsh-bg-image",
+    "rrf_score": 0.162280701754,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5acbef22d5f27efd",
+     "md_cap512-e986dda4ebdfd01d",
+     "md_cap512-a665a0e9ed00cd7b"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Hwayn-pixel/dsh-image-skin",
+    "rrf_score": 0.162037037037,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-16b6f462a2bfde9c",
+     "md_cap512-39d014c11bef260a",
+     "md_cap512-c6813e7ae29affd8"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "bigm4ngo/dsh-skin",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8b468b7ff51c9152"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Noob-stupid/dsh-connection-card-host",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2d4949c244fa9f82"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "wyzh0117/dsh-notebook",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a3899371b8a01796"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "metapeka/dsh-modern-web-guidance",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5d9ec199237d75b2"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "naletko/dsh-image-studio",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d5a2cea6ac760f01",
+     "md_cap512-d7efeda445bb7711"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Ternity/dsh-plugin-chat-backdrop",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1fd3f7a81cfa5b72",
+     "md_cap512-d0f53411426d2b24",
+     "md_cap512-cb125c1f36d461ba"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "lion231226/dsh-freellmapi",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6a82cbb0d76721c3",
+     "md_cap512-ce6b0f91a65a59e6"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "william-godric-han/dsh-plugin-wallpaper",
+    "rrf_score": 0.085227272727,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e8d19421586c0bc7",
+     "md_cap512-354966c67d50f4f2"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "whiskypr1est/dsh-bg-image",
+   "chunk_id": "md_cap512-5acbef22d5f27efd",
+   "heading_path": "dsh-bg-image — chat background plugin for DeepSeek Harness",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/whiskypr1est/dsh-bg-image/blob/HEAD/README.md#dsh-bg-image-chat-background-plugin-for-deepseek-harness",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c05e9711a1480ab869b9bcabdd06538c68e65755a2be5c76538cf90870de415f",
+   "readme_path": "README.md",
+   "quote": "# dsh-bg-image — chat background plugin for DeepSeek Harness\n\nPackage name: `@deepseek-ai/dsh-client-bg-image`\n\n[简体中文](README.zh.md)\n\nChat background plugin for the DeepSeek Harness Web GUI: a full-page wallpaper layer, translucent frosted (glassmorphism) panels with readability masks, and a feature-owned settings section persisted in the browser's localStorage.\n\n> **Repository layout** — this repository IS the plugin package. It is a *checkout-local* `dsh.client` package: clone it into a DeepSeek Harness source checkout at `packages/client/bg-image/` (the workspace glob `packages/*/*` picks it up, and the relative `tsconfig`/`tsdown` references below resolve against the checkout), then follow the Installation steps. Building outside a harness checkout is not supported.\n\n",
+   "full_chars": 782,
+   "sent_chars": 782,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Hwayn-pixel/dsh-image-skin",
+   "chunk_id": "md_cap512-16b6f462a2bfde9c",
+   "heading_path": "dsh-image-skin",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Hwayn-pixel/dsh-image-skin/blob/HEAD/README.md#dsh-image-skin",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b61573b7175655e6930d391e41179c2e5a0ca5c11ebe5ae577b95b94db6ab4ee",
+   "readme_path": "README.md",
+   "quote": "# dsh-image-skin\n\n### Your DSH web UI — but it finally looks like *yours*.\n\n**npm:** [`dsh-image-skin`](https://www.npmjs.com/package/dsh-image-skin) · **one-line install:** `dsh plugin --profile web add dsh-image-skin`\n\nDrop your own **images, GIFs and looping video** onto the big regions of the DeepSeek Harness web UI,\nstick **draggable stickers** on the sidebar and composer, let the whole interface **take its colour\nfrom your wallpaper**, and decide how much the panels let through.\nNo account, no upload, no cloud — **everything stays on your machine.**\n\n中文说明 → **[README.zh-CN.md](README.zh-CN.md)**\n\n*The plugin at work — a wallpaper behind frosted panels, with the UI's colours sampled from the\npicture. Everything you see here is local: the image, the palette, the stickers.*\n\n",
+   "full_chars": 789,
+   "sent_chars": 789,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "bigm4ngo/dsh-skin",
+   "chunk_id": "md_cap512-8b468b7ff51c9152",
+   "heading_path": "dsh-skin",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bigm4ngo/dsh-skin/blob/70679a11a07c3cc5aa5a9d6c83b9d79c6dd02781/README.md#dsh-skin",
+   "citation_status": "pinned_commit",
+   "commit_sha": "70679a11a07c3cc5aa5a9d6c83b9d79c6dd02781",
+   "readme_sha256": "866739c521430ec470e6d84526ebdb4bc75e7c9631dfb23f01e7043a15814692",
+   "readme_path": "README.md",
+   "quote": "# dsh-skin\n\n**English** · [简体中文](README.zh.md)\n\nSkins for **DeepSeek Harness Web** — the kind where you point it at a wallpaper and the whole\ninterface sits on top of it.\n\nA skin is a folder. Drop it in `~/.config/dsh/skins/` — or group skins into collection folders under\nit — refresh, and pick it in **Settings → Skins**. Image or video background, translucent panels,\nyour own colours, logo and wordmark, optional ambient audio, plus collections, favourites, shortcuts\nand an optional random skin on every start. No build step, no upload dialog, nothing leaves the\nmachine.\n\n## Requirements\n\n- dsh **0.2.2-rc.x**. The client peers are pinned to that range; the plugin manager refuses anything\n  outside it rather than half-loading.\n- The **web** profile (`dsh web`). The desktop app loads its client differently and is not supported\n  yet.\n\n## Install\n\n```bash\n# from a checkout\ndsh plugin --profile web add /path/to/dsh-skin\n\n# or from GitHub\ndsh plugin --profile web add github:bigm4ngo/dsh-skin\n```\n\nRestart `dsh web` and open **Settings → Skins**.\n\nNothing is installed system-wide: `dsh plugin` puts the package in the profile's own `node_modules`,\nand `lib/` ships pre-built, so your machine needs no compiler or build step.\n\n## Example skins\n\nTwo complete examples live in [`example_skins/`](example_skins):\n\n| Folder | Background |\n| --- | --- |\n| `lavender-dream` | still image |\n| `winter-pines` | video loop |\n\nCopy one into `~/.config/dsh/skins/`, or into a collection folder such as\n`~/.config/dsh/skins/natural-view/`, then pick it in **Settings → Skins**. Each folder is a normal\nskin: `skin.json` plus its media and logo.\n\n",
+   "full_chars": 1642,
+   "sent_chars": 1642,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Noob-stupid/dsh-connection-card-host",
+   "chunk_id": "md_cap512-2d4949c244fa9f82",
+   "heading_path": "dsh-connection-card-host > Uninstall",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Noob-stupid/dsh-connection-card-host/blob/HEAD/README.md#uninstall",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c13270d40580ee7d600b3c10be404d1955a75d24696a3a2e989b2733537ab034",
+   "readme_path": "README.md",
+   "quote": "## Uninstall\n\n**Remove the plugin**\n\n```sh\ndsh plugin --profile web remove @noob-stupid/dsh-connection-card-host\n```\n\n**Remove its state** — the plugin keeps everything under one directory, so removing it also\nremoves your connections, your installed cards and the audit log:\n\n```sh\nrm -rf \"$DSH_HOME/connection-cards\"\n```\n\nKeep that directory if you intend to reinstall and want your connections back.\n\n## FAQ\n\n**Do I need a connection before I can use cards?**\nYes. A card is mounted on a connection, and only sessions on that connection can call the tools\nit provides.\n\n**Does mounting a card change my DSH profile?**\nNo. Cards install under `$DSH_HOME/connection-cards/cards/<id>/`; no pnpm run, nothing written\nto `dsh.profile.bundles`, no restart.\n\n**Why can't I mount a popular plugin as a card?**\nMost likely gate ② or gate ③ in [what a card can and cannot do](#what-a-card-can-and-cannot-do).\nThe refusal names which gate failed and why. The most common cause is a package that ships\nsource without committed build artifacts — the host never builds anything.\n\n**My card mounted but shows nothing.**\nSee the client-side UI table: a card that needs client hooks registers its slots but cannot\nrender. The panel shows the reason instead of going blank.\n\n**Does a connection cost me context?**\nAwareness (layers A and B) is pull-based and costs nothing until a session asks. Sessions with\nno connections carry none of the `connection_*` tool schemas; a session with a connection\ncarries the five schemas, and card tools cost one bridge schema in total.\n\n**Can I use it with the peer session offline?**\nMessages still arrive, but the peer's UI shows them as ordinary messages rather than as a\nconnection card, and the content is prefixed to say so. Nothing is lost.\n\n**Are third-party cards reviewed?**\nNo. There is no marketplace, no review and no endorsement — install from sources you trust.\n\n",
+   "full_chars": 1900,
+   "sent_chars": 1900,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "wyzh0117/dsh-notebook",
+   "chunk_id": "md_cap512-a3899371b8a01796",
+   "heading_path": "dsh-notebook > FAQ",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wyzh0117/dsh-notebook/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0bf55e69d0a9598b3fce3bb0ff0945bb3746a28534fd5e7488ab362810214d1d",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**I dropped an mp4 — nothing happened.**\nVideo is not supported. Both the client and the host reject it and show “video files are not supported”.\n\n**Why does the copied body contain `[image: name]` instead of the picture?**\nThe clipboard gets plain text, and images are files on disk. Turn `copyImagesAsName` off to drop the markers entirely instead.\n\n**Does clicking a title send the note's images into the composer?**\nNo. The attachment bridge is implemented but unwired, and **no UI can trigger it today**: clicking a title always just copies the body to the clipboard.\n\n**What does an `@` reference actually send?**\nThe body only — the chip shows the title, but the title is never handed to the model. A deleted note contributes nothing, and a real read failure blocks the send with a visible error.\n\n**Why did my `@` reference turn into `@[title](dsh-notebook:xxx)` after a reload?**\nDSH persists an unsent draft as its clipboard projection in `localStorage` and this plugin has no host-side mention resolver, so the chip degrades to literal text. Send before reloading, or re-insert the reference.\n\n**Where are my notes stored? Is anything uploaded?**\nEntirely on your machine under `$DSH_HOME/storages/`. Nothing is uploaded, and the HTTP API only listens on loopback.\n\n**I selected text but no “to notebook” button appeared.**\nFour deliberate refusals: the selection is empty or whitespace-only; it is inside the composer or any editable control (a prompt draft is not a note); it is inside the Notebook panel itself; or the browser reports no geometry for it. Selections made outside the conversation are not offered while the shell exposes its transcript container. If it still never appears, check “Save selected text to the notebook” in settings.\n\n**Which part of an answer gets saved, and where does the title come from?**\nThe prose: every `text` block in order, joined by a blank line (an answer that is only tool calls says so instead of writing an empty note). The title is the **session's own title**, or the numbered default when the session has none. The note then behaves like any other.\n\n",
+   "full_chars": 2117,
+   "sent_chars": 2117,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1743,
+  "prompt_tokens": 2409,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-5d9ec199237d75b2",
+   "repo": "metapeka/dsh-modern-web-guidance",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d5a2cea6ac760f01",
+   "repo": "naletko/dsh-image-studio",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1fd3f7a81cfa5b72",
+   "repo": "Ternity/dsh-plugin-chat-backdrop",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6a82cbb0d76721c3",
+   "repo": "lion231226/dsh-freellmapi",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e8d19421586c0bc7",
+   "repo": "william-godric-han/dsh-plugin-wallpaper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e986dda4ebdfd01d",
+   "repo": "whiskypr1est/dsh-bg-image",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-39d014c11bef260a",
+   "repo": "Hwayn-pixel/dsh-image-skin",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] whiskypr1est/dsh-bg-image — dsh-bg-image — chat background plugin for DeepSeek Harness\n# dsh-bg-image — chat background plugin for DeepSeek Harness\n\nPackage name: `@deepseek-ai/dsh-client-bg-image`\n\n[简体中文](README.zh.md)\n\nChat background plugin for the DeepSeek Harness Web GUI: a full-page wallpaper layer, translucent frosted (glassmorphism) panels with readability masks, and a feature-owned settings section persisted in the browser's localStorage.\n\n> **Repository layout** — this repository IS the plugin package. It is a *checkout-local* `dsh.client` package: clone it into a DeepSeek Harness source checkout at `packages/client/bg-image/` (the workspace glob `packages/*/*` picks it up, and the relative `tsconfig`/`tsdown` references below resolve against the checkout), then follow the Installation steps. Building outside a harness checkout is not supported.\n\n\n\n[2] Hwayn-pixel/dsh-image-skin — dsh-image-skin\n# dsh-image-skin\n\n### Your DSH web UI — but it finally looks like *yours*.\n\n**npm:** [`dsh-image-skin`](https://www.npmjs.com/package/dsh-image-skin) · **one-line install:** `dsh plugin --profile web add dsh-image-skin`\n\nDrop your own **images, GIFs and looping video** onto the big regions of the DeepSeek Harness web UI,\nstick **draggable stickers** on the sidebar and composer, let the whole interface **take its colour\nfrom your wallpaper**, and decide how much the panels let through.\nNo account, no upload, no cloud — **everything stays on your machine.**\n\n中文说明 → **[README.zh-CN.md](README.zh-CN.md)**\n\n*The plugin at work — a wallpaper behind frosted panels, with the UI's colours sampled from the\npicture. Everything you see here is local: the image, the palette, the stickers.*\n\n\n\n[3] bigm4ngo/dsh-skin — dsh-skin\n# dsh-skin\n\n**English** · [简体中文](README.zh.md)\n\nSkins for **DeepSeek Harness Web** — the kind where you point it at a wallpaper and the whole\ninterface sits on top of it.\n\nA skin is a folder. Drop it in `~/.config/dsh/skins/` — or group skins into collection folders under\nit — refresh, and pick it in **Settings → Skins**. Image or video background, translucent panels,\nyour own colours, logo and wordmark, optional ambient audio, plus collections, favourites, shortcuts\nand an optional random skin on every start. No build step, no upload dialog, nothing leaves the\nmachine.\n\n## Requirements\n\n- dsh **0.2.2-rc.x**. The client peers are pinned to that range; the plugin manager refuses anything\n  outside it rather than half-loading.\n- The **web** profile (`dsh web`). The desktop app loads its client differently and is not supported\n  yet.\n\n## Install\n\n```bash\n# from a checkout\ndsh plugin --profile web add /path/to/dsh-skin\n\n# or from GitHub\ndsh plugin --profile web add github:bigm4ngo/dsh-skin\n```\n\nRestart `dsh web` and open **Settings → Skins**.\n\nNothing is installed system-wide: `dsh plugin` puts the package in the profile's own `node_modules`,\nand `lib/` ships pre-built, so your machine needs no compiler or build step.\n\n## Example skins\n\nTwo complete examples live in [`example_skins/`](example_skins):\n\n| Folder | Background |\n| --- | --- |\n| `lavender-dream` | still image |\n| `winter-pines` | video loop |\n\nCopy one into `~/.config/dsh/skins/`, or into a collection folder such as\n`~/.config/dsh/skins/natural-view/`, then pick it in **Settings → Skins**. Each folder is a normal\nskin: `skin.json` plus its media and logo.\n\n\n\n[4] Noob-stupid/dsh-connection-card-host — dsh-connection-card-host > Uninstall\n## Uninstall\n\n**Remove the plugin**\n\n```sh\ndsh plugin --profile web remove @noob-stupid/dsh-connection-card-host\n```\n\n**Remove its state** — the plugin keeps everything under one directory, so removing it also\nremoves your connections, your installed cards and the audit log:\n\n```sh\nrm -rf \"$DSH_HOME/connection-cards\"\n```\n\nKeep that directory if you intend to reinstall and want your connections back.\n\n## FAQ\n\n**Do I need a connection before I can use cards?**\nYes. A card is mounted on a connection, and only sessions on that connection can call the tools\nit provides.\n\n**Does mounting a card change my DSH profile?**\nNo. Cards install under `$DSH_HOME/connection-cards/cards/<id>/`; no pnpm run, nothing written\nto `dsh.profile.bundles`, no restart.\n\n**Why can't I mount a popular plugin as a card?**\nMost likely gate ② or gate ③ in [what a card can and cannot do](#what-a-card-can-and-cannot-do).\nThe refusal names which gate failed and why. The most common cause is a package that ships\nsource without committed build artifacts — the host never builds anything.\n\n**My card mounted but shows nothing.**\nSee the client-side UI table: a card that needs client hooks registers its slots but cannot\nrender. The panel shows the reason instead of going blank.\n\n**Does a connection cost me context?**\nAwareness (layers A and B) is pull-based and costs nothing until a session asks. Sessions with\nno connections carry none of the `connection_*` tool schemas; a session with a connection\ncarries the five schemas, and card tools cost one bridge schema in total.\n\n**Can I use it with the peer session offline?**\nMessages still arrive, but the peer's UI shows them as ordinary messages rather than as a\nconnection card, and the content is prefixed to say so. Nothing is lost.\n\n**Are third-party cards reviewed?**\nNo. There is no marketplace, no review and no endorsement — install from sources you trust.\n\n\n\n[5] wyzh0117/dsh-notebook — dsh-notebook > FAQ\n## FAQ\n\n**I dropped an mp4 — nothing happened.**\nVideo is not supported. Both the client and the host reject it and show “video files are not supported”.\n\n**Why does the copied body contain `[image: name]` instead of the picture?**\nThe clipboard gets plain text, and images are files on disk. Turn `copyImagesAsName` off to drop the markers entirely instead.\n\n**Does clicking a title send the note's images into the composer?**\nNo. The attachment bridge is implemented but unwired, and **no UI can trigger it today**: clicking a title always just copies the body to the clipboard.\n\n**What does an `@` reference actually send?**\nThe body only — the chip shows the title, but the title is never handed to the model. A deleted note contributes nothing, and a real read failure blocks the send with a visible error.\n\n**Why did my `@` reference turn into `@[title](dsh-notebook:xxx)` after a reload?**\nDSH persists an unsent draft as its clipboard projection in `localStorage` and this plugin has no host-side mention resolver, so the chip degrades to literal text. Send before reloading, or re-insert the reference.\n\n**Where are my notes stored? Is anything uploaded?**\nEntirely on your machine under `$DSH_HOME/storages/`. Nothing is uploaded, and the HTTP API only listens on loopback.\n\n**I selected text but no “to notebook” button appeared.**\nFour deliberate refusals: the selection is empty or whitespace-only; it is inside the composer or any editable control (a prompt draft is not a note); it is inside the Notebook panel itself; or the browser reports no geometry for it. Selections made outside the conversation are not offered while the shell exposes its transcript container. If it still never appears, check “Save selected text to the notebook” in settings.\n\n**Which part of an answer gets saved, and where does the title come from?**\nThe prose: every `text` block in order, joined by a blank line (an answer that is only tool calls says so instead of writing an empty note). The title is the **session's own title**, or the numbered default when the session has none. The note then behaves like any other.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want a still image or a looping video sitting behind translucent panels in the chat UI, but I'm limited to the web profile, my host build is a 0.2.2 release candidate, and there's no compiler installed on this machine.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2409
+ },
+ "generation": {
+  "text": "You can use the `bigm4ngo/dsh-skin` plugin, which supports still images and video loops behind translucent panels for the web profile and requires no build step or compiler since it ships pre-built `lib/` files [3].\n\nYou cannot use the `whiskypr1est/dsh-bg-image` plugin because it is a `checkout-local` package that requires cloning into a DeepSeek Harness source checkout and building, which is not supported outside a harness checkout [1].\n\nYou cannot use the `Hwayn-pixel/dsh-image-skin` plugin because the provided passages do not specify its build requirements or whether it supports looping video, only that it allows dropping images, GIFs, and looping video onto UI regions [2].\n\nThe `bigm4ngo/dsh-skin` plugin requires `dsh` version `0.2.2-rc.x`, which matches your `0.2.2` release candidate constraint [3].",
+  "raw_text": "You can use the `bigm4ngo/dsh-skin` plugin, which supports still images and video loops behind translucent panels for the web profile and requires no build step or compiler since it ships pre-built `lib/` files [3].\n\nYou cannot use the `whiskypr1est/dsh-bg-image` plugin because it is a `checkout-local` package that requires cloning into a DeepSeek Harness source checkout and building, which is not supported outside a harness checkout [1].\n\nYou cannot use the `Hwayn-pixel/dsh-image-skin` plugin because the provided passages do not specify its build requirements or whether it supports looping video, only that it allows dropping images, GIFs, and looping video onto UI regions [2].\n\nThe `bigm4ngo/dsh-skin` plugin requires `dsh` version `0.2.2-rc.x`, which matches your `0.2.2` release candidate constraint [3].",
+  "thinking": "",
+  "prompt_tokens": 2409,
+  "completion_tokens": 200,
+  "ttft_ms": 1034.11,
+  "generation_ms": 18883.0,
+  "decode_ms": 17848.89,
+  "tokens_per_sec": 11.21,
+  "tokens_per_sec_incl_prefill": 10.59,
+  "finish_reason": "stop"
+ },
+ "answer": "You can use the `bigm4ngo/dsh-skin` plugin, which supports still images and video loops behind translucent panels for the web profile and requires no build step or compiler since it ships pre-built `lib/` files [3].\n\nYou cannot use the `whiskypr1est/dsh-bg-image` plugin because it is a `checkout-local` package that requires cloning into a DeepSeek Harness source checkout and building, which is not supported outside a harness checkout [1].\n\nYou cannot use the `Hwayn-pixel/dsh-image-skin` plugin because the provided passages do not specify its build requirements or whether it supports looping video, only that it allows dropping images, GIFs, and looping video onto UI regions [2].\n\nThe `bigm4ngo/dsh-skin` plugin requires `dsh` version `0.2.2-rc.x`, which matches your `0.2.2` release candidate constraint [3].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "whiskypr1est/dsh-bg-image",
+   "chunk_id": "md_cap512-5acbef22d5f27efd",
+   "heading_path": "dsh-bg-image — chat background plugin for DeepSeek Harness",
+   "url": "https://github.com/whiskypr1est/dsh-bg-image/blob/HEAD/README.md#dsh-bg-image-chat-background-plugin-for-deepseek-harness",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Hwayn-pixel/dsh-image-skin",
+   "chunk_id": "md_cap512-16b6f462a2bfde9c",
+   "heading_path": "dsh-image-skin",
+   "url": "https://github.com/Hwayn-pixel/dsh-image-skin/blob/HEAD/README.md#dsh-image-skin",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "bigm4ngo/dsh-skin",
+   "chunk_id": "md_cap512-8b468b7ff51c9152",
+   "heading_path": "dsh-skin",
+   "url": "https://github.com/bigm4ngo/dsh-skin/blob/70679a11a07c3cc5aa5a9d6c83b9d79c6dd02781/README.md#dsh-skin",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "Noob-stupid/dsh-connection-card-host",
+   "chunk_id": "md_cap512-2d4949c244fa9f82",
+   "heading_path": "dsh-connection-card-host > Uninstall",
+   "url": "https://github.com/Noob-stupid/dsh-connection-card-host/blob/HEAD/README.md#uninstall",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "wyzh0117/dsh-notebook",
+   "chunk_id": "md_cap512-a3899371b8a01796",
+   "heading_path": "dsh-notebook > FAQ",
+   "url": "https://github.com/wyzh0117/dsh-notebook/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "bigm4ngo/dsh-skin",
+    "chunk_id": "md_cap512-8b468b7ff51c9152",
+    "heading_path": "dsh-skin",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/bigm4ngo/dsh-skin/blob/70679a11a07c3cc5aa5a9d6c83b9d79c6dd02781/README.md#dsh-skin"
+   },
+   {
+    "number": 1,
+    "repo": "whiskypr1est/dsh-bg-image",
+    "chunk_id": "md_cap512-5acbef22d5f27efd",
+    "heading_path": "dsh-bg-image — chat background plugin for DeepSeek Harness",
+    "citation_status": "head_only",
+    "url": "https://github.com/whiskypr1est/dsh-bg-image/blob/HEAD/README.md#dsh-bg-image-chat-background-plugin-for-deepseek-harness"
+   },
+   {
+    "number": 2,
+    "repo": "Hwayn-pixel/dsh-image-skin",
+    "chunk_id": "md_cap512-16b6f462a2bfde9c",
+    "heading_path": "dsh-image-skin",
+    "citation_status": "head_only",
+    "url": "https://github.com/Hwayn-pixel/dsh-image-skin/blob/HEAD/README.md#dsh-image-skin"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4,
+   5
+  ],
+  "uncited_claims": [],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 97.698,
+  "evidence_ms": 54.31,
+  "generation_ms": 18883.0,
+  "ttft_ms": 1034.11,
+  "end_to_end_ms": 19035.01,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:49:44Z",
+   "generation_ms": 18887.98,
+   "finish_reason": "stop",
+   "completion_tokens": 200
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:49:44Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:49:44Z"
+ }
+}

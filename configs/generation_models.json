@@ -1,0 +1,53 @@
+{
+  "registry_version": "phase4a-generation-models/v1",
+  "created_at": "2026-12-06T10:10:00Z",
+  "notes": [
+    "Phase 4A runs exactly one generation model. Nothing here is a comparison; Phase 4B owns model choice.",
+    "revision is pinned to the Hugging Face commit so a rerun loads byte-identical weights.",
+    "quantization is deliberately 'none': bf16 weights are 9.3 GB and the RTX 5070 has 12.79 GB, so a quantized build would only be needed if a larger model were tried.",
+    "enable_thinking=false is applied through the model's own chat template, not by editing the output."
+  ],
+  "selection_strategy": "v1",
+  "selection_strategy_note": "which evidence selector scripts/ask_readme.py uses by default. Phase 4B compares v1 (4A round-robin/README-order) with v2 (section-aware). Final English dev audit: macro v1 0.6551 / v2 0.6875 (+3.24pp, below the frozen +5pp rule), so v1 stays; see reports/PHASE4B_FINAL_EN.md.",
+  "decode": {
+    "do_sample": false,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "note": "greedy decoding. Verified byte-identical generation across two separate processes for the same prompt (reports/PHASE4A_REPORT.md §4.1); the harness still records every prompt and every output so a rerun can be diffed."
+  },
+  "context": {
+    "max_context_tokens": 8192,
+    "max_new_tokens": 900,
+    "max_chunk_tokens": 900,
+    "max_blocks": 12,
+    "prompt_safety_margin": 64,
+    "note": "prompt budget = max_context_tokens - max_new_tokens - prompt_safety_margin = 7228 tokens for system prompt + numbered evidence + question. max_blocks caps breadth independently of the token budget: 10 repositories x 1 passage plus the top 2 repositories' second passage is what fits a 4B model without drowning the answer."
+  },
+  "models": {
+    "qwen3_5_4b": {
+      "display_name": "Qwen/Qwen3.5-4B (instruct)",
+      "hf_id": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "family": "Qwen3.5 hybrid-attention (linear attention every 4th layer), multimodal checkpoint used text-only",
+      "params_b": 4.21,
+      "dtype": "bfloat16",
+      "enable_thinking": false,
+      "license": "Apache-2.0",
+      "primary_candidate_reason": "Named as the initial candidate in the project proposal (CS 6120 Project Proposal: 'Qwen3.5-4B is an initial candidate'). Measured on the RTX 5070 at 18.4 tok/s warm bf16 decode, which fits the Phase 4A CLI budget.",
+      "known_limitation": "flash-linear-attention and causal-conv1d are not installable on this Windows setup, so transformers uses its pure-PyTorch linear-attention fallback. A llama.cpp/GGUF build of the same weights would decode faster and is the obvious Phase 4B optimisation."
+    },
+    "qwen3_5_9b": {
+      "display_name": "Qwen/Qwen3.5-9B",
+      "hf_id": "Qwen/Qwen3.5-9B",
+      "revision": null,
+      "family": "same family, larger",
+      "params_b": 9.0,
+      "dtype": "bfloat16",
+      "enable_thinking": false,
+      "license": "Apache-2.0",
+      "status": "not run in Phase 4A",
+      "reason_not_run": "bf16 weights would be ~18 GB against 12.79 GB of VRAM; needs quantization, which is out of scope for a single-model CLI acceptance run."
+    }
+  }
+}

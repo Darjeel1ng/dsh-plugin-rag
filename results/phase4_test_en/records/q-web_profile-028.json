@@ -1,0 +1,597 @@
+{
+ "question_id": "q-web_profile-028",
+ "task_type": null,
+ "subtype": null,
+ "question": "What's the minimum event data dsh-growth needs for a funnel, and what happens to the metrics when my CSV is missing columns?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 87.978,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.015,
+    "encode_ms": 0.0,
+    "search_ms": 9.144
+   },
+   "dense": {
+    "retrieve_ms": 75.191,
+    "encode_ms": 54.058,
+    "search_ms": 20.319
+   },
+   "fusion_ms": 0.377,
+   "evidence_ms": 0.186,
+   "total_ms": 87.887
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "winyh/dsh-growth",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1bbe61118cee0066",
+     "md_cap512-b4ba2436bc666a9b",
+     "md_cap512-d1d73c591a7767c6"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "duyanta123/dsh-data-insight",
+    "rrf_score": 0.198717948718,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-db83e10f74717644",
+     "md_cap512-6de485be26e6e507",
+     "md_cap512-5fa3e4f42fc3dbfa"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "winyh/dsh-business",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1d33c4f69a340678",
+     "md_cap512-881b4a0609876cb5",
+     "md_cap512-150c02a41311c8d3"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "winyh/dsh-product",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b9a8738ea869b755",
+     "md_cap512-bad9df9f7852310c",
+     "md_cap512-480d3069c016317e"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "winyh/dsh-geo",
+    "rrf_score": 0.102728047741,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-754cd581fb3d4356",
+     "md_cap512-57ffa60cff13afc4",
+     "md_cap512-eccae6da267bb024"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "ningbonb/dsh-csv-analyst",
+    "rrf_score": 0.10101010101,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-45f50f0b325001d8",
+     "md_cap512-c531f5049c791e28",
+     "md_cap512-983264613509920c"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "ffyfox/dsh-cua-preview",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d2395f37bd440b92"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "lychee888/galvanize-dsh",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6335ed6da2f1ee9b",
+     "md_cap512-81ac230dbab0b37b"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "weihaobin0818-lgtm/dsh-system-monitor",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-014f076033158f3f",
+     "md_cap512-d575b6609ea7d500",
+     "md_cap512-ace2644adc456540"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "ClaireXi99/dsh-data-insight",
+    "rrf_score": 0.082043343653,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-edb84e8ee079c110"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-6e5f66cc963df268",
+   "heading_path": "Growth Acquisition for DeepSeek Harness",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#growth-acquisition-for-deepseek-harness",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d19998e248fcd975a2b7aaa014ce57720c35ced89b3389b03baef7d367489df8",
+   "readme_path": "README.md",
+   "quote": "# Growth Acquisition for DeepSeek Harness\n\nEnglish | [中文](./README.zh.md)\n\n`dsh-growth` 是一个本地优先的 DeepSeek Harness 插件，用于把 Markdown、CSV 和 JSONL 中的增长资料与业务数据，转化为可解释的增长诊断、落地方案和执行 SOP。\n\n`dsh-growth` is a local-first DeepSeek Harness bundle for evidence-backed user growth and customer acquisition analysis, actionable plans and execution SOPs.\n\nPublic six-plugin collaboration contract: [SUITE.md](https://github.com/winyh/dsh-business/blob/main/SUITE.md).\n\n",
+   "full_chars": 452,
+   "sent_chars": 452,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-0cd88ec3152754a1",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > DSH compatibility and installation",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#dsh-compatibility-and-installation",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d19998e248fcd975a2b7aaa014ce57720c35ced89b3389b03baef7d367489df8",
+   "readme_path": "README.md",
+   "quote": "## DSH compatibility and installation\n\nClosed-loop handoff guide: [owned receipts, evidence gates and feedback](./references/closed-loop.md). Start cross-plugin work with `growth_handoff_receive`; an accepted receipt is not approval or completion.\n\nTested against DeepSeek Harness **0.2.1-rc.2**, the npm `latest` channel checked on 2026-10-29, with Cordis 4.0.5. Node.js must satisfy `^22.19.0 || >=24.0.0`. DSH peer packages are pinned to the tested version; other release channels need a fresh compatibility check.\n\n```sh\nnpm install -g @deepseek-ai/dsh@0.2.1-rc.2\ndsh --version\ndsh plugin --profile web add github:winyh/dsh-growth\ndsh --profile web --dump-config\ndsh web\n```\n\nInstall into the profile you actually launch: `web` for `dsh web`, or replace it consistently with your custom profile name. Installing into `default` does not enable the plugin in `web`. Restart the running profile after an update.\n\nGitHub installations use the committed prebuilt entry point. For reproducible deployments, pin a reviewed Git commit. Maintainers must run `pnpm run build` and commit the generated `lib/index.mjs` and `lib/index.d.mts` when source changes. A built tarball from `pnpm pack` can also be installed with `dsh plugin --profile web add ./package.tgz`.\n\nThe profile supplies `tools` and `fs`. Private `docs/` files remain excluded from Git and package contents.\n\nFor maintainers, run `pnpm install --frozen-lockfile` and `pnpm run verify`. Verification includes type checking, lint, unit tests, build, package checks and `plugin:runtime:validate`: a keyless Cordis Loader test of the built plugin with real DSH services, model-visible tools, file reads, argument/output validation, cancellation and unload cleanup.\n\n",
+   "full_chars": 1723,
+   "sent_chars": 1723,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-80ae20a8eb0a59ac",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > 协作可靠与归因边界",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#协作可靠与归因边界",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d19998e248fcd975a2b7aaa014ce57720c35ced89b3389b03baef7d367489df8",
+   "readme_path": "README.md",
+   "quote": "## 协作可靠与归因边界\n\n`growth_artifact_review` 校验增长工件的 ID、内容指纹和有效期；`growth_attribution_review` 将 GEO/内容测量计划与实际指标匹配，只对具备 baseline 的观测进行比较，不自动宣称因果。\n\n`growth_artifact_review` validates growth artifacts, fingerprints and freshness; `growth_attribution_review` matches content measurement plans to observed metrics and compares only baseline-backed observations without claiming causality.\n\nIt covers AARRR funnels, activation, retention cohorts, referral loops, MRR bridges, CAC/LTV/payback, HADI experiments, RICE prioritization and WBR/MBR reports for Markdown, CSV and JSONL data.\n\n",
+   "full_chars": 573,
+   "sent_chars": 573,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-ab9472c8219c5e20",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > Plugin Positioning and Collaboration Navigation",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#plugin-positioning-and-collaboration-navigation",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d19998e248fcd975a2b7aaa014ce57720c35ced89b3389b03baef7d367489df8",
+   "readme_path": "README.md",
+   "quote": "## Plugin Positioning and Collaboration Navigation\n\n`dsh-growth` is the growth operating layer in the six-plugin system. It connects acquisition, activation, retention, revenue and experiment data to answer “what changed, why did it change and what should happen next?”\n\n- **Owns:** AARRR funnels, activation, retention cohorts, referrals, MRR, CAC/LTV/Payback, growth diagnosis, HADI experiments, prioritization and WBR/MBR/QBR.\n- **Inputs:** Product/PMF event definitions from [dsh-product](../dsh-product/README.md), pricing and margin rules from [dsh-business](../dsh-business/README.md), sales pipeline data from [dsh-sales](../dsh-sales/README.md), and content/search acquisition signals from [dsh-geo](../dsh-geo/README.md).\n- **Outputs:** Traceable metric diagnoses, funnel/retention/revenue analyses, experiment cards, operating reviews and next actions for product, commercial strategy, sales and opportunity discovery.\n- **Does not own:** Product definition, commercial pricing, sales follow-up or website engineering. It analyzes and plans growth; it does not treat unvalidated metrics as conclusions.\n\n",
+   "full_chars": 1115,
+   "sent_chars": 1115,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-7e032abcdbe5abf3",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > Positioning Architecture: Commercial Strategy Layer + Four-Stage Core Flow",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#positioning-architecture-commercial-strategy-layer-four-stage-core-flow",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d19998e248fcd975a2b7aaa014ce57720c35ced89b3389b03baef7d367489df8",
+   "readme_path": "README.md",
+   "quote": "## Positioning Architecture: Commercial Strategy Layer + Four-Stage Core Flow\n\nThe six plugins work together to turn a real demand signal into a deliverable product, reach target customers through marketing, and use monetization results to drive product iteration or discover new opportunities.\n\n```mermaid\nflowchart TB\n    S[\"dsh-business<br/>Commercial strategy layer<br/>Value · model · pricing · profit\"]\n\n    subgraph MAIN[\"Four-stage core flow\"]\n        direction LR\n        A[\"1. Demand<br/>dsh-idea\"] --> B[\"2. Product<br/>dsh-product\"]\n        B --> C[\"3. Marketing<br/>dsh-geo + dsh-growth\"]\n        C --> D[\"4. Monetization execution<br/>dsh-sales\"]\n    end\n\n    S -. \"Sets commercial direction and guardrails\" .-> A\n    D --> R[\"Feedback<br/>Deals · renewals · revenue · cost\"]\n    R -->|Product iteration| B\n    R -->|New discovery| A\n\n    classDef strategy fill:#FFF4D6,stroke:#B7791F,color:#5C4500\n    classDef stage fill:#E8F1FF,stroke:#3366CC,color:#173A7A\n    classDef feedback fill:#E8F7EE,stroke:#2F855A,color:#1C4532\n    class S strategy\n    class A,B,C,D stage\n    class R feedback\n```\n\nThis plugin covers growth measurement and experimentation in the marketing stage: it puts the discoverability from [dsh-geo](../dsh-geo/README.md), product behavior and closes from [dsh-sales](../dsh-sales/README.md) into one measurement and experimentation framework. [dsh-business](../dsh-business/README.md) provides commercial goals and economic boundaries; when monetization results signal a problem, the evidence feeds [dsh-product](../dsh-product/README.md) for product iteration or [dsh-idea](../dsh-idea/README.md) for new opportunity discovery.\n\n",
+   "full_chars": 1665,
+   "sent_chars": 1665,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-31b615e245b67526",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > Plugin Navigation",
+   "repo_rank": 1,
+   "repo_slot": 5,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#plugin-navigation",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d19998e248fcd975a2b7aaa014ce57720c35ced89b3389b03baef7d367489df8",
+   "readme_path": "README.md",
+   "quote": "## Plugin Navigation\n\n| Plugin | Clear responsibility | Direct link |\n| --- | --- | --- |\n| dsh-idea | External opportunities, demand signals, candidate directions and smallest useful tests | [README](../dsh-idea/README.md) |\n| dsh-product | Product definition, POC/MVP, release gates and PMF | [README](../dsh-product/README.md) |\n| dsh-business | Cross-cutting commercial strategy, value, pricing and profitability | [README](../dsh-business/README.md) |\n| dsh-sales | Monetization execution: qualification, deal progression, closing, expansion and renewal | [README](../dsh-sales/README.md) |\n| dsh-growth | Acquisition, activation, retention, revenue analysis and growth experiments (this plugin) | [README](./README.md) |\n| dsh-geo | SEO/GEO/AEO, content production and search/answer-engine discoverability | [README](../dsh-geo/README.md) |\n\n",
+   "full_chars": 848,
+   "sent_chars": 848,
+   "truncated": false
+  },
+  {
+   "cite": 7,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-ca0b025c8a38c08f",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > Recommended Handoffs",
+   "repo_rank": 1,
+   "repo_slot": 6,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#recommended-handoffs",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d19998e248fcd975a2b7aaa014ce57720c35ced89b3389b03baef7d367489df8",
+   "readme_path": "README.md",
+   "quote": "## Recommended Handoffs\n\n| Output from this plugin | Hand off to | Handoff question |\n| --- | --- | --- |\n| Activation/retention/feature-use diagnoses and experiment results | [dsh-product](../dsh-product/README.md) | Which product behaviors or scope should change? |\n| CAC, LTV, MRR, Payback and channel contribution | [dsh-business](../dsh-business/README.md) | Do current prices, packages and channels support profitable growth? |\n| Source, sales conversion and pipeline efficiency | [dsh-sales](../dsh-sales/README.md) | Which sales stages or customer types deserve priority? |\n| Content traffic, queries, low CTR and discoverability opportunities | [dsh-geo](../dsh-geo/README.md) | Which pages and content experiments can improve high-intent acquisition? |\n| Repeated new problems, user segments and contexts | [dsh-idea](../dsh-idea/README.md) | Has a new opportunity or demand hypothesis emerged? |\n\n",
+   "full_chars": 908,
+   "sent_chars": 908,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "winyh/dsh-growth"
+  ],
+  "expanded_from_readme": 18,
+  "unique_after_dedupe": 21,
+  "selected": 7,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 9,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "winyh/dsh-growth"
+  ],
+  "sent_tokens": 1857,
+  "prompt_tokens": 2554,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-39e9d20519cb7764",
+   "repo": "winyh/dsh-growth",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-58d02e3f59aa2b3c",
+   "repo": "winyh/dsh-growth",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-42bcaab3de6af3ec",
+   "repo": "winyh/dsh-growth",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2a4a4debbcda2f12",
+   "repo": "winyh/dsh-growth",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d1d73c591a7767c6",
+   "repo": "winyh/dsh-growth",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1bbe61118cee0066",
+   "repo": "winyh/dsh-growth",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cb7433f2a0881414",
+   "repo": "winyh/dsh-growth",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e7b83b5b40b01783",
+   "repo": "winyh/dsh-growth",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-89699f55b33b7b95",
+   "repo": "winyh/dsh-growth",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] winyh/dsh-growth — Growth Acquisition for DeepSeek Harness\n# Growth Acquisition for DeepSeek Harness\n\nEnglish | [中文](./README.zh.md)\n\n`dsh-growth` 是一个本地优先的 DeepSeek Harness 插件，用于把 Markdown、CSV 和 JSONL 中的增长资料与业务数据，转化为可解释的增长诊断、落地方案和执行 SOP。\n\n`dsh-growth` is a local-first DeepSeek Harness bundle for evidence-backed user growth and customer acquisition analysis, actionable plans and execution SOPs.\n\nPublic six-plugin collaboration contract: [SUITE.md](https://github.com/winyh/dsh-business/blob/main/SUITE.md).\n\n\n\n[2] winyh/dsh-growth — Growth Acquisition for DeepSeek Harness > DSH compatibility and installation\n## DSH compatibility and installation\n\nClosed-loop handoff guide: [owned receipts, evidence gates and feedback](./references/closed-loop.md). Start cross-plugin work with `growth_handoff_receive`; an accepted receipt is not approval or completion.\n\nTested against DeepSeek Harness **0.2.1-rc.2**, the npm `latest` channel checked on 2026-10-29, with Cordis 4.0.5. Node.js must satisfy `^22.19.0 || >=24.0.0`. DSH peer packages are pinned to the tested version; other release channels need a fresh compatibility check.\n\n```sh\nnpm install -g @deepseek-ai/dsh@0.2.1-rc.2\ndsh --version\ndsh plugin --profile web add github:winyh/dsh-growth\ndsh --profile web --dump-config\ndsh web\n```\n\nInstall into the profile you actually launch: `web` for `dsh web`, or replace it consistently with your custom profile name. Installing into `default` does not enable the plugin in `web`. Restart the running profile after an update.\n\nGitHub installations use the committed prebuilt entry point. For reproducible deployments, pin a reviewed Git commit. Maintainers must run `pnpm run build` and commit the generated `lib/index.mjs` and `lib/index.d.mts` when source changes. A built tarball from `pnpm pack` can also be installed with `dsh plugin --profile web add ./package.tgz`.\n\nThe profile supplies `tools` and `fs`. Private `docs/` files remain excluded from Git and package contents.\n\nFor maintainers, run `pnpm install --frozen-lockfile` and `pnpm run verify`. Verification includes type checking, lint, unit tests, build, package checks and `plugin:runtime:validate`: a keyless Cordis Loader test of the built plugin with real DSH services, model-visible tools, file reads, argument/output validation, cancellation and unload cleanup.\n\n\n\n[3] winyh/dsh-growth — Growth Acquisition for DeepSeek Harness > 协作可靠与归因边界\n## 协作可靠与归因边界\n\n`growth_artifact_review` 校验增长工件的 ID、内容指纹和有效期；`growth_attribution_review` 将 GEO/内容测量计划与实际指标匹配，只对具备 baseline 的观测进行比较，不自动宣称因果。\n\n`growth_artifact_review` validates growth artifacts, fingerprints and freshness; `growth_attribution_review` matches content measurement plans to observed metrics and compares only baseline-backed observations without claiming causality.\n\nIt covers AARRR funnels, activation, retention cohorts, referral loops, MRR bridges, CAC/LTV/payback, HADI experiments, RICE prioritization and WBR/MBR reports for Markdown, CSV and JSONL data.\n\n\n\n[4] winyh/dsh-growth — Growth Acquisition for DeepSeek Harness > Plugin Positioning and Collaboration Navigation\n## Plugin Positioning and Collaboration Navigation\n\n`dsh-growth` is the growth operating layer in the six-plugin system. It connects acquisition, activation, retention, revenue and experiment data to answer “what changed, why did it change and what should happen next?”\n\n- **Owns:** AARRR funnels, activation, retention cohorts, referrals, MRR, CAC/LTV/Payback, growth diagnosis, HADI experiments, prioritization and WBR/MBR/QBR.\n- **Inputs:** Product/PMF event definitions from [dsh-product](../dsh-product/README.md), pricing and margin rules from [dsh-business](../dsh-business/README.md), sales pipeline data from [dsh-sales](../dsh-sales/README.md), and content/search acquisition signals from [dsh-geo](../dsh-geo/README.md).\n- **Outputs:** Traceable metric diagnoses, funnel/retention/revenue analyses, experiment cards, operating reviews and next actions for product, commercial strategy, sales and opportunity discovery.\n- **Does not own:** Product definition, commercial pricing, sales follow-up or website engineering. It analyzes and plans growth; it does not treat unvalidated metrics as conclusions.\n\n\n\n[5] winyh/dsh-growth — Growth Acquisition for DeepSeek Harness > Positioning Architecture: Commercial Strategy Layer + Four-Stage Core Flow\n## Positioning Architecture: Commercial Strategy Layer + Four-Stage Core Flow\n\nThe six plugins work together to turn a real demand signal into a deliverable product, reach target customers through marketing, and use monetization results to drive product iteration or discover new opportunities.\n\n```mermaid\nflowchart TB\n    S[\"dsh-business<br/>Commercial strategy layer<br/>Value · model · pricing · profit\"]\n\n    subgraph MAIN[\"Four-stage core flow\"]\n        direction LR\n        A[\"1. Demand<br/>dsh-idea\"] --> B[\"2. Product<br/>dsh-product\"]\n        B --> C[\"3. Marketing<br/>dsh-geo + dsh-growth\"]\n        C --> D[\"4. Monetization execution<br/>dsh-sales\"]\n    end\n\n    S -. \"Sets commercial direction and guardrails\" .-> A\n    D --> R[\"Feedback<br/>Deals · renewals · revenue · cost\"]\n    R -->|Product iteration| B\n    R -->|New discovery| A\n\n    classDef strategy fill:#FFF4D6,stroke:#B7791F,color:#5C4500\n    classDef stage fill:#E8F1FF,stroke:#3366CC,color:#173A7A\n    classDef feedback fill:#E8F7EE,stroke:#2F855A,color:#1C4532\n    class S strategy\n    class A,B,C,D stage\n    class R feedback\n```\n\nThis plugin covers growth measurement and experimentation in the marketing stage: it puts the discoverability from [dsh-geo](../dsh-geo/README.md), product behavior and closes from [dsh-sales](../dsh-sales/README.md) into one measurement and experimentation framework. [dsh-business](../dsh-business/README.md) provides commercial goals and economic boundaries; when monetization results signal a problem, the evidence feeds [dsh-product](../dsh-product/README.md) for product iteration or [dsh-idea](../dsh-idea/README.md) for new opportunity discovery.\n\n\n\n[6] winyh/dsh-growth — Growth Acquisition for DeepSeek Harness > Plugin Navigation\n## Plugin Navigation\n\n| Plugin | Clear responsibility | Direct link |\n| --- | --- | --- |\n| dsh-idea | External opportunities, demand signals, candidate directions and smallest useful tests | [README](../dsh-idea/README.md) |\n| dsh-product | Product definition, POC/MVP, release gates and PMF | [README](../dsh-product/README.md) |\n| dsh-business | Cross-cutting commercial strategy, value, pricing and profitability | [README](../dsh-business/README.md) |\n| dsh-sales | Monetization execution: qualification, deal progression, closing, expansion and renewal | [README](../dsh-sales/README.md) |\n| dsh-growth | Acquisition, activation, retention, revenue analysis and growth experiments (this plugin) | [README](./README.md) |\n| dsh-geo | SEO/GEO/AEO, content production and search/answer-engine discoverability | [README](../dsh-geo/README.md) |\n\n\n\n[7] winyh/dsh-growth — Growth Acquisition for DeepSeek Harness > Recommended Handoffs\n## Recommended Handoffs\n\n| Output from this plugin | Hand off to | Handoff question |\n| --- | --- | --- |\n| Activation/retention/feature-use diagnoses and experiment results | [dsh-product](../dsh-product/README.md) | Which product behaviors or scope should change? |\n| CAC, LTV, MRR, Payback and channel contribution | [dsh-business](../dsh-business/README.md) | Do current prices, packages and channels support profitable growth? |\n| Source, sales conversion and pipeline efficiency | [dsh-sales](../dsh-sales/README.md) | Which sales stages or customer types deserve priority? |\n| Content traffic, queries, low CTR and discoverability opportunities | [dsh-geo](../dsh-geo/README.md) | Which pages and content experiments can improve high-intent acquisition? |\n| Repeated new problems, user segments and contexts | [dsh-idea](../dsh-idea/README.md) | Has a new opportunity or demand hypothesis emerged? |\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What's the minimum event data dsh-growth needs for a funnel, and what happens to the metrics when my CSV is missing columns?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2554
+ },
+ "generation": {
+  "text": "The provided passages do not specify the minimum event data required for a funnel or describe the behavior of metrics when a CSV file is missing columns.\n\nThe passages state that `dsh-growth` covers AARRR funnels and analyzes Markdown, CSV, and JSONL data, but they do not define the specific event schema or column requirements needed to execute these analyses [3][4]. Similarly, while the installation instructions mention that the plugin reads file contents [2], there is no information regarding error handling, validation rules, or how the plugin processes or reports metrics if a CSV file lacks expected columns.",
+  "raw_text": "The provided passages do not specify the minimum event data required for a funnel or describe the behavior of metrics when a CSV file is missing columns.\n\nThe passages state that `dsh-growth` covers AARRR funnels and analyzes Markdown, CSV, and JSONL data, but they do not define the specific event schema or column requirements needed to execute these analyses [3][4]. Similarly, while the installation instructions mention that the plugin reads file contents [2], there is no information regarding error handling, validation rules, or how the plugin processes or reports metrics if a CSV file lacks expected columns.",
+  "thinking": "",
+  "prompt_tokens": 2554,
+  "completion_tokens": 122,
+  "ttft_ms": 1093.2,
+  "generation_ms": 9558.67,
+  "decode_ms": 8465.47,
+  "tokens_per_sec": 14.41,
+  "tokens_per_sec_incl_prefill": 12.76,
+  "finish_reason": "stop"
+ },
+ "answer": "The provided passages do not specify the minimum event data required for a funnel or describe the behavior of metrics when a CSV file is missing columns.\n\nThe passages state that `dsh-growth` covers AARRR funnels and analyzes Markdown, CSV, and JSONL data, but they do not define the specific event schema or column requirements needed to execute these analyses [3][4]. Similarly, while the installation instructions mention that the plugin reads file contents [2], there is no information regarding error handling, validation rules, or how the plugin processes or reports metrics if a CSV file lacks expected columns.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-6e5f66cc963df268",
+   "heading_path": "Growth Acquisition for DeepSeek Harness",
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#growth-acquisition-for-deepseek-harness",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-0cd88ec3152754a1",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > DSH compatibility and installation",
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#dsh-compatibility-and-installation",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-80ae20a8eb0a59ac",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > 协作可靠与归因边界",
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#协作可靠与归因边界",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-ab9472c8219c5e20",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > Plugin Positioning and Collaboration Navigation",
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#plugin-positioning-and-collaboration-navigation",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-7e032abcdbe5abf3",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > Positioning Architecture: Commercial Strategy Layer + Four-Stage Core Flow",
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#positioning-architecture-commercial-strategy-layer-four-stage-core-flow",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-31b615e245b67526",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > Plugin Navigation",
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#plugin-navigation",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 7,
+   "repo": "winyh/dsh-growth",
+   "chunk_id": "md_cap512-ca0b025c8a38c08f",
+   "heading_path": "Growth Acquisition for DeepSeek Harness > Recommended Handoffs",
+   "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#recommended-handoffs",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "winyh/dsh-growth",
+    "chunk_id": "md_cap512-80ae20a8eb0a59ac",
+    "heading_path": "Growth Acquisition for DeepSeek Harness > 协作可靠与归因边界",
+    "citation_status": "head_only",
+    "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#协作可靠与归因边界"
+   },
+   {
+    "number": 4,
+    "repo": "winyh/dsh-growth",
+    "chunk_id": "md_cap512-ab9472c8219c5e20",
+    "heading_path": "Growth Acquisition for DeepSeek Harness > Plugin Positioning and Collaboration Navigation",
+    "citation_status": "head_only",
+    "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#plugin-positioning-and-collaboration-navigation"
+   },
+   {
+    "number": 2,
+    "repo": "winyh/dsh-growth",
+    "chunk_id": "md_cap512-0cd88ec3152754a1",
+    "heading_path": "Growth Acquisition for DeepSeek Harness > DSH compatibility and installation",
+    "citation_status": "head_only",
+    "url": "https://github.com/winyh/dsh-growth/blob/HEAD/README.md#dsh-compatibility-and-installation"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   5,
+   6,
+   7
+  ],
+  "uncited_claims": [
+   "The provided passages do not specify the minimum event data required for a funnel or describe the behavior of metrics when a CSV file is missing columns."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 3,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 87.978,
+  "evidence_ms": 81.5,
+  "generation_ms": 9558.67,
+  "ttft_ms": 1093.2,
+  "end_to_end_ms": 9728.15,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:04:32Z",
+   "generation_ms": 9564.41,
+   "finish_reason": "stop",
+   "completion_tokens": 122
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:04:32Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:04:32Z"
+ }
+}

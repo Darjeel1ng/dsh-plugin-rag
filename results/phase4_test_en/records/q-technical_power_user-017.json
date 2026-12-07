@@ -1,0 +1,577 @@
+{
+ "question_id": "q-technical_power_user-017",
+ "task_type": null,
+ "subtype": null,
+ "question": "After dropping a plugin directory into the profile's node_modules and adding an insert row to cordis.patch.yml, which script regenerates config.json from config.example.json, and is Ctrl+F5 required afterwards?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 100.421,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 13.029,
+    "encode_ms": 0.0,
+    "search_ms": 13.078
+   },
+   "dense": {
+    "retrieve_ms": 83.818,
+    "encode_ms": 62.439,
+    "search_ms": 20.509
+   },
+   "fusion_ms": 0.362,
+   "evidence_ms": 0.336,
+   "total_ms": 100.247
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "01Virex/dsh-status-rotator",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2f14cc99472a5ef0"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "lpf20200901/dsh-memory-delta",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4af87d56046e323c"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "jiangshirong/dsh-plugin-ui-zoom",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e70af10b217905ef"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "imrcpan/dsh-compact-enhanced",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-22c4f50141c69364"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "jjmlovesgit/dsh-plugin-coding-delegate",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2fcaab363af69f25"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "wuwangmao/dsh-qwen-multimodal",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-93a30a32989aad78"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "xiaozhuHunter/dsh-local-browser-web",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b5b697d96c41cd4c"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "2048lr/dsh-feishu",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cf4a33bb62d68c91"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "EJDRONE/dsh-multi-acp",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-14c1edaeff3bbd72"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "AnNingUI/dsh-md3-wallpaper",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-eb773ea623ab38b0"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "01Virex/dsh-status-rotator",
+   "chunk_id": "md_cap512-2f14cc99472a5ef0",
+   "heading_path": "dsh-status-rotator > Installation > Option A: `dsh plugin add` (recommended)",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/01Virex/dsh-status-rotator/blob/fbef803468401ade79caba4a769e779187bd84bb/README.md#option-a-dsh-plugin-add-recommended",
+   "citation_status": "pinned_commit",
+   "commit_sha": "fbef803468401ade79caba4a769e779187bd84bb",
+   "readme_sha256": "1c8da7dc74a4094dee1d3bda918d6d49ff178ee55e5602bbe3db3626f753d966",
+   "readme_path": "README.md",
+   "quote": "### Option A: `dsh plugin add` (recommended)\n\nThe plugin's `package.json` declares a `dsh.bundle.patch` manifest, so it is recognized automatically after install — no extra flags needed. The command syntax is `dsh plugin --profile <name> add <package>` (e.g. `--profile web`):\n\n- **From npm** (easiest): `dsh plugin --profile web add dsh-status-rotator` ← always installs the latest release\n- **For DSH Desktop**: `dsh plugin --profile desktop add dsh-status-rotator` (the desktop build's profile is `desktop`)\n- **From a clone**: `dsh plugin --profile web add ./dsh-status-rotator`\n- **From a release package**: download `dsh-status-rotator-<version>.zip` from the Release page (it contains a ready-to-use plugin directory with `config.json` — **not** an npm tarball), unzip it, then `dsh plugin --profile web add /path/to/dsh-status-rotator`.\n\n<details>\n<summary>Manual installation</summary>\n\n### Option B: manual install\n\n1. Put this project directory under your profile's node_modules (default `C:\\Users\\<you>\\.dsh\\profiles\\node_modules\\dsh-status-rotator\\`);\n2. Insert the following into the profile's `cordis.patch.yml`:\n\n   ```yaml\n   - insert:\n       - id: status-rotator\n         name: dsh-status-rotator\n   ```\n\n3. Run `node gen-config.cjs` to initialize the local `config.json` (copied from `config.example.json`);\n4. Restart `dsh web` and hard-refresh the browser with Ctrl+F5.\n\n</details>\n\n",
+   "full_chars": 1404,
+   "sent_chars": 1404,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "lpf20200901/dsh-memory-delta",
+   "chunk_id": "md_cap512-4af87d56046e323c",
+   "heading_path": "dsh-memory-delta > Install (as a DSH plugin)",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lpf20200901/dsh-memory-delta/blob/HEAD/README.md#install-as-a-dsh-plugin",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "f9e30a983614d8d36ae2b3a2aa545e4a1bc7bb103bf561104bfd4c81380b7a5e",
+   "readme_path": "README.md",
+   "quote": "## Install (as a DSH plugin)\n\n⚠️ This section is the result of real trial and error — both wrong turns below are silent failures:\n\n```text\n❌ Adding the package to package.json's dsh.profile.bundles\n   → DSH regenerates that list from the market registry (.generations/desired.json) at boot;\n     entries it does not know about are dropped.\n\n❌ Writing a bare entry in cordis.patch.yml\n   → silently ignored (a patch entry only targets an existing id for config/disable).\n\n✅ Wrapping it in `- insert:` inside cordis.patch.yml\n```\n\n**Steps** (`DSH_HOME` is usually `%APPDATA%\\dsh-desktop\\harness`):\n\n1. Copy this package into the profile's `node_modules`:\n\n   ```\n   <DSH_HOME>\\profiles\\web\\node_modules\\dsh-memory-delta\\\n       package.json\n       bin\\mem.mjs\n       src\\plugin.mjs  src\\hook.mjs  src\\planner.mjs\n   ```\n\n2. Append to `<DSH_HOME>\\profiles\\web\\cordis.patch.yml`:\n\n   ```yaml\n   - insert:\n       - id: dsh-memory-delta\n         name: dsh-memory-delta\n         config:\n           root: ''              # empty = <session cwd>/memory\n           # maxBytes: 4096      # optional. Omit = the store's memory.config.json#injectBudget decides (then 3072)\n           enabled: true\n           dueWithin: 0          # remind this many days before verify_when (0 = only when due)\n           panel: true           # the memory tab's state/action routes\n           allowWrite: true      # let panel buttons write the store (promote / rename)\n           skill: true           # register the bundled skill (/dsh-memory-delta documents usage + boundaries)\n   ```\n\n3. Save. The patch layer is watched (`watchUserPatches`) — it **hot-reloads, no restart needed**.\n\n**Uninstall**: remove that `- insert:` block and delete `node_modules\\dsh-memory-delta`.\n\n> Listed in the plugin market (`lpf20200901/dsh-memory-delta`) — installing from there goes through the\n> **bundle patch shipped in this package**, which deliberately does *not* set `maxBytes` (the store's own\n> config decides). The manual steps above remain the local-development path.\n\n",
+   "full_chars": 2037,
+   "sent_chars": 2037,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "jiangshirong/dsh-plugin-ui-zoom",
+   "chunk_id": "md_cap512-e70af10b217905ef",
+   "heading_path": "dsh-plugin-ui-zoom > Install > 1. Put the package where the profile can resolve it",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/jiangshirong/dsh-plugin-ui-zoom/blob/HEAD/README.md#1-put-the-package-where-the-profile-can-resolve-it",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "47ad54619040785757d929b7e839fcf2578976e55f9f9ce0a1df11ae038a56da",
+   "readme_path": "README.md",
+   "quote": "### 1. Put the package where the profile can resolve it\n\nRun this in the profile directory (`$DSH_HOME/profiles/<profile>`, for the\ndesktop shell that is `~/.dsh/profiles/desktop`):\n\n```sh\ndsh plugin --profile desktop add github:jiangshirong/dsh-plugin-ui-zoom\n```\n\n`dsh plugin` forwards its arguments to pnpm inside the profile, so any pnpm spec\nworks — a git host, a tarball URL, or a local path while developing:\n\n```sh\n# while developing, from a checkout of this repository\ndsh plugin --profile desktop add file:/absolute/path/to/dsh-plugin-ui-zoom\n```\n\n<details>\n<summary>Manual equivalent</summary>\n\nThe Loader resolves a row's package from `<profile>/node_modules`, so a\ndirectory copy works just as well:\n\n```sh\ncd ~/.dsh/profiles/desktop\nmkdir -p node_modules\ncp -r /path/to/dsh-plugin-ui-zoom node_modules/dsh-plugin-ui-zoom\n```\n\n</details>\n\n### 2. Mount the row\n\nAdd this to the profile's `cordis.patch.yml`:\n\n```yaml\n# Interface zoom (Ctrl+= / Ctrl+- / Ctrl+0).\n- insert:\n    - id: ui-zoom\n      name: dsh-plugin-ui-zoom\n```\n\nThe `insert` wrapper is required. A patch row that merely names an `id` and a\n`name` overrides an *existing* entry; it is silently discarded when no such\nentry exists, so a new row must be inserted explicitly.\n\n",
+   "full_chars": 1249,
+   "sent_chars": 1249,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "imrcpan/dsh-compact-enhanced",
+   "chunk_id": "md_cap512-22c4f50141c69364",
+   "heading_path": "dsh-compact-enhanced > Requirements",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/imrcpan/dsh-compact-enhanced/blob/HEAD/README.md#requirements",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2cd9d379955f2a800bb72e4dbc62de652dafbe2e18214a3eb89ff90609570043",
+   "readme_path": "README.md",
+   "quote": "## Requirements\n\n- DeepSeek Harness `0.2.1-rc.5` (other releases may differ).\n- Node.js `>=20.3`, which provides `AbortSignal.any`.\n\n## Install\n\nThe package is a DSH bundle: `package.json` declares `dsh.bundle.patch`, so the\nstandard install also mounts the commands.\n\n```bash\ndsh plugin --profile web add github:imrcpan/dsh-compact-enhanced\n```\n\nRestart the profile afterwards; the composition is read at boot. The shipped\nlayer ([cordis.patch.yml](./cordis.patch.yml)) disables the built-in\n`command-compact` row and inserts the plugin row, which is what frees the\n`/compact` name.\n\n### Install from a checkout\n\nInstall the checkout as a bundle so its manifest applies:\n\n```bash\ndsh plugin --profile web add /absolute/path/to/dsh-compact-enhanced\n```\n\nA plain `file:` dependency is also accepted, but then no bundle layer is\napplied and the row from [example/cordis.patch.yml](./example/cordis.patch.yml)\nhas to be copied into the profile's `cordis.patch.yml` by hand.\n\n",
+   "full_chars": 972,
+   "sent_chars": 972,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "wuwangmao/dsh-qwen-multimodal",
+   "chunk_id": "md_cap512-93a30a32989aad78",
+   "heading_path": "dsh-qwen-multimodal > Install > Python",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wuwangmao/dsh-qwen-multimodal/blob/HEAD/README.md#python",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "36958b0b599a3151b61716003fa1a6b9d6eb07a670d72409eff8387ab8822a49",
+   "readme_path": "README.md",
+   "quote": "### Python\n\n**Python 3.10+ is required** (the image-generation script uses `int | None` type-annotation syntax).\n\n`python` is resolved from the system `PATH` by default. If it cannot be resolved, restate the plugin row in your profile's `cordis.patch.yml` and set `config.pythonPath`.\n\n### Configuration overrides\n\nThe plugin uses the bundled skill directory by default. To point it at an external directory (e.g. to reuse an existing `.env` and scripts, or to keep your key outside `node_modules`), restate the row:\n\n```yaml\n- insert:\n    - id: qwen-multimodal\n      name: dsh-qwen-multimodal\n      config:\n        skillDir: 'D:/qwen-vision'\n        pythonPath: 'C:/path/to/python.exe'\n```\n\n",
+   "full_chars": 692,
+   "sent_chars": 692,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "EJDRONE/dsh-multi-acp",
+   "chunk_id": "md_cap512-14c1edaeff3bbd72",
+   "heading_path": "dsh_multi_acp > 配置",
+   "repo_rank": 9,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/EJDRONE/dsh-multi-acp/blob/401aa0741a0715d2c87150ddd8b2da108ec89b44/README.md#配置",
+   "citation_status": "pinned_commit",
+   "commit_sha": "401aa0741a0715d2c87150ddd8b2da108ec89b44",
+   "readme_sha256": "c39884bd984622a2f03d84790f253841f0f56bf47f731cc8a9f83ac72b0b57cb",
+   "readme_path": "README.md",
+   "quote": "## 配置\n\n`cordis.patch.yml` 的 `config`：\n\n> ⚠️ **改配置前必读**：非 `insert` 的 patch 行按 `id` 定位后是**整体替换**\n> 该 Entry 的 `config`（**不是深合并**）。所以 profile 里写一份只含两三个键的覆盖，\n> 等于把**其余键清成代码默认值** —— 而且不会报错。\n> 本机就因此让 A16 的 `promptTimeoutMs: 0` 从未生效过（见 `docs/ISSUES.md` ISSUE-16）。\n> 改完跑 `npm run verify:profile` 核对**实际生效的配置**。\n\n",
+   "full_chars": 303,
+   "sent_chars": 303,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 10,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 10,
+  "selected": 6,
+  "selected_repos": 6,
+  "dropped_duplicates": 0,
+  "dropped_budget": 4,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1871,
+  "prompt_tokens": 2600,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-2fcaab363af69f25",
+   "repo": "jjmlovesgit/dsh-plugin-coding-delegate",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b5b697d96c41cd4c",
+   "repo": "xiaozhuHunter/dsh-local-browser-web",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cf4a33bb62d68c91",
+   "repo": "2048lr/dsh-feishu",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-eb773ea623ab38b0",
+   "repo": "AnNingUI/dsh-md3-wallpaper",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] 01Virex/dsh-status-rotator — dsh-status-rotator > Installation > Option A: `dsh plugin add` (recommended)\n### Option A: `dsh plugin add` (recommended)\n\nThe plugin's `package.json` declares a `dsh.bundle.patch` manifest, so it is recognized automatically after install — no extra flags needed. The command syntax is `dsh plugin --profile <name> add <package>` (e.g. `--profile web`):\n\n- **From npm** (easiest): `dsh plugin --profile web add dsh-status-rotator` ← always installs the latest release\n- **For DSH Desktop**: `dsh plugin --profile desktop add dsh-status-rotator` (the desktop build's profile is `desktop`)\n- **From a clone**: `dsh plugin --profile web add ./dsh-status-rotator`\n- **From a release package**: download `dsh-status-rotator-<version>.zip` from the Release page (it contains a ready-to-use plugin directory with `config.json` — **not** an npm tarball), unzip it, then `dsh plugin --profile web add /path/to/dsh-status-rotator`.\n\n<details>\n<summary>Manual installation</summary>\n\n### Option B: manual install\n\n1. Put this project directory under your profile's node_modules (default `C:\\Users\\<you>\\.dsh\\profiles\\node_modules\\dsh-status-rotator\\`);\n2. Insert the following into the profile's `cordis.patch.yml`:\n\n   ```yaml\n   - insert:\n       - id: status-rotator\n         name: dsh-status-rotator\n   ```\n\n3. Run `node gen-config.cjs` to initialize the local `config.json` (copied from `config.example.json`);\n4. Restart `dsh web` and hard-refresh the browser with Ctrl+F5.\n\n</details>\n\n\n\n[2] lpf20200901/dsh-memory-delta — dsh-memory-delta > Install (as a DSH plugin)\n## Install (as a DSH plugin)\n\n⚠️ This section is the result of real trial and error — both wrong turns below are silent failures:\n\n```text\n❌ Adding the package to package.json's dsh.profile.bundles\n   → DSH regenerates that list from the market registry (.generations/desired.json) at boot;\n     entries it does not know about are dropped.\n\n❌ Writing a bare entry in cordis.patch.yml\n   → silently ignored (a patch entry only targets an existing id for config/disable).\n\n✅ Wrapping it in `- insert:` inside cordis.patch.yml\n```\n\n**Steps** (`DSH_HOME` is usually `%APPDATA%\\dsh-desktop\\harness`):\n\n1. Copy this package into the profile's `node_modules`:\n\n   ```\n   <DSH_HOME>\\profiles\\web\\node_modules\\dsh-memory-delta\\\n       package.json\n       bin\\mem.mjs\n       src\\plugin.mjs  src\\hook.mjs  src\\planner.mjs\n   ```\n\n2. Append to `<DSH_HOME>\\profiles\\web\\cordis.patch.yml`:\n\n   ```yaml\n   - insert:\n       - id: dsh-memory-delta\n         name: dsh-memory-delta\n         config:\n           root: ''              # empty = <session cwd>/memory\n           # maxBytes: 4096      # optional. Omit = the store's memory.config.json#injectBudget decides (then 3072)\n           enabled: true\n           dueWithin: 0          # remind this many days before verify_when (0 = only when due)\n           panel: true           # the memory tab's state/action routes\n           allowWrite: true      # let panel buttons write the store (promote / rename)\n           skill: true           # register the bundled skill (/dsh-memory-delta documents usage + boundaries)\n   ```\n\n3. Save. The patch layer is watched (`watchUserPatches`) — it **hot-reloads, no restart needed**.\n\n**Uninstall**: remove that `- insert:` block and delete `node_modules\\dsh-memory-delta`.\n\n> Listed in the plugin market (`lpf20200901/dsh-memory-delta`) — installing from there goes through the\n> **bundle patch shipped in this package**, which deliberately does *not* set `maxBytes` (the store's own\n> config decides). The manual steps above remain the local-development path.\n\n\n\n[3] jiangshirong/dsh-plugin-ui-zoom — dsh-plugin-ui-zoom > Install > 1. Put the package where the profile can resolve it\n### 1. Put the package where the profile can resolve it\n\nRun this in the profile directory (`$DSH_HOME/profiles/<profile>`, for the\ndesktop shell that is `~/.dsh/profiles/desktop`):\n\n```sh\ndsh plugin --profile desktop add github:jiangshirong/dsh-plugin-ui-zoom\n```\n\n`dsh plugin` forwards its arguments to pnpm inside the profile, so any pnpm spec\nworks — a git host, a tarball URL, or a local path while developing:\n\n```sh\n# while developing, from a checkout of this repository\ndsh plugin --profile desktop add file:/absolute/path/to/dsh-plugin-ui-zoom\n```\n\n<details>\n<summary>Manual equivalent</summary>\n\nThe Loader resolves a row's package from `<profile>/node_modules`, so a\ndirectory copy works just as well:\n\n```sh\ncd ~/.dsh/profiles/desktop\nmkdir -p node_modules\ncp -r /path/to/dsh-plugin-ui-zoom node_modules/dsh-plugin-ui-zoom\n```\n\n</details>\n\n### 2. Mount the row\n\nAdd this to the profile's `cordis.patch.yml`:\n\n```yaml\n# Interface zoom (Ctrl+= / Ctrl+- / Ctrl+0).\n- insert:\n    - id: ui-zoom\n      name: dsh-plugin-ui-zoom\n```\n\nThe `insert` wrapper is required. A patch row that merely names an `id` and a\n`name` overrides an *existing* entry; it is silently discarded when no such\nentry exists, so a new row must be inserted explicitly.\n\n\n\n[4] imrcpan/dsh-compact-enhanced — dsh-compact-enhanced > Requirements\n## Requirements\n\n- DeepSeek Harness `0.2.1-rc.5` (other releases may differ).\n- Node.js `>=20.3`, which provides `AbortSignal.any`.\n\n## Install\n\nThe package is a DSH bundle: `package.json` declares `dsh.bundle.patch`, so the\nstandard install also mounts the commands.\n\n```bash\ndsh plugin --profile web add github:imrcpan/dsh-compact-enhanced\n```\n\nRestart the profile afterwards; the composition is read at boot. The shipped\nlayer ([cordis.patch.yml](./cordis.patch.yml)) disables the built-in\n`command-compact` row and inserts the plugin row, which is what frees the\n`/compact` name.\n\n### Install from a checkout\n\nInstall the checkout as a bundle so its manifest applies:\n\n```bash\ndsh plugin --profile web add /absolute/path/to/dsh-compact-enhanced\n```\n\nA plain `file:` dependency is also accepted, but then no bundle layer is\napplied and the row from [example/cordis.patch.yml](./example/cordis.patch.yml)\nhas to be copied into the profile's `cordis.patch.yml` by hand.\n\n\n\n[5] wuwangmao/dsh-qwen-multimodal — dsh-qwen-multimodal > Install > Python\n### Python\n\n**Python 3.10+ is required** (the image-generation script uses `int | None` type-annotation syntax).\n\n`python` is resolved from the system `PATH` by default. If it cannot be resolved, restate the plugin row in your profile's `cordis.patch.yml` and set `config.pythonPath`.\n\n### Configuration overrides\n\nThe plugin uses the bundled skill directory by default. To point it at an external directory (e.g. to reuse an existing `.env` and scripts, or to keep your key outside `node_modules`), restate the row:\n\n```yaml\n- insert:\n    - id: qwen-multimodal\n      name: dsh-qwen-multimodal\n      config:\n        skillDir: 'D:/qwen-vision'\n        pythonPath: 'C:/path/to/python.exe'\n```\n\n\n\n[6] EJDRONE/dsh-multi-acp — dsh_multi_acp > 配置\n## 配置\n\n`cordis.patch.yml` 的 `config`：\n\n> ⚠️ **改配置前必读**：非 `insert` 的 patch 行按 `id` 定位后是**整体替换**\n> 该 Entry 的 `config`（**不是深合并**）。所以 profile 里写一份只含两三个键的覆盖，\n> 等于把**其余键清成代码默认值** —— 而且不会报错。\n> 本机就因此让 A16 的 `promptTimeoutMs: 0` 从未生效过（见 `docs/ISSUES.md` ISSUE-16）。\n> 改完跑 `npm run verify:profile` 核对**实际生效的配置**。\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: After dropping a plugin directory into the profile's node_modules and adding an insert row to cordis.patch.yml, which script regenerates config.json from config.example.json, and is Ctrl+F5 required afterwards?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2600
+ },
+ "generation": {
+  "text": "For the `dsh-status-rotator` plugin, the script `node gen-config.cjs` regenerates `config.json` from `config.example.json` [1], and a hard-refresh with **Ctrl+F5** is required [1].\n\nFor the `dsh-memory-delta` plugin, no script is mentioned for regenerating `config.json` (it relies on the store's `memory.config.json`), and no browser refresh is mentioned [2].\n\nFor the `dsh-plugin-ui-zoom` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [3].\n\nFor the `dsh-compact-enhanced` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [4].\n\nFor the `dsh-qwen-multimodal` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [5].\n\nFor the `dsh_multi_acp` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [6].\n\nThe evidence does not state whether `node_modules` drop-and-insert is sufficient for `dsh-memory-delta`, `dsh-plugin-ui-zoom`, `dsh-compact-enhanced`, `dsh-qwen-multimodal`, or `d",
+  "raw_text": "For the `dsh-status-rotator` plugin, the script `node gen-config.cjs` regenerates `config.json` from `config.example.json` [1], and a hard-refresh with **Ctrl+F5** is required [1].\n\nFor the `dsh-memory-delta` plugin, no script is mentioned for regenerating `config.json` (it relies on the store's `memory.config.json`), and no browser refresh is mentioned [2].\n\nFor the `dsh-plugin-ui-zoom` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [3].\n\nFor the `dsh-compact-enhanced` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [4].\n\nFor the `dsh-qwen-multimodal` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [5].\n\nFor the `dsh_multi_acp` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [6].\n\nThe evidence does not state whether `node_modules` drop-and-insert is sufficient for `dsh-memory-delta`, `dsh-plugin-ui-zoom`, `dsh-compact-enhanced`, `dsh-qwen-multimodal`, or `d",
+  "thinking": "",
+  "prompt_tokens": 2600,
+  "completion_tokens": 280,
+  "ttft_ms": 1205.21,
+  "generation_ms": 27403.93,
+  "decode_ms": 26198.73,
+  "tokens_per_sec": 10.69,
+  "tokens_per_sec_incl_prefill": 10.22,
+  "finish_reason": "length"
+ },
+ "answer": "For the `dsh-status-rotator` plugin, the script `node gen-config.cjs` regenerates `config.json` from `config.example.json` [1], and a hard-refresh with **Ctrl+F5** is required [1].\n\nFor the `dsh-memory-delta` plugin, no script is mentioned for regenerating `config.json` (it relies on the store's `memory.config.json`), and no browser refresh is mentioned [2].\n\nFor the `dsh-plugin-ui-zoom` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [3].\n\nFor the `dsh-compact-enhanced` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [4].\n\nFor the `dsh-qwen-multimodal` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [5].\n\nFor the `dsh_multi_acp` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [6].\n\nThe evidence does not state whether `node_modules` drop-and-insert is sufficient for `dsh-memory-delta`, `dsh-plugin-ui-zoom`, `dsh-compact-enhanced`, `dsh-qwen-multimodal`, or `d",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "01Virex/dsh-status-rotator",
+   "chunk_id": "md_cap512-2f14cc99472a5ef0",
+   "heading_path": "dsh-status-rotator > Installation > Option A: `dsh plugin add` (recommended)",
+   "url": "https://github.com/01Virex/dsh-status-rotator/blob/fbef803468401ade79caba4a769e779187bd84bb/README.md#option-a-dsh-plugin-add-recommended",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "lpf20200901/dsh-memory-delta",
+   "chunk_id": "md_cap512-4af87d56046e323c",
+   "heading_path": "dsh-memory-delta > Install (as a DSH plugin)",
+   "url": "https://github.com/lpf20200901/dsh-memory-delta/blob/HEAD/README.md#install-as-a-dsh-plugin",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "jiangshirong/dsh-plugin-ui-zoom",
+   "chunk_id": "md_cap512-e70af10b217905ef",
+   "heading_path": "dsh-plugin-ui-zoom > Install > 1. Put the package where the profile can resolve it",
+   "url": "https://github.com/jiangshirong/dsh-plugin-ui-zoom/blob/HEAD/README.md#1-put-the-package-where-the-profile-can-resolve-it",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "imrcpan/dsh-compact-enhanced",
+   "chunk_id": "md_cap512-22c4f50141c69364",
+   "heading_path": "dsh-compact-enhanced > Requirements",
+   "url": "https://github.com/imrcpan/dsh-compact-enhanced/blob/HEAD/README.md#requirements",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "wuwangmao/dsh-qwen-multimodal",
+   "chunk_id": "md_cap512-93a30a32989aad78",
+   "heading_path": "dsh-qwen-multimodal > Install > Python",
+   "url": "https://github.com/wuwangmao/dsh-qwen-multimodal/blob/HEAD/README.md#python",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "EJDRONE/dsh-multi-acp",
+   "chunk_id": "md_cap512-14c1edaeff3bbd72",
+   "heading_path": "dsh_multi_acp > 配置",
+   "url": "https://github.com/EJDRONE/dsh-multi-acp/blob/401aa0741a0715d2c87150ddd8b2da108ec89b44/README.md#配置",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "01Virex/dsh-status-rotator",
+    "chunk_id": "md_cap512-2f14cc99472a5ef0",
+    "heading_path": "dsh-status-rotator > Installation > Option A: `dsh plugin add` (recommended)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/01Virex/dsh-status-rotator/blob/fbef803468401ade79caba4a769e779187bd84bb/README.md#option-a-dsh-plugin-add-recommended"
+   },
+   {
+    "number": 2,
+    "repo": "lpf20200901/dsh-memory-delta",
+    "chunk_id": "md_cap512-4af87d56046e323c",
+    "heading_path": "dsh-memory-delta > Install (as a DSH plugin)",
+    "citation_status": "head_only",
+    "url": "https://github.com/lpf20200901/dsh-memory-delta/blob/HEAD/README.md#install-as-a-dsh-plugin"
+   },
+   {
+    "number": 3,
+    "repo": "jiangshirong/dsh-plugin-ui-zoom",
+    "chunk_id": "md_cap512-e70af10b217905ef",
+    "heading_path": "dsh-plugin-ui-zoom > Install > 1. Put the package where the profile can resolve it",
+    "citation_status": "head_only",
+    "url": "https://github.com/jiangshirong/dsh-plugin-ui-zoom/blob/HEAD/README.md#1-put-the-package-where-the-profile-can-resolve-it"
+   },
+   {
+    "number": 4,
+    "repo": "imrcpan/dsh-compact-enhanced",
+    "chunk_id": "md_cap512-22c4f50141c69364",
+    "heading_path": "dsh-compact-enhanced > Requirements",
+    "citation_status": "head_only",
+    "url": "https://github.com/imrcpan/dsh-compact-enhanced/blob/HEAD/README.md#requirements"
+   },
+   {
+    "number": 5,
+    "repo": "wuwangmao/dsh-qwen-multimodal",
+    "chunk_id": "md_cap512-93a30a32989aad78",
+    "heading_path": "dsh-qwen-multimodal > Install > Python",
+    "citation_status": "head_only",
+    "url": "https://github.com/wuwangmao/dsh-qwen-multimodal/blob/HEAD/README.md#python"
+   },
+   {
+    "number": 6,
+    "repo": "EJDRONE/dsh-multi-acp",
+    "chunk_id": "md_cap512-14c1edaeff3bbd72",
+    "heading_path": "dsh_multi_acp > 配置",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/EJDRONE/dsh-multi-acp/blob/401aa0741a0715d2c87150ddd8b2da108ec89b44/README.md#配置"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "The evidence does not state whether `node_modules` drop-and-insert is sufficient for `dsh-memory-delta`, `dsh-plugin-ui-zoom`, `dsh-compact-enhanced`, `dsh-qwen-multimodal`, or `d"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "For the `dsh-plugin-ui-zoom` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [3].",
+    "identifiers": [
+     "config.json"
+    ],
+    "cited_numbers": [
+     3
+    ]
+   },
+   {
+    "sentence": "For the `dsh-compact-enhanced` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [4].",
+    "identifiers": [
+     "config.json"
+    ],
+    "cited_numbers": [
+     4
+    ]
+   },
+   {
+    "sentence": "For the `dsh-qwen-multimodal` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [5].",
+    "identifiers": [
+     "config.json"
+    ],
+    "cited_numbers": [
+     5
+    ]
+   },
+   {
+    "sentence": "For the `dsh_multi_acp` plugin, no script is mentioned for regenerating `config.json`, and no browser refresh is mentioned [6].",
+    "identifiers": [
+     "config.json",
+     "dsh_multi_acp"
+    ],
+    "cited_numbers": [
+     6
+    ]
+   }
+  ],
+  "n_markers": 7,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 100.421,
+  "evidence_ms": 52.85,
+  "generation_ms": 27403.93,
+  "ttft_ms": 1205.21,
+  "end_to_end_ms": 27557.2,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:44:51Z",
+   "generation_ms": 27409.56,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:44:51Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:44:51Z"
+ }
+}

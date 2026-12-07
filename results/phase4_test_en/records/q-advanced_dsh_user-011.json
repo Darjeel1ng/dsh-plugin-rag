@@ -1,0 +1,509 @@
+{
+ "question_id": "q-advanced_dsh_user-011",
+ "task_type": null,
+ "subtype": null,
+ "question": "Windows 11, a web profile, and source files that live on a mapped network share: I want to hand the agent the genuine UNC path by dragging the file in, with no upload and no copy.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 108.107,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 13.283,
+    "encode_ms": 0.0,
+    "search_ms": 13.999
+   },
+   "dense": {
+    "retrieve_ms": 90.374,
+    "encode_ms": 68.395,
+    "search_ms": 21.79
+   },
+   "fusion_ms": 0.753,
+   "evidence_ms": 0.394,
+   "total_ms": 107.942
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Ados6666/dsh-review-note",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6e179242ab2a9677"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Endless-zby/dsh-lan-share",
+    "rrf_score": 0.130536130536,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4b73409dfe3f47d9",
+     "md_cap512-63eaaec658e112a0",
+     "md_cap512-8918d58de24b8489"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "11zz-prog/dsh-delivery-box",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6c3bdc9e662959b6",
+     "md_cap512-c26bf029de1be4c4"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Mooling0602/dsh-web-file-uploader",
+    "rrf_score": 0.12380952381,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fa12ec370d3a68b4",
+     "md_cap512-4065135833fb7bcb",
+     "md_cap512-9eb6e638228aae80"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "iceriverlin/dsh-session-upload",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-40eb9939060ee260",
+     "md_cap512-da1f1060eca8cca0"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "bill9109/dsh-drag-and-drop",
+    "rrf_score": 0.111491108071,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5c1e04cd61db0eff",
+     "md_cap512-4ee0c08701332216",
+     "md_cap512-4d0143193465b1df"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "auroralab-art/dsh-file-ref",
+    "rrf_score": 0.11032388664,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0f73a5b0399f43cc",
+     "md_cap512-647a8c6ac82b3900"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "ji-tz/dsh-build-servers",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8528859bcc663618",
+     "md_cap512-936ebb286c9c897e"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "justinzyc271828-sys/dsh-baidu-netdisk",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a59612500690f6af"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "shililinghu/dsh-file-upload-deepseek-harness-plug-in",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1ce4e84e5e74e7f4",
+     "md_cap512-0be9390a1c831644",
+     "md_cap512-b794478d5b9d5c08"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Ados6666/dsh-review-note",
+   "chunk_id": "md_cap512-6e179242ab2a9677",
+   "heading_path": "dsh-review-note",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Ados6666/dsh-review-note/blob/67a3ba70fc3168e8c77b8daea7bedc39e1fb6753/README.md#dsh-review-note",
+   "citation_status": "pinned_commit",
+   "commit_sha": "67a3ba70fc3168e8c77b8daea7bedc39e1fb6753",
+   "readme_sha256": "98e7c25ea4956b630835ec0559c2e8bcba0d5f62635d92bc8e1bf882cbd4f5d9",
+   "readme_path": "README.md",
+   "quote": "# dsh-review-note\n\nTurn a DeepSeek Harness checkpoint review into **one annotatable sheet** instead of a\nback-and-forth of single-purpose confirmations: the agent hands over a deliverable, you\nhighlight the passages that need work, comment on each decision point, and send every\nnote back as one structured result.\n\n- **Delivery review** — the agent calls `request_review` with the delivery body, the\n  decision points, and the files it produced. A right-sidebar sheet opens; you annotate\n  it the way plan review works, and the tool returns\n  `approved` / `changes_requested` / `dismissed` with per-item notes.\n- **Automatic acceptance** — when the agent declares finished files with `present`, the\n  plugin opens one file-level review by itself. No instruction from you, no extra turn.\n- **Confirmation sheet** — any ordinary `ask_user_question` (one question or a batch) is\n  replaced by one annotatable sheet: questions are listed together, answered together, and\n  every answer can carry a note. Raise the threshold in settings to keep single-question\n  prompts on the native card.\n\n## Requirements\n\n- DeepSeek Harness `0.2.x`, opened in a **graphical** client: the desktop app, or a page served by `dsh web`. That UI is where the panel lives.\n- A profile you can install a bundle into.\n- Platform: macOS, Windows and Linux. There are no shell commands and no hand-rolled path joins; Windows drive paths (`C:\\Users\\...`), UNC paths and file names with spaces or non-ASCII characters are percent-encoded per URI rules, and CI runs the suite on all three platforms.\n\n## Install\n\nFrom GitHub:\n\n```bash\ndsh plugin --profile <profile> add github:Ados6666/dsh-review-note\n```\n\nFrom a checkout on disk:\n\n```bash\ndsh plugin --profile <profile> add /path/to/dsh-review-note\n```\n\nThen restart DSH, or hard-refresh the Web client. Remove it with\n`dsh plugin --profile <profile> remove dsh-review-note`.\n\n## Usage\n\n",
+   "full_chars": 1908,
+   "sent_chars": 1908,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Endless-zby/dsh-lan-share",
+   "chunk_id": "md_cap512-4b73409dfe3f47d9",
+   "heading_path": "dsh-lan-share",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Endless-zby/dsh-lan-share/blob/39be6f9345b47a2f7eb05e76e33875506e3c3d18/README.md#dsh-lan-share",
+   "citation_status": "pinned_commit",
+   "commit_sha": "39be6f9345b47a2f7eb05e76e33875506e3c3d18",
+   "readme_sha256": "2a945935312a5c3d56a4a7876a1466ad5e3e73b08cac06404face82ce65d2255",
+   "readme_path": "README.md",
+   "quote": "# dsh-lan-share\n\nShare text and files between DeepSeek Harness devices on the same local network —\nfrom a **局域网服务** tab in the right sidebar, or by asking the agent.\n\n简体中文说明见 [README.zh.md](./README.zh.md).\n\n## What it does\n\n- **Discovers devices** that also run this plugin: UDP multicast plus broadcast,\n  with a hand-added `IP` path for networks that filter both.\n- **Rename devices** — your own name (what the whole LAN sees) or a local alias\n  for someone else's machine.\n- **Sends text or a file to one chosen device.**\n- **Receives text and files**, with the file placed in a directory you choose\n  (the DSH working directory, or a path you set).\n- **Asks or accepts automatically**: an \"全部默认接收\" master switch, a fallback\n  policy for unknown devices, and a per-device override on top. A size ceiling\n  and an extension filter decide which files may skip the question.\n- **Notifies on arrival**: unread count on the tab, a page-wide prompt for a\n  file that needs a decision, and a receive history with the local path.\n- **Shows progress** for every send and receive: bytes, rate, ETA, cancel.\n- **Resumes** an interrupted transfer from the byte the receiver actually kept.\n- **Visibility switch**: hide this device from the LAN entirely, or require a\n  shared code before another device may connect.\n- **Seven model tools** (`lan_share_devices`, `lan_share_send_text`,\n  `lan_share_send_file`, `lan_share_inbox`, `lan_share_respond`,\n  `lan_share_rename_device`, `lan_share_settings`) so the agent can do all of the\n  above in a conversation.\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-lan-share\n```\n\nDSH Desktop uses the `web` profile; **restart the app afterwards**, because the\nhost half only loads at boot.\n\nIf `dsh` is not on `PATH`, use the binary shipped with the desktop app:\n\n```powershell\n$app = \"<INSTALL_DIR>\\DSH Desktop\\resources\\app\"\nnode \"$app\\node_modules\\@deepseek-ai\\dsh\\lib\\bin.js\" plugin --profile web add dsh-lan-share\n```\n\n",
+   "full_chars": 1962,
+   "sent_chars": 1962,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "11zz-prog/dsh-delivery-box",
+   "chunk_id": "md_cap512-6c3bdc9e662959b6",
+   "heading_path": "Delivery Box · 取件箱",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/11zz-prog/dsh-delivery-box/blob/79ddc46c6eec3509f943432ad80f3fc5c83cb4aa/README.md#delivery-box-取件箱",
+   "citation_status": "pinned_commit",
+   "commit_sha": "79ddc46c6eec3509f943432ad80f3fc5c83cb4aa",
+   "readme_sha256": "076bd652e5a584a96cee806f19b5fc128670dbc664b992e15c58a92ad6b0ec4f",
+   "readme_path": "README.md",
+   "quote": "# Delivery Box · 取件箱\n\n> **A delivery inbox for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`).**\n> Every file the agent produces lands in one folder. A sidebar panel groups those files by project —\n> open a project to see the files **each conversation** produced — previews them inline, and copies an\n> image or a file **straight to the clipboard** so you can paste it into WeChat with `Ctrl+V`.\n> Windows desktop focus; the panel, previews and categories work anywhere dsh Web does.\n\nThis is an independent community plugin, not a DeepSeek product. Tested with **DSH 0.2.1-rc.3 on Windows 11**.\n\n## Why\n\nAn agent finishes a picture, a document or a video — and it is somewhere in a project folder you have to\ndig out yourself. Even with a nice chat UI, \"where is that file?\" and \"how do I send it to WeChat?\"\nstay manual work.\n\nDelivery Box gives deliveries a **single, predictable destination** and a UI on top of it:\n\n- **One folder for every deliverable.** Agents (or you) drop the finished file into the inbox folder.\n- **Two-level navigation, like a project list.** Level 1 = categories (projects: dot, name, file count,\n  number of conversations, last update, thumbnails). Level 2 = the files of that category,\n  **grouped again by the conversation that produced them** — which chat made which file, at a glance.\n- **Preview without opening anything.** Images, video (seekable), audio, PDF, plain text.\n- **Copy to clipboard, then paste.** Images go to the *image* clipboard, everything else to the *file*\n  clipboard — one `Ctrl+V` in WeChat / Teams / mail, no file picker.\n- **Reveal in Explorer / open / delete to Recycle Bin** (never a hard delete).\n- **Live.** The panel rescans the folder every 5 seconds; files dropped in by other sessions appear by themselves.\n\n## Install\n\n",
+   "full_chars": 1818,
+   "sent_chars": 1818,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Mooling0602/dsh-web-file-uploader",
+   "chunk_id": "md_cap512-fa12ec370d3a68b4",
+   "heading_path": "dsh-web-file-uploader > File storage location",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Mooling0602/dsh-web-file-uploader/blob/HEAD/README.md#file-storage-location",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3ebb00f0938ee99b723564eec264d3cc1709d5263b471dfc6b18932f8569c311",
+   "readme_path": "README.md",
+   "quote": "## File storage location\n\nAn uploaded file copy lands in `$DSH_HOME/uploads` (default `~/.dsh/uploads`) on the DSH host.\n\nThe deduplication index (`uploads/.dfu-index.json`) lives in the same directory as the stored files.\n\n## Model-aware adaptation & the attachment-card design\n\nUploaded files are shown as **attachment cards** in the dock above the composer. The cards are the source of truth for injection:\n\n| State | Behavior |\n| --- | --- |\n| Card present | The file's absolute path is injected into **the user messages about to be sent**. |\n| Card closed (`×`) | The file card disappears, and the uploaded copy is **kept on disk** and tracked by the plugin. |\n| Card deleted (🗑) | The file card disappears, the uploaded copy is **permanently removed from the DSH host**, and the tracking index is updated accordingly. |\n| Ctrl+V paste | Pasted images ride the native draft pipeline; the plugin does not interfere |\n\nThe distinction between `×` and 🗑 is intentional: `×` just stops injecting (you might want the model to find the file later), while 🗑 is a statement that you are **done with the file forever**. When the last reference is deleted, the file is removed from disk if it lives in the plugin-managed directory; if another live session still references the same deduplicated copy, the file is kept and only this session's reference is dropped.\n\nA re-upload hits deduplication and reuses the same stored path, so such a card merely **borrows** an existing copy rather than owning it. Those cards do not show 🗑, because deleting permanently from here would also remove a file other references still use, so they keep only `×` to release the reference; for file-level deletion use the plugin's settings page, where the \"in use\" rule also protects files referenced by live sessions.\n\nThis is a deliberate design decision: a card **does not disappear automatically** after sending (unlike paste previews that clear on send), so you decide how long a file stays \"attached\" to the conversation. Each injection is one-shot (one per message), and the injected block lists exactly the files of all currently **open** cards.\n\nInjection is distinguished by model capability:\n\n",
+   "full_chars": 2179,
+   "sent_chars": 2179,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1925,
+  "prompt_tokens": 2565,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-40eb9939060ee260",
+   "repo": "iceriverlin/dsh-session-upload",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5c1e04cd61db0eff",
+   "repo": "bill9109/dsh-drag-and-drop",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0f73a5b0399f43cc",
+   "repo": "auroralab-art/dsh-file-ref",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8528859bcc663618",
+   "repo": "ji-tz/dsh-build-servers",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a59612500690f6af",
+   "repo": "justinzyc271828-sys/dsh-baidu-netdisk",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1ce4e84e5e74e7f4",
+   "repo": "shililinghu/dsh-file-upload-deepseek-harness-plug-in",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-63eaaec658e112a0",
+   "repo": "Endless-zby/dsh-lan-share",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c26bf029de1be4c4",
+   "repo": "11zz-prog/dsh-delivery-box",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Ados6666/dsh-review-note — dsh-review-note\n# dsh-review-note\n\nTurn a DeepSeek Harness checkpoint review into **one annotatable sheet** instead of a\nback-and-forth of single-purpose confirmations: the agent hands over a deliverable, you\nhighlight the passages that need work, comment on each decision point, and send every\nnote back as one structured result.\n\n- **Delivery review** — the agent calls `request_review` with the delivery body, the\n  decision points, and the files it produced. A right-sidebar sheet opens; you annotate\n  it the way plan review works, and the tool returns\n  `approved` / `changes_requested` / `dismissed` with per-item notes.\n- **Automatic acceptance** — when the agent declares finished files with `present`, the\n  plugin opens one file-level review by itself. No instruction from you, no extra turn.\n- **Confirmation sheet** — any ordinary `ask_user_question` (one question or a batch) is\n  replaced by one annotatable sheet: questions are listed together, answered together, and\n  every answer can carry a note. Raise the threshold in settings to keep single-question\n  prompts on the native card.\n\n## Requirements\n\n- DeepSeek Harness `0.2.x`, opened in a **graphical** client: the desktop app, or a page served by `dsh web`. That UI is where the panel lives.\n- A profile you can install a bundle into.\n- Platform: macOS, Windows and Linux. There are no shell commands and no hand-rolled path joins; Windows drive paths (`C:\\Users\\...`), UNC paths and file names with spaces or non-ASCII characters are percent-encoded per URI rules, and CI runs the suite on all three platforms.\n\n## Install\n\nFrom GitHub:\n\n```bash\ndsh plugin --profile <profile> add github:Ados6666/dsh-review-note\n```\n\nFrom a checkout on disk:\n\n```bash\ndsh plugin --profile <profile> add /path/to/dsh-review-note\n```\n\nThen restart DSH, or hard-refresh the Web client. Remove it with\n`dsh plugin --profile <profile> remove dsh-review-note`.\n\n## Usage\n\n\n\n[2] Endless-zby/dsh-lan-share — dsh-lan-share\n# dsh-lan-share\n\nShare text and files between DeepSeek Harness devices on the same local network —\nfrom a **局域网服务** tab in the right sidebar, or by asking the agent.\n\n简体中文说明见 [README.zh.md](./README.zh.md).\n\n## What it does\n\n- **Discovers devices** that also run this plugin: UDP multicast plus broadcast,\n  with a hand-added `IP` path for networks that filter both.\n- **Rename devices** — your own name (what the whole LAN sees) or a local alias\n  for someone else's machine.\n- **Sends text or a file to one chosen device.**\n- **Receives text and files**, with the file placed in a directory you choose\n  (the DSH working directory, or a path you set).\n- **Asks or accepts automatically**: an \"全部默认接收\" master switch, a fallback\n  policy for unknown devices, and a per-device override on top. A size ceiling\n  and an extension filter decide which files may skip the question.\n- **Notifies on arrival**: unread count on the tab, a page-wide prompt for a\n  file that needs a decision, and a receive history with the local path.\n- **Shows progress** for every send and receive: bytes, rate, ETA, cancel.\n- **Resumes** an interrupted transfer from the byte the receiver actually kept.\n- **Visibility switch**: hide this device from the LAN entirely, or require a\n  shared code before another device may connect.\n- **Seven model tools** (`lan_share_devices`, `lan_share_send_text`,\n  `lan_share_send_file`, `lan_share_inbox`, `lan_share_respond`,\n  `lan_share_rename_device`, `lan_share_settings`) so the agent can do all of the\n  above in a conversation.\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-lan-share\n```\n\nDSH Desktop uses the `web` profile; **restart the app afterwards**, because the\nhost half only loads at boot.\n\nIf `dsh` is not on `PATH`, use the binary shipped with the desktop app:\n\n```powershell\n$app = \"<INSTALL_DIR>\\DSH Desktop\\resources\\app\"\nnode \"$app\\node_modules\\@deepseek-ai\\dsh\\lib\\bin.js\" plugin --profile web add dsh-lan-share\n```\n\n\n\n[3] 11zz-prog/dsh-delivery-box — Delivery Box · 取件箱\n# Delivery Box · 取件箱\n\n> **A delivery inbox for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`).**\n> Every file the agent produces lands in one folder. A sidebar panel groups those files by project —\n> open a project to see the files **each conversation** produced — previews them inline, and copies an\n> image or a file **straight to the clipboard** so you can paste it into WeChat with `Ctrl+V`.\n> Windows desktop focus; the panel, previews and categories work anywhere dsh Web does.\n\nThis is an independent community plugin, not a DeepSeek product. Tested with **DSH 0.2.1-rc.3 on Windows 11**.\n\n## Why\n\nAn agent finishes a picture, a document or a video — and it is somewhere in a project folder you have to\ndig out yourself. Even with a nice chat UI, \"where is that file?\" and \"how do I send it to WeChat?\"\nstay manual work.\n\nDelivery Box gives deliveries a **single, predictable destination** and a UI on top of it:\n\n- **One folder for every deliverable.** Agents (or you) drop the finished file into the inbox folder.\n- **Two-level navigation, like a project list.** Level 1 = categories (projects: dot, name, file count,\n  number of conversations, last update, thumbnails). Level 2 = the files of that category,\n  **grouped again by the conversation that produced them** — which chat made which file, at a glance.\n- **Preview without opening anything.** Images, video (seekable), audio, PDF, plain text.\n- **Copy to clipboard, then paste.** Images go to the *image* clipboard, everything else to the *file*\n  clipboard — one `Ctrl+V` in WeChat / Teams / mail, no file picker.\n- **Reveal in Explorer / open / delete to Recycle Bin** (never a hard delete).\n- **Live.** The panel rescans the folder every 5 seconds; files dropped in by other sessions appear by themselves.\n\n## Install\n\n\n\n[4] Mooling0602/dsh-web-file-uploader — dsh-web-file-uploader > File storage location\n## File storage location\n\nAn uploaded file copy lands in `$DSH_HOME/uploads` (default `~/.dsh/uploads`) on the DSH host.\n\nThe deduplication index (`uploads/.dfu-index.json`) lives in the same directory as the stored files.\n\n## Model-aware adaptation & the attachment-card design\n\nUploaded files are shown as **attachment cards** in the dock above the composer. The cards are the source of truth for injection:\n\n| State | Behavior |\n| --- | --- |\n| Card present | The file's absolute path is injected into **the user messages about to be sent**. |\n| Card closed (`×`) | The file card disappears, and the uploaded copy is **kept on disk** and tracked by the plugin. |\n| Card deleted (🗑) | The file card disappears, the uploaded copy is **permanently removed from the DSH host**, and the tracking index is updated accordingly. |\n| Ctrl+V paste | Pasted images ride the native draft pipeline; the plugin does not interfere |\n\nThe distinction between `×` and 🗑 is intentional: `×` just stops injecting (you might want the model to find the file later), while 🗑 is a statement that you are **done with the file forever**. When the last reference is deleted, the file is removed from disk if it lives in the plugin-managed directory; if another live session still references the same deduplicated copy, the file is kept and only this session's reference is dropped.\n\nA re-upload hits deduplication and reuses the same stored path, so such a card merely **borrows** an existing copy rather than owning it. Those cards do not show 🗑, because deleting permanently from here would also remove a file other references still use, so they keep only `×` to release the reference; for file-level deletion use the plugin's settings page, where the \"in use\" rule also protects files referenced by live sessions.\n\nThis is a deliberate design decision: a card **does not disappear automatically** after sending (unlike paste previews that clear on send), so you decide how long a file stays \"attached\" to the conversation. Each injection is one-shot (one per message), and the injected block lists exactly the files of all currently **open** cards.\n\nInjection is distinguished by model capability:\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Windows 11, a web profile, and source files that live on a mapped network share: I want to hand the agent the genuine UNC path by dragging the file in, with no upload and no copy.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2565
+ },
+ "generation": {
+  "text": "The provided passages do not support the requirement to drag-and-drop files with a genuine UNC path directly to the agent without uploading or copying, as none of the referenced plugins implement this specific drag-and-drop behavior for UNC paths.\n\n- **dsh-review-note** [1]: Requires a graphical client (desktop app or `dsh web`) and does not mention drag-and-drop support for UNC paths or network shares. It handles file delivery via `request_review` but does not describe a drag-and-drop interface for UNC paths.\n- **dsh-lan-share** [2]: Designed for sharing text and files between devices on the same local network using UDP multicast/broadcast. It does not support dragging files from a mapped network share with a UNC path directly to the agent without upload or copy.\n- **dsh-delivery-box** [3]: A delivery inbox plugin for Windows desktop focus that groups files by project and allows copying to clipboard. It does not mention drag-and-drop support for UNC paths or network shares.\n- **dsh-web-file-uploader** [4]: Handles file uploads to `$DSH_HOME/uploads` and shows them as attachment cards. It does not support drag-and-drop of UNC paths without upload or copy.\n\nNone of the passages describe a mechanism to drag-and-drop files with a genuine UNC path directly to the agent without uploading or copying.",
+  "raw_text": "The provided passages do not support the requirement to drag-and-drop files with a genuine UNC path directly to the agent without uploading or copying, as none of the referenced plugins implement this specific drag-and-drop behavior for UNC paths.\n\n- **dsh-review-note** [1]: Requires a graphical client (desktop app or `dsh web`) and does not mention drag-and-drop support for UNC paths or network shares. It handles file delivery via `request_review` but does not describe a drag-and-drop interface for UNC paths.\n- **dsh-lan-share** [2]: Designed for sharing text and files between devices on the same local network using UDP multicast/broadcast. It does not support dragging files from a mapped network share with a UNC path directly to the agent without upload or copy.\n- **dsh-delivery-box** [3]: A delivery inbox plugin for Windows desktop focus that groups files by project and allows copying to clipboard. It does not mention drag-and-drop support for UNC paths or network shares.\n- **dsh-web-file-uploader** [4]: Handles file uploads to `$DSH_HOME/uploads` and shows them as attachment cards. It does not support drag-and-drop of UNC paths without upload or copy.\n\nNone of the passages describe a mechanism to drag-and-drop files with a genuine UNC path directly to the agent without uploading or copying.",
+  "thinking": "",
+  "prompt_tokens": 2565,
+  "completion_tokens": 279,
+  "ttft_ms": 1011.47,
+  "generation_ms": 16774.8,
+  "decode_ms": 15763.34,
+  "tokens_per_sec": 17.7,
+  "tokens_per_sec_incl_prefill": 16.63,
+  "finish_reason": "stop"
+ },
+ "answer": "The provided passages do not support the requirement to drag-and-drop files with a genuine UNC path directly to the agent without uploading or copying, as none of the referenced plugins implement this specific drag-and-drop behavior for UNC paths.\n\n- **dsh-review-note** [1]: Requires a graphical client (desktop app or `dsh web`) and does not mention drag-and-drop support for UNC paths or network shares. It handles file delivery via `request_review` but does not describe a drag-and-drop interface for UNC paths.\n- **dsh-lan-share** [2]: Designed for sharing text and files between devices on the same local network using UDP multicast/broadcast. It does not support dragging files from a mapped network share with a UNC path directly to the agent without upload or copy.\n- **dsh-delivery-box** [3]: A delivery inbox plugin for Windows desktop focus that groups files by project and allows copying to clipboard. It does not mention drag-and-drop support for UNC paths or network shares.\n- **dsh-web-file-uploader** [4]: Handles file uploads to `$DSH_HOME/uploads` and shows them as attachment cards. It does not support drag-and-drop of UNC paths without upload or copy.\n\nNone of the passages describe a mechanism to drag-and-drop files with a genuine UNC path directly to the agent without uploading or copying.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Ados6666/dsh-review-note",
+   "chunk_id": "md_cap512-6e179242ab2a9677",
+   "heading_path": "dsh-review-note",
+   "url": "https://github.com/Ados6666/dsh-review-note/blob/67a3ba70fc3168e8c77b8daea7bedc39e1fb6753/README.md#dsh-review-note",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "Endless-zby/dsh-lan-share",
+   "chunk_id": "md_cap512-4b73409dfe3f47d9",
+   "heading_path": "dsh-lan-share",
+   "url": "https://github.com/Endless-zby/dsh-lan-share/blob/39be6f9345b47a2f7eb05e76e33875506e3c3d18/README.md#dsh-lan-share",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "11zz-prog/dsh-delivery-box",
+   "chunk_id": "md_cap512-6c3bdc9e662959b6",
+   "heading_path": "Delivery Box · 取件箱",
+   "url": "https://github.com/11zz-prog/dsh-delivery-box/blob/79ddc46c6eec3509f943432ad80f3fc5c83cb4aa/README.md#delivery-box-取件箱",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "Mooling0602/dsh-web-file-uploader",
+   "chunk_id": "md_cap512-fa12ec370d3a68b4",
+   "heading_path": "dsh-web-file-uploader > File storage location",
+   "url": "https://github.com/Mooling0602/dsh-web-file-uploader/blob/HEAD/README.md#file-storage-location",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Ados6666/dsh-review-note",
+    "chunk_id": "md_cap512-6e179242ab2a9677",
+    "heading_path": "dsh-review-note",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Ados6666/dsh-review-note/blob/67a3ba70fc3168e8c77b8daea7bedc39e1fb6753/README.md#dsh-review-note"
+   },
+   {
+    "number": 2,
+    "repo": "Endless-zby/dsh-lan-share",
+    "chunk_id": "md_cap512-4b73409dfe3f47d9",
+    "heading_path": "dsh-lan-share",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Endless-zby/dsh-lan-share/blob/39be6f9345b47a2f7eb05e76e33875506e3c3d18/README.md#dsh-lan-share"
+   },
+   {
+    "number": 3,
+    "repo": "11zz-prog/dsh-delivery-box",
+    "chunk_id": "md_cap512-6c3bdc9e662959b6",
+    "heading_path": "Delivery Box · 取件箱",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/11zz-prog/dsh-delivery-box/blob/79ddc46c6eec3509f943432ad80f3fc5c83cb4aa/README.md#delivery-box-取件箱"
+   },
+   {
+    "number": 4,
+    "repo": "Mooling0602/dsh-web-file-uploader",
+    "chunk_id": "md_cap512-fa12ec370d3a68b4",
+    "heading_path": "dsh-web-file-uploader > File storage location",
+    "citation_status": "head_only",
+    "url": "https://github.com/Mooling0602/dsh-web-file-uploader/blob/HEAD/README.md#file-storage-location"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "The provided passages do not support the requirement to drag-and-drop files with a genuine UNC path directly to the agent without uploading or copying, as none of the referenced plugins implement this specific drag-and-drop behavior for UNC",
+   "It handles file delivery via `request_review` but does not describe a drag-and-drop interface for UNC paths.",
+   "It does not support dragging files from a mapped network share with a UNC path directly to the agent without upload or copy.",
+   "It does not mention drag-and-drop support for UNC paths or network shares.",
+   "It does not support drag-and-drop of UNC paths without upload or copy.",
+   "None of the passages describe a mechanism to drag-and-drop files with a genuine UNC path directly to the agent without uploading or copying."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 108.107,
+  "evidence_ms": 67.34,
+  "generation_ms": 16774.8,
+  "ttft_ms": 1011.47,
+  "end_to_end_ms": 16950.24,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:14:53Z",
+   "generation_ms": 16779.91,
+   "finish_reason": "stop",
+   "completion_tokens": 279
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:14:53Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:14:53Z"
+ }
+}

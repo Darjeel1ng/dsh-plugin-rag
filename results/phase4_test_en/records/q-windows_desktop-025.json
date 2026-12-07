@@ -1,0 +1,391 @@
+{
+ "question_id": "q-windows_desktop-025",
+ "task_type": null,
+ "subtype": null,
+ "question": "How do I make a skill always-on in dsh-skill-prompt-injector, and can I group several skills and prompts into one saved combination?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 92.21,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.162,
+    "encode_ms": 0.0,
+    "search_ms": 8.069
+   },
+   "dense": {
+    "retrieve_ms": 80.848,
+    "encode_ms": 59.466,
+    "search_ms": 21.622
+   },
+   "fusion_ms": 0.617,
+   "evidence_ms": 0.271,
+   "total_ms": 92.098
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Larliers/dsh-skill-prompt-injector",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-77980e20598cf29e",
+     "md_cap512-9bc85ece7bb2d119"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "xiaohai-78/dsh-modes",
+    "rrf_score": 0.155303030303,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ec4a020409012f06",
+     "md_cap512-26ac0d705542ad72",
+     "md_cap512-7df38837fcc68257"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "lihuu/dsh-lazy-skill",
+    "rrf_score": 0.120476190476,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6050d8775ce6ff7a"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "trevtravtrev/dsh-i-have-adhd",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-751f8542067b821c",
+     "md_cap512-80427fbf3defb45a",
+     "md_cap512-58cc50f2529f292f"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "KuramiWan/dshp-plugin-panel",
+    "rrf_score": 0.110962566845,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-906d038314d2f36c",
+     "md_cap512-61b2d492ca8f3c42"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "MJorgin/skill-bartender",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c49d533c6eaf0359",
+     "md_cap512-1552a69271015dd3"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "kissfirembx/dsh-skill-map",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7050a3ff8e848a0e"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "runfali/dsh-prompt-injector",
+    "rrf_score": 0.088932806324,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-77f430efe2cf33c9",
+     "md_cap512-54e6be7c5a1cc628"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "LunFengChen/dsh-skills-manager",
+    "rrf_score": 0.086263736264,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8e14435a5dc8e13c",
+     "md_cap512-e219244884aab235"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Ts-sound/dsh-skill-injector",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-581f506ca8106523",
+     "md_cap512-487ea30c71be1e83",
+     "md_cap512-c80ddc77114d2abc"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Larliers/dsh-skill-prompt-injector",
+   "chunk_id": "md_cap512-77980e20598cf29e",
+   "heading_path": "dsh-skill-prompt-injector",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Larliers/dsh-skill-prompt-injector/blob/HEAD/README.md#dsh-skill-prompt-injector",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "04131bdca6dda5b6b343c03a57e7e32d0d715064b762ea651a437c04159e14d8",
+   "readme_path": "README.md",
+   "quote": "# dsh-skill-prompt-injector\n\n**English** | [中文](README.zh.md)\n\n**Search, pin, combine and inject skills & prompts into the current conversation — from the DSH right sidebar.**\n\n## Features\n\n- **Skills catalog** — mirrors the live DSH skill registry of the current session (workspace and agent-preset aware), with search across name, description, body and tags.\n- **Prompts** — create, edit and delete your own reusable snippets.\n- **Tags & favorites** — both entry kinds can be favorited and tagged locally.\n- **Global injection** — pin skills and prompts as always-on context: the host registers them as a system-prompt section, so every new conversation starts with them and edits apply on the next request.\n- **Combinations** — save a named set of skills + prompts, load it later, rename it, or update it in place. Combinations always reference the latest prompt body.\n- **One-click inject** — appends the selection to the current composer as plain text, keeping your draft, references and attachments; `Ctrl+Z` undoes the insertion in one step.\n- **Never sends for you** — injection only fills the draft; you review and send.\n- **Kept mounted** — lives in the right sidebar beside the shipped tabs, so switching sessions does not tear it down.\n\n## Requirements\n\n- DeepSeek Harness `>=0.2.1-rc.3 <0.2.2` (declared as `engines.dsh`)\n- A DSH build that provides the right sidebar slot `sidebar.right.pane.tab`\n\n## Install\n\nFrom the npm registry — recommended, the package ships prebuilt `lib/`, so there is nothing to clone or build:\n\n```powershell\ndsh plugin --profile <profile> add dsh-skill-prompt-injector\n```\n\nOr from source:\n\n```powershell\ngit clone https://github.com/Larliers/dsh-skill-prompt-injector.git\ndsh plugin --profile <profile> add link:<absolute-path-to-clone>\n```\n\nEither way, restart DSH afterwards so both the Host and the Client side load the new artifacts.\n\n",
+   "full_chars": 1882,
+   "sent_chars": 1882,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Larliers/dsh-skill-prompt-injector",
+   "chunk_id": "md_cap512-9bc85ece7bb2d119",
+   "heading_path": "dsh-skill-prompt-injector > Usage",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Larliers/dsh-skill-prompt-injector/blob/HEAD/README.md#usage",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "04131bdca6dda5b6b343c03a57e7e32d0d715064b762ea651a437c04159e14d8",
+   "readme_path": "README.md",
+   "quote": "## Usage\n\n1. Open the right sidebar and pick **Skills & prompts** (技能与快捷提示).\n2. Toggle entries in the **Skills** tab; switch to **Prompts** to manage snippets.\n3. Use **Combinations** to save or load a named set.\n4. Press **Append to composer** (追加到当前对话输入框), review the draft, then send.\n\nSkills resolve from the session's workspace and agent preset; the body itself is loaded by DSH's native `/skill-name` mechanism after you send. Dragging only changes injection order — it does not build a serial workflow.\n\n## Data\n\nFavorites, tags, combinations and prompts live outside the package, under `$DSH_HOME/skill-prompt-injector/` (default `~/.dsh/skill-prompt-injector/`):\n\n- `prompts.json` — titles, bodies, tags and favorites of your snippets\n- `library.json` — skill tags/favorites, and combination references and order\n\nBoth files carry `schemaVersion: 1` plus a Host-maintained `revision`; edit them through the UI. Writes are version-checked, serialized and atomic, and `.bak` keeps the previous valid file. The plugin never rewrites your `SKILL.md` files.\n\nPoint `dataDirectory` in the plugin Config elsewhere if you prefer another location.\n\n## Development\n\n```powershell\nnpm ci\nnpm run typecheck\nnpm test\nnpm run build\n```\n\nOutput: `lib/index.js` (Host) and `lib/client.js` (Client). The two halves talk over the native Typert Remote channel — no extra server or MCP.\n\n## License\n\n[MIT](LICENSE) © 2026 Larliers\n",
+   "full_chars": 1420,
+   "sent_chars": 1420,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 2,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "Larliers/dsh-skill-prompt-injector"
+  ],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 2,
+  "selected": 2,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "Larliers/dsh-skill-prompt-injector"
+  ],
+  "sent_tokens": 837,
+  "prompt_tokens": 1429,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Larliers/dsh-skill-prompt-injector — dsh-skill-prompt-injector\n# dsh-skill-prompt-injector\n\n**English** | [中文](README.zh.md)\n\n**Search, pin, combine and inject skills & prompts into the current conversation — from the DSH right sidebar.**\n\n## Features\n\n- **Skills catalog** — mirrors the live DSH skill registry of the current session (workspace and agent-preset aware), with search across name, description, body and tags.\n- **Prompts** — create, edit and delete your own reusable snippets.\n- **Tags & favorites** — both entry kinds can be favorited and tagged locally.\n- **Global injection** — pin skills and prompts as always-on context: the host registers them as a system-prompt section, so every new conversation starts with them and edits apply on the next request.\n- **Combinations** — save a named set of skills + prompts, load it later, rename it, or update it in place. Combinations always reference the latest prompt body.\n- **One-click inject** — appends the selection to the current composer as plain text, keeping your draft, references and attachments; `Ctrl+Z` undoes the insertion in one step.\n- **Never sends for you** — injection only fills the draft; you review and send.\n- **Kept mounted** — lives in the right sidebar beside the shipped tabs, so switching sessions does not tear it down.\n\n## Requirements\n\n- DeepSeek Harness `>=0.2.1-rc.3 <0.2.2` (declared as `engines.dsh`)\n- A DSH build that provides the right sidebar slot `sidebar.right.pane.tab`\n\n## Install\n\nFrom the npm registry — recommended, the package ships prebuilt `lib/`, so there is nothing to clone or build:\n\n```powershell\ndsh plugin --profile <profile> add dsh-skill-prompt-injector\n```\n\nOr from source:\n\n```powershell\ngit clone https://github.com/Larliers/dsh-skill-prompt-injector.git\ndsh plugin --profile <profile> add link:<absolute-path-to-clone>\n```\n\nEither way, restart DSH afterwards so both the Host and the Client side load the new artifacts.\n\n\n\n[2] Larliers/dsh-skill-prompt-injector — dsh-skill-prompt-injector > Usage\n## Usage\n\n1. Open the right sidebar and pick **Skills & prompts** (技能与快捷提示).\n2. Toggle entries in the **Skills** tab; switch to **Prompts** to manage snippets.\n3. Use **Combinations** to save or load a named set.\n4. Press **Append to composer** (追加到当前对话输入框), review the draft, then send.\n\nSkills resolve from the session's workspace and agent preset; the body itself is loaded by DSH's native `/skill-name` mechanism after you send. Dragging only changes injection order — it does not build a serial workflow.\n\n## Data\n\nFavorites, tags, combinations and prompts live outside the package, under `$DSH_HOME/skill-prompt-injector/` (default `~/.dsh/skill-prompt-injector/`):\n\n- `prompts.json` — titles, bodies, tags and favorites of your snippets\n- `library.json` — skill tags/favorites, and combination references and order\n\nBoth files carry `schemaVersion: 1` plus a Host-maintained `revision`; edit them through the UI. Writes are version-checked, serialized and atomic, and `.bak` keeps the previous valid file. The plugin never rewrites your `SKILL.md` files.\n\nPoint `dataDirectory` in the plugin Config elsewhere if you prefer another location.\n\n## Development\n\n```powershell\nnpm ci\nnpm run typecheck\nnpm test\nnpm run build\n```\n\nOutput: `lib/index.js` (Host) and `lib/client.js` (Client). The two halves talk over the native Typert Remote channel — no extra server or MCP.\n\n## License\n\n[MIT](LICENSE) © 2026 Larliers\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: How do I make a skill always-on in dsh-skill-prompt-injector, and can I group several skills and prompts into one saved combination?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 1429
+ },
+ "generation": {
+  "text": "To make a skill always-on in `Larliers/dsh-skill-prompt-injector`, pin it as a global injection so the host registers it as a system-prompt section; this ensures every new conversation starts with it and edits apply on the next request [1].\n\nYes, you can group several skills and prompts into one saved combination. Use the **Combinations** feature to save a named set of skills and prompts, load it later, rename it, or update it in place; combinations always reference the latest prompt body [1].",
+  "raw_text": "To make a skill always-on in `Larliers/dsh-skill-prompt-injector`, pin it as a global injection so the host registers it as a system-prompt section; this ensures every new conversation starts with it and edits apply on the next request [1].\n\nYes, you can group several skills and prompts into one saved combination. Use the **Combinations** feature to save a named set of skills and prompts, load it later, rename it, or update it in place; combinations always reference the latest prompt body [1].",
+  "thinking": "",
+  "prompt_tokens": 1429,
+  "completion_tokens": 113,
+  "ttft_ms": 579.74,
+  "generation_ms": 7475.34,
+  "decode_ms": 6895.6,
+  "tokens_per_sec": 16.39,
+  "tokens_per_sec_incl_prefill": 15.12,
+  "finish_reason": "stop"
+ },
+ "answer": "To make a skill always-on in `Larliers/dsh-skill-prompt-injector`, pin it as a global injection so the host registers it as a system-prompt section; this ensures every new conversation starts with it and edits apply on the next request [1].\n\nYes, you can group several skills and prompts into one saved combination. Use the **Combinations** feature to save a named set of skills and prompts, load it later, rename it, or update it in place; combinations always reference the latest prompt body [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Larliers/dsh-skill-prompt-injector",
+   "chunk_id": "md_cap512-77980e20598cf29e",
+   "heading_path": "dsh-skill-prompt-injector",
+   "url": "https://github.com/Larliers/dsh-skill-prompt-injector/blob/HEAD/README.md#dsh-skill-prompt-injector",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Larliers/dsh-skill-prompt-injector",
+   "chunk_id": "md_cap512-9bc85ece7bb2d119",
+   "heading_path": "dsh-skill-prompt-injector > Usage",
+   "url": "https://github.com/Larliers/dsh-skill-prompt-injector/blob/HEAD/README.md#usage",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Larliers/dsh-skill-prompt-injector",
+    "chunk_id": "md_cap512-77980e20598cf29e",
+    "heading_path": "dsh-skill-prompt-injector",
+    "citation_status": "head_only",
+    "url": "https://github.com/Larliers/dsh-skill-prompt-injector/blob/HEAD/README.md#dsh-skill-prompt-injector"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2
+  ],
+  "uncited_claims": [
+   "To make a skill always-on in `Larliers/dsh-skill-prompt-injector`, pin it as a global injection so the host registers it as a system-prompt section;",
+   "Yes, you can group several skills and prompts into one saved combination.",
+   "Use the **Combinations** feature to save a named set of skills and prompts, load it later, rename it, or update it in place;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 92.21,
+  "evidence_ms": 10.95,
+  "generation_ms": 7475.34,
+  "ttft_ms": 579.74,
+  "end_to_end_ms": 7578.5,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:06:29Z",
+   "generation_ms": 7478.9,
+   "finish_reason": "stop",
+   "completion_tokens": 113
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:06:29Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:06:29Z"
+ }
+}

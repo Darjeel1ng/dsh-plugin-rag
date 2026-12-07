@@ -1,0 +1,511 @@
+{
+ "question_id": "q-advanced_dsh_user-013",
+ "task_type": null,
+ "subtype": null,
+ "question": "Approvals sometimes arrive while no browser is connected to my host at all — I need those pushed to a private topic with an access token, rate-limited, and only for the cases where nobody is watching.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 117.356,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.965,
+    "encode_ms": 0.0,
+    "search_ms": 10.102
+   },
+   "dense": {
+    "retrieve_ms": 102.441,
+    "encode_ms": 78.665,
+    "search_ms": 23.427
+   },
+   "fusion_ms": 0.637,
+   "evidence_ms": 0.403,
+   "total_ms": 117.251
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "CaptainPersia-66/dsh-telegram-bridge",
+    "rrf_score": 0.184659090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-29cd4ee1b95f7557",
+     "md_cap512-cd51850ee3b7fe00",
+     "md_cap512-8f033a342d0a4f06"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "WJDdidi-1/dsh-plugin-toolkit",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-99528eedc4b99870",
+     "md_cap512-3e7d4ab875aced8f"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "bigfurma-bot/dsh-attention",
+    "rrf_score": 0.134482758621,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cb59c8995a0618a1"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5077552da8ea68f1",
+     "md_cap512-9509dfd771f26da6"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "randomix777/dsh-opencode-zen",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-99a01a4a633aab7d"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "icrefin/dsh-remote-access",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ae4bbcef6763252a",
+     "md_cap512-cd21b35648cc29b6"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "cpp285/dsh-plugin-center",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-680d1b05da33609c"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Asheep233/dsh-channels",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-17229e7f82fda60d"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "jimorsm/dsh-browser-view",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c35bdc83a680091a"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "davidgereb/dsh-plugin-prompt-guard",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-59aae2190e3c70bd"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "CaptainPersia-66/dsh-telegram-bridge",
+   "chunk_id": "md_cap512-29cd4ee1b95f7557",
+   "heading_path": "Telegram Bridge for DeepSeek Harness > Commands > Forum topics: one topic per session",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/CaptainPersia-66/dsh-telegram-bridge/blob/a54861033ba0a1b552a0b17f05b574b0c049914c/README.md#forum-topics-one-topic-per-session",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a54861033ba0a1b552a0b17f05b574b0c049914c",
+   "readme_sha256": "40e6b5fd65c63f0834d84cc1cfd2718d213547c93155ae8201a0c5cf0ddaa514",
+   "readme_path": "README.md",
+   "quote": "1. The group must be a **supergroup with Topics enabled**.\n2. The bot must be an administrator with the **Manage Topics** right\n   (Telegram → group → Administrators → your bot).\n3. **Bot privacy mode must be disabled** (BotFather → `/setprivacy` → Disable),\n   otherwise the bot only receives commands, mentions, and replies in groups;\n   plain prompts in topics would never arrive.\n4. Add the **supergroup's** chat id (starts with `-100…`) to `allowedChatIds`.\n   Converting a group to a supergroup changes its id.\n5. Allowlisting a group authorizes every member of that group; keep it private\n   and use a user allowlist where membership is not controlled.\n\n## How interactions behave\n\nTwo independent settings decide who gets a request first:\n\n| Mode | Behavior |\n| --- | --- |\n| `auto` *(default)* | If a browser/desktop client is connected, it answers in-app and Telegram only gets a notice. With no connected client, the bridge **claims** the request and waits for your tap. |\n| `telegram` | Always claim in Telegram (useful when the app is open in a background tab). |\n| `notify` | Never claim; only send a notice. |\n| `off` | Ignore the request entirely. |\n\nSettings: `approvals.mode` / `approvals.timeoutMs` (default 120 s) and\n`questions.mode` / `questions.timeoutMs` (default 300 s). A claim that times out\nis **delegated back** to the remaining answerers, so DSH never hangs on a phone\nthat went offline. A claimed approval is answered exactly once; its message is\nedited to show the final decision and its keyboard is removed.\n\n",
+   "full_chars": 1542,
+   "sent_chars": 1542,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "WJDdidi-1/dsh-plugin-toolkit",
+   "chunk_id": "md_cap512-99528eedc4b99870",
+   "heading_path": "dsh-plugin-toolkit > Check a plugin you have not cloned > Will this plugin install on my DSH?",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/WJDdidi-1/dsh-plugin-toolkit/blob/HEAD/README.md#will-this-plugin-install-on-my-dsh",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c4ec469676ceba12df83fe92ffb4a8281501f911015bf00ddfa5a94f7c59cf06",
+   "readme_path": "README.md",
+   "quote": "`--host` still names the running app URL for a local `audit`; on `--remote` it\nis the DSH version to compare against. With `--json`, each finding whose\nmanifest was read gains `host` and `compatibility` beside `hostRange`; an\nunreadable or rate-limited repository has no manifest to compare, so it keeps\nits own verdict and does not invent a range or an `unknown` answer.\n\nEach repository gets one line with its verdict — `clean`, `failing`,\n`unreadable`, or `rate-limited` — and the run ends with a counted summary:\n\n```text\nclean         demo/plugin  1.2.3 (host >=0.2.0)\nfailing       demo/broken  — engines.dsh: engines.dsh is missing, so a host that enforces the range rejects the install as \"incompatible with dsh\"\nrate-limited  demo/blocked — GitHub rate-limited this request (403) for package.json; set GH_TOKEN or GITHUB_TOKEN to raise the limit; the limit resets at 2026-11-04T20:00:00.000Z\nrate-limited  demo/next    — GitHub rate-limited the batch before this repository was read, so it was not requested; the limit resets at 2026-11-04T20:00:00.000Z\n\nsummary: 4 repositories — 1 clean, 1 failing (1 problem), 0 unreadable, 2 rate-limited\n```\n\nThe parenthesised count is the number of failed checks, not the number of failing\nrepositories: one repository that fails both `engines.dsh` and its client\ndeclaration prints `1 failing (2 problems)`. A repository whose `package.json`\nhas an empty `dsh` field and no `dsh.bundle.patch` is `failing` here too: the\nbatch runs the same `dsh field` check as `doctor`, and the `--json` finding\ncarries that failure even though no patch path was declared to check. A README\nwith no `Requirements` heading is treated the same way: the batch asks the same\n`readme` question as a checkout, so the row is `failing`, the `--json` finding\nnames `readme`, and the run exits `1` instead of reporting the repository clean.\n\n",
+   "full_chars": 1865,
+   "sent_chars": 1865,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "bigfurma-bot/dsh-attention",
+   "chunk_id": "md_cap512-cb59c8995a0618a1",
+   "heading_path": "dsh-attention",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bigfurma-bot/dsh-attention/blob/764802847de32cc0726a5713b9425e15371fdba6/README.md#dsh-attention",
+   "citation_status": "pinned_commit",
+   "commit_sha": "764802847de32cc0726a5713b9425e15371fdba6",
+   "readme_sha256": "6df38d908356fbdbc4180272c1872db9e3177330a3af70d509bea8cdac256e2b",
+   "readme_path": "README.md",
+   "quote": "# dsh-attention\n\nApproval attention watcher for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness):\nwhen anything needs the owner's decision — folder-access escalation, tool\napproval, plugin activation — the browser plays a bell and flashes the tab\ntitle, so an away-from-keyboard owner always knows their agent is blocked.\n\n## What rings the bell\n\n| Ask type | Detection | Automatic? |\n|---|---|---|\n| Sandbox / folder-access escalations | durable `approval/asked` session-log events | yes |\n| Tool approvals (any session or subagent) | same log channel | yes |\n| Plugin activations (`cordis_run` client packages) | private host-runner registry, invisible on the bus — your agent calls **attn_ring** when a run returns \"awaiting approval\" | agent-side; the ring auto-clears itself when the verdict lands (v1.1.0) |\n\nBehavior: chime on first sighting → repeat every 20 s while unanswered →\ntitle flashes `🔔 N approvals waiting` → restored on resolution.\nSub-second auto-granted asks stay silent by design (no false alarms).\nAudio unlocks on your first interaction with the page (browser autoplay\npolicy); asks that arrive earlier still flash the title and chime on first click.\n\n## The sound\n\nShips with a bell recording embedded at build time, plus a fully synthesized\nWeb Audio struck-bell fallback (noise-burst clink + inharmonic partials +\nroom tail) if decoding ever fails.\n\n> Bell recording from [Mixkit](https://mixkit.co/free-sound-effects/) under the\n> Mixkit Sound Effects Free License.\n\n### Swap in your own notification sound\n\n```bash\n# 1. transcode any wav/mp3 to compact opus and base64 it\nffmpeg -y -i my-chime.wav -ac 1 -ar 48000 -c:a libopus -b:a 32k my-chime.ogg\nbase64 -w0 my-chime.ogg > my-chime.b64\n\n# 2. inject into client.js (byte-exact, no hand editing)\nnode scripts/embed-chime.mjs my-chime.b64 /path/to/this/repo/client.js\n```\n\nThen reinstall and restart.\n\n",
+   "full_chars": 1906,
+   "sent_chars": 1906,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "randomix777/dsh-opencode-zen",
+   "chunk_id": "md_cap512-99a01a4a633aab7d",
+   "heading_path": "Do I need an API key",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/randomix777/dsh-opencode-zen/blob/HEAD/README.md#do-i-need-an-api-key",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a16c75b40e04c3dbba84085071477b48fa83fc6b3c0946fe092478d1dc37dea2",
+   "readme_path": "README.md",
+   "quote": "## Do I need an API key\n\n**No.** Anonymous calls draw on Zen's shared free quota. It is rate-limited by source —\nplenty for trying things out, though sustained volume will hit `FreeUsageLimitError`.\n\nFor a private quota, grab a key at [opencode.ai/zen](https://opencode.ai/zen):\n\n```sh\nexport OPENCODE_API_KEY=<your key>\n```\n\nThe variable name matches opencode's own, so if you already use opencode, one key serves\nboth. You can also store it in the credentials service from dsh's **Models** page; the\nplugin reads that first.\n\nWhen the quota runs out, the plugin does not just say `Rate limit exceeded` — it tells you\nwhether you are anonymous or keyed, and what to do next.\n\n",
+   "full_chars": 677,
+   "sent_chars": 677,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 15,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 13,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 2,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1596,
+  "prompt_tokens": 2257,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-5077552da8ea68f1",
+   "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-99528eedc4b99870"
+  },
+  {
+   "chunk_id": "md_cap512-9509dfd771f26da6",
+   "repo": "actions-marketplace-validations/WJDdidi-1_dsh-plugin-toolkit",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-3e7d4ab875aced8f"
+  },
+  {
+   "chunk_id": "md_cap512-ae4bbcef6763252a",
+   "repo": "icrefin/dsh-remote-access",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-680d1b05da33609c",
+   "repo": "cpp285/dsh-plugin-center",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-17229e7f82fda60d",
+   "repo": "Asheep233/dsh-channels",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c35bdc83a680091a",
+   "repo": "jimorsm/dsh-browser-view",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-59aae2190e3c70bd",
+   "repo": "davidgereb/dsh-plugin-prompt-guard",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cd51850ee3b7fe00",
+   "repo": "CaptainPersia-66/dsh-telegram-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3e7d4ab875aced8f",
+   "repo": "WJDdidi-1/dsh-plugin-toolkit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cd21b35648cc29b6",
+   "repo": "icrefin/dsh-remote-access",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] CaptainPersia-66/dsh-telegram-bridge — Telegram Bridge for DeepSeek Harness > Commands > Forum topics: one topic per session\n1. The group must be a **supergroup with Topics enabled**.\n2. The bot must be an administrator with the **Manage Topics** right\n   (Telegram → group → Administrators → your bot).\n3. **Bot privacy mode must be disabled** (BotFather → `/setprivacy` → Disable),\n   otherwise the bot only receives commands, mentions, and replies in groups;\n   plain prompts in topics would never arrive.\n4. Add the **supergroup's** chat id (starts with `-100…`) to `allowedChatIds`.\n   Converting a group to a supergroup changes its id.\n5. Allowlisting a group authorizes every member of that group; keep it private\n   and use a user allowlist where membership is not controlled.\n\n## How interactions behave\n\nTwo independent settings decide who gets a request first:\n\n| Mode | Behavior |\n| --- | --- |\n| `auto` *(default)* | If a browser/desktop client is connected, it answers in-app and Telegram only gets a notice. With no connected client, the bridge **claims** the request and waits for your tap. |\n| `telegram` | Always claim in Telegram (useful when the app is open in a background tab). |\n| `notify` | Never claim; only send a notice. |\n| `off` | Ignore the request entirely. |\n\nSettings: `approvals.mode` / `approvals.timeoutMs` (default 120 s) and\n`questions.mode` / `questions.timeoutMs` (default 300 s). A claim that times out\nis **delegated back** to the remaining answerers, so DSH never hangs on a phone\nthat went offline. A claimed approval is answered exactly once; its message is\nedited to show the final decision and its keyboard is removed.\n\n\n\n[2] WJDdidi-1/dsh-plugin-toolkit — dsh-plugin-toolkit > Check a plugin you have not cloned > Will this plugin install on my DSH?\n`--host` still names the running app URL for a local `audit`; on `--remote` it\nis the DSH version to compare against. With `--json`, each finding whose\nmanifest was read gains `host` and `compatibility` beside `hostRange`; an\nunreadable or rate-limited repository has no manifest to compare, so it keeps\nits own verdict and does not invent a range or an `unknown` answer.\n\nEach repository gets one line with its verdict — `clean`, `failing`,\n`unreadable`, or `rate-limited` — and the run ends with a counted summary:\n\n```text\nclean         demo/plugin  1.2.3 (host >=0.2.0)\nfailing       demo/broken  — engines.dsh: engines.dsh is missing, so a host that enforces the range rejects the install as \"incompatible with dsh\"\nrate-limited  demo/blocked — GitHub rate-limited this request (403) for package.json; set GH_TOKEN or GITHUB_TOKEN to raise the limit; the limit resets at 2026-11-04T20:00:00.000Z\nrate-limited  demo/next    — GitHub rate-limited the batch before this repository was read, so it was not requested; the limit resets at 2026-11-04T20:00:00.000Z\n\nsummary: 4 repositories — 1 clean, 1 failing (1 problem), 0 unreadable, 2 rate-limited\n```\n\nThe parenthesised count is the number of failed checks, not the number of failing\nrepositories: one repository that fails both `engines.dsh` and its client\ndeclaration prints `1 failing (2 problems)`. A repository whose `package.json`\nhas an empty `dsh` field and no `dsh.bundle.patch` is `failing` here too: the\nbatch runs the same `dsh field` check as `doctor`, and the `--json` finding\ncarries that failure even though no patch path was declared to check. A README\nwith no `Requirements` heading is treated the same way: the batch asks the same\n`readme` question as a checkout, so the row is `failing`, the `--json` finding\nnames `readme`, and the run exits `1` instead of reporting the repository clean.\n\n\n\n[3] bigfurma-bot/dsh-attention — dsh-attention\n# dsh-attention\n\nApproval attention watcher for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness):\nwhen anything needs the owner's decision — folder-access escalation, tool\napproval, plugin activation — the browser plays a bell and flashes the tab\ntitle, so an away-from-keyboard owner always knows their agent is blocked.\n\n## What rings the bell\n\n| Ask type | Detection | Automatic? |\n|---|---|---|\n| Sandbox / folder-access escalations | durable `approval/asked` session-log events | yes |\n| Tool approvals (any session or subagent) | same log channel | yes |\n| Plugin activations (`cordis_run` client packages) | private host-runner registry, invisible on the bus — your agent calls **attn_ring** when a run returns \"awaiting approval\" | agent-side; the ring auto-clears itself when the verdict lands (v1.1.0) |\n\nBehavior: chime on first sighting → repeat every 20 s while unanswered →\ntitle flashes `🔔 N approvals waiting` → restored on resolution.\nSub-second auto-granted asks stay silent by design (no false alarms).\nAudio unlocks on your first interaction with the page (browser autoplay\npolicy); asks that arrive earlier still flash the title and chime on first click.\n\n## The sound\n\nShips with a bell recording embedded at build time, plus a fully synthesized\nWeb Audio struck-bell fallback (noise-burst clink + inharmonic partials +\nroom tail) if decoding ever fails.\n\n> Bell recording from [Mixkit](https://mixkit.co/free-sound-effects/) under the\n> Mixkit Sound Effects Free License.\n\n### Swap in your own notification sound\n\n```bash\n# 1. transcode any wav/mp3 to compact opus and base64 it\nffmpeg -y -i my-chime.wav -ac 1 -ar 48000 -c:a libopus -b:a 32k my-chime.ogg\nbase64 -w0 my-chime.ogg > my-chime.b64\n\n# 2. inject into client.js (byte-exact, no hand editing)\nnode scripts/embed-chime.mjs my-chime.b64 /path/to/this/repo/client.js\n```\n\nThen reinstall and restart.\n\n\n\n[4] randomix777/dsh-opencode-zen — Do I need an API key\n## Do I need an API key\n\n**No.** Anonymous calls draw on Zen's shared free quota. It is rate-limited by source —\nplenty for trying things out, though sustained volume will hit `FreeUsageLimitError`.\n\nFor a private quota, grab a key at [opencode.ai/zen](https://opencode.ai/zen):\n\n```sh\nexport OPENCODE_API_KEY=<your key>\n```\n\nThe variable name matches opencode's own, so if you already use opencode, one key serves\nboth. You can also store it in the credentials service from dsh's **Models** page; the\nplugin reads that first.\n\nWhen the quota runs out, the plugin does not just say `Rate limit exceeded` — it tells you\nwhether you are anonymous or keyed, and what to do next.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Approvals sometimes arrive while no browser is connected to my host at all — I need those pushed to a private topic with an access token, rate-limited, and only for the cases where nobody is watching.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2257
+ },
+ "generation": {
+  "text": "The provided passages do not contain information about pushing approvals to a private topic with an access token, rate-limiting approvals, or configuring approval delivery to occur only when no browser is connected.\n\nPassage [1] describes the `dsh-telegram-bridge` plugin, which handles Telegram interactions. It states that in `auto` mode (the default), if a browser/desktop client is connected, the bridge answers in-app and Telegram only gets a notice; if no client is connected, the bridge claims the request and waits for a tap. It does not mention using access tokens, rate-limiting, or sending approvals to a private topic specifically for cases where nobody is watching.\n\nPassage [2] discusses the `dsh-plugin-toolkit` plugin, which is used to check if a plugin will install on a DSH instance. It details the output of the `audit` command and various failure states (clean, failing, unreadable, rate-limited) but does not cover approval delivery mechanisms or Telegram configuration.\n\nPassage [3] describes the `dsh-attention` plugin, which watches for approval requests and triggers browser notifications (bell, title flash). It does not provide functionality for pushing approvals to Telegram or configuring rate limits.\n\nPassage [4] addresses the `dsh-opencode-zen` plugin regarding API keys and quotas, which is unrelated to approval",
+  "raw_text": "The provided passages do not contain information about pushing approvals to a private topic with an access token, rate-limiting approvals, or configuring approval delivery to occur only when no browser is connected.\n\nPassage [1] describes the `dsh-telegram-bridge` plugin, which handles Telegram interactions. It states that in `auto` mode (the default), if a browser/desktop client is connected, the bridge answers in-app and Telegram only gets a notice; if no client is connected, the bridge claims the request and waits for a tap. It does not mention using access tokens, rate-limiting, or sending approvals to a private topic specifically for cases where nobody is watching.\n\nPassage [2] discusses the `dsh-plugin-toolkit` plugin, which is used to check if a plugin will install on a DSH instance. It details the output of the `audit` command and various failure states (clean, failing, unreadable, rate-limited) but does not cover approval delivery mechanisms or Telegram configuration.\n\nPassage [3] describes the `dsh-attention` plugin, which watches for approval requests and triggers browser notifications (bell, title flash). It does not provide functionality for pushing approvals to Telegram or configuring rate limits.\n\nPassage [4] addresses the `dsh-opencode-zen` plugin regarding API keys and quotas, which is unrelated to approval",
+  "thinking": "",
+  "prompt_tokens": 2257,
+  "completion_tokens": 280,
+  "ttft_ms": 857.9,
+  "generation_ms": 17187.11,
+  "decode_ms": 16329.21,
+  "tokens_per_sec": 17.15,
+  "tokens_per_sec_incl_prefill": 16.29,
+  "finish_reason": "length"
+ },
+ "answer": "The provided passages do not contain information about pushing approvals to a private topic with an access token, rate-limiting approvals, or configuring approval delivery to occur only when no browser is connected.\n\nPassage [1] describes the `dsh-telegram-bridge` plugin, which handles Telegram interactions. It states that in `auto` mode (the default), if a browser/desktop client is connected, the bridge answers in-app and Telegram only gets a notice; if no client is connected, the bridge claims the request and waits for a tap. It does not mention using access tokens, rate-limiting, or sending approvals to a private topic specifically for cases where nobody is watching.\n\nPassage [2] discusses the `dsh-plugin-toolkit` plugin, which is used to check if a plugin will install on a DSH instance. It details the output of the `audit` command and various failure states (clean, failing, unreadable, rate-limited) but does not cover approval delivery mechanisms or Telegram configuration.\n\nPassage [3] describes the `dsh-attention` plugin, which watches for approval requests and triggers browser notifications (bell, title flash). It does not provide functionality for pushing approvals to Telegram or configuring rate limits.\n\nPassage [4] addresses the `dsh-opencode-zen` plugin regarding API keys and quotas, which is unrelated to approval",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "CaptainPersia-66/dsh-telegram-bridge",
+   "chunk_id": "md_cap512-29cd4ee1b95f7557",
+   "heading_path": "Telegram Bridge for DeepSeek Harness > Commands > Forum topics: one topic per session",
+   "url": "https://github.com/CaptainPersia-66/dsh-telegram-bridge/blob/a54861033ba0a1b552a0b17f05b574b0c049914c/README.md#forum-topics-one-topic-per-session",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "WJDdidi-1/dsh-plugin-toolkit",
+   "chunk_id": "md_cap512-99528eedc4b99870",
+   "heading_path": "dsh-plugin-toolkit > Check a plugin you have not cloned > Will this plugin install on my DSH?",
+   "url": "https://github.com/WJDdidi-1/dsh-plugin-toolkit/blob/HEAD/README.md#will-this-plugin-install-on-my-dsh",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "bigfurma-bot/dsh-attention",
+   "chunk_id": "md_cap512-cb59c8995a0618a1",
+   "heading_path": "dsh-attention",
+   "url": "https://github.com/bigfurma-bot/dsh-attention/blob/764802847de32cc0726a5713b9425e15371fdba6/README.md#dsh-attention",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "randomix777/dsh-opencode-zen",
+   "chunk_id": "md_cap512-99a01a4a633aab7d",
+   "heading_path": "Do I need an API key",
+   "url": "https://github.com/randomix777/dsh-opencode-zen/blob/HEAD/README.md#do-i-need-an-api-key",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "CaptainPersia-66/dsh-telegram-bridge",
+    "chunk_id": "md_cap512-29cd4ee1b95f7557",
+    "heading_path": "Telegram Bridge for DeepSeek Harness > Commands > Forum topics: one topic per session",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/CaptainPersia-66/dsh-telegram-bridge/blob/a54861033ba0a1b552a0b17f05b574b0c049914c/README.md#forum-topics-one-topic-per-session"
+   },
+   {
+    "number": 2,
+    "repo": "WJDdidi-1/dsh-plugin-toolkit",
+    "chunk_id": "md_cap512-99528eedc4b99870",
+    "heading_path": "dsh-plugin-toolkit > Check a plugin you have not cloned > Will this plugin install on my DSH?",
+    "citation_status": "head_only",
+    "url": "https://github.com/WJDdidi-1/dsh-plugin-toolkit/blob/HEAD/README.md#will-this-plugin-install-on-my-dsh"
+   },
+   {
+    "number": 3,
+    "repo": "bigfurma-bot/dsh-attention",
+    "chunk_id": "md_cap512-cb59c8995a0618a1",
+    "heading_path": "dsh-attention",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/bigfurma-bot/dsh-attention/blob/764802847de32cc0726a5713b9425e15371fdba6/README.md#dsh-attention"
+   },
+   {
+    "number": 4,
+    "repo": "randomix777/dsh-opencode-zen",
+    "chunk_id": "md_cap512-99a01a4a633aab7d",
+    "heading_path": "Do I need an API key",
+    "citation_status": "head_only",
+    "url": "https://github.com/randomix777/dsh-opencode-zen/blob/HEAD/README.md#do-i-need-an-api-key"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "The provided passages do not contain information about pushing approvals to a private topic with an access token, rate-limiting approvals, or configuring approval delivery to occur only when no browser is connected.",
+   "It states that in `auto` mode (the default), if a browser/desktop client is connected, the bridge answers in-app and Telegram only gets a notice;",
+   "if no client is connected, the bridge claims the request and waits for a tap.",
+   "It does not mention using access tokens, rate-limiting, or sending approvals to a private topic specifically for cases where nobody is watching.",
+   "It details the output of the `audit` command and various failure states (clean, failing, unreadable, rate-limited) but does not cover approval delivery mechanisms or Telegram configuration.",
+   "It does not provide functionality for pushing approvals to Telegram or configuring rate limits."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 117.356,
+  "evidence_ms": 55.5,
+  "generation_ms": 17187.11,
+  "ttft_ms": 857.9,
+  "end_to_end_ms": 17359.97,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:15:10Z",
+   "generation_ms": 17192.02,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:15:10Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:15:10Z"
+ }
+}

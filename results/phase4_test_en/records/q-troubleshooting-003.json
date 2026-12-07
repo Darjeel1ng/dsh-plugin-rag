@@ -1,0 +1,509 @@
+{
+ "question_id": "q-troubleshooting-003",
+ "task_type": null,
+ "subtype": null,
+ "question": "There's a maintenance chore I keep re-running by hand in an old conversation. I'd like it to fire later on a schedule, each attempt starting clean instead of inheriting that chat, and I want a record afterwards of what actually ran.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 88.056,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.164,
+    "encode_ms": 0.0,
+    "search_ms": 9.075
+   },
+   "dense": {
+    "retrieve_ms": 75.088,
+    "encode_ms": 52.411,
+    "search_ms": 22.127
+   },
+   "fusion_ms": 0.583,
+   "evidence_ms": 0.313,
+   "total_ms": 87.881
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "William20100221/dsh-context-graph",
+    "rrf_score": 0.176363636364,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cbe8445744a8cc63",
+     "md_cap512-4b2705f6464cdf42",
+     "md_cap512-913ac5a13073abb5"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "adithyanraj03/dsh-schedule-later",
+    "rrf_score": 0.174208144796,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4a53b222c3ae6781",
+     "md_cap512-71cb99d2b5f5ad4a",
+     "md_cap512-214284870edf223c"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "sleep123937/dsh-assist-chat",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1c5b85bcde6a0d44",
+     "md_cap512-9f09c8a18264e7e9",
+     "md_cap512-e8510f9d27f1bd9b"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "hviana/dsh-cli-bridge",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e104a5f3cb489f0b"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "runfali/dsh-fact-memory",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d95e09b2ba5c4d88"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "fan56/dsh-cron",
+    "rrf_score": 0.099290780142,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-29d539641e2cc8e6",
+     "md_cap512-694b3c4dc3551607",
+     "md_cap512-74fcd092c6d679f0"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "igormel81/dsh-chat-cost",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f82513f166cf138a"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "lucagiftzek/DSH-Idle-Watchdog",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-499e88cb5902f533",
+     "md_cap512-5dfe96aa86ecf3c0",
+     "md_cap512-454ca94ad3b466c1"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Chance722/dsh-inbox",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6c1baccec618bf13",
+     "md_cap512-2a928074513e6cd0",
+     "md_cap512-5f4ca88b84650a2f"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "raullenchai/rapid-mlx-dsh-provider",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f4d4d39a14b0e4ee"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "William20100221/dsh-context-graph",
+   "chunk_id": "md_cap512-cbe8445744a8cc63",
+   "heading_path": "What memory saved",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/William20100221/dsh-context-graph/blob/HEAD/README.md#what-memory-saved",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2415392f5e788fb2dfd9f06f10d4f75ecfced1cdec36716e31531561ca197188",
+   "readme_path": "README.md",
+   "quote": "## What memory saved\n\nMemory is not free: every note it adds is input, the notes stay in the chat and are sent again (as\ncheaper cached input) with every later request, the `recall` tool rides with every request, and\nindexing is a model call. What it saves is having to bring old context back by hand. The estimate\ncounts both sides per chat and adds them up per workspace:\n\n| | Counted as |\n|---|---|\n| Saved | for each topic the model actually used (it recalled it, or its answer says two of the topic's words that your message did not), the stored text of its newest cited messages (three at most), each message counted once per chat however many topics cite it |\n| Cost | notes and recall results sent, their cached re-sends (x0.1) while they are still in the chat (also by a subagent forked from it), the recall tool on every request (x0.1), the indexing calls as dsh reported them (cached input x0.1, output x4) |\n| Balance | saved minus cost, in input-token equivalents; shown as a loss when it is one |\n\nIt is an estimate: it cannot know what you would have pasted without memory. It errs low: a topic\nonly counts when the answer shows it was used (an answer that only repeats your question does not\ncount), what you would have pasted is counted once, at most a topic's three newest messages as\nstored (long ones keep only their head and tail), and never re-sent, and the time a model spends\nre-deriving old decisions is not counted at all. The counters live in `.context-graph/ledger.json`,\none small entry per chat, written at most once per turn; while a sync tool holds that file, the\ncard says the savings are unavailable for now instead of failing.\n\n",
+   "full_chars": 1663,
+   "sent_chars": 1663,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "adithyanraj03/dsh-schedule-later",
+   "chunk_id": "md_cap512-4a53b222c3ae6781",
+   "heading_path": "dsh-schedule-later > What you get > The model tools",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/adithyanraj03/dsh-schedule-later/blob/c893834b3be8737a05a803fc85d50600bbc06965/README.md#the-model-tools",
+   "citation_status": "pinned_commit",
+   "commit_sha": "c893834b3be8737a05a803fc85d50600bbc06965",
+   "readme_sha256": "86808967d68cc05e5b82e6c049e17d1389c51a0ce88fcbbb6968e0fccfc66c77",
+   "readme_path": "README.md",
+   "quote": "### The model tools\n\nThree tools let the assistant schedule messages into the chat it is working in — to come back to something later without you having to remember:\n\n| Tool | What it does |\n|---|---|\n| `schedule_message` | Schedule a message into **this chat**, by `delay_minutes` or an ISO 8601 `at` (no offset = this machine's local time). |\n| `list_scheduled_messages` | List what is pending in this chat — yours and the assistant's — and the current local time. |\n| `cancel_scheduled_message` | Cancel a message **the assistant** scheduled. |\n\nAsk things like *“remind me at 6pm to push the release”* or *“check the CI run again in 20 minutes”*. When it fires, it arrives as a new turn and the model acts on it.\n\nGuard rails, because an assistant that can wake itself up could otherwise do so forever:\n\n- **This chat only.** It schedules into the chat it is running in, never another.\n- **Visibly marked.** Its messages arrive starting with `[Scheduled by the assistant]`, so nobody mistakes them for you typing live.\n- **At least 1 minute ahead, at most 30 days out, at most 10 pending per chat.**\n- **It cannot cancel yours.** It can list your scheduled messages but only cancel its own.\n- Everything it schedules shows up in the ⏱️ panel and the in-chat list, where you can cancel it.\n\n### The skill\n\nThe plugin ships a `schedule-later` skill (`SKILL.md`), registered with dsh's skills service, whose catalog entry the model sees every turn. It teaches when to come back unprompted — a build, deploy or job still running, a page or status that will change, something you said you would do later — how to write the message so its future self can act on it cold, and to tell you what it scheduled and when. Edit `SKILL.md` to change that behaviour; it is re-read on every catalog refresh.\n\n## Requirements\n\n- A `web` dsh profile — `engines: dsh >= 0.1.0`\n- Node 18+\n- No runtime dependencies — the client bundle requires only `react`\n\n## Licence\n\nMIT — see the [LICENSE](LICENSE) file.\n",
+   "full_chars": 1992,
+   "sent_chars": 1992,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "heading_path": "dsh-assist-chat > FAQ",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5967bf1fb7c4c83dc32d04defbaa383ddb4d794f5269a682e4bbce015dcd2faa",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**Why can I not find it in the left session list?**\nBy design. The branch exists as a real Session (it has to, to have its own agent), but its catalog row is hidden while the tab is open, so your list stays clean. Close the tab and it is archived.\n\n**Does it see what I say in the main thread afterwards?**\nNo. A fork is a snapshot: the branch knows the conversation up to the moment you opened it. If you want the newer context, close the tab and open a fresh one.\n\n**Does anything I ask here pollute the main conversation?**\nNo. Separate Session, separate transcript. The main thread is byte-for-byte unchanged.\n\n**Can I keep several open?**\nYes — the dock supports tabs and split panes. Each branch is tied to the conversation it was forked from, and `Ctrl+Shift+B` opens or focuses the side chat of the conversation on screen. The single instance is scoped per conversation: sessions A and B each keep their own side-chat tab, while pressing the shortcut again in the same conversation only focuses the tab that is already open.\n\n**Why did my message disappear once?**\nIf a branch gets archived while its tab is still open, DSH rejects its model steps silently. This plugin only archives on tab close, and attempts to restore a branch that is somehow still archived. If you ever see it, reopen the tab.\n\n",
+   "full_chars": 1316,
+   "sent_chars": 1316,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "hviana/dsh-cli-bridge",
+   "chunk_id": "md_cap512-e104a5f3cb489f0b",
+   "heading_path": "`dsh-cli-bridge` > Usage > What you can ask for",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/hviana/dsh-cli-bridge/blob/HEAD/README.md#what-you-can-ask-for",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ece134864528ed716ffa027ac823864d47c1e9dc5840e48f07a155f6b2a5cebe",
+   "readme_path": "README.md",
+   "quote": "### What you can ask for\n\n- **One task** — \"Use Claude Code to fix the failing tests.\"\n- **Several tasks at once** — \"Use Codex to add the login page, and Claude Code\n  to write the tests.\" Each runs on its own copy of the project and is merged\n  back when done.\n- **A specific model or effort** — name a model loosely (\"use opus\", \"use\n  sonnet\") or ask it to think harder. `/cli models` lists exactly what each\n  delegate accepts, and anything close is understood.\n\n### Manual or automatic\n\nBy default, nothing happens without you: if Claude Code or Codex has a question,\nit asks you, right in the chat.\n\nTo let it work more on its own, type `/cli auto decide on` (it answers its own\nquestions), `/cli auto continue on` (it keeps going through remaining work), and\n`/cli auto review on` (it checks the finished work). Use `off` instead of `on`\nto undo any of them.\n\n`/cli` tells you when the switches can actually act. Auto decisions are made by\nthe same DeepSeek model that is running the conversation, so a switch needs a\nmodel route — when there is none, every question still comes to you, and it says\nso instead of quietly doing nothing. A task that ran under auto reports which\nswitches were on and which model decided.\n\n### Watching and steering\n\nEverything runs live in the conversation — every command, every file change.\nWhile it runs you can answer its questions, tell it what to do next, or stop it.\n\n### Where the work goes\n\nOne task runs right in your project. Several at once each run on their own copy\n(a git branch) and are merged back when done. If two changes touch the same\nline, nothing is lost — you are told there is a conflict to resolve.\n\n### Doing it yourself (optional)\n\nYou never need to. But typing `/cli` shows what's ready and your accounts, and\n`/cli models`, `/cli login claude personal` and `/cli auto` let you drive it by\nhand if you prefer.\n\n",
+   "full_chars": 1879,
+   "sent_chars": 1879,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "fan56/dsh-cron",
+   "chunk_id": "md_cap512-29d539641e2cc8e6",
+   "heading_path": "@aiwayds/dsh-cron > Core properties",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/fan56/dsh-cron/blob/89eccb154e45ffd03c1bc23121a61237da9b5a7d/README.md#core-properties",
+   "citation_status": "pinned_commit",
+   "commit_sha": "89eccb154e45ffd03c1bc23121a61237da9b5a7d",
+   "readme_sha256": "9599f44a07e324cbc0841c58ee0790fbc020115b5dcbaf1be2afe69c9137a18b",
+   "readme_path": "README.md",
+   "quote": " fire is due; a stopped session (archived with `stopActivity`) cancels its tasks; archiving a session that still holds cron tasks is refused until they stop — dsh-schedule's discipline, applied to cron.\n- **Full traceability** (Q3): every delivered fire produces a durable `FireRecord` (due time, policy, mode, coalesced count, status, summary). Records ride with the task, capped at 7 per task (configurable); ended tasks move to `_history.json` (cap 50).\n- **Tools on every top-level agent** (ADR 0006): `cron_create` / `cron_list` / `cron_delete` / `cron_report` are registered on all runtime agents and every task records `createdBy`. Delegated child sessions are refused at creation — their sessions never receive fires.\n\n",
+   "full_chars": 727,
+   "sent_chars": 727,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1852,
+  "prompt_tokens": 2535,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-d95e09b2ba5c4d88",
+   "repo": "runfali/dsh-fact-memory",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f82513f166cf138a",
+   "repo": "igormel81/dsh-chat-cost",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-499e88cb5902f533",
+   "repo": "lucagiftzek/DSH-Idle-Watchdog",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6c1baccec618bf13",
+   "repo": "Chance722/dsh-inbox",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f4d4d39a14b0e4ee",
+   "repo": "raullenchai/rapid-mlx-dsh-provider",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4b2705f6464cdf42",
+   "repo": "William20100221/dsh-context-graph",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-71cb99d2b5f5ad4a",
+   "repo": "adithyanraj03/dsh-schedule-later",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] William20100221/dsh-context-graph — What memory saved\n## What memory saved\n\nMemory is not free: every note it adds is input, the notes stay in the chat and are sent again (as\ncheaper cached input) with every later request, the `recall` tool rides with every request, and\nindexing is a model call. What it saves is having to bring old context back by hand. The estimate\ncounts both sides per chat and adds them up per workspace:\n\n| | Counted as |\n|---|---|\n| Saved | for each topic the model actually used (it recalled it, or its answer says two of the topic's words that your message did not), the stored text of its newest cited messages (three at most), each message counted once per chat however many topics cite it |\n| Cost | notes and recall results sent, their cached re-sends (x0.1) while they are still in the chat (also by a subagent forked from it), the recall tool on every request (x0.1), the indexing calls as dsh reported them (cached input x0.1, output x4) |\n| Balance | saved minus cost, in input-token equivalents; shown as a loss when it is one |\n\nIt is an estimate: it cannot know what you would have pasted without memory. It errs low: a topic\nonly counts when the answer shows it was used (an answer that only repeats your question does not\ncount), what you would have pasted is counted once, at most a topic's three newest messages as\nstored (long ones keep only their head and tail), and never re-sent, and the time a model spends\nre-deriving old decisions is not counted at all. The counters live in `.context-graph/ledger.json`,\none small entry per chat, written at most once per turn; while a sync tool holds that file, the\ncard says the savings are unavailable for now instead of failing.\n\n\n\n[2] adithyanraj03/dsh-schedule-later — dsh-schedule-later > What you get > The model tools\n### The model tools\n\nThree tools let the assistant schedule messages into the chat it is working in — to come back to something later without you having to remember:\n\n| Tool | What it does |\n|---|---|\n| `schedule_message` | Schedule a message into **this chat**, by `delay_minutes` or an ISO 8601 `at` (no offset = this machine's local time). |\n| `list_scheduled_messages` | List what is pending in this chat — yours and the assistant's — and the current local time. |\n| `cancel_scheduled_message` | Cancel a message **the assistant** scheduled. |\n\nAsk things like *“remind me at 6pm to push the release”* or *“check the CI run again in 20 minutes”*. When it fires, it arrives as a new turn and the model acts on it.\n\nGuard rails, because an assistant that can wake itself up could otherwise do so forever:\n\n- **This chat only.** It schedules into the chat it is running in, never another.\n- **Visibly marked.** Its messages arrive starting with `[Scheduled by the assistant]`, so nobody mistakes them for you typing live.\n- **At least 1 minute ahead, at most 30 days out, at most 10 pending per chat.**\n- **It cannot cancel yours.** It can list your scheduled messages but only cancel its own.\n- Everything it schedules shows up in the ⏱️ panel and the in-chat list, where you can cancel it.\n\n### The skill\n\nThe plugin ships a `schedule-later` skill (`SKILL.md`), registered with dsh's skills service, whose catalog entry the model sees every turn. It teaches when to come back unprompted — a build, deploy or job still running, a page or status that will change, something you said you would do later — how to write the message so its future self can act on it cold, and to tell you what it scheduled and when. Edit `SKILL.md` to change that behaviour; it is re-read on every catalog refresh.\n\n## Requirements\n\n- A `web` dsh profile — `engines: dsh >= 0.1.0`\n- Node 18+\n- No runtime dependencies — the client bundle requires only `react`\n\n## Licence\n\nMIT — see the [LICENSE](LICENSE) file.\n\n\n[3] sleep123937/dsh-assist-chat — dsh-assist-chat > FAQ\n## FAQ\n\n**Why can I not find it in the left session list?**\nBy design. The branch exists as a real Session (it has to, to have its own agent), but its catalog row is hidden while the tab is open, so your list stays clean. Close the tab and it is archived.\n\n**Does it see what I say in the main thread afterwards?**\nNo. A fork is a snapshot: the branch knows the conversation up to the moment you opened it. If you want the newer context, close the tab and open a fresh one.\n\n**Does anything I ask here pollute the main conversation?**\nNo. Separate Session, separate transcript. The main thread is byte-for-byte unchanged.\n\n**Can I keep several open?**\nYes — the dock supports tabs and split panes. Each branch is tied to the conversation it was forked from, and `Ctrl+Shift+B` opens or focuses the side chat of the conversation on screen. The single instance is scoped per conversation: sessions A and B each keep their own side-chat tab, while pressing the shortcut again in the same conversation only focuses the tab that is already open.\n\n**Why did my message disappear once?**\nIf a branch gets archived while its tab is still open, DSH rejects its model steps silently. This plugin only archives on tab close, and attempts to restore a branch that is somehow still archived. If you ever see it, reopen the tab.\n\n\n\n[4] hviana/dsh-cli-bridge — `dsh-cli-bridge` > Usage > What you can ask for\n### What you can ask for\n\n- **One task** — \"Use Claude Code to fix the failing tests.\"\n- **Several tasks at once** — \"Use Codex to add the login page, and Claude Code\n  to write the tests.\" Each runs on its own copy of the project and is merged\n  back when done.\n- **A specific model or effort** — name a model loosely (\"use opus\", \"use\n  sonnet\") or ask it to think harder. `/cli models` lists exactly what each\n  delegate accepts, and anything close is understood.\n\n### Manual or automatic\n\nBy default, nothing happens without you: if Claude Code or Codex has a question,\nit asks you, right in the chat.\n\nTo let it work more on its own, type `/cli auto decide on` (it answers its own\nquestions), `/cli auto continue on` (it keeps going through remaining work), and\n`/cli auto review on` (it checks the finished work). Use `off` instead of `on`\nto undo any of them.\n\n`/cli` tells you when the switches can actually act. Auto decisions are made by\nthe same DeepSeek model that is running the conversation, so a switch needs a\nmodel route — when there is none, every question still comes to you, and it says\nso instead of quietly doing nothing. A task that ran under auto reports which\nswitches were on and which model decided.\n\n### Watching and steering\n\nEverything runs live in the conversation — every command, every file change.\nWhile it runs you can answer its questions, tell it what to do next, or stop it.\n\n### Where the work goes\n\nOne task runs right in your project. Several at once each run on their own copy\n(a git branch) and are merged back when done. If two changes touch the same\nline, nothing is lost — you are told there is a conflict to resolve.\n\n### Doing it yourself (optional)\n\nYou never need to. But typing `/cli` shows what's ready and your accounts, and\n`/cli models`, `/cli login claude personal` and `/cli auto` let you drive it by\nhand if you prefer.\n\n\n\n[5] fan56/dsh-cron — @aiwayds/dsh-cron > Core properties\n fire is due; a stopped session (archived with `stopActivity`) cancels its tasks; archiving a session that still holds cron tasks is refused until they stop — dsh-schedule's discipline, applied to cron.\n- **Full traceability** (Q3): every delivered fire produces a durable `FireRecord` (due time, policy, mode, coalesced count, status, summary). Records ride with the task, capped at 7 per task (configurable); ended tasks move to `_history.json` (cap 50).\n- **Tools on every top-level agent** (ADR 0006): `cron_create` / `cron_list` / `cron_delete` / `cron_report` are registered on all runtime agents and every task records `createdBy`. Delegated child sessions are refused at creation — their sessions never receive fires.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: There's a maintenance chore I keep re-running by hand in an old conversation. I'd like it to fire later on a schedule, each attempt starting clean instead of inheriting that chat, and I want a record afterwards of what actually ran.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2535
+ },
+ "generation": {
+  "text": "To schedule a maintenance chore to fire later on a schedule with a clean start and a record of execution, you can use the `dsh-cron` plugin or the `dsh-schedule-later` plugin, but they differ significantly in how they handle conversation state and record-keeping.\n\n**dsh-cron** ([5])\n*   **Scheduling and Clean Start**: It fires tasks based on a policy. If a session is archived (e.g., via `stopActivity`), it cancels its tasks. Crucially, \"Delegated child sessions are refused at creation — their sessions never receive fires\" ([5]), meaning a new task run would not inherit the context of an old, archived conversation; it would start in a fresh session that does not receive the previous fires.\n*   **Record Keeping**: It provides \"Full traceability\" where every delivered fire produces a durable `FireRecord` containing due time, policy, mode, coalesced count, status, and summary ([5]). These records ride with the task, capped at 7 per task (configurable), and ended tasks move to `_history.json` (cap 50) ([5]).\n*   **Tools**: It registers `cron_create`, `cron_list`, `cron_delete`, and `cron_report` tools on all runtime agents ([5]).\n\n**dsh",
+  "raw_text": "To schedule a maintenance chore to fire later on a schedule with a clean start and a record of execution, you can use the `dsh-cron` plugin or the `dsh-schedule-later` plugin, but they differ significantly in how they handle conversation state and record-keeping.\n\n**dsh-cron** ([5])\n*   **Scheduling and Clean Start**: It fires tasks based on a policy. If a session is archived (e.g., via `stopActivity`), it cancels its tasks. Crucially, \"Delegated child sessions are refused at creation — their sessions never receive fires\" ([5]), meaning a new task run would not inherit the context of an old, archived conversation; it would start in a fresh session that does not receive the previous fires.\n*   **Record Keeping**: It provides \"Full traceability\" where every delivered fire produces a durable `FireRecord` containing due time, policy, mode, coalesced count, status, and summary ([5]). These records ride with the task, capped at 7 per task (configurable), and ended tasks move to `_history.json` (cap 50) ([5]).\n*   **Tools**: It registers `cron_create`, `cron_list`, `cron_delete`, and `cron_report` tools on all runtime agents ([5]).\n\n**dsh",
+  "thinking": "",
+  "prompt_tokens": 2535,
+  "completion_tokens": 280,
+  "ttft_ms": 936.77,
+  "generation_ms": 24470.88,
+  "decode_ms": 23534.11,
+  "tokens_per_sec": 11.9,
+  "tokens_per_sec_incl_prefill": 11.44,
+  "finish_reason": "length"
+ },
+ "answer": "To schedule a maintenance chore to fire later on a schedule with a clean start and a record of execution, you can use the `dsh-cron` plugin or the `dsh-schedule-later` plugin, but they differ significantly in how they handle conversation state and record-keeping.\n\n**dsh-cron** ([5])\n*   **Scheduling and Clean Start**: It fires tasks based on a policy. If a session is archived (e.g., via `stopActivity`), it cancels its tasks. Crucially, \"Delegated child sessions are refused at creation — their sessions never receive fires\" ([5]), meaning a new task run would not inherit the context of an old, archived conversation; it would start in a fresh session that does not receive the previous fires.\n*   **Record Keeping**: It provides \"Full traceability\" where every delivered fire produces a durable `FireRecord` containing due time, policy, mode, coalesced count, status, and summary ([5]). These records ride with the task, capped at 7 per task (configurable), and ended tasks move to `_history.json` (cap 50) ([5]).\n*   **Tools**: It registers `cron_create`, `cron_list`, `cron_delete`, and `cron_report` tools on all runtime agents ([5]).\n\n**dsh",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "William20100221/dsh-context-graph",
+   "chunk_id": "md_cap512-cbe8445744a8cc63",
+   "heading_path": "What memory saved",
+   "url": "https://github.com/William20100221/dsh-context-graph/blob/HEAD/README.md#what-memory-saved",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "adithyanraj03/dsh-schedule-later",
+   "chunk_id": "md_cap512-4a53b222c3ae6781",
+   "heading_path": "dsh-schedule-later > What you get > The model tools",
+   "url": "https://github.com/adithyanraj03/dsh-schedule-later/blob/c893834b3be8737a05a803fc85d50600bbc06965/README.md#the-model-tools",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "heading_path": "dsh-assist-chat > FAQ",
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "hviana/dsh-cli-bridge",
+   "chunk_id": "md_cap512-e104a5f3cb489f0b",
+   "heading_path": "`dsh-cli-bridge` > Usage > What you can ask for",
+   "url": "https://github.com/hviana/dsh-cli-bridge/blob/HEAD/README.md#what-you-can-ask-for",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "fan56/dsh-cron",
+   "chunk_id": "md_cap512-29d539641e2cc8e6",
+   "heading_path": "@aiwayds/dsh-cron > Core properties",
+   "url": "https://github.com/fan56/dsh-cron/blob/89eccb154e45ffd03c1bc23121a61237da9b5a7d/README.md#core-properties",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 5,
+    "repo": "fan56/dsh-cron",
+    "chunk_id": "md_cap512-29d539641e2cc8e6",
+    "heading_path": "@aiwayds/dsh-cron > Core properties",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/fan56/dsh-cron/blob/89eccb154e45ffd03c1bc23121a61237da9b5a7d/README.md#core-properties"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "To schedule a maintenance chore to fire later on a schedule with a clean start and a record of execution, you can use the `dsh-cron` plugin or the `dsh-schedule-later` plugin, but they differ significantly in how they handle conversation st",
+   "**Scheduling and Clean Start**: It fires tasks based on a policy.",
+   "If a session is archived (e.g., via `stopActivity`), it cancels its tasks.",
+   "it would start in a fresh session that does not receive the previous fires."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 88.056,
+  "evidence_ms": 55.66,
+  "generation_ms": 24470.88,
+  "ttft_ms": 936.77,
+  "end_to_end_ms": 24614.6,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:48:09Z",
+   "generation_ms": 24475.96,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:48:09Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:48:09Z"
+ }
+}

@@ -1,0 +1,487 @@
+{
+ "question_id": "q-beginner-013",
+ "task_type": null,
+ "subtype": null,
+ "question": "Web profile, pnpm and a recent git already on the machine. I want a right-hand dock with diffs, a shell and file previews, and I don't want it to fall over when a host capability is missing.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 87.911,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.598,
+    "encode_ms": 0.0,
+    "search_ms": 10.073
+   },
+   "dense": {
+    "retrieve_ms": 74.328,
+    "encode_ms": 53.322,
+    "search_ms": 21.093
+   },
+   "fusion_ms": 0.541,
+   "evidence_ms": 0.341,
+   "total_ms": 87.786
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "banlanzs/dsh-web-enhanced",
+    "rrf_score": 0.174242424242,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cd6b120beae5126a",
+     "md_cap512-642af0c51a22ca93",
+     "md_cap512-fa7333ee712a6884"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "jaxhu1108/dsh-code-intelligence",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0f90a3f57809c0ed",
+     "md_cap512-089ee3886cf112bc"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "raholly/dsh-temp-task",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d6587492df2cdae5"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "KiriuKazurei/dsh-git-tree",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f1767018da441252"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "QinpanWan/dsh-doc-quick",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f27bf92fc2cc86a0"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Phant0Meow/femo-plugin",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-735a84987c755c6d"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "k-ying/dsh-vsceditor",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c5c155e544338bdf",
+     "md_cap512-64daeee8d87aa657"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Aik358/dsh-auto-memory",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4c029fbdb3288922"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Sun-0306/dsh-plugin-dock",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a3248cb5eb6c1902",
+     "md_cap512-8c0587ea778170f6",
+     "md_cap512-b153d15072d88bd4"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Chance722/dsh-inbox",
+    "rrf_score": 0.081229773463,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cd35f4dd6de68a7c",
+     "md_cap512-320efa4149cc3e80",
+     "md_cap512-6c1baccec618bf13"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "banlanzs/dsh-web-enhanced",
+   "chunk_id": "md_cap512-cd6b120beae5126a",
+   "heading_path": "dsh-web-enhanced > Features",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/banlanzs/dsh-web-enhanced/blob/e9cbcb994c163bc1edd304db2743cefcd7cfb9b1/README.md#features",
+   "citation_status": "pinned_commit",
+   "commit_sha": "e9cbcb994c163bc1edd304db2743cefcd7cfb9b1",
+   "readme_sha256": "5c8d589ea740402b4377fe92d9abfedefa89f1e1efc00fdf61f6e31301d742f9",
+   "readme_path": "README.md",
+   "quote": " rows in place. Saves apply immediately; unknown fields and host-page fields survive untouched. |\n\n## Screenshots\n\nCaptured from the real UI by `scripts/e2e.mjs --capture` (no model key needed):\n\n| Task board | Git graph |\n|---|---|\n| ![Task board](./assets/board.png) | ![Git graph](./assets/graph.png) |\n\n| Floating panel | Balance line |\n|---|---|\n| ![Floating panel](./assets/panel.png) | ![Balance line](./assets/balance.png) |\n\n## Installation\n\nThe plugin is a bundle combo package (`dsh.bundle`) installed into a Web profile. It is published to npm, so a bare package name resolves from the registry:\n\n```sh\n# npm (recommended)\ndsh plugin --profile web add dsh-web-enhanced\n\n# GitHub (tracks the default branch; `update` re-resolves it)\ndsh plugin --profile web add github:banlanzs/dsh-web-enhanced\n\n# local tarball from a checkout\ndsh plugin --profile web add ./dsh-web-enhanced-<version>.tgz\n```\n\n`lib/` is committed, so there is no `prepare` step and installing needs no toolchain and no `allowBuilds` prompt.\n\n> **Install it, do not `link:` it.** Every `@deepseek-ai/*` package is a **peer** dependency and must resolve to the single copy the profile provides. Node resolves a symlinked package from its REAL path, so a `link:`-installed plugin resolves those specifiers inside its own `node_modules` instead — a second `@deepseek-ai/dsh-typert-protocol` instance. The `@Remote` decorator records its markers in that module's private state, so the host gateway (holding the other instance) then sees no descriptors at all and every `/api/webEnhanced/*` answers **404** while the client half still loads and renders. Verify a suspicious install with:\n>\n> ```sh\n> node -e \"console.log(require.resolve('@deepseek-ai/dsh-typert-protocol',{paths:['<profile>']}))\"\n> node -e \"console.log(require.resolve('@deepseek-ai/dsh-typert-protocol',{paths:['<plugin>/lib']}))\"\n> ```\n>\n> The two paths must be identical.\n\nThen start:\n\n```sh\ndsh --profile web\n```\n\n",
+   "full_chars": 1958,
+   "sent_chars": 1958,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "jaxhu1108/dsh-code-intelligence",
+   "chunk_id": "md_cap512-0f90a3f57809c0ed",
+   "heading_path": "dsh-code-intelligence > Kotlin (optional, and experimental)",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/jaxhu1108/dsh-code-intelligence/blob/HEAD/README.md#kotlin-optional-and-experimental",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "65e633bf637c3b9c8d738ff83f1420aa708924074e0b6b083fd26144434441d3",
+   "readme_path": "README.md",
+   "quote": "## Kotlin (optional, and experimental)\n\nTypeScript and Python need nothing extra. Kotlin needs a runtime that is genuinely too big to ship: the official Kotlin LSP standalone is 862 MB unpacked (the zip alone is 364–387 MB, 386 MB on linux-x64), which is why it isn't in the repository and isn't in the npm package. Fetch it when you want Kotlin:\n\n```bash\npnpm run fetch-kotlin          # download, verify SHA-256, unpack\npnpm run fetch-kotlin --check  # report status only, never downloads\npnpm run fetch-kotlin --force  # re-download even if already installed\n```\n\nBoth `pnpm run fetch-kotlin --check` and `pnpm run fetch-kotlin -- --check` work — pnpm forwards the separator literally and the script tolerates it. `--check` exits with code 1 when nothing is installed (deliberate, so CI can tell), 0 when a copy is usable. Fetching goes to `https://download.jetbrains.com/kotlin-lsp/262.2310.0/` (which 302s to a signed CDN URL; the bare `download-cdn` host 404s without that signature, so don't hand-build those links). The script checks the archive against the official SHA-256 for your platform and deletes it if the digests disagree.\n\nNeeds disk headroom: the archive (364–387 MB) plus 862 MB expanded, so budget about 1.4 GB peak. The script checks free space first and refuses to start if it can't see that much, telling you to point `DSH_KOTLIN_LSP_HOME` at a roomier filesystem.\n\nThe script is idempotent — run it twice and the second run just prints where the runtime already is, no re-download. It covers six platforms: `linux-x64`, `linux-aarch64`, `mac-x64`, `mac-aarch64`, `win-x64`, `win-aarch64`, each with its own official digest baked in. An unrecognised platform gets a clear non-zero exit instead of a mysterious failure.\n\nDon't want Kotlin? Then don't run it. The plugin degrades silently: Kotlin simply isn't offered, TypeScript and Python keep working, nothing crashes, no error dialog.\n\nIf you downloaded manually, or already have a Kotlin LSP lying around, the plugin looks in this order:\n\n",
+   "full_chars": 2017,
+   "sent_chars": 2017,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "raholly/dsh-temp-task",
+   "chunk_id": "md_cap512-d6587492df2cdae5",
+   "heading_path": "dsh-temp-task · Temporary tasks > Install",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/raholly/dsh-temp-task/blob/HEAD/README.md#install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6ced2358a0dcb6c6bcf88be72b13620ec0bea9ef776903b8e9c2199593dd74ef",
+   "readme_path": "README.md",
+   "quote": "## Install\n\nRequires DeepSeek Harness 0.2.2+ and Node.js 22+.\n\n1. Put this folder anywhere local (`git clone` works).\n2. Install it as a local bundle in DSH, passing the **absolute path** of this folder as `target`:\n   ```\n   plugin_manager install_bundle  target = <absolute path to this folder>\n   ```\n   Or use Settings → Plugins → install a local bundle.\n3. Refresh the window (`Ctrl+R`). If the update includes host-side code (`index.js` / `service.js` / `store.js`), fully quit and restart DSH.\n\nLocal folders are linked, not copied: after editing client JS, just refresh. Don't hand-edit the profile's `package.json` / `cordis.patch.yml`, and don't run pnpm inside the profile folder.\n\n## Usage\n\n| I want to… | How |\n| --- | --- |\n| Create a task | Click ⊕ next to the area header, or New session at the top (with the switch on) |\n| Open its conversation | Left-click the row |\n| Read a clipped title | Hover the row; the title scrolls and snaps back on leave |\n| Rename | Hover ⋯ → Rename, or right-click → Rename |\n| Pin | Hover the pin button, or right-click → Pin |\n| Archive | Hover the archive button, or right-click → Archive; control visibility from the view menu afterwards |\n| Search | Click the magnifier in the header |\n| Move to a workspace | Right-click → Move to workspace |\n| Delete | Right-click → Delete temporary task (with folder) |\n\n",
+   "full_chars": 1361,
+   "sent_chars": 1361,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "KiriuKazurei/dsh-git-tree",
+   "chunk_id": "md_cap512-f1767018da441252",
+   "heading_path": "DSH Git Tree",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/KiriuKazurei/dsh-git-tree/blob/HEAD/README.md#dsh-git-tree",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "aa23ce6fd174aa954bb1bd4a2da31e0179676f9422f6669a2a8e93c56745bc83",
+   "readme_path": "README.md",
+   "quote": "# DSH Git Tree\n\n[简体中文](README.zh-CN.md)\n\nA draggable Git graph HUD for **DeepSeek Harness (DSH) Web**, developed on **DSH 0.2.1-rc.5**. It shows the repository for the active conversation's working directory in the upper-right corner.\n\n## Features\n\n- View commit history and branch and merge lanes alongside the conversation.\n- See the current branch, dirty working tree status, upstream ahead/behind counts, and stash count.\n- Hover over a commit for its hash, author, timestamp, and message. Click it to open the built-in right sidebar with per-file diffs.\n- Drag or collapse the HUD. DSH Git Tree remembers its position and collapsed state in the browser.\n\nThe plugin reads the local repository through Git. It does not fetch remote history or change branches or files. The DSH host needs Git on its PATH, and the conversation's working directory must be inside the repository you want to display.\n\n## Install with one prompt\n\nCopy this sentence to an agent that can access your DSH host and profile.\n\n> Install and enable [dsh-git-tree](https://github.com/KiriuKazurei/dsh-git-tree) in my active DSH profile by cloning it to a persistent local directory, using the bundled `lib/` files and the DSH `plugin_manager` tool's `install_bundle` action with that directory as the target, and reusing any existing `dsh-git-tree` entry so the plugin is registered only once.\n\n## Manual installation\n\n1. Clone this repository or extract GitHub's source ZIP into a directory you can keep. The prebuilt Host and Web files are included in `lib/`.\n2. In the target profile, use `plugin_manager` with `action=install_bundle` and set `target` to the absolute path of the directory containing `package.json`. If the profile already has a manually registered `dsh-git-tree` entry, reuse or replace it before registering the bundle.\n3. Open a DSH Web conversation whose working directory is in a Git repository. Reload the Web page after enabling the plugin, or restart DSH if the host has not loaded it.\n\n## Development\n\nInstall the development dependencies with `pnpm install`, then use `pnpm build` to regenerate `lib/` and `pnpm test` to run the existing suite. The HUD shows up to 60 commits, and the sidebar shows up to 240. Large diffs may be truncated.\n\n",
+   "full_chars": 2247,
+   "sent_chars": 2247,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 18,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 18,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1950,
+  "prompt_tokens": 2591,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-f27bf92fc2cc86a0",
+   "repo": "QinpanWan/dsh-doc-quick",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-735a84987c755c6d",
+   "repo": "Phant0Meow/femo-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c5c155e544338bdf",
+   "repo": "k-ying/dsh-vsceditor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4c029fbdb3288922",
+   "repo": "Aik358/dsh-auto-memory",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a3248cb5eb6c1902",
+   "repo": "Sun-0306/dsh-plugin-dock",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-cd35f4dd6de68a7c",
+   "repo": "Chance722/dsh-inbox",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-642af0c51a22ca93",
+   "repo": "banlanzs/dsh-web-enhanced",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-089ee3886cf112bc",
+   "repo": "jaxhu1108/dsh-code-intelligence",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] banlanzs/dsh-web-enhanced — dsh-web-enhanced > Features\n rows in place. Saves apply immediately; unknown fields and host-page fields survive untouched. |\n\n## Screenshots\n\nCaptured from the real UI by `scripts/e2e.mjs --capture` (no model key needed):\n\n| Task board | Git graph |\n|---|---|\n| ![Task board](./assets/board.png) | ![Git graph](./assets/graph.png) |\n\n| Floating panel | Balance line |\n|---|---|\n| ![Floating panel](./assets/panel.png) | ![Balance line](./assets/balance.png) |\n\n## Installation\n\nThe plugin is a bundle combo package (`dsh.bundle`) installed into a Web profile. It is published to npm, so a bare package name resolves from the registry:\n\n```sh\n# npm (recommended)\ndsh plugin --profile web add dsh-web-enhanced\n\n# GitHub (tracks the default branch; `update` re-resolves it)\ndsh plugin --profile web add github:banlanzs/dsh-web-enhanced\n\n# local tarball from a checkout\ndsh plugin --profile web add ./dsh-web-enhanced-<version>.tgz\n```\n\n`lib/` is committed, so there is no `prepare` step and installing needs no toolchain and no `allowBuilds` prompt.\n\n> **Install it, do not `link:` it.** Every `@deepseek-ai/*` package is a **peer** dependency and must resolve to the single copy the profile provides. Node resolves a symlinked package from its REAL path, so a `link:`-installed plugin resolves those specifiers inside its own `node_modules` instead — a second `@deepseek-ai/dsh-typert-protocol` instance. The `@Remote` decorator records its markers in that module's private state, so the host gateway (holding the other instance) then sees no descriptors at all and every `/api/webEnhanced/*` answers **404** while the client half still loads and renders. Verify a suspicious install with:\n>\n> ```sh\n> node -e \"console.log(require.resolve('@deepseek-ai/dsh-typert-protocol',{paths:['<profile>']}))\"\n> node -e \"console.log(require.resolve('@deepseek-ai/dsh-typert-protocol',{paths:['<plugin>/lib']}))\"\n> ```\n>\n> The two paths must be identical.\n\nThen start:\n\n```sh\ndsh --profile web\n```\n\n\n\n[2] jaxhu1108/dsh-code-intelligence — dsh-code-intelligence > Kotlin (optional, and experimental)\n## Kotlin (optional, and experimental)\n\nTypeScript and Python need nothing extra. Kotlin needs a runtime that is genuinely too big to ship: the official Kotlin LSP standalone is 862 MB unpacked (the zip alone is 364–387 MB, 386 MB on linux-x64), which is why it isn't in the repository and isn't in the npm package. Fetch it when you want Kotlin:\n\n```bash\npnpm run fetch-kotlin          # download, verify SHA-256, unpack\npnpm run fetch-kotlin --check  # report status only, never downloads\npnpm run fetch-kotlin --force  # re-download even if already installed\n```\n\nBoth `pnpm run fetch-kotlin --check` and `pnpm run fetch-kotlin -- --check` work — pnpm forwards the separator literally and the script tolerates it. `--check` exits with code 1 when nothing is installed (deliberate, so CI can tell), 0 when a copy is usable. Fetching goes to `https://download.jetbrains.com/kotlin-lsp/262.2310.0/` (which 302s to a signed CDN URL; the bare `download-cdn` host 404s without that signature, so don't hand-build those links). The script checks the archive against the official SHA-256 for your platform and deletes it if the digests disagree.\n\nNeeds disk headroom: the archive (364–387 MB) plus 862 MB expanded, so budget about 1.4 GB peak. The script checks free space first and refuses to start if it can't see that much, telling you to point `DSH_KOTLIN_LSP_HOME` at a roomier filesystem.\n\nThe script is idempotent — run it twice and the second run just prints where the runtime already is, no re-download. It covers six platforms: `linux-x64`, `linux-aarch64`, `mac-x64`, `mac-aarch64`, `win-x64`, `win-aarch64`, each with its own official digest baked in. An unrecognised platform gets a clear non-zero exit instead of a mysterious failure.\n\nDon't want Kotlin? Then don't run it. The plugin degrades silently: Kotlin simply isn't offered, TypeScript and Python keep working, nothing crashes, no error dialog.\n\nIf you downloaded manually, or already have a Kotlin LSP lying around, the plugin looks in this order:\n\n\n\n[3] raholly/dsh-temp-task — dsh-temp-task · Temporary tasks > Install\n## Install\n\nRequires DeepSeek Harness 0.2.2+ and Node.js 22+.\n\n1. Put this folder anywhere local (`git clone` works).\n2. Install it as a local bundle in DSH, passing the **absolute path** of this folder as `target`:\n   ```\n   plugin_manager install_bundle  target = <absolute path to this folder>\n   ```\n   Or use Settings → Plugins → install a local bundle.\n3. Refresh the window (`Ctrl+R`). If the update includes host-side code (`index.js` / `service.js` / `store.js`), fully quit and restart DSH.\n\nLocal folders are linked, not copied: after editing client JS, just refresh. Don't hand-edit the profile's `package.json` / `cordis.patch.yml`, and don't run pnpm inside the profile folder.\n\n## Usage\n\n| I want to… | How |\n| --- | --- |\n| Create a task | Click ⊕ next to the area header, or New session at the top (with the switch on) |\n| Open its conversation | Left-click the row |\n| Read a clipped title | Hover the row; the title scrolls and snaps back on leave |\n| Rename | Hover ⋯ → Rename, or right-click → Rename |\n| Pin | Hover the pin button, or right-click → Pin |\n| Archive | Hover the archive button, or right-click → Archive; control visibility from the view menu afterwards |\n| Search | Click the magnifier in the header |\n| Move to a workspace | Right-click → Move to workspace |\n| Delete | Right-click → Delete temporary task (with folder) |\n\n\n\n[4] KiriuKazurei/dsh-git-tree — DSH Git Tree\n# DSH Git Tree\n\n[简体中文](README.zh-CN.md)\n\nA draggable Git graph HUD for **DeepSeek Harness (DSH) Web**, developed on **DSH 0.2.1-rc.5**. It shows the repository for the active conversation's working directory in the upper-right corner.\n\n## Features\n\n- View commit history and branch and merge lanes alongside the conversation.\n- See the current branch, dirty working tree status, upstream ahead/behind counts, and stash count.\n- Hover over a commit for its hash, author, timestamp, and message. Click it to open the built-in right sidebar with per-file diffs.\n- Drag or collapse the HUD. DSH Git Tree remembers its position and collapsed state in the browser.\n\nThe plugin reads the local repository through Git. It does not fetch remote history or change branches or files. The DSH host needs Git on its PATH, and the conversation's working directory must be inside the repository you want to display.\n\n## Install with one prompt\n\nCopy this sentence to an agent that can access your DSH host and profile.\n\n> Install and enable [dsh-git-tree](https://github.com/KiriuKazurei/dsh-git-tree) in my active DSH profile by cloning it to a persistent local directory, using the bundled `lib/` files and the DSH `plugin_manager` tool's `install_bundle` action with that directory as the target, and reusing any existing `dsh-git-tree` entry so the plugin is registered only once.\n\n## Manual installation\n\n1. Clone this repository or extract GitHub's source ZIP into a directory you can keep. The prebuilt Host and Web files are included in `lib/`.\n2. In the target profile, use `plugin_manager` with `action=install_bundle` and set `target` to the absolute path of the directory containing `package.json`. If the profile already has a manually registered `dsh-git-tree` entry, reuse or replace it before registering the bundle.\n3. Open a DSH Web conversation whose working directory is in a Git repository. Reload the Web page after enabling the plugin, or restart DSH if the host has not loaded it.\n\n## Development\n\nInstall the development dependencies with `pnpm install`, then use `pnpm build` to regenerate `lib/` and `pnpm test` to run the existing suite. The HUD shows up to 60 commits, and the sidebar shows up to 240. Large diffs may be truncated.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Web profile, pnpm and a recent git already on the machine. I want a right-hand dock with diffs, a shell and file previews, and I don't want it to fall over when a host capability is missing.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2591
+ },
+ "generation": {
+  "text": "Based on the provided passages, neither `banlanzs/dsh-web-enhanced` nor `KiriuKazurei/dsh-git-tree` fully satisfies the requirement for a right-hand dock containing diffs, a shell, and file previews, nor do they explicitly guarantee graceful degradation when a host capability is missing.\n\n**`banlanzs/dsh-web-enhanced`**\n*   **Capabilities:** This plugin is a bundle combo package (`dsh.bundle`) installed into a Web profile [1]. It provides features including a Task board, Git graph, Floating panel, and Balance line [1].\n*   **Installation:** It is installed via `dsh plugin --profile web add` using npm, GitHub, or a local tarball [1]. It requires DeepSeek Harness 0.2.2+ and Node.js 22+ (inferred from context of other plugins, but not explicitly stated in [1] itself, though [3] states 0.2.2+ for a different plugin). It does not require `prepare` steps or toolchains [1].\n*   **Limitations:** It does not mention providing a shell or file previews. It does not explicitly state behavior regarding missing host capabilities or graceful degradation.\n*   **Configuration:** No specific configuration keys are mentioned in the provided text.\n\n**`KiriuKazurei/d",
+  "raw_text": "Based on the provided passages, neither `banlanzs/dsh-web-enhanced` nor `KiriuKazurei/dsh-git-tree` fully satisfies the requirement for a right-hand dock containing diffs, a shell, and file previews, nor do they explicitly guarantee graceful degradation when a host capability is missing.\n\n**`banlanzs/dsh-web-enhanced`**\n*   **Capabilities:** This plugin is a bundle combo package (`dsh.bundle`) installed into a Web profile [1]. It provides features including a Task board, Git graph, Floating panel, and Balance line [1].\n*   **Installation:** It is installed via `dsh plugin --profile web add` using npm, GitHub, or a local tarball [1]. It requires DeepSeek Harness 0.2.2+ and Node.js 22+ (inferred from context of other plugins, but not explicitly stated in [1] itself, though [3] states 0.2.2+ for a different plugin). It does not require `prepare` steps or toolchains [1].\n*   **Limitations:** It does not mention providing a shell or file previews. It does not explicitly state behavior regarding missing host capabilities or graceful degradation.\n*   **Configuration:** No specific configuration keys are mentioned in the provided text.\n\n**`KiriuKazurei/d",
+  "thinking": "",
+  "prompt_tokens": 2591,
+  "completion_tokens": 280,
+  "ttft_ms": 1075.05,
+  "generation_ms": 26306.05,
+  "decode_ms": 25231.0,
+  "tokens_per_sec": 11.1,
+  "tokens_per_sec_incl_prefill": 10.64,
+  "finish_reason": "length"
+ },
+ "answer": "Based on the provided passages, neither `banlanzs/dsh-web-enhanced` nor `KiriuKazurei/dsh-git-tree` fully satisfies the requirement for a right-hand dock containing diffs, a shell, and file previews, nor do they explicitly guarantee graceful degradation when a host capability is missing.\n\n**`banlanzs/dsh-web-enhanced`**\n*   **Capabilities:** This plugin is a bundle combo package (`dsh.bundle`) installed into a Web profile [1]. It provides features including a Task board, Git graph, Floating panel, and Balance line [1].\n*   **Installation:** It is installed via `dsh plugin --profile web add` using npm, GitHub, or a local tarball [1]. It requires DeepSeek Harness 0.2.2+ and Node.js 22+ (inferred from context of other plugins, but not explicitly stated in [1] itself, though [3] states 0.2.2+ for a different plugin). It does not require `prepare` steps or toolchains [1].\n*   **Limitations:** It does not mention providing a shell or file previews. It does not explicitly state behavior regarding missing host capabilities or graceful degradation.\n*   **Configuration:** No specific configuration keys are mentioned in the provided text.\n\n**`KiriuKazurei/d",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "banlanzs/dsh-web-enhanced",
+   "chunk_id": "md_cap512-cd6b120beae5126a",
+   "heading_path": "dsh-web-enhanced > Features",
+   "url": "https://github.com/banlanzs/dsh-web-enhanced/blob/e9cbcb994c163bc1edd304db2743cefcd7cfb9b1/README.md#features",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "jaxhu1108/dsh-code-intelligence",
+   "chunk_id": "md_cap512-0f90a3f57809c0ed",
+   "heading_path": "dsh-code-intelligence > Kotlin (optional, and experimental)",
+   "url": "https://github.com/jaxhu1108/dsh-code-intelligence/blob/HEAD/README.md#kotlin-optional-and-experimental",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "raholly/dsh-temp-task",
+   "chunk_id": "md_cap512-d6587492df2cdae5",
+   "heading_path": "dsh-temp-task · Temporary tasks > Install",
+   "url": "https://github.com/raholly/dsh-temp-task/blob/HEAD/README.md#install",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "KiriuKazurei/dsh-git-tree",
+   "chunk_id": "md_cap512-f1767018da441252",
+   "heading_path": "DSH Git Tree",
+   "url": "https://github.com/KiriuKazurei/dsh-git-tree/blob/HEAD/README.md#dsh-git-tree",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "banlanzs/dsh-web-enhanced",
+    "chunk_id": "md_cap512-cd6b120beae5126a",
+    "heading_path": "dsh-web-enhanced > Features",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/banlanzs/dsh-web-enhanced/blob/e9cbcb994c163bc1edd304db2743cefcd7cfb9b1/README.md#features"
+   },
+   {
+    "number": 3,
+    "repo": "raholly/dsh-temp-task",
+    "chunk_id": "md_cap512-d6587492df2cdae5",
+    "heading_path": "dsh-temp-task · Temporary tasks > Install",
+    "citation_status": "head_only",
+    "url": "https://github.com/raholly/dsh-temp-task/blob/HEAD/README.md#install"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   4
+  ],
+  "uncited_claims": [
+   "Based on the provided passages, neither `banlanzs/dsh-web-enhanced` nor `KiriuKazurei/dsh-git-tree` fully satisfies the requirement for a right-hand dock containing diffs, a shell, and file previews, nor do they explicitly guarantee gracefu",
+   "**Limitations:** It does not mention providing a shell or file previews.",
+   "It does not explicitly state behavior regarding missing host capabilities or graceful degradation.",
+   "**Configuration:** No specific configuration keys are mentioned in the provided text."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 6,
+  "n_sentences": 11,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 87.911,
+  "evidence_ms": 65.62,
+  "generation_ms": 26306.05,
+  "ttft_ms": 1075.05,
+  "end_to_end_ms": 26459.58,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:18:23Z",
+   "generation_ms": 26311.62,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:18:23Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:18:23Z"
+ }
+}

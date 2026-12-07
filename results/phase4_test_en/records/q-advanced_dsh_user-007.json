@@ -1,0 +1,526 @@
+{
+ "question_id": "q-advanced_dsh_user-007",
+ "task_type": null,
+ "subtype": null,
+ "question": "I need an agent preset whose very first request exposes only a persistent bash plus the editor tool, then unlocks the normal Standard tool catalog from the second request onward.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 97.287,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.299,
+    "encode_ms": 0.0,
+    "search_ms": 8.0
+   },
+   "dense": {
+    "retrieve_ms": 85.662,
+    "encode_ms": 63.502,
+    "search_ms": 21.695
+   },
+   "fusion_ms": 0.591,
+   "evidence_ms": 0.354,
+   "total_ms": 97.095
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "ruby1304/dsh-preset-anchored-standard",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ec035ac5e1a8c75e",
+     "md_cap512-07da3738e5ca1c1a",
+     "md_cap512-d8f3d9cc220faba5"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "GY-Bai/dsh-anchored-subagent",
+    "rrf_score": 0.177884615385,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-202a784d915e5986",
+     "md_cap512-0d77f87a94b58da2",
+     "md_cap512-ab564f2e758b11b2"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "hrhgit/dsh-agent-manager",
+    "rrf_score": 0.162280701754,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-474e10edbbbf9b41"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Jungod1121/dsh-anchored-standard",
+    "rrf_score": 0.13722826087,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-68067b75f134a90c",
+     "md_cap512-15e28e497f6cfa40",
+     "md_cap512-86da2beeee5bcf9c"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "lzt02276551/dsh-liangshen",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-576dc13514878cef",
+     "md_cap512-d89668acaeb71c43"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "grunmin/dsh-acp-enhanced",
+    "rrf_score": 0.120493358634,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5c5295b903f481ea",
+     "md_cap512-095a128cb2b6b94e"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Player-YN/dsh-agent-driver-writehere",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e73275234e9fb8e2",
+     "md_cap512-70683c049e7ad549",
+     "md_cap512-e788bd8f27878ba4"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "3223698962/dsh-msys2-bash-executor",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-eca1a5ef22c33802",
+     "md_cap512-c85a48907f3082a3",
+     "md_cap512-3300f4d2d29da07a"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "aefuimn/dsh-agent-preset-switcher",
+    "rrf_score": 0.094298245614,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a0693ec9061d3f65"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "R-LEI2536/dsh-more-agent-presets",
+    "rrf_score": 0.088311688312,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0e77df875e0e0242",
+     "md_cap512-7e1ec59b7ca028e6",
+     "md_cap512-6028380af47ff11b"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "ruby1304/dsh-preset-anchored-standard",
+   "chunk_id": "md_cap512-ec035ac5e1a8c75e",
+   "heading_path": "dsh-preset-anchored-standard",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ruby1304/dsh-preset-anchored-standard/blob/HEAD/README.md#dsh-preset-anchored-standard",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9d4f162e682c0e516063040f4362865f6cbedb8bbea600e7f512fa3127ba258b",
+   "readme_path": "README.md",
+   "quote": "# dsh-preset-anchored-standard\n\nAn agent preset for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (dsh) that anchors a session's **first request** on the official Minimal preset's real tool pair — persistent `bash` + `str_replace_editor`, with auto-injected workspace/skill context stripped — then, after the first durable promotion signal (a tool call or the first assistant message), exposes the **full Standard catalog** from request #2 on.\n\nBuilt for trajectory-evaluation runs that need the Minimal anchor at request #1 without giving up Standard capabilities for the rest of the session.\n\n## Why the promotion notice\n\nThe bootstrap anchor is behavioral, not just structural: a model that opens with only a shell keeps the habits the bootstrap bash description teaches — notably foreground `sleep N` + `pgrep` polling for long-running waits — even after the catalog silently expands. We observed a delegated session poll a benchmark with `sleep 240` loops for ~90 minutes although `job_output` / `job_list` / `job_kill` were already in its catalog from request #2.\n\nSo the preset injects a **one-shot user-role notice at the promotion step** telling the model the full catalog is now active and that waits longer than ~2 minutes belong in background jobs (`run_in_background: true` + completion notices), not foreground polling. The notice fires only for sessions the process actually saw bootstrapping — a session resumed after promotion is not interrupted by it.\n\n",
+   "full_chars": 1493,
+   "sent_chars": 1493,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "GY-Bai/dsh-anchored-subagent",
+   "chunk_id": "md_cap512-202a784d915e5986",
+   "heading_path": "dsh-anchored-subagent",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/GY-Bai/dsh-anchored-subagent/blob/HEAD/README.md#dsh-anchored-subagent",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "21ed08c8f19af0a8d5158a663a1e1903be3a634daa358c08bce4d81cfd8e3646",
+   "readme_path": "README.md",
+   "quote": "# dsh-anchored-subagent\n\n<p align=\"center\">\n  \n</p>\n\n> **Say the secret handshake first.** This DSH plugin installs an agent preset\n> that starts every session (main agent **and** subagents) on the Minimal\n> condition, then unlocks the full tool catalog.\n\n🌐 **English** | [中文](./README.zh-CN.md)\n\nThink of it as an **暗号 / secret handshake**: the first model request uses the\nexact Minimal condition DeepSeek was RL-trained on (`bash` +\n`str_replace_editor` + one-line Minimal persona), so the model starts in its\nstrongest `We need...` trajectory — then we hand it the whole toolbox.\n\n## Why an agent preset?\n\nDSH's subagents automatically **join the parent session's agent preset\ncomposition**. So the most reliable way to make subagents benefit is to install\nan agent preset on the session: both the main agent and every inherited\nsubagent get the same Minimal bootstrap, and DSH's complete-persona mechanism\nworks correctly (a root-bundle hook cannot reliably override DSH's complete\nsystem prompt).\n\n",
+   "full_chars": 1004,
+   "sent_chars": 1004,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "hrhgit/dsh-agent-manager",
+   "chunk_id": "md_cap512-474e10edbbbf9b41",
+   "heading_path": "dsh-agent-manager",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/hrhgit/dsh-agent-manager/blob/HEAD/README.md#dsh-agent-manager",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7ba51fe1a4dd93bc9571ece49ed0ef73a909f237f123fd9e3a6324c06a82162d",
+   "readme_path": "README.md",
+   "quote": "# dsh-agent-manager\n\nDeepSeek Harness settings plugin for the tool policy of agent presets. It adds an **Agent Manager** settings section; it does not manage model providers or model metadata.\n\n- Shows only the tools explicitly declared by the selected preset with `agentTool.label`.\n- Lets a user toggle static `disabled: true` / `disabled: false` rows in a locally authored preset.\n- Keeps shipped and other system-owned presets read-only, with a copy-to-user-preset path before editing.\n- Shows whether a declared row is host-controlled, not mounted, available, unavailable, or stale.\n- Makes clear that a policy change applies to later sessions; an existing session keeps the composition it started with.\n\nThe plugin delegates roster discovery, validation, locking, atomic writes, and runtime status to the Host's `ctx.agentPresets` service. The client retains only the currently selected preset in local browser storage.\n\n## Compatibility\n\nThis plugin requires a DeepSeek Harness build whose `@deepseek-ai/dsh-agent-presets` service provides `inspectTools()` and `setToolEnabled()`. It is packaged as a normal DSH plugin bundle and contributes one settings section through the public client injection points.\n\n## Declaring a tool\n\nPreset authors opt a model-facing row into this Manager explicitly:\n\n```yaml\n- id: persistent-bash\n  name: '@deepseek-ai/dsh-tool-bash-persistent'\n  disabled: false\n  agentTool:\n    label: Persistent Bash\n```\n\nRows without `agentTool.label` stay outside the interface, even if their package happens to provide a tool. Conditional values such as `disabled: !!js process.platform === 'win32'` remain visible as Host-controlled but are not browser-switchable.\n\nSee [README.zh-CN.md](./README.zh-CN.md) for Chinese documentation.\n",
+   "full_chars": 1762,
+   "sent_chars": 1762,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Jungod1121/dsh-anchored-standard",
+   "chunk_id": "md_cap512-68067b75f134a90c",
+   "heading_path": "dsh-anchored-standard > Install > Option A — installer bundle (recommended)",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Jungod1121/dsh-anchored-standard/blob/HEAD/README.md#option-a-installer-bundle-recommended",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "596a7a59c7a121ea41fbaac14a0eec10342970b343b5320ff9e38082a8f88f6e",
+   "readme_path": "README.md",
+   "quote": "### Option A — installer bundle (recommended)\n\n```sh\ndsh plugin --profile web add github:Jungod1121/dsh-anchored-standard\n```\n\nRestart DeepSeek Harness. The bundle copies the preset into\n`$DSH_HOME/.agent-presets/anchored-standard/` (idempotent — local edits are\nnever overwritten), then create a blank session and select\n**Anchored Standard (experimental)**. To make it the default preset for new\nsessions:\n\n```yaml\n# $DSH_HOME/settings.yaml\nagent-presets:\n  default: anchored-standard\n```\n\n### Option B — manual preset directory\n\n```sh\ndsh_home=\"${DSH_HOME:-$HOME/.dsh}\"\nmkdir -p \"$dsh_home/.agent-presets\"\ncp -R preset \"$dsh_home/.agent-presets/anchored-standard\"\n```\n\n## Verify\n\nExport the session JSONL and inspect `request/header` events — the first\nheader contains only `bash/read`, every later header the full catalog:\n\n```\nseq 18  -> 2 tools  ['bash', 'read']                       # request #1\nseq 137 -> 25 tools ['ask_user_question', 'bash', ...]     # request #2 (promoted)\n```\n\n## What you get vs what you give up\n\n| | You get | Trade-off |\n|---|---|---|\n| vs Minimal | 23 more tools: glob/grep/edit/write/web_search/subagents/workflows/skills/goals/todo… | one extra reasoning round for the bootstrap |\n| vs Standard | task-matched trajectory anchors (98/99 vs 91/92 in the reference eval) + a first turn that is cleaner than Standard's | the first-request catalog is decided by keyword classification — ambiguous tasks fall back to the weak anchor and let the model pick |\n\n",
+   "full_chars": 1490,
+   "sent_chars": 1490,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "lzt02276551/dsh-liangshen",
+   "chunk_id": "md_cap512-576dc13514878cef",
+   "heading_path": "dsh-liangshen",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lzt02276551/dsh-liangshen/blob/HEAD/README.md#dsh-liangshen",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0240e01a31ac1678dcddd262d275950c1829accba8c171b260092ea622113521",
+   "readme_path": "README.md",
+   "quote": "# dsh-liangshen\n\nAn agent preset plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (dsh):\n**Liangshen Mode · 梁神模式** — Minimal two-tool trajectory anchoring for RL-friendly runs, with a\nWindows-capable custom `bash` tool that enforces a command timeout.\n\n## What it does\n\n- **Trajectory anchoring**: the first request (and every post-compaction request) exposes exactly the\n  Minimal tool pair — `bash` + `str_replace_editor` — so the RL trajectory stays close to the training\n  distribution. The first durable tool call unlocks the full assembled catalog at once.\n- **Epoch-aware re-anchoring**: after `compaction/end`, the session falls back to the bootstrap pair\n  until a new durable tool call exists past the boundary.\n- **Windows bash**: on `win32`, `bash` is provided by the bundled `custom-bash.mjs` (subprocess seam,\n  no PTY — the official persistent bash is linux/darwin-only). It declares `timeoutMs` to the host\n  `dsh-tool-call-timeout-policy` and races the abort signal, so a hung command **times out instead of\n  wedging the turn**. On other platforms the official persistent-shell is used.\n- **Include-based (v0.2.0+)**: instead of forking the official `standard` composition by hand, the\n  preset **includes** the installed harness's standard `agent.cordis.yml` (via\n  `@deepseek-ai/cordis-plugin-include`) and patches only the deltas (persona, `tool-bash`,\n  `agent-instructions`, `tool-skill`). Upstream standard changes follow automatically — no manual\n  diff on every dsh upgrade. The standard path is baked into the copied preset at install time (and\n  self-healed if a dsh upgrade moves the install root).\n\n",
+   "full_chars": 1659,
+   "sent_chars": 1659,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 24,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 24,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1780,
+  "prompt_tokens": 2446,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-5c5295b903f481ea",
+   "repo": "grunmin/dsh-acp-enhanced",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e73275234e9fb8e2",
+   "repo": "Player-YN/dsh-agent-driver-writehere",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-eca1a5ef22c33802",
+   "repo": "3223698962/dsh-msys2-bash-executor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a0693ec9061d3f65",
+   "repo": "aefuimn/dsh-agent-preset-switcher",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0e77df875e0e0242",
+   "repo": "R-LEI2536/dsh-more-agent-presets",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-07da3738e5ca1c1a",
+   "repo": "ruby1304/dsh-preset-anchored-standard",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0d77f87a94b58da2",
+   "repo": "GY-Bai/dsh-anchored-subagent",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] ruby1304/dsh-preset-anchored-standard — dsh-preset-anchored-standard\n# dsh-preset-anchored-standard\n\nAn agent preset for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (dsh) that anchors a session's **first request** on the official Minimal preset's real tool pair — persistent `bash` + `str_replace_editor`, with auto-injected workspace/skill context stripped — then, after the first durable promotion signal (a tool call or the first assistant message), exposes the **full Standard catalog** from request #2 on.\n\nBuilt for trajectory-evaluation runs that need the Minimal anchor at request #1 without giving up Standard capabilities for the rest of the session.\n\n## Why the promotion notice\n\nThe bootstrap anchor is behavioral, not just structural: a model that opens with only a shell keeps the habits the bootstrap bash description teaches — notably foreground `sleep N` + `pgrep` polling for long-running waits — even after the catalog silently expands. We observed a delegated session poll a benchmark with `sleep 240` loops for ~90 minutes although `job_output` / `job_list` / `job_kill` were already in its catalog from request #2.\n\nSo the preset injects a **one-shot user-role notice at the promotion step** telling the model the full catalog is now active and that waits longer than ~2 minutes belong in background jobs (`run_in_background: true` + completion notices), not foreground polling. The notice fires only for sessions the process actually saw bootstrapping — a session resumed after promotion is not interrupted by it.\n\n\n\n[2] GY-Bai/dsh-anchored-subagent — dsh-anchored-subagent\n# dsh-anchored-subagent\n\n<p align=\"center\">\n  \n</p>\n\n> **Say the secret handshake first.** This DSH plugin installs an agent preset\n> that starts every session (main agent **and** subagents) on the Minimal\n> condition, then unlocks the full tool catalog.\n\n🌐 **English** | [中文](./README.zh-CN.md)\n\nThink of it as an **暗号 / secret handshake**: the first model request uses the\nexact Minimal condition DeepSeek was RL-trained on (`bash` +\n`str_replace_editor` + one-line Minimal persona), so the model starts in its\nstrongest `We need...` trajectory — then we hand it the whole toolbox.\n\n## Why an agent preset?\n\nDSH's subagents automatically **join the parent session's agent preset\ncomposition**. So the most reliable way to make subagents benefit is to install\nan agent preset on the session: both the main agent and every inherited\nsubagent get the same Minimal bootstrap, and DSH's complete-persona mechanism\nworks correctly (a root-bundle hook cannot reliably override DSH's complete\nsystem prompt).\n\n\n\n[3] hrhgit/dsh-agent-manager — dsh-agent-manager\n# dsh-agent-manager\n\nDeepSeek Harness settings plugin for the tool policy of agent presets. It adds an **Agent Manager** settings section; it does not manage model providers or model metadata.\n\n- Shows only the tools explicitly declared by the selected preset with `agentTool.label`.\n- Lets a user toggle static `disabled: true` / `disabled: false` rows in a locally authored preset.\n- Keeps shipped and other system-owned presets read-only, with a copy-to-user-preset path before editing.\n- Shows whether a declared row is host-controlled, not mounted, available, unavailable, or stale.\n- Makes clear that a policy change applies to later sessions; an existing session keeps the composition it started with.\n\nThe plugin delegates roster discovery, validation, locking, atomic writes, and runtime status to the Host's `ctx.agentPresets` service. The client retains only the currently selected preset in local browser storage.\n\n## Compatibility\n\nThis plugin requires a DeepSeek Harness build whose `@deepseek-ai/dsh-agent-presets` service provides `inspectTools()` and `setToolEnabled()`. It is packaged as a normal DSH plugin bundle and contributes one settings section through the public client injection points.\n\n## Declaring a tool\n\nPreset authors opt a model-facing row into this Manager explicitly:\n\n```yaml\n- id: persistent-bash\n  name: '@deepseek-ai/dsh-tool-bash-persistent'\n  disabled: false\n  agentTool:\n    label: Persistent Bash\n```\n\nRows without `agentTool.label` stay outside the interface, even if their package happens to provide a tool. Conditional values such as `disabled: !!js process.platform === 'win32'` remain visible as Host-controlled but are not browser-switchable.\n\nSee [README.zh-CN.md](./README.zh-CN.md) for Chinese documentation.\n\n\n[4] Jungod1121/dsh-anchored-standard — dsh-anchored-standard > Install > Option A — installer bundle (recommended)\n### Option A — installer bundle (recommended)\n\n```sh\ndsh plugin --profile web add github:Jungod1121/dsh-anchored-standard\n```\n\nRestart DeepSeek Harness. The bundle copies the preset into\n`$DSH_HOME/.agent-presets/anchored-standard/` (idempotent — local edits are\nnever overwritten), then create a blank session and select\n**Anchored Standard (experimental)**. To make it the default preset for new\nsessions:\n\n```yaml\n# $DSH_HOME/settings.yaml\nagent-presets:\n  default: anchored-standard\n```\n\n### Option B — manual preset directory\n\n```sh\ndsh_home=\"${DSH_HOME:-$HOME/.dsh}\"\nmkdir -p \"$dsh_home/.agent-presets\"\ncp -R preset \"$dsh_home/.agent-presets/anchored-standard\"\n```\n\n## Verify\n\nExport the session JSONL and inspect `request/header` events — the first\nheader contains only `bash/read`, every later header the full catalog:\n\n```\nseq 18  -> 2 tools  ['bash', 'read']                       # request #1\nseq 137 -> 25 tools ['ask_user_question', 'bash', ...]     # request #2 (promoted)\n```\n\n## What you get vs what you give up\n\n| | You get | Trade-off |\n|---|---|---|\n| vs Minimal | 23 more tools: glob/grep/edit/write/web_search/subagents/workflows/skills/goals/todo… | one extra reasoning round for the bootstrap |\n| vs Standard | task-matched trajectory anchors (98/99 vs 91/92 in the reference eval) + a first turn that is cleaner than Standard's | the first-request catalog is decided by keyword classification — ambiguous tasks fall back to the weak anchor and let the model pick |\n\n\n\n[5] lzt02276551/dsh-liangshen — dsh-liangshen\n# dsh-liangshen\n\nAn agent preset plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (dsh):\n**Liangshen Mode · 梁神模式** — Minimal two-tool trajectory anchoring for RL-friendly runs, with a\nWindows-capable custom `bash` tool that enforces a command timeout.\n\n## What it does\n\n- **Trajectory anchoring**: the first request (and every post-compaction request) exposes exactly the\n  Minimal tool pair — `bash` + `str_replace_editor` — so the RL trajectory stays close to the training\n  distribution. The first durable tool call unlocks the full assembled catalog at once.\n- **Epoch-aware re-anchoring**: after `compaction/end`, the session falls back to the bootstrap pair\n  until a new durable tool call exists past the boundary.\n- **Windows bash**: on `win32`, `bash` is provided by the bundled `custom-bash.mjs` (subprocess seam,\n  no PTY — the official persistent bash is linux/darwin-only). It declares `timeoutMs` to the host\n  `dsh-tool-call-timeout-policy` and races the abort signal, so a hung command **times out instead of\n  wedging the turn**. On other platforms the official persistent-shell is used.\n- **Include-based (v0.2.0+)**: instead of forking the official `standard` composition by hand, the\n  preset **includes** the installed harness's standard `agent.cordis.yml` (via\n  `@deepseek-ai/cordis-plugin-include`) and patches only the deltas (persona, `tool-bash`,\n  `agent-instructions`, `tool-skill`). Upstream standard changes follow automatically — no manual\n  diff on every dsh upgrade. The standard path is baked into the copied preset at install time (and\n  self-healed if a dsh upgrade moves the install root).\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I need an agent preset whose very first request exposes only a persistent bash plus the editor tool, then unlocks the normal Standard tool catalog from the second request onward.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2446
+ },
+ "generation": {
+  "text": "Two repositories provide agent presets that expose only `bash` and `str_replace_editor` on the first request, then unlock the full Standard catalog from the second request onward:\n\n**Jungod1121/dsh-anchored-standard**\n- **Behavior**: The first request header contains only `bash` and `read` (2 tools); from request #2 onward, the full catalog is exposed [4].\n- **Installation**: Recommended via `dsh plugin --profile web add github:Jungod1121/dsh-anchored-standard` followed by restarting DeepSeek Harness [4]. Alternatively, manually copy the preset to `$DSH_HOME/.agent-presets/anchored-standard` [4].\n- **Configuration**: To make it the default preset for new sessions, set `agent-presets: default: anchored-standard` in `$DSH_HOME/settings.yaml` [4].\n- **Trade-offs**: Provides 23 more tools compared to Minimal, but incurs an extra reasoning round for the bootstrap; task-matched trajectory anchors perform better (98/99 vs 91/92) in reference evals compared to Standard [4].\n\n**ruby1304/dsh-preset-anchored-standard**\n- **Behavior**: Anchors the session's first request on the official Minimal preset's real tool",
+  "raw_text": "Two repositories provide agent presets that expose only `bash` and `str_replace_editor` on the first request, then unlock the full Standard catalog from the second request onward:\n\n**Jungod1121/dsh-anchored-standard**\n- **Behavior**: The first request header contains only `bash` and `read` (2 tools); from request #2 onward, the full catalog is exposed [4].\n- **Installation**: Recommended via `dsh plugin --profile web add github:Jungod1121/dsh-anchored-standard` followed by restarting DeepSeek Harness [4]. Alternatively, manually copy the preset to `$DSH_HOME/.agent-presets/anchored-standard` [4].\n- **Configuration**: To make it the default preset for new sessions, set `agent-presets: default: anchored-standard` in `$DSH_HOME/settings.yaml` [4].\n- **Trade-offs**: Provides 23 more tools compared to Minimal, but incurs an extra reasoning round for the bootstrap; task-matched trajectory anchors perform better (98/99 vs 91/92) in reference evals compared to Standard [4].\n\n**ruby1304/dsh-preset-anchored-standard**\n- **Behavior**: Anchors the session's first request on the official Minimal preset's real tool",
+  "thinking": "",
+  "prompt_tokens": 2446,
+  "completion_tokens": 280,
+  "ttft_ms": 1007.79,
+  "generation_ms": 18374.75,
+  "decode_ms": 17366.97,
+  "tokens_per_sec": 16.12,
+  "tokens_per_sec_incl_prefill": 15.24,
+  "finish_reason": "length"
+ },
+ "answer": "Two repositories provide agent presets that expose only `bash` and `str_replace_editor` on the first request, then unlock the full Standard catalog from the second request onward:\n\n**Jungod1121/dsh-anchored-standard**\n- **Behavior**: The first request header contains only `bash` and `read` (2 tools); from request #2 onward, the full catalog is exposed [4].\n- **Installation**: Recommended via `dsh plugin --profile web add github:Jungod1121/dsh-anchored-standard` followed by restarting DeepSeek Harness [4]. Alternatively, manually copy the preset to `$DSH_HOME/.agent-presets/anchored-standard` [4].\n- **Configuration**: To make it the default preset for new sessions, set `agent-presets: default: anchored-standard` in `$DSH_HOME/settings.yaml` [4].\n- **Trade-offs**: Provides 23 more tools compared to Minimal, but incurs an extra reasoning round for the bootstrap; task-matched trajectory anchors perform better (98/99 vs 91/92) in reference evals compared to Standard [4].\n\n**ruby1304/dsh-preset-anchored-standard**\n- **Behavior**: Anchors the session's first request on the official Minimal preset's real tool",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "ruby1304/dsh-preset-anchored-standard",
+   "chunk_id": "md_cap512-ec035ac5e1a8c75e",
+   "heading_path": "dsh-preset-anchored-standard",
+   "url": "https://github.com/ruby1304/dsh-preset-anchored-standard/blob/HEAD/README.md#dsh-preset-anchored-standard",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "GY-Bai/dsh-anchored-subagent",
+   "chunk_id": "md_cap512-202a784d915e5986",
+   "heading_path": "dsh-anchored-subagent",
+   "url": "https://github.com/GY-Bai/dsh-anchored-subagent/blob/HEAD/README.md#dsh-anchored-subagent",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "hrhgit/dsh-agent-manager",
+   "chunk_id": "md_cap512-474e10edbbbf9b41",
+   "heading_path": "dsh-agent-manager",
+   "url": "https://github.com/hrhgit/dsh-agent-manager/blob/HEAD/README.md#dsh-agent-manager",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "Jungod1121/dsh-anchored-standard",
+   "chunk_id": "md_cap512-68067b75f134a90c",
+   "heading_path": "dsh-anchored-standard > Install > Option A — installer bundle (recommended)",
+   "url": "https://github.com/Jungod1121/dsh-anchored-standard/blob/HEAD/README.md#option-a-installer-bundle-recommended",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "lzt02276551/dsh-liangshen",
+   "chunk_id": "md_cap512-576dc13514878cef",
+   "heading_path": "dsh-liangshen",
+   "url": "https://github.com/lzt02276551/dsh-liangshen/blob/HEAD/README.md#dsh-liangshen",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "Jungod1121/dsh-anchored-standard",
+    "chunk_id": "md_cap512-68067b75f134a90c",
+    "heading_path": "dsh-anchored-standard > Install > Option A — installer bundle (recommended)",
+    "citation_status": "head_only",
+    "url": "https://github.com/Jungod1121/dsh-anchored-standard/blob/HEAD/README.md#option-a-installer-bundle-recommended"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "uncited_claims": [
+   "Two repositories provide agent presets that expose only `bash` and `str_replace_editor` on the first request, then unlock the full Standard catalog from the second request onward:",
+   "**Behavior**: The first request header contains only `bash` and `read` (2 tools);",
+   "**Trade-offs**: Provides 23 more tools compared to Minimal, but incurs an extra reasoning round for the bootstrap;",
+   "**Behavior**: Anchors the session's first request on the official Minimal preset's real tool"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "**Configuration**: To make it the default preset for new sessions, set `agent-presets: default: anchored-standard` in `$DSH_HOME/settings.yaml` [4].",
+    "identifiers": [
+     "agent-presets: default: anchored-standard"
+    ],
+    "cited_numbers": [
+     4
+    ]
+   }
+  ],
+  "n_markers": 5,
+  "n_sentences": 11,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 97.287,
+  "evidence_ms": 55.11,
+  "generation_ms": 18374.75,
+  "ttft_ms": 1007.79,
+  "end_to_end_ms": 18527.15,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:14:18Z",
+   "generation_ms": 18379.81,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:14:18Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:14:18Z"
+ }
+}

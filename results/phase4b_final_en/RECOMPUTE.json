@@ -1,0 +1,265 @@
+{
+  "phase": "4b-final-en/recompute",
+  "inputs": {
+    "table": "results/phase4b_final_en/ADJUDICATION.jsonl",
+    "records": "results/phase4b/records/",
+    "mapping": "results/phase4b_final_en/BLIND_MAPPING.json"
+  },
+  "inventory": {
+    "questions": 36,
+    "answers": 72,
+    "facts": 144,
+    "unknowns": 12
+  },
+  "summary": {
+    "v1": {
+      "macro_F_ans": 0.6551,
+      "micro_F_ans": 0.6389,
+      "facts_answered": 46,
+      "facts_required": 72,
+      "facts_in_prompt": 58,
+      "macro_F_prompt": 0.7824,
+      "unknown_required": 6,
+      "unknown_ok": 2,
+      "claim_absence": 3,
+      "truncated_answers": 12,
+      "questions_all_answered": 19,
+      "errors": {
+        "citation_not_supporting": 3,
+        "generation_error": 8,
+        "output_truncated": 1,
+        "passage_not_in_context": 7,
+        "repo_not_retrieved": 7
+      }
+    },
+    "v2": {
+      "macro_F_ans": 0.6875,
+      "micro_F_ans": 0.7083,
+      "facts_answered": 51,
+      "facts_required": 72,
+      "facts_in_prompt": 57,
+      "macro_F_prompt": 0.7708,
+      "unknown_required": 6,
+      "unknown_ok": 4,
+      "claim_absence": 2,
+      "truncated_answers": 14,
+      "questions_all_answered": 21,
+      "errors": {
+        "citation_not_supporting": 1,
+        "generation_error": 3,
+        "output_truncated": 2,
+        "passage_not_in_context": 8,
+        "repo_not_retrieved": 7
+      }
+    }
+  },
+  "by_category": {
+    "comparison": {
+      "v1": {
+        "questions": 5,
+        "facts": 20,
+        "macro_F_ans": 0.45,
+        "micro_F_ans": 0.45
+      },
+      "v2": {
+        "questions": 5,
+        "facts": 20,
+        "macro_F_ans": 0.55,
+        "micro_F_ans": 0.55
+      }
+    },
+    "discovery": {
+      "v1": {
+        "questions": 11,
+        "facts": 15,
+        "macro_F_ans": 0.5606,
+        "micro_F_ans": 0.5333
+      },
+      "v2": {
+        "questions": 11,
+        "facts": 15,
+        "macro_F_ans": 0.5455,
+        "micro_F_ans": 0.6
+      }
+    },
+    "docqa": {
+      "v1": {
+        "questions": 14,
+        "facts": 31,
+        "macro_F_ans": 0.7976,
+        "micro_F_ans": 0.8065
+      },
+      "v2": {
+        "questions": 14,
+        "facts": 31,
+        "macro_F_ans": 0.8571,
+        "micro_F_ans": 0.871
+      }
+    },
+    "partial": {
+      "v1": {
+        "questions": 6,
+        "facts": 6,
+        "macro_F_ans": 0.6667,
+        "micro_F_ans": 0.6667
+      },
+      "v2": {
+        "questions": 6,
+        "facts": 6,
+        "macro_F_ans": 0.6667,
+        "micro_F_ans": 0.6667
+      }
+    }
+  },
+  "paired": {
+    "improved": [
+      "d4b_disc_05",
+      "d4b_disc_10",
+      "d4b_docqa_01",
+      "d4b_docqa_06",
+      "d4b_docqa_07",
+      "d4b_docqa_08",
+      "d4b_cmp_03",
+      "d4b_cmp_05",
+      "d4b_part_03"
+    ],
+    "tied": [
+      "d4b_disc_01",
+      "d4b_disc_02",
+      "d4b_disc_03",
+      "d4b_disc_06",
+      "d4b_disc_07",
+      "d4b_disc_08",
+      "d4b_disc_09",
+      "d4b_disc_11",
+      "d4b_docqa_02",
+      "d4b_docqa_04",
+      "d4b_docqa_05",
+      "d4b_docqa_09",
+      "d4b_docqa_10",
+      "d4b_docqa_11",
+      "d4b_docqa_12",
+      "d4b_docqa_14",
+      "d4b_cmp_01",
+      "d4b_cmp_02",
+      "d4b_cmp_04",
+      "d4b_part_02",
+      "d4b_part_04",
+      "d4b_part_05",
+      "d4b_part_06"
+    ],
+    "regressed": [
+      "d4b_disc_04",
+      "d4b_docqa_03",
+      "d4b_docqa_13",
+      "d4b_part_01"
+    ]
+  },
+  "paired_n": {
+    "improved": 9,
+    "tied": 23,
+    "regressed": 4
+  },
+  "decision": {
+    "delta_macro_F_ans": 0.0324,
+    "category_deltas": {
+      "comparison": 0.1,
+      "discovery": -0.0151,
+      "docqa": 0.0595,
+      "partial": 0.0
+    },
+    "worst_category_delta": -0.0151,
+    "rule": "adopt v2 iff macro delta >= +0.05 and no category loses > 0.05",
+    "adopt_v2": false,
+    "recommended_arm": "v1",
+    "scope": "English dev, prompt_budget=2600, max_new_tokens=280"
+  },
+  "checks": [
+    {
+      "check": "english_questions_36",
+      "ok": true,
+      "detail": "36 rows / 36 unique"
+    },
+    {
+      "check": "two_arms_per_question",
+      "ok": true,
+      "detail": "v1 and v2 present for every question"
+    },
+    {
+      "check": "answers_72",
+      "ok": true,
+      "detail": "36 x 2 original answers"
+    },
+    {
+      "check": "no_chinese_in_scope",
+      "ok": true,
+      "detail": "English scope only; Chinese rows are outside this audit"
+    },
+    {
+      "check": "blind_72_sections",
+      "ok": true,
+      "detail": "72 A/B sections"
+    },
+    {
+      "check": "blind_docqa_04_present",
+      "ok": true,
+      "detail": "the previously missing question is covered"
+    },
+    {
+      "check": "blind_both_mappings",
+      "ok": true,
+      "detail": "{\"A=v1\": 17, \"A=v2\": 19}"
+    },
+    {
+      "check": "blind_unblind_recovers_answers",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "check": "adjudication_facts_144",
+      "ok": true,
+      "detail": "144 fact rows"
+    },
+    {
+      "check": "adjudication_unknowns_12",
+      "ok": true,
+      "detail": "12 unknown rows"
+    },
+    {
+      "check": "adjudication_unique_keys",
+      "ok": true,
+      "detail": "no duplicate rows"
+    },
+    {
+      "check": "adjudication_covers_annotations",
+      "ok": true,
+      "detail": "144 facts + 12 unknowns"
+    },
+    {
+      "check": "adjudication_sentences_traceable",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "check": "adjudication_citations_traceable",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "check": "blind_crosswalk_consistent",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "check": "per_question_matches_stored_table",
+      "ok": true,
+      "detail": "mismatch=[]"
+    },
+    {
+      "check": "summary_matches_stored_table",
+      "ok": true,
+      "detail": "macro v1/v2 = 0.6551/0.6875"
+    }
+  ],
+  "all_checks_ok": true
+}

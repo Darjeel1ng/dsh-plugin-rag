@@ -1,0 +1,510 @@
+{
+ "question_id": "q-security_privacy-005",
+ "task_type": null,
+ "subtype": null,
+ "question": "Give me a project health panel beside the chat that is incapable of writing to my ticket files - strictly read-only, and every suggested action just text I copy.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 83.668,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.766,
+    "encode_ms": 0.0,
+    "search_ms": 8.071
+   },
+   "dense": {
+    "retrieve_ms": 72.187,
+    "encode_ms": 50.33,
+    "search_ms": 21.449
+   },
+   "fusion_ms": 0.367,
+   "evidence_ms": 0.181,
+   "total_ms": 83.593
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.182051282051,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9cd6df21145d56c3",
+     "md_cap512-a7269345f71c4be3",
+     "md_cap512-23a7a3da4f90b95f"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "r48n34/dsh-side-memo",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-533f84f418250f5d",
+     "md_cap512-7c7575adf4cc6a8c"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "daha1216/dsh-retrace",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-489ab0963d2e8484"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "WLX2007/DSH-SkillsHub",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a634e92dbbb007ba"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Tieboyh/dsh-notes-markdown",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3a851dc16aca7633"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "DingTalk-Real-AI/dsh-dingtalk",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a9ea43e578ccaac6"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "thegabopacheco-sudo/dsh-plugin-ticket-inspector",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b497b809be7ee8f3"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "wyzh0117/dsh-notebook",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a3899371b8a01796"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "GooDAnDReaDY/dsh-issue-reporter",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-17e541726ee93896"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "huanlin-labs/dsh-skill-cockpit",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-675f326c699d2340",
+     "md_cap512-75dad3ea886bd42b"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-9cd6df21145d56c3",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+   "readme_path": "README.md",
+   "quote": "**How do I move dsh to a new computer?** On the old one: **Backup** → **For another computer** next to a backup. Copy that folder to the new computer, install dsh there, quit it, open `Composer Plus Rescue` in the copied folder and restore. Enter your API keys again (they stay on the old computer).\n\n**A chat does not open after a crash. Can I repair it?** **Settings → Composer Plus → Session log check → Check session logs**. A damaged chat comes back from the newest backup with **Repair from backups** (the messages after that backup are lost).\n\n**How do I reorder queued messages in dsh?** Drag the ⠿ grip on a queued message, or focus it and press `↑` / `↓`.\n\n**How do I fix a typo in a queued message?** Double-click the message in the queue, change the text and press `Enter` (`Esc` cancels). It keeps its place in the queue. You can also remove its images and files there, or add new ones.\n\n**How do I clear all unread dots of a project at once?** Sidebar → the project's **…** button → **Mark all as read**.\n\n**Can I link to one message in a long chat?** Yes: hover the message and click **🔗**. Send the link in a chat: on dsh 0.2.1 and later a click on it opens the chat at that message.\n\n**I rolled back a turn by mistake. Can I get it back?** Yes, with **Redo** above the composer, right after the rollback: it starts a new chat from just before the rollback with the same messages, and **Chat and files** also puts the files back.\n\n**Which chat changed this file?** Right sidebar → **Changes** → the file's **…** → **Chats that changed this file**. Click a row to open that chat at the request that made the change.\n\n**Can I search inside one long chat?** Yes: press `Cmd+F` on a Mac (`Ctrl+F` on Windows and Linux) in the chat. **Find in chat** highlights every match and moves between them with `Enter` and `Shift+Enter`.\n\n**How do I see only the files that one chat changed?** Right sidebar → **Changes** → **This chat**. Click **␣** to hide changes that are only whitespace.\n\n",
+   "full_chars": 1995,
+   "sent_chars": 1995,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "r48n34/dsh-side-memo",
+   "chunk_id": "md_cap512-533f84f418250f5d",
+   "heading_path": "Side Memo > What it does",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/r48n34/dsh-side-memo/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7f35df5f2be07ba810d0aa0c675674035414cde57d529e3a5a49836bb5568d64",
+   "readme_path": "README.md",
+   "quote": "## What it does\n\n- **Quick notes:** Open notes beside your chat, or in a floating drawer before a Session starts.\n- **Drag into chat:** Drag a memo from the list onto the chat box to paste its text into the message you are writing.\n- **Save a chat as a memo:** Click the chat-to-memo button in the conversation header and pick **Save whole conversation** or **Save only my prompts** from the menu to copy the visible conversation into a new memo and open it in the panel.\n- **Save a single prompt:** Hover one of your own messages and click the memo button that appears in its action row beside **copy** to save just that prompt as a new memo, without opening the header menu.\n- **Stay organized:** Search notes, add labels, filter or group by label, and pin favorites.\n- **Add images:** Paste or drag images into notes, or use the image button.\n- **Resize images:** Select an inline image for a Photoshop-style transform box, then drag a handle, nudge with the arrow keys, or reset it to its original size.\n- **Copy and transfer:** Copy notes in one click; import or export notes as Excel workbooks.\n- **Right-click actions:** Right-click a memo — or press `Shift`+`F10` — for Open, Copy, Duplicate, favorite and Delete, without leaving the list. Delete asks for a second click, like the editor.\n- **Save locally:** Notes and images stay in your browser and are available across Sessions.\n- **Stays fast:** image data is read only when the notes panel or the pre-Session drawer first opens, never at plugin startup, and off-screen memo rows skip layout and paint when the chat column resizes. A 300-memo library stays responsive even with tens of megabytes of images.\n\n",
+   "full_chars": 1670,
+   "sent_chars": 1670,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "daha1216/dsh-retrace",
+   "chunk_id": "md_cap512-489ab0963d2e8484",
+   "heading_path": "🧭 dsh-retrace > 🔄 Recent changes (0.4.50 → 0.4.83)",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/daha1216/dsh-retrace/blob/26c1b5bc83f372f60a6d17906636bde775214d2b/README.md#recent-changes-0450-0483",
+   "citation_status": "pinned_commit",
+   "commit_sha": "26c1b5bc83f372f60a6d17906636bde775214d2b",
+   "readme_sha256": "05ab13ac244832434d7fc5904205638f2a671a81f14229c5b8b81704c730c95e",
+   "readme_path": "README.md",
+   "quote": " and seeks with `loadThrough` instead of paging 50 rows at a time — the\n  old `snapshot.chat.nodes` path made every jump give up silently.\n- **0.4.61** — the plugin API is reachable only from this host's own UI. Every\n  request must come from a loopback host (a tunnel or LAN address is opt-in via\n  `DSH_RETRACE_ALLOW_REMOTE=1`), every mutating request must carry the\n  `x-retrace-client` header that only the plugin's page can set without a\n  preflight, and `git/init` now needs an explicit confirmation flag and fails\n  closed when the session's sandbox policy cannot be resolved. Read-only GETs\n  stay reachable without credentials — they expose no file contents beyond what\n  the workspace already contains.\n- **0.4.60** — rollback is a two-step operation with a server-issued ticket.\n  Preview returns a single-use `planId` bound to the session, version, scope and\n  current revision; execute refuses to run without it (`plan-required`), refuses\n  a second use (`plan-used`) and refuses a preview that a newer boundary made\n  stale (`plan-stale`). A context rollback that would have to bring back messages\n  the session no longer shows is refused (`restore-unsupported`) instead of\n  writing a marker that cannot reproduce the target surface. Every executed\n  rollback appends one line to `~/.dsh/dsh-retrace/operations.jsonl` (ids, scope\n  and per-file status only — never message text or file contents), and artifact\n  restores are serialized per workspace so two sessions cannot write the same\n  files at once.\n- **0.4.59** — snapshot writes are transactional. References to one object are\n  serialized per content address (two files with identical content used to lose\n  one of the two references), a reference write that fails drops the object it\n  just published instead of leaving an orphan, and a sweep waits for in-flight\n  snapshots so it can no longer delete a blob another session published a moment\n  ago. A boundary capture that could not be proven to belong to its version (a\n  later boundary touched the same path first) is marked racy and refused by\n  restore, rather than writing newer content over older state.\n- **0.4.58** — session-scoped artifact storage. Snapshot references and git\n",
+   "full_chars": 2212,
+   "sent_chars": 2212,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "WLX2007/DSH-SkillsHub",
+   "chunk_id": "md_cap512-a634e92dbbb007ba",
+   "heading_path": "@wulongxi/dsh-skills-hub > Usage > Installing from the market",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/WLX2007/DSH-SkillsHub/blob/HEAD/README.md#installing-from-the-market",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "013e254f0fb9c2e4d2642a07468e7830e42b3d3a82c6e02dd77752de87b538c9",
+   "readme_path": "README.md",
+   "quote": "### Installing from the market\n\nThe detail dialog carries the install action. A skill is installed **after** its body has been read, so the licence line and the file list sit on the same screen as the button. Installing asks twice: the target root (user `~/.dsh/skills`, shared by every project, or the current project's `.dsh/skills`), then a confirmation that states the licence situation at the moment of decision.\n\nThe install itself is engineered to fail cleanly:\n\n- **Staged then renamed.** Files land in a staging directory beside the target and the directory is renamed into place only when every file arrived. A failed or cancelled install leaves the previous state of the disk untouched — no half-written skill the model could later load.\n- **Collision is an error.** An existing skill with the same name is never silently replaced (the panel answers 409; updating an installed skill is M4's job).\n- **Bounded.** Per-file 2 MB, 16 MB total, 200 files, and every manifest path is validated against a strict relative-path grammar before anything is written.\n- **Provenance travels with the skill.** A `.skills-hub.json` record inside the installed directory names the market id, the source, the licence at install time and the timestamp — the anchor M4's update checks read back.\n\n**Licences are stated, never laundered.** Every result row declares its licence: declared ones show it (MIT, GPL-3.0, …); undeclared ones show *No licence declared*. In a sampled catalogue more than half of the entries declare none, and that is a fact a user needs before deciding to copy a skill to disk.\n\n### My Skills tab\n\nSkills are grouped by provenance (project, user, plugin providers, runtime registration). A skill backed by a file can be enabled or disabled — the toggle rewrites `disable-model-invocation` in its frontmatter — edited, or deleted. Skills registered by plugins at runtime have no file on disk; the panel says so once, per group, instead of decorating every row, and their enable state is stored in the panel's own configuration.\n\n",
+   "full_chars": 2045,
+   "sent_chars": 2045,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 14,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 14,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1866,
+  "prompt_tokens": 2534,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-3a851dc16aca7633",
+   "repo": "Tieboyh/dsh-notes-markdown",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a9ea43e578ccaac6",
+   "repo": "DingTalk-Real-AI/dsh-dingtalk",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b497b809be7ee8f3",
+   "repo": "thegabopacheco-sudo/dsh-plugin-ticket-inspector",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a3899371b8a01796",
+   "repo": "wyzh0117/dsh-notebook",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-17e541726ee93896",
+   "repo": "GooDAnDReaDY/dsh-issue-reporter",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-675f326c699d2340",
+   "repo": "huanlin-labs/dsh-skill-cockpit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a7269345f71c4be3",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7c7575adf4cc6a8c",
+   "repo": "r48n34/dsh-side-memo",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] furkancak1r/dsh-composer-plus — dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ\n**How do I move dsh to a new computer?** On the old one: **Backup** → **For another computer** next to a backup. Copy that folder to the new computer, install dsh there, quit it, open `Composer Plus Rescue` in the copied folder and restore. Enter your API keys again (they stay on the old computer).\n\n**A chat does not open after a crash. Can I repair it?** **Settings → Composer Plus → Session log check → Check session logs**. A damaged chat comes back from the newest backup with **Repair from backups** (the messages after that backup are lost).\n\n**How do I reorder queued messages in dsh?** Drag the ⠿ grip on a queued message, or focus it and press `↑` / `↓`.\n\n**How do I fix a typo in a queued message?** Double-click the message in the queue, change the text and press `Enter` (`Esc` cancels). It keeps its place in the queue. You can also remove its images and files there, or add new ones.\n\n**How do I clear all unread dots of a project at once?** Sidebar → the project's **…** button → **Mark all as read**.\n\n**Can I link to one message in a long chat?** Yes: hover the message and click **🔗**. Send the link in a chat: on dsh 0.2.1 and later a click on it opens the chat at that message.\n\n**I rolled back a turn by mistake. Can I get it back?** Yes, with **Redo** above the composer, right after the rollback: it starts a new chat from just before the rollback with the same messages, and **Chat and files** also puts the files back.\n\n**Which chat changed this file?** Right sidebar → **Changes** → the file's **…** → **Chats that changed this file**. Click a row to open that chat at the request that made the change.\n\n**Can I search inside one long chat?** Yes: press `Cmd+F` on a Mac (`Ctrl+F` on Windows and Linux) in the chat. **Find in chat** highlights every match and moves between them with `Enter` and `Shift+Enter`.\n\n**How do I see only the files that one chat changed?** Right sidebar → **Changes** → **This chat**. Click **␣** to hide changes that are only whitespace.\n\n\n\n[2] r48n34/dsh-side-memo — Side Memo > What it does\n## What it does\n\n- **Quick notes:** Open notes beside your chat, or in a floating drawer before a Session starts.\n- **Drag into chat:** Drag a memo from the list onto the chat box to paste its text into the message you are writing.\n- **Save a chat as a memo:** Click the chat-to-memo button in the conversation header and pick **Save whole conversation** or **Save only my prompts** from the menu to copy the visible conversation into a new memo and open it in the panel.\n- **Save a single prompt:** Hover one of your own messages and click the memo button that appears in its action row beside **copy** to save just that prompt as a new memo, without opening the header menu.\n- **Stay organized:** Search notes, add labels, filter or group by label, and pin favorites.\n- **Add images:** Paste or drag images into notes, or use the image button.\n- **Resize images:** Select an inline image for a Photoshop-style transform box, then drag a handle, nudge with the arrow keys, or reset it to its original size.\n- **Copy and transfer:** Copy notes in one click; import or export notes as Excel workbooks.\n- **Right-click actions:** Right-click a memo — or press `Shift`+`F10` — for Open, Copy, Duplicate, favorite and Delete, without leaving the list. Delete asks for a second click, like the editor.\n- **Save locally:** Notes and images stay in your browser and are available across Sessions.\n- **Stays fast:** image data is read only when the notes panel or the pre-Session drawer first opens, never at plugin startup, and off-screen memo rows skip layout and paint when the chat column resizes. A 300-memo library stays responsive even with tens of megabytes of images.\n\n\n\n[3] daha1216/dsh-retrace — 🧭 dsh-retrace > 🔄 Recent changes (0.4.50 → 0.4.83)\n and seeks with `loadThrough` instead of paging 50 rows at a time — the\n  old `snapshot.chat.nodes` path made every jump give up silently.\n- **0.4.61** — the plugin API is reachable only from this host's own UI. Every\n  request must come from a loopback host (a tunnel or LAN address is opt-in via\n  `DSH_RETRACE_ALLOW_REMOTE=1`), every mutating request must carry the\n  `x-retrace-client` header that only the plugin's page can set without a\n  preflight, and `git/init` now needs an explicit confirmation flag and fails\n  closed when the session's sandbox policy cannot be resolved. Read-only GETs\n  stay reachable without credentials — they expose no file contents beyond what\n  the workspace already contains.\n- **0.4.60** — rollback is a two-step operation with a server-issued ticket.\n  Preview returns a single-use `planId` bound to the session, version, scope and\n  current revision; execute refuses to run without it (`plan-required`), refuses\n  a second use (`plan-used`) and refuses a preview that a newer boundary made\n  stale (`plan-stale`). A context rollback that would have to bring back messages\n  the session no longer shows is refused (`restore-unsupported`) instead of\n  writing a marker that cannot reproduce the target surface. Every executed\n  rollback appends one line to `~/.dsh/dsh-retrace/operations.jsonl` (ids, scope\n  and per-file status only — never message text or file contents), and artifact\n  restores are serialized per workspace so two sessions cannot write the same\n  files at once.\n- **0.4.59** — snapshot writes are transactional. References to one object are\n  serialized per content address (two files with identical content used to lose\n  one of the two references), a reference write that fails drops the object it\n  just published instead of leaving an orphan, and a sweep waits for in-flight\n  snapshots so it can no longer delete a blob another session published a moment\n  ago. A boundary capture that could not be proven to belong to its version (a\n  later boundary touched the same path first) is marked racy and refused by\n  restore, rather than writing newer content over older state.\n- **0.4.58** — session-scoped artifact storage. Snapshot references and git\n\n\n[4] WLX2007/DSH-SkillsHub — @wulongxi/dsh-skills-hub > Usage > Installing from the market\n### Installing from the market\n\nThe detail dialog carries the install action. A skill is installed **after** its body has been read, so the licence line and the file list sit on the same screen as the button. Installing asks twice: the target root (user `~/.dsh/skills`, shared by every project, or the current project's `.dsh/skills`), then a confirmation that states the licence situation at the moment of decision.\n\nThe install itself is engineered to fail cleanly:\n\n- **Staged then renamed.** Files land in a staging directory beside the target and the directory is renamed into place only when every file arrived. A failed or cancelled install leaves the previous state of the disk untouched — no half-written skill the model could later load.\n- **Collision is an error.** An existing skill with the same name is never silently replaced (the panel answers 409; updating an installed skill is M4's job).\n- **Bounded.** Per-file 2 MB, 16 MB total, 200 files, and every manifest path is validated against a strict relative-path grammar before anything is written.\n- **Provenance travels with the skill.** A `.skills-hub.json` record inside the installed directory names the market id, the source, the licence at install time and the timestamp — the anchor M4's update checks read back.\n\n**Licences are stated, never laundered.** Every result row declares its licence: declared ones show it (MIT, GPL-3.0, …); undeclared ones show *No licence declared*. In a sampled catalogue more than half of the entries declare none, and that is a fact a user needs before deciding to copy a skill to disk.\n\n### My Skills tab\n\nSkills are grouped by provenance (project, user, plugin providers, runtime registration). A skill backed by a file can be enabled or disabled — the toggle rewrites `disable-model-invocation` in its frontmatter — edited, or deleted. Skills registered by plugins at runtime have no file on disk; the panel says so once, per group, instead of decorating every row, and their enable state is stored in the panel's own configuration.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Give me a project health panel beside the chat that is incapable of writing to my ticket files - strictly read-only, and every suggested action just text I copy.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2534
+ },
+ "generation": {
+  "text": "None of the referenced projects provide a project health panel beside the chat that is strictly read-only with no file-writing capability and where every suggested action is purely text to copy.\n\n*   **r48n34/dsh-side-memo** provides a panel beside the chat for notes, but it is explicitly capable of writing to your files: it allows dragging memos into the chat box to paste text, saving chats as memos, saving single prompts, adding images, and resizing images [2].\n*   **daha1216/dsh-retrace** involves writing to ticket files (specifically `~/.dsh/dsh-retrace/operations.jsonl` for rollback operations) and requires server-issued tickets and mutating requests with specific headers, making it neither read-only nor purely text-based for actions [3].\n*   **WLX2007/DSH-SkillsHub** manages skills via a market and file system, involving writing files to `~/.dsh/skills` or `.dsh/skills`, validating paths, and handling licenses, which contradicts the requirement for a read-only panel that does not write to ticket files [4].\n\nThe current evidence does not state whether any other plugin in the provided list offers a read-only health panel with text-only suggested actions.",
+  "raw_text": "None of the referenced projects provide a project health panel beside the chat that is strictly read-only with no file-writing capability and where every suggested action is purely text to copy.\n\n*   **r48n34/dsh-side-memo** provides a panel beside the chat for notes, but it is explicitly capable of writing to your files: it allows dragging memos into the chat box to paste text, saving chats as memos, saving single prompts, adding images, and resizing images [2].\n*   **daha1216/dsh-retrace** involves writing to ticket files (specifically `~/.dsh/dsh-retrace/operations.jsonl` for rollback operations) and requires server-issued tickets and mutating requests with specific headers, making it neither read-only nor purely text-based for actions [3].\n*   **WLX2007/DSH-SkillsHub** manages skills via a market and file system, involving writing files to `~/.dsh/skills` or `.dsh/skills`, validating paths, and handling licenses, which contradicts the requirement for a read-only panel that does not write to ticket files [4].\n\nThe current evidence does not state whether any other plugin in the provided list offers a read-only health panel with text-only suggested actions.",
+  "thinking": "",
+  "prompt_tokens": 2534,
+  "completion_tokens": 270,
+  "ttft_ms": 1228.52,
+  "generation_ms": 31689.43,
+  "decode_ms": 30460.91,
+  "tokens_per_sec": 8.86,
+  "tokens_per_sec_incl_prefill": 8.52,
+  "finish_reason": "stop"
+ },
+ "answer": "None of the referenced projects provide a project health panel beside the chat that is strictly read-only with no file-writing capability and where every suggested action is purely text to copy.\n\n*   **r48n34/dsh-side-memo** provides a panel beside the chat for notes, but it is explicitly capable of writing to your files: it allows dragging memos into the chat box to paste text, saving chats as memos, saving single prompts, adding images, and resizing images [2].\n*   **daha1216/dsh-retrace** involves writing to ticket files (specifically `~/.dsh/dsh-retrace/operations.jsonl` for rollback operations) and requires server-issued tickets and mutating requests with specific headers, making it neither read-only nor purely text-based for actions [3].\n*   **WLX2007/DSH-SkillsHub** manages skills via a market and file system, involving writing files to `~/.dsh/skills` or `.dsh/skills`, validating paths, and handling licenses, which contradicts the requirement for a read-only panel that does not write to ticket files [4].\n\nThe current evidence does not state whether any other plugin in the provided list offers a read-only health panel with text-only suggested actions.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-9cd6df21145d56c3",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "r48n34/dsh-side-memo",
+   "chunk_id": "md_cap512-533f84f418250f5d",
+   "heading_path": "Side Memo > What it does",
+   "url": "https://github.com/r48n34/dsh-side-memo/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "daha1216/dsh-retrace",
+   "chunk_id": "md_cap512-489ab0963d2e8484",
+   "heading_path": "🧭 dsh-retrace > 🔄 Recent changes (0.4.50 → 0.4.83)",
+   "url": "https://github.com/daha1216/dsh-retrace/blob/26c1b5bc83f372f60a6d17906636bde775214d2b/README.md#recent-changes-0450-0483",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "WLX2007/DSH-SkillsHub",
+   "chunk_id": "md_cap512-a634e92dbbb007ba",
+   "heading_path": "@wulongxi/dsh-skills-hub > Usage > Installing from the market",
+   "url": "https://github.com/WLX2007/DSH-SkillsHub/blob/HEAD/README.md#installing-from-the-market",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "r48n34/dsh-side-memo",
+    "chunk_id": "md_cap512-533f84f418250f5d",
+    "heading_path": "Side Memo > What it does",
+    "citation_status": "head_only",
+    "url": "https://github.com/r48n34/dsh-side-memo/blob/HEAD/README.md#what-it-does"
+   },
+   {
+    "number": 3,
+    "repo": "daha1216/dsh-retrace",
+    "chunk_id": "md_cap512-489ab0963d2e8484",
+    "heading_path": "🧭 dsh-retrace > 🔄 Recent changes (0.4.50 → 0.4.83)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/daha1216/dsh-retrace/blob/26c1b5bc83f372f60a6d17906636bde775214d2b/README.md#recent-changes-0450-0483"
+   },
+   {
+    "number": 4,
+    "repo": "WLX2007/DSH-SkillsHub",
+    "chunk_id": "md_cap512-a634e92dbbb007ba",
+    "heading_path": "@wulongxi/dsh-skills-hub > Usage > Installing from the market",
+    "citation_status": "head_only",
+    "url": "https://github.com/WLX2007/DSH-SkillsHub/blob/HEAD/README.md#installing-from-the-market"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1
+  ],
+  "uncited_claims": [
+   "None of the referenced projects provide a project health panel beside the chat that is strictly read-only with no file-writing capability and where every suggested action is purely text to copy.",
+   "The current evidence does not state whether any other plugin in the provided list offers a read-only health panel with text-only suggested actions."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [
+   {
+    "sentence": "**daha1216/dsh-retrace** involves writing to ticket files (specifically `~/.dsh/dsh-retrace/operations.jsonl` for rollback operations) and requires server-issued tickets and mutating requests with specific headers, making it neither read-on",
+    "cited_repos": [
+     "daha1216/dsh-retrace"
+    ],
+    "evidence_repos": [
+     "WLX2007/DSH-SkillsHub",
+     "daha1216/dsh-retrace",
+     "furkancak1r/dsh-composer-plus",
+     "r48n34/dsh-side-memo"
+    ]
+   }
+  ],
+  "unverified_identifiers": [
+   {
+    "sentence": "**WLX2007/DSH-SkillsHub** manages skills via a market and file system, involving writing files to `~/.dsh/skills` or `.dsh/skills`, validating paths, and handling licenses, which contradicts the requirement for a read-only panel that does n",
+    "identifiers": [
+     "WLX2007"
+    ],
+    "cited_numbers": [
+     4
+    ]
+   }
+  ],
+  "n_markers": 3,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 83.668,
+  "evidence_ms": 67.14,
+  "generation_ms": 31689.43,
+  "ttft_ms": 1228.52,
+  "end_to_end_ms": 31840.24,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:36:44Z",
+   "generation_ms": 31695.25,
+   "finish_reason": "stop",
+   "completion_tokens": 270
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:36:44Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:36:44Z"
+ }
+}

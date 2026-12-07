@@ -1,0 +1,30 @@
+{
+  "phase": "4B",
+  "model": {
+    "backend": "transformers",
+    "model": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "params_b": 4.206,
+    "dtype": "bfloat16",
+    "quantization": "none (bf16)",
+    "device": "NVIDIA GeForce RTX 5070",
+    "capability": "12.0",
+    "torch": "2.13.0+cu130",
+    "torch_cuda": "13.0",
+    "vram_free_gb_after_load": 0.0,
+    "vram_total_gb": 12.79,
+    "enable_thinking": false,
+    "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "loaded_offline": true,
+    "load_tokenizer_s": 0.46,
+    "load_model_s": 5.18,
+    "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "prompt_tokens": 3490,
+  "vram_total_gb": 12.79,
+  "peak_allocated_after_load_gb": 8.51,
+  "peak_allocated_generation_gb": 10.89,
+  "free_after_load_gb": 3.06,
+  "free_after_generation_gb": 0.0,
+  "note": "measured with the retriever fully unloaded, at the experiment's 4000-token prompt budget and max_new_tokens=400"
+}

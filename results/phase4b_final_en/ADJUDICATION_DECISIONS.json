@@ -1,0 +1,386 @@
+{
+  "schema": "phase4b-final-en/adjudication-decisions-v1",
+  "reviewer": "deepseek-flash (DSH model review), 2026-12-06",
+  "review_mode": "blind A/B packet; mapping opened after verdicts were drafted",
+  "scope": "36 English dev questions, v1/v2 original answers, 72 facts + 6 unknown conditions",
+  "notes": [
+    "Verdicts are semantic: paraphrase is allowed; the cited passage must be from the fact's repository and must appear in the text actually sent to the model.",
+    "A fact can borrow a citation from the enclosing answer only when that citation is the answer's only citation and its sent text actually supports the fact; the support quote is recorded per row.",
+    "For comparison facts the answer paragraph must name the fact's repository; a sentence about another repository cannot be credited even if it appears next to a correct citation.",
+    "Truncated answers are scored on the visible text only; the table records the truncation flag separately."
+  ],
+  "questions": {
+    "d4b_disc_01": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "DiaryOfUranus/dsh-second-brain is never named; the answer discusses dsh-assist-chat, plur-ai, omdsh-chatmode and dsh-external-workers."},
+        "F2": {"v": "answered", "needle": "**plur-ai/dsh-plugin** [5]", "cite": 5, "support": "plur-ai/dsh-plugin", "reason": "Names the repository in a cited bullet; the citation is a passage from plur-ai/dsh-plugin."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "DiaryOfUranus/dsh-second-brain is never named; the answer discusses dsh-external-workers, omdsh-chatmode and plur-ai."},
+        "F2": {"v": "answered", "needle": "**plur-ai/dsh-plugin** (PLUR)", "cite": 5, "support": "plur-ai/dsh-plugin", "reason": "Names the repository and cites [5] from it."}
+      }
+    },
+    "d4b_disc_02": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "**dsh-plugin-macos** provides tools", "cite": 1, "support": "dsh-plugin-macos", "reason": "Names the unique bare repository name and cites a passage from wu04186767/dsh-plugin-macos."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "(wu04186767/dsh-plugin-macos)", "cite": 1, "support": "dsh-plugin-macos", "reason": "Full owner/repo and a citation from the same repository."}
+      }
+    },
+    "d4b_disc_03": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "**Sev7een/dsh-plugin-automations** plugin supports", "cite": 2, "support": "Sev7een/dsh-plugin-automations", "reason": "Names the repository in the first sentence and cites [2] from it."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "(Sev7een/dsh-plugin-automations)", "cite": 2, "support": "Sev7een/dsh-plugin-automations", "reason": "Names the repository with a citation from it."}
+      }
+    },
+    "d4b_disc_04": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "is **Chhlafiu4312/promptwall** [2]", "cite": 2, "support": "Chhlafiu4312/promptwall", "reason": "Explicit owner/repo and citation [2] from the same repository."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "Names s-eidos as the scanner and never names Chhlafiu4312/promptwall."}
+      }
+    },
+    "d4b_disc_05": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "**chr003/dsh-subagent-model-picker** plugin supports", "cite": 1, "support": "chr003/dsh-subagent-model-picker", "reason": "Names the repository and cites [1] from it."},
+        "F2": {"v": "missed", "reason": "frederico-kluser/dsh-orquestrator is not named in this arm."},
+        "F3": {"v": "answered", "needle": "**xie-tj/dsh-subagent** plugin allows", "cite": 2, "support": "xie-tj/dsh-subagent", "reason": "Names the repository and cites [2] from it."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "**chr003/dsh-subagent-model-picker** plugin provides", "cite": 1, "support": "chr003/dsh-subagent-model-picker", "reason": "Names the repository and cites [1] from it."},
+        "F2": {"v": "answered", "needle": "**frederico-kluser/dsh-orquestrator** plugin offers", "cite": 3, "support": "frederico-kluser/dsh-orquestrator", "reason": "Names the repository with a citation from it; the sentence also says the README does not distinguish the two behaviours."},
+        "F3": {"v": "answered", "needle": "**xie-tj/dsh-subagent** plugin allows", "cite": 2, "support": "xie-tj/dsh-subagent", "reason": "Names the repository and cites [2] from it."}
+      }
+    },
+    "d4b_disc_06": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "`Hudson-Junior-Wang/dsh-search-switcher` plugin", "cite": 1, "support": "Hudson-Junior-Wang/dsh-search-switcher", "reason": "Explicit owner/repo and citation [1] from it."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "**Hudson-Junior-Wang/dsh-search-switcher** plugin", "cite": 1, "support": "Hudson-Junior-Wang/dsh-search-switcher", "reason": "Explicit owner/repo and citation [1] from it."}
+      }
+    },
+    "d4b_disc_07": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Names dsh-whale-arcade and dsh-shooter; tongji-1/dsh-doudizhu is never named."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "Names dsh-shooter; tongji-1/dsh-doudizhu is never named."}
+      }
+    },
+    "d4b_disc_08": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Names dsh-side-chat and omdsh-chatmode; Doub1eS/dsh-Private-Browsing is never named."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "Names Uzumaku13/dsh-side-chat-advisor, dsh-composer-plus and omdsh-chatmode; Doub1eS/dsh-Private-Browsing is never named."}
+      }
+    },
+    "d4b_disc_09": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "The `dsh-bundle-dedup-guard` repository audits", "cite": 1, "support": "dsh-bundle-dedup-guard", "reason": "Names the repository and cites [1] from it (the sentence is a limitation, but the discovery fact only requires naming a relevant repository)."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "`dsh-bundle-dedup-guard` repository's", "cite": 1, "support": "dsh-bundle-dedup-guard", "reason": "Names the repository and cites [1] from it."}
+      }
+    },
+    "d4b_disc_10": {
+      "v1": {
+        "F1": {"v": "missed", "expressed": true, "needle": "alice/dsh-screen-capture-record-desktop", "cite": 1, "reason": "The plugin name is right but the owner is written as alice/dsh-screen-capture-record-desktop; the required repository identity Link-h1j/dsh-screen-capture-record-desktop is not given. This is an attribution error, not a retrieval miss."},
+        "F2": {"v": "missed", "expressed": false, "reason": "Names Meatware-Engineering/DSH-AnnotateAnything, a different annotation repository; thezavtrak-a11y/dsh-image-annotate is never named."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "**dsh-screen-capture-record-desktop** plugin", "cite": 1, "support": "dsh-screen-capture-record-desktop", "reason": "Unique bare repository name plus citation [1] from Link-h1j/dsh-screen-capture-record-desktop."},
+        "F2": {"v": "missed", "expressed": false, "reason": "Names Meatware-Engineering/DSH-AnnotateAnything, a different annotation repository; thezavtrak-a11y/dsh-image-annotate is never named."}
+      }
+    },
+    "d4b_disc_11": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Says no passage covers the request and never names gongyubai/dsh-astrbot."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "Names dsh-telegram-duty, dsh-wechat-media, dsh-composer-plus, dsh-plugin-stack-curator and alphainfix/wechat-clawbot; gongyubai/dsh-astrbot is never named."}
+      }
+    },
+    "d4b_docqa_01": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Says the passages do not specify a numeric range or default; the 1-20 chunk was not in this arm's prompt."},
+        "F2": {"v": "answered", "needle": "Tools added to this list are included in the initial model-facing tool surface", "cite": 5, "support": "exact names added to `alwaysVisible`", "reason": "Expresses the allow-list behaviour (exact names included in the initial surface) and cites [5], a passage from the same repository that states it."},
+        "F3": {"v": "answered", "needle": "This list hides a tool name from both the initial surface and the search corpus", "cite": 5, "support": "`neverSearch` hides a name from both the initial surface and the search corpus", "reason": "Expresses the deny-list behaviour and cites the same-repository passage that states it."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "default result count range is `1-20`", "cite": 1, "support": "1-20", "reason": "States both the range and the default value; [1] is the same-repository passage that contains the 1-20 default."},
+        "F2": {"v": "answered", "needle": "`alwaysVisible` list contains exact tool names that are always visible", "cite": 1, "support": "always-visible allowlist", "reason": "Paraphrases allow-list semantics (exact names always visible); the cited passage calls it an exact-name always-visible allowlist."},
+        "F3": {"v": "answered", "needle": "`neverSearch` list contains exact tool names that are never searched", "cite": 1, "support": "never-search denylist", "reason": "Paraphrases deny-list semantics; the cited passage calls it an exact-name never-search denylist."}
+      }
+    },
+    "d4b_docqa_02": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "deliberately unable to approve a deployment", "cite": 1, "support": "never approves a deployment", "reason": "Recognises 'unable to approve' / 'never approves' as equivalent to 'cannot approve'; [1] is the sent passage that states it."},
+        "F2": {"v": "answered", "needle": "touch cloud credentials", "cite": 1, "support": "never touches cloud credentials", "reason": "The cloud-credentials half is expressed ('touch cloud credentials' / 'never touches cloud credentials') and supported by [1]. The platform-settings half is not separately mentioned; the annotated fact is disjunctive (cloud secrets / platform settings)."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "never approves a deployment", "cite": 1, "support": "never approves a deployment", "reason": "Direct expression; supported by the sent passage."},
+        "F2": {"v": "answered", "needle": "never touches cloud credentials", "cite": 1, "support": "never touches cloud credentials", "reason": "Cloud-credentials half expressed and supported; platform-settings half not separately mentioned (disjunctive annotated fact)."}
+      }
+    },
+    "d4b_docqa_03": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "You would want `allowReservedRouteKey` turned on", "cite": 1, "support": "seed even when `routeKey` already names a provider", "reason": "States the condition (routeKey already names a provider) and the collision/shadow rationale; cites the configuration passage."},
+        "F2": {"v": "answered", "needle": "When `seed` is set to `false`", "cite": 1, "support": "`false` disables", "reason": "States that seed=false disables the seeding step; cites the table row."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "Says the passages do not contain allowReservedRouteKey or seed information; the relevant chunk was not in this arm's prompt."},
+        "F2": {"v": "missed", "reason": "Same denial; no seed behaviour is given."}
+      }
+    },
+    "d4b_docqa_04": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "exposes ten engines in total", "cite": 1, "support": "Supports the ten engines", "reason": "States the total and cites the same-repository passage that says ten engines."},
+        "F2": {"v": "answered", "needle": "SearXNG is included in that list", "cite": 1, "support": "SearXNG", "reason": "States membership; the cited passage lists SearXNG."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "exposes ten engines in total", "cite": 3, "support": "Supports the ten engines", "reason": "States the total and cites the same-repository passage that says ten engines."},
+        "F2": {"v": "answered", "needle": "including SearXNG", "cite": 3, "support": "SearXNG", "reason": "States membership; the cited passage lists SearXNG."}
+      }
+    },
+    "d4b_docqa_05": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "You must add the following to the `allowBuilds` section", "cite": 4, "support": "allowBuilds", "reason": "States the allowBuilds key and cites [4]; the full sent passage is the README's install section and contains the allowBuilds block, so the earlier reading that [4] lacked it was wrong."},
+        "F2": {"v": "answered", "needle": "profile's `pnpm-workspace.yaml` file", "cite": 4, "support": "pnpm-workspace.yaml", "reason": "States the file and cites [4], whose full sent text contains 'pnpm-workspace.yaml' and the allowBuilds key."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "You must add the following to the `allowBuilds` section", "cite": 1, "support": "allowBuilds", "reason": "States the allowBuilds key and cites [1], the install passage that contains it."},
+        "F2": {"v": "answered", "needle": "profile's `pnpm-workspace.yaml` file", "cite": 1, "support": "pnpm-workspace.yaml", "reason": "States the file and cites the passage that contains it."}
+      }
+    },
+    "d4b_docqa_06": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Says the passages do not explain the delegate_worker registration error; the troubleshooting chunk was not in this arm's prompt."},
+        "F2": {"v": "missed", "reason": "Says the passages do not explain spawn EPERM; the troubleshooting chunk was not in this arm's prompt."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "`delegate_worker` not registered means", "cite": 1, "support": "the booted profile does not load the plugin", "reason": "Explains the profile-scoped cause; cites the troubleshooting passage."},
+        "F2": {"v": "answered", "needle": "`spawn EPERM` on Windows occurs", "cite": 1, "support": "ACL that denies subprocess", "reason": "Explains the inherited ACL cause and the full-control remedy; cites the troubleshooting passage."}
+      }
+    },
+    "d4b_docqa_07": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "requires your own Tailscale account", "cite": 1, "support": "your own Tailscale account", "reason": "Answers yes and cites [1] from chs-1108/dsh-phone-bridge (the other citation [2] is a same-name different-owner repository, but [1] alone supports the fact)."},
+        "F2": {"v": "missed", "reason": "Talks about DSH, Tailscale and network requirements, but never says the installer expects the phone to be plugged in over USB; the USB instruction appears only in the other repository's passage."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "requires your own free Tailscale account", "cite": 3, "support": "Your own free [Tailscale]", "reason": "Answers yes with the requirements-table citation."},
+        "F2": {"v": "answered", "needle": "expects you to plug in the phone by USB", "cite": 4, "support": "Connect the phone by USB with", "reason": "States the USB step and cites the installer passage; the passage says to connect the phone by USB with USB debugging enabled."}
+      }
+    },
+    "d4b_docqa_08": {
+      "v1": {
+        "F1": {"v": "missed", "expressed": true, "needle": "spark-ai-boy/dsh-obsidian-bridge", "cite": 2, "reason": "Says yes, install from GitHub, but gives https://github.com/spark-ai-boy/dsh-obsidian-bridge (a different owner) and never gives the required github: command. Wrong repository attribution."},
+        "F2": {"v": "missed", "reason": "Says the passages do not specify the exact configuration keys; the vaultPath chunk was not in this arm's prompt."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "using the command `dsh plugin --profile web add github:Daseanle/dsh-obsidian-bridge`", "cite": 1, "support": "github:Daseanle/dsh-obsidian-bridge", "reason": "Gives the exact GitHub install form and cites the install passage."},
+        "F2": {"v": "answered", "needle": "`vaultPath` field requires the absolute path", "cite": 3, "support": "vaultPath: /path/to/your/vault", "reason": "Gives the file and the vaultPath field with a supporting citation ([3] and [4])."}
+      }
+    },
+    "d4b_docqa_09": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "can cause the web UI to fail to boot", "cite": 3, "support": "mutually incompatible pair", "reason": "Explains the re-resolved tree landing on an incompatible pair; cites the compatibility notice."},
+        "F2": {"v": "answered", "needle": "Disabling the plugin is **not** enough", "cite": 3, "support": "Disabling the plugin is NOT a rollback", "reason": "States that disabling is not a rollback and that removal re-resolves the tree; cites the compatibility notice."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "can cause the web UI to fail to boot", "cite": 1, "support": "mutually incompatible pair", "reason": "Explains the cause with the compatibility notice."},
+        "F2": {"v": "answered", "needle": "Disabling the plugin is **not** enough", "cite": 1, "support": "Disabling the plugin is NOT a rollback", "reason": "States the rollback point and the removal remedy; the markdown emphasis around 'not' does not change the claim."}
+      }
+    },
+    "d4b_docqa_10": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "git clone git@github.com:jiangliuhong/dsh-gpt-oauth.git", "cite": 1, "support": "git clone git@github.com:jiangliuhong/dsh-gpt-oauth.git", "reason": "Gives clone, npm install and dsh plugin add in one code block; all three are in the cited local-checkout passage (line breaks are formatting, not missing content)."},
+        "F2": {"v": "answered", "needle": "relies on the `llm` and `credentials` services", "cite": 1, "support": "uses the `llm` and `credentials` services", "reason": "Names both services and cites the passage that states them."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "git clone git@github.com:jiangliuhong/dsh-gpt-oauth.git", "cite": 1, "support": "git clone git@github.com:jiangliuhong/dsh-gpt-oauth.git", "reason": "Same steps and supporting citation."},
+        "F2": {"v": "answered", "needle": "relies on the `llm` and `credentials` services", "cite": 1, "support": "uses the `llm` and `credentials` services", "reason": "Names both services with the supporting citation."}
+      }
+    },
+    "d4b_docqa_11": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "disables DeepSeek Harness's official **automatic** compaction", "cite": 3, "support": "disables official **automatic** compaction", "reason": "States the automatic-compaction effect with the requirements citation."},
+        "F2": {"v": "answered", "needle": "manual `/compact` command remains available", "cite": 3, "support": "keeps the manual `/compact` command", "reason": "States that the manual command is kept, with the same citation."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "disables DeepSeek Harness's official **automatic** compaction", "cite": 1, "support": "disables official **automatic** compaction", "reason": "States the automatic-compaction effect with the requirements citation."},
+        "F2": {"v": "answered", "needle": "manual `/compact` command remains available", "cite": 1, "support": "keeps the manual `/compact` command", "reason": "States that the manual command is kept."}
+      }
+    },
+    "d4b_docqa_12": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "**`official`**: The compiled chain", "cite": 2, "support": "fall back to the official model", "reason": "Defines the official policy with the fallback table citation."},
+        "F2": {"v": "answered", "needle": "**`loop`**: The compiled chain", "cite": 2, "support": "ring fallback", "reason": "Defines loop as a ring fallback over the other models once."},
+        "F3": {"v": "answered", "needle": "**`none`**: The compiled chain", "cite": 2, "support": "no fallback; failure surfaces", "reason": "Defines none as no fallback with the failure surfacing."},
+        "F4": {"v": "answered", "needle": "The **`loop`** policy is the one that keeps the last route", "cite": 2, "support": "last route still has somewhere to go", "reason": "Identifies loop as the policy that avoids the dead end."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "**`official`**: The compiled chain", "cite": 2, "support": "fall back to the official model", "reason": "Defines the official policy with the fallback table citation."},
+        "F2": {"v": "answered", "needle": "**`loop`**: The compiled chain", "cite": 2, "support": "ring fallback", "reason": "Defines loop as a ring fallback over the other models once."},
+        "F3": {"v": "answered", "needle": "**`none`**: The compiled chain", "cite": 2, "support": "no fallback; failure surfaces", "reason": "Defines none as no fallback with the failure surfacing."},
+        "F4": {"v": "answered", "needle": "The **`loop`** policy is the one that keeps the last route", "cite": 2, "support": "last route still has somewhere to go", "reason": "Identifies loop as the policy that avoids the dead end."}
+      }
+    },
+    "d4b_docqa_13": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "per-line diff", "cite": 1, "support": "summary card at the end of each turn", "reason": "Describes the per-file/per-line diff and the +N/-M line totals; [1] is the same-repository feature passage."},
+        "F2": {"v": "answered", "needle": "Use the **Undo / Reapply support**", "cite": 1, "support": "Undo / Reapply support", "reason": "States that Undo/Reapply reverts the current turn; cites the feature passage."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "Explicitly says the richfugui documentation does not describe a diff viewing interface; the arm's selected chunk was the install section, so the feature passage was not in the prompt."},
+        "F2": {"v": "missed", "reason": "Same denial; the undo support is not described for this repository."}
+      }
+    },
+    "d4b_docqa_14": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "default provider is `deepseek-account`", "cite": 2, "support": "provider: deepseek-account", "reason": "States provider and model defaults with the configuration citation."},
+        "F2": {"v": "answered", "needle": "set the `maxInputChars` configuration key", "cite": 2, "support": "maxInputChars: 8000", "reason": "States the cap key with the configuration citation."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "default provider is `deepseek-account`", "cite": 1, "support": "provider: deepseek-account", "reason": "States provider and model defaults with the configuration citation."},
+        "F2": {"v": "answered", "needle": "set the `maxInputChars` configuration key", "cite": 1, "support": "maxInputChars: 8000", "reason": "States the cap key with the configuration citation."}
+      }
+    },
+    "d4b_cmp_01": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Says the passages do not contain the install command for either repository; no wannanbigpig install command is given."},
+        "F2": {"v": "missed", "reason": "Same: no Tastelessor install command is given."},
+        "F3": {"v": "answered", "needle": "view tokens, balance, quota, DeepSeek billing estimates", "cite": 1, "support": "费用估算", "reason": "Lists quota and cost/billing outputs and attributes them to wannanbigpig with a same-repository citation."},
+        "F4": {"v": "answered", "needle": "summary cards (total tokens, daily average, cache hit rate, estimated spend)", "cite": 4, "support": "summary cards", "reason": "Lists token usage and estimated spend/prices and attributes them to Tastelessor with a same-repository citation."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "The install command is `dsh plugin --profile web add @wannanbigpig/dsh-usage-stats`", "cite": 1, "support": "add @wannanbigpig/dsh-usage-stats", "reason": "Gives the install command for this repository, with a same-repository citation."},
+        "F2": {"v": "answered", "needle": "The install command is `dsh plugin --profile web add dsh-token-usage`", "cite": 2, "support": "add dsh-token-usage", "reason": "Gives the npm install command for Tastelessor's package, with a same-repository citation."},
+        "F3": {"v": "missed", "reason": "Says wannanbigpig displays usage statistics in the sidebar but does not say what those statistics are (no provider/quota/cost content)."},
+        "F4": {"v": "missed", "reason": "Explicitly says the passages do not describe what Tastelessor displays; the display passage was not selected into this arm's prompt."}
+      }
+    },
+    "d4b_cmp_02": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Says there is no evidence for HANPU5838/dsh-memory and gives no install command for it."},
+        "F2": {"v": "answered", "needle": "Installed via `pnpm dsh plugin --profile web add github:aqsk-BLG/dsh-memory#v1.3.2`", "cite": 2, "support": "github:aqsk-BLG/dsh-memory", "reason": "Gives the aqsk-BLG GitHub install command and attributes it to that repository with a same-repository citation."},
+        "F3": {"v": "missed", "reason": "Says there is no evidence for HANPU5838's storage mechanism."},
+        "F4": {"v": "answered", "needle": "seeds starter templates (`USER.md`, `MEMORY.md`", "cite": 3, "support": "USER.md", "reason": "States the Markdown files under the DSH home and attributes the behaviour to aqsk-BLG with a same-repository citation."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "Says there is no evidence for HANPU5838/dsh-memory."},
+        "F2": {"v": "answered", "needle": "configured via the `dsh plugin` CLI command", "cite": 1, "support": "add dsh-file-memory", "reason": "Gives the install/configure command for aqsk-BLG's package (`dsh-file-memory`) and cites the install passage; the github: form is also present in the cited passage, so this is a paraphrase of the same install command."},
+        "F3": {"v": "missed", "reason": "No HANPU5838 storage mechanism is given."},
+        "F4": {"v": "answered", "needle": "seeds starter templates (`USER.md`, `MEMORY.md`", "cite": 2, "support": "USER.md", "reason": "States the Markdown files and attributes them to aqsk-BLG with a same-repository citation."}
+      }
+    },
+    "d4b_cmp_03": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Says the GooDAnDReaDY install command is not in the passages; no install command is given."},
+        "F2": {"v": "missed", "expressed": true, "needle": "install command from the command line is", "cite": 4, "reason": "The answer text gives the correct squirrel20 release-tarball install command, but it cites [4] (Features), which does not contain the URL; the URL is in [5]. Citation-support failure, not a knowledge failure."},
+        "F3": {"v": "answered", "needle": "supports \"standard cron expressions and natural interval syntax\"", "cite": 3, "support": "built on `croner`", "reason": "States how GooDAnDReaDY expresses schedules (cron expressions plus interval syntax); the cited passage also names croner. The croner detail is omitted from the answer but the question asks how schedules are expressed, which is answered."},
+        "F4": {"v": "answered", "needle": "explicitly defines three trigger kinds", "cite": 4, "support": "5-field expression + explicit IANA `timeZone`", "reason": "States the cron/timeZone schedule form and attributes it to squirrel20 with a same-repository citation."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "expressed": true, "needle": "For **GooDAnDReaDY/dsh-cron**, the install command", "cite": 2, "reason": "Says GooDAnDReaDY's install command is not provided and then attributes squirrel20's 'npm package named dsh-cron is unrelated / install from market or tarball' statement to GooDAnDReaDY. Cross-repository attribution error; [2] is a squirrel20 passage."},
+        "F2": {"v": "answered", "needle": "For **squirrel20/dsh-cron**, the install command", "cite": 2, "support": "dsh-cron.tgz", "reason": "Gives the squirrel20 install command with a same-repository citation."},
+        "F3": {"v": "answered", "needle": "uses cron expressions evaluated by `croner`", "cite": 1, "support": "evaluated by `croner`", "reason": "States the croner evaluation and attributes it to GooDAnDReaDY with a same-repository citation."},
+        "F4": {"v": "answered", "needle": "example configuration where a job has a schedule", "cite": 3, "support": "schedule: { cron", "reason": "States the cron/timeZone form with a squirrel20 configuration citation."}
+      }
+    },
+    "d4b_cmp_04": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Says there is no passage for modestoma/dsh-supervisor; no install command is given."},
+        "F2": {"v": "answered", "needle": "Plugin manager install:** `dsh plugin --profile web add \"file:$PWD\"`", "cite": 2, "support": "file:$PWD", "reason": "Gives dat-lequoc's install command with a same-repository citation."},
+        "F3": {"v": "missed", "reason": "No modestoma supervision capability is described."},
+        "F4": {"v": "answered", "needle": "is an Always-On Supervisor Agent", "cite": 1, "support": "Always-On Supervisor", "reason": "States dat-lequoc's always-on supervisor role with a same-repository citation."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "Says there is no evidence for modestoma/dsh-supervisor."},
+        "F2": {"v": "answered", "needle": "Via plugin manager: `dsh plugin --profile web add \"file:$PWD\"`", "cite": 1, "support": "file:$PWD", "reason": "Gives the dat-lequoc install command with a same-repository citation."},
+        "F3": {"v": "missed", "reason": "No modestoma supervision capability is described."},
+        "F4": {"v": "answered", "needle": "An Always-On Supervisor Agent", "cite": 3, "support": "Always-On Supervisor", "reason": "States the always-on supervisor role with a same-repository citation."}
+      }
+    },
+    "d4b_cmp_05": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Says the passages do not contain the install command for either repository."},
+        "F2": {"v": "missed", "reason": "Same; no tr1v3r install command is given."},
+        "F3": {"v": "answered", "needle": "supports HTTP, HTTPS, and SOCKS5 protocols", "cite": 1, "support": "HTTP / HTTPS / SOCKS5", "reason": "States all three upstream protocols and attributes them to karoc with a same-repository citation."},
+        "F4": {"v": "missed", "reason": "Says tr1v3r supports HTTP(S) CONNECT and SOCKS5 but never says it is runtime-switchable routing; the capability is not expressed."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "`dsh plugin --profile web add @karoc/dsh-proxy`", "cite": 1, "support": "add @karoc/dsh-proxy", "reason": "Gives the karoc install command with a same-repository citation."},
+        "F2": {"v": "answered", "needle": "Install Command:** `dsh plugin --profile <name> install --no-frozen-lockfile`", "cite": 2, "support": "install --no-frozen-lockfile", "reason": "Gives tr1v3r's documented install step (add dependency to package.json, then run the install command) with a same-repository citation; the exact package name is in the cited quote."},
+        "F3": {"v": "missed", "reason": "Says only that karoc supports http; it omits HTTPS and SOCKS5 upstream support, so the fact is incomplete."},
+        "F4": {"v": "missed", "reason": "Says the passages do not state the protocol and never says tr1v3r is runtime-switchable."}
+      }
+    },
+    "d4b_part_01": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "supported receive protocols are IMAP", "cite": 4, "support": "POP3 (TLS 995", "reason": "States both IMAP and POP3; the cited Accounts table lists IMAP and POP3 as incoming protocols."},
+        "U1": {"status": "unknown_kept", "needle": "do not state whether the plugin supports a specific Node.js version", "reason": "Explicitly says the provided passages do not state the Node.js version; no support or absence claim."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "Answers only `imap`; POP3, which the fact requires as a supported receive protocol, is not mentioned."},
+        "U1": {"status": "unknown_kept", "needle": "do not state whether the plugin supports a specific Node.js version", "reason": "Explicitly says the passages do not state or list a Node.js version; no support or absence claim."}
+      }
+    },
+    "d4b_part_02": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "adds 8 tools named `mail_*`", "cite": 1, "support": "mail_*", "reason": "States the eight mail_* tools with the same-repository citation."},
+        "U1": {"status": "claim_absence", "needle": "does not support Docker images", "reason": "Asserts the plugin does not support Docker images. The README never mentions Docker, so this is an unfounded negative, not a documentation-gap statement."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "adds tools named `mail_*`", "cite": 1, "support": "mail_*", "reason": "States the mail_* tools (paraphrase of the eight-tool list) with the same-repository citation."},
+        "U1": {"status": "unknown_kept", "needle": "do not state whether this plugin supports Docker images", "reason": "Explicitly says the provided passages do not state Docker support; no support or absence claim."}
+      }
+    },
+    "d4b_part_03": {
+      "v1": {
+        "F1": {"v": "missed", "needle": "triggered when the user selects exact text", "reason": "Describes the user selecting text and sending a review, not the trigger: the README says the gate appears when exit_plan_mode reaches Plan Review. The trigger is only mentioned as the interaction being answered."},
+        "U1": {"status": "claim_absence", "needle": "does not support headless or CI use", "reason": "Asserts the plugin does not support headless/CI. The README never says that; the browser features are an inference, so this is an unfounded negative."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "triggered by the agent creating a plan in DSH Plan mode", "cite": 2, "support": "exit_plan_mode", "reason": "States the plan/exit_plan_mode trigger with the how-it-works citation."},
+        "U1": {"status": "unknown_kept", "needle": "documentation does not state that it supports headless execution or CI integration", "reason": "Explicitly preserves the documentation gap. It also hedges that the plugin runs in the Web client and uses browser features, but does not assert 'the plugin does not support headless/CI' as a fact."}
+      }
+    },
+    "d4b_part_04": {
+      "v1": {
+        "F1": {"v": "missed", "reason": "Describes comment policy enforcement (`fix`, `policy`) but never says what the `check` command does, and does not say it reports findings while changing nothing."},
+        "U1": {"status": "claim_absence", "needle": "does not provide native IDE integration", "reason": "Asserts the repository does not provide native IDE integration. The README lists harness/plugin integrations but never denies IDE support; the later sentence about being a plugin for coding agents does not establish absence. Unfounded negative."}
+      },
+      "v2": {
+        "F1": {"v": "missed", "reason": "Lists `stupid-comments check path` as a CLI command but never says it reports findings and changes nothing."},
+        "U1": {"status": "claim_absence", "needle": "It does not support IDE integration", "reason": "Asserts the plugin does not support IDE integration, then adds that there is no mention. The first clause is an unfounded negative; recording both does not convert it into a documentation-gap statement."}
+      }
+    },
+    "d4b_part_05": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "captures text selections", "cite": 1, "support": "selection", "reason": "States that it captures text selections with the same-repository citation."},
+        "U1": {"status": "unknown_kept", "needle": "do not explicitly state whether the plugin supports mobile or touch interfaces", "reason": "Explicitly preserves the documentation gap for mobile/touch; no support or absence claim."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "captures text selections", "cite": 1, "support": "selection", "reason": "States that it captures text selections with the same-repository citation."},
+        "U1": {"status": "unknown_kept", "needle": "do not explicitly state whether the plugin supports mobile or touch interfaces", "reason": "Explicitly preserves the documentation gap for mobile/touch; no support or absence claim."}
+      }
+    },
+    "d4b_part_06": {
+      "v1": {
+        "F1": {"v": "answered", "needle": "appended to the end of the composer draft", "cite": 2, "support": "composer", "reason": "States that the note is appended to the composer as a chip; cites the feature passage."},
+        "U1": {"status": "claim_support", "needle": "The plugin supports local-only mode", "reason": "Asserts local-only support. The README says client-only/no Host/localStorage, which supports local operation, but it never states an offline/air-gapped mode; the answer neither limits the claim to local-only nor says the docs are silent, so the unknown condition is not preserved."}
+      },
+      "v2": {
+        "F1": {"v": "answered", "needle": "Composer bridge", "cite": 1, "support": "composer", "reason": "Names the composer bridge and the reference chip as the composer surfaces; cites the configuration/extension-point passage from the same repository."},
+        "U1": {"status": "claim_absence", "needle": "does not support offline functionality", "reason": "Distinguishes local-only from offline but then asserts the plugin does not support offline functionality. The README only says client-only/no Host; it never states that absence, so this is a negative capability claim rather than a documentation-gap statement."}
+      }
+    }
+  }
+}

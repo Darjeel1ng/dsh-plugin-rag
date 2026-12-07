@@ -1,0 +1,524 @@
+{
+ "question_id": "q-troubleshooting-009",
+ "task_type": null,
+ "subtype": null,
+ "question": "I'd like the assistant to drop a horizontally scrollable strip of openly licensed pictures into its reply, and to have a vision model screen each candidate for relevance and safety before it is shown.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 91.802,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.166,
+    "encode_ms": 0.0,
+    "search_ms": 9.077
+   },
+   "dense": {
+    "retrieve_ms": 79.111,
+    "encode_ms": 57.467,
+    "search_ms": 21.001
+   },
+   "fusion_ms": 0.384,
+   "evidence_ms": 0.198,
+   "total_ms": 91.712
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "TomaxWade/dsh-gallery",
+    "rrf_score": 0.176363636364,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d3f695ed09a1ecc6",
+     "md_cap512-2df52b18bdd4fa61",
+     "md_cap512-423a5f2d9dd01f3d"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "limccn/deepseek-vl-support",
+    "rrf_score": 0.135854341737,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-97bb2f9064579399",
+     "md_cap512-03d5e82363f1bcf9"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "StarsHarryZhu/dsh-assistant",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-69f2915f228d35fb",
+     "md_cap512-ce286268b3741adf"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "quberi/dsh-quberi",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-956da42088257a51",
+     "md_cap512-48763887b9dd162a",
+     "md_cap512-b8c9294a86a1a065"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "soffits/dsh-fallback-models",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-48103dfdea367aeb"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "ewoowe/dsh-session-messages-plugin",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3c64b2e42a9c96ae",
+     "md_cap512-310e2a9c076a7b43",
+     "md_cap512-498f0bc84127b426"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "smwyylc/dsh-browser-tab",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-93943d98820ec8c7",
+     "md_cap512-09994e042012e150",
+     "md_cap512-07405224e453a2c6"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "CZX2244/dsh-bilibili",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-564d3c8e93f98ab0",
+     "md_cap512-5da4e719e912bceb",
+     "md_cap512-5316ec3156145943"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "ethanweave/dsh-vision-better",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6f80d8a9fe1b91bd"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "BlockRunAI/dsh-clawrouter",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5ac61c7e56d14cdd"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "TomaxWade/dsh-gallery",
+   "chunk_id": "md_cap512-d3f695ed09a1ecc6",
+   "heading_path": "dsh-gallery",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/TomaxWade/dsh-gallery/blob/HEAD/README.md#dsh-gallery",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "be2a129b58ed13e2ccb35d54fade2493039ffb129c38e4fb52c199f152f621a2",
+   "readme_path": "README.md",
+   "quote": "# dsh-gallery\n\n> 🌏 简体中文说明见 [README.zh.md](README.zh.md)\n\nA **visual output channel plugin** for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH): lets the agent insert a **horizontally scrollable multi-image card** into its reply. Images come from CC-licensed gallery search and are curated by a configurable vision model (default: Zhipu GLM-4.6V-Flash) for relevance and safety.\n\nIn one line: **give the DSH whale eyes, then show you what it saw.**\n\n## Side-by-side\n\n| Doubao (official chat UI) | dsh-gallery (this plugin) |\n| --- | --- |\n|  |  |\n\n### Concept illustration: mechanical transmission structures\n\n| Doubao (official chat UI) | dsh-gallery (this plugin) |\n| --- | --- |\n|  |  |\n\n_The plugin assembles searched images into a titled card — here covering common mechanical transmission structures._\n\n",
+   "full_chars": 835,
+   "sent_chars": 835,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "limccn/deepseek-vl-support",
+   "chunk_id": "md_cap512-97bb2f9064579399",
+   "heading_path": "deepseek-vl-support",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/limccn/deepseek-vl-support/blob/HEAD/README.md#deepseek-vl-support",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2793ac1f9a424e3453340c282d7e7f3fbbaa602342bb197a6a2604d3596e1849",
+   "readme_path": "README.md",
+   "quote": "# deepseek-vl-support\n\n> **中文说明** → [docs/README.zh-CN.md](./docs/README.zh-CN.md)\n\n## What this does\n\nSome AI models (like DeepSeek) can read your files, but they **cannot see pictures**.\nScreenshots of errors, UI mockups, charts — invisible to them.\n\nThis small tool gives them \"eyes\". Once installed, whenever the model tries to read a\npicture, the tool sends it to a vision service of your choice (Moonshot, OpenRouter,\nSiliconFlow, Ollama …), receives a detailed text description, and hands it to the model —\nas if the model could see the picture.\n\n```\nModel reads screenshot.png\n  → the tool intercepts the read\n  → picture → vision service → detailed text description comes back\n  → the model receives: \"[Vision of screenshot.png]: <description>\"\n  → the model answers from the description\n```\n\nNo model settings to change, no config files to write — it works automatically after a\none-time setup. One command to install, one command to remove. MIT licensed.\n\n## Who this is for\n\nYou use a text-only model (such as DeepSeek) in **any AI coding agent or IDE** and want it\nto understand pictures: error screenshots, UI mockups, charts, photos of notes. Pick your\ntool in the [install wizard](#quick-install-wizard) below — there is a one-command install\nfor every supported agent, including Claude Code, Codex, Cursor, GitHub Copilot, VS Code,\nOpenCode, Trae, Qwen Code, and 14 more.\n\n",
+   "full_chars": 1390,
+   "sent_chars": 1390,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "StarsHarryZhu/dsh-assistant",
+   "chunk_id": "md_cap512-69f2915f228d35fb",
+   "heading_path": "dsh-assistant > What you get",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/StarsHarryZhu/dsh-assistant/blob/HEAD/README.md#what-you-get",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "004cb1734e9906651dbe6b5d56010d52664e0acbf38839458ed46bcf3f456157",
+   "readme_path": "README.md",
+   "quote": "## What you get\n\n- A sidebar row that opens the last assistant's conversation; the conversation title switches between assistants or creates one (name, form of address, workspace).\n- One long-running conversation per assistant, with automatic compaction.\n- Model and reasoning effort per conversation, and a multi-select list of worker models.\n- Records as plain files in the workspace: schedule (`ddl.md`), lists, memos, logs, profile, persona, projects. Passwords, card numbers, and ID numbers are never recorded.\n- A schedule with reminders and a `/ddl` week view, a daily brief every morning, and a watchdog.\n- A heartbeat instead of automation tasks: the assistant wakes on its own every hour, and to the minute for what is due, and it can set its own wake-ups. Whether a heartbeat with nothing due calls the model is a setting.\n- Quiet hours, daily and temporary. Reminders inside them move to the evening before or the next morning; other WeChat messages wait for their end. The assistant changes them only when you ask.\n- Your own time zone in the profile, worked out from where you say you are and from your schedule, never from the device.\n- A balance reminder for the DeepSeek account, with configurable wording.\n- WeChat through `im-robot`: scan to bind, and the assistant introduces itself; then chat from WeChat in the same conversation. The assistant decides for each reply whether it also goes to WeChat, so what you need to see reaches you there wherever you last wrote. Images, files, voice, and video you send are shown in the conversation and saved in the workspace's `IM/WeChat/` for 30 days (adjustable; 0 keeps them); the assistant copies a file out before working on it. Replies are text split into short messages; the assistant can also send pictures, videos, and files from its workspace, which show in WeChat as pictures, videos (MP4 and MOV), or files to open.\n- Tool isolation in both directions.\n\n",
+   "full_chars": 1927,
+   "sent_chars": 1927,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "quberi/dsh-quberi",
+   "chunk_id": "md_cap512-956da42088257a51",
+   "heading_path": "dsh-quberi > Finding pictures",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/quberi/dsh-quberi/blob/HEAD/README.md#finding-pictures",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4952ea5587ce8b4b8123d46681159048faa9d1436a551c7ca942be718f8ec79b",
+   "readme_path": "README.md",
+   "quote": "## Finding pictures\n`quberi_search_images` finds pictures from a description (\"a red bracket with two\nholes\") in the documents you can read, closest first, optionally in one named space.\nHarness cannot show a picture a tool returns, but it does show a Markdown image\nin the model's reply, so each result carries a link to a small preview (a JPEG of\nat most 320 px) and the model is asked to paste it into its answer exactly as\ngiven. Three things follow from that:\n- The link is short-lived (about ten minutes) and names one picture for you. It\n  works without a sign-in header, so anyone who has the link can open that one\n  small preview until it expires. It stops working at once if you revoke this\n  tool in Quberi, lose access to the space, or the picture is deleted or archived.\n- The model has to copy the link without changing it. That is a request, not a\n  guarantee: a model can drop or alter it, and then no preview appears. Ask again.\n- The plugin only passes on links that point at your Quberi address, so a reply\n  cannot send the chat window to some other site.\nThe search runs the same space isolation as text search, and each use is recorded\nin the audit log (the pictures returned, never your description). It needs a\nQuberi server with picture search; an older one says so.\n\n",
+   "full_chars": 1294,
+   "sent_chars": 1294,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "soffits/dsh-fallback-models",
+   "chunk_id": "md_cap512-48103dfdea367aeb",
+   "heading_path": "dsh-fallback-models > Configuration > Refused answers",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/soffits/dsh-fallback-models/blob/HEAD/README.md#refused-answers",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6be89809f353e804cbec94c8890357bc0e423097c9796ee57720c60bc4fa65fe",
+   "readme_path": "README.md",
+   "quote": "### Refused answers\n\nA refusal arrives as an ordinary successful reply, so DSH reports no failure for it. The plugin watches each conversation request's stream and, when the reply finishes, treats it as a `REFUSAL` failure only if all of these hold:\n\n- one of `refusalPatterns` matches within the first 160 characters, and not right after a quotation mark. The built-in list covers filter notices (\"This request was blocked by ... filters\") and the usual opening refusals (\"I can't help with that\", \"I'm not able to assist\", \"I won't help with\", 我不能协助, 我无法帮助 and similar);\n- the reply is at most `refusalMaxLength` characters and calls no tools;\n- no tool call succeeded since your last message;\n- the chain still has an untried, usable model.\n\nThen DSH records the reply as a failed attempt, which is kept in the session log but is not shown as the answer and is not sent to any model, and the switch works as it does for an error. The refused text can flash briefly while it streams. When none of these hold, the reply stays the answer, and when every model refuses, the last refusal is the answer. A reply that only quotes or discusses a refusal, or a long answer that happens to say \"I can't help with that part\", is left alone. Remove `REFUSAL` from `codes` to keep refusals as answers.\n\nAn adapter that knows a reply was refused can also end the request with a failure of code `REFUSAL` itself; [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) does that for Claude Code with `refusalAsFailure: true`, including a reply a safety classifier stopped. Such a failure switches like any other code in `codes`: the patterns, the length limit and the tool-call rule above do not apply, since nothing has to be guessed.\n\nThis plugin sees only failures reported by the model request. When DSH hits an error while it prepares a request (a model id that does not exist, or a missing API key), nothing is sent, the turn ends, and fallback does not happen.\n\n",
+   "full_chars": 1965,
+   "sent_chars": 1965,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1783,
+  "prompt_tokens": 2430,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-3c64b2e42a9c96ae",
+   "repo": "ewoowe/dsh-session-messages-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-93943d98820ec8c7",
+   "repo": "smwyylc/dsh-browser-tab",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-564d3c8e93f98ab0",
+   "repo": "CZX2244/dsh-bilibili",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6f80d8a9fe1b91bd",
+   "repo": "ethanweave/dsh-vision-better",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5ac61c7e56d14cdd",
+   "repo": "BlockRunAI/dsh-clawrouter",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2df52b18bdd4fa61",
+   "repo": "TomaxWade/dsh-gallery",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-03d5e82363f1bcf9",
+   "repo": "limccn/deepseek-vl-support",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] TomaxWade/dsh-gallery — dsh-gallery\n# dsh-gallery\n\n> 🌏 简体中文说明见 [README.zh.md](README.zh.md)\n\nA **visual output channel plugin** for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH): lets the agent insert a **horizontally scrollable multi-image card** into its reply. Images come from CC-licensed gallery search and are curated by a configurable vision model (default: Zhipu GLM-4.6V-Flash) for relevance and safety.\n\nIn one line: **give the DSH whale eyes, then show you what it saw.**\n\n## Side-by-side\n\n| Doubao (official chat UI) | dsh-gallery (this plugin) |\n| --- | --- |\n|  |  |\n\n### Concept illustration: mechanical transmission structures\n\n| Doubao (official chat UI) | dsh-gallery (this plugin) |\n| --- | --- |\n|  |  |\n\n_The plugin assembles searched images into a titled card — here covering common mechanical transmission structures._\n\n\n\n[2] limccn/deepseek-vl-support — deepseek-vl-support\n# deepseek-vl-support\n\n> **中文说明** → [docs/README.zh-CN.md](./docs/README.zh-CN.md)\n\n## What this does\n\nSome AI models (like DeepSeek) can read your files, but they **cannot see pictures**.\nScreenshots of errors, UI mockups, charts — invisible to them.\n\nThis small tool gives them \"eyes\". Once installed, whenever the model tries to read a\npicture, the tool sends it to a vision service of your choice (Moonshot, OpenRouter,\nSiliconFlow, Ollama …), receives a detailed text description, and hands it to the model —\nas if the model could see the picture.\n\n```\nModel reads screenshot.png\n  → the tool intercepts the read\n  → picture → vision service → detailed text description comes back\n  → the model receives: \"[Vision of screenshot.png]: <description>\"\n  → the model answers from the description\n```\n\nNo model settings to change, no config files to write — it works automatically after a\none-time setup. One command to install, one command to remove. MIT licensed.\n\n## Who this is for\n\nYou use a text-only model (such as DeepSeek) in **any AI coding agent or IDE** and want it\nto understand pictures: error screenshots, UI mockups, charts, photos of notes. Pick your\ntool in the [install wizard](#quick-install-wizard) below — there is a one-command install\nfor every supported agent, including Claude Code, Codex, Cursor, GitHub Copilot, VS Code,\nOpenCode, Trae, Qwen Code, and 14 more.\n\n\n\n[3] StarsHarryZhu/dsh-assistant — dsh-assistant > What you get\n## What you get\n\n- A sidebar row that opens the last assistant's conversation; the conversation title switches between assistants or creates one (name, form of address, workspace).\n- One long-running conversation per assistant, with automatic compaction.\n- Model and reasoning effort per conversation, and a multi-select list of worker models.\n- Records as plain files in the workspace: schedule (`ddl.md`), lists, memos, logs, profile, persona, projects. Passwords, card numbers, and ID numbers are never recorded.\n- A schedule with reminders and a `/ddl` week view, a daily brief every morning, and a watchdog.\n- A heartbeat instead of automation tasks: the assistant wakes on its own every hour, and to the minute for what is due, and it can set its own wake-ups. Whether a heartbeat with nothing due calls the model is a setting.\n- Quiet hours, daily and temporary. Reminders inside them move to the evening before or the next morning; other WeChat messages wait for their end. The assistant changes them only when you ask.\n- Your own time zone in the profile, worked out from where you say you are and from your schedule, never from the device.\n- A balance reminder for the DeepSeek account, with configurable wording.\n- WeChat through `im-robot`: scan to bind, and the assistant introduces itself; then chat from WeChat in the same conversation. The assistant decides for each reply whether it also goes to WeChat, so what you need to see reaches you there wherever you last wrote. Images, files, voice, and video you send are shown in the conversation and saved in the workspace's `IM/WeChat/` for 30 days (adjustable; 0 keeps them); the assistant copies a file out before working on it. Replies are text split into short messages; the assistant can also send pictures, videos, and files from its workspace, which show in WeChat as pictures, videos (MP4 and MOV), or files to open.\n- Tool isolation in both directions.\n\n\n\n[4] quberi/dsh-quberi — dsh-quberi > Finding pictures\n## Finding pictures\n`quberi_search_images` finds pictures from a description (\"a red bracket with two\nholes\") in the documents you can read, closest first, optionally in one named space.\nHarness cannot show a picture a tool returns, but it does show a Markdown image\nin the model's reply, so each result carries a link to a small preview (a JPEG of\nat most 320 px) and the model is asked to paste it into its answer exactly as\ngiven. Three things follow from that:\n- The link is short-lived (about ten minutes) and names one picture for you. It\n  works without a sign-in header, so anyone who has the link can open that one\n  small preview until it expires. It stops working at once if you revoke this\n  tool in Quberi, lose access to the space, or the picture is deleted or archived.\n- The model has to copy the link without changing it. That is a request, not a\n  guarantee: a model can drop or alter it, and then no preview appears. Ask again.\n- The plugin only passes on links that point at your Quberi address, so a reply\n  cannot send the chat window to some other site.\nThe search runs the same space isolation as text search, and each use is recorded\nin the audit log (the pictures returned, never your description). It needs a\nQuberi server with picture search; an older one says so.\n\n\n\n[5] soffits/dsh-fallback-models — dsh-fallback-models > Configuration > Refused answers\n### Refused answers\n\nA refusal arrives as an ordinary successful reply, so DSH reports no failure for it. The plugin watches each conversation request's stream and, when the reply finishes, treats it as a `REFUSAL` failure only if all of these hold:\n\n- one of `refusalPatterns` matches within the first 160 characters, and not right after a quotation mark. The built-in list covers filter notices (\"This request was blocked by ... filters\") and the usual opening refusals (\"I can't help with that\", \"I'm not able to assist\", \"I won't help with\", 我不能协助, 我无法帮助 and similar);\n- the reply is at most `refusalMaxLength` characters and calls no tools;\n- no tool call succeeded since your last message;\n- the chain still has an untried, usable model.\n\nThen DSH records the reply as a failed attempt, which is kept in the session log but is not shown as the answer and is not sent to any model, and the switch works as it does for an error. The refused text can flash briefly while it streams. When none of these hold, the reply stays the answer, and when every model refuses, the last refusal is the answer. A reply that only quotes or discusses a refusal, or a long answer that happens to say \"I can't help with that part\", is left alone. Remove `REFUSAL` from `codes` to keep refusals as answers.\n\nAn adapter that knows a reply was refused can also end the request with a failure of code `REFUSAL` itself; [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) does that for Claude Code with `refusalAsFailure: true`, including a reply a safety classifier stopped. Such a failure switches like any other code in `codes`: the patterns, the length limit and the tool-call rule above do not apply, since nothing has to be guessed.\n\nThis plugin sees only failures reported by the model request. When DSH hits an error while it prepares a request (a model id that does not exist, or a missing API key), nothing is sent, the turn ends, and fallback does not happen.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I'd like the assistant to drop a horizontally scrollable strip of openly licensed pictures into its reply, and to have a vision model screen each candidate for relevance and safety before it is shown.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2430
+ },
+ "generation": {
+  "text": "The **TomaxWade/dsh-gallery** plugin inserts a **horizontally scrollable multi-image card** into the agent's reply, with images sourced from CC-licensed gallery searches [1]. It curates candidates for relevance and safety using a configurable vision model, defaulting to **Zhipu GLM-4.6V-Flash** [1].\n\nThe **limccn/deepseek-vl-support** plugin provides vision capabilities by intercepting file reads and sending pictures to a vision service (e.g., Moonshot, OpenRouter, SiliconFlow, Ollama) to generate text descriptions, but it does not create horizontally scrollable image strips or perform pre-screening of candidates for display [2].\n\nThe **quberi/dsh-quberi** plugin finds pictures from documents and provides Markdown image links with small previews in the model's reply, but it does not assemble them into a horizontally scrollable strip or use a vision model to screen candidates for relevance and safety before display [4].\n\nThe **soffits/dsh-fallback-models** plugin handles refused answers and model switching but does not insert image strips or screen candidates for display [5].",
+  "raw_text": "The **TomaxWade/dsh-gallery** plugin inserts a **horizontally scrollable multi-image card** into the agent's reply, with images sourced from CC-licensed gallery searches [1]. It curates candidates for relevance and safety using a configurable vision model, defaulting to **Zhipu GLM-4.6V-Flash** [1].\n\nThe **limccn/deepseek-vl-support** plugin provides vision capabilities by intercepting file reads and sending pictures to a vision service (e.g., Moonshot, OpenRouter, SiliconFlow, Ollama) to generate text descriptions, but it does not create horizontally scrollable image strips or perform pre-screening of candidates for display [2].\n\nThe **quberi/dsh-quberi** plugin finds pictures from documents and provides Markdown image links with small previews in the model's reply, but it does not assemble them into a horizontally scrollable strip or use a vision model to screen candidates for relevance and safety before display [4].\n\nThe **soffits/dsh-fallback-models** plugin handles refused answers and model switching but does not insert image strips or screen candidates for display [5].",
+  "thinking": "",
+  "prompt_tokens": 2430,
+  "completion_tokens": 242,
+  "ttft_ms": 1066.18,
+  "generation_ms": 21378.17,
+  "decode_ms": 20311.99,
+  "tokens_per_sec": 11.91,
+  "tokens_per_sec_incl_prefill": 11.32,
+  "finish_reason": "stop"
+ },
+ "answer": "The **TomaxWade/dsh-gallery** plugin inserts a **horizontally scrollable multi-image card** into the agent's reply, with images sourced from CC-licensed gallery searches [1]. It curates candidates for relevance and safety using a configurable vision model, defaulting to **Zhipu GLM-4.6V-Flash** [1].\n\nThe **limccn/deepseek-vl-support** plugin provides vision capabilities by intercepting file reads and sending pictures to a vision service (e.g., Moonshot, OpenRouter, SiliconFlow, Ollama) to generate text descriptions, but it does not create horizontally scrollable image strips or perform pre-screening of candidates for display [2].\n\nThe **quberi/dsh-quberi** plugin finds pictures from documents and provides Markdown image links with small previews in the model's reply, but it does not assemble them into a horizontally scrollable strip or use a vision model to screen candidates for relevance and safety before display [4].\n\nThe **soffits/dsh-fallback-models** plugin handles refused answers and model switching but does not insert image strips or screen candidates for display [5].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "TomaxWade/dsh-gallery",
+   "chunk_id": "md_cap512-d3f695ed09a1ecc6",
+   "heading_path": "dsh-gallery",
+   "url": "https://github.com/TomaxWade/dsh-gallery/blob/HEAD/README.md#dsh-gallery",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "limccn/deepseek-vl-support",
+   "chunk_id": "md_cap512-97bb2f9064579399",
+   "heading_path": "deepseek-vl-support",
+   "url": "https://github.com/limccn/deepseek-vl-support/blob/HEAD/README.md#deepseek-vl-support",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "StarsHarryZhu/dsh-assistant",
+   "chunk_id": "md_cap512-69f2915f228d35fb",
+   "heading_path": "dsh-assistant > What you get",
+   "url": "https://github.com/StarsHarryZhu/dsh-assistant/blob/HEAD/README.md#what-you-get",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "quberi/dsh-quberi",
+   "chunk_id": "md_cap512-956da42088257a51",
+   "heading_path": "dsh-quberi > Finding pictures",
+   "url": "https://github.com/quberi/dsh-quberi/blob/HEAD/README.md#finding-pictures",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "soffits/dsh-fallback-models",
+   "chunk_id": "md_cap512-48103dfdea367aeb",
+   "heading_path": "dsh-fallback-models > Configuration > Refused answers",
+   "url": "https://github.com/soffits/dsh-fallback-models/blob/HEAD/README.md#refused-answers",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "TomaxWade/dsh-gallery",
+    "chunk_id": "md_cap512-d3f695ed09a1ecc6",
+    "heading_path": "dsh-gallery",
+    "citation_status": "head_only",
+    "url": "https://github.com/TomaxWade/dsh-gallery/blob/HEAD/README.md#dsh-gallery"
+   },
+   {
+    "number": 2,
+    "repo": "limccn/deepseek-vl-support",
+    "chunk_id": "md_cap512-97bb2f9064579399",
+    "heading_path": "deepseek-vl-support",
+    "citation_status": "head_only",
+    "url": "https://github.com/limccn/deepseek-vl-support/blob/HEAD/README.md#deepseek-vl-support"
+   },
+   {
+    "number": 4,
+    "repo": "quberi/dsh-quberi",
+    "chunk_id": "md_cap512-956da42088257a51",
+    "heading_path": "dsh-quberi > Finding pictures",
+    "citation_status": "head_only",
+    "url": "https://github.com/quberi/dsh-quberi/blob/HEAD/README.md#finding-pictures"
+   },
+   {
+    "number": 5,
+    "repo": "soffits/dsh-fallback-models",
+    "chunk_id": "md_cap512-48103dfdea367aeb",
+    "heading_path": "dsh-fallback-models > Configuration > Refused answers",
+    "citation_status": "head_only",
+    "url": "https://github.com/soffits/dsh-fallback-models/blob/HEAD/README.md#refused-answers"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3
+  ],
+  "uncited_claims": [],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 91.802,
+  "evidence_ms": 54.67,
+  "generation_ms": 21378.17,
+  "ttft_ms": 1066.18,
+  "end_to_end_ms": 21524.64,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:49:25Z",
+   "generation_ms": 21383.29,
+   "finish_reason": "stop",
+   "completion_tokens": 242
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:49:25Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:49:25Z"
+ }
+}

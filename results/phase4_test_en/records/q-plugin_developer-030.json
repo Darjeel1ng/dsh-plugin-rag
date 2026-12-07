@@ -1,0 +1,554 @@
+{
+ "question_id": "q-plugin_developer-030",
+ "task_type": null,
+ "subtype": null,
+ "question": "In dsh-memory-keeper, do the /mem commands just mirror the mem_* tools - what does /mem tidy do that /mem export doesn't, and what changes when I add --force to /mem export?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 101.207,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 11.732,
+    "encode_ms": 0.0,
+    "search_ms": 12.054
+   },
+   "dense": {
+    "retrieve_ms": 86.667,
+    "encode_ms": 65.388,
+    "search_ms": 22.001
+   },
+   "fusion_ms": 0.464,
+   "evidence_ms": 0.199,
+   "total_ms": 101.113
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "WU079/dsh-memory-keeper",
+    "rrf_score": 0.195187165775,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f84b710137a3aa37",
+     "md_cap512-8c06460cde84bbb3",
+     "md_cap512-594b6f325b39878c"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "mattcarvercom/dsh-unified-memory",
+    "rrf_score": 0.13144963145,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7f34092562bcbde2",
+     "md_cap512-648e8806b41f8b84",
+     "md_cap512-8cf8792d7379d663"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "CHplus0/dsh-shell-command",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9e911aa8d3381136"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "flywalker68/dsh-memory-keeper",
+    "rrf_score": 0.116666666667,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d9d990368fe3a22b",
+     "md_cap512-977e95f58733516c",
+     "md_cap512-dd935ca89ff1c845"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "ishanshmalviya5/dsh-local-plugins",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6d334b88ef17d4f7",
+     "md_cap512-74a6544cc2e46bb4",
+     "md_cap512-09905d6f03857bbd"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "freehul/sgme",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-54eec140147c93f6"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "ecbob/dsh-window-size-keeper",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-209d9210140158e3"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "propzhang/dsh-memory-unlocked",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fa47c2f4ae786de0"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Relvato/dsh-plugin-relvato",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-04224ea9044b4032"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Alphainfix/wechat-clawbot",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6efab12e9a512d23",
+     "md_cap512-6df721b2a0f0fee0"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "WU079/dsh-memory-keeper",
+   "chunk_id": "md_cap512-c50d7a807b4ac33c",
+   "heading_path": "dsh-memory-keeper",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/WU079/dsh-memory-keeper/blob/HEAD/README.md#dsh-memory-keeper",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "cac2963c9371f2be80277406d133c50aa7c14fc955269e68ded14d811806e9c0",
+   "readme_path": "README.md",
+   "quote": "# dsh-memory-keeper\n\n> Cross-session memory for [DSH](https://github.com/deepseek-ai/deepseek-harness). Every session is exported to a\n> readable Markdown transcript (dialogue only), one long-term `MEMORY.md` is kept as the main file, and a new window\n> gets a compact wake-up summary instead of starting from nothing.\n\nEnglish | [中文](README.zh.md)\n\n## What it is\n\n`dsh-memory-keeper` gives an agent a memory that survives windows. It reads DSH's own session files (read-only),\nturns each conversation into plain Markdown with every message tagged by provenance, keeps a long-term `MEMORY.md`\nthat the agent writes to, and assembles a small \"wake up\" digest when a fresh conversation begins.\n\n## Why\n\nDSH sessions are isolated. Open a new window and the previous conversation is simply gone from the agent's view —\nonly a compressed session file stays on disk, in a format meant for DSH itself, not for reading. Long conversations\nalso get compacted, and details quietly fall out of context. So an agent that was told something last week has no\nreliable way to remember it today.\n\nThis plugin closes that gap:\n\n- **Session transcripts** — every session becomes `<dataDir>/sessions/<workspace>/<date>_<id8>.md`, dialogue only\n  (user / assistant text), each message carrying a `sessionId#seq` provenance marker. A table index\n  (`sessions/INDEX.md`) and a machine-readable `sessions/index.json` are maintained alongside. Sub-agent sessions\n  (`origin: subagent` / sessions with a `parentSession`) are worker transcripts of a parent conversation and are\n  skipped, so search results stay dialogue rather than delegation plumbing.\n- **One long-term main file** — `MEMORY.md`, the durable file you and the agent actually curate.\n- **Wake-up digest** — `mem_wake` returns a compact summary bounded by `wakeMaxChars`.\n- **Optional housekeeping** — archive stale sessions out of the way, and optionally back the data directory up to a\n  git remote.\n\nNothing is hard-coded to a particular home directory or persona; `dataDir` is configurable.\n\n",
+   "full_chars": 2036,
+   "sent_chars": 2036,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "flywalker68/dsh-memory-keeper",
+   "chunk_id": "md_cap512-d32fed1da36811ba",
+   "heading_path": "dsh-memory-keeper",
+   "repo_rank": 4,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/flywalker68/dsh-memory-keeper/blob/HEAD/README.md#dsh-memory-keeper",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ddc21c1bb26fcc7cf03429db11cd9638d8e370c8ff82df180c26eb81e7ea8872",
+   "readme_path": "README.md",
+   "quote": "# dsh-memory-keeper\n\n给 DeepSeek Harness 用的**长期记忆插件**：把人设、日记、日常规则、进行中的事存成纯文本 md，检索靠「字面 + 语义」双路，右键能翻原话，还会在上下文压缩之后把最近的对话补回来。\n\n**检索双引擎（主路 Qwen + 兜底本地小模型）**：\n\n- **主路：Qwen**（`qwen3.7-text-embedding` 2560 维 + `qwen3.7-text-rerank`）——需要百炼 API key，检索更准。实测（714 题、块匹配口径）：本地 91.7% → Qwen embedding 93.7% → 再加 rerank **97.7%**。\n- **兜底：本地 bge-small-zh**（512 维，24 MB）——不用 key、不用联网。**没配 key、调用失败、超时、连续失败熔断**，任何一种情况都自动回退到它。\n- 面板里可随时切换：填 key 即启用 Qwen，删 key 立刻回本地。**记忆数据始终在本地**，只有检索用的 query 和文本向量会发往百炼。\n\n",
+   "full_chars": 485,
+   "sent_chars": 485,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "WU079/dsh-memory-keeper",
+   "chunk_id": "md_cap512-594b6f325b39878c",
+   "heading_path": "dsh-memory-keeper > How it differs from DSH's built-in memory tools",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/WU079/dsh-memory-keeper/blob/HEAD/README.md#how-it-differs-from-dshs-built-in-memory-tools",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "cac2963c9371f2be80277406d133c50aa7c14fc955269e68ded14d811806e9c0",
+   "readme_path": "README.md",
+   "quote": "## How it differs from DSH's built-in memory tools\n\nDSH ships its own `memory_*` tools: small key-value notes, scoped to `project` or `user`, saved and searched by the\nagent itself. Those are for facts the agent decides are worth pinning — a preference, a decision, a convention.\n\nThis plugin handles a different job:\n\n| | built-in `memory_*` tools | `dsh-memory-keeper` |\n|---|---|---|\n| unit of memory | a short note in a key-value store | a whole session transcript + `MEMORY.md` |\n| scope | `project` / `user` | a data directory you choose |\n| what you get back | notes matching a keyword | the original dialogues, with file + line provenance |\n| lifecycle | written when the agent decides | exported on a timer, archived when old |\n\nThey solve different problems and are happy to coexist — the tool names differ (`mem_*` vs `memory_*`), so installing\nthis plugin does not shadow or conflict with the built-in ones.\n\n",
+   "full_chars": 921,
+   "sent_chars": 921,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "flywalker68/dsh-memory-keeper",
+   "chunk_id": "md_cap512-dd935ca89ff1c845",
+   "heading_path": "dsh-memory-keeper",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/flywalker68/dsh-memory-keeper/blob/HEAD/README.md#dsh-memory-keeper",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ddc21c1bb26fcc7cf03429db11cd9638d8e370c8ff82df180c26eb81e7ea8872",
+   "readme_path": "README.md",
+   "quote": "**定位：检索层，不是完整记忆系统。** 它把已有的 md 记忆和对话记录变成「能搜到」的，按需把原文找回来。逐轮回放、增量提取、摘要、遗忘这些属于完整记忆系统（或宿主）的能力，这个插件**不做**——它读你已经在写的东西，不替你写。想让它自动整理记忆，得另外接一个整理层。\n\n**规模说明**：本插件为轻量化设计，目前作者本人的记忆库体量还未达到巨大，后续会慢慢优化记忆库过大时的情况。\n\n",
+   "full_chars": 196,
+   "sent_chars": 196,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "WU079/dsh-memory-keeper",
+   "chunk_id": "md_cap512-f84b710137a3aa37",
+   "heading_path": "dsh-memory-keeper > Install",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/WU079/dsh-memory-keeper/blob/HEAD/README.md#install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "cac2963c9371f2be80277406d133c50aa7c14fc955269e68ded14d811806e9c0",
+   "readme_path": "README.md",
+   "quote": "## Install\n\n```bash\n# from GitHub (latest main — this package is not on npm yet)\ndsh plugin --profile <your-profile> add github:WU079/dsh-memory-keeper\n\n# from a local checkout\ndsh plugin --profile <your-profile> add link:F:\\path\\to\\dsh-memory-keeper\n```\n\n> Not on npm yet. `dsh plugin add dsh-memory-keeper` will fail with `404 Not Found` until it is published;\n> use one of the two forms above.\n\nThe plugin declares `dsh.bundle`, so the profile just has to list the package in `dsh.profile.bundles`. Restart the\nprofile afterwards (or reload it) and the `mem_*` tools appear.\n\nThen open **Settings → Plugins → Cross-session memory** and point it at a data directory, or leave that empty and\naccept the default.\n\n## The four tools\n\n### `mem_wake`\n\nNo arguments. Returns the \"what happened while you were away\" digest: data directory, last export time, read/write\nmode, the first `wakeEntries` items of `MEMORY.md`, the last three days of diary titles, and the recent session\nindex — all capped at `wakeMaxChars` characters.\n\n```\nmem_wake\n```\n\n### `mem_search`\n\nSearches the data directory and returns hits with file, line number and the matching text. `scope` is\n`all` | `memory` | `diary` | `sessions`.\n\n```\nmem_search { \"query\": \"语音克隆\", \"limit\": 10, \"scope\": \"all\" }\n```\n\n",
+   "full_chars": 1275,
+   "sent_chars": 1275,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "flywalker68/dsh-memory-keeper",
+   "chunk_id": "md_cap512-ee3a042afc581901",
+   "heading_path": "dsh-memory-keeper > 给帮忙安装的 AI（TL;DR）",
+   "repo_rank": 4,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/flywalker68/dsh-memory-keeper/blob/HEAD/README.md#给帮忙安装的-aitldr",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ddc21c1bb26fcc7cf03429db11cd9638d8e370c8ff82df180c26eb81e7ea8872",
+   "readme_path": "README.md",
+   "quote": "## 给帮忙安装的 AI（TL;DR）\n\n- 这是 **DSH（DeepSeek Harness）的 cordis 插件**，**不是把目录丢进 `.dev/` 就生效**\n- 注册方式：`~/.dsh/profiles/<profile>/package.json`\n  - `dependencies` 加 `\"dsh-memory-keeper\": \"link:<绝对路径>\"`\n  - `dsh.profile.bundles` 数组加 `\"dsh-memory-keeper\"`\n- 然后在那个 profile 目录跑 `pnpm install`，重启 DSH\n- **验证**：`~/.dsh/memory-keeper.log` 出现 `已注册工具 memory_search`\n- **记忆库**：`~/.dsh/memory/` 下放 `.md` 文件即可，格式见 [`examples/记忆格式说明.md`](examples/记忆格式说明.md)\n- **配置**：`workspace` **必须填绝对路径**。留空会用 `process.cwd()`，**实测在 DSH 里那是 profile 目录、不是工作区**——后果是「日记 0 篇、搜不到东西」，而且不报错。配置写在 `~/.dsh/profiles/<profile>/cordis.patch.yml`：\n  ```yaml\n  - id: memory-keeper\n    config:\n      workspace: 'D:\\你的\\工作区'\n  ```\n- **检索引擎**：不配 key = 本地 bge-small（零依赖、离线可用）；配了百炼 key = 自动走 Qwen embedding + rerank，失败回退本地。首次检索会下 24 MB 模型，或把 `embeddingEnabled` 设 `false` 跳过\n\n",
+   "full_chars": 819,
+   "sent_chars": 819,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 32,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "WU079/dsh-memory-keeper",
+   "flywalker68/dsh-memory-keeper"
+  ],
+  "expanded_from_readme": 26,
+  "unique_after_dedupe": 32,
+  "selected": 6,
+  "selected_repos": 2,
+  "dropped_duplicates": 0,
+  "dropped_budget": 10,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "WU079/dsh-memory-keeper",
+   "flywalker68/dsh-memory-keeper"
+  ],
+  "sent_tokens": 1824,
+  "prompt_tokens": 2519,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-5eb2624bb29db8e5",
+   "repo": "WU079/dsh-memory-keeper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-40bd2fb8855b2d53",
+   "repo": "flywalker68/dsh-memory-keeper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8c06460cde84bbb3",
+   "repo": "WU079/dsh-memory-keeper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8b53b1820fb41b80",
+   "repo": "flywalker68/dsh-memory-keeper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2f4c831dbc528430",
+   "repo": "WU079/dsh-memory-keeper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-438a7df14feef4e3",
+   "repo": "flywalker68/dsh-memory-keeper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-76cb743fd1a54c9f",
+   "repo": "WU079/dsh-memory-keeper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d4f951e5bdd045f6",
+   "repo": "flywalker68/dsh-memory-keeper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a0990ca1fa49450c",
+   "repo": "WU079/dsh-memory-keeper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f8c14096db04955f",
+   "repo": "flywalker68/dsh-memory-keeper",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] WU079/dsh-memory-keeper — dsh-memory-keeper\n# dsh-memory-keeper\n\n> Cross-session memory for [DSH](https://github.com/deepseek-ai/deepseek-harness). Every session is exported to a\n> readable Markdown transcript (dialogue only), one long-term `MEMORY.md` is kept as the main file, and a new window\n> gets a compact wake-up summary instead of starting from nothing.\n\nEnglish | [中文](README.zh.md)\n\n## What it is\n\n`dsh-memory-keeper` gives an agent a memory that survives windows. It reads DSH's own session files (read-only),\nturns each conversation into plain Markdown with every message tagged by provenance, keeps a long-term `MEMORY.md`\nthat the agent writes to, and assembles a small \"wake up\" digest when a fresh conversation begins.\n\n## Why\n\nDSH sessions are isolated. Open a new window and the previous conversation is simply gone from the agent's view —\nonly a compressed session file stays on disk, in a format meant for DSH itself, not for reading. Long conversations\nalso get compacted, and details quietly fall out of context. So an agent that was told something last week has no\nreliable way to remember it today.\n\nThis plugin closes that gap:\n\n- **Session transcripts** — every session becomes `<dataDir>/sessions/<workspace>/<date>_<id8>.md`, dialogue only\n  (user / assistant text), each message carrying a `sessionId#seq` provenance marker. A table index\n  (`sessions/INDEX.md`) and a machine-readable `sessions/index.json` are maintained alongside. Sub-agent sessions\n  (`origin: subagent` / sessions with a `parentSession`) are worker transcripts of a parent conversation and are\n  skipped, so search results stay dialogue rather than delegation plumbing.\n- **One long-term main file** — `MEMORY.md`, the durable file you and the agent actually curate.\n- **Wake-up digest** — `mem_wake` returns a compact summary bounded by `wakeMaxChars`.\n- **Optional housekeeping** — archive stale sessions out of the way, and optionally back the data directory up to a\n  git remote.\n\nNothing is hard-coded to a particular home directory or persona; `dataDir` is configurable.\n\n\n\n[2] flywalker68/dsh-memory-keeper — dsh-memory-keeper\n# dsh-memory-keeper\n\n给 DeepSeek Harness 用的**长期记忆插件**：把人设、日记、日常规则、进行中的事存成纯文本 md，检索靠「字面 + 语义」双路，右键能翻原话，还会在上下文压缩之后把最近的对话补回来。\n\n**检索双引擎（主路 Qwen + 兜底本地小模型）**：\n\n- **主路：Qwen**（`qwen3.7-text-embedding` 2560 维 + `qwen3.7-text-rerank`）——需要百炼 API key，检索更准。实测（714 题、块匹配口径）：本地 91.7% → Qwen embedding 93.7% → 再加 rerank **97.7%**。\n- **兜底：本地 bge-small-zh**（512 维，24 MB）——不用 key、不用联网。**没配 key、调用失败、超时、连续失败熔断**，任何一种情况都自动回退到它。\n- 面板里可随时切换：填 key 即启用 Qwen，删 key 立刻回本地。**记忆数据始终在本地**，只有检索用的 query 和文本向量会发往百炼。\n\n\n\n[3] WU079/dsh-memory-keeper — dsh-memory-keeper > How it differs from DSH's built-in memory tools\n## How it differs from DSH's built-in memory tools\n\nDSH ships its own `memory_*` tools: small key-value notes, scoped to `project` or `user`, saved and searched by the\nagent itself. Those are for facts the agent decides are worth pinning — a preference, a decision, a convention.\n\nThis plugin handles a different job:\n\n| | built-in `memory_*` tools | `dsh-memory-keeper` |\n|---|---|---|\n| unit of memory | a short note in a key-value store | a whole session transcript + `MEMORY.md` |\n| scope | `project` / `user` | a data directory you choose |\n| what you get back | notes matching a keyword | the original dialogues, with file + line provenance |\n| lifecycle | written when the agent decides | exported on a timer, archived when old |\n\nThey solve different problems and are happy to coexist — the tool names differ (`mem_*` vs `memory_*`), so installing\nthis plugin does not shadow or conflict with the built-in ones.\n\n\n\n[4] flywalker68/dsh-memory-keeper — dsh-memory-keeper\n**定位：检索层，不是完整记忆系统。** 它把已有的 md 记忆和对话记录变成「能搜到」的，按需把原文找回来。逐轮回放、增量提取、摘要、遗忘这些属于完整记忆系统（或宿主）的能力，这个插件**不做**——它读你已经在写的东西，不替你写。想让它自动整理记忆，得另外接一个整理层。\n\n**规模说明**：本插件为轻量化设计，目前作者本人的记忆库体量还未达到巨大，后续会慢慢优化记忆库过大时的情况。\n\n\n\n[5] WU079/dsh-memory-keeper — dsh-memory-keeper > Install\n## Install\n\n```bash\n# from GitHub (latest main — this package is not on npm yet)\ndsh plugin --profile <your-profile> add github:WU079/dsh-memory-keeper\n\n# from a local checkout\ndsh plugin --profile <your-profile> add link:F:\\path\\to\\dsh-memory-keeper\n```\n\n> Not on npm yet. `dsh plugin add dsh-memory-keeper` will fail with `404 Not Found` until it is published;\n> use one of the two forms above.\n\nThe plugin declares `dsh.bundle`, so the profile just has to list the package in `dsh.profile.bundles`. Restart the\nprofile afterwards (or reload it) and the `mem_*` tools appear.\n\nThen open **Settings → Plugins → Cross-session memory** and point it at a data directory, or leave that empty and\naccept the default.\n\n## The four tools\n\n### `mem_wake`\n\nNo arguments. Returns the \"what happened while you were away\" digest: data directory, last export time, read/write\nmode, the first `wakeEntries` items of `MEMORY.md`, the last three days of diary titles, and the recent session\nindex — all capped at `wakeMaxChars` characters.\n\n```\nmem_wake\n```\n\n### `mem_search`\n\nSearches the data directory and returns hits with file, line number and the matching text. `scope` is\n`all` | `memory` | `diary` | `sessions`.\n\n```\nmem_search { \"query\": \"语音克隆\", \"limit\": 10, \"scope\": \"all\" }\n```\n\n\n\n[6] flywalker68/dsh-memory-keeper — dsh-memory-keeper > 给帮忙安装的 AI（TL;DR）\n## 给帮忙安装的 AI（TL;DR）\n\n- 这是 **DSH（DeepSeek Harness）的 cordis 插件**，**不是把目录丢进 `.dev/` 就生效**\n- 注册方式：`~/.dsh/profiles/<profile>/package.json`\n  - `dependencies` 加 `\"dsh-memory-keeper\": \"link:<绝对路径>\"`\n  - `dsh.profile.bundles` 数组加 `\"dsh-memory-keeper\"`\n- 然后在那个 profile 目录跑 `pnpm install`，重启 DSH\n- **验证**：`~/.dsh/memory-keeper.log` 出现 `已注册工具 memory_search`\n- **记忆库**：`~/.dsh/memory/` 下放 `.md` 文件即可，格式见 [`examples/记忆格式说明.md`](examples/记忆格式说明.md)\n- **配置**：`workspace` **必须填绝对路径**。留空会用 `process.cwd()`，**实测在 DSH 里那是 profile 目录、不是工作区**——后果是「日记 0 篇、搜不到东西」，而且不报错。配置写在 `~/.dsh/profiles/<profile>/cordis.patch.yml`：\n  ```yaml\n  - id: memory-keeper\n    config:\n      workspace: 'D:\\你的\\工作区'\n  ```\n- **检索引擎**：不配 key = 本地 bge-small（零依赖、离线可用）；配了百炼 key = 自动走 Qwen embedding + rerank，失败回退本地。首次检索会下 24 MB 模型，或把 `embeddingEnabled` 设 `false` 跳过\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: In dsh-memory-keeper, do the /mem commands just mirror the mem_* tools - what does /mem tidy do that /mem export doesn't, and what changes when I add --force to /mem export?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2519
+ },
+ "generation": {
+  "text": "The provided passages do not contain information about a `/mem` command, a `/mem tidy` command, or a `--force` flag for an export command. The passages only describe the `mem_wake` and `mem_search` tools available after installing the plugin [5].\n\nThe evidence does not state whether `/mem` commands mirror the `mem_*` tools, nor does it describe the behavior of a `/mem tidy` command or the effect of `--force` on an export operation.",
+  "raw_text": "The provided passages do not contain information about a `/mem` command, a `/mem tidy` command, or a `--force` flag for an export command. The passages only describe the `mem_wake` and `mem_search` tools available after installing the plugin [5].\n\nThe evidence does not state whether `/mem` commands mirror the `mem_*` tools, nor does it describe the behavior of a `/mem tidy` command or the effect of `--force` on an export operation.",
+  "thinking": "",
+  "prompt_tokens": 2519,
+  "completion_tokens": 103,
+  "ttft_ms": 1181.69,
+  "generation_ms": 10575.98,
+  "decode_ms": 9394.29,
+  "tokens_per_sec": 10.96,
+  "tokens_per_sec_incl_prefill": 9.74,
+  "finish_reason": "stop"
+ },
+ "answer": "The provided passages do not contain information about a `/mem` command, a `/mem tidy` command, or a `--force` flag for an export command. The passages only describe the `mem_wake` and `mem_search` tools available after installing the plugin [5].\n\nThe evidence does not state whether `/mem` commands mirror the `mem_*` tools, nor does it describe the behavior of a `/mem tidy` command or the effect of `--force` on an export operation.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "WU079/dsh-memory-keeper",
+   "chunk_id": "md_cap512-c50d7a807b4ac33c",
+   "heading_path": "dsh-memory-keeper",
+   "url": "https://github.com/WU079/dsh-memory-keeper/blob/HEAD/README.md#dsh-memory-keeper",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "flywalker68/dsh-memory-keeper",
+   "chunk_id": "md_cap512-d32fed1da36811ba",
+   "heading_path": "dsh-memory-keeper",
+   "url": "https://github.com/flywalker68/dsh-memory-keeper/blob/HEAD/README.md#dsh-memory-keeper",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "WU079/dsh-memory-keeper",
+   "chunk_id": "md_cap512-594b6f325b39878c",
+   "heading_path": "dsh-memory-keeper > How it differs from DSH's built-in memory tools",
+   "url": "https://github.com/WU079/dsh-memory-keeper/blob/HEAD/README.md#how-it-differs-from-dshs-built-in-memory-tools",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "flywalker68/dsh-memory-keeper",
+   "chunk_id": "md_cap512-dd935ca89ff1c845",
+   "heading_path": "dsh-memory-keeper",
+   "url": "https://github.com/flywalker68/dsh-memory-keeper/blob/HEAD/README.md#dsh-memory-keeper",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "WU079/dsh-memory-keeper",
+   "chunk_id": "md_cap512-f84b710137a3aa37",
+   "heading_path": "dsh-memory-keeper > Install",
+   "url": "https://github.com/WU079/dsh-memory-keeper/blob/HEAD/README.md#install",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "flywalker68/dsh-memory-keeper",
+   "chunk_id": "md_cap512-ee3a042afc581901",
+   "heading_path": "dsh-memory-keeper > 给帮忙安装的 AI（TL;DR）",
+   "url": "https://github.com/flywalker68/dsh-memory-keeper/blob/HEAD/README.md#给帮忙安装的-aitldr",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 5,
+    "repo": "WU079/dsh-memory-keeper",
+    "chunk_id": "md_cap512-f84b710137a3aa37",
+    "heading_path": "dsh-memory-keeper > Install",
+    "citation_status": "head_only",
+    "url": "https://github.com/WU079/dsh-memory-keeper/blob/HEAD/README.md#install"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "uncited_claims": [
+   "The provided passages do not contain information about a `/mem` command, a `/mem tidy` command, or a `--force` flag for an export command.",
+   "The evidence does not state whether `/mem` commands mirror the `mem_*` tools, nor does it describe the behavior of a `/mem tidy` command or the effect of `--force` on an export operation."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 1,
+  "n_sentences": 3,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 101.207,
+  "evidence_ms": 84.23,
+  "generation_ms": 10575.98,
+  "ttft_ms": 1181.69,
+  "end_to_end_ms": 10761.41,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:34:46Z",
+   "generation_ms": 10584.29,
+   "finish_reason": "stop",
+   "completion_tokens": 103
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:34:46Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:34:46Z"
+ }
+}

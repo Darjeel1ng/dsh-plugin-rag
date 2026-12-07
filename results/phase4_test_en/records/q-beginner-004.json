@@ -1,0 +1,536 @@
+{
+ "question_id": "q-beginner-004",
+ "task_type": null,
+ "subtype": null,
+ "question": "I have a Postgres database and would rather ask questions about it in ordinary chat. Can the assistant learn my tables and try a change on a separate branch so the real data stays untouched?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 86.148,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.854,
+    "encode_ms": 0.0,
+    "search_ms": 7.999
+   },
+   "dense": {
+    "retrieve_ms": 74.19,
+    "encode_ms": 51.485,
+    "search_ms": 22.376
+   },
+   "fusion_ms": 0.359,
+   "evidence_ms": 0.188,
+   "total_ms": 86.064
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "czNail/Stellane",
+    "rrf_score": 0.198863636364,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b1dbdfdb1ce1277b",
+     "md_cap512-0596ac240c254d98",
+     "md_cap512-859ec9c832a5098b"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "tieveto666-code/dsh-data-mode",
+    "rrf_score": 0.198717948718,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-87de1ffa6d9b761a",
+     "md_cap512-8802456376507f88"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "mirelconstantin/dsh-postgres-expert",
+    "rrf_score": 0.152597402597,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e51f0045aae53ee9",
+     "md_cap512-2c6e6606eba923a8",
+     "md_cap512-61c422db3ed25476"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "sleep123937/dsh-assist-chat",
+    "rrf_score": 0.140873015873,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1c5b85bcde6a0d44",
+     "md_cap512-9f09c8a18264e7e9"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "lilixinsniper/dsh-intent-recognition",
+    "rrf_score": 0.130787037037,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a5a4ef03e2cdfadb",
+     "md_cap512-bddd7126a5b00418"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "tomowang/dsh-data-agent",
+    "rrf_score": 0.126623376623,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7f2ff84aaa11c85e",
+     "md_cap512-a3c92b341ad7a8c4",
+     "md_cap512-93c6d76eeaeb86d9"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "kichare/dsh-local-dba",
+    "rrf_score": 0.100757575758,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7833761f1b0e62f2",
+     "md_cap512-5c2d18a1ba6d02ac",
+     "md_cap512-13f04a6cc7abcc85"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2cf583e7508ffc15",
+     "md_cap512-ad9a7a9c9e293e18",
+     "md_cap512-338fd28556755067"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "tableau-China/dsh-tableau-twb-viewer",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-61856fecbeb9df41"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "hedeqiang/dsh-nl2sql",
+    "rrf_score": 0.087053571429,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a1948e461242d80f",
+     "md_cap512-d5b10dd4c9bd569c",
+     "md_cap512-7eb95db1a3ea9c24"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "czNail/Stellane",
+   "chunk_id": "md_cap512-b1dbdfdb1ce1277b",
+   "heading_path": "Stellane",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/czNail/Stellane/blob/HEAD/README.md#stellane",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d30f876762106d9421134e89bb0e8c01018aa64bf0621f6073b955c7f71197c3",
+   "readme_path": "README.md",
+   "quote": "# Stellane\n\n**Understand your Postgres data. Explore different paths. Keep the evidence for every result.**\n\nStellane is a DeepSeek Harness plugin for asking questions and testing ideas in ordinary chat. It helps the Agent understand tables, remember verified relationships and revisit them when data changes. With Neon branching or Stello, the Agent can try alternative changes on separate database branches, compare their results and keep the source unchanged through Stellane.\n\nMultiple trial paths are central to Stellane: start from a common baseline, let each idea develop independently, then make a decision with evidence. The side panel shows sources, memory, SQL, experiment progress and retained results.\n\n[中文说明](README.zh-CN.md) · [Try the demos](examples/README.md) · [Branch experiment walkthrough](docs/experiments.md) · [Product decisions](PRODUCT.md) · [Development and testing](DEVELOPMENT.md) · [Install, upgrade and remove](docs/install-and-maintain.md) · [Data and privacy](docs/data-and-privacy.md)\n\n",
+   "full_chars": 1021,
+   "sent_chars": 1021,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "tieveto666-code/dsh-data-mode",
+   "chunk_id": "md_cap512-87de1ffa6d9b761a",
+   "heading_path": "dsh-data-mode",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/tieveto666-code/dsh-data-mode/blob/HEAD/README.md#dsh-data-mode",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "643f4a1a2a783ae3b7894be606c1050a1dcf4667f5b421bdec8470ca7d894855",
+   "readme_path": "README.md",
+   "quote": "# dsh-data-mode\n\nA DeepSeek Harness (DSH) plugin that adds a **Data Mode** session type for **read-only analytics in chat**.\n\nConnect PostgreSQL, MySQL, or SQLite, or upload CSV / Excel files. Ask questions in natural language. The agent inspects schema, previews rows, and runs read-only SQL. You can also attach business definitions (metrics, aliases, formulas) to each source so answers follow your vocabulary.\n\nThe plugin is meant for **stock DSH** (web UI). It does not change the built-in Standard, PTC, Minimal, or Creative presets, and those sessions never see the SQL tools. New chats still default to Standard Mode. The Data source panel is localized in **Chinese and English**.\n\n## Preview\n\nData Mode answering with a knowledge-defined metric:\n\nRegister and select a data source, then preview tables:\n\nMaintain per-source knowledge (names, descriptions, BM25 recall):\n\n## Why this exists\n\nDSH is strong at coding agents. Data Mode is for a different job: **ask your own tables questions without leaving the conversation**, and without giving the model write access to the database.\n\nTypical uses:\n\n- “What were last month’s orders by category?”\n- “Which SKUs are low on stock?”\n- “Use our definition of GMV, not a guess.”\n\n## Capabilities\n\n### Data source registry\n\nFrom the composer **Data source** control (visible only in Data Mode):\n\n- Connect **PostgreSQL**, **MySQL**, or **SQLite**\n- Upload **CSV** or **XLSX** tables into the workspace (the query engine can also read CSV / Parquet / XLSX when DuckDB is available)\n- Preview tables and sample rows before asking\n- Select exactly one source for the current session (unselected sources are invisible to the agent)\n- Remove a registered source (its knowledge file is removed with it)\n\nPasswords are stored in `$DSH_HOME/data-mode/secrets.yaml`, not in the catalog.\n\nBuilt-in demos `demo-sqlite` and `demo-xlsx` appear when the catalog is empty, so you can try the flow immediately.\n\n",
+   "full_chars": 1949,
+   "sent_chars": 1949,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "mirelconstantin/dsh-postgres-expert",
+   "chunk_id": "md_cap512-e51f0045aae53ee9",
+   "heading_path": "How they load themselves",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/mirelconstantin/dsh-postgres-expert/blob/HEAD/README.md#how-they-load-themselves",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2b27a64a2cda2b10a4aa4c0ea7d4f73a86138d234709cefe9c57f616c7b2d37c",
+   "readme_path": "README.md",
+   "quote": "## How they load themselves\n\nYou do not have to invoke a skill, and you do not have to remember a name. The\nharness does the routing, and it happens before the model ever decides anything:\n\n1. **Every skill announces itself.** At the first step of a session the harness\n   injects an `<available_skills>` catalog carrying each skill's name and\n   description — nothing else, no bodies. Each session gets this\n   automatically.\n2. **The descriptions are the routing table.** They are written for it: pg-aiguide\n   packs each description with trigger phrases and a keyword line (`PostgreSQL,\n   Postgres, schema, table design, indexes, constraints, hypertable, semantic\n   search, …`). That is what makes the match, not anything this plugin does.\n3. **The model loads the one it needs.** When the task is PostgreSQL, the model\n   calls `skill({ name })` by itself. That is the whole mechanism.\n\nSo \"when it is about postgres\" is already the behaviour: ask for a schema and\nthe model loads `postgres` or `design-postgres-tables` on its own. Ask about\nReact and nothing loads, because the catalog is the only thing in the prompt.\n\nThis plugin's own `postgres-expert-prompt` section reinforces it by naming the\nskills and the MCP tool, so the model does not have to infer the tools exist.\n\nThe one thing this cannot do is override a deliberate restriction: a preset's\n`tools.restrict({ allow: [...] })`, a subagent's `toolFilter` or a disabled\n`postgres-expert-skills` row removes the skills from that scope, and the prompt\nsection withdraws itself with them rather than advertising tools it cannot\nreach.\n\nBodies load on demand, so a session that never touches PostgreSQL pays nothing\nfor any of this.\n\n",
+   "full_chars": 1699,
+   "sent_chars": 1699,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "heading_path": "dsh-assist-chat > FAQ",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5967bf1fb7c4c83dc32d04defbaa383ddb4d794f5269a682e4bbce015dcd2faa",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**Why can I not find it in the left session list?**\nBy design. The branch exists as a real Session (it has to, to have its own agent), but its catalog row is hidden while the tab is open, so your list stays clean. Close the tab and it is archived.\n\n**Does it see what I say in the main thread afterwards?**\nNo. A fork is a snapshot: the branch knows the conversation up to the moment you opened it. If you want the newer context, close the tab and open a fresh one.\n\n**Does anything I ask here pollute the main conversation?**\nNo. Separate Session, separate transcript. The main thread is byte-for-byte unchanged.\n\n**Can I keep several open?**\nYes — the dock supports tabs and split panes. Each branch is tied to the conversation it was forked from, and `Ctrl+Shift+B` opens or focuses the side chat of the conversation on screen. The single instance is scoped per conversation: sessions A and B each keep their own side-chat tab, while pressing the shortcut again in the same conversation only focuses the tab that is already open.\n\n**Why did my message disappear once?**\nIf a branch gets archived while its tab is still open, DSH rejects its model steps silently. This plugin only archives on tab close, and attempts to restore a branch that is somehow still archived. If you ever see it, reopen the tab.\n\n",
+   "full_chars": 1316,
+   "sent_chars": 1316,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "lilixinsniper/dsh-intent-recognition",
+   "chunk_id": "md_cap512-a5a4ef03e2cdfadb",
+   "heading_path": "dsh-intent-recognition > Database connection (advanced edition)",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lilixinsniper/dsh-intent-recognition/blob/HEAD/README.md#database-connection-advanced-edition",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e961a8d68533397ccf905fe6493c90d83628f89dcf003610cb6d5cf13cd388f3",
+   "readme_path": "README.md",
+   "quote": "- **Priority**: explicit basic choice > page-saved DSN > `cordis.patch.yml` `databaseUrl` (only counts when reachable) > basic fallback. An unreachable page-saved DSN never silently falls back to basic (that would split your data) — the panel still opens, management routes answer 503, and you recover by fixing the connection or explicitly switching back to basic.\n- **Persistence**: `%APPDATA%/dsh-intent-recognition/` (Windows), `~/Library/Application Support/dsh-intent-recognition/` (macOS), `~/.config/dsh-intent-recognition/` (Linux); override with the `DSH_INTENT_RECOGNITION_CONFIG` env var. Inside: `connection.json` (advanced DSN; password masked as `***` in API responses, submitting `***` keeps the stored one), `data.json` (basic-edition data), `storage.json` (explicit basic marker). All files are mode 0600.\n- **pgvector**: with `autoMigrate` on, a successful save runs `CREATE EXTENSION IF NOT EXISTS vector` plus schema migration automatically; the test button warns beforehand when the target lacks pgvector. A database without pgvector can be connected, but L2 stays unavailable (the page says so).\n- **Database maintenance**: below the connection form, **Check / Create / Drop database** buttons manage the DSN's target database. Create does everything in one shot — **create the database, install pgvector, and initialize all `ir_*` tables**. Drop is destructive: a red warning dialog requires typing the full database name to confirm, and system databases (`postgres`/`template0`/`template1`) are refused. Maintenance runs with the same credentials against the instance's `postgres` maintenance database, so it works even while the business database does not exist yet.\n\n",
+   "full_chars": 1694,
+   "sent_chars": 1694,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 25,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 25,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1756,
+  "prompt_tokens": 2406,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-7f2ff84aaa11c85e",
+   "repo": "tomowang/dsh-data-agent",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7833761f1b0e62f2",
+   "repo": "kichare/dsh-local-dba",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2cf583e7508ffc15",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-61856fecbeb9df41",
+   "repo": "tableau-China/dsh-tableau-twb-viewer",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a1948e461242d80f",
+   "repo": "hedeqiang/dsh-nl2sql",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0596ac240c254d98",
+   "repo": "czNail/Stellane",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8802456376507f88",
+   "repo": "tieveto666-code/dsh-data-mode",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] czNail/Stellane — Stellane\n# Stellane\n\n**Understand your Postgres data. Explore different paths. Keep the evidence for every result.**\n\nStellane is a DeepSeek Harness plugin for asking questions and testing ideas in ordinary chat. It helps the Agent understand tables, remember verified relationships and revisit them when data changes. With Neon branching or Stello, the Agent can try alternative changes on separate database branches, compare their results and keep the source unchanged through Stellane.\n\nMultiple trial paths are central to Stellane: start from a common baseline, let each idea develop independently, then make a decision with evidence. The side panel shows sources, memory, SQL, experiment progress and retained results.\n\n[中文说明](README.zh-CN.md) · [Try the demos](examples/README.md) · [Branch experiment walkthrough](docs/experiments.md) · [Product decisions](PRODUCT.md) · [Development and testing](DEVELOPMENT.md) · [Install, upgrade and remove](docs/install-and-maintain.md) · [Data and privacy](docs/data-and-privacy.md)\n\n\n\n[2] tieveto666-code/dsh-data-mode — dsh-data-mode\n# dsh-data-mode\n\nA DeepSeek Harness (DSH) plugin that adds a **Data Mode** session type for **read-only analytics in chat**.\n\nConnect PostgreSQL, MySQL, or SQLite, or upload CSV / Excel files. Ask questions in natural language. The agent inspects schema, previews rows, and runs read-only SQL. You can also attach business definitions (metrics, aliases, formulas) to each source so answers follow your vocabulary.\n\nThe plugin is meant for **stock DSH** (web UI). It does not change the built-in Standard, PTC, Minimal, or Creative presets, and those sessions never see the SQL tools. New chats still default to Standard Mode. The Data source panel is localized in **Chinese and English**.\n\n## Preview\n\nData Mode answering with a knowledge-defined metric:\n\nRegister and select a data source, then preview tables:\n\nMaintain per-source knowledge (names, descriptions, BM25 recall):\n\n## Why this exists\n\nDSH is strong at coding agents. Data Mode is for a different job: **ask your own tables questions without leaving the conversation**, and without giving the model write access to the database.\n\nTypical uses:\n\n- “What were last month’s orders by category?”\n- “Which SKUs are low on stock?”\n- “Use our definition of GMV, not a guess.”\n\n## Capabilities\n\n### Data source registry\n\nFrom the composer **Data source** control (visible only in Data Mode):\n\n- Connect **PostgreSQL**, **MySQL**, or **SQLite**\n- Upload **CSV** or **XLSX** tables into the workspace (the query engine can also read CSV / Parquet / XLSX when DuckDB is available)\n- Preview tables and sample rows before asking\n- Select exactly one source for the current session (unselected sources are invisible to the agent)\n- Remove a registered source (its knowledge file is removed with it)\n\nPasswords are stored in `$DSH_HOME/data-mode/secrets.yaml`, not in the catalog.\n\nBuilt-in demos `demo-sqlite` and `demo-xlsx` appear when the catalog is empty, so you can try the flow immediately.\n\n\n\n[3] mirelconstantin/dsh-postgres-expert — How they load themselves\n## How they load themselves\n\nYou do not have to invoke a skill, and you do not have to remember a name. The\nharness does the routing, and it happens before the model ever decides anything:\n\n1. **Every skill announces itself.** At the first step of a session the harness\n   injects an `<available_skills>` catalog carrying each skill's name and\n   description — nothing else, no bodies. Each session gets this\n   automatically.\n2. **The descriptions are the routing table.** They are written for it: pg-aiguide\n   packs each description with trigger phrases and a keyword line (`PostgreSQL,\n   Postgres, schema, table design, indexes, constraints, hypertable, semantic\n   search, …`). That is what makes the match, not anything this plugin does.\n3. **The model loads the one it needs.** When the task is PostgreSQL, the model\n   calls `skill({ name })` by itself. That is the whole mechanism.\n\nSo \"when it is about postgres\" is already the behaviour: ask for a schema and\nthe model loads `postgres` or `design-postgres-tables` on its own. Ask about\nReact and nothing loads, because the catalog is the only thing in the prompt.\n\nThis plugin's own `postgres-expert-prompt` section reinforces it by naming the\nskills and the MCP tool, so the model does not have to infer the tools exist.\n\nThe one thing this cannot do is override a deliberate restriction: a preset's\n`tools.restrict({ allow: [...] })`, a subagent's `toolFilter` or a disabled\n`postgres-expert-skills` row removes the skills from that scope, and the prompt\nsection withdraws itself with them rather than advertising tools it cannot\nreach.\n\nBodies load on demand, so a session that never touches PostgreSQL pays nothing\nfor any of this.\n\n\n\n[4] sleep123937/dsh-assist-chat — dsh-assist-chat > FAQ\n## FAQ\n\n**Why can I not find it in the left session list?**\nBy design. The branch exists as a real Session (it has to, to have its own agent), but its catalog row is hidden while the tab is open, so your list stays clean. Close the tab and it is archived.\n\n**Does it see what I say in the main thread afterwards?**\nNo. A fork is a snapshot: the branch knows the conversation up to the moment you opened it. If you want the newer context, close the tab and open a fresh one.\n\n**Does anything I ask here pollute the main conversation?**\nNo. Separate Session, separate transcript. The main thread is byte-for-byte unchanged.\n\n**Can I keep several open?**\nYes — the dock supports tabs and split panes. Each branch is tied to the conversation it was forked from, and `Ctrl+Shift+B` opens or focuses the side chat of the conversation on screen. The single instance is scoped per conversation: sessions A and B each keep their own side-chat tab, while pressing the shortcut again in the same conversation only focuses the tab that is already open.\n\n**Why did my message disappear once?**\nIf a branch gets archived while its tab is still open, DSH rejects its model steps silently. This plugin only archives on tab close, and attempts to restore a branch that is somehow still archived. If you ever see it, reopen the tab.\n\n\n\n[5] lilixinsniper/dsh-intent-recognition — dsh-intent-recognition > Database connection (advanced edition)\n- **Priority**: explicit basic choice > page-saved DSN > `cordis.patch.yml` `databaseUrl` (only counts when reachable) > basic fallback. An unreachable page-saved DSN never silently falls back to basic (that would split your data) — the panel still opens, management routes answer 503, and you recover by fixing the connection or explicitly switching back to basic.\n- **Persistence**: `%APPDATA%/dsh-intent-recognition/` (Windows), `~/Library/Application Support/dsh-intent-recognition/` (macOS), `~/.config/dsh-intent-recognition/` (Linux); override with the `DSH_INTENT_RECOGNITION_CONFIG` env var. Inside: `connection.json` (advanced DSN; password masked as `***` in API responses, submitting `***` keeps the stored one), `data.json` (basic-edition data), `storage.json` (explicit basic marker). All files are mode 0600.\n- **pgvector**: with `autoMigrate` on, a successful save runs `CREATE EXTENSION IF NOT EXISTS vector` plus schema migration automatically; the test button warns beforehand when the target lacks pgvector. A database without pgvector can be connected, but L2 stays unavailable (the page says so).\n- **Database maintenance**: below the connection form, **Check / Create / Drop database** buttons manage the DSN's target database. Create does everything in one shot — **create the database, install pgvector, and initialize all `ir_*` tables**. Drop is destructive: a red warning dialog requires typing the full database name to confirm, and system databases (`postgres`/`template0`/`template1`) are refused. Maintenance runs with the same credentials against the instance's `postgres` maintenance database, so it works even while the business database does not exist yet.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I have a Postgres database and would rather ask questions about it in ordinary chat. Can the assistant learn my tables and try a change on a separate branch so the real data stays untouched?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2406
+ },
+ "generation": {
+  "text": "Yes, the **czNail/Stellane** plugin allows you to ask questions about your Postgres data in ordinary chat and test changes on separate branches while keeping the source data unchanged.\n\n*   **Learning Tables**: Stellane helps the Agent understand tables and remember verified relationships [1].\n*   **Branching for Testing**: With Neon branching or Stello, the Agent can try alternative changes on separate database branches, compare their results, and keep the source unchanged through Stellane [1].\n*   **Ordinary Chat**: Stellane is a DeepSeek Harness plugin for asking questions and testing ideas in ordinary chat [1].\n\nThe **tieveto666-code/dsh-data-mode** plugin also allows asking questions about Postgres in chat but is designed for **read-only analytics** and does not support testing changes on separate branches [2].\n\nThe **mirelconstantin/dsh-postgres-expert** plugin routes PostgreSQL tasks automatically but does not mention creating separate branches to test changes [3].\n\nThe **sleep123937/dsh-assist-chat** plugin supports forking sessions (branches) to create separate conversations, but it does not explicitly state that it can test database changes on a separate branch while keeping the real data untouched [4].\n\nThe **lilixinsniper/dsh-intent-recognition** plugin manages database",
+  "raw_text": "Yes, the **czNail/Stellane** plugin allows you to ask questions about your Postgres data in ordinary chat and test changes on separate branches while keeping the source data unchanged.\n\n*   **Learning Tables**: Stellane helps the Agent understand tables and remember verified relationships [1].\n*   **Branching for Testing**: With Neon branching or Stello, the Agent can try alternative changes on separate database branches, compare their results, and keep the source unchanged through Stellane [1].\n*   **Ordinary Chat**: Stellane is a DeepSeek Harness plugin for asking questions and testing ideas in ordinary chat [1].\n\nThe **tieveto666-code/dsh-data-mode** plugin also allows asking questions about Postgres in chat but is designed for **read-only analytics** and does not support testing changes on separate branches [2].\n\nThe **mirelconstantin/dsh-postgres-expert** plugin routes PostgreSQL tasks automatically but does not mention creating separate branches to test changes [3].\n\nThe **sleep123937/dsh-assist-chat** plugin supports forking sessions (branches) to create separate conversations, but it does not explicitly state that it can test database changes on a separate branch while keeping the real data untouched [4].\n\nThe **lilixinsniper/dsh-intent-recognition** plugin manages database",
+  "thinking": "",
+  "prompt_tokens": 2406,
+  "completion_tokens": 280,
+  "ttft_ms": 1238.26,
+  "generation_ms": 27604.78,
+  "decode_ms": 26366.52,
+  "tokens_per_sec": 10.62,
+  "tokens_per_sec_incl_prefill": 10.14,
+  "finish_reason": "length"
+ },
+ "answer": "Yes, the **czNail/Stellane** plugin allows you to ask questions about your Postgres data in ordinary chat and test changes on separate branches while keeping the source data unchanged.\n\n*   **Learning Tables**: Stellane helps the Agent understand tables and remember verified relationships [1].\n*   **Branching for Testing**: With Neon branching or Stello, the Agent can try alternative changes on separate database branches, compare their results, and keep the source unchanged through Stellane [1].\n*   **Ordinary Chat**: Stellane is a DeepSeek Harness plugin for asking questions and testing ideas in ordinary chat [1].\n\nThe **tieveto666-code/dsh-data-mode** plugin also allows asking questions about Postgres in chat but is designed for **read-only analytics** and does not support testing changes on separate branches [2].\n\nThe **mirelconstantin/dsh-postgres-expert** plugin routes PostgreSQL tasks automatically but does not mention creating separate branches to test changes [3].\n\nThe **sleep123937/dsh-assist-chat** plugin supports forking sessions (branches) to create separate conversations, but it does not explicitly state that it can test database changes on a separate branch while keeping the real data untouched [4].\n\nThe **lilixinsniper/dsh-intent-recognition** plugin manages database",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "czNail/Stellane",
+   "chunk_id": "md_cap512-b1dbdfdb1ce1277b",
+   "heading_path": "Stellane",
+   "url": "https://github.com/czNail/Stellane/blob/HEAD/README.md#stellane",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "tieveto666-code/dsh-data-mode",
+   "chunk_id": "md_cap512-87de1ffa6d9b761a",
+   "heading_path": "dsh-data-mode",
+   "url": "https://github.com/tieveto666-code/dsh-data-mode/blob/HEAD/README.md#dsh-data-mode",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "mirelconstantin/dsh-postgres-expert",
+   "chunk_id": "md_cap512-e51f0045aae53ee9",
+   "heading_path": "How they load themselves",
+   "url": "https://github.com/mirelconstantin/dsh-postgres-expert/blob/HEAD/README.md#how-they-load-themselves",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "heading_path": "dsh-assist-chat > FAQ",
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "lilixinsniper/dsh-intent-recognition",
+   "chunk_id": "md_cap512-a5a4ef03e2cdfadb",
+   "heading_path": "dsh-intent-recognition > Database connection (advanced edition)",
+   "url": "https://github.com/lilixinsniper/dsh-intent-recognition/blob/HEAD/README.md#database-connection-advanced-edition",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "czNail/Stellane",
+    "chunk_id": "md_cap512-b1dbdfdb1ce1277b",
+    "heading_path": "Stellane",
+    "citation_status": "head_only",
+    "url": "https://github.com/czNail/Stellane/blob/HEAD/README.md#stellane"
+   },
+   {
+    "number": 2,
+    "repo": "tieveto666-code/dsh-data-mode",
+    "chunk_id": "md_cap512-87de1ffa6d9b761a",
+    "heading_path": "dsh-data-mode",
+    "citation_status": "head_only",
+    "url": "https://github.com/tieveto666-code/dsh-data-mode/blob/HEAD/README.md#dsh-data-mode"
+   },
+   {
+    "number": 3,
+    "repo": "mirelconstantin/dsh-postgres-expert",
+    "chunk_id": "md_cap512-e51f0045aae53ee9",
+    "heading_path": "How they load themselves",
+    "citation_status": "head_only",
+    "url": "https://github.com/mirelconstantin/dsh-postgres-expert/blob/HEAD/README.md#how-they-load-themselves"
+   },
+   {
+    "number": 4,
+    "repo": "sleep123937/dsh-assist-chat",
+    "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+    "heading_path": "dsh-assist-chat > FAQ",
+    "citation_status": "head_only",
+    "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   5
+  ],
+  "uncited_claims": [
+   "Yes, the **czNail/Stellane** plugin allows you to ask questions about your Postgres data in ordinary chat and test changes on separate branches while keeping the source data unchanged.",
+   "The **lilixinsniper/dsh-intent-recognition** plugin manages database"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 6,
+  "n_sentences": 8,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 86.148,
+  "evidence_ms": 63.25,
+  "generation_ms": 27604.78,
+  "ttft_ms": 1238.26,
+  "end_to_end_ms": 27754.18,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:16:43Z",
+   "generation_ms": 27610.79,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:16:43Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:16:43Z"
+ }
+}

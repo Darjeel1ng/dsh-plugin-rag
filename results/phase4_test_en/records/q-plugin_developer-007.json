@@ -1,0 +1,509 @@
+{
+ "question_id": "q-plugin_developer-007",
+ "task_type": null,
+ "subtype": null,
+ "question": "Pointing a second profile at the same harness home isolates nothing - sessions and stored credentials are shared. I need a sibling home that holds exactly one relay key and its own conversations, with nothing copied across from my main install.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 98.862,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 12.952,
+    "encode_ms": 0.0,
+    "search_ms": 13.175
+   },
+   "dense": {
+    "retrieve_ms": 82.046,
+    "encode_ms": 60.759,
+    "search_ms": 21.927
+   },
+   "fusion_ms": 0.621,
+   "evidence_ms": 0.302,
+   "total_ms": 98.732
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "AlannerFranklin/dsh-relay-isolation",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cc743d46e44edb24",
+     "md_cap512-040ad12d61c9a2a4",
+     "md_cap512-68e18e2a4504321b"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "lyuwen/dsh-agent-relay",
+    "rrf_score": 0.198717948718,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-210ef729e7379f9b",
+     "md_cap512-782f2f71d94974cd",
+     "md_cap512-ab085ec3fc0156ab"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "ranxianglei/billion-context",
+    "rrf_score": 0.152027027027,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b4a7f3206c0c3718",
+     "md_cap512-100fee5499045e94",
+     "md_cap512-a749ce86fc7d3c86"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "CJYLZS/dsh-browser",
+    "rrf_score": 0.130787037037,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e01c61ea8c02fc80",
+     "md_cap512-5e126ebce0ac44db"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "grunmin/dsh-acp-enhanced",
+    "rrf_score": 0.130398671096,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b8cab0e5aaffba77",
+     "md_cap512-090b8ae4a5434ed8",
+     "md_cap512-c8b0a51c90577f34"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "sorsama/deepseek-harness-relay",
+    "rrf_score": 0.115800865801,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1942c9e4cb43d540",
+     "md_cap512-c86f43c6316b419f",
+     "md_cap512-2f34b7925111679d"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Stijnus/dsh-move-to-workspace",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-12f41d4aeceb086e",
+     "md_cap512-648b13c17de9548e"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "tancheng33/dsh-credentials-vault",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-05bc80cd16c7006e"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "icrefin/dsh-remote-control",
+    "rrf_score": 0.084546472564,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-815ed6286a3c4506",
+     "md_cap512-6d4db127722baaae",
+     "md_cap512-397197024166635c"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Oliver0804/dsh-discord-bot",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a787a7571bcd5b29"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "AlannerFranklin/dsh-relay-isolation",
+   "chunk_id": "md_cap512-cc743d46e44edb24",
+   "heading_path": "dsh-relay-isolation",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/AlannerFranklin/dsh-relay-isolation/blob/befdfedd9b8b48e467e9aa6fcc2f04615f237778/README.md#dsh-relay-isolation",
+   "citation_status": "pinned_commit",
+   "commit_sha": "befdfedd9b8b48e467e9aa6fcc2f04615f237778",
+   "readme_sha256": "9ed0b9c81a94b356a94ea0b9244a8a6a00eaf5bd866e6b060444bdd4df711220",
+   "readme_path": "README.md",
+   "quote": "# dsh-relay-isolation\n\n[English](#english) | [中文](#中文)\n\n## English\n\n> **0.4.0 — provider-agnostic.** The plugin no longer hardcodes AgentRouter, a\n> protocol, or a model list. You pass `provider` (api / baseURL / apiKeyEnv /\n> models); `api: \"auto\"` probes `/v1/responses` and then `/v1/chat/completions`\n> and records what actually works. `preset: \"agentrouter\"` stays available for\n> that relay's endpoint switch and User-Agent fence. The host-side network tool\n> moved to the standalone [`dsh-sandbox-net`](packages/sandbox-net) package, and\n> a generated environment installs it automatically.\n\nA DeepSeek Harness bundle that provisions **a separate `DSH_HOME`** for a\nthird-party model relay or any OpenAI-compatible endpoint, so relay traffic never\nruns inside your main Harness profile.\n\n### Why a separate home, not just a separate profile\n\nA profile only separates **plugin composition**. Sessions, storages, and\n`.credentials.yaml` live in `DSH_HOME` and are shared by every profile that uses\nthe same home — so a relay profile in `~/.dsh` still lists your main\nconversations and can read every key you stored. This plugin creates a sibling\nhome instead:\n\n```\n~/.dsh            main Harness: official models, your keys, your sessions\n~/.dsh-relay      relay home: one profile, one key, its own sessions\n```\n\nThe isolated home holds **only** `AGENTROUTER_API_KEY`; other credentials are\nnever copied.\n\n### Install\n\n```sh\ndsh plugin --profile <your-profile> add dsh-relay-isolation\n```\n\n",
+   "full_chars": 1495,
+   "sent_chars": 1495,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "lyuwen/dsh-agent-relay",
+   "chunk_id": "md_cap512-210ef729e7379f9b",
+   "heading_path": "Agent Relay > How it is wired (and what stays untouched) > Using it with the real environment (`web-relay`)",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lyuwen/dsh-agent-relay/blob/HEAD/README.md#using-it-with-the-real-environment-web-relay",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e21be1eff88fd03120bbdb7bc3865f121c0495404e21617e8b9abb3579243c9a",
+   "readme_path": "README.md",
+   "quote": "### Using it with the real environment (`web-relay`)\n\nA second instance runs inside the user's own `~/.dsh`, so it uses their real\ncredentials, models and session history. It is a **new** profile created from the\nshipped web template plus a copy of their own patch layer; their `web` profile\nis untouched.\n\n```sh\n# once: create the profile and mirror their bundle list + patch layer\nDSH_HOME=~/.dsh dsh --profile web-relay --from-default-profile web --help\ncp ~/.dsh/profiles/web/cordis.patch.yml ~/.dsh/profiles/web-relay/cordis.patch.yml\n#   (package.json: copy theirs, rename \"name\" to the new profile)\n\n# every boot\nDSH_HOME=~/.dsh dsh --profile web-relay \\\n  --patch \"$PWD/dev/web-relay.patch.yml\" --no-open --port 3100\n```\n\nNotes for that instance:\n\n- It keeps its own journal and Codex home (`relay-personal`, `codex-personal`),\n  so it never contends with the isolated `relay-dev` instance.\n- It shares `~/.dsh/storages` and `~/.dsh/sessions` with any other running host\n  on the same home. Two hosts are fine for reading history; keep heavy\n  workspace/registry edits in one host at a time.\n- `dev/web-relay.patch.yml` pins `agent-default-model` to a reachable model\n  because the profile's own selection (`pai`, `127.0.0.1:30808`) was not\n  reachable when it was booted. Remove that block or switch model in the GUI\n  once that endpoint is up.\n- Only sessions live **in that host** can be borrowed as members; sessions from\n  the other host appear in its history and can be resumed there.\n\n",
+   "full_chars": 1500,
+   "sent_chars": 1500,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "ranxianglei/billion-context",
+   "chunk_id": "md_cap512-b4a7f3206c0c3718",
+   "heading_path": "billion-context > How sessions work > Running multiple instances (#3633)",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ranxianglei/billion-context/blob/HEAD/README.md#running-multiple-instances-3633",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "412c053998e8688e0ea5ba7d7580e484faefc8728f9b9c7193ca174f68b378fe",
+   "readme_path": "README.md",
+   "quote": "### Running multiple instances (#3633)\n\n**One conversation belongs to one instance for its whole life.** Fold state,\nprefix affinity and the summary budget are keyed to a session id whose home is\nthe client's own history — and the session's rows live in that instance's\n`index.db`. There is no shared store between instances: nothing replicates,\nnothing fails over, nothing rehydrates a session onto a different instance.\n\nConsequences for anyone tempted to put several instances behind one Service:\n\n- **Sticky routing is required, and `ClientIP` affinity is the wrong kind.**\n  The conversation identity lives in a header or the request body, not the\n  source IP — a Service can only hash on IP, so a client pinned to replica N\n  silently loses *every* session when replica N dies (buying throughput while\n  selling away availability, exactly when you scaled out because of load).\n  Correct routing is an L7 proxy hashing a conversation header\n  (`x-bili-plugin-conversation`, `x-opencode-session-id`, `x-acp-session`, …)\n  onto a backend — and the client actually sending one (header-less clients\n  get prefix affinity instead, which an L7 proxy cannot hash).\n- **Instance count is volume count.** The state directory is one local\n  directory with SQLite in WAL mode (`busy_timeout=5000`); a coherent shared\n  `-shm` and working byte-range locks across writers require an RWO volume\n  that is never shared. Pointing two instances at the same RWX/NFS path does\n  not give you a shared store — it gives you silent corruption behind a\n  timeout. One RWO volume per instance, `storage.unified` included: \"unified\"\n  means one store *for that instance* (sessions + CCR + CAS in one\n  `index.db`), not one store for the fleet.\n- **The workload that actually scales** is *many independent short-lived\n  conversations* — one proxy per client or per lane — not *one long\n  conversation load-balanced across proxies*. Long conversations are\n  single-instance by design.\n\n",
+   "full_chars": 1964,
+   "sent_chars": 1964,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "CJYLZS/dsh-browser",
+   "chunk_id": "md_cap512-e01c61ea8c02fc80",
+   "heading_path": "dsh-browser > Understand the design",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/CJYLZS/dsh-browser/blob/0c566bc6d87a8609909b2a4abb86f70693aa4fcd/README.md#understand-the-design",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0c566bc6d87a8609909b2a4abb86f70693aa4fcd",
+   "readme_sha256": "e4e6115f410585c6ddf8a21d1f85c8050da4646f8b3f053ed3e4fa8c4874d4d7",
+   "readme_path": "README.md",
+   "quote": "- **Two independent paths resolve the same session.** The sidebar pane is registered into a session-scoped slot, so its registration receives the session id and names it on the viewer socket; a tool call has no pane, so it takes the session from the agent executing it (`exec.agent.id`, which is the same `SessionId` the API layer resumes sessions with). Neither path can reach a browser belonging to another conversation, and a tool called with no session — a scheduled job, or a subagent without one — fails instead of landing in somebody's browser.\n- **One process per profile.** Chrome locks a profile directory to a single running process, so the configured profile directory is a *parent*: the browsers of one shared unit each get a subdirectory under it, named with the harness's own id escaping. Which unit depends on `profileMode` — one per conversation in `session` mode, one per project in `workspace` mode, and `temp` keeps nothing at all — so whether sign-ins carry over is the mode's answer alone. Stated plainly, because it is the price of the isolation: in the default mode **sign-ins are not shared between conversations, and do not survive the browser.** Sessions keep their identity across reopen, so a `session`-mode conversation returns to its own profile.\n- **Ports are allocated, not assumed.** The configuration names a *window* of ports (`debugPortMin`–`debugPortMax`) because one number could never be the address: every session gets its own browser and its own listener. Each browser takes the lowest port in the window it can actually bind and holds it until it exits, because a probe's answer is stale the moment it is given. The top of the window is what stops a search from wandering into whatever else the machine runs: a browser that finds nothing free inside it fails with the window in the message. `GET /dsh-browser/status` reports the port each session ended up on; nothing should assume it is one of the configured values.\n- **The mirror belongs to a CDP session, not to the pane.** `Page.startScreencast` is attached to one CDP session, and every path that starts a browser — the pane's restart, recovery from a crash, a launch setting change — replaces that session. A newly started browser therefore re-attaches the cast as soon as it is ready if anyone is watching, or a pane left open across a restart would keep its last frame forever",
+   "full_chars": 2378,
+   "sent_chars": 2378,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 24,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 24,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1764,
+  "prompt_tokens": 2424,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-b8cab0e5aaffba77",
+   "repo": "grunmin/dsh-acp-enhanced",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1942c9e4cb43d540",
+   "repo": "sorsama/deepseek-harness-relay",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-12f41d4aeceb086e",
+   "repo": "Stijnus/dsh-move-to-workspace",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-05bc80cd16c7006e",
+   "repo": "tancheng33/dsh-credentials-vault",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-815ed6286a3c4506",
+   "repo": "icrefin/dsh-remote-control",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a787a7571bcd5b29",
+   "repo": "Oliver0804/dsh-discord-bot",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-040ad12d61c9a2a4",
+   "repo": "AlannerFranklin/dsh-relay-isolation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-782f2f71d94974cd",
+   "repo": "lyuwen/dsh-agent-relay",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] AlannerFranklin/dsh-relay-isolation — dsh-relay-isolation\n# dsh-relay-isolation\n\n[English](#english) | [中文](#中文)\n\n## English\n\n> **0.4.0 — provider-agnostic.** The plugin no longer hardcodes AgentRouter, a\n> protocol, or a model list. You pass `provider` (api / baseURL / apiKeyEnv /\n> models); `api: \"auto\"` probes `/v1/responses` and then `/v1/chat/completions`\n> and records what actually works. `preset: \"agentrouter\"` stays available for\n> that relay's endpoint switch and User-Agent fence. The host-side network tool\n> moved to the standalone [`dsh-sandbox-net`](packages/sandbox-net) package, and\n> a generated environment installs it automatically.\n\nA DeepSeek Harness bundle that provisions **a separate `DSH_HOME`** for a\nthird-party model relay or any OpenAI-compatible endpoint, so relay traffic never\nruns inside your main Harness profile.\n\n### Why a separate home, not just a separate profile\n\nA profile only separates **plugin composition**. Sessions, storages, and\n`.credentials.yaml` live in `DSH_HOME` and are shared by every profile that uses\nthe same home — so a relay profile in `~/.dsh` still lists your main\nconversations and can read every key you stored. This plugin creates a sibling\nhome instead:\n\n```\n~/.dsh            main Harness: official models, your keys, your sessions\n~/.dsh-relay      relay home: one profile, one key, its own sessions\n```\n\nThe isolated home holds **only** `AGENTROUTER_API_KEY`; other credentials are\nnever copied.\n\n### Install\n\n```sh\ndsh plugin --profile <your-profile> add dsh-relay-isolation\n```\n\n\n\n[2] lyuwen/dsh-agent-relay — Agent Relay > How it is wired (and what stays untouched) > Using it with the real environment (`web-relay`)\n### Using it with the real environment (`web-relay`)\n\nA second instance runs inside the user's own `~/.dsh`, so it uses their real\ncredentials, models and session history. It is a **new** profile created from the\nshipped web template plus a copy of their own patch layer; their `web` profile\nis untouched.\n\n```sh\n# once: create the profile and mirror their bundle list + patch layer\nDSH_HOME=~/.dsh dsh --profile web-relay --from-default-profile web --help\ncp ~/.dsh/profiles/web/cordis.patch.yml ~/.dsh/profiles/web-relay/cordis.patch.yml\n#   (package.json: copy theirs, rename \"name\" to the new profile)\n\n# every boot\nDSH_HOME=~/.dsh dsh --profile web-relay \\\n  --patch \"$PWD/dev/web-relay.patch.yml\" --no-open --port 3100\n```\n\nNotes for that instance:\n\n- It keeps its own journal and Codex home (`relay-personal`, `codex-personal`),\n  so it never contends with the isolated `relay-dev` instance.\n- It shares `~/.dsh/storages` and `~/.dsh/sessions` with any other running host\n  on the same home. Two hosts are fine for reading history; keep heavy\n  workspace/registry edits in one host at a time.\n- `dev/web-relay.patch.yml` pins `agent-default-model` to a reachable model\n  because the profile's own selection (`pai`, `127.0.0.1:30808`) was not\n  reachable when it was booted. Remove that block or switch model in the GUI\n  once that endpoint is up.\n- Only sessions live **in that host** can be borrowed as members; sessions from\n  the other host appear in its history and can be resumed there.\n\n\n\n[3] ranxianglei/billion-context — billion-context > How sessions work > Running multiple instances (#3633)\n### Running multiple instances (#3633)\n\n**One conversation belongs to one instance for its whole life.** Fold state,\nprefix affinity and the summary budget are keyed to a session id whose home is\nthe client's own history — and the session's rows live in that instance's\n`index.db`. There is no shared store between instances: nothing replicates,\nnothing fails over, nothing rehydrates a session onto a different instance.\n\nConsequences for anyone tempted to put several instances behind one Service:\n\n- **Sticky routing is required, and `ClientIP` affinity is the wrong kind.**\n  The conversation identity lives in a header or the request body, not the\n  source IP — a Service can only hash on IP, so a client pinned to replica N\n  silently loses *every* session when replica N dies (buying throughput while\n  selling away availability, exactly when you scaled out because of load).\n  Correct routing is an L7 proxy hashing a conversation header\n  (`x-bili-plugin-conversation`, `x-opencode-session-id`, `x-acp-session`, …)\n  onto a backend — and the client actually sending one (header-less clients\n  get prefix affinity instead, which an L7 proxy cannot hash).\n- **Instance count is volume count.** The state directory is one local\n  directory with SQLite in WAL mode (`busy_timeout=5000`); a coherent shared\n  `-shm` and working byte-range locks across writers require an RWO volume\n  that is never shared. Pointing two instances at the same RWX/NFS path does\n  not give you a shared store — it gives you silent corruption behind a\n  timeout. One RWO volume per instance, `storage.unified` included: \"unified\"\n  means one store *for that instance* (sessions + CCR + CAS in one\n  `index.db`), not one store for the fleet.\n- **The workload that actually scales** is *many independent short-lived\n  conversations* — one proxy per client or per lane — not *one long\n  conversation load-balanced across proxies*. Long conversations are\n  single-instance by design.\n\n\n\n[4] CJYLZS/dsh-browser — dsh-browser > Understand the design\n- **Two independent paths resolve the same session.** The sidebar pane is registered into a session-scoped slot, so its registration receives the session id and names it on the viewer socket; a tool call has no pane, so it takes the session from the agent executing it (`exec.agent.id`, which is the same `SessionId` the API layer resumes sessions with). Neither path can reach a browser belonging to another conversation, and a tool called with no session — a scheduled job, or a subagent without one — fails instead of landing in somebody's browser.\n- **One process per profile.** Chrome locks a profile directory to a single running process, so the configured profile directory is a *parent*: the browsers of one shared unit each get a subdirectory under it, named with the harness's own id escaping. Which unit depends on `profileMode` — one per conversation in `session` mode, one per project in `workspace` mode, and `temp` keeps nothing at all — so whether sign-ins carry over is the mode's answer alone. Stated plainly, because it is the price of the isolation: in the default mode **sign-ins are not shared between conversations, and do not survive the browser.** Sessions keep their identity across reopen, so a `session`-mode conversation returns to its own profile.\n- **Ports are allocated, not assumed.** The configuration names a *window* of ports (`debugPortMin`–`debugPortMax`) because one number could never be the address: every session gets its own browser and its own listener. Each browser takes the lowest port in the window it can actually bind and holds it until it exits, because a probe's answer is stale the moment it is given. The top of the window is what stops a search from wandering into whatever else the machine runs: a browser that finds nothing free inside it fails with the window in the message. `GET /dsh-browser/status` reports the port each session ended up on; nothing should assume it is one of the configured values.\n- **The mirror belongs to a CDP session, not to the pane.** `Page.startScreencast` is attached to one CDP session, and every path that starts a browser — the pane's restart, recovery from a crash, a launch setting change — replaces that session. A newly started browser therefore re-attaches the cast as soon as it is ready if anyone is watching, or a pane left open across a restart would keep its last frame forever\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Pointing a second profile at the same harness home isolates nothing - sessions and stored credentials are shared. I need a sibling home that holds exactly one relay key and its own conversations, with nothing copied across from my main install.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2424
+ },
+ "generation": {
+  "text": "The `dsh-relay-isolation` plugin from `AlannerFranklin/dsh-relay-isolation` creates a sibling home (e.g., `~/.dsh-relay`) that holds exactly one relay key (`AGENTROUTER_API_KEY`) and its own conversations, with no credentials copied from the main install [1].\n\nIn contrast, pointing a second profile at the same harness home (e.g., `lyuwen/dsh-agent-relay` using `~/.dsh`) does not isolate sessions or credentials; it shares `~/.dsh/storages` and `~/.dsh/sessions` with other hosts on that home, and the profile uses the user's real credentials and session history [2].\n\nThe `billion-context` plugin from `ranxianglei/billion-context` also explicitly states that there is no shared store between instances when running multiple instances, and sessions live in the instance's own `index.db` [3].\n\nThe `dsh-browser` plugin from `CJYLZS/dsh-browser` operates within a single `DSH_HOME` and does not create a separate home for isolation; instead, it uses one process per profile within the shared unit's directory structure [4].",
+  "raw_text": "The `dsh-relay-isolation` plugin from `AlannerFranklin/dsh-relay-isolation` creates a sibling home (e.g., `~/.dsh-relay`) that holds exactly one relay key (`AGENTROUTER_API_KEY`) and its own conversations, with no credentials copied from the main install [1].\n\nIn contrast, pointing a second profile at the same harness home (e.g., `lyuwen/dsh-agent-relay` using `~/.dsh`) does not isolate sessions or credentials; it shares `~/.dsh/storages` and `~/.dsh/sessions` with other hosts on that home, and the profile uses the user's real credentials and session history [2].\n\nThe `billion-context` plugin from `ranxianglei/billion-context` also explicitly states that there is no shared store between instances when running multiple instances, and sessions live in the instance's own `index.db` [3].\n\nThe `dsh-browser` plugin from `CJYLZS/dsh-browser` operates within a single `DSH_HOME` and does not create a separate home for isolation; instead, it uses one process per profile within the shared unit's directory structure [4].",
+  "thinking": "",
+  "prompt_tokens": 2424,
+  "completion_tokens": 256,
+  "ttft_ms": 966.68,
+  "generation_ms": 24782.51,
+  "decode_ms": 23815.82,
+  "tokens_per_sec": 10.75,
+  "tokens_per_sec_incl_prefill": 10.33,
+  "finish_reason": "stop"
+ },
+ "answer": "The `dsh-relay-isolation` plugin from `AlannerFranklin/dsh-relay-isolation` creates a sibling home (e.g., `~/.dsh-relay`) that holds exactly one relay key (`AGENTROUTER_API_KEY`) and its own conversations, with no credentials copied from the main install [1].\n\nIn contrast, pointing a second profile at the same harness home (e.g., `lyuwen/dsh-agent-relay` using `~/.dsh`) does not isolate sessions or credentials; it shares `~/.dsh/storages` and `~/.dsh/sessions` with other hosts on that home, and the profile uses the user's real credentials and session history [2].\n\nThe `billion-context` plugin from `ranxianglei/billion-context` also explicitly states that there is no shared store between instances when running multiple instances, and sessions live in the instance's own `index.db` [3].\n\nThe `dsh-browser` plugin from `CJYLZS/dsh-browser` operates within a single `DSH_HOME` and does not create a separate home for isolation; instead, it uses one process per profile within the shared unit's directory structure [4].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "AlannerFranklin/dsh-relay-isolation",
+   "chunk_id": "md_cap512-cc743d46e44edb24",
+   "heading_path": "dsh-relay-isolation",
+   "url": "https://github.com/AlannerFranklin/dsh-relay-isolation/blob/befdfedd9b8b48e467e9aa6fcc2f04615f237778/README.md#dsh-relay-isolation",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "lyuwen/dsh-agent-relay",
+   "chunk_id": "md_cap512-210ef729e7379f9b",
+   "heading_path": "Agent Relay > How it is wired (and what stays untouched) > Using it with the real environment (`web-relay`)",
+   "url": "https://github.com/lyuwen/dsh-agent-relay/blob/HEAD/README.md#using-it-with-the-real-environment-web-relay",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "ranxianglei/billion-context",
+   "chunk_id": "md_cap512-b4a7f3206c0c3718",
+   "heading_path": "billion-context > How sessions work > Running multiple instances (#3633)",
+   "url": "https://github.com/ranxianglei/billion-context/blob/HEAD/README.md#running-multiple-instances-3633",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "CJYLZS/dsh-browser",
+   "chunk_id": "md_cap512-e01c61ea8c02fc80",
+   "heading_path": "dsh-browser > Understand the design",
+   "url": "https://github.com/CJYLZS/dsh-browser/blob/0c566bc6d87a8609909b2a4abb86f70693aa4fcd/README.md#understand-the-design",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "AlannerFranklin/dsh-relay-isolation",
+    "chunk_id": "md_cap512-cc743d46e44edb24",
+    "heading_path": "dsh-relay-isolation",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/AlannerFranklin/dsh-relay-isolation/blob/befdfedd9b8b48e467e9aa6fcc2f04615f237778/README.md#dsh-relay-isolation"
+   },
+   {
+    "number": 2,
+    "repo": "lyuwen/dsh-agent-relay",
+    "chunk_id": "md_cap512-210ef729e7379f9b",
+    "heading_path": "Agent Relay > How it is wired (and what stays untouched) > Using it with the real environment (`web-relay`)",
+    "citation_status": "head_only",
+    "url": "https://github.com/lyuwen/dsh-agent-relay/blob/HEAD/README.md#using-it-with-the-real-environment-web-relay"
+   },
+   {
+    "number": 3,
+    "repo": "ranxianglei/billion-context",
+    "chunk_id": "md_cap512-b4a7f3206c0c3718",
+    "heading_path": "billion-context > How sessions work > Running multiple instances (#3633)",
+    "citation_status": "head_only",
+    "url": "https://github.com/ranxianglei/billion-context/blob/HEAD/README.md#running-multiple-instances-3633"
+   },
+   {
+    "number": 4,
+    "repo": "CJYLZS/dsh-browser",
+    "chunk_id": "md_cap512-e01c61ea8c02fc80",
+    "heading_path": "dsh-browser > Understand the design",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/CJYLZS/dsh-browser/blob/0c566bc6d87a8609909b2a4abb86f70693aa4fcd/README.md#understand-the-design"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "In contrast, pointing a second profile at the same harness home (e.g., `lyuwen/dsh-agent-relay` using `~/.dsh`) does not isolate sessions or credentials;",
+   "The `dsh-browser` plugin from `CJYLZS/dsh-browser` operates within a single `DSH_HOME` and does not create a separate home for isolation;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 98.862,
+  "evidence_ms": 60.57,
+  "generation_ms": 24782.51,
+  "ttft_ms": 966.68,
+  "end_to_end_ms": 24941.94,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:30:05Z",
+   "generation_ms": 24788.17,
+   "finish_reason": "stop",
+   "completion_tokens": 256
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:30:05Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:30:05Z"
+ }
+}

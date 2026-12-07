@@ -1,0 +1,495 @@
+{
+ "question_id": "q-plugin_developer-027",
+ "task_type": null,
+ "subtype": null,
+ "question": "How fresh is the figure in dsh-plugin-balance-badge, and what happens to its polling when my connection dies for a while?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 98.757,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 11.481,
+    "encode_ms": 0.0,
+    "search_ms": 10.998
+   },
+   "dense": {
+    "retrieve_ms": 84.125,
+    "encode_ms": 61.311,
+    "search_ms": 23.475
+   },
+   "fusion_ms": 0.377,
+   "evidence_ms": 0.202,
+   "total_ms": 98.665
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "reg4916/dsh-plugin-balance-badge",
+    "rrf_score": 0.198863636364,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-329d35446b40a1c0",
+     "md_cap512-d50685a83f1bf3de",
+     "md_cap512-6391cbc929561e1b"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "navid-kianfar/dsh-usage-info",
+    "rrf_score": 0.159090909091,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-32e34bee9cef9dc8",
+     "md_cap512-bd89f392f92e68a2",
+     "md_cap512-1a589252dd58ad87"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "jeremytenjo/dsh-plugin-balance-indicator",
+    "rrf_score": 0.136645962733,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d408062b423b338f",
+     "md_cap512-867347a38a04cdf0",
+     "md_cap512-1f2b784237ee8290"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "gmen1057/dsh-arckep",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7b1caf0ea12798de",
+     "md_cap512-aef00efadf986c99"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "omdsh-plugins/omdsh-usage",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a0b1be2723359db3",
+     "md_cap512-f9785ef2857a6083",
+     "md_cap512-e994d0cf308d620d"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "stealthpro/dsh-composer-balance",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4e2dcb41e1ecd34a"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "sole373/dsh-agent-checkin",
+    "rrf_score": 0.105654761905,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cb5d094e919e772e"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "NeutronStar714/dsh-budget-watcher",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-202976f11fcffdaf",
+     "md_cap512-d40732e31eed985c",
+     "md_cap512-38ce516ff5d5d3f3"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "octisfall/dsh-account-balance",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bfcb10fde70a3267",
+     "md_cap512-0e77948a4b7e7b75",
+     "md_cap512-66ddf0cdf95e78cc"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "IamrrrED/dsh-balance-indicator",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3f3b5684cbded126",
+     "md_cap512-e5ec5c7ada036f25",
+     "md_cap512-07d5cabc0316d6ac"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "reg4916/dsh-plugin-balance-badge",
+   "chunk_id": "md_cap512-d50685a83f1bf3de",
+   "heading_path": "dsh-plugin-balance-badge",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#dsh-plugin-balance-badge",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7e1ccd866e3a8ff515cd56136897fb0636c9fb57022c7cb63c1dc2a34fc3b5ce",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-balance-badge\n\nAlways-visible **DeepSeek account balance** for DeepSeek Harness. A small pill in\nthe top-left window strip of the sidebar shows the same *Topped-up balance* as\n**Settings → Account**, and keeps itself up to date.\n\n```\n⬤ ⬤ ⬤        ⌄\n   ●  ██ $16.59        ← the balance pill (macOS window strip)\n   🐋 deepseek HARNESS\n   ⊕ Новая сессия\n```\n\n## Features\n\n- **Same number as Settings → Account** — reads the DeepSeek account Remote, not a\n  separate/provider-specific API.\n- **Refreshes itself**: on load, every 60 s while the page is visible, immediately when\n  the window regains focus, and immediately when the stored account credential changes\n  (sign-in, sign-out, grant rotation). Click the pill to refresh on demand.\n- **Backs off when the network does**: a failed read retries after 15 s, then 30 s, 60 s and\n  at most 120 s, so an outage is not polled at the normal cadence. One success resets it.\n- **Freshness you can see**: the tooltip reads `Updated 11:34 PM (5 min ago)` and keeps the\n  relative part current without spending a request.\n- **Honest states**: `…` while loading, `--` when signed out / unavailable, and the last\n  known amount plus a \"stale\" hint when a refresh fails — never a fake zero.\n- **Bonus balance** is shown separately in the tooltip (only when positive), exactly like\n  Settings → Account; it is never added to the topped-up amount.\n- **Localized** (en / ru / zh) and styled with Harness theme tokens, so it follows the\n  active theme and language.\n- **Accessible by default**: the amount is a polite live region, so it is announced when it\n  changes; the pill keeps a focus ring and a descriptive `aria-label`.\n- Pure presentation: no tools, no config, no Host service of its own.\n\n",
+   "full_chars": 1749,
+   "sent_chars": 1749,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "reg4916/dsh-plugin-balance-badge",
+   "chunk_id": "md_cap512-329d35446b40a1c0",
+   "heading_path": "dsh-plugin-balance-badge > Requirements",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#requirements",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7e1ccd866e3a8ff515cd56136897fb0636c9fb57022c7cb63c1dc2a34fc3b5ce",
+   "readme_path": "README.md",
+   "quote": "## Requirements\n\n- DeepSeek Harness `0.2.x` with the DeepSeek account feature available\n  (the same feature that renders Settings → Account).\n- On the macOS desktop build the pill sits in the window strip; on Web/Windows/Linux\n  shells it is placed beside the Settings row at the sidebar foot instead.\n\n## Install\n\n### From npm (prebuilt, recommended)\n\n```sh\ndsh plugin --profile <profile> add dsh-plugin-balance-badge\n```\n\nAn npm install is prebuilt: no repo download, no `allowBuilds` approval, and a\ndownload figure on the storefront. Use the GitHub spec below only to pin a\ncommit that is not published yet.\n\n### From the GUI (Desktop and Web)\n\nSettings → **Plugins** → **Add plugin**, then paste one of:\n\n```\ndsh-plugin-balance-badge\ngithub:reg4916/dsh-plugin-balance-badge\ngithub:reg4916/dsh-plugin-balance-badge#v1.0.2\n```\n\nThe Desktop app owns its profile, so this (or an agent using the `plugin_manager`\ntool) is the supported path there.\n\n### With an agent (plugin_manager tool)\n\nAsk the agent to run `install_bundle` with the target\n`dsh-plugin-balance-badge` (or the GitHub spec\n`github:reg4916/dsh-plugin-balance-badge`). It installs the package, selects the\nbundle, and applies it through the profile's HMR when available.\n\n### From the CLI (non-managed profiles)\n\n```sh\ndsh plugin --profile <profile> add dsh-plugin-balance-badge\n```\n\n### Manual (development)\n\n```sh\ngit clone https://github.com/reg4916/dsh-plugin-balance-badge.git\n# in your profile package.json: \"dsh-plugin-balance-badge\": \"link:/abs/path/to/clone\"\n# and append \"dsh-plugin-balance-badge\" to \"dsh.profile.bundles\"\nln -s /abs/path/to/clone <profile>/node_modules/dsh-plugin-balance-badge\n```\n\nRestart the app once if the profile's HMR is not running; afterwards client-plugin\nedits are picked up by the running page.\n\n## Uninstall\n\nRemove the dependency entry and the bundle name from the profile `package.json`,\nremove `node_modules/dsh-plugin-balance-badge` (and the lockfile importer entry if\nyou edited it by hand), then restart the app.\n\n",
+   "full_chars": 2027,
+   "sent_chars": 2027,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "reg4916/dsh-plugin-balance-badge",
+   "chunk_id": "md_cap512-6391cbc929561e1b",
+   "heading_path": "dsh-plugin-balance-badge > How it works",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7e1ccd866e3a8ff515cd56136897fb0636c9fb57022c7cb63c1dc2a34fc3b5ce",
+   "readme_path": "README.md",
+   "quote": "## How it works\n\n| Piece | Detail |\n|---|---|\n| Data | `ctx.remote.account.getState()` (local credential read) → `ctx.remote.account.getBalance({ version, locale, timezoneOffsetSeconds })` only while signed in |\n| Host chain | `accountController` → `deepseekAccount` → Platform `GET /api/v0/users/get_user_summary` (`normal_wallets` / `bonus_wallets`) |\n| Placement (macOS) | frame slot `shell.overlay`, entry `balance-badge`, fixed at the window strip next to the traffic lights |\n| Placement (other) | `sidebar.footer.action`, beside Settings (rail-aware) |\n| Rendering | plain React from the page module table; no `@deepseek-ai/*` import |\n| Refresh | one shared poller per plugin (single-flight, 15 s floor, stale results dropped, paused while hidden, 15→120 s backoff while reads fail) |\n\nThe module is a browser artifact for the Harness module table\n(`window.__ModuleLoader__.load({ id, factory })`) plus an empty Host row\n(`index.js` = `export function apply() {}`).\n\n## Development\n\n```sh\nnode test/contract.test.mjs     # loads client.js with a stubbed page and asserts\n                                # registration, live data flow, formatting and states\n```\n\n",
+   "full_chars": 1170,
+   "sent_chars": 1170,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "reg4916/dsh-plugin-balance-badge",
+   "chunk_id": "md_cap512-9b303e6ed473e9f9",
+   "heading_path": "dsh-plugin-balance-badge > Development > Publishing",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#publishing",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7e1ccd866e3a8ff515cd56136897fb0636c9fb57022c7cb63c1dc2a34fc3b5ce",
+   "readme_path": "README.md",
+   "quote": "### Publishing\n\n```sh\nnpm login          # once per machine\nnpm publish        # unscoped name, publishes as public 1.x\n```\n\n`publish.yml` also publishes from GitHub Actions with npm provenance and needs\nthe repository secret `NPM_TOKEN` (an npm automation token); run it from\n**Actions → publish → Run workflow**. Keep the package `repository` field\npointing at this repo — the registry links npm packages to entries that way.\n\n```\n.\n├── package.json         # dsh.bundle.patch + dsh.client manifest\n├── cordis.patch.yml     # inserts the balance-badge row into the profile layer stack\n├── index.js             # Host half (no Host service)\n├── client.js            # browser half: dictionaries, stylesheet, poller, pill\n├── locale/{en,ru,zh}.json\n├── icon.svg\n├── test/contract.test.mjs\n├── CONTRIBUTING.md / SECURITY.md\n└── .github/       # issue + PR templates, CI (`test.yml`), publish workflow\n```\n\nTuning: `POLL_MS`, `MIN_GAP_MS`, `RETRY_BASE_MS`, `RETRY_MAX_MS`, `RELATIVE_TICK_MS` in `client.js`.\n\n## Changelog\n\nSee [CHANGELOG.md](CHANGELOG.md). The catalog entry and the Plugin Market point at the\nnewest published version, so `dsh plugin --profile <profile> add dsh-plugin-balance-badge`\nalways installs the release described there.\n\n",
+   "full_chars": 1245,
+   "sent_chars": 1245,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "reg4916/dsh-plugin-balance-badge",
+   "chunk_id": "md_cap512-ae6529af39403bdf",
+   "heading_path": "dsh-plugin-balance-badge > Русский",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#русский",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7e1ccd866e3a8ff515cd56136897fb0636c9fb57022c7cb63c1dc2a34fc3b5ce",
+   "readme_path": "README.md",
+   "quote": "## Русский\n\nПлагин показывает баланс аккаунта DeepSeek маленькой «таблеткой» в верхней полосе окна\nрядом с кнопками управления (на macOS) — тот же *Topped-up balance*, что в\n**Настройки → Аккаунт**. Обновляется сам: при запуске, раз в 60 секунд, при возврате\nфокуса в окно и при смене учётной записи; по клику — принудительное обновление, при\nнаведении — бонусный баланс и давность обновления («5 мин назад»). Если чтение\nне удалось, следующий запрос откладывается\n(15 → 30 → 60 → 120 с), чтобы не долбить платформу во время сбоя. Установка:\nНастройки → Плагины → Add plugin → `dsh-plugin-balance-badge`.\n\n## Contributing & security\n\nBug reports and pull requests are welcome — see\n[CONTRIBUTING.md](CONTRIBUTING.md) for the development loop and the ground rules.\nPlease report security issues **privately** per [SECURITY.md](SECURITY.md), not in a\npublic issue.\n\n## License\n\n[MIT](LICENSE)\n",
+   "full_chars": 891,
+   "sent_chars": 891,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 5,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "reg4916/dsh-plugin-balance-badge"
+  ],
+  "expanded_from_readme": 2,
+  "unique_after_dedupe": 5,
+  "selected": 5,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "reg4916/dsh-plugin-balance-badge"
+  ],
+  "sent_tokens": 1885,
+  "prompt_tokens": 2542,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] reg4916/dsh-plugin-balance-badge — dsh-plugin-balance-badge\n# dsh-plugin-balance-badge\n\nAlways-visible **DeepSeek account balance** for DeepSeek Harness. A small pill in\nthe top-left window strip of the sidebar shows the same *Topped-up balance* as\n**Settings → Account**, and keeps itself up to date.\n\n```\n⬤ ⬤ ⬤        ⌄\n   ●  ██ $16.59        ← the balance pill (macOS window strip)\n   🐋 deepseek HARNESS\n   ⊕ Новая сессия\n```\n\n## Features\n\n- **Same number as Settings → Account** — reads the DeepSeek account Remote, not a\n  separate/provider-specific API.\n- **Refreshes itself**: on load, every 60 s while the page is visible, immediately when\n  the window regains focus, and immediately when the stored account credential changes\n  (sign-in, sign-out, grant rotation). Click the pill to refresh on demand.\n- **Backs off when the network does**: a failed read retries after 15 s, then 30 s, 60 s and\n  at most 120 s, so an outage is not polled at the normal cadence. One success resets it.\n- **Freshness you can see**: the tooltip reads `Updated 11:34 PM (5 min ago)` and keeps the\n  relative part current without spending a request.\n- **Honest states**: `…` while loading, `--` when signed out / unavailable, and the last\n  known amount plus a \"stale\" hint when a refresh fails — never a fake zero.\n- **Bonus balance** is shown separately in the tooltip (only when positive), exactly like\n  Settings → Account; it is never added to the topped-up amount.\n- **Localized** (en / ru / zh) and styled with Harness theme tokens, so it follows the\n  active theme and language.\n- **Accessible by default**: the amount is a polite live region, so it is announced when it\n  changes; the pill keeps a focus ring and a descriptive `aria-label`.\n- Pure presentation: no tools, no config, no Host service of its own.\n\n\n\n[2] reg4916/dsh-plugin-balance-badge — dsh-plugin-balance-badge > Requirements\n## Requirements\n\n- DeepSeek Harness `0.2.x` with the DeepSeek account feature available\n  (the same feature that renders Settings → Account).\n- On the macOS desktop build the pill sits in the window strip; on Web/Windows/Linux\n  shells it is placed beside the Settings row at the sidebar foot instead.\n\n## Install\n\n### From npm (prebuilt, recommended)\n\n```sh\ndsh plugin --profile <profile> add dsh-plugin-balance-badge\n```\n\nAn npm install is prebuilt: no repo download, no `allowBuilds` approval, and a\ndownload figure on the storefront. Use the GitHub spec below only to pin a\ncommit that is not published yet.\n\n### From the GUI (Desktop and Web)\n\nSettings → **Plugins** → **Add plugin**, then paste one of:\n\n```\ndsh-plugin-balance-badge\ngithub:reg4916/dsh-plugin-balance-badge\ngithub:reg4916/dsh-plugin-balance-badge#v1.0.2\n```\n\nThe Desktop app owns its profile, so this (or an agent using the `plugin_manager`\ntool) is the supported path there.\n\n### With an agent (plugin_manager tool)\n\nAsk the agent to run `install_bundle` with the target\n`dsh-plugin-balance-badge` (or the GitHub spec\n`github:reg4916/dsh-plugin-balance-badge`). It installs the package, selects the\nbundle, and applies it through the profile's HMR when available.\n\n### From the CLI (non-managed profiles)\n\n```sh\ndsh plugin --profile <profile> add dsh-plugin-balance-badge\n```\n\n### Manual (development)\n\n```sh\ngit clone https://github.com/reg4916/dsh-plugin-balance-badge.git\n# in your profile package.json: \"dsh-plugin-balance-badge\": \"link:/abs/path/to/clone\"\n# and append \"dsh-plugin-balance-badge\" to \"dsh.profile.bundles\"\nln -s /abs/path/to/clone <profile>/node_modules/dsh-plugin-balance-badge\n```\n\nRestart the app once if the profile's HMR is not running; afterwards client-plugin\nedits are picked up by the running page.\n\n## Uninstall\n\nRemove the dependency entry and the bundle name from the profile `package.json`,\nremove `node_modules/dsh-plugin-balance-badge` (and the lockfile importer entry if\nyou edited it by hand), then restart the app.\n\n\n\n[3] reg4916/dsh-plugin-balance-badge — dsh-plugin-balance-badge > How it works\n## How it works\n\n| Piece | Detail |\n|---|---|\n| Data | `ctx.remote.account.getState()` (local credential read) → `ctx.remote.account.getBalance({ version, locale, timezoneOffsetSeconds })` only while signed in |\n| Host chain | `accountController` → `deepseekAccount` → Platform `GET /api/v0/users/get_user_summary` (`normal_wallets` / `bonus_wallets`) |\n| Placement (macOS) | frame slot `shell.overlay`, entry `balance-badge`, fixed at the window strip next to the traffic lights |\n| Placement (other) | `sidebar.footer.action`, beside Settings (rail-aware) |\n| Rendering | plain React from the page module table; no `@deepseek-ai/*` import |\n| Refresh | one shared poller per plugin (single-flight, 15 s floor, stale results dropped, paused while hidden, 15→120 s backoff while reads fail) |\n\nThe module is a browser artifact for the Harness module table\n(`window.__ModuleLoader__.load({ id, factory })`) plus an empty Host row\n(`index.js` = `export function apply() {}`).\n\n## Development\n\n```sh\nnode test/contract.test.mjs     # loads client.js with a stubbed page and asserts\n                                # registration, live data flow, formatting and states\n```\n\n\n\n[4] reg4916/dsh-plugin-balance-badge — dsh-plugin-balance-badge > Development > Publishing\n### Publishing\n\n```sh\nnpm login          # once per machine\nnpm publish        # unscoped name, publishes as public 1.x\n```\n\n`publish.yml` also publishes from GitHub Actions with npm provenance and needs\nthe repository secret `NPM_TOKEN` (an npm automation token); run it from\n**Actions → publish → Run workflow**. Keep the package `repository` field\npointing at this repo — the registry links npm packages to entries that way.\n\n```\n.\n├── package.json         # dsh.bundle.patch + dsh.client manifest\n├── cordis.patch.yml     # inserts the balance-badge row into the profile layer stack\n├── index.js             # Host half (no Host service)\n├── client.js            # browser half: dictionaries, stylesheet, poller, pill\n├── locale/{en,ru,zh}.json\n├── icon.svg\n├── test/contract.test.mjs\n├── CONTRIBUTING.md / SECURITY.md\n└── .github/       # issue + PR templates, CI (`test.yml`), publish workflow\n```\n\nTuning: `POLL_MS`, `MIN_GAP_MS`, `RETRY_BASE_MS`, `RETRY_MAX_MS`, `RELATIVE_TICK_MS` in `client.js`.\n\n## Changelog\n\nSee [CHANGELOG.md](CHANGELOG.md). The catalog entry and the Plugin Market point at the\nnewest published version, so `dsh plugin --profile <profile> add dsh-plugin-balance-badge`\nalways installs the release described there.\n\n\n\n[5] reg4916/dsh-plugin-balance-badge — dsh-plugin-balance-badge > Русский\n## Русский\n\nПлагин показывает баланс аккаунта DeepSeek маленькой «таблеткой» в верхней полосе окна\nрядом с кнопками управления (на macOS) — тот же *Topped-up balance*, что в\n**Настройки → Аккаунт**. Обновляется сам: при запуске, раз в 60 секунд, при возврате\nфокуса в окно и при смене учётной записи; по клику — принудительное обновление, при\nнаведении — бонусный баланс и давность обновления («5 мин назад»). Если чтение\nне удалось, следующий запрос откладывается\n(15 → 30 → 60 → 120 с), чтобы не долбить платформу во время сбоя. Установка:\nНастройки → Плагины → Add plugin → `dsh-plugin-balance-badge`.\n\n## Contributing & security\n\nBug reports and pull requests are welcome — see\n[CONTRIBUTING.md](CONTRIBUTING.md) for the development loop and the ground rules.\nPlease report security issues **privately** per [SECURITY.md](SECURITY.md), not in a\npublic issue.\n\n## License\n\n[MIT](LICENSE)\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: How fresh is the figure in dsh-plugin-balance-badge, and what happens to its polling when my connection dies for a while?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2542
+ },
+ "generation": {
+  "text": "The figure in `dsh-plugin-balance-badge` displays freshness via a tooltip that reads `Updated [time] ([relative time] ago)`, which keeps the relative part current without spending a request [1]. The polling behavior when the connection dies is as follows:\n\n*   **Initial Cadence**: The plugin refreshes itself every 60 seconds while the page is visible, immediately when the window regains focus, and immediately when the stored account credential changes [1].\n*   **Backoff on Failure**: If a read fails, the plugin backs off by retrying after 15 s, then 30 s, 60 s, and at most 120 s, so an outage is not polled at the normal cadence [1].\n*   **Reset**: One successful read resets the backoff timer [1].\n*   **Stale Handling**: Stale results are dropped, and the plugin pauses while hidden [3].\n*   **Honest States**: If a refresh fails, it shows the last known amount plus a \"stale\" hint instead of a fake zero [1].",
+  "raw_text": "The figure in `dsh-plugin-balance-badge` displays freshness via a tooltip that reads `Updated [time] ([relative time] ago)`, which keeps the relative part current without spending a request [1]. The polling behavior when the connection dies is as follows:\n\n*   **Initial Cadence**: The plugin refreshes itself every 60 seconds while the page is visible, immediately when the window regains focus, and immediately when the stored account credential changes [1].\n*   **Backoff on Failure**: If a read fails, the plugin backs off by retrying after 15 s, then 30 s, 60 s, and at most 120 s, so an outage is not polled at the normal cadence [1].\n*   **Reset**: One successful read resets the backoff timer [1].\n*   **Stale Handling**: Stale results are dropped, and the plugin pauses while hidden [3].\n*   **Honest States**: If a refresh fails, it shows the last known amount plus a \"stale\" hint instead of a fake zero [1].",
+  "thinking": "",
+  "prompt_tokens": 2542,
+  "completion_tokens": 233,
+  "ttft_ms": 1297.09,
+  "generation_ms": 22781.15,
+  "decode_ms": 21484.06,
+  "tokens_per_sec": 10.85,
+  "tokens_per_sec_incl_prefill": 10.23,
+  "finish_reason": "stop"
+ },
+ "answer": "The figure in `dsh-plugin-balance-badge` displays freshness via a tooltip that reads `Updated [time] ([relative time] ago)`, which keeps the relative part current without spending a request [1]. The polling behavior when the connection dies is as follows:\n\n*   **Initial Cadence**: The plugin refreshes itself every 60 seconds while the page is visible, immediately when the window regains focus, and immediately when the stored account credential changes [1].\n*   **Backoff on Failure**: If a read fails, the plugin backs off by retrying after 15 s, then 30 s, 60 s, and at most 120 s, so an outage is not polled at the normal cadence [1].\n*   **Reset**: One successful read resets the backoff timer [1].\n*   **Stale Handling**: Stale results are dropped, and the plugin pauses while hidden [3].\n*   **Honest States**: If a refresh fails, it shows the last known amount plus a \"stale\" hint instead of a fake zero [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "reg4916/dsh-plugin-balance-badge",
+   "chunk_id": "md_cap512-d50685a83f1bf3de",
+   "heading_path": "dsh-plugin-balance-badge",
+   "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#dsh-plugin-balance-badge",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "reg4916/dsh-plugin-balance-badge",
+   "chunk_id": "md_cap512-329d35446b40a1c0",
+   "heading_path": "dsh-plugin-balance-badge > Requirements",
+   "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#requirements",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "reg4916/dsh-plugin-balance-badge",
+   "chunk_id": "md_cap512-6391cbc929561e1b",
+   "heading_path": "dsh-plugin-balance-badge > How it works",
+   "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "reg4916/dsh-plugin-balance-badge",
+   "chunk_id": "md_cap512-9b303e6ed473e9f9",
+   "heading_path": "dsh-plugin-balance-badge > Development > Publishing",
+   "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#publishing",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "reg4916/dsh-plugin-balance-badge",
+   "chunk_id": "md_cap512-ae6529af39403bdf",
+   "heading_path": "dsh-plugin-balance-badge > Русский",
+   "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#русский",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "reg4916/dsh-plugin-balance-badge",
+    "chunk_id": "md_cap512-d50685a83f1bf3de",
+    "heading_path": "dsh-plugin-balance-badge",
+    "citation_status": "head_only",
+    "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#dsh-plugin-balance-badge"
+   },
+   {
+    "number": 3,
+    "repo": "reg4916/dsh-plugin-balance-badge",
+    "chunk_id": "md_cap512-6391cbc929561e1b",
+    "heading_path": "dsh-plugin-balance-badge > How it works",
+    "citation_status": "head_only",
+    "url": "https://github.com/reg4916/dsh-plugin-balance-badge/blob/HEAD/README.md#how-it-works"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The polling behavior when the connection dies is as follows:"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "The figure in `dsh-plugin-balance-badge` displays freshness via a tooltip that reads `Updated [time] ([relative time] ago)`, which keeps the relative part current without spending a request [1].",
+    "identifiers": [
+     "Updated [time] ([relative time] ago)"
+    ],
+    "cited_numbers": [
+     1
+    ]
+   }
+  ],
+  "n_markers": 6,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 98.757,
+  "evidence_ms": 27.77,
+  "generation_ms": 22781.15,
+  "ttft_ms": 1297.09,
+  "end_to_end_ms": 22907.68,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:34:14Z",
+   "generation_ms": 22786.84,
+   "finish_reason": "stop",
+   "completion_tokens": 233
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:34:14Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:34:14Z"
+ }
+}

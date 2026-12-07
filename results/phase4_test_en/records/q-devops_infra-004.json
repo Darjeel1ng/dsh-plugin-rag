@@ -1,0 +1,529 @@
+{
+ "question_id": "q-devops_infra-004",
+ "task_type": null,
+ "subtype": null,
+ "question": "Halfway through a long refactor I want to ask a tangent question without derailing the main thread or losing the context the agent already built up, and I want that tangent chat to behave like a real conversation.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 88.656,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.788,
+    "encode_ms": 0.0,
+    "search_ms": 10.084
+   },
+   "dense": {
+    "retrieve_ms": 76.264,
+    "encode_ms": 54.342,
+    "search_ms": 21.698
+   },
+   "fusion_ms": 0.469,
+   "evidence_ms": 0.268,
+   "total_ms": 88.528
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "sleep123937/dsh-assist-chat",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9f09c8a18264e7e9",
+     "md_cap512-1c5b85bcde6a0d44",
+     "md_cap512-e8510f9d27f1bd9b"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "heartmove/dsh-side-chat",
+    "rrf_score": 0.17380952381,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a1f5cc218b6ce964",
+     "md_cap512-f858b640cbb7fb7c",
+     "md_cap512-9212a5f96bac318a"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "Dynesshely/dsh-plugin-btw",
+    "rrf_score": 0.14,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-39c45eaebf837f0a",
+     "md_cap512-6bdf2501b5f6060b"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "wucl12/dsh-side-branch",
+    "rrf_score": 0.134523809524,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-38b28d5346c2cc61"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "agi321/dsh-temp-chat",
+    "rrf_score": 0.130952380952,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1d484b979de98d5d",
+     "md_cap512-b5dc2e62ddc4d89e",
+     "md_cap512-3aadc1ae18f5a81d"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "shuirongshen/dsh-git-fork-chat",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f77446dbf50af4ac",
+     "md_cap512-16d1bf0c4d868418"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Big-Smarty/dsh-btw-sidechat",
+    "rrf_score": 0.113247863248,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8c0a2491bcf11f7e",
+     "md_cap512-924d33406c28cba2"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "moyu-good/dsh-lark-bridge",
+    "rrf_score": 0.108766233766,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-666d530418cd0822",
+     "md_cap512-d2f5ebe31fc17316"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "AHGGG/dsh-side-chat",
+    "rrf_score": 0.104761904762,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e3f36df0d9f3ea2d",
+     "md_cap512-a946f53d54942894",
+     "md_cap512-ea8b516784127697"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Mintcolour/dsh-sidechat",
+    "rrf_score": 0.095408895265,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8b8b4bf755484eb1"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-9f09c8a18264e7e9",
+   "heading_path": "dsh-assist-chat",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#dsh-assist-chat",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5967bf1fb7c4c83dc32d04defbaa383ddb4d794f5269a682e4bbce015dcd2faa",
+   "readme_path": "README.md",
+   "quote": "# dsh-assist-chat\n\nEnglish | [中文](README.zh.md)\n\n**Side chat for DeepSeek Harness.** Ask a follow-up without derailing what you are working on.\n\nOpens a second conversation in the right dock that **already knows everything the main thread knows** — your current task, the error you just hit, the file you just edited. Ask your question there, get your answer, and the main thread stays exactly as it was.\n\n## The problem it solves\n\nYou are mid-task. Something occurs to you that is not part of the task:\n\n- \"what does this error actually mean?\"\n- \"would this approach even work?\"\n- \"what is that function supposed to do?\"\n\nYou have three options today, and two of them are bad:\n\n| Option | Knows your context | Keeps your main thread clean |\n| --- | --- | --- |\n| Open a new conversation | ❌ You re-explain everything from scratch | ✅ |\n| Just ask in the main thread | ✅ | ❌ The question and answer get written into the transcript you were about to hand off, and the agent gets derailed |\n| **Side chat** | ✅ It forks the conversation | ✅ Nothing you say reaches the main thread |\n\nA side chat is the third option done properly. It is the same idea as the side chat in [ZCode](https://github.com/zai-org/ZCode): a tab in the right dock, backed by a real, parallel conversation — not a modal, and it never takes over the main area.\n\n## What it feels like\n\n1. You are in a conversation with some history. A **Side chat** button sits in the session header.\n2. Click it. The right dock opens with a tab called **Side chat**, containing a copy of that conversation — every message from before is already there.\n3. Ask your question. It answers using the full context you already built up.\n4. Close the tab. Your main conversation never noticed a thing.\n\nFrom the keyboard, `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS) does the same thing wherever the focus is, and focuses the tab if it is already open.\n\nThe panel is not a reimplementation of chat: it mounts the product own Conversation surface, so streaming, markdown, tool cards, approvals, Stop and the composer behave exactly like the main conversation.\n\n",
+   "full_chars": 2101,
+   "sent_chars": 2101,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "heartmove/dsh-side-chat",
+   "chunk_id": "md_cap512-a1f5cc218b6ce964",
+   "heading_path": "dsh-side-chat — 侧边聊天 (Side chat) > Codex-style side chat, enhanced",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/heartmove/dsh-side-chat/blob/HEAD/README.md#codex-style-side-chat-enhanced",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "d7b4907d266d25e8e91caaad3fe0a0678adf36dda179fad2732f295e5336c7f9",
+   "readme_path": "README.md",
+   "quote": "## Codex-style side chat, enhanced\n\nThis plugin is an **enhanced version of a Codex-style side chat**: a second,\nagentic chat that works beside the main conversation — plus an extra capability\non top of the Codex-style base: side-chatting about the current **question\ndialog** without interrupting the flow.\n\n**The Codex-style base.** The side chat is a real DSH agent session, not a\nscratchpad:\n\n- It **inherits the main conversation's setup** — toolset, permission preset,\n  model / thinking effort, and working directory — so it can read and work with\n  the same workspace as the main conversation, subject to the permission preset\n  you choose for it.\n- The **\"Look up workspace / parent when needed\"** switch (default off) lets it\n  read workspace files and the parent conversation's records when the task needs\n  more context.\n- **Model / thinking effort / permission preset are adjustable per chat**, so a\n  hard task can be handed to a stronger model without touching the main\n  conversation.\n- The final reply (or a summary of it) can be **brought back** into the main\n  conversation — into the composer draft or as a collapsed context row — the\n  Codex-style \"hand the result over\" without copy-pasting.\n\n**The enhancement: question-dialog side chat, no flow interruption.** When the\nmain agent asks you something, the flow normally stops until you answer. This\nplugin lets you keep moving: the side panel automatically lists the question and\nevery option; bring the whole question or any single option into a side chat\n(new or existing), let the AI analyze it for you, then bring the answer back and\nanswer the dialog. The main conversation simply waits — nothing is interrupted,\nand you never have to answer before you're ready.\n\n",
+   "full_chars": 1742,
+   "sent_chars": 1742,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "Dynesshely/dsh-plugin-btw",
+   "chunk_id": "md_cap512-39c45eaebf837f0a",
+   "heading_path": "(preamble)",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Dynesshely/dsh-plugin-btw/blob/47126abea861cea1b5e0c70dbfdf607f61b7e721/README.md",
+   "citation_status": "pinned_commit",
+   "commit_sha": "47126abea861cea1b5e0c70dbfdf607f61b7e721",
+   "readme_sha256": "77b3fe1d14ff7cbed58e2c34ae29ff045e1b99b7fc92a51a375702beebf66362",
+   "readme_path": "README.md",
+   "quote": "<div align=\"center\">\n\n<h1>dsh-plugin-btw</h1>\n\n<p><strong>Ask a side question in DeepSeek Harness without touching the main conversation.</strong><br />\nOne command opens a durable side thread in the right sidebar. The main Agent never sees it.</p>\n\n[![Version][version-badge]][package]\n[![License][license-badge]][license]\n[![Node.js][node-badge]][node]\n[![Platform][platform-badge]][harness]\n[![No build step][build-badge]](#how-to-dev)\n[![Tests][tests-badge]](#how-to-dev)\n\n</div>\n\n## Introduction\n\n`/btw` is for the question that is *about* the work but not *part of* it: \"why is this cache cold?\",\n\"what does this flag do?\", \"can you check whether that file is still generated?\". It runs in its own\ndurable thread, inherits the conversation's completed turns, and answers in the right sidebar while\nthe main thread keeps its context, token budget, and attention untouched.\n\n| Command | Behavior |\n|---|---|\n| `/btw <question>` | Continue the newest **idle** `/btw` thread of this conversation, or open a new one. |\n| `/btw new <question>` | Always open a fresh side thread. |\n| `/btw` | Prints the usage hint; nothing is sent. |\n\nThe target thread opens in the right sidebar automatically and stays docked next to the main\nconversation. Its own composer handles follow-ups and Stop; the thread remains reachable from the\nconversation header's subagent catalog after the tab is closed.\n\n",
+   "full_chars": 1391,
+   "sent_chars": 1391,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "wucl12/dsh-side-branch",
+   "chunk_id": "md_cap512-38b28d5346c2cc61",
+   "heading_path": "Side Ask · DSH Side Branch",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wucl12/dsh-side-branch/blob/HEAD/README.md#side-ask-dsh-side-branch",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "159d9456f64c1a72d8909dde7e672725a6368d699e1a6af4a8010d95120a8bd1",
+   "readme_path": "README.md",
+   "quote": "# Side Ask · DSH Side Branch\n\nEnglish | [简体中文](./docs/README.zh-CN.md)\n\n**Quote any passage in the main session and ask about it in a read-only branch in the right sidebar. The answer streams there — and never enters the main session's model context.**\n\nYou know the moment: the agent is mid-refactor and you just want to ask \"where else is this function used?\" — without the main session remembering the question, and without re-processing a long, expensive context for a side query.\n\n- Ask about the current conversation without adding a token to it.\n- Point the branch at a cheaper model while the main session keeps the expensive one.\n- Let a long task keep running, and ask something unrelated on the side.\n\n```bash\ndsh plugin --profile web add dsh-side-branch\n# then restart DSH — client plugins load at startup; refreshing the browser is not enough\n```\n\n`--profile` should be the profile you actually run (`web`, `desktop`, …). Requires Node.js ≥ 20 and `pnpm` on your `PATH`.\n\n> **Written by the agent itself.** Every line of code in this repository was written by DSH in a real session. The author's part was the workflow: setting the direction, reviewing the plans, and verifying the behaviour by hand. See [How this was built](#how-this-was-built).\n\n<p align=\"center\">\n  \n</p>\n\n",
+   "full_chars": 1289,
+   "sent_chars": 1289,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "heading_path": "dsh-assist-chat > FAQ",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5967bf1fb7c4c83dc32d04defbaa383ddb4d794f5269a682e4bbce015dcd2faa",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**Why can I not find it in the left session list?**\nBy design. The branch exists as a real Session (it has to, to have its own agent), but its catalog row is hidden while the tab is open, so your list stays clean. Close the tab and it is archived.\n\n**Does it see what I say in the main thread afterwards?**\nNo. A fork is a snapshot: the branch knows the conversation up to the moment you opened it. If you want the newer context, close the tab and open a fresh one.\n\n**Does anything I ask here pollute the main conversation?**\nNo. Separate Session, separate transcript. The main thread is byte-for-byte unchanged.\n\n**Can I keep several open?**\nYes — the dock supports tabs and split panes. Each branch is tied to the conversation it was forked from, and `Ctrl+Shift+B` opens or focuses the side chat of the conversation on screen. The single instance is scoped per conversation: sessions A and B each keep their own side-chat tab, while pressing the shortcut again in the same conversation only focuses the tab that is already open.\n\n**Why did my message disappear once?**\nIf a branch gets archived while its tab is still open, DSH rejects its model steps silently. This plugin only archives on tab close, and attempts to restore a branch that is somehow still archived. If you ever see it, reopen the tab.\n\n",
+   "full_chars": 1316,
+   "sent_chars": 1316,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1855,
+  "prompt_tokens": 2522,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-1d484b979de98d5d",
+   "repo": "agi321/dsh-temp-chat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f77446dbf50af4ac",
+   "repo": "shuirongshen/dsh-git-fork-chat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8c0a2491bcf11f7e",
+   "repo": "Big-Smarty/dsh-btw-sidechat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-666d530418cd0822",
+   "repo": "moyu-good/dsh-lark-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e3f36df0d9f3ea2d",
+   "repo": "AHGGG/dsh-side-chat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8b8b4bf755484eb1",
+   "repo": "Mintcolour/dsh-sidechat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f858b640cbb7fb7c",
+   "repo": "heartmove/dsh-side-chat",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] sleep123937/dsh-assist-chat — dsh-assist-chat\n# dsh-assist-chat\n\nEnglish | [中文](README.zh.md)\n\n**Side chat for DeepSeek Harness.** Ask a follow-up without derailing what you are working on.\n\nOpens a second conversation in the right dock that **already knows everything the main thread knows** — your current task, the error you just hit, the file you just edited. Ask your question there, get your answer, and the main thread stays exactly as it was.\n\n## The problem it solves\n\nYou are mid-task. Something occurs to you that is not part of the task:\n\n- \"what does this error actually mean?\"\n- \"would this approach even work?\"\n- \"what is that function supposed to do?\"\n\nYou have three options today, and two of them are bad:\n\n| Option | Knows your context | Keeps your main thread clean |\n| --- | --- | --- |\n| Open a new conversation | ❌ You re-explain everything from scratch | ✅ |\n| Just ask in the main thread | ✅ | ❌ The question and answer get written into the transcript you were about to hand off, and the agent gets derailed |\n| **Side chat** | ✅ It forks the conversation | ✅ Nothing you say reaches the main thread |\n\nA side chat is the third option done properly. It is the same idea as the side chat in [ZCode](https://github.com/zai-org/ZCode): a tab in the right dock, backed by a real, parallel conversation — not a modal, and it never takes over the main area.\n\n## What it feels like\n\n1. You are in a conversation with some history. A **Side chat** button sits in the session header.\n2. Click it. The right dock opens with a tab called **Side chat**, containing a copy of that conversation — every message from before is already there.\n3. Ask your question. It answers using the full context you already built up.\n4. Close the tab. Your main conversation never noticed a thing.\n\nFrom the keyboard, `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS) does the same thing wherever the focus is, and focuses the tab if it is already open.\n\nThe panel is not a reimplementation of chat: it mounts the product own Conversation surface, so streaming, markdown, tool cards, approvals, Stop and the composer behave exactly like the main conversation.\n\n\n\n[2] heartmove/dsh-side-chat — dsh-side-chat — 侧边聊天 (Side chat) > Codex-style side chat, enhanced\n## Codex-style side chat, enhanced\n\nThis plugin is an **enhanced version of a Codex-style side chat**: a second,\nagentic chat that works beside the main conversation — plus an extra capability\non top of the Codex-style base: side-chatting about the current **question\ndialog** without interrupting the flow.\n\n**The Codex-style base.** The side chat is a real DSH agent session, not a\nscratchpad:\n\n- It **inherits the main conversation's setup** — toolset, permission preset,\n  model / thinking effort, and working directory — so it can read and work with\n  the same workspace as the main conversation, subject to the permission preset\n  you choose for it.\n- The **\"Look up workspace / parent when needed\"** switch (default off) lets it\n  read workspace files and the parent conversation's records when the task needs\n  more context.\n- **Model / thinking effort / permission preset are adjustable per chat**, so a\n  hard task can be handed to a stronger model without touching the main\n  conversation.\n- The final reply (or a summary of it) can be **brought back** into the main\n  conversation — into the composer draft or as a collapsed context row — the\n  Codex-style \"hand the result over\" without copy-pasting.\n\n**The enhancement: question-dialog side chat, no flow interruption.** When the\nmain agent asks you something, the flow normally stops until you answer. This\nplugin lets you keep moving: the side panel automatically lists the question and\nevery option; bring the whole question or any single option into a side chat\n(new or existing), let the AI analyze it for you, then bring the answer back and\nanswer the dialog. The main conversation simply waits — nothing is interrupted,\nand you never have to answer before you're ready.\n\n\n\n[3] Dynesshely/dsh-plugin-btw — (preamble)\n<div align=\"center\">\n\n<h1>dsh-plugin-btw</h1>\n\n<p><strong>Ask a side question in DeepSeek Harness without touching the main conversation.</strong><br />\nOne command opens a durable side thread in the right sidebar. The main Agent never sees it.</p>\n\n[![Version][version-badge]][package]\n[![License][license-badge]][license]\n[![Node.js][node-badge]][node]\n[![Platform][platform-badge]][harness]\n[![No build step][build-badge]](#how-to-dev)\n[![Tests][tests-badge]](#how-to-dev)\n\n</div>\n\n## Introduction\n\n`/btw` is for the question that is *about* the work but not *part of* it: \"why is this cache cold?\",\n\"what does this flag do?\", \"can you check whether that file is still generated?\". It runs in its own\ndurable thread, inherits the conversation's completed turns, and answers in the right sidebar while\nthe main thread keeps its context, token budget, and attention untouched.\n\n| Command | Behavior |\n|---|---|\n| `/btw <question>` | Continue the newest **idle** `/btw` thread of this conversation, or open a new one. |\n| `/btw new <question>` | Always open a fresh side thread. |\n| `/btw` | Prints the usage hint; nothing is sent. |\n\nThe target thread opens in the right sidebar automatically and stays docked next to the main\nconversation. Its own composer handles follow-ups and Stop; the thread remains reachable from the\nconversation header's subagent catalog after the tab is closed.\n\n\n\n[4] wucl12/dsh-side-branch — Side Ask · DSH Side Branch\n# Side Ask · DSH Side Branch\n\nEnglish | [简体中文](./docs/README.zh-CN.md)\n\n**Quote any passage in the main session and ask about it in a read-only branch in the right sidebar. The answer streams there — and never enters the main session's model context.**\n\nYou know the moment: the agent is mid-refactor and you just want to ask \"where else is this function used?\" — without the main session remembering the question, and without re-processing a long, expensive context for a side query.\n\n- Ask about the current conversation without adding a token to it.\n- Point the branch at a cheaper model while the main session keeps the expensive one.\n- Let a long task keep running, and ask something unrelated on the side.\n\n```bash\ndsh plugin --profile web add dsh-side-branch\n# then restart DSH — client plugins load at startup; refreshing the browser is not enough\n```\n\n`--profile` should be the profile you actually run (`web`, `desktop`, …). Requires Node.js ≥ 20 and `pnpm` on your `PATH`.\n\n> **Written by the agent itself.** Every line of code in this repository was written by DSH in a real session. The author's part was the workflow: setting the direction, reviewing the plans, and verifying the behaviour by hand. See [How this was built](#how-this-was-built).\n\n<p align=\"center\">\n  \n</p>\n\n\n\n[5] sleep123937/dsh-assist-chat — dsh-assist-chat > FAQ\n## FAQ\n\n**Why can I not find it in the left session list?**\nBy design. The branch exists as a real Session (it has to, to have its own agent), but its catalog row is hidden while the tab is open, so your list stays clean. Close the tab and it is archived.\n\n**Does it see what I say in the main thread afterwards?**\nNo. A fork is a snapshot: the branch knows the conversation up to the moment you opened it. If you want the newer context, close the tab and open a fresh one.\n\n**Does anything I ask here pollute the main conversation?**\nNo. Separate Session, separate transcript. The main thread is byte-for-byte unchanged.\n\n**Can I keep several open?**\nYes — the dock supports tabs and split panes. Each branch is tied to the conversation it was forked from, and `Ctrl+Shift+B` opens or focuses the side chat of the conversation on screen. The single instance is scoped per conversation: sessions A and B each keep their own side-chat tab, while pressing the shortcut again in the same conversation only focuses the tab that is already open.\n\n**Why did my message disappear once?**\nIf a branch gets archived while its tab is still open, DSH rejects its model steps silently. This plugin only archives on tab close, and attempts to restore a branch that is somehow still archived. If you ever see it, reopen the tab.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Halfway through a long refactor I want to ask a tangent question without derailing the main thread or losing the context the agent already built up, and I want that tangent chat to behave like a real conversation.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2522
+ },
+ "generation": {
+  "text": "To ask a tangent question without derailing the main thread while preserving context and maintaining a real conversation interface, you can use the following plugins:\n\n**1. dsh-assist-chat**\nThis plugin opens a second conversation in the right dock that **already knows everything the main thread knows** (your current task, recent errors, and edited files) [1]. It behaves like a real conversation, mounting the product's Conversation surface so streaming, markdown, tool cards, and approvals work exactly like the main conversation [1].\n*   **How to use:** Click the **Side chat** button in the session header or use `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS) [1].\n*   **Limitation:** It forks the conversation, meaning it knows the context up to the moment you opened it; if you need newer context later, you must close the tab and open a fresh one [5].\n\n**2. dsh-side-branch**\nThis plugin allows you to quote a passage in the main session and ask about it in a **read-only branch** in the right sidebar. The answer streams there and **never enters the main session's model context** [4].\n*   **How to use:** Install via `dsh plugin --profile web add dsh-side-branch` (requires Node.js ≥ 20 and",
+  "raw_text": "To ask a tangent question without derailing the main thread while preserving context and maintaining a real conversation interface, you can use the following plugins:\n\n**1. dsh-assist-chat**\nThis plugin opens a second conversation in the right dock that **already knows everything the main thread knows** (your current task, recent errors, and edited files) [1]. It behaves like a real conversation, mounting the product's Conversation surface so streaming, markdown, tool cards, and approvals work exactly like the main conversation [1].\n*   **How to use:** Click the **Side chat** button in the session header or use `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS) [1].\n*   **Limitation:** It forks the conversation, meaning it knows the context up to the moment you opened it; if you need newer context later, you must close the tab and open a fresh one [5].\n\n**2. dsh-side-branch**\nThis plugin allows you to quote a passage in the main session and ask about it in a **read-only branch** in the right sidebar. The answer streams there and **never enters the main session's model context** [4].\n*   **How to use:** Install via `dsh plugin --profile web add dsh-side-branch` (requires Node.js ≥ 20 and",
+  "thinking": "",
+  "prompt_tokens": 2522,
+  "completion_tokens": 280,
+  "ttft_ms": 1027.82,
+  "generation_ms": 21154.69,
+  "decode_ms": 20126.87,
+  "tokens_per_sec": 13.91,
+  "tokens_per_sec_incl_prefill": 13.24,
+  "finish_reason": "length"
+ },
+ "answer": "To ask a tangent question without derailing the main thread while preserving context and maintaining a real conversation interface, you can use the following plugins:\n\n**1. dsh-assist-chat**\nThis plugin opens a second conversation in the right dock that **already knows everything the main thread knows** (your current task, recent errors, and edited files) [1]. It behaves like a real conversation, mounting the product's Conversation surface so streaming, markdown, tool cards, and approvals work exactly like the main conversation [1].\n*   **How to use:** Click the **Side chat** button in the session header or use `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS) [1].\n*   **Limitation:** It forks the conversation, meaning it knows the context up to the moment you opened it; if you need newer context later, you must close the tab and open a fresh one [5].\n\n**2. dsh-side-branch**\nThis plugin allows you to quote a passage in the main session and ask about it in a **read-only branch** in the right sidebar. The answer streams there and **never enters the main session's model context** [4].\n*   **How to use:** Install via `dsh plugin --profile web add dsh-side-branch` (requires Node.js ≥ 20 and",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-9f09c8a18264e7e9",
+   "heading_path": "dsh-assist-chat",
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#dsh-assist-chat",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "heartmove/dsh-side-chat",
+   "chunk_id": "md_cap512-a1f5cc218b6ce964",
+   "heading_path": "dsh-side-chat — 侧边聊天 (Side chat) > Codex-style side chat, enhanced",
+   "url": "https://github.com/heartmove/dsh-side-chat/blob/HEAD/README.md#codex-style-side-chat-enhanced",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "Dynesshely/dsh-plugin-btw",
+   "chunk_id": "md_cap512-39c45eaebf837f0a",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/Dynesshely/dsh-plugin-btw/blob/47126abea861cea1b5e0c70dbfdf607f61b7e721/README.md",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "wucl12/dsh-side-branch",
+   "chunk_id": "md_cap512-38b28d5346c2cc61",
+   "heading_path": "Side Ask · DSH Side Branch",
+   "url": "https://github.com/wucl12/dsh-side-branch/blob/HEAD/README.md#side-ask-dsh-side-branch",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "sleep123937/dsh-assist-chat",
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "heading_path": "dsh-assist-chat > FAQ",
+   "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "sleep123937/dsh-assist-chat",
+    "chunk_id": "md_cap512-9f09c8a18264e7e9",
+    "heading_path": "dsh-assist-chat",
+    "citation_status": "head_only",
+    "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#dsh-assist-chat"
+   },
+   {
+    "number": 5,
+    "repo": "sleep123937/dsh-assist-chat",
+    "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+    "heading_path": "dsh-assist-chat > FAQ",
+    "citation_status": "head_only",
+    "url": "https://github.com/sleep123937/dsh-assist-chat/blob/HEAD/README.md#faq"
+   },
+   {
+    "number": 4,
+    "repo": "wucl12/dsh-side-branch",
+    "chunk_id": "md_cap512-38b28d5346c2cc61",
+    "heading_path": "Side Ask · DSH Side Branch",
+    "citation_status": "head_only",
+    "url": "https://github.com/wucl12/dsh-side-branch/blob/HEAD/README.md#side-ask-dsh-side-branch"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3
+  ],
+  "uncited_claims": [
+   "To ask a tangent question without derailing the main thread while preserving context and maintaining a real conversation interface, you can use the following plugins:",
+   "**Limitation:** It forks the conversation, meaning it knows the context up to the moment you opened it;",
+   "This plugin allows you to quote a passage in the main session and ask about it in a **read-only branch** in the right sidebar.",
+   "**How to use:** Install via `dsh plugin --profile web add dsh-side-branch` (requires Node.js ≥ 20 and"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 11,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 88.656,
+  "evidence_ms": 60.34,
+  "generation_ms": 21154.69,
+  "ttft_ms": 1027.82,
+  "end_to_end_ms": 21303.68,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:22:32Z",
+   "generation_ms": 21160.16,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:22:32Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:22:32Z"
+ }
+}

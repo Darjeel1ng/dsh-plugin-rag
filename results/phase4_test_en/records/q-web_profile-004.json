@@ -1,0 +1,528 @@
+{
+ "question_id": "q-web_profile-004",
+ "task_type": null,
+ "subtype": null,
+ "question": "My conversations run for hundreds of turns and the same reasoning text keeps getting re-sent, so I pay for it twice — I want old thinking dropped from context but still recoverable.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 100.526,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.316,
+    "encode_ms": 0.0,
+    "search_ms": 9.067
+   },
+   "dense": {
+    "retrieve_ms": 88.319,
+    "encode_ms": 66.515,
+    "search_ms": 21.073
+   },
+   "fusion_ms": 0.569,
+   "evidence_ms": 0.431,
+   "total_ms": 100.356
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "William20100221/dsh-clear-conversation",
+    "rrf_score": 0.208333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e67f20e0ab753a6b",
+     "md_cap512-b5fb7026d0c42c83",
+     "md_cap512-2e4032098bca53b7"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "miao-pa-si-wutao/dsh-think-strip",
+    "rrf_score": 0.190909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e38d317270cae414",
+     "md_cap512-814a83d5ffbc258e"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "idianzi/dsh-context-handoff",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-97d10f007f763000",
+     "md_cap512-6595b9553e425136"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Nesarf/Oishikunaare-Moe-Moe-Kyun",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b0374f97e93beaca",
+     "md_cap512-061a15de2bb9c497",
+     "md_cap512-ac37582a08bee18b"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "sh-222/dsh-recall",
+    "rrf_score": 0.112631578947,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1b302a34e66563fd"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "light-cheng/DSH-Mem0",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d8637570915029da"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "firstdreamlh/dsh-feishu-channel",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9d1972d24318b379"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "fl0-0wer/dsh-retrace-fl0wer",
+    "rrf_score": 0.092032967033,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ad27657720437d7c",
+     "md_cap512-7218a1d6bf647cff",
+     "md_cap512-a6d79d44ff987049"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "William20100221/dsh-context-graph",
+    "rrf_score": 0.090540540541,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-937f68daf53764a7",
+     "md_cap512-cbe8445744a8cc63",
+     "md_cap512-4b2705f6464cdf42"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "philipho01/dsh-llm-fidelity",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d42bab34e52fa993",
+     "md_cap512-cbc0c263752c07ef"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "William20100221/dsh-clear-conversation",
+   "chunk_id": "md_cap512-e67f20e0ab753a6b",
+   "heading_path": "dsh-clear-conversation > Features",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/William20100221/dsh-clear-conversation/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "45a8eee70c738eafdc561ddd8afa38b8eb178b32b93c8ca3a999e10a7d9bb3a2",
+   "readme_path": "README.md",
+   "quote": "## Features\n\n- **Ask naturally.** \"Clear everything above\", \"forget the previous chat\", \"start over\", 清空上下文, in any language.\n- **Keeps your request.** \"Clear, then do X\" still does X: only the turns before your message are dropped.\n- **Saves tokens immediately.** The model stops receiving the old turns from its very next request, even within the same turn.\n- **Nothing is deleted.** Old turns stay in the transcript and the session log; they just stop being sent.\n- **Hard to trigger by accident.** Casual phrases like \"forget it, let's move on\" or \"how do I clear the context?\" are ignored.\n- **`/clear` command.** Clear everything yourself while the agent is idle (Web, Desktop and SDK).\n- **See what you saved.** `/clear` shows a collapsible \"Context cleared\" card with the input tokens released, measured by dsh's own token meter. Open it to see which prompts were cleared.\n- **Update reminders.** When a newer release exists, the next clear tells you, with how to update. Set `DSH_CLEAR_CONVERSATION_NO_UPDATE_CHECK=1` to switch the check off.\n- **Safe by construction.** The system prompt is never touched, and a clear that would split an unfinished tool call is refused.\n\n## How it works\n\ndsh builds every request from the session's *surface*, an ordered list of messages. Its own `/compact` command replaces a run of old turns with an AI-written summary. This plugin uses the same mechanism, but writes one short note instead of a summary, so it costs nothing to run.\n\n```mermaid\nflowchart LR\n  A[System prompt] --> B[Old turns] --> C[\"Your message: clear, then X\"] --> D[Reply]\n  B -. replaced by .-> N[\"Note: earlier conversation cleared\"]\n```\n\n",
+   "full_chars": 1658,
+   "sent_chars": 1658,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "miao-pa-si-wutao/dsh-think-strip",
+   "chunk_id": "md_cap512-e38d317270cae414",
+   "heading_path": "dsh-think-strip",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/miao-pa-si-wutao/dsh-think-strip/blob/HEAD/README.md#dsh-think-strip",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4844c0e6478aa5538db75c4d4b22fc694c348dde1fe2731f8ae8cd1c3294e741",
+   "readme_path": "README.md",
+   "quote": "# dsh-think-strip\n\n**Keep DeepSeek Harness conversations alive for hundreds of turns without paying for the same reasoning text twice.**\n\nThis plugin strips historical **reasoning blocks** and **oversized tool outputs** out of the model's context. Originals are archived to disk by timestamp with a searchable index; in their place the model sees a one-line summary (for reasoning) or a head/tail preview plus the archive path (for tool results).\n\nTwo per-session switches sit left of the chat composer — **thinking** and **tools** — and they are independent. New sessions follow configured defaults.\n\n> Interface language: the plugin ships English and Chinese strings (`locale/en.json`, `locale/zh.json`). Documentation: [English](README.md) · [中文](README.zh.md)\n\n## The problem\n\nEvery request DeepSeek Harness sends includes the full history: assistant `reasoning` blocks are replayed verbatim (no filter in `dsh-llm-deepseek`'s `assistant()`), and tool results are resent whole. Nothing is wrong with that per se — it is what makes an agent coherent. It is also what makes long sessions expensive and eventually impossible.\n\nMeasured on one real session (`session-f0b74f94`, 1101 tool results / 1118 assistant messages):\n\n| Item | Value |\n| --- | --- |\n| Total tool-output characters | 2,163,722 |\n| Tool results ≥ 4000 chars | 128 results, 1,426,922 chars (**66%** of all tool text) |\n| Reasoning blocks | 776 blocks, 1,078,446 chars |\n| `tool/result` content shapes | `text` × 1069, `text,image` × 32 |\n\nA handful of large tool outputs dominate the budget. Strip those 128 results and you reclaim ~1.22M characters; strip the reasoning and you reclaim another ~1.08M. Neither number is a rounding error.\n\n",
+   "full_chars": 1710,
+   "sent_chars": 1710,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "idianzi/dsh-context-handoff",
+   "chunk_id": "md_cap512-97d10f007f763000",
+   "heading_path": "dsh-context-handoff > Why not just compact?",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/idianzi/dsh-context-handoff/blob/HEAD/README.md#why-not-just-compact",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2e7fd6fd4e36b67554d373fe67becdb417d5bd1da6172a87e238fa554952f499",
+   "readme_path": "README.md",
+   "quote": "## Why not just compact?\n\ndsh's `/compact` replaces older history with a summary **inside the same session**. It answers: \"the context is nearly full, but I want to keep working here.\"\n\nThis plugin answers a different question: **when is it worth leaving the session with a high-quality handoff?** Compaction keeps paying for its summary every turn; a handoff file is read once by a new session and the old 100k-token history is no longer re-sent. Writing too early wastes the summary cost and discards useful detail; writing too late has already paid for many oversized turns. The plugin computes where the break-even point is.\n\nThe two are not exclusive. The plugin reuses `/compact` to condense first and only writes the handoff when the context is still over the threshold afterwards, so the cheap move happens before the expensive one.\n\n",
+   "full_chars": 842,
+   "sent_chars": 842,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Nesarf/Oishikunaare-Moe-Moe-Kyun",
+   "chunk_id": "md_cap512-b0374f97e93beaca",
+   "heading_path": "Oishikunaare-Moe-Moe-Kyun > Configure > The self-check: rules with teeth",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Nesarf/Oishikunaare-Moe-Moe-Kyun/blob/HEAD/README.md#the-self-check-rules-with-teeth",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c1f09dcf712659a36dc892c33ecc1c5861fe10139c83eeb1112bba1cab9bd378",
+   "readme_path": "README.md",
+   "quote": "- Judged: text and thinking the model authored. Not judged: tool results, file contents, fetched pages\n  - the rule tells the agent not to relay those, it does not blame it for what a runner prints.\n- Read per step: the last 60 messages of the session, merged with the step's own messages by identity,\n  so a long conversation is not re-judged in full and one reply cannot be judged twice.\n- Exempt: fenced and inline code, and the code-point references the rule itself asks for.\n- Once per offending message, with a notice budget per session (three by default); past the budget,\n  breaches are logged and nothing is injected.\n- The kaomoji habit has its own probe, because a shortage is not a breach and counting is the only way\n  to see it. Three findings are possible: a reply below the floor, the same face twice in a row, and a\n  **run** of consecutive replies that carried no face at all. The run is the one that mattered in\n  practice - measured over a full session the floor was met in 4 of 207 replies, and the newest 25\n  replies carried 40 sentences and zero faces, because short replies were being treated as exempt.\n  The run notice says so directly instead of repeating the floor arithmetic.\n- `selfCheck: false` turns it off; `selfCheckMax` sets the symbol budget, `kaomojiCheckMax` (5) the\n  kaomoji one and `emojiCheckMax` (2) the emoji one, so a strict rule cannot spend a soft rule budget.\n- A hard ban gets the lever that acts before the turn closes: **`symbolSteer`** (default true) watches\n  `agent/turn-stopping` too, and when the newest reply still carries judgement-mark glyphs in its text or\n  its thinking it steers one short message asking for that reply to be rewritten - same content, the\n  glyphs written as words - and says plainly what history cannot fix: what is already in the thinking\n  stays there, what comes next does not have to. `symbolSteerMax` (default 1) caps the extra passes per\n  session, and `symbolSteer: false` turns it off. It is on by default for the opposite reason to the\n  kaomoji lever, and the measurement is the argument: one session's thinking carried hundreds of these\n  while",
+   "full_chars": 2136,
+   "sent_chars": 2136,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "fl0-0wer/dsh-retrace-fl0wer",
+   "chunk_id": "md_cap512-ad27657720437d7c",
+   "heading_path": "🧭 dsh-retrace > ✨ Features",
+   "repo_rank": 8,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/fl0-0wer/dsh-retrace-fl0wer/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "8d754a036bbc9c0d24d62bf404d36543f0606397393e4c062acef77409195f5d",
+   "readme_path": "README.md",
+   "quote": "## ✨ Features\n\n| Action | Where | What happens |\n| --- | --- | --- |\n| **↩ Recall** | hover any assistant reply, or the row under any user message | Opens a **confirmation first** (destructive: this message and everything after it leaves the conversation). On confirm, if a turn is still running the plugin **pauses it first** through the official stop entry and waits (bounded); if the pause fails or times out the recall still continues, with a visible notice. The whole exchange round (the input **and** the agent's output, tool rows included) is then removed from both the model context and the conversation view; the input text is echoed into the composer so you can re-ask or re-edit immediately. A transient notice marks the rewind and disappears once you keep typing. |\n| **✎ Resend (restart from here)** | row under any user message | The primary meaning is **restart from this message**: this round and everything after it is rewound and the new text is re-sent, so the conversation continues on a new timeline branch. If that range is refused by the guard (too large to rewrite in place), the error offers a fallback action — **Change this text only (keep what follows)**. A collapsed **\"original input\"** reference sits right under the new message — click to expand, configurable off. |\n| **↻ Regenerate** | hover any assistant reply | The reply (and everything after it) is rewound and hidden, then the original prompt is re-sent so the agent answers again. |\n\n",
+   "full_chars": 1474,
+   "sent_chars": 1474,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 21,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1888,
+  "prompt_tokens": 2576,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-1b302a34e66563fd",
+   "repo": "sh-222/dsh-recall",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d8637570915029da",
+   "repo": "light-cheng/DSH-Mem0",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9d1972d24318b379",
+   "repo": "firstdreamlh/dsh-feishu-channel",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-937f68daf53764a7",
+   "repo": "William20100221/dsh-context-graph",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d42bab34e52fa993",
+   "repo": "philipho01/dsh-llm-fidelity",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b5fb7026d0c42c83",
+   "repo": "William20100221/dsh-clear-conversation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-814a83d5ffbc258e",
+   "repo": "miao-pa-si-wutao/dsh-think-strip",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] William20100221/dsh-clear-conversation — dsh-clear-conversation > Features\n## Features\n\n- **Ask naturally.** \"Clear everything above\", \"forget the previous chat\", \"start over\", 清空上下文, in any language.\n- **Keeps your request.** \"Clear, then do X\" still does X: only the turns before your message are dropped.\n- **Saves tokens immediately.** The model stops receiving the old turns from its very next request, even within the same turn.\n- **Nothing is deleted.** Old turns stay in the transcript and the session log; they just stop being sent.\n- **Hard to trigger by accident.** Casual phrases like \"forget it, let's move on\" or \"how do I clear the context?\" are ignored.\n- **`/clear` command.** Clear everything yourself while the agent is idle (Web, Desktop and SDK).\n- **See what you saved.** `/clear` shows a collapsible \"Context cleared\" card with the input tokens released, measured by dsh's own token meter. Open it to see which prompts were cleared.\n- **Update reminders.** When a newer release exists, the next clear tells you, with how to update. Set `DSH_CLEAR_CONVERSATION_NO_UPDATE_CHECK=1` to switch the check off.\n- **Safe by construction.** The system prompt is never touched, and a clear that would split an unfinished tool call is refused.\n\n## How it works\n\ndsh builds every request from the session's *surface*, an ordered list of messages. Its own `/compact` command replaces a run of old turns with an AI-written summary. This plugin uses the same mechanism, but writes one short note instead of a summary, so it costs nothing to run.\n\n```mermaid\nflowchart LR\n  A[System prompt] --> B[Old turns] --> C[\"Your message: clear, then X\"] --> D[Reply]\n  B -. replaced by .-> N[\"Note: earlier conversation cleared\"]\n```\n\n\n\n[2] miao-pa-si-wutao/dsh-think-strip — dsh-think-strip\n# dsh-think-strip\n\n**Keep DeepSeek Harness conversations alive for hundreds of turns without paying for the same reasoning text twice.**\n\nThis plugin strips historical **reasoning blocks** and **oversized tool outputs** out of the model's context. Originals are archived to disk by timestamp with a searchable index; in their place the model sees a one-line summary (for reasoning) or a head/tail preview plus the archive path (for tool results).\n\nTwo per-session switches sit left of the chat composer — **thinking** and **tools** — and they are independent. New sessions follow configured defaults.\n\n> Interface language: the plugin ships English and Chinese strings (`locale/en.json`, `locale/zh.json`). Documentation: [English](README.md) · [中文](README.zh.md)\n\n## The problem\n\nEvery request DeepSeek Harness sends includes the full history: assistant `reasoning` blocks are replayed verbatim (no filter in `dsh-llm-deepseek`'s `assistant()`), and tool results are resent whole. Nothing is wrong with that per se — it is what makes an agent coherent. It is also what makes long sessions expensive and eventually impossible.\n\nMeasured on one real session (`session-f0b74f94`, 1101 tool results / 1118 assistant messages):\n\n| Item | Value |\n| --- | --- |\n| Total tool-output characters | 2,163,722 |\n| Tool results ≥ 4000 chars | 128 results, 1,426,922 chars (**66%** of all tool text) |\n| Reasoning blocks | 776 blocks, 1,078,446 chars |\n| `tool/result` content shapes | `text` × 1069, `text,image` × 32 |\n\nA handful of large tool outputs dominate the budget. Strip those 128 results and you reclaim ~1.22M characters; strip the reasoning and you reclaim another ~1.08M. Neither number is a rounding error.\n\n\n\n[3] idianzi/dsh-context-handoff — dsh-context-handoff > Why not just compact?\n## Why not just compact?\n\ndsh's `/compact` replaces older history with a summary **inside the same session**. It answers: \"the context is nearly full, but I want to keep working here.\"\n\nThis plugin answers a different question: **when is it worth leaving the session with a high-quality handoff?** Compaction keeps paying for its summary every turn; a handoff file is read once by a new session and the old 100k-token history is no longer re-sent. Writing too early wastes the summary cost and discards useful detail; writing too late has already paid for many oversized turns. The plugin computes where the break-even point is.\n\nThe two are not exclusive. The plugin reuses `/compact` to condense first and only writes the handoff when the context is still over the threshold afterwards, so the cheap move happens before the expensive one.\n\n\n\n[4] Nesarf/Oishikunaare-Moe-Moe-Kyun — Oishikunaare-Moe-Moe-Kyun > Configure > The self-check: rules with teeth\n- Judged: text and thinking the model authored. Not judged: tool results, file contents, fetched pages\n  - the rule tells the agent not to relay those, it does not blame it for what a runner prints.\n- Read per step: the last 60 messages of the session, merged with the step's own messages by identity,\n  so a long conversation is not re-judged in full and one reply cannot be judged twice.\n- Exempt: fenced and inline code, and the code-point references the rule itself asks for.\n- Once per offending message, with a notice budget per session (three by default); past the budget,\n  breaches are logged and nothing is injected.\n- The kaomoji habit has its own probe, because a shortage is not a breach and counting is the only way\n  to see it. Three findings are possible: a reply below the floor, the same face twice in a row, and a\n  **run** of consecutive replies that carried no face at all. The run is the one that mattered in\n  practice - measured over a full session the floor was met in 4 of 207 replies, and the newest 25\n  replies carried 40 sentences and zero faces, because short replies were being treated as exempt.\n  The run notice says so directly instead of repeating the floor arithmetic.\n- `selfCheck: false` turns it off; `selfCheckMax` sets the symbol budget, `kaomojiCheckMax` (5) the\n  kaomoji one and `emojiCheckMax` (2) the emoji one, so a strict rule cannot spend a soft rule budget.\n- A hard ban gets the lever that acts before the turn closes: **`symbolSteer`** (default true) watches\n  `agent/turn-stopping` too, and when the newest reply still carries judgement-mark glyphs in its text or\n  its thinking it steers one short message asking for that reply to be rewritten - same content, the\n  glyphs written as words - and says plainly what history cannot fix: what is already in the thinking\n  stays there, what comes next does not have to. `symbolSteerMax` (default 1) caps the extra passes per\n  session, and `symbolSteer: false` turns it off. It is on by default for the opposite reason to the\n  kaomoji lever, and the measurement is the argument: one session's thinking carried hundreds of these\n  while\n\n[5] fl0-0wer/dsh-retrace-fl0wer — 🧭 dsh-retrace > ✨ Features\n## ✨ Features\n\n| Action | Where | What happens |\n| --- | --- | --- |\n| **↩ Recall** | hover any assistant reply, or the row under any user message | Opens a **confirmation first** (destructive: this message and everything after it leaves the conversation). On confirm, if a turn is still running the plugin **pauses it first** through the official stop entry and waits (bounded); if the pause fails or times out the recall still continues, with a visible notice. The whole exchange round (the input **and** the agent's output, tool rows included) is then removed from both the model context and the conversation view; the input text is echoed into the composer so you can re-ask or re-edit immediately. A transient notice marks the rewind and disappears once you keep typing. |\n| **✎ Resend (restart from here)** | row under any user message | The primary meaning is **restart from this message**: this round and everything after it is rewound and the new text is re-sent, so the conversation continues on a new timeline branch. If that range is refused by the guard (too large to rewrite in place), the error offers a fallback action — **Change this text only (keep what follows)**. A collapsed **\"original input\"** reference sits right under the new message — click to expand, configurable off. |\n| **↻ Regenerate** | hover any assistant reply | The reply (and everything after it) is rewound and hidden, then the original prompt is re-sent so the agent answers again. |\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: My conversations run for hundreds of turns and the same reasoning text keeps getting re-sent, so I pay for it twice — I want old thinking dropped from context but still recoverable.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2576
+ },
+ "generation": {
+  "text": "The `miao-pa-si-wutao/dsh-think-strip` plugin is designed to keep conversations alive for hundreds of turns by stripping historical reasoning blocks and oversized tool outputs from the model's context while archiving the originals to disk with a searchable index [2]. It provides two independent per-session switches located left of the chat composer: **thinking** and **tools** [2].\n\nThe `William20100221/dsh-clear-conversation` plugin clears the entire conversation context (all turns) rather than selectively dropping only reasoning text, and it does not explicitly mention archiving old content to disk for recovery [1].\n\nThe `idianzi/dsh-context-handoff` plugin addresses context management by deciding when to leave the session with a high-quality handoff file, but it does not specifically target the removal of reasoning blocks while keeping them recoverable in the manner described for `dsh-think-strip` [3].\n\nThe `Nesarf/Oishikunaare-Moe-Moe-Kyun` plugin focuses on self-checking rules regarding text and thinking content, including a kaomoji habit probe, but does not offer a mechanism to strip reasoning from context while archiving it [4].\n\nThe `fl0-0wer/dsh-retrace-fl0wer` plugin allows recalling, resending, or regenerating specific turns",
+  "raw_text": "The `miao-pa-si-wutao/dsh-think-strip` plugin is designed to keep conversations alive for hundreds of turns by stripping historical reasoning blocks and oversized tool outputs from the model's context while archiving the originals to disk with a searchable index [2]. It provides two independent per-session switches located left of the chat composer: **thinking** and **tools** [2].\n\nThe `William20100221/dsh-clear-conversation` plugin clears the entire conversation context (all turns) rather than selectively dropping only reasoning text, and it does not explicitly mention archiving old content to disk for recovery [1].\n\nThe `idianzi/dsh-context-handoff` plugin addresses context management by deciding when to leave the session with a high-quality handoff file, but it does not specifically target the removal of reasoning blocks while keeping them recoverable in the manner described for `dsh-think-strip` [3].\n\nThe `Nesarf/Oishikunaare-Moe-Moe-Kyun` plugin focuses on self-checking rules regarding text and thinking content, including a kaomoji habit probe, but does not offer a mechanism to strip reasoning from context while archiving it [4].\n\nThe `fl0-0wer/dsh-retrace-fl0wer` plugin allows recalling, resending, or regenerating specific turns",
+  "thinking": "",
+  "prompt_tokens": 2576,
+  "completion_tokens": 279,
+  "ttft_ms": 1158.25,
+  "generation_ms": 24753.9,
+  "decode_ms": 23595.65,
+  "tokens_per_sec": 11.82,
+  "tokens_per_sec_incl_prefill": 11.27,
+  "finish_reason": "stop"
+ },
+ "answer": "The `miao-pa-si-wutao/dsh-think-strip` plugin is designed to keep conversations alive for hundreds of turns by stripping historical reasoning blocks and oversized tool outputs from the model's context while archiving the originals to disk with a searchable index [2]. It provides two independent per-session switches located left of the chat composer: **thinking** and **tools** [2].\n\nThe `William20100221/dsh-clear-conversation` plugin clears the entire conversation context (all turns) rather than selectively dropping only reasoning text, and it does not explicitly mention archiving old content to disk for recovery [1].\n\nThe `idianzi/dsh-context-handoff` plugin addresses context management by deciding when to leave the session with a high-quality handoff file, but it does not specifically target the removal of reasoning blocks while keeping them recoverable in the manner described for `dsh-think-strip` [3].\n\nThe `Nesarf/Oishikunaare-Moe-Moe-Kyun` plugin focuses on self-checking rules regarding text and thinking content, including a kaomoji habit probe, but does not offer a mechanism to strip reasoning from context while archiving it [4].\n\nThe `fl0-0wer/dsh-retrace-fl0wer` plugin allows recalling, resending, or regenerating specific turns",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "William20100221/dsh-clear-conversation",
+   "chunk_id": "md_cap512-e67f20e0ab753a6b",
+   "heading_path": "dsh-clear-conversation > Features",
+   "url": "https://github.com/William20100221/dsh-clear-conversation/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "miao-pa-si-wutao/dsh-think-strip",
+   "chunk_id": "md_cap512-e38d317270cae414",
+   "heading_path": "dsh-think-strip",
+   "url": "https://github.com/miao-pa-si-wutao/dsh-think-strip/blob/HEAD/README.md#dsh-think-strip",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "idianzi/dsh-context-handoff",
+   "chunk_id": "md_cap512-97d10f007f763000",
+   "heading_path": "dsh-context-handoff > Why not just compact?",
+   "url": "https://github.com/idianzi/dsh-context-handoff/blob/HEAD/README.md#why-not-just-compact",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "Nesarf/Oishikunaare-Moe-Moe-Kyun",
+   "chunk_id": "md_cap512-b0374f97e93beaca",
+   "heading_path": "Oishikunaare-Moe-Moe-Kyun > Configure > The self-check: rules with teeth",
+   "url": "https://github.com/Nesarf/Oishikunaare-Moe-Moe-Kyun/blob/HEAD/README.md#the-self-check-rules-with-teeth",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "fl0-0wer/dsh-retrace-fl0wer",
+   "chunk_id": "md_cap512-ad27657720437d7c",
+   "heading_path": "🧭 dsh-retrace > ✨ Features",
+   "url": "https://github.com/fl0-0wer/dsh-retrace-fl0wer/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "miao-pa-si-wutao/dsh-think-strip",
+    "chunk_id": "md_cap512-e38d317270cae414",
+    "heading_path": "dsh-think-strip",
+    "citation_status": "head_only",
+    "url": "https://github.com/miao-pa-si-wutao/dsh-think-strip/blob/HEAD/README.md#dsh-think-strip"
+   },
+   {
+    "number": 1,
+    "repo": "William20100221/dsh-clear-conversation",
+    "chunk_id": "md_cap512-e67f20e0ab753a6b",
+    "heading_path": "dsh-clear-conversation > Features",
+    "citation_status": "head_only",
+    "url": "https://github.com/William20100221/dsh-clear-conversation/blob/HEAD/README.md#features"
+   },
+   {
+    "number": 3,
+    "repo": "idianzi/dsh-context-handoff",
+    "chunk_id": "md_cap512-97d10f007f763000",
+    "heading_path": "dsh-context-handoff > Why not just compact?",
+    "citation_status": "head_only",
+    "url": "https://github.com/idianzi/dsh-context-handoff/blob/HEAD/README.md#why-not-just-compact"
+   },
+   {
+    "number": 4,
+    "repo": "Nesarf/Oishikunaare-Moe-Moe-Kyun",
+    "chunk_id": "md_cap512-b0374f97e93beaca",
+    "heading_path": "Oishikunaare-Moe-Moe-Kyun > Configure > The self-check: rules with teeth",
+    "citation_status": "head_only",
+    "url": "https://github.com/Nesarf/Oishikunaare-Moe-Moe-Kyun/blob/HEAD/README.md#the-self-check-rules-with-teeth"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   5
+  ],
+  "uncited_claims": [
+   "The `fl0-0wer/dsh-retrace-fl0wer` plugin allows recalling, resending, or regenerating specific turns"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 100.526,
+  "evidence_ms": 56.71,
+  "generation_ms": 24753.9,
+  "ttft_ms": 1158.25,
+  "end_to_end_ms": 24911.14,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:01:15Z",
+   "generation_ms": 24759.06,
+   "finish_reason": "stop",
+   "completion_tokens": 279
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:01:15Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:01:15Z"
+ }
+}

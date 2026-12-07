@@ -1,0 +1,567 @@
+{
+ "question_id": "q-beginner-026",
+ "task_type": null,
+ "subtype": null,
+ "question": "Does dsh-usage-monitor break my token use down by provider, or just show one total?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 80.663,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.164,
+    "encode_ms": 0.0,
+    "search_ms": 6.999
+   },
+   "dense": {
+    "retrieve_ms": 70.641,
+    "encode_ms": 48.316,
+    "search_ms": 22.409
+   },
+   "fusion_ms": 0.366,
+   "evidence_ms": 0.255,
+   "total_ms": 80.516
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "wangzef/dsh-usage-monitor",
+    "rrf_score": 0.207792207792,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c8c98cca7186a4b3"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "NOirBRight/dsh-usage-monitor",
+    "rrf_score": 0.198717948718,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a9aa4f9c87ecbd9a",
+     "md_cap512-922b89a20a256be6"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "lcthe/dsh-usage-monitor",
+    "rrf_score": 0.139084507042,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-92077732a62a34e6"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "cmn1107/dsh-usage-monitor",
+    "rrf_score": 0.118907563025,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-98e5e81c0cbc6ae0",
+     "md_cap512-3b6db34ca21520ad",
+     "md_cap512-b7f74b173473eac1"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "chencmb2077-ui/dsh-token-monitor",
+    "rrf_score": 0.10119047619,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-eff2cdc54990a4a3",
+     "md_cap512-03bfdece58a0cc13",
+     "md_cap512-4be7d4714a888880"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "KamChiHei/dsh-deepseek-usage-monitor",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0572ff5d5e4b31e0",
+     "md_cap512-0d1f11a038f92cde",
+     "md_cap512-536f642d64c63f2f"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "LaoYueHanNi/dsh-token-usage",
+    "rrf_score": 0.099033816425,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d00080d0027df88e",
+     "md_cap512-d34752a202d3bbec",
+     "md_cap512-191f63613d2829da"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "devacc8/dsh-billing-badge",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-25dccd3ef1a323c3"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Hua1Q1nG/dsh-token-monitor",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e415647072c76dfc",
+     "md_cap512-a9b97b1d9e37abcc"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "tableau-China/dsh-workload-report",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ec9a2810220a8d68",
+     "md_cap512-c6d4831dbddf543a",
+     "md_cap512-b2e270db1e135392"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "wangzef/dsh-usage-monitor",
+   "chunk_id": "md_cap512-c8c98cca7186a4b3",
+   "heading_path": "📊 dsh-usage-monitor",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wangzef/dsh-usage-monitor/blob/HEAD/README.md#dsh-usage-monitor",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a5e6476feb15a0e97ec7a3f1e9fdb8096c7cb6a4a8883c9e30b0969d158543f5",
+   "readme_path": "README.md",
+   "quote": "# 📊 dsh-usage-monitor\n\n[English](./README.en.md)\n\n> DeepSeek Harness Token 使用情况，一目了然。\n\ndsh-usage-monitor 是面向 DeepSeek Harness Web UI 的轻量使用统计插件，用于集中展示 Token 总量、每日趋势、活跃日期及模型分布。\n\n插件通过 Harness 提供的扩展接口集成，不修改 Web UI 或官方 npm 包。统计数据保存在本机。\n\n```sh\ndsh plugin --profile web add dsh-usage-monitor\n```\n\n重启 Web Profile 后，侧边栏「设置」上方会出现 **使用统计**。\n\n更新或卸载：\n\n```sh\ndsh plugin --profile web update dsh-usage-monitor\ndsh plugin --profile web remove dsh-usage-monitor\n```\n\n## 🎬 效果演示\n\n## 🖼️ 界面截图\n\n<details>\n<summary>查看浅色主题</summary>\n\n</details>\n\n<details>\n<summary>查看深色主题</summary>\n\n</details>\n\n",
+   "full_chars": 571,
+   "sent_chars": 571,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "NOirBRight/dsh-usage-monitor",
+   "chunk_id": "md_cap512-a9aa4f9c87ecbd9a",
+   "heading_path": "dsh-usage-monitor",
+   "repo_rank": 2,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/NOirBRight/dsh-usage-monitor/blob/HEAD/README.md#dsh-usage-monitor",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "36053630ad5855f559d3d134857787372e917477740f0c2d4c442c124ee64ba3",
+   "readme_path": "README.md",
+   "quote": "# dsh-usage-monitor\n\nEnglish | [中文](README.zh.md)\n\nUsage dashboard for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). It folds provider-reported token usage out of session logs and charts it in Settings.\n\n## Compatibility\n\nHost DSH peers and development dependencies use the open lower-bound range `>=0.1.7-alpha.2`. The lockfile resolves DSH `0.1.7-rc.2` packages and Cordis `4.0.4`. Optional peers let the plugin remain loadable outside the supported set.\n\n`package.json#dsh.compatibility.dshReleases` records DSH `0.1.7-alpha.2`, `0.1.7-rc.1`, and `0.1.7-rc.2` as compatible evidence, not an allowlist. Unknown newer Hosts warn once and keep the normal mount path. Only a reproduced failure is blocklisted.\n\n## What it shows\n\n- Tokens, requests, output tokens, and cache-hit rate\n- Stacked chart with Metric (token / request), By (provider / model / workspace), Group (day / week)\n- Week, month, and custom ranges\n- A responsive overview with a full-width token summary, compact secondary metrics, a stacked chart, and token-share cards that follow the current By grouping\n- On narrow screens, the cards collapse to one column and the chart legend scrolls horizontally\n\nEscape closes an open Metric, By, or Group menu and restores focus to its trigger. With no menu open, Escape remains available to the Settings dialog.\n\nSubscription quotas are not fetched.\n\n## Installation\n\nHost development dependencies resolve to the rc.2 package set; see Compatibility. Install from GitHub:\n\n```sh\ndsh plugin --profile web add --force https://github.com/NOirBRight/dsh-usage-monitor/releases/latest/download/dsh-usage-monitor-0.2.20.tgz\ndsh web\n```\n\nThe repository tracks release-ready lib artifacts, so GitHub installation needs no build-script allowlist. A source checkout can use a link installation after running `pnpm run build`.\n\nThen open **Settings → Usage**.\n\n",
+   "full_chars": 1883,
+   "sent_chars": 1883,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "lcthe/dsh-usage-monitor",
+   "chunk_id": "md_cap512-92077732a62a34e6",
+   "heading_path": "dsh-usage-monitor",
+   "repo_rank": 3,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lcthe/dsh-usage-monitor/blob/HEAD/README.md#dsh-usage-monitor",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2105e04eea61e7665d0de2bf2c7d479bbbff5d7540b6750f210b7f406d94e606",
+   "readme_path": "README.md",
+   "quote": "# dsh-usage-monitor\n\nDSH Usage Monitor — View API credit balance and usage status across all configured LLM providers.\n\n[English](README.md) | [简体中文](README.zh.md)\n\n## 🎯 Overview\n\nA DSH plugin that adds a **Usage** page to the settings UI. It automatically reads your configured API keys from the DSH credential system and queries each provider's balance API, displaying the results in a clean card-based layout.\n\n## ✨ Features\n\n- **Auto-detect configured providers** — reads API keys from DSH credentials, no manual input needed\n- **Card-based UI** — DSH unified card style, responsive grid layout\n- **Multiple display modes** — currency (¥/$), token count, time-window progress bars\n- **Custom providers** — add and remove display-only provider cards; Base URL is required and the console URL is optional\n- **Built-in query overrides** — edit query URL, method, authentication, and response field paths for third-party balance endpoints\n- **Input capsule** — balance in composer toolbar, refreshes on provider switch, message send, or click\n- **Console links** — one-click access to provider dashboards\n- **Filtering** — filter by All / Configured / Balance Supported\n- **i18n** — Chinese and English\n\n### Screenshots\n\n#### 1. Balance capsule in the composer\n\n#### 2. Usage overview\n\n#### 3. Query configuration editor\n\n#### 4. Custom provider form\n\n## 📐 Requirements\n\nRequires a DSH deployment with a **browser client**, including the **Desktop** or **Web** version with Web UI.\n\n## 📦 Installation\n\n```sh\npnpm add @lcthe/dsh-usage-monitor\n```\n\nAdd the plugin to your `cordis.yml` at the same include level as other bundles:\n\n```yaml\n- insert:\n    - id: dsh-usage-monitor\n      name: '@lcthe/dsh-usage-monitor'\n```\n\nStart the DSH Web client:\n\n```sh\npnpm dsh web\n```\n\nAfter DSH starts, open **Settings → Usage** to view your provider balances.\n\n## 🔑 Provider Support\n\n> **已稳定测试：** DeepSeek、OpenCode Go。其他供应商的余额查询接口未经完整测试，欢迎反馈。\n\n",
+   "full_chars": 1929,
+   "sent_chars": 1929,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "cmn1107/dsh-usage-monitor",
+   "chunk_id": "md_cap512-8c34ddd1aee02542",
+   "heading_path": "dsh-usage-monitor",
+   "repo_rank": 4,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/cmn1107/dsh-usage-monitor/blob/396ece7db1a04bfadcc8d35cd29e873e059846b0/README.md#dsh-usage-monitor",
+   "citation_status": "pinned_commit",
+   "commit_sha": "396ece7db1a04bfadcc8d35cd29e873e059846b0",
+   "readme_sha256": "abe0282b3adbb0b9a0ab3edf9cedf696111bcfc8b06bae2ba465d266e0d83e8c",
+   "readme_path": "README.md",
+   "quote": "# dsh-usage-monitor\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) web plugin that shows the current session's token usage and the DeepSeek account balance right in the conversation header.\n\n一个 DSH Web 插件：在会话标题栏直接显示当前会话的 Token 用量和 DeepSeek 账户余额。\n\n![widget](https://img.shields.io/badge/status-working-2ea44f) ![dsh](https://img.shields.io/badge/dsh-0.1.0--rc.6-4b8bbe)\n\n## Features / 功能\n\n- **Token 用量**：当前会话的输入 / 输出 Token（悬停查看明细：未命中缓存输入、缓存读取、缓存写入、输出、合计）\n- **余额**：DeepSeek 账户余额（可用 / 赠送 / 充值额度），每 60 秒自动刷新，点击胶囊可手动刷新\n- **余额预警**：余额低于阈值时胶囊变红并提示（默认 ¥10，可通过配置调整）\n\n## Requirements / 环境要求\n\n- DeepSeek Harness `0.1.0-rc.6+`（`dsh web` profile）\n- 已配置 `DEEPSEEK_API_KEY` 凭据（DSH 的 设置 → 模型 页面写入，或 `~/.dsh/.credentials.yaml`）\n\n## Install / 安装\n\n> 注意：本插件目前通过 GitHub 分发，尚未发布到 npm。请先克隆仓库，然后按本地安装方式接入。\n\n",
+   "full_chars": 812,
+   "sent_chars": 812,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "wangzef/dsh-usage-monitor",
+   "chunk_id": "md_cap512-7e23c402055ce680",
+   "heading_path": "📊 dsh-usage-monitor > ✨ 功能概览",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/wangzef/dsh-usage-monitor/blob/HEAD/README.md#功能概览",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a5e6476feb15a0e97ec7a3f1e9fdb8096c7cb6a4a8883c9e30b0969d158543f5",
+   "readme_path": "README.md",
+   "quote": "## ✨ 功能概览\n\n| 模块 | 说明 |\n| --- | --- |\n| 📈 **使用概览** | 展示 Token、会话、消息、活跃天数、连续使用天数及最常用模型的历史累计值 |\n| 📊 **每日趋势** | 展示最近 7 天或 30 天的 Token 变化，悬停可查看指定日期的模型用量 |\n| 🔥 **活跃热力图** | 以颜色深度表示一年内各日期的 Token 用量，悬停可查看 Token 数量及调用轮次 |\n| 🎯 **范围筛选** | 支持按工作区、主任务或子任务限定统计范围 |\n| 📋 **调用明细** | 查看单次调用的耗时、Token、缓存率、模型与思考程度，支持筛选与分页 |\n| 💾 **数据导出** | 支持导出 CSV 或 JSON，用于归档或进一步分析 |\n| 🌐 **中英文界面** | 自动跟随 Harness 的语言设置切换中文或英文 |\n| 🎨 **主题适配** | 自动跟随 Harness 的浅色或深色主题 |\n| ⚡ **轻量运行** | 无第三方图表库、无后台轮询，减少额外的网络请求与运行开销 |\n\n## ✅ 已修复\n\n### 官方模块重复安装风险\n\n`0.1.16` 将插件使用的 DeepSeek Harness 官方模块统一声明为对等依赖，避免 Profile 内出现插件私有副本及模块身份分裂。发布检查会阻止官方模块再次进入普通依赖。\n\n",
+   "full_chars": 600,
+   "sent_chars": 600,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 16,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "NOirBRight/dsh-usage-monitor",
+   "cmn1107/dsh-usage-monitor",
+   "lcthe/dsh-usage-monitor",
+   "wangzef/dsh-usage-monitor"
+  ],
+  "expanded_from_readme": 9,
+  "unique_after_dedupe": 16,
+  "selected": 5,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 11,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "NOirBRight/dsh-usage-monitor",
+   "cmn1107/dsh-usage-monitor",
+   "lcthe/dsh-usage-monitor",
+   "wangzef/dsh-usage-monitor"
+  ],
+  "sent_tokens": 1858,
+  "prompt_tokens": 2493,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-87d19bc097d93656",
+   "repo": "NOirBRight/dsh-usage-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a214f876c692bfea",
+   "repo": "lcthe/dsh-usage-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-98e5e81c0cbc6ae0",
+   "repo": "cmn1107/dsh-usage-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4d7b574dd71a6abe",
+   "repo": "wangzef/dsh-usage-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-922b89a20a256be6",
+   "repo": "NOirBRight/dsh-usage-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0e50b74c95a89740",
+   "repo": "lcthe/dsh-usage-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3b6db34ca21520ad",
+   "repo": "cmn1107/dsh-usage-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-493d813074235c98",
+   "repo": "wangzef/dsh-usage-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-111bc7f6ae63d05a",
+   "repo": "cmn1107/dsh-usage-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e82d19765bacd5b3",
+   "repo": "wangzef/dsh-usage-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b7f74b173473eac1",
+   "repo": "cmn1107/dsh-usage-monitor",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] wangzef/dsh-usage-monitor — 📊 dsh-usage-monitor\n# 📊 dsh-usage-monitor\n\n[English](./README.en.md)\n\n> DeepSeek Harness Token 使用情况，一目了然。\n\ndsh-usage-monitor 是面向 DeepSeek Harness Web UI 的轻量使用统计插件，用于集中展示 Token 总量、每日趋势、活跃日期及模型分布。\n\n插件通过 Harness 提供的扩展接口集成，不修改 Web UI 或官方 npm 包。统计数据保存在本机。\n\n```sh\ndsh plugin --profile web add dsh-usage-monitor\n```\n\n重启 Web Profile 后，侧边栏「设置」上方会出现 **使用统计**。\n\n更新或卸载：\n\n```sh\ndsh plugin --profile web update dsh-usage-monitor\ndsh plugin --profile web remove dsh-usage-monitor\n```\n\n## 🎬 效果演示\n\n## 🖼️ 界面截图\n\n<details>\n<summary>查看浅色主题</summary>\n\n</details>\n\n<details>\n<summary>查看深色主题</summary>\n\n</details>\n\n\n\n[2] NOirBRight/dsh-usage-monitor — dsh-usage-monitor\n# dsh-usage-monitor\n\nEnglish | [中文](README.zh.md)\n\nUsage dashboard for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). It folds provider-reported token usage out of session logs and charts it in Settings.\n\n## Compatibility\n\nHost DSH peers and development dependencies use the open lower-bound range `>=0.1.7-alpha.2`. The lockfile resolves DSH `0.1.7-rc.2` packages and Cordis `4.0.4`. Optional peers let the plugin remain loadable outside the supported set.\n\n`package.json#dsh.compatibility.dshReleases` records DSH `0.1.7-alpha.2`, `0.1.7-rc.1`, and `0.1.7-rc.2` as compatible evidence, not an allowlist. Unknown newer Hosts warn once and keep the normal mount path. Only a reproduced failure is blocklisted.\n\n## What it shows\n\n- Tokens, requests, output tokens, and cache-hit rate\n- Stacked chart with Metric (token / request), By (provider / model / workspace), Group (day / week)\n- Week, month, and custom ranges\n- A responsive overview with a full-width token summary, compact secondary metrics, a stacked chart, and token-share cards that follow the current By grouping\n- On narrow screens, the cards collapse to one column and the chart legend scrolls horizontally\n\nEscape closes an open Metric, By, or Group menu and restores focus to its trigger. With no menu open, Escape remains available to the Settings dialog.\n\nSubscription quotas are not fetched.\n\n## Installation\n\nHost development dependencies resolve to the rc.2 package set; see Compatibility. Install from GitHub:\n\n```sh\ndsh plugin --profile web add --force https://github.com/NOirBRight/dsh-usage-monitor/releases/latest/download/dsh-usage-monitor-0.2.20.tgz\ndsh web\n```\n\nThe repository tracks release-ready lib artifacts, so GitHub installation needs no build-script allowlist. A source checkout can use a link installation after running `pnpm run build`.\n\nThen open **Settings → Usage**.\n\n\n\n[3] lcthe/dsh-usage-monitor — dsh-usage-monitor\n# dsh-usage-monitor\n\nDSH Usage Monitor — View API credit balance and usage status across all configured LLM providers.\n\n[English](README.md) | [简体中文](README.zh.md)\n\n## 🎯 Overview\n\nA DSH plugin that adds a **Usage** page to the settings UI. It automatically reads your configured API keys from the DSH credential system and queries each provider's balance API, displaying the results in a clean card-based layout.\n\n## ✨ Features\n\n- **Auto-detect configured providers** — reads API keys from DSH credentials, no manual input needed\n- **Card-based UI** — DSH unified card style, responsive grid layout\n- **Multiple display modes** — currency (¥/$), token count, time-window progress bars\n- **Custom providers** — add and remove display-only provider cards; Base URL is required and the console URL is optional\n- **Built-in query overrides** — edit query URL, method, authentication, and response field paths for third-party balance endpoints\n- **Input capsule** — balance in composer toolbar, refreshes on provider switch, message send, or click\n- **Console links** — one-click access to provider dashboards\n- **Filtering** — filter by All / Configured / Balance Supported\n- **i18n** — Chinese and English\n\n### Screenshots\n\n#### 1. Balance capsule in the composer\n\n#### 2. Usage overview\n\n#### 3. Query configuration editor\n\n#### 4. Custom provider form\n\n## 📐 Requirements\n\nRequires a DSH deployment with a **browser client**, including the **Desktop** or **Web** version with Web UI.\n\n## 📦 Installation\n\n```sh\npnpm add @lcthe/dsh-usage-monitor\n```\n\nAdd the plugin to your `cordis.yml` at the same include level as other bundles:\n\n```yaml\n- insert:\n    - id: dsh-usage-monitor\n      name: '@lcthe/dsh-usage-monitor'\n```\n\nStart the DSH Web client:\n\n```sh\npnpm dsh web\n```\n\nAfter DSH starts, open **Settings → Usage** to view your provider balances.\n\n## 🔑 Provider Support\n\n> **已稳定测试：** DeepSeek、OpenCode Go。其他供应商的余额查询接口未经完整测试，欢迎反馈。\n\n\n\n[4] cmn1107/dsh-usage-monitor — dsh-usage-monitor\n# dsh-usage-monitor\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) web plugin that shows the current session's token usage and the DeepSeek account balance right in the conversation header.\n\n一个 DSH Web 插件：在会话标题栏直接显示当前会话的 Token 用量和 DeepSeek 账户余额。\n\n![widget](https://img.shields.io/badge/status-working-2ea44f) ![dsh](https://img.shields.io/badge/dsh-0.1.0--rc.6-4b8bbe)\n\n## Features / 功能\n\n- **Token 用量**：当前会话的输入 / 输出 Token（悬停查看明细：未命中缓存输入、缓存读取、缓存写入、输出、合计）\n- **余额**：DeepSeek 账户余额（可用 / 赠送 / 充值额度），每 60 秒自动刷新，点击胶囊可手动刷新\n- **余额预警**：余额低于阈值时胶囊变红并提示（默认 ¥10，可通过配置调整）\n\n## Requirements / 环境要求\n\n- DeepSeek Harness `0.1.0-rc.6+`（`dsh web` profile）\n- 已配置 `DEEPSEEK_API_KEY` 凭据（DSH 的 设置 → 模型 页面写入，或 `~/.dsh/.credentials.yaml`）\n\n## Install / 安装\n\n> 注意：本插件目前通过 GitHub 分发，尚未发布到 npm。请先克隆仓库，然后按本地安装方式接入。\n\n\n\n[5] wangzef/dsh-usage-monitor — 📊 dsh-usage-monitor > ✨ 功能概览\n## ✨ 功能概览\n\n| 模块 | 说明 |\n| --- | --- |\n| 📈 **使用概览** | 展示 Token、会话、消息、活跃天数、连续使用天数及最常用模型的历史累计值 |\n| 📊 **每日趋势** | 展示最近 7 天或 30 天的 Token 变化，悬停可查看指定日期的模型用量 |\n| 🔥 **活跃热力图** | 以颜色深度表示一年内各日期的 Token 用量，悬停可查看 Token 数量及调用轮次 |\n| 🎯 **范围筛选** | 支持按工作区、主任务或子任务限定统计范围 |\n| 📋 **调用明细** | 查看单次调用的耗时、Token、缓存率、模型与思考程度，支持筛选与分页 |\n| 💾 **数据导出** | 支持导出 CSV 或 JSON，用于归档或进一步分析 |\n| 🌐 **中英文界面** | 自动跟随 Harness 的语言设置切换中文或英文 |\n| 🎨 **主题适配** | 自动跟随 Harness 的浅色或深色主题 |\n| ⚡ **轻量运行** | 无第三方图表库、无后台轮询，减少额外的网络请求与运行开销 |\n\n## ✅ 已修复\n\n### 官方模块重复安装风险\n\n`0.1.16` 将插件使用的 DeepSeek Harness 官方模块统一声明为对等依赖，避免 Profile 内出现插件私有副本及模块身份分裂。发布检查会阻止官方模块再次进入普通依赖。\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Does dsh-usage-monitor break my token use down by provider, or just show one total?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2493
+ },
+ "generation": {
+  "text": "The behavior depends on which `dsh-usage-monitor` repository is being used, as they are distinct projects with different implementations:\n\n*   **wangzef/dsh-usage-monitor**: This plugin shows a total token count and trends but does not explicitly break down usage by provider in its described features. It displays \"Token 总量\" (Total Token count), \"每日趋势\" (Daily trends), and \"模型分布\" (Model distribution), but the evidence does not state it breaks down usage by provider [1][5].\n*   **NOirBRight/dsh-usage-monitor**: This plugin explicitly folds provider-reported token usage out of session logs and charts it, including a \"By (provider / model / workspace)\" grouping option [2].\n*   **lcthe/dsh-usage-monitor**: This plugin focuses on API credit balance and usage status across configured providers, displaying results in a card-based layout that allows filtering and grouping, but the evidence does not explicitly state it breaks down *token usage* by provider, rather focusing on balance queries [3].\n*   **cmn1107/dsh-usage-monitor**: This plugin shows the current session's total token usage (input/output) and DeepSeek account balance in the conversation header, but does not mention breaking down usage by provider [4].\n\n**Summary**:\n*   **NO",
+  "raw_text": "The behavior depends on which `dsh-usage-monitor` repository is being used, as they are distinct projects with different implementations:\n\n*   **wangzef/dsh-usage-monitor**: This plugin shows a total token count and trends but does not explicitly break down usage by provider in its described features. It displays \"Token 总量\" (Total Token count), \"每日趋势\" (Daily trends), and \"模型分布\" (Model distribution), but the evidence does not state it breaks down usage by provider [1][5].\n*   **NOirBRight/dsh-usage-monitor**: This plugin explicitly folds provider-reported token usage out of session logs and charts it, including a \"By (provider / model / workspace)\" grouping option [2].\n*   **lcthe/dsh-usage-monitor**: This plugin focuses on API credit balance and usage status across configured providers, displaying results in a card-based layout that allows filtering and grouping, but the evidence does not explicitly state it breaks down *token usage* by provider, rather focusing on balance queries [3].\n*   **cmn1107/dsh-usage-monitor**: This plugin shows the current session's total token usage (input/output) and DeepSeek account balance in the conversation header, but does not mention breaking down usage by provider [4].\n\n**Summary**:\n*   **NO",
+  "thinking": "",
+  "prompt_tokens": 2493,
+  "completion_tokens": 280,
+  "ttft_ms": 1215.75,
+  "generation_ms": 27609.16,
+  "decode_ms": 26393.41,
+  "tokens_per_sec": 10.61,
+  "tokens_per_sec_incl_prefill": 10.14,
+  "finish_reason": "length"
+ },
+ "answer": "The behavior depends on which `dsh-usage-monitor` repository is being used, as they are distinct projects with different implementations:\n\n*   **wangzef/dsh-usage-monitor**: This plugin shows a total token count and trends but does not explicitly break down usage by provider in its described features. It displays \"Token 总量\" (Total Token count), \"每日趋势\" (Daily trends), and \"模型分布\" (Model distribution), but the evidence does not state it breaks down usage by provider [1][5].\n*   **NOirBRight/dsh-usage-monitor**: This plugin explicitly folds provider-reported token usage out of session logs and charts it, including a \"By (provider / model / workspace)\" grouping option [2].\n*   **lcthe/dsh-usage-monitor**: This plugin focuses on API credit balance and usage status across configured providers, displaying results in a card-based layout that allows filtering and grouping, but the evidence does not explicitly state it breaks down *token usage* by provider, rather focusing on balance queries [3].\n*   **cmn1107/dsh-usage-monitor**: This plugin shows the current session's total token usage (input/output) and DeepSeek account balance in the conversation header, but does not mention breaking down usage by provider [4].\n\n**Summary**:\n*   **NO",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "wangzef/dsh-usage-monitor",
+   "chunk_id": "md_cap512-c8c98cca7186a4b3",
+   "heading_path": "📊 dsh-usage-monitor",
+   "url": "https://github.com/wangzef/dsh-usage-monitor/blob/HEAD/README.md#dsh-usage-monitor",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "NOirBRight/dsh-usage-monitor",
+   "chunk_id": "md_cap512-a9aa4f9c87ecbd9a",
+   "heading_path": "dsh-usage-monitor",
+   "url": "https://github.com/NOirBRight/dsh-usage-monitor/blob/HEAD/README.md#dsh-usage-monitor",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "lcthe/dsh-usage-monitor",
+   "chunk_id": "md_cap512-92077732a62a34e6",
+   "heading_path": "dsh-usage-monitor",
+   "url": "https://github.com/lcthe/dsh-usage-monitor/blob/HEAD/README.md#dsh-usage-monitor",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "cmn1107/dsh-usage-monitor",
+   "chunk_id": "md_cap512-8c34ddd1aee02542",
+   "heading_path": "dsh-usage-monitor",
+   "url": "https://github.com/cmn1107/dsh-usage-monitor/blob/396ece7db1a04bfadcc8d35cd29e873e059846b0/README.md#dsh-usage-monitor",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "wangzef/dsh-usage-monitor",
+   "chunk_id": "md_cap512-7e23c402055ce680",
+   "heading_path": "📊 dsh-usage-monitor > ✨ 功能概览",
+   "url": "https://github.com/wangzef/dsh-usage-monitor/blob/HEAD/README.md#功能概览",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "wangzef/dsh-usage-monitor",
+    "chunk_id": "md_cap512-c8c98cca7186a4b3",
+    "heading_path": "📊 dsh-usage-monitor",
+    "citation_status": "head_only",
+    "url": "https://github.com/wangzef/dsh-usage-monitor/blob/HEAD/README.md#dsh-usage-monitor"
+   },
+   {
+    "number": 5,
+    "repo": "wangzef/dsh-usage-monitor",
+    "chunk_id": "md_cap512-7e23c402055ce680",
+    "heading_path": "📊 dsh-usage-monitor > ✨ 功能概览",
+    "citation_status": "head_only",
+    "url": "https://github.com/wangzef/dsh-usage-monitor/blob/HEAD/README.md#功能概览"
+   },
+   {
+    "number": 2,
+    "repo": "NOirBRight/dsh-usage-monitor",
+    "chunk_id": "md_cap512-a9aa4f9c87ecbd9a",
+    "heading_path": "dsh-usage-monitor",
+    "citation_status": "head_only",
+    "url": "https://github.com/NOirBRight/dsh-usage-monitor/blob/HEAD/README.md#dsh-usage-monitor"
+   },
+   {
+    "number": 3,
+    "repo": "lcthe/dsh-usage-monitor",
+    "chunk_id": "md_cap512-92077732a62a34e6",
+    "heading_path": "dsh-usage-monitor",
+    "citation_status": "head_only",
+    "url": "https://github.com/lcthe/dsh-usage-monitor/blob/HEAD/README.md#dsh-usage-monitor"
+   },
+   {
+    "number": 4,
+    "repo": "cmn1107/dsh-usage-monitor",
+    "chunk_id": "md_cap512-8c34ddd1aee02542",
+    "heading_path": "dsh-usage-monitor",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/cmn1107/dsh-usage-monitor/blob/396ece7db1a04bfadcc8d35cd29e873e059846b0/README.md#dsh-usage-monitor"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "The behavior depends on which `dsh-usage-monitor` repository is being used, as they are distinct projects with different implementations:",
+   "**wangzef/dsh-usage-monitor**: This plugin shows a total token count and trends but does not explicitly break down usage by provider in its described features."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 8,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 80.663,
+  "evidence_ms": 82.26,
+  "generation_ms": 27609.16,
+  "ttft_ms": 1215.75,
+  "end_to_end_ms": 27772.08,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:19:50Z",
+   "generation_ms": 27615.24,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:19:50Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:19:50Z"
+ }
+}

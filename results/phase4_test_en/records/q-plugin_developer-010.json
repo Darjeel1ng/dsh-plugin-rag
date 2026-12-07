@@ -1,0 +1,490 @@
+{
+ "question_id": "q-plugin_developer-010",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want to tune a local inference engine from a settings card and see, live, whether the weights plus KV cache and workspace actually fit my GPU, with a warning before I launch something that will OOM.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 92.299,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.318,
+    "encode_ms": 0.0,
+    "search_ms": 8.078
+   },
+   "dense": {
+    "retrieve_ms": 80.679,
+    "encode_ms": 59.388,
+    "search_ms": 21.228
+   },
+   "fusion_ms": 0.535,
+   "evidence_ms": 0.252,
+   "total_ms": 92.174
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "cybtachyon/dsh-plugin-local-infer",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4e023202e2907d04",
+     "md_cap512-3d5fdbddecc0c6a9",
+     "md_cap512-b372b8aad966e3d8"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Vmarcelo49/dsh-local-models",
+    "rrf_score": 0.190476190476,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-112ca9e961eb4aeb",
+     "md_cap512-aa45308d175f8fc1",
+     "md_cap512-904d64467333b3a2"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "dev-bravelo/dsh-hf-spaces",
+    "rrf_score": 0.1875,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d21f0d74b6769050",
+     "md_cap512-d017fecfaba57462",
+     "md_cap512-8028e9dcdecd05d8"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "averyjohnkucan-arch/dsh-strata",
+    "rrf_score": 0.134615384615,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-581de08dece468de",
+     "md_cap512-eecb8239c01e65b1",
+     "md_cap512-8079a1252f0fea3b"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Vossk123/dsh-local-radiance-server-controller",
+    "rrf_score": 0.133333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-35ca5f672e544aff"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "juliankang4/dsh-spark-scope",
+    "rrf_score": 0.104364326376,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3234d7b1016b40df"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Physicolor/dsh-widgets",
+    "rrf_score": 0.098717948718,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7b5dfa24446d5308",
+     "md_cap512-941e389bbb860c50"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "linxuhao/Deepseek-Continuity",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6ba670c2ba3f8f4f",
+     "md_cap512-ea930329f1cc0ee6",
+     "md_cap512-dcf8a7252a87ff4e"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "fangchenghao/dsh-web-search",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ad53937dd399b721",
+     "md_cap512-f6f30ca337ea8075"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "xiciyang/inference-tuning",
+    "rrf_score": 0.076923076923,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-82c6f38156cc9540",
+     "md_cap512-3ef64f06e76c9478",
+     "md_cap512-4d92f60632bc27eb"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "cybtachyon/dsh-plugin-local-infer",
+   "chunk_id": "md_cap512-4e023202e2907d04",
+   "heading_path": "dsh-plugin-local-infer > Using the plugin",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/cybtachyon/dsh-plugin-local-infer/blob/b2037ad8067c65ac848c9239d81b420b0b05a4b2/README.md#using-the-plugin",
+   "citation_status": "pinned_commit",
+   "commit_sha": "b2037ad8067c65ac848c9239d81b420b0b05a4b2",
+   "readme_sha256": "a1a2f8d5f657073ce5445b30a95b61f0ca140ed1d10f0e20cf3bc2143b356a7f",
+   "readme_path": "README.md",
+   "quote": "## Using the plugin\n\nThe **Engine settings** card mounts on the Plugins page (older hosts: the Settings page).\n\n- **Pick an engine and model**, then tune the parameters. Each field renders by its type: checkboxes, dropdowns, sliders, text, directory pickers, and a chat-template combo (known templates plus free text).\n- **Watch the VRAM Est. meter.** It prices weights, KV cache, overhead, and workspace against your card as you adjust values, and shows the verdict (`fits` / `tight` / `over`) and the largest context that fits.\n- **Read the warnings.** Red banners and inline field warnings fire when a parameter value, or the presence of a parameter, is unsafe for your detected hardware.\n- **Satisfy the system dependencies.** The panel lists each missing host dependency (docker, CUDA toolkit, ffmpeg, hf CLI, ...) with its purpose, a copy/paste install string for your OS, and an optional one-click **Run** (sudo). The **Get** button stays disabled until every dependency reports satisfied.\n- **Get.** With the dependencies satisfied, `Get` syncs the engine's source: it clones the engine's git repo (or the **Engine Fork** you provided) into the **Engine Directory** override, or with no override into the engine default checkout home `~/.cache/dsh/infer/<engine>` (one checkout per engine, derived at run time and never persisted, never inside a model directory). An existing checkout with local changes aborts with an alert in **Logs**; a clean one fetches the listed fork (added as its own remote) and rebases onto the upstream branch. It then runs the system dependencies and the engine's build steps. Every line streams into the **Logs** section as it lands. `Launch` stays disabled while a Get runs and re-enables when the build finishes, errors, or falls silent for 2 minutes.\n- **Launch / Stop.** `Launch` deploys the engine (builds the checkout, or pulls the image in docker mode), downloads the model, starts it, and polls its health endpoint. `Stop` shuts it down.\n- **Register / Remove.** `Register` publishes the confirmed-working engine to DSH as a model (optionally as the agent default model) through the settings service, so the change is revision-tracked and undoable. `Remove` pulls the entry back.\n\n",
+   "full_chars": 2226,
+   "sent_chars": 2226,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Vmarcelo49/dsh-local-models",
+   "chunk_id": "md_cap512-112ca9e961eb4aeb",
+   "heading_path": "dsh-local-models > Features",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Vmarcelo49/dsh-local-models/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1dd4fd7e6b275ad7b59d55ca689825de366916f6b63c9c46e5e1971a42cea35c",
+   "readme_path": "README.md",
+   "quote": "## Features\n\n- **Model picker** — in-app file browser (directories + `.gguf` only) with a header-only GGUF parse (architecture, quant, layers, context length, MoE detection) behind `POST /local-models/gguf-meta`\n- **Launch options** — context slider (8K steps, capped at the model's trained context) + fine-tune input, KV cache quantization selectors (one for K, one for V — every type `llama-server` accepts, with bytes-per-element shown), fixed MTP draft depth (0–7, upstream clamps to the model's nextn depth), thinking level (`off`/`low`/`medium`/`xhigh`) + preserve-thinking toggle (`--reasoning-preserve` vs `--no-reasoning-preserve`, default off), optional vision `mmproj` (GPU or CPU offload), MoE expert placement (`--cpu-moe` / `--n-cpu-moe` / top-k override) with a fit-to-VRAM helper\n- **Live VRAM estimate** — weights + the selected K/V cache types + recurrent state + compute/graph + overhead against the detected GPU total (nvidia-smi / amdgpu sysfs, summed across GPUs, 16 GB assumed when unknown), with fits / safe-margin / max-ctx-that-fits rows (see [Known issues](./KNOWN_ISSUES.md) for Gemma-family accuracy)\n- **Profiles** — save named launch configurations, reload in one click\n- **Router mode** — serve all saved profiles from one OpenAI-compatible endpoint (`--models-preset`); models load on demand, one resident at a time by default. Starting the router automatically (re-)registers its models in dsh — no manual Register press.\n- **Register in dsh** — writes the ready server as an `llm-pi-ai` provider route (vision modality + thinking levels included, max output advertised at 32K tokens (capped at half the window so compaction keeps a pressure budget; raise per-request maxTokens explicitly for long xhigh thinking blocks))\n- **Terminal overlay** — live tail of the `llama-server` log from the tab\n\n",
+   "full_chars": 1831,
+   "sent_chars": 1831,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "dev-bravelo/dsh-hf-spaces",
+   "chunk_id": "md_cap512-d21f0d74b6769050",
+   "heading_path": "dsh-hf-spaces > FAQ > Does the plugin create the Space or install the inference engine?",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/dev-bravelo/dsh-hf-spaces/blob/2dde7afbbd13f0fc3cce809ff2c8e4e67d832f62/README.md#does-the-plugin-create-the-space-or-install-the-inference-engine",
+   "citation_status": "pinned_commit",
+   "commit_sha": "2dde7afbbd13f0fc3cce809ff2c8e4e67d832f62",
+   "readme_sha256": "f72f9d9b68f63877e546273668b721b7ba7eefcc6ae86e5455962eb0ab91c609",
+   "readme_path": "README.md",
+   "quote": "### Does the plugin create the Space or install the inference engine?\n\nNo. You build the Space on Hugging Face: the GPU hardware, the inference engine (for example\nllama.cpp `llama-server`, Ollama or vLLM), the weights and the sleep time. The plugin then starts,\nwatches, uses and pauses that Space from DeepSeek Harness. See\n[What you set up, and what the plugin does](#what-you-set-up-and-what-the-plugin-does).\n\n### How do I use my own open-weight LLM in DeepSeek Harness?\n\nServe it from a GPU Hugging Face Space with an OpenAI-compatible server (for example llama.cpp\n`llama-server`), install this plugin, and add the Space id to your profile\n([Installation](#installation)). The model then appears in the Harness model selector like any\nother model.\n\n### Can I run an uncensored or abliterated model this way?\n\nYes. You choose the weights your Space serves, including fine-tunes with fewer built-in\nrefusals, as long as the model's license and the Hugging Face terms allow your use. Read\n[Responsible use](#responsible-use) first.\n\n### How do I stop paying for an idle Hugging Face GPU Space?\n\nThe plugin pauses the Space after 30 minutes without requests, at a 60-minute limit per start\n(both configurable, the limit can be extended), and when you press Stop or send `/space off`. A\npaused Space is not billed. When the Harness is closed, only the Space's own sleep time stops it.\n\n### How much does it cost?\n\nHugging Face bills the GPU per started minute while the Space starts and runs: an A100 large is\nUS$ 2.50 per hour ([pricing](https://huggingface.co/pricing), read on 2026-10-31). A real\n18-minute session with a 27B model cost about US$ 0.75. The plugin shows the cost of each start\nand what the Space was billed today and this month.\n\n### Do I need the Hugging Face PRO plan?\n\nHugging Face requires a paid plan for Docker or Gradio Spaces on GPU, and PRO also raises the\nstorage for your weights. See [Requirements](#requirements).\n\n",
+   "full_chars": 1949,
+   "sent_chars": 1949,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "averyjohnkucan-arch/dsh-strata",
+   "chunk_id": "md_cap512-581de08dece468de",
+   "heading_path": "Strata for DSH > Importing local DeepSeek 4.1 Flash",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/averyjohnkucan-arch/dsh-strata/blob/d8403b604e4f0ecb7ffde5a45e260e330a0d19d6/README.md#importing-local-deepseek-41-flash",
+   "citation_status": "pinned_commit",
+   "commit_sha": "d8403b604e4f0ecb7ffde5a45e260e330a0d19d6",
+   "readme_sha256": "654b7493ab85e6d8336b3ff351b747e179281d882b146d66a7b757e27a815a53",
+   "readme_path": "README.md",
+   "quote": "## Importing local DeepSeek 4.1 Flash\n\nImport a folder containing a complete native Strata set: IST-DAS IQ1_M, IQ2_XXS or IQ2_XS, or Unsloth UD-Q8_K_XL, using the publisher filenames (upstream legacy names are also accepted). Nearby Engram, DSpark and metadata files are reused. Strata's unchanged native setup verifies hashes, acquires its separate official DeepSeek engine, creates the pack and writes its own launch settings. Missing companion files are acquired by that native flow. Existing model weights are linked into plugin staging rather than copied.\n\nThe first hash check can take several minutes for hundreds of GB. A failed or cancelled setup leaves the saved profile unprepared and can be retried; source weights are never removed. The old cached “local preparation unavailable” warning no longer blocks existing DeepSeek profiles. Re-importing is optional after updating: the existing saved model can be loaded again.\n\nDeepSeek owns its KV representation and DSpark automatic policy. The editor does not show Qwen KV controls for it. This local path is text only; it does not attach Flash Next mmproj files. Its context selection is preserved and the native setup validates the supported range. File preparation skips the separate GPU smoke process so an Import/Prepare operation cannot collide with another provider; the subsequent scheduled model load validates readiness through the actual DeepSeek engine. Native auto-tuning remains available after preparation.\n\nDeepSeek uses its own persistent slot cache under `cache/deepseek/<profile-id>`, with a 16 GiB native slot budget by default. The plugin does not send Qwen's explicit SAVE/RESTORE protocol to that engine. Purge all cache covers the default DeepSeek slot directory as well.\n\n",
+   "full_chars": 1756,
+   "sent_chars": 1756,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 24,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 24,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1832,
+  "prompt_tokens": 2499,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-35ca5f672e544aff",
+   "repo": "Vossk123/dsh-local-radiance-server-controller",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3234d7b1016b40df",
+   "repo": "juliankang4/dsh-spark-scope",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7b5dfa24446d5308",
+   "repo": "Physicolor/dsh-widgets",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6ba670c2ba3f8f4f",
+   "repo": "linxuhao/Deepseek-Continuity",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ad53937dd399b721",
+   "repo": "fangchenghao/dsh-web-search",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-82c6f38156cc9540",
+   "repo": "xiciyang/inference-tuning",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3d5fdbddecc0c6a9",
+   "repo": "cybtachyon/dsh-plugin-local-infer",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-aa45308d175f8fc1",
+   "repo": "Vmarcelo49/dsh-local-models",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] cybtachyon/dsh-plugin-local-infer — dsh-plugin-local-infer > Using the plugin\n## Using the plugin\n\nThe **Engine settings** card mounts on the Plugins page (older hosts: the Settings page).\n\n- **Pick an engine and model**, then tune the parameters. Each field renders by its type: checkboxes, dropdowns, sliders, text, directory pickers, and a chat-template combo (known templates plus free text).\n- **Watch the VRAM Est. meter.** It prices weights, KV cache, overhead, and workspace against your card as you adjust values, and shows the verdict (`fits` / `tight` / `over`) and the largest context that fits.\n- **Read the warnings.** Red banners and inline field warnings fire when a parameter value, or the presence of a parameter, is unsafe for your detected hardware.\n- **Satisfy the system dependencies.** The panel lists each missing host dependency (docker, CUDA toolkit, ffmpeg, hf CLI, ...) with its purpose, a copy/paste install string for your OS, and an optional one-click **Run** (sudo). The **Get** button stays disabled until every dependency reports satisfied.\n- **Get.** With the dependencies satisfied, `Get` syncs the engine's source: it clones the engine's git repo (or the **Engine Fork** you provided) into the **Engine Directory** override, or with no override into the engine default checkout home `~/.cache/dsh/infer/<engine>` (one checkout per engine, derived at run time and never persisted, never inside a model directory). An existing checkout with local changes aborts with an alert in **Logs**; a clean one fetches the listed fork (added as its own remote) and rebases onto the upstream branch. It then runs the system dependencies and the engine's build steps. Every line streams into the **Logs** section as it lands. `Launch` stays disabled while a Get runs and re-enables when the build finishes, errors, or falls silent for 2 minutes.\n- **Launch / Stop.** `Launch` deploys the engine (builds the checkout, or pulls the image in docker mode), downloads the model, starts it, and polls its health endpoint. `Stop` shuts it down.\n- **Register / Remove.** `Register` publishes the confirmed-working engine to DSH as a model (optionally as the agent default model) through the settings service, so the change is revision-tracked and undoable. `Remove` pulls the entry back.\n\n\n\n[2] Vmarcelo49/dsh-local-models — dsh-local-models > Features\n## Features\n\n- **Model picker** — in-app file browser (directories + `.gguf` only) with a header-only GGUF parse (architecture, quant, layers, context length, MoE detection) behind `POST /local-models/gguf-meta`\n- **Launch options** — context slider (8K steps, capped at the model's trained context) + fine-tune input, KV cache quantization selectors (one for K, one for V — every type `llama-server` accepts, with bytes-per-element shown), fixed MTP draft depth (0–7, upstream clamps to the model's nextn depth), thinking level (`off`/`low`/`medium`/`xhigh`) + preserve-thinking toggle (`--reasoning-preserve` vs `--no-reasoning-preserve`, default off), optional vision `mmproj` (GPU or CPU offload), MoE expert placement (`--cpu-moe` / `--n-cpu-moe` / top-k override) with a fit-to-VRAM helper\n- **Live VRAM estimate** — weights + the selected K/V cache types + recurrent state + compute/graph + overhead against the detected GPU total (nvidia-smi / amdgpu sysfs, summed across GPUs, 16 GB assumed when unknown), with fits / safe-margin / max-ctx-that-fits rows (see [Known issues](./KNOWN_ISSUES.md) for Gemma-family accuracy)\n- **Profiles** — save named launch configurations, reload in one click\n- **Router mode** — serve all saved profiles from one OpenAI-compatible endpoint (`--models-preset`); models load on demand, one resident at a time by default. Starting the router automatically (re-)registers its models in dsh — no manual Register press.\n- **Register in dsh** — writes the ready server as an `llm-pi-ai` provider route (vision modality + thinking levels included, max output advertised at 32K tokens (capped at half the window so compaction keeps a pressure budget; raise per-request maxTokens explicitly for long xhigh thinking blocks))\n- **Terminal overlay** — live tail of the `llama-server` log from the tab\n\n\n\n[3] dev-bravelo/dsh-hf-spaces — dsh-hf-spaces > FAQ > Does the plugin create the Space or install the inference engine?\n### Does the plugin create the Space or install the inference engine?\n\nNo. You build the Space on Hugging Face: the GPU hardware, the inference engine (for example\nllama.cpp `llama-server`, Ollama or vLLM), the weights and the sleep time. The plugin then starts,\nwatches, uses and pauses that Space from DeepSeek Harness. See\n[What you set up, and what the plugin does](#what-you-set-up-and-what-the-plugin-does).\n\n### How do I use my own open-weight LLM in DeepSeek Harness?\n\nServe it from a GPU Hugging Face Space with an OpenAI-compatible server (for example llama.cpp\n`llama-server`), install this plugin, and add the Space id to your profile\n([Installation](#installation)). The model then appears in the Harness model selector like any\nother model.\n\n### Can I run an uncensored or abliterated model this way?\n\nYes. You choose the weights your Space serves, including fine-tunes with fewer built-in\nrefusals, as long as the model's license and the Hugging Face terms allow your use. Read\n[Responsible use](#responsible-use) first.\n\n### How do I stop paying for an idle Hugging Face GPU Space?\n\nThe plugin pauses the Space after 30 minutes without requests, at a 60-minute limit per start\n(both configurable, the limit can be extended), and when you press Stop or send `/space off`. A\npaused Space is not billed. When the Harness is closed, only the Space's own sleep time stops it.\n\n### How much does it cost?\n\nHugging Face bills the GPU per started minute while the Space starts and runs: an A100 large is\nUS$ 2.50 per hour ([pricing](https://huggingface.co/pricing), read on 2026-10-31). A real\n18-minute session with a 27B model cost about US$ 0.75. The plugin shows the cost of each start\nand what the Space was billed today and this month.\n\n### Do I need the Hugging Face PRO plan?\n\nHugging Face requires a paid plan for Docker or Gradio Spaces on GPU, and PRO also raises the\nstorage for your weights. See [Requirements](#requirements).\n\n\n\n[4] averyjohnkucan-arch/dsh-strata — Strata for DSH > Importing local DeepSeek 4.1 Flash\n## Importing local DeepSeek 4.1 Flash\n\nImport a folder containing a complete native Strata set: IST-DAS IQ1_M, IQ2_XXS or IQ2_XS, or Unsloth UD-Q8_K_XL, using the publisher filenames (upstream legacy names are also accepted). Nearby Engram, DSpark and metadata files are reused. Strata's unchanged native setup verifies hashes, acquires its separate official DeepSeek engine, creates the pack and writes its own launch settings. Missing companion files are acquired by that native flow. Existing model weights are linked into plugin staging rather than copied.\n\nThe first hash check can take several minutes for hundreds of GB. A failed or cancelled setup leaves the saved profile unprepared and can be retried; source weights are never removed. The old cached “local preparation unavailable” warning no longer blocks existing DeepSeek profiles. Re-importing is optional after updating: the existing saved model can be loaded again.\n\nDeepSeek owns its KV representation and DSpark automatic policy. The editor does not show Qwen KV controls for it. This local path is text only; it does not attach Flash Next mmproj files. Its context selection is preserved and the native setup validates the supported range. File preparation skips the separate GPU smoke process so an Import/Prepare operation cannot collide with another provider; the subsequent scheduled model load validates readiness through the actual DeepSeek engine. Native auto-tuning remains available after preparation.\n\nDeepSeek uses its own persistent slot cache under `cache/deepseek/<profile-id>`, with a 16 GiB native slot budget by default. The plugin does not send Qwen's explicit SAVE/RESTORE protocol to that engine. Purge all cache covers the default DeepSeek slot directory as well.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want to tune a local inference engine from a settings card and see, live, whether the weights plus KV cache and workspace actually fit my GPU, with a warning before I launch something that will OOM.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2499
+ },
+ "generation": {
+  "text": "To tune a local inference engine and verify GPU fit with live warnings, you can use the **cybtachyon/dsh-plugin-local-infer** plugin or the **Vmarcelo49/dsh-local-models** plugin.\n\n**cybtachyon/dsh-plugin-local-infer**\n- **Tuning Interface**: The **Engine settings** card mounts on the Plugins page (or Settings page on older hosts) where you pick an engine and model and tune parameters via checkboxes, dropdowns, sliders, text, directory pickers, and a chat-template combo [1].\n- **Live Fit Verification**: It displays a **VRAM Est. meter** that prices weights, KV cache, overhead, and workspace against your card in real time as you adjust values [1].\n- **Verdict and Context**: The meter shows the verdict (`fits` / `tight` / `over`) and the largest context that fits [1].\n- **Warnings**: Red banners and inline field warnings fire when a parameter value or the presence of a parameter is unsafe for your detected hardware, preventing OOM before launch [1].\n- **Dependencies**: The panel lists missing host dependencies (docker, CUDA toolkit, ffmpeg, hf CLI, ...) with install strings; the **Get** button remains disabled until all dependencies are satisfied [1].\n- **Launch Behavior**: `Launch",
+  "raw_text": "To tune a local inference engine and verify GPU fit with live warnings, you can use the **cybtachyon/dsh-plugin-local-infer** plugin or the **Vmarcelo49/dsh-local-models** plugin.\n\n**cybtachyon/dsh-plugin-local-infer**\n- **Tuning Interface**: The **Engine settings** card mounts on the Plugins page (or Settings page on older hosts) where you pick an engine and model and tune parameters via checkboxes, dropdowns, sliders, text, directory pickers, and a chat-template combo [1].\n- **Live Fit Verification**: It displays a **VRAM Est. meter** that prices weights, KV cache, overhead, and workspace against your card in real time as you adjust values [1].\n- **Verdict and Context**: The meter shows the verdict (`fits` / `tight` / `over`) and the largest context that fits [1].\n- **Warnings**: Red banners and inline field warnings fire when a parameter value or the presence of a parameter is unsafe for your detected hardware, preventing OOM before launch [1].\n- **Dependencies**: The panel lists missing host dependencies (docker, CUDA toolkit, ffmpeg, hf CLI, ...) with install strings; the **Get** button remains disabled until all dependencies are satisfied [1].\n- **Launch Behavior**: `Launch",
+  "thinking": "",
+  "prompt_tokens": 2499,
+  "completion_tokens": 280,
+  "ttft_ms": 1014.19,
+  "generation_ms": 26164.7,
+  "decode_ms": 25150.51,
+  "tokens_per_sec": 11.13,
+  "tokens_per_sec_incl_prefill": 10.7,
+  "finish_reason": "length"
+ },
+ "answer": "To tune a local inference engine and verify GPU fit with live warnings, you can use the **cybtachyon/dsh-plugin-local-infer** plugin or the **Vmarcelo49/dsh-local-models** plugin.\n\n**cybtachyon/dsh-plugin-local-infer**\n- **Tuning Interface**: The **Engine settings** card mounts on the Plugins page (or Settings page on older hosts) where you pick an engine and model and tune parameters via checkboxes, dropdowns, sliders, text, directory pickers, and a chat-template combo [1].\n- **Live Fit Verification**: It displays a **VRAM Est. meter** that prices weights, KV cache, overhead, and workspace against your card in real time as you adjust values [1].\n- **Verdict and Context**: The meter shows the verdict (`fits` / `tight` / `over`) and the largest context that fits [1].\n- **Warnings**: Red banners and inline field warnings fire when a parameter value or the presence of a parameter is unsafe for your detected hardware, preventing OOM before launch [1].\n- **Dependencies**: The panel lists missing host dependencies (docker, CUDA toolkit, ffmpeg, hf CLI, ...) with install strings; the **Get** button remains disabled until all dependencies are satisfied [1].\n- **Launch Behavior**: `Launch",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "cybtachyon/dsh-plugin-local-infer",
+   "chunk_id": "md_cap512-4e023202e2907d04",
+   "heading_path": "dsh-plugin-local-infer > Using the plugin",
+   "url": "https://github.com/cybtachyon/dsh-plugin-local-infer/blob/b2037ad8067c65ac848c9239d81b420b0b05a4b2/README.md#using-the-plugin",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "Vmarcelo49/dsh-local-models",
+   "chunk_id": "md_cap512-112ca9e961eb4aeb",
+   "heading_path": "dsh-local-models > Features",
+   "url": "https://github.com/Vmarcelo49/dsh-local-models/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "dev-bravelo/dsh-hf-spaces",
+   "chunk_id": "md_cap512-d21f0d74b6769050",
+   "heading_path": "dsh-hf-spaces > FAQ > Does the plugin create the Space or install the inference engine?",
+   "url": "https://github.com/dev-bravelo/dsh-hf-spaces/blob/2dde7afbbd13f0fc3cce809ff2c8e4e67d832f62/README.md#does-the-plugin-create-the-space-or-install-the-inference-engine",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "averyjohnkucan-arch/dsh-strata",
+   "chunk_id": "md_cap512-581de08dece468de",
+   "heading_path": "Strata for DSH > Importing local DeepSeek 4.1 Flash",
+   "url": "https://github.com/averyjohnkucan-arch/dsh-strata/blob/d8403b604e4f0ecb7ffde5a45e260e330a0d19d6/README.md#importing-local-deepseek-41-flash",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "cybtachyon/dsh-plugin-local-infer",
+    "chunk_id": "md_cap512-4e023202e2907d04",
+    "heading_path": "dsh-plugin-local-infer > Using the plugin",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/cybtachyon/dsh-plugin-local-infer/blob/b2037ad8067c65ac848c9239d81b420b0b05a4b2/README.md#using-the-plugin"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "To tune a local inference engine and verify GPU fit with live warnings, you can use the **cybtachyon/dsh-plugin-local-infer** plugin or the **Vmarcelo49/dsh-local-models** plugin.",
+   "**Dependencies**: The panel lists missing host dependencies (docker, CUDA toolkit, ffmpeg, hf CLI, ...) with install strings;",
+   "**Launch Behavior**: `Launch"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 9,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 92.299,
+  "evidence_ms": 68.08,
+  "generation_ms": 26164.7,
+  "ttft_ms": 1014.19,
+  "end_to_end_ms": 26325.08,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:30:57Z",
+   "generation_ms": 26171.14,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:30:57Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:30:57Z"
+ }
+}

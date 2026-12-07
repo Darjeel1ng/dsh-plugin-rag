@@ -1,0 +1,496 @@
+{
+ "question_id": "q-advanced_dsh_user-002",
+ "task_type": null,
+ "subtype": null,
+ "question": "Half the time I want to show the agent something small that is on my screen, and saving a file first is a waste of a step. I'd like to grab a region and have it show up in the message I'm already writing.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 15627.204,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.739,
+    "encode_ms": 0.0,
+    "search_ms": 11.113
+   },
+   "dense": {
+    "retrieve_ms": 15612.684,
+    "encode_ms": 15589.791,
+    "search_ms": 22.436
+   },
+   "fusion_ms": 0.663,
+   "evidence_ms": 0.314,
+   "total_ms": 15627.062
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Alphainfix/wechat-clawbot",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6df721b2a0f0fee0",
+     "md_cap512-4a65e18fb029777f",
+     "md_cap512-8b60e8e8c92cd561"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "howie79794-sys/dsh-voice-polish",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-70987a40963b77db"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "Anilams/dsh-session-observer",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fa3e621517aa7ce5"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "paulalesius/dsh-hindsight-advanced",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-18b5fc52c4f3681c"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "miqian-nomad/dsh-browser-playwright-codex",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d19e167e475a86fa"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "crease123/dsh-journal-calendar",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d79ad1ded6b8b958"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "bill9109/dsh-conversation-share",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dff85b0ef738b1c6",
+     "md_cap512-f8f940069289ad7e",
+     "md_cap512-da0287cecb865be5"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "sleep123937/dsh-assist-chat",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1c5b85bcde6a0d44",
+     "md_cap512-9f09c8a18264e7e9"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "syncended/deepseek-harness-picture-in-picture",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a09a4fc2daae6324",
+     "md_cap512-ed15feae9e6dd811"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "dangxinxing090-svg/dsh-plugin-brief",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9946f095c7f7b68f",
+     "md_cap512-59b05ecfff57e770"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Alphainfix/wechat-clawbot",
+   "chunk_id": "md_cap512-6df721b2a0f0fee0",
+   "heading_path": "wechat-clawbot > All-day secretary: plan your days and set alarms from WeChat (new; macOS only, off until you turn it on)",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Alphainfix/wechat-clawbot/blob/dbe77afd7eaf51934ea91295942aa11b7c5b9781/README.md#all-day-secretary-plan-your-days-and-set-alarms-from-wechat-new-macos-only-off-until-you-turn-it-on",
+   "citation_status": "pinned_commit",
+   "commit_sha": "dbe77afd7eaf51934ea91295942aa11b7c5b9781",
+   "readme_sha256": "2cb69dd2baef8e8bb119da4adbc16c8c0c307557ffa38e7be1a2b543ee7ff005",
+   "readme_path": "README.md",
+   "quote": "- **Sees your whole schedule**: reads every account in the Mac Calendar app (iCloud, Google, Exchange, subscribed calendars), notes included. Ask \"am I free tomorrow afternoon?\" and it checks the calendar before answering.\n- **Plans straight into your calendar**: tell it \"the report is due Thursday and I still have two papers to read\". It finds free time, puts the work into **a dedicated calendar you name yourself**, and replies in a few lines: what happens when, what got moved, where things clash. The calendar is created in iCloud when you have it, so the events show up on your phone too, and it still reminds you on WeChat when it's time.\n- **Free hand only in its own calendar**: it adds, changes and deletes events in the dedicated calendar by itself. For anything in your other calendars it asks you on WeChat first and waits for a yes, unless you switch off **改别的日历前先问我** in the settings (it still asks first about a change that would notify other attendees).\n- **Reminders stay reminders**: a plain \"remind me to…\" becomes a WeChat reminder and stays out of the calendar. Only things that take up time go into the calendar.\n- **Alarms that really ring**: \"wake me at 6:30 tomorrow\", \"set an alarm for my flight\". The bot sets an urgent reminder in its own Reminders list, and when the time comes your iPhone rings like an alarm clock, even if it is silenced or a Focus is on. It doesn't go through WeChat, so it rings even when WeChat won't let the bot message you. See [Requirements](#requirements) for the Mac and phone it needs.\n- **Routines you set up in chat**: for example \"every evening at 9, look at tomorrow's calendar and wake me an hour and a half before my first event, none at weekends\". The bot creates a daily task and carries it out by your rules, without bothering you when there is nothing to say. To change the rules, just tell it. The Mac has to be awake, with DSH running, at that time: a task it sleeps through runs when it wakes, and alarm times that have passed by then are skipped.\n- **Your rules**: how it plans and sets alarms is written in the `## 全天候秘书` section of your long-term memory file, `memory.md`. Edit it however you like: the **",
+   "full_chars": 2181,
+   "sent_chars": 2181,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "howie79794-sys/dsh-voice-polish",
+   "chunk_id": "md_cap512-70987a40963b77db",
+   "heading_path": "dsh-voice-polish · Voice Input with Polish",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/howie79794-sys/dsh-voice-polish/blob/HEAD/README.md#dsh-voice-polish-voice-input-with-polish",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1bd0dda7f22e611dbfcac4fd1edc7eabd012939494d12ef08ed5152d2ad60413",
+   "readme_path": "README.md",
+   "quote": "# dsh-voice-polish · Voice Input with Polish\n\nTalk to your computer like you would send a voice message: transcription runs **on your local CPU** (SenseVoice), then DeepSeek **tidies your loose spoken words into a clean, ready-to-send paragraph** and inserts it into the composer draft. The experience matches Feishu/Lark's \"smart\" voice input.\n\nEnglish | [中文](README.zh.md)\n\n## Why not just the official voice input?\n\nDSH's built-in experimental voice bundle stops at \"transcribe → insert raw text\". Whatever mess you spoke is what lands in your draft: fillers, repeats, half sentences, homophone typos and all.\n\nThis plugin adds the missing layer: **after transcription, before insertion, a model tidies what you said**.\n\n```\n🎤 speak → local SenseVoice transcript → DeepSeek tidy-up → review panel → draft\n```\n\nReal example (spoken transcript → tidied):\n\n> **Raw**: I want to ask you, so like, is there that voice input feature now? Like I just talk to the computer and then it, um, tidies it into text for me. Ideally like that tidies up my, uh, colloquial expressions before sending. That's it, thanks.\n>\n> **Tidied**: I want to ask: is there a voice input feature now? I'd talk to the computer and it would tidy my speech into text — ideally tidying up colloquial phrasing before sending. Thanks.\n\nNo expansion, no summarizing, no added content — just tidy. Homophone typos from the recognizer get fixed on the way.\n\n## Interface\n\nBefore (native composer toolbar):\n\nAfter (the Voice button appears):\n\nRecording in progress (live level + timer; \"Stop & tidy\" transcribes and tidies):\n\n",
+   "full_chars": 1589,
+   "sent_chars": 1589,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "Anilams/dsh-session-observer",
+   "chunk_id": "md_cap512-fa3e621517aa7ce5",
+   "heading_path": "dsh-session-observer",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Anilams/dsh-session-observer/blob/954d1ce9459cc900c0a6b0ced17bde82942de870/README.md#dsh-session-observer",
+   "citation_status": "pinned_commit",
+   "commit_sha": "954d1ce9459cc900c0a6b0ced17bde82942de870",
+   "readme_sha256": "12c96ae3f5ca91a37cdc1e04293e81b409c43f7d96590f63251fb373141835f3",
+   "readme_path": "README.md",
+   "quote": "# dsh-session-observer\n\n**A third conversation view for DeepSeek Harness that answers exactly one question:**\n\n> ### Do I need to step in right now?\n\nChat tells you what was said. Trajectory tells you what happened. This tells you whether **you** are needed — and stays quiet the rest of the time.\n\n- **Rule-based by default.** Every number on the first screen is computed locally from the event stream. No model call, no tokens, no latency, **¥0**.\n- **Five verdicts**, not a dashboard: `running` · `stuck` · `erroring` · `waiting` · `dangerous`.\n- **Quiet is the feature.** When nothing is wrong it prints four characters and a duration. That emptiness is the product.\n\n## The problem\n\nAn agent session emits events far faster than a human can read them. The usual response is a summarizer — but a summary of a 30-minute run is just a second thing you have to read.\n\nThe real question is not *\"what happened\"*. It is *\"can I go do something else, and when do I have to come back\"*.\n\nSo this is not a summarizer. It is an **annunciator**: it stays silent while the session is healthy, and speaks only when a human decision is required.\n\n## What it looks like\n\nHealthy:\n\n```\n   运行中 · 14 分钟\n\n   ▏▏▎▏▎▎▏▏▎▏▏▎▎▏▏▏▎▏▎      ← density band: thickness = activity\n   07:31                07:45\n```\n\nStuck:\n\n```\n   停滞 · 6 分钟\n\n   6 分钟没有新进展。\n```\n\n(The UI ships in Chinese; the strings are a single object at the top of `client.js` if you want to translate it.)\n\n",
+   "full_chars": 1451,
+   "sent_chars": 1451,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "paulalesius/dsh-hindsight-advanced",
+   "chunk_id": "md_cap512-18b5fc52c4f3681c",
+   "heading_path": "dsh-plugin-hindsight-advanced > Configuration > How the automatic recall works",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/paulalesius/dsh-hindsight-advanced/blob/HEAD/README.md#how-the-automatic-recall-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ecb14ac670ca7443ed789c8bc0291aec1094b24c6c068c569fc68dfaf7e700bb",
+   "readme_path": "README.md",
+   "quote": "At the start of each turn the agent gets a small note: the memories that\nmatch your latest message, plus any standing rules you stored. The lookup\nstarts in the background as soon as the *previous* turn ends — while you\nare reading or typing — so by the time the agent starts the next turn the\nmemory is usually already there and the turn does not wait on the memory\nserver at all. The first turn of a conversation has nothing to read ahead\nof, so it waits on the server normally (up to `autoContextTimeoutMs`).\nSet `prefetch: false` to query the message you just sent instead — at the\ncost of that wait on every turn.\nIf you send a message while the agent is already working, the recall\nfollows it: when the agent picks the intervention up at its next step it\nrecalls the bank on the spot (bounded by `autoContextTimeoutMs`),\nanchored on the intervention itself, so a mid-turn correction arrives\nwith the memories about what it corrects. A step that only carries\nplugin-injected context recalls nothing.\nBy default, that last sentence is the whole story: a step without a\nhuman message recalls nothing. Set `recallAfterText: true` and/or\n`recallAfterReasoning: true` to change it - at a step past the first\nwhose claim carries no human message, the plugin recalls the bank\nanchored on the previous step's own output: the text it wrote and/or the\nreasoning it committed (with both on, one combined anchor, the reasoning\nfirst, then the text). The lookup is bounded by `autoContextTimeoutMs`\nlike the intervention's and rides the same decision that advances the\nstep, so memory about what the agent just did is in context before the\nnext model call. A human message in the claim still wins the precedence\n(the intervention path above), and there is at most one recall per step.\nEach note's row shows how long its lookup took (for example\n`recall - 12ms`) in place of the plugin name — expand the row to see the\nproducer. A mid-step agent-output note is labeled by what it anchored on:\n`recall:text - 12ms` (the text), `recall:think - 12ms` (the reasoning),\nor `recall:think+text - 12ms` (the combined anchor).\nA separate pass, `actionLessons`, does the same mid-step dance for the\n",
+   "full_chars": 2180,
+   "sent_chars": 2180,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 17,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 17,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1842,
+  "prompt_tokens": 2523,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-d19e167e475a86fa",
+   "repo": "miqian-nomad/dsh-browser-playwright-codex",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d79ad1ded6b8b958",
+   "repo": "crease123/dsh-journal-calendar",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-dff85b0ef738b1c6",
+   "repo": "bill9109/dsh-conversation-share",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1c5b85bcde6a0d44",
+   "repo": "sleep123937/dsh-assist-chat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a09a4fc2daae6324",
+   "repo": "syncended/deepseek-harness-picture-in-picture",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9946f095c7f7b68f",
+   "repo": "dangxinxing090-svg/dsh-plugin-brief",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4a65e18fb029777f",
+   "repo": "Alphainfix/wechat-clawbot",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f8f940069289ad7e",
+   "repo": "bill9109/dsh-conversation-share",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Alphainfix/wechat-clawbot — wechat-clawbot > All-day secretary: plan your days and set alarms from WeChat (new; macOS only, off until you turn it on)\n- **Sees your whole schedule**: reads every account in the Mac Calendar app (iCloud, Google, Exchange, subscribed calendars), notes included. Ask \"am I free tomorrow afternoon?\" and it checks the calendar before answering.\n- **Plans straight into your calendar**: tell it \"the report is due Thursday and I still have two papers to read\". It finds free time, puts the work into **a dedicated calendar you name yourself**, and replies in a few lines: what happens when, what got moved, where things clash. The calendar is created in iCloud when you have it, so the events show up on your phone too, and it still reminds you on WeChat when it's time.\n- **Free hand only in its own calendar**: it adds, changes and deletes events in the dedicated calendar by itself. For anything in your other calendars it asks you on WeChat first and waits for a yes, unless you switch off **改别的日历前先问我** in the settings (it still asks first about a change that would notify other attendees).\n- **Reminders stay reminders**: a plain \"remind me to…\" becomes a WeChat reminder and stays out of the calendar. Only things that take up time go into the calendar.\n- **Alarms that really ring**: \"wake me at 6:30 tomorrow\", \"set an alarm for my flight\". The bot sets an urgent reminder in its own Reminders list, and when the time comes your iPhone rings like an alarm clock, even if it is silenced or a Focus is on. It doesn't go through WeChat, so it rings even when WeChat won't let the bot message you. See [Requirements](#requirements) for the Mac and phone it needs.\n- **Routines you set up in chat**: for example \"every evening at 9, look at tomorrow's calendar and wake me an hour and a half before my first event, none at weekends\". The bot creates a daily task and carries it out by your rules, without bothering you when there is nothing to say. To change the rules, just tell it. The Mac has to be awake, with DSH running, at that time: a task it sleeps through runs when it wakes, and alarm times that have passed by then are skipped.\n- **Your rules**: how it plans and sets alarms is written in the `## 全天候秘书` section of your long-term memory file, `memory.md`. Edit it however you like: the **\n\n[2] howie79794-sys/dsh-voice-polish — dsh-voice-polish · Voice Input with Polish\n# dsh-voice-polish · Voice Input with Polish\n\nTalk to your computer like you would send a voice message: transcription runs **on your local CPU** (SenseVoice), then DeepSeek **tidies your loose spoken words into a clean, ready-to-send paragraph** and inserts it into the composer draft. The experience matches Feishu/Lark's \"smart\" voice input.\n\nEnglish | [中文](README.zh.md)\n\n## Why not just the official voice input?\n\nDSH's built-in experimental voice bundle stops at \"transcribe → insert raw text\". Whatever mess you spoke is what lands in your draft: fillers, repeats, half sentences, homophone typos and all.\n\nThis plugin adds the missing layer: **after transcription, before insertion, a model tidies what you said**.\n\n```\n🎤 speak → local SenseVoice transcript → DeepSeek tidy-up → review panel → draft\n```\n\nReal example (spoken transcript → tidied):\n\n> **Raw**: I want to ask you, so like, is there that voice input feature now? Like I just talk to the computer and then it, um, tidies it into text for me. Ideally like that tidies up my, uh, colloquial expressions before sending. That's it, thanks.\n>\n> **Tidied**: I want to ask: is there a voice input feature now? I'd talk to the computer and it would tidy my speech into text — ideally tidying up colloquial phrasing before sending. Thanks.\n\nNo expansion, no summarizing, no added content — just tidy. Homophone typos from the recognizer get fixed on the way.\n\n## Interface\n\nBefore (native composer toolbar):\n\nAfter (the Voice button appears):\n\nRecording in progress (live level + timer; \"Stop & tidy\" transcribes and tidies):\n\n\n\n[3] Anilams/dsh-session-observer — dsh-session-observer\n# dsh-session-observer\n\n**A third conversation view for DeepSeek Harness that answers exactly one question:**\n\n> ### Do I need to step in right now?\n\nChat tells you what was said. Trajectory tells you what happened. This tells you whether **you** are needed — and stays quiet the rest of the time.\n\n- **Rule-based by default.** Every number on the first screen is computed locally from the event stream. No model call, no tokens, no latency, **¥0**.\n- **Five verdicts**, not a dashboard: `running` · `stuck` · `erroring` · `waiting` · `dangerous`.\n- **Quiet is the feature.** When nothing is wrong it prints four characters and a duration. That emptiness is the product.\n\n## The problem\n\nAn agent session emits events far faster than a human can read them. The usual response is a summarizer — but a summary of a 30-minute run is just a second thing you have to read.\n\nThe real question is not *\"what happened\"*. It is *\"can I go do something else, and when do I have to come back\"*.\n\nSo this is not a summarizer. It is an **annunciator**: it stays silent while the session is healthy, and speaks only when a human decision is required.\n\n## What it looks like\n\nHealthy:\n\n```\n   运行中 · 14 分钟\n\n   ▏▏▎▏▎▎▏▏▎▏▏▎▎▏▏▏▎▏▎      ← density band: thickness = activity\n   07:31                07:45\n```\n\nStuck:\n\n```\n   停滞 · 6 分钟\n\n   6 分钟没有新进展。\n```\n\n(The UI ships in Chinese; the strings are a single object at the top of `client.js` if you want to translate it.)\n\n\n\n[4] paulalesius/dsh-hindsight-advanced — dsh-plugin-hindsight-advanced > Configuration > How the automatic recall works\nAt the start of each turn the agent gets a small note: the memories that\nmatch your latest message, plus any standing rules you stored. The lookup\nstarts in the background as soon as the *previous* turn ends — while you\nare reading or typing — so by the time the agent starts the next turn the\nmemory is usually already there and the turn does not wait on the memory\nserver at all. The first turn of a conversation has nothing to read ahead\nof, so it waits on the server normally (up to `autoContextTimeoutMs`).\nSet `prefetch: false` to query the message you just sent instead — at the\ncost of that wait on every turn.\nIf you send a message while the agent is already working, the recall\nfollows it: when the agent picks the intervention up at its next step it\nrecalls the bank on the spot (bounded by `autoContextTimeoutMs`),\nanchored on the intervention itself, so a mid-turn correction arrives\nwith the memories about what it corrects. A step that only carries\nplugin-injected context recalls nothing.\nBy default, that last sentence is the whole story: a step without a\nhuman message recalls nothing. Set `recallAfterText: true` and/or\n`recallAfterReasoning: true` to change it - at a step past the first\nwhose claim carries no human message, the plugin recalls the bank\nanchored on the previous step's own output: the text it wrote and/or the\nreasoning it committed (with both on, one combined anchor, the reasoning\nfirst, then the text). The lookup is bounded by `autoContextTimeoutMs`\nlike the intervention's and rides the same decision that advances the\nstep, so memory about what the agent just did is in context before the\nnext model call. A human message in the claim still wins the precedence\n(the intervention path above), and there is at most one recall per step.\nEach note's row shows how long its lookup took (for example\n`recall - 12ms`) in place of the plugin name — expand the row to see the\nproducer. A mid-step agent-output note is labeled by what it anchored on:\n`recall:text - 12ms` (the text), `recall:think - 12ms` (the reasoning),\nor `recall:think+text - 12ms` (the combined anchor).\nA separate pass, `actionLessons`, does the same mid-step dance for the\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Half the time I want to show the agent something small that is on my screen, and saving a file first is a waste of a step. I'd like to grab a region and have it show up in the message I'm already writing.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2523
+ },
+ "generation": {
+  "text": "None of the provided passages describe a feature to grab a screen region and insert it directly into an agent message without saving a file first.\n\nThe passages cover the following capabilities, none of which match the requested functionality:\n- **Alphainfix/wechat-clawbot** handles scheduling, calendar management, and alarms via WeChat and Reminders, but does not mention screen region capture or clipboard integration for text/images [1].\n- **howie79794-sys/dsh-voice-polish** transcribes and tidies voice input into text for the composer draft, but does not support grabbing screen regions [2].\n- **Anilams/dsh-session-observer** monitors session health and provides verdicts (running, stuck, erroring, waiting, dangerous) but does not capture screen content [3].\n- **paulalesius/dsh-hindsight-advanced** manages memory recall and context injection based on text or reasoning, but does not include screen region grabbing [4].\n\nThe evidence does not state whether a plugin exists to grab a screen region and inject it into a message without saving a file first.",
+  "raw_text": "None of the provided passages describe a feature to grab a screen region and insert it directly into an agent message without saving a file first.\n\nThe passages cover the following capabilities, none of which match the requested functionality:\n- **Alphainfix/wechat-clawbot** handles scheduling, calendar management, and alarms via WeChat and Reminders, but does not mention screen region capture or clipboard integration for text/images [1].\n- **howie79794-sys/dsh-voice-polish** transcribes and tidies voice input into text for the composer draft, but does not support grabbing screen regions [2].\n- **Anilams/dsh-session-observer** monitors session health and provides verdicts (running, stuck, erroring, waiting, dangerous) but does not capture screen content [3].\n- **paulalesius/dsh-hindsight-advanced** manages memory recall and context injection based on text or reasoning, but does not include screen region grabbing [4].\n\nThe evidence does not state whether a plugin exists to grab a screen region and inject it into a message without saving a file first.",
+  "thinking": "",
+  "prompt_tokens": 2523,
+  "completion_tokens": 234,
+  "ttft_ms": 1008.96,
+  "generation_ms": 14229.33,
+  "decode_ms": 13220.38,
+  "tokens_per_sec": 17.7,
+  "tokens_per_sec_incl_prefill": 16.44,
+  "finish_reason": "stop"
+ },
+ "answer": "None of the provided passages describe a feature to grab a screen region and insert it directly into an agent message without saving a file first.\n\nThe passages cover the following capabilities, none of which match the requested functionality:\n- **Alphainfix/wechat-clawbot** handles scheduling, calendar management, and alarms via WeChat and Reminders, but does not mention screen region capture or clipboard integration for text/images [1].\n- **howie79794-sys/dsh-voice-polish** transcribes and tidies voice input into text for the composer draft, but does not support grabbing screen regions [2].\n- **Anilams/dsh-session-observer** monitors session health and provides verdicts (running, stuck, erroring, waiting, dangerous) but does not capture screen content [3].\n- **paulalesius/dsh-hindsight-advanced** manages memory recall and context injection based on text or reasoning, but does not include screen region grabbing [4].\n\nThe evidence does not state whether a plugin exists to grab a screen region and inject it into a message without saving a file first.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Alphainfix/wechat-clawbot",
+   "chunk_id": "md_cap512-6df721b2a0f0fee0",
+   "heading_path": "wechat-clawbot > All-day secretary: plan your days and set alarms from WeChat (new; macOS only, off until you turn it on)",
+   "url": "https://github.com/Alphainfix/wechat-clawbot/blob/dbe77afd7eaf51934ea91295942aa11b7c5b9781/README.md#all-day-secretary-plan-your-days-and-set-alarms-from-wechat-new-macos-only-off-until-you-turn-it-on",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "howie79794-sys/dsh-voice-polish",
+   "chunk_id": "md_cap512-70987a40963b77db",
+   "heading_path": "dsh-voice-polish · Voice Input with Polish",
+   "url": "https://github.com/howie79794-sys/dsh-voice-polish/blob/HEAD/README.md#dsh-voice-polish-voice-input-with-polish",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "Anilams/dsh-session-observer",
+   "chunk_id": "md_cap512-fa3e621517aa7ce5",
+   "heading_path": "dsh-session-observer",
+   "url": "https://github.com/Anilams/dsh-session-observer/blob/954d1ce9459cc900c0a6b0ced17bde82942de870/README.md#dsh-session-observer",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "paulalesius/dsh-hindsight-advanced",
+   "chunk_id": "md_cap512-18b5fc52c4f3681c",
+   "heading_path": "dsh-plugin-hindsight-advanced > Configuration > How the automatic recall works",
+   "url": "https://github.com/paulalesius/dsh-hindsight-advanced/blob/HEAD/README.md#how-the-automatic-recall-works",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Alphainfix/wechat-clawbot",
+    "chunk_id": "md_cap512-6df721b2a0f0fee0",
+    "heading_path": "wechat-clawbot > All-day secretary: plan your days and set alarms from WeChat (new; macOS only, off until you turn it on)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Alphainfix/wechat-clawbot/blob/dbe77afd7eaf51934ea91295942aa11b7c5b9781/README.md#all-day-secretary-plan-your-days-and-set-alarms-from-wechat-new-macos-only-off-until-you-turn-it-on"
+   },
+   {
+    "number": 2,
+    "repo": "howie79794-sys/dsh-voice-polish",
+    "chunk_id": "md_cap512-70987a40963b77db",
+    "heading_path": "dsh-voice-polish · Voice Input with Polish",
+    "citation_status": "head_only",
+    "url": "https://github.com/howie79794-sys/dsh-voice-polish/blob/HEAD/README.md#dsh-voice-polish-voice-input-with-polish"
+   },
+   {
+    "number": 3,
+    "repo": "Anilams/dsh-session-observer",
+    "chunk_id": "md_cap512-fa3e621517aa7ce5",
+    "heading_path": "dsh-session-observer",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Anilams/dsh-session-observer/blob/954d1ce9459cc900c0a6b0ced17bde82942de870/README.md#dsh-session-observer"
+   },
+   {
+    "number": 4,
+    "repo": "paulalesius/dsh-hindsight-advanced",
+    "chunk_id": "md_cap512-18b5fc52c4f3681c",
+    "heading_path": "dsh-plugin-hindsight-advanced > Configuration > How the automatic recall works",
+    "citation_status": "head_only",
+    "url": "https://github.com/paulalesius/dsh-hindsight-advanced/blob/HEAD/README.md#how-the-automatic-recall-works"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "None of the provided passages describe a feature to grab a screen region and insert it directly into an agent message without saving a file first.",
+   "The passages cover the following capabilities, none of which match the requested functionality:",
+   "The evidence does not state whether a plugin exists to grab a screen region and inject it into a message without saving a file first."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 15627.204,
+  "evidence_ms": 613.82,
+  "generation_ms": 14229.33,
+  "ttft_ms": 1008.96,
+  "end_to_end_ms": 30470.35,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:13:09Z",
+   "generation_ms": 14236.43,
+   "finish_reason": "stop",
+   "completion_tokens": 234
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:13:09Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:13:09Z"
+ }
+}

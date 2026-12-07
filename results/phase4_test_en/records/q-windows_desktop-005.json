@@ -1,0 +1,534 @@
+{
+ "question_id": "q-windows_desktop-005",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want to jump back to a prompt from twenty turns ago, fix the wording, and let the agent answer again, with the files from that point restored too.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 96.226,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.782,
+    "encode_ms": 0.0,
+    "search_ms": 9.062
+   },
+   "dense": {
+    "retrieve_ms": 83.751,
+    "encode_ms": 59.342,
+    "search_ms": 24.249
+   },
+   "fusion_ms": 0.386,
+   "evidence_ms": 0.346,
+   "total_ms": 96.034
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Demo-0416/deepseek-harness-tui",
+    "rrf_score": 0.165384615385,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-70d7074f3387c3b6",
+     "md_cap512-a0b3291d6add098f",
+     "md_cap512-4977ec194258eaff"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "icrefin/dsh-prompt-recall",
+    "rrf_score": 0.146428571429,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3cbc0f62873476c6",
+     "md_cap512-99ac05ee60b246ed",
+     "md_cap512-8ae11baac75a3dc0"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "daha1216/dsh-retrace",
+    "rrf_score": 0.138888888889,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e65c31d8eae40423",
+     "md_cap512-9dcff4c152433976",
+     "md_cap512-5bb61a9ecf55a737"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "pinion05/dsh-tools-toggle",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c67c7b0045913b65"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "guowenwei/dsh-markboard",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d8bd8dccfa050482",
+     "md_cap512-0d16bb0364b1dbcd"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "xiajiajun516/dsh-config-manager",
+    "rrf_score": 0.124401913876,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a7f28391606fed87",
+     "md_cap512-d7abd5fefddb07f3",
+     "md_cap512-d7111e5f55d98ed3"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "shutongcao1-design/dsh-rewind-branch",
+    "rrf_score": 0.109375,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-520e1adfb0d7990b",
+     "md_cap512-243bc37ef14961d2"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "SiriLee/dsh-rewind",
+    "rrf_score": 0.10883797054,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-538f02150ce50240",
+     "md_cap512-6d2b825186c16d38"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "MathieuPortmann/dsh-history-edit",
+    "rrf_score": 0.108465608466,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-309eaa7176583952"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Tinger-X/dsh-session-enhance",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7a21eab07f849cc6"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Demo-0416/deepseek-harness-tui",
+   "chunk_id": "md_cap512-70d7074f3387c3b6",
+   "heading_path": "deepseek-harness-tui > Usage > Surfaces",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Demo-0416/deepseek-harness-tui/blob/a56dbcdd41dd8ba1edf9143cc832df106049e790/README.md#surfaces",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a56dbcdd41dd8ba1edf9143cc832df106049e790",
+   "readme_sha256": "9111e7b5f434d0a45d07f9c7bfcc693747d884966e052aeb3f2033bd6387a2a4",
+   "readme_path": "README.md",
+   "quote": " phase holding anything that is not\n  completed keeps its member rows, and a run whose members all completed recedes\n  to a single row Ctrl+O opens again. A member with no phase and a member with\n  an empty phase name are two different groups, because they are two different\n  things in the log. A run whose turn ended without a result reads as\n  `interrupted`, together with the members that never settled: nothing is coming\n  for them, and a row still claiming to be running would say the opposite.\n- **Rewind** — `/rewind`, or a double Esc at an empty prompt: go back to an\n  earlier prompt. With a host that can fork the session the conversation moves\n  with it and the original stays resumable; otherwise the prompt comes back to\n  the editor alone. Files are never restored — dsh keeps no file checkpoints.\n- **Resume** — `/resume [session]`: pick and resume a past session, in this\n  workspace or (Tab) in all of them. A row is its title over how long ago it was\n  touched and how big its log is (`2 hours ago · 354.1KB`); the session you are\n  in is not listed, because resuming into it is not a destination. The id is\n  matched by the search box but printed on no row. With nothing typed and\n  nothing to list the panel says there is no other session to resume, rather\n  than reporting a search that missed — the empty list is the answer, not a\n  failed query. Leaving the terminal prints the command that brings the session\n  you just left back, so the way in is on screen at the moment you walk out.\n- **Session search** — `/search [query]`, or Ctrl+G: every message this session\n  holds, filtered as you type, with the hit shown in place and the whole message\n  one Enter away. It is a panel rather than a jump because the transcript above\n  the prompt belongs to the terminal's scrollback, which no program can scroll\n  for you.\n- **Plugins** — `/plugins`: search and inspect the Loader's entries.\n- **Skills** — `/skills`: search what this session composes and read one skill's\n  body; `/skill:<name>` is how you then load it into the conversation.\n- **Settings** — `/config`: the preferences this terminal decides for itself",
+   "full_chars": 2139,
+   "sent_chars": 2139,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "icrefin/dsh-prompt-recall",
+   "chunk_id": "md_cap512-3cbc0f62873476c6",
+   "heading_path": "dsh-prompt-recall",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/icrefin/dsh-prompt-recall/blob/HEAD/README.md#dsh-prompt-recall",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b5892f31e4f75f47aa7a6b4c33fab8b1909801d7525c7d42e15d1a706f680199",
+   "readme_path": "README.md",
+   "quote": "# dsh-prompt-recall\n\n**Take the last prompt back.** One icon sits under the newest prompt you sent — in\nthe same row as *copy*, and drawn by the shipped action-button style. Clicking it\nstops the running turn, rewinds the conversation to just before that prompt, and\nputs its text back in the message box to edit and send again.\n\n**English** | [简体中文](README.zh-CN.md)\n\n## The moment it removes\n\nYou sent a prompt, realised the wording was wrong halfway through the answer, and\nnow you have two bad options: let the turn finish and type a correction, or stop it\nand retype the whole prompt. Recall is the third one.\n\n```\n                                          before  ⇢  after one click\n   ┌───────────────────────────────────┐   ┌────────────────────────────────────┐\n   │ ▸ you                              │   │ ▸ you                              │\n   │   summarise the retry logic in     │   │   (previous turn, untouched)       │\n   │   relay/README.md and open a PR    │   │                                    │\n   │                          09:26 ⧉ ↻ │   ├────────────────────────────────────┤\n   ├───────────────────────────────────┤   │ ✎ summarise the retry policy       │\n   │ ▸ Deep diving… (still running)     │   │   again, in three bullets          │\n   │                                    │   │                              ↑     │\n   └───────────────────────────────────┘   └── cursor here, ready to resend ─────┘\n            09:26 = timestamp   ⧉ = copy   ↻ = recall\n```\n\n",
+   "full_chars": 1493,
+   "sent_chars": 1493,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "daha1216/dsh-retrace",
+   "chunk_id": "md_cap512-e65c31d8eae40423",
+   "heading_path": "🧭 dsh-retrace > ✨ Features",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/daha1216/dsh-retrace/blob/26c1b5bc83f372f60a6d17906636bde775214d2b/README.md#features",
+   "citation_status": "pinned_commit",
+   "commit_sha": "26c1b5bc83f372f60a6d17906636bde775214d2b",
+   "readme_sha256": "05ab13ac244832434d7fc5904205638f2a671a81f14229c5b8b81704c730c95e",
+   "readme_path": "README.md",
+   "quote": "## ✨ Features\n\n- **↩ Recall** — remove an entire turn (prompt + reply + tool rows) from both model context\n  and the chat view; the original prompt is echoed back into the composer.\n- **✎ Edit & resend** — edit a past user message in place and re-answer, with a collapsible\n  \"original prompt\" reference.\n- **↻ Regenerate** — keep the prompt, hide the previous reply, and let the agent answer again.\n- **🕘 Version timeline** — every rollback becomes a version (kind / time / message count /\n  file changes), pushed live via `session/projection`.\n- **↩️ Artifact rollback** — conversation only, files only, or both, with a dry-run preview;\n  git when the boundary recorded the exact committed bytes, content-addressed snapshots\n  otherwise; a rollback is itself a new version.\n- **🧭 Fork map & lineage** — visualize branch points and parent-session lineage.\n- **🗂️ Session archaeology CLI** — read-only index / query / extract / file-history over\n  persisted session logs.\n\n",
+   "full_chars": 973,
+   "sent_chars": 973,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "pinion05/dsh-tools-toggle",
+   "chunk_id": "md_cap512-c67c7b0045913b65",
+   "heading_path": "dsh-tools-toggle",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/pinion05/dsh-tools-toggle/blob/HEAD/README.md#dsh-tools-toggle",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a06a82476d29e0c0cdfb9efde1367f54ff398d8317986e07b1aaeb099faa7438",
+   "readme_path": "README.md",
+   "quote": "# dsh-tools-toggle\n\n<p align=\"center\"></p>\n\n**Turn DeepSeek Harness (DSH) model tools on and off with a switch, from the web Settings page.** Every inherited tool — `bash`, `web_search`, `web_fetch`, whatever your presets and plugins add — shows up as one row with a toggle. Flip it off and the tool disappears from the model's view entirely: no schema in the request, no description in the prompt, no execution on call. Flip it back on and the next session gets it again.\n\n## Why\n\nDSH gives agents a fixed tool surface, and every tool on it costs tokens on every request and invites the model to reach for it. Sometimes you want less: a session that never touches the network, a focused agent without the noise of twenty irrelevant tools, or a quick A/B of whether a tool is helping at all. The built-in answer was hand-editing the profile patch and restarting.\n\ndsh-tools-toggle is that switch, in the UI, with one click — and it removes the tool from the model's *knowledge*, not just its permissions, so the tokens go away too.\n\n",
+   "full_chars": 1033,
+   "sent_chars": 1033,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "guowenwei/dsh-markboard",
+   "chunk_id": "md_cap512-d8bd8dccfa050482",
+   "heading_path": "dsh-markboard · conversation marks for DSH > Features",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/guowenwei/dsh-markboard/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ef97c5d6a5897f9fbab3a70cf336e994f232b562108fd8b2704d04c96f117b5e",
+   "readme_path": "README.md",
+   "quote": "## Features\n\n- **Mark a whole turn** — a Mark action under every completed answer records the turn (your prompt plus this turn's answer) and names it from the prompt's first sentence. Click again to remove it.\n- **Header count** — the Session header shows how many turns are marked; click it to open the board.\n- **Right-Sidebar page** — its own tab beside Files and Browser, with \"this session\" / \"all sessions\" scopes and search over labels, content, and turn numbers.\n- **Rename and delete** — click a card's title to rename it; deletion comes with an undo.\n- **Jump back** — opens the owning session and scrolls the turn into view. When that turn is outside the loaded window, history is paged in first through the kernel's exact `loadThrough(seq)`, and the landing row flashes once.\n- **Fill the composer** — writes the turn's answer into the current draft as a plain-text quote (`> 标记 · session · turn N`) that you can keep editing or delete; the previous draft is restorable. A card from another session fills the composer you are already typing in, without switching sessions, and appends after any existing draft instead of replacing it.\n- **Cross-tab sync** — another tab of the same origin writing marks updates this one.\n- **Bilingual** copy that follows the interface language.\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-markboard\n```\n\nThen restart `dsh web`. The plugin adds itself to the profile's bundle layer; nothing else to configure.\n\nFrom a local checkout:\n\n```sh\ndsh plugin --profile web add file:/absolute/path/to/dsh-markboard\n```\n\n## Usage\n\n1. Find the turn you want to keep and click **Mark** in the action row under the answer.\n2. The header shows a count; click it (or press `Ctrl+Alt+M`) to open the markboard.\n3. Each card offers **Jump** (back to the turn), **Fill composer** (quote the answer into the draft), and **Delete** (undoable).\n4. Click a card's title to rename it — the label is your task name.\n\n## Shortcut\n\n`Ctrl+Alt+M` (`⌘+Alt+M` on macOS) toggles the board. The binding is editable under Settings → Shortcuts.\n\n",
+   "full_chars": 2066,
+   "sent_chars": 2066,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 21,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1882,
+  "prompt_tokens": 2540,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-a7f28391606fed87",
+   "repo": "xiajiajun516/dsh-config-manager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-520e1adfb0d7990b",
+   "repo": "shutongcao1-design/dsh-rewind-branch",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-538f02150ce50240",
+   "repo": "SiriLee/dsh-rewind",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-309eaa7176583952",
+   "repo": "MathieuPortmann/dsh-history-edit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7a21eab07f849cc6",
+   "repo": "Tinger-X/dsh-session-enhance",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a0b3291d6add098f",
+   "repo": "Demo-0416/deepseek-harness-tui",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-99ac05ee60b246ed",
+   "repo": "icrefin/dsh-prompt-recall",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Demo-0416/deepseek-harness-tui — deepseek-harness-tui > Usage > Surfaces\n phase holding anything that is not\n  completed keeps its member rows, and a run whose members all completed recedes\n  to a single row Ctrl+O opens again. A member with no phase and a member with\n  an empty phase name are two different groups, because they are two different\n  things in the log. A run whose turn ended without a result reads as\n  `interrupted`, together with the members that never settled: nothing is coming\n  for them, and a row still claiming to be running would say the opposite.\n- **Rewind** — `/rewind`, or a double Esc at an empty prompt: go back to an\n  earlier prompt. With a host that can fork the session the conversation moves\n  with it and the original stays resumable; otherwise the prompt comes back to\n  the editor alone. Files are never restored — dsh keeps no file checkpoints.\n- **Resume** — `/resume [session]`: pick and resume a past session, in this\n  workspace or (Tab) in all of them. A row is its title over how long ago it was\n  touched and how big its log is (`2 hours ago · 354.1KB`); the session you are\n  in is not listed, because resuming into it is not a destination. The id is\n  matched by the search box but printed on no row. With nothing typed and\n  nothing to list the panel says there is no other session to resume, rather\n  than reporting a search that missed — the empty list is the answer, not a\n  failed query. Leaving the terminal prints the command that brings the session\n  you just left back, so the way in is on screen at the moment you walk out.\n- **Session search** — `/search [query]`, or Ctrl+G: every message this session\n  holds, filtered as you type, with the hit shown in place and the whole message\n  one Enter away. It is a panel rather than a jump because the transcript above\n  the prompt belongs to the terminal's scrollback, which no program can scroll\n  for you.\n- **Plugins** — `/plugins`: search and inspect the Loader's entries.\n- **Skills** — `/skills`: search what this session composes and read one skill's\n  body; `/skill:<name>` is how you then load it into the conversation.\n- **Settings** — `/config`: the preferences this terminal decides for itself\n\n[2] icrefin/dsh-prompt-recall — dsh-prompt-recall\n# dsh-prompt-recall\n\n**Take the last prompt back.** One icon sits under the newest prompt you sent — in\nthe same row as *copy*, and drawn by the shipped action-button style. Clicking it\nstops the running turn, rewinds the conversation to just before that prompt, and\nputs its text back in the message box to edit and send again.\n\n**English** | [简体中文](README.zh-CN.md)\n\n## The moment it removes\n\nYou sent a prompt, realised the wording was wrong halfway through the answer, and\nnow you have two bad options: let the turn finish and type a correction, or stop it\nand retype the whole prompt. Recall is the third one.\n\n```\n                                          before  ⇢  after one click\n   ┌───────────────────────────────────┐   ┌────────────────────────────────────┐\n   │ ▸ you                              │   │ ▸ you                              │\n   │   summarise the retry logic in     │   │   (previous turn, untouched)       │\n   │   relay/README.md and open a PR    │   │                                    │\n   │                          09:26 ⧉ ↻ │   ├────────────────────────────────────┤\n   ├───────────────────────────────────┤   │ ✎ summarise the retry policy       │\n   │ ▸ Deep diving… (still running)     │   │   again, in three bullets          │\n   │                                    │   │                              ↑     │\n   └───────────────────────────────────┘   └── cursor here, ready to resend ─────┘\n            09:26 = timestamp   ⧉ = copy   ↻ = recall\n```\n\n\n\n[3] daha1216/dsh-retrace — 🧭 dsh-retrace > ✨ Features\n## ✨ Features\n\n- **↩ Recall** — remove an entire turn (prompt + reply + tool rows) from both model context\n  and the chat view; the original prompt is echoed back into the composer.\n- **✎ Edit & resend** — edit a past user message in place and re-answer, with a collapsible\n  \"original prompt\" reference.\n- **↻ Regenerate** — keep the prompt, hide the previous reply, and let the agent answer again.\n- **🕘 Version timeline** — every rollback becomes a version (kind / time / message count /\n  file changes), pushed live via `session/projection`.\n- **↩️ Artifact rollback** — conversation only, files only, or both, with a dry-run preview;\n  git when the boundary recorded the exact committed bytes, content-addressed snapshots\n  otherwise; a rollback is itself a new version.\n- **🧭 Fork map & lineage** — visualize branch points and parent-session lineage.\n- **🗂️ Session archaeology CLI** — read-only index / query / extract / file-history over\n  persisted session logs.\n\n\n\n[4] pinion05/dsh-tools-toggle — dsh-tools-toggle\n# dsh-tools-toggle\n\n<p align=\"center\"></p>\n\n**Turn DeepSeek Harness (DSH) model tools on and off with a switch, from the web Settings page.** Every inherited tool — `bash`, `web_search`, `web_fetch`, whatever your presets and plugins add — shows up as one row with a toggle. Flip it off and the tool disappears from the model's view entirely: no schema in the request, no description in the prompt, no execution on call. Flip it back on and the next session gets it again.\n\n## Why\n\nDSH gives agents a fixed tool surface, and every tool on it costs tokens on every request and invites the model to reach for it. Sometimes you want less: a session that never touches the network, a focused agent without the noise of twenty irrelevant tools, or a quick A/B of whether a tool is helping at all. The built-in answer was hand-editing the profile patch and restarting.\n\ndsh-tools-toggle is that switch, in the UI, with one click — and it removes the tool from the model's *knowledge*, not just its permissions, so the tokens go away too.\n\n\n\n[5] guowenwei/dsh-markboard — dsh-markboard · conversation marks for DSH > Features\n## Features\n\n- **Mark a whole turn** — a Mark action under every completed answer records the turn (your prompt plus this turn's answer) and names it from the prompt's first sentence. Click again to remove it.\n- **Header count** — the Session header shows how many turns are marked; click it to open the board.\n- **Right-Sidebar page** — its own tab beside Files and Browser, with \"this session\" / \"all sessions\" scopes and search over labels, content, and turn numbers.\n- **Rename and delete** — click a card's title to rename it; deletion comes with an undo.\n- **Jump back** — opens the owning session and scrolls the turn into view. When that turn is outside the loaded window, history is paged in first through the kernel's exact `loadThrough(seq)`, and the landing row flashes once.\n- **Fill the composer** — writes the turn's answer into the current draft as a plain-text quote (`> 标记 · session · turn N`) that you can keep editing or delete; the previous draft is restorable. A card from another session fills the composer you are already typing in, without switching sessions, and appends after any existing draft instead of replacing it.\n- **Cross-tab sync** — another tab of the same origin writing marks updates this one.\n- **Bilingual** copy that follows the interface language.\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-markboard\n```\n\nThen restart `dsh web`. The plugin adds itself to the profile's bundle layer; nothing else to configure.\n\nFrom a local checkout:\n\n```sh\ndsh plugin --profile web add file:/absolute/path/to/dsh-markboard\n```\n\n## Usage\n\n1. Find the turn you want to keep and click **Mark** in the action row under the answer.\n2. The header shows a count; click it (or press `Ctrl+Alt+M`) to open the markboard.\n3. Each card offers **Jump** (back to the turn), **Fill composer** (quote the answer into the draft), and **Delete** (undoable).\n4. Click a card's title to rename it — the label is your task name.\n\n## Shortcut\n\n`Ctrl+Alt+M` (`⌘+Alt+M` on macOS) toggles the board. The binding is editable under Settings → Shortcuts.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want to jump back to a prompt from twenty turns ago, fix the wording, and let the agent answer again, with the files from that point restored too.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2540
+ },
+ "generation": {
+  "text": "To jump back to a prompt from twenty turns ago, fix the wording, and let the agent answer again, you can use the **Recall** feature in `dsh-retrace` [3]. This feature removes an entire turn (prompt + reply + tool rows) from both model context and the chat view, echoes the original prompt back into the composer, and allows you to edit and resend it. However, the current evidence does not state that `dsh-retrace` restores files from that point; it only mentions conversation and artifact rollback via `session/projection` with git or content-addressed snapshots, but does not explicitly confirm file restoration for a simple recall action.\n\nIf you need to restore files, `dsh-retrace` offers **Artifact rollback** [3], which allows you to rollback conversation only, files only, or both, with a dry-run preview. This uses git when the boundary recorded the exact committed bytes, or content-addressed snapshots otherwise. A rollback is itself a new version.\n\nFor fixing the wording and letting the agent answer again, `dsh-retrace` provides **Edit & resend** [3], which lets you edit a past user message in place and re-answer, with a collapsible \"original prompt\" reference.\n\nThe `dsh-prompt-recall` plugin [2] also allows you to stop a running turn,",
+  "raw_text": "To jump back to a prompt from twenty turns ago, fix the wording, and let the agent answer again, you can use the **Recall** feature in `dsh-retrace` [3]. This feature removes an entire turn (prompt + reply + tool rows) from both model context and the chat view, echoes the original prompt back into the composer, and allows you to edit and resend it. However, the current evidence does not state that `dsh-retrace` restores files from that point; it only mentions conversation and artifact rollback via `session/projection` with git or content-addressed snapshots, but does not explicitly confirm file restoration for a simple recall action.\n\nIf you need to restore files, `dsh-retrace` offers **Artifact rollback** [3], which allows you to rollback conversation only, files only, or both, with a dry-run preview. This uses git when the boundary recorded the exact committed bytes, or content-addressed snapshots otherwise. A rollback is itself a new version.\n\nFor fixing the wording and letting the agent answer again, `dsh-retrace` provides **Edit & resend** [3], which lets you edit a past user message in place and re-answer, with a collapsible \"original prompt\" reference.\n\nThe `dsh-prompt-recall` plugin [2] also allows you to stop a running turn,",
+  "thinking": "",
+  "prompt_tokens": 2540,
+  "completion_tokens": 280,
+  "ttft_ms": 1026.9,
+  "generation_ms": 17678.82,
+  "decode_ms": 16651.92,
+  "tokens_per_sec": 16.81,
+  "tokens_per_sec_incl_prefill": 15.84,
+  "finish_reason": "length"
+ },
+ "answer": "To jump back to a prompt from twenty turns ago, fix the wording, and let the agent answer again, you can use the **Recall** feature in `dsh-retrace` [3]. This feature removes an entire turn (prompt + reply + tool rows) from both model context and the chat view, echoes the original prompt back into the composer, and allows you to edit and resend it. However, the current evidence does not state that `dsh-retrace` restores files from that point; it only mentions conversation and artifact rollback via `session/projection` with git or content-addressed snapshots, but does not explicitly confirm file restoration for a simple recall action.\n\nIf you need to restore files, `dsh-retrace` offers **Artifact rollback** [3], which allows you to rollback conversation only, files only, or both, with a dry-run preview. This uses git when the boundary recorded the exact committed bytes, or content-addressed snapshots otherwise. A rollback is itself a new version.\n\nFor fixing the wording and letting the agent answer again, `dsh-retrace` provides **Edit & resend** [3], which lets you edit a past user message in place and re-answer, with a collapsible \"original prompt\" reference.\n\nThe `dsh-prompt-recall` plugin [2] also allows you to stop a running turn,",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Demo-0416/deepseek-harness-tui",
+   "chunk_id": "md_cap512-70d7074f3387c3b6",
+   "heading_path": "deepseek-harness-tui > Usage > Surfaces",
+   "url": "https://github.com/Demo-0416/deepseek-harness-tui/blob/a56dbcdd41dd8ba1edf9143cc832df106049e790/README.md#surfaces",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "icrefin/dsh-prompt-recall",
+   "chunk_id": "md_cap512-3cbc0f62873476c6",
+   "heading_path": "dsh-prompt-recall",
+   "url": "https://github.com/icrefin/dsh-prompt-recall/blob/HEAD/README.md#dsh-prompt-recall",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "daha1216/dsh-retrace",
+   "chunk_id": "md_cap512-e65c31d8eae40423",
+   "heading_path": "🧭 dsh-retrace > ✨ Features",
+   "url": "https://github.com/daha1216/dsh-retrace/blob/26c1b5bc83f372f60a6d17906636bde775214d2b/README.md#features",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "pinion05/dsh-tools-toggle",
+   "chunk_id": "md_cap512-c67c7b0045913b65",
+   "heading_path": "dsh-tools-toggle",
+   "url": "https://github.com/pinion05/dsh-tools-toggle/blob/HEAD/README.md#dsh-tools-toggle",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "guowenwei/dsh-markboard",
+   "chunk_id": "md_cap512-d8bd8dccfa050482",
+   "heading_path": "dsh-markboard · conversation marks for DSH > Features",
+   "url": "https://github.com/guowenwei/dsh-markboard/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "daha1216/dsh-retrace",
+    "chunk_id": "md_cap512-e65c31d8eae40423",
+    "heading_path": "🧭 dsh-retrace > ✨ Features",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/daha1216/dsh-retrace/blob/26c1b5bc83f372f60a6d17906636bde775214d2b/README.md#features"
+   },
+   {
+    "number": 2,
+    "repo": "icrefin/dsh-prompt-recall",
+    "chunk_id": "md_cap512-3cbc0f62873476c6",
+    "heading_path": "dsh-prompt-recall",
+    "citation_status": "head_only",
+    "url": "https://github.com/icrefin/dsh-prompt-recall/blob/HEAD/README.md#dsh-prompt-recall"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "This feature removes an entire turn (prompt + reply + tool rows) from both model context and the chat view, echoes the original prompt back into the composer, and allows you to edit and resend it.",
+   "However, the current evidence does not state that `dsh-retrace` restores files from that point;",
+   "it only mentions conversation and artifact rollback via `session/projection` with git or content-addressed snapshots, but does not explicitly confirm file restoration for a simple recall action.",
+   "This uses git when the boundary recorded the exact committed bytes, or content-addressed snapshots otherwise.",
+   "A rollback is itself a new version."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [
+   {
+    "sentence": "If you need to restore files, `dsh-retrace` offers **Artifact rollback** [3], which allows you to rollback conversation only, files only, or both, with a dry-run preview.",
+    "cited_repos": [
+     "daha1216/dsh-retrace"
+    ],
+    "evidence_repos": [
+     "Demo-0416/deepseek-harness-tui",
+     "daha1216/dsh-retrace",
+     "guowenwei/dsh-markboard",
+     "icrefin/dsh-prompt-recall",
+     "pinion05/dsh-tools-toggle"
+    ]
+   }
+  ],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 9,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 96.226,
+  "evidence_ms": 64.09,
+  "generation_ms": 17678.82,
+  "ttft_ms": 1026.9,
+  "end_to_end_ms": 17839.13,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:04:49Z",
+   "generation_ms": 17684.81,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:04:49Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:04:49Z"
+ }
+}

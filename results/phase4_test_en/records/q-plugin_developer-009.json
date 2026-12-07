@@ -1,0 +1,525 @@
+{
+ "question_id": "q-plugin_developer-009",
+ "task_type": null,
+ "subtype": null,
+ "question": "Catalog installs make me nervous: I want every install pinned to an immutable commit, the checks evaluated against that exact commit, third-party lifecycle scripts blocked unless I approve them, and the profile rolled back when an install fails.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 94.889,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.509,
+    "encode_ms": 0.0,
+    "search_ms": 8.087
+   },
+   "dense": {
+    "retrieve_ms": 82.756,
+    "encode_ms": 61.385,
+    "search_ms": 22.199
+   },
+   "fusion_ms": 0.574,
+   "evidence_ms": 0.376,
+   "total_ms": 94.722
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "w2112515/dsh-plugin-marketplace",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-30afbeeaaf6ee15b",
+     "md_cap512-be92afc7450b7f9a",
+     "md_cap512-8955b57a768ba866"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "bobby-sheng/dshget-plugin",
+    "rrf_score": 0.182051282051,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-867f286a47dc1be0",
+     "md_cap512-62c45e9d3c23daf9"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "huanchong-99/dsh-updater",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a02837fef1dda458"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "NanmiCoder/dsh-plugin-market",
+    "rrf_score": 0.123737373737,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-015f648973df5473",
+     "md_cap512-f295d20f7c4e35b7",
+     "md_cap512-0186eb3e76af1bd5"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "wxxb789/dsh-legion",
+    "rrf_score": 0.11978021978,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6f8e409190bb6267",
+     "md_cap512-f1b27677782795cb"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Whning0513/awesome-deepseek-skills",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ed6cbea0ca5f0478",
+     "md_cap512-8f490fec2829fb4c"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "kingsoftcloud/agentkit-studio",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fdb485fb83049ae1"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Lipraty/dsh-session-import",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b1c877dbd709a656"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "1e0zj/dsh-plugin-mall",
+    "rrf_score": 0.092995169082,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ddf081fae7874460",
+     "md_cap512-a4420e80f27088cd",
+     "md_cap512-b87c36948ec8429f"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "risense-ai/respire-dsh",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-eea9aea2b671bd9f",
+     "md_cap512-e22ecb3ed51ddd70",
+     "md_cap512-1b4ca18697b9351e"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "w2112515/dsh-plugin-marketplace",
+   "chunk_id": "md_cap512-30afbeeaaf6ee15b",
+   "heading_path": "DSH Plugin Marketplace > Install safety",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/w2112515/dsh-plugin-marketplace/blob/HEAD/README.md#install-safety",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "031736e64792db9f97ea03aa363cf47ab086751ffd22388d0e6bf99d89393d79",
+   "readme_path": "README.md",
+   "quote": "## Install safety\n\nAutomatic installs pin an immutable 40-character commit and always go through capability preflight → short-lived review plan → confirmed execution, with rollback of the profile manifest, lockfile, and workspace config on failure. Eligibility is decided by evidence at the pinned commit:\n\n| Catalog entry | What the scanner proved | What happens on install |\n| --- | --- | --- |\n| **Automatic install** | Every install target (entry files, patch) exists in the pinned commit's git tree | `pnpm add --ignore-scripts` — third-party lifecycle scripts never run |\n| **Needs script review** | Targets are absent (build output not shipped), but the package declares lifecycle scripts | Scripts are shown **verbatim** in the review step; after your explicit consent, the Host installs once with `--allow-build=<name>` instead of `--ignore-scripts`, scoping script execution to exactly the reviewed package within that single invocation. Nothing is written to `allowBuilds`; consent is never persisted |\n| **Manual install** | Neither of the above | Repository link only; the marketplace never runs anything |\n\n",
+   "full_chars": 1121,
+   "sent_chars": 1121,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "bobby-sheng/dshget-plugin",
+   "chunk_id": "md_cap512-867f286a47dc1be0",
+   "heading_path": "DSH Get Plugin > Installation safety",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/bobby-sheng/dshget-plugin/blob/971b7a5700f323ec92e56aa29d39b4a25e36befa/README.md#installation-safety",
+   "citation_status": "pinned_commit",
+   "commit_sha": "971b7a5700f323ec92e56aa29d39b4a25e36befa",
+   "readme_sha256": "2c8150390b96cfc5c0cf2f1aa8ba3e3adca5bfbb2eb01b0465409f2b274bba3f",
+   "readme_path": "README.md",
+   "quote": "## Installation safety\n\nInstalling any third-party DSH plugin runs code from that package. Review its source, permissions, license, and maintenance status first. Catalog inclusion is not a security review.\n\nDSH Get Plugin does not execute catalog commands through a shell. It accepts only the documented `dsh plugin ... add` format, extracts an allowlisted npm package, `github:` spec, or GitHub Release tarball, and starts DSH with an argument array. Shell operators, local paths, arbitrary URLs, and unsupported install formats are rejected.\n\nAfter a successful install, the command reports:\n\n1. the installed package name/version, exact Git commit when available, lockfile resolution, and registry integrity when pnpm records it;\n2. whether the catalog repository matches the installed package metadata;\n3. selected-package lifecycle scripts, pnpm `allowBuilds` state, and the DSH Host permission boundary;\n4. rows declared by `dsh.bundle.patch` and whether their ids were added or already existed;\n5. a before/after `dsh --dump-config` diff containing paths, types, and value hashes rather than raw values;\n6. the exact removal command and a local restoration record.\n\nAudit records are written atomically with file mode `0600` under `$DSH_HOME/cache/dshget/install-audits/`. They retain the before/after profile manifest and hashes for the lockfile, pnpm workspace, and effective configuration. Raw `--dump-config` values are not stored because effective configuration can contain credentials.\n\nThis is post-install evidence, not sandboxing or a package review. A package may execute lifecycle scripts during installation, and a loaded Host plugin runs with the permissions of the `dsh` process. Review third-party code before installation.\n\nSee [SECURITY.md](SECURITY.md) for the trust boundary and vulnerability reporting process.\n\n",
+   "full_chars": 1839,
+   "sent_chars": 1839,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "huanchong-99/dsh-updater",
+   "chunk_id": "md_cap512-a02837fef1dda458",
+   "heading_path": "dsh-updater",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/huanchong-99/dsh-updater/blob/HEAD/README.md#dsh-updater",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4092f56047b47c3032fffc78d096c3c2512f34ba7b4bc0ec1804f4c16921ecb4",
+   "readme_path": "README.md",
+   "quote": "# dsh-updater\n\nA plugin-update tab for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) **0.2.x**.\n\nIt scans every DSH profile's dependencies, classifies each plugin by its\ninstall source, shows current vs latest versions, and runs updates from the\n**Settings → Plugins → Updates** tab. It is fully independent: no third-party\nplugin packages are imported at runtime, so it keeps working even if you\nuninstall every other community plugin.\n\n## One click for everything the Plugins page installed\n\nDSH 0.2 ships its own **Plugins** page. It can update each plugin it\ninstalled, but only one at a time, by opening the plugin and clicking\n**Update**. The card at the top of this tab runs that same Update for all of\nthem in one go:\n\n- It calls DSH's own plugin manager (`ctx.pluginManager`) in the Host\n  process, so every update gets the manager's behavior: the target is checked\n  against the running DSH first, the old version is removed and the new one\n  installed with the same selection, the change applies live when HMR is on,\n  and a version that fails to install or start is rolled back to the old one.\n- Third-party registry plugins move to the version the Plugins page would\n  offer: the newest that declares a bundle, accepts the running DSH, and is\n  neither deprecated nor a prerelease.\n- Official on-demand plugins (Codex, Claude Code, Computer Use subagents) are\n  realigned to the copy that matches the running DSH after a DSH upgrade, the\n  same remove-and-install the Plugins page does, plus a reinstall of the old\n  copy when the new one fails.\n- It covers the profile this DSH process runs, which is the only profile the\n  plugin manager owns. Plugins of other profiles are still updated by this\n  plugin's own executors.\n- Each run is a background job. The tab shows each plugin's step (checking,\n  removing, installing, reinstalling) and outcome: applied, waiting for a\n  restart with the reason, rolled back, or failed. One failed plugin does not\n  stop the others.\n\nWhat each source gets:\n\n",
+   "full_chars": 2037,
+   "sent_chars": 2037,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "NanmiCoder/dsh-plugin-market",
+   "chunk_id": "md_cap512-015f648973df5473",
+   "heading_path": "How it works",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/NanmiCoder/dsh-plugin-market/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "79800d93a53cf3a4eb7f851836383c64f4ca5ce2ed58985665d0d95ae5de711d",
+   "readme_path": "README.md",
+   "quote": "## How it works\n\n1. The crawler discovers repositories from the `dsh-plugin`, `deepseek-harness`, and `dsh` GitHub topics.\n2. GitHub metadata, root and workspace manifests, patch files, README content, releases, and npm registry manifests are collected.\n3. Deterministic rules assign one of four trust tiers and derive the only spec that may be executed.\n4. The model adds a concise summary, category, tags, and the author's stated install hint. These fields never change the tier or executable spec.\n5. Versioned catalog artifacts are published under `data/v1/`; the plugin refreshes them with ETag requests and keeps a local cache.\n6. The Web UI merges catalog entries with the active profile's installed state. An install sends only an entry ID back to the host.\n7. The host looks up that ID in its own catalog, validates the normalized spec, runs `pnpm add`, reconciles `dsh.profile.bundles`, and hot-mounts the plugin row.\n\n## Trust model\n\n| Tier | Required evidence | Marketplace behavior |\n| --- | --- | --- |\n| `verified-npm` | The npm registry manifest declares `dsh.bundle`. | One-click install from the exact published package name. |\n| `verified-git` | The repository declares `dsh.bundle`, has a valid `cordis.patch.yml`, and can build during Git installation. | One-click install from `github:owner/repo`, with a build-script warning. |\n| `likely-plugin` | Plugin signals exist, but unattended installation cannot be proven. | Browse and copy manual clone/build steps. |\n| `related` | Ecosystem project without a mountable DSH bundle. | Browse only. |\n\n### README hints are evidence, not commands\n\nEach entry keeps two values separate:\n\n| Field | Source | Executed? |\n| --- | --- | --- |\n| `installSpec` | Deterministic npm/Git classification | **Yes**, after the host safety gate |\n| `installHint.command` | Author README, extracted by the model | **No**, display-only |\n\nThis prevents hard-coded profile names, template placeholders, shell metacharacters, and stale package names in README prose from entering the execution path.\n\n",
+   "full_chars": 2047,
+   "sent_chars": 2047,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "wxxb789/dsh-legion",
+   "chunk_id": "md_cap512-6f8e409190bb6267",
+   "heading_path": "dsh-legion: Multi-Agent Orchestration and LLM Model Routing for DeepSeek Harness > Install > Install from GitHub > Pin a revision",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wxxb789/dsh-legion/blob/HEAD/README.md#pin-a-revision",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3cd166f5dc720e66eb220a1a31000dbe40c0594ef0bcd01a5b3864c75c6a6879",
+   "readme_path": "README.md",
+   "quote": "#### Pin a revision\n\nA git install runs Legion's `prepare` build on your machine, outside any sandbox the agent runs under. Append an immutable revision whenever the installed code has to stay auditable and reproducible — production Host compositions, shared machines, or a deployment where you review what you allow to build:\n\n~~~bash\ndsh plugin --profile web add github:wxxb789/dsh-legion#<commit-sha>\n~~~\n\nNo release tag is published yet. After a version appears on [GitHub Releases](https://github.com/wxxb789/dsh-legion/releases), that release's tag is an immutable installation spec too.\n\nGit dependencies run Legion's `prepare` build. pnpm 10+ may reject the first install until the package is explicitly allowed. Add the **exact key printed by pnpm** to `$DSH_HOME/profiles/web/pnpm-workspace.yaml`, then repeat the install:\n\n~~~yaml\nallowBuilds:\n  dsh-legion: true\n~~~\n\nIf pnpm prints a source-qualified key, use that exact key instead of the short name.\n\n",
+   "full_chars": 965,
+   "sent_chars": 965,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 21,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 21,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1826,
+  "prompt_tokens": 2501,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-ed6cbea0ca5f0478",
+   "repo": "Whning0513/awesome-deepseek-skills",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-fdb485fb83049ae1",
+   "repo": "kingsoftcloud/agentkit-studio",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b1c877dbd709a656",
+   "repo": "Lipraty/dsh-session-import",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ddf081fae7874460",
+   "repo": "1e0zj/dsh-plugin-mall",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-eea9aea2b671bd9f",
+   "repo": "risense-ai/respire-dsh",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-be92afc7450b7f9a",
+   "repo": "w2112515/dsh-plugin-marketplace",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-62c45e9d3c23daf9",
+   "repo": "bobby-sheng/dshget-plugin",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] w2112515/dsh-plugin-marketplace — DSH Plugin Marketplace > Install safety\n## Install safety\n\nAutomatic installs pin an immutable 40-character commit and always go through capability preflight → short-lived review plan → confirmed execution, with rollback of the profile manifest, lockfile, and workspace config on failure. Eligibility is decided by evidence at the pinned commit:\n\n| Catalog entry | What the scanner proved | What happens on install |\n| --- | --- | --- |\n| **Automatic install** | Every install target (entry files, patch) exists in the pinned commit's git tree | `pnpm add --ignore-scripts` — third-party lifecycle scripts never run |\n| **Needs script review** | Targets are absent (build output not shipped), but the package declares lifecycle scripts | Scripts are shown **verbatim** in the review step; after your explicit consent, the Host installs once with `--allow-build=<name>` instead of `--ignore-scripts`, scoping script execution to exactly the reviewed package within that single invocation. Nothing is written to `allowBuilds`; consent is never persisted |\n| **Manual install** | Neither of the above | Repository link only; the marketplace never runs anything |\n\n\n\n[2] bobby-sheng/dshget-plugin — DSH Get Plugin > Installation safety\n## Installation safety\n\nInstalling any third-party DSH plugin runs code from that package. Review its source, permissions, license, and maintenance status first. Catalog inclusion is not a security review.\n\nDSH Get Plugin does not execute catalog commands through a shell. It accepts only the documented `dsh plugin ... add` format, extracts an allowlisted npm package, `github:` spec, or GitHub Release tarball, and starts DSH with an argument array. Shell operators, local paths, arbitrary URLs, and unsupported install formats are rejected.\n\nAfter a successful install, the command reports:\n\n1. the installed package name/version, exact Git commit when available, lockfile resolution, and registry integrity when pnpm records it;\n2. whether the catalog repository matches the installed package metadata;\n3. selected-package lifecycle scripts, pnpm `allowBuilds` state, and the DSH Host permission boundary;\n4. rows declared by `dsh.bundle.patch` and whether their ids were added or already existed;\n5. a before/after `dsh --dump-config` diff containing paths, types, and value hashes rather than raw values;\n6. the exact removal command and a local restoration record.\n\nAudit records are written atomically with file mode `0600` under `$DSH_HOME/cache/dshget/install-audits/`. They retain the before/after profile manifest and hashes for the lockfile, pnpm workspace, and effective configuration. Raw `--dump-config` values are not stored because effective configuration can contain credentials.\n\nThis is post-install evidence, not sandboxing or a package review. A package may execute lifecycle scripts during installation, and a loaded Host plugin runs with the permissions of the `dsh` process. Review third-party code before installation.\n\nSee [SECURITY.md](SECURITY.md) for the trust boundary and vulnerability reporting process.\n\n\n\n[3] huanchong-99/dsh-updater — dsh-updater\n# dsh-updater\n\nA plugin-update tab for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) **0.2.x**.\n\nIt scans every DSH profile's dependencies, classifies each plugin by its\ninstall source, shows current vs latest versions, and runs updates from the\n**Settings → Plugins → Updates** tab. It is fully independent: no third-party\nplugin packages are imported at runtime, so it keeps working even if you\nuninstall every other community plugin.\n\n## One click for everything the Plugins page installed\n\nDSH 0.2 ships its own **Plugins** page. It can update each plugin it\ninstalled, but only one at a time, by opening the plugin and clicking\n**Update**. The card at the top of this tab runs that same Update for all of\nthem in one go:\n\n- It calls DSH's own plugin manager (`ctx.pluginManager`) in the Host\n  process, so every update gets the manager's behavior: the target is checked\n  against the running DSH first, the old version is removed and the new one\n  installed with the same selection, the change applies live when HMR is on,\n  and a version that fails to install or start is rolled back to the old one.\n- Third-party registry plugins move to the version the Plugins page would\n  offer: the newest that declares a bundle, accepts the running DSH, and is\n  neither deprecated nor a prerelease.\n- Official on-demand plugins (Codex, Claude Code, Computer Use subagents) are\n  realigned to the copy that matches the running DSH after a DSH upgrade, the\n  same remove-and-install the Plugins page does, plus a reinstall of the old\n  copy when the new one fails.\n- It covers the profile this DSH process runs, which is the only profile the\n  plugin manager owns. Plugins of other profiles are still updated by this\n  plugin's own executors.\n- Each run is a background job. The tab shows each plugin's step (checking,\n  removing, installing, reinstalling) and outcome: applied, waiting for a\n  restart with the reason, rolled back, or failed. One failed plugin does not\n  stop the others.\n\nWhat each source gets:\n\n\n\n[4] NanmiCoder/dsh-plugin-market — How it works\n## How it works\n\n1. The crawler discovers repositories from the `dsh-plugin`, `deepseek-harness`, and `dsh` GitHub topics.\n2. GitHub metadata, root and workspace manifests, patch files, README content, releases, and npm registry manifests are collected.\n3. Deterministic rules assign one of four trust tiers and derive the only spec that may be executed.\n4. The model adds a concise summary, category, tags, and the author's stated install hint. These fields never change the tier or executable spec.\n5. Versioned catalog artifacts are published under `data/v1/`; the plugin refreshes them with ETag requests and keeps a local cache.\n6. The Web UI merges catalog entries with the active profile's installed state. An install sends only an entry ID back to the host.\n7. The host looks up that ID in its own catalog, validates the normalized spec, runs `pnpm add`, reconciles `dsh.profile.bundles`, and hot-mounts the plugin row.\n\n## Trust model\n\n| Tier | Required evidence | Marketplace behavior |\n| --- | --- | --- |\n| `verified-npm` | The npm registry manifest declares `dsh.bundle`. | One-click install from the exact published package name. |\n| `verified-git` | The repository declares `dsh.bundle`, has a valid `cordis.patch.yml`, and can build during Git installation. | One-click install from `github:owner/repo`, with a build-script warning. |\n| `likely-plugin` | Plugin signals exist, but unattended installation cannot be proven. | Browse and copy manual clone/build steps. |\n| `related` | Ecosystem project without a mountable DSH bundle. | Browse only. |\n\n### README hints are evidence, not commands\n\nEach entry keeps two values separate:\n\n| Field | Source | Executed? |\n| --- | --- | --- |\n| `installSpec` | Deterministic npm/Git classification | **Yes**, after the host safety gate |\n| `installHint.command` | Author README, extracted by the model | **No**, display-only |\n\nThis prevents hard-coded profile names, template placeholders, shell metacharacters, and stale package names in README prose from entering the execution path.\n\n\n\n[5] wxxb789/dsh-legion — dsh-legion: Multi-Agent Orchestration and LLM Model Routing for DeepSeek Harness > Install > Install from GitHub > Pin a revision\n#### Pin a revision\n\nA git install runs Legion's `prepare` build on your machine, outside any sandbox the agent runs under. Append an immutable revision whenever the installed code has to stay auditable and reproducible — production Host compositions, shared machines, or a deployment where you review what you allow to build:\n\n~~~bash\ndsh plugin --profile web add github:wxxb789/dsh-legion#<commit-sha>\n~~~\n\nNo release tag is published yet. After a version appears on [GitHub Releases](https://github.com/wxxb789/dsh-legion/releases), that release's tag is an immutable installation spec too.\n\nGit dependencies run Legion's `prepare` build. pnpm 10+ may reject the first install until the package is explicitly allowed. Add the **exact key printed by pnpm** to `$DSH_HOME/profiles/web/pnpm-workspace.yaml`, then repeat the install:\n\n~~~yaml\nallowBuilds:\n  dsh-legion: true\n~~~\n\nIf pnpm prints a source-qualified key, use that exact key instead of the short name.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Catalog installs make me nervous: I want every install pinned to an immutable commit, the checks evaluated against that exact commit, third-party lifecycle scripts blocked unless I approve them, and the profile rolled back when an install fails.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2501
+ },
+ "generation": {
+  "text": "The **w2112515/dsh-plugin-marketplace** plugin provides the exact safety behavior you described for automatic installs:\n\n*   **Immutable Pinning & Evaluation:** Automatic installs pin an immutable 40-character commit, and eligibility is decided by evidence at that pinned commit [1].\n*   **Lifecycle Script Blocking:** For automatic installs, `pnpm add --ignore-scripts` is used, ensuring third-party lifecycle scripts never run [1].\n*   **Rollback on Failure:** The system performs a rollback of the profile manifest, lockfile, and workspace config on failure [1].\n\nFor cases where targets are absent but the package declares lifecycle scripts (requiring review), the **w2112515/dsh-plugin-marketplace** plugin shows scripts verbatim in the review step; after your explicit consent, the Host installs once with `--allow-build=<name>`, scoping script execution to exactly the reviewed package within that single invocation without persisting the consent [1].\n\nThe **NanmiCoder/dsh-plugin-market** plugin also supports one-click installs from verified sources (`verified-npm` or `verified-git`), but its documentation does not explicitly detail the specific rollback behavior or the granular `--allow-build` scoping logic found in the marketplace's automatic install flow [4].\n\nThe **bobby-sh",
+  "raw_text": "The **w2112515/dsh-plugin-marketplace** plugin provides the exact safety behavior you described for automatic installs:\n\n*   **Immutable Pinning & Evaluation:** Automatic installs pin an immutable 40-character commit, and eligibility is decided by evidence at that pinned commit [1].\n*   **Lifecycle Script Blocking:** For automatic installs, `pnpm add --ignore-scripts` is used, ensuring third-party lifecycle scripts never run [1].\n*   **Rollback on Failure:** The system performs a rollback of the profile manifest, lockfile, and workspace config on failure [1].\n\nFor cases where targets are absent but the package declares lifecycle scripts (requiring review), the **w2112515/dsh-plugin-marketplace** plugin shows scripts verbatim in the review step; after your explicit consent, the Host installs once with `--allow-build=<name>`, scoping script execution to exactly the reviewed package within that single invocation without persisting the consent [1].\n\nThe **NanmiCoder/dsh-plugin-market** plugin also supports one-click installs from verified sources (`verified-npm` or `verified-git`), but its documentation does not explicitly detail the specific rollback behavior or the granular `--allow-build` scoping logic found in the marketplace's automatic install flow [4].\n\nThe **bobby-sh",
+  "thinking": "",
+  "prompt_tokens": 2501,
+  "completion_tokens": 280,
+  "ttft_ms": 1041.25,
+  "generation_ms": 26058.02,
+  "decode_ms": 25016.76,
+  "tokens_per_sec": 11.19,
+  "tokens_per_sec_incl_prefill": 10.75,
+  "finish_reason": "length"
+ },
+ "answer": "The **w2112515/dsh-plugin-marketplace** plugin provides the exact safety behavior you described for automatic installs:\n\n*   **Immutable Pinning & Evaluation:** Automatic installs pin an immutable 40-character commit, and eligibility is decided by evidence at that pinned commit [1].\n*   **Lifecycle Script Blocking:** For automatic installs, `pnpm add --ignore-scripts` is used, ensuring third-party lifecycle scripts never run [1].\n*   **Rollback on Failure:** The system performs a rollback of the profile manifest, lockfile, and workspace config on failure [1].\n\nFor cases where targets are absent but the package declares lifecycle scripts (requiring review), the **w2112515/dsh-plugin-marketplace** plugin shows scripts verbatim in the review step; after your explicit consent, the Host installs once with `--allow-build=<name>`, scoping script execution to exactly the reviewed package within that single invocation without persisting the consent [1].\n\nThe **NanmiCoder/dsh-plugin-market** plugin also supports one-click installs from verified sources (`verified-npm` or `verified-git`), but its documentation does not explicitly detail the specific rollback behavior or the granular `--allow-build` scoping logic found in the marketplace's automatic install flow [4].\n\nThe **bobby-sh",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "w2112515/dsh-plugin-marketplace",
+   "chunk_id": "md_cap512-30afbeeaaf6ee15b",
+   "heading_path": "DSH Plugin Marketplace > Install safety",
+   "url": "https://github.com/w2112515/dsh-plugin-marketplace/blob/HEAD/README.md#install-safety",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "bobby-sheng/dshget-plugin",
+   "chunk_id": "md_cap512-867f286a47dc1be0",
+   "heading_path": "DSH Get Plugin > Installation safety",
+   "url": "https://github.com/bobby-sheng/dshget-plugin/blob/971b7a5700f323ec92e56aa29d39b4a25e36befa/README.md#installation-safety",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "huanchong-99/dsh-updater",
+   "chunk_id": "md_cap512-a02837fef1dda458",
+   "heading_path": "dsh-updater",
+   "url": "https://github.com/huanchong-99/dsh-updater/blob/HEAD/README.md#dsh-updater",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "NanmiCoder/dsh-plugin-market",
+   "chunk_id": "md_cap512-015f648973df5473",
+   "heading_path": "How it works",
+   "url": "https://github.com/NanmiCoder/dsh-plugin-market/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "wxxb789/dsh-legion",
+   "chunk_id": "md_cap512-6f8e409190bb6267",
+   "heading_path": "dsh-legion: Multi-Agent Orchestration and LLM Model Routing for DeepSeek Harness > Install > Install from GitHub > Pin a revision",
+   "url": "https://github.com/wxxb789/dsh-legion/blob/HEAD/README.md#pin-a-revision",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "w2112515/dsh-plugin-marketplace",
+    "chunk_id": "md_cap512-30afbeeaaf6ee15b",
+    "heading_path": "DSH Plugin Marketplace > Install safety",
+    "citation_status": "head_only",
+    "url": "https://github.com/w2112515/dsh-plugin-marketplace/blob/HEAD/README.md#install-safety"
+   },
+   {
+    "number": 4,
+    "repo": "NanmiCoder/dsh-plugin-market",
+    "chunk_id": "md_cap512-015f648973df5473",
+    "heading_path": "How it works",
+    "citation_status": "head_only",
+    "url": "https://github.com/NanmiCoder/dsh-plugin-market/blob/HEAD/README.md#how-it-works"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   5
+  ],
+  "uncited_claims": [
+   "The **w2112515/dsh-plugin-marketplace** plugin provides the exact safety behavior you described for automatic installs:",
+   "For cases where targets are absent but the package declares lifecycle scripts (requiring review), the **w2112515/dsh-plugin-marketplace** plugin shows scripts verbatim in the review step;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "The **NanmiCoder/dsh-plugin-market** plugin also supports one-click installs from verified sources (`verified-npm` or `verified-git`), but its documentation does not explicitly detail the specific rollback behavior or the granular `--allow-",
+    "identifiers": [
+     "--allow-build"
+    ],
+    "cited_numbers": [
+     4
+    ]
+   }
+  ],
+  "n_markers": 5,
+  "n_sentences": 8,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 94.889,
+  "evidence_ms": 62.85,
+  "generation_ms": 26058.02,
+  "ttft_ms": 1041.25,
+  "end_to_end_ms": 26215.75,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:30:31Z",
+   "generation_ms": 26063.71,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:30:31Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:30:31Z"
+ }
+}

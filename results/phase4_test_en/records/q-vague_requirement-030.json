@@ -1,0 +1,490 @@
+{
+ "question_id": "q-vague_requirement-030",
+ "task_type": null,
+ "subtype": null,
+ "question": "What can I get from the `/honcho` slash command in dsh-honcho — can I see sync status and the config it actually resolved?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 92.424,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.936,
+    "encode_ms": 0.0,
+    "search_ms": 9.051
+   },
+   "dense": {
+    "retrieve_ms": 79.959,
+    "encode_ms": 59.312,
+    "search_ms": 21.038
+   },
+   "fusion_ms": 0.604,
+   "evidence_ms": 0.306,
+   "total_ms": 92.271
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "plastic-labs/dsh-honcho",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-16f0bcfcc63c1eb4",
+     "md_cap512-b78274f7fa201ed0",
+     "md_cap512-3ca515158713e78e"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "leixlabs/dsh-honcho-memory-viz",
+    "rrf_score": 0.215909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d27bdca109a4a4a6",
+     "md_cap512-a4c6d9f37a10c2b4",
+     "md_cap512-91df89937ee07abd"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "xiamubumu/dsh-capability-composer",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dc05c0649c43f418"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "limlnx523/dsh-plus-plus",
+    "rrf_score": 0.113888888889,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8c6710319630d941",
+     "md_cap512-043ff739bcba6538",
+     "md_cap512-62887ec55effb643"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "shaoxia20240902/dsh-plugin-leaderboard",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-eaa352d602791325"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "AI8888-SHOP/dsh-codex-sync",
+    "rrf_score": 0.09703196347,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-81d419e11efb4169"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "PaangGaaSam/dsh-persona-memory",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d996af6377bfc0d8",
+     "md_cap512-5ed6cff8a241f439"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Walvez/dsh-codex-sync",
+    "rrf_score": 0.092460881935,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-65f297b3021608b0"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Ghoscro/dsh-ace",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2c7827b3f5003c1d"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "xiajiajun516/dsh-config-manager",
+    "rrf_score": 0.078751164958,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-33e0df45986f6969",
+     "md_cap512-3ac4274c1176fed4",
+     "md_cap512-b2e9987ae8e475dc"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "plastic-labs/dsh-honcho",
+   "chunk_id": "md_cap512-b78274f7fa201ed0",
+   "heading_path": "dsh-honcho",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#dsh-honcho",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0c801da4a8a23fb79fae2c50e950716a33f2c83ea72567978a27154820df2662",
+   "readme_path": "README.md",
+   "quote": "# dsh-honcho\n\nEnglish | [中文](README.zh.md) | [Русский](README.ru.md)\n\nPersistent memory for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), powered by\n[Honcho](https://honcho.dev).\n\n`dsh` forgets everything when a session ends. This plugin gives it memory that doesn't: what you're building,\nhow you like to work, what you decided last week and why. It reads the same `~/.honcho/config.json` as the\nother Honcho integrations, so there is one place to configure all of them — and pointing two of them at the\nsame `workspace` gives them one shared memory.\n\n## Install\n\n```sh\ndsh plugin --profile <name> add @honcho-ai/dsh-honcho\n```\n\nThen put your API key and name in `~/.honcho/config.json`:\n\n```json\n{\n  \"peerName\": \"your-name\",\n  \"auth\": { \"apiKey\": \"${HONCHO_API_KEY}\" },\n  \"hosts\": {\n    \"dsh\": { \"workspace\": \"dsh\" }\n  }\n}\n```\n\nGet a key at [app.honcho.dev](https://app.honcho.dev). `HONCHO_API_KEY` in the environment also works on its\nown — the config file is only needed to change defaults.\n\n",
+   "full_chars": 1020,
+   "sent_chars": 1020,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "plastic-labs/dsh-honcho",
+   "chunk_id": "md_cap512-3ca515158713e78e",
+   "heading_path": "dsh-honcho > What it does",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0c801da4a8a23fb79fae2c50e950716a33f2c83ea72567978a27154820df2662",
+   "readme_path": "README.md",
+   "quote": "## What it does\n\n**Injects what Honcho knows at the start of a session** — your peer card, a summary of this project's session so\nfar, and the conclusions Honcho has drawn that are relevant to what you just asked. One API call, shaped to a\ncharacter budget, refreshed as you work.\n\n**Captures every turn.** User and assistant messages go to Honcho in the background, debounced, and flushed at\nturn boundaries, before compaction, and on shutdown. Common secret formats are redacted first (API keys and\ntokens, `password:`/`secret:` fields, private keys, JWTs, cookies, connection strings, credential URLs). This is\nregex matching, so it is best-effort: an unusual format, or a bare high-entropy string with no label, can still\nget through. Add your own with `capture.noisePatterns`, or turn capture off with `capture.saveMessages`.\n\n**Gives the model three tools:**\n\n| Tool              | For                                                                        |\n| ----------------- | -------------------------------------------------------------------------- |\n| `honcho_search`   | Looking something up. Searches raw messages _and_ derived conclusions.     |\n| `honcho_chat`     | Asking a question of judgment. Reasons over everything Honcho knows. Slow. |\n| `honcho_remember` | Saving a durable fact, preference, or decision.                            |\n\n**`/honcho`** shows status and a link to the session in the Honcho dashboard — see Commands below.\n\n## Configuration\n\nEverything behavioral lives in `~/.honcho/config.json` under `hosts.dsh` — the same file `claude-honcho`,\n`codex-honcho`, and the other integrations read. Root holds identity and connection; the host block holds\nbehavior.\n\nThe file is read as strict JSON: the comments and trailing commas below are annotation only. Leave them in and\nthe whole file is skipped without a warning, so every setting falls back to its default.\n\n",
+   "full_chars": 1904,
+   "sent_chars": 1904,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "plastic-labs/dsh-honcho",
+   "chunk_id": "md_cap512-d01fa88713a777ca",
+   "heading_path": "dsh-honcho > Configuration",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0c801da4a8a23fb79fae2c50e950716a33f2c83ea72567978a27154820df2662",
+   "readme_path": "README.md",
+   "quote": "```jsonc\n{\n  \"peerName\": \"your-name\",\n  \"workspace\": \"honcho\",\n  \"baseUrl\": \"https://api.honcho.dev\", // bare host or …/v3 both fine\n  \"timeoutMs\": 30000,\n  \"auth\": { \"apiKey\": \"${HONCHO_API_KEY}\" },\n  \"enabled\": true, // global kill switch\n  // sessions may also sit here as a fallback; the host block wins\n\n  \"hosts\": {\n    \"dsh\": {\n      \"workspace\": \"dsh\",\n      \"aiPeer\": \"dsh\", // defaults to the host name\n      \"observationMode\": \"unified\", // unified | directional\n      \"sessionStrategy\": \"per-directory\", // see Sessions below\n      \"sessionPeerPrefix\": true, // session names are <peer>-<dir>\n      \"sessionPrefix\": \"\", // literal prefix on every generated name, e.g. \"vps-\"\n      \"sessions\": { \"/path/to/repo\": \"pinned-session-name\" }, // pin a session\n      \"injection\": {\n        \"sessionStart\": [\"directives\", \"summary\", \"peerCard\"], // + representation\n        \"perTurn\": [\"userContext\", \"dialectic\"], // userContext = representation + card\n        \"tools\": true,\n        \"searchTopK\": 10,\n        \"searchMaxDistance\": 0.6,\n        \"maxConclusions\": 15, // how many conclusions Honcho RETURNS\n        \"maxRenderedConclusions\": 4, // how many survive filtering into the prompt\n        \"contextTokens\": 1500,\n        \"cadence\": { \"dialectic\": 5, \"ttlSeconds\": 300 },\n        \"dialectic\": {\n          \"reasoning\": \"low\", // minimal | low | medium | high | max\n          \"maxChars\": 600,\n        },\n      },\n      \"capture\": {\n        \"saveMessages\": true,\n        \"saveToolUse\": false, // one-line summaries of tool activity\n        \"writeFrequency\": \"async\", // async | sync\n        \"noisePatterns\": [], // additive to the built-in secret patterns\n      },\n      \"messageUpload\": {\n        \"maxUserTokens\": 6000,\n        \"maxAssistantTokens\": 6000,\n      },\n    },\n  },\n}\n```\n\n",
+   "full_chars": 1792,
+   "sent_chars": 1792,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "plastic-labs/dsh-honcho",
+   "chunk_id": "md_cap512-cf2a8ff3bfd51b88",
+   "heading_path": "dsh-honcho > Configuration > Injection components",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#injection-components",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0c801da4a8a23fb79fae2c50e950716a33f2c83ea72567978a27154820df2662",
+   "readme_path": "README.md",
+   "quote": "### Injection components\n\nThe two menus differ in **cadence**, not in what they can carry.\n\n`injection.sessionStart` is injected once when a session opens: `directives` (guidance on using memory),\n`summary`, `peerCard`, `representation`.\n\n`injection.perTurn` refreshes as you work:\n\n- **`userContext`** — a fresh, prompt-scoped peer context blob: **representation + peer card**, retrieved using\n  your current message as the search query so recall is associative rather than merely recent. It is a bundle,\n  so it supplies both regardless of what `sessionStart` names. To get one without the other, name it in\n  `sessionStart` and set `perTurn: []` — at the cost of per-turn refresh.\n- **`dialectic`** — a reasoned answer about you, run every `cadence.dialectic` turns and shaped by\n  `injection.dialectic`. Nothing waits on it after the first turn, so a late answer reaches the next one.\n\nComponents the canonical schema names but this plugin does not implement — `briefing`, `assistantContext`,\n`sessionContext` — are reported at startup rather than silently dropped, as are schema keys it does not act on\n(`showContents`, `statusline`, `globalOverride`, granular `observation`, `multiUser`) and any key renamed since\nan earlier version. Nothing here is accepted and quietly ignored.\n\nThe plugin's own `cordis.yml` config carries plumbing only — `configPath`, `apiKeyRef`, `host`, `enabled`. Set\n`host` to run a credential-isolated profile (`\"dsh_work\"`) against the same install.\n\n",
+   "full_chars": 1484,
+   "sent_chars": 1484,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "plastic-labs/dsh-honcho",
+   "chunk_id": "md_cap512-d6be51ff27c140d7",
+   "heading_path": "dsh-honcho > Configuration > Sharing memory with other integrations",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#sharing-memory-with-other-integrations",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0c801da4a8a23fb79fae2c50e950716a33f2c83ea72567978a27154820df2662",
+   "readme_path": "README.md",
+   "quote": "### Sharing memory with other integrations\n\nEach integration defaults to its own Honcho `workspace` — `dsh` here, `claude_code` for claude-honcho — and a\nworkspace is the isolation boundary, so **by default they do not see each other's memory.** Point them at the\nsame `workspace` to merge them:\n\n```jsonc\n\"hosts\": {\n  \"dsh\":         { \"workspace\": \"shared\" },\n  \"claude_code\": { \"workspace\": \"shared\" }\n}\n```\n\nKeep `peerName` identical across them too, since conclusions are stored per peer. `sessionStrategy:\n\"git-remote\"` and `sessionPrefix` are proposed for claude-honcho as well, so a repo worked on from both can be\npointed at one session on purpose rather than by accident.\n\n",
+   "full_chars": 682,
+   "sent_chars": 682,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 8,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "plastic-labs/dsh-honcho"
+  ],
+  "expanded_from_readme": 5,
+  "unique_after_dedupe": 8,
+  "selected": 5,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 3,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "plastic-labs/dsh-honcho"
+  ],
+  "sent_tokens": 1809,
+  "prompt_tokens": 2458,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-a54b800907ba6094",
+   "repo": "plastic-labs/dsh-honcho",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-16f0bcfcc63c1eb4",
+   "repo": "plastic-labs/dsh-honcho",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-59116043f61dc5b3",
+   "repo": "plastic-labs/dsh-honcho",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] plastic-labs/dsh-honcho — dsh-honcho\n# dsh-honcho\n\nEnglish | [中文](README.zh.md) | [Русский](README.ru.md)\n\nPersistent memory for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), powered by\n[Honcho](https://honcho.dev).\n\n`dsh` forgets everything when a session ends. This plugin gives it memory that doesn't: what you're building,\nhow you like to work, what you decided last week and why. It reads the same `~/.honcho/config.json` as the\nother Honcho integrations, so there is one place to configure all of them — and pointing two of them at the\nsame `workspace` gives them one shared memory.\n\n## Install\n\n```sh\ndsh plugin --profile <name> add @honcho-ai/dsh-honcho\n```\n\nThen put your API key and name in `~/.honcho/config.json`:\n\n```json\n{\n  \"peerName\": \"your-name\",\n  \"auth\": { \"apiKey\": \"${HONCHO_API_KEY}\" },\n  \"hosts\": {\n    \"dsh\": { \"workspace\": \"dsh\" }\n  }\n}\n```\n\nGet a key at [app.honcho.dev](https://app.honcho.dev). `HONCHO_API_KEY` in the environment also works on its\nown — the config file is only needed to change defaults.\n\n\n\n[2] plastic-labs/dsh-honcho — dsh-honcho > What it does\n## What it does\n\n**Injects what Honcho knows at the start of a session** — your peer card, a summary of this project's session so\nfar, and the conclusions Honcho has drawn that are relevant to what you just asked. One API call, shaped to a\ncharacter budget, refreshed as you work.\n\n**Captures every turn.** User and assistant messages go to Honcho in the background, debounced, and flushed at\nturn boundaries, before compaction, and on shutdown. Common secret formats are redacted first (API keys and\ntokens, `password:`/`secret:` fields, private keys, JWTs, cookies, connection strings, credential URLs). This is\nregex matching, so it is best-effort: an unusual format, or a bare high-entropy string with no label, can still\nget through. Add your own with `capture.noisePatterns`, or turn capture off with `capture.saveMessages`.\n\n**Gives the model three tools:**\n\n| Tool              | For                                                                        |\n| ----------------- | -------------------------------------------------------------------------- |\n| `honcho_search`   | Looking something up. Searches raw messages _and_ derived conclusions.     |\n| `honcho_chat`     | Asking a question of judgment. Reasons over everything Honcho knows. Slow. |\n| `honcho_remember` | Saving a durable fact, preference, or decision.                            |\n\n**`/honcho`** shows status and a link to the session in the Honcho dashboard — see Commands below.\n\n## Configuration\n\nEverything behavioral lives in `~/.honcho/config.json` under `hosts.dsh` — the same file `claude-honcho`,\n`codex-honcho`, and the other integrations read. Root holds identity and connection; the host block holds\nbehavior.\n\nThe file is read as strict JSON: the comments and trailing commas below are annotation only. Leave them in and\nthe whole file is skipped without a warning, so every setting falls back to its default.\n\n\n\n[3] plastic-labs/dsh-honcho — dsh-honcho > Configuration\n```jsonc\n{\n  \"peerName\": \"your-name\",\n  \"workspace\": \"honcho\",\n  \"baseUrl\": \"https://api.honcho.dev\", // bare host or …/v3 both fine\n  \"timeoutMs\": 30000,\n  \"auth\": { \"apiKey\": \"${HONCHO_API_KEY}\" },\n  \"enabled\": true, // global kill switch\n  // sessions may also sit here as a fallback; the host block wins\n\n  \"hosts\": {\n    \"dsh\": {\n      \"workspace\": \"dsh\",\n      \"aiPeer\": \"dsh\", // defaults to the host name\n      \"observationMode\": \"unified\", // unified | directional\n      \"sessionStrategy\": \"per-directory\", // see Sessions below\n      \"sessionPeerPrefix\": true, // session names are <peer>-<dir>\n      \"sessionPrefix\": \"\", // literal prefix on every generated name, e.g. \"vps-\"\n      \"sessions\": { \"/path/to/repo\": \"pinned-session-name\" }, // pin a session\n      \"injection\": {\n        \"sessionStart\": [\"directives\", \"summary\", \"peerCard\"], // + representation\n        \"perTurn\": [\"userContext\", \"dialectic\"], // userContext = representation + card\n        \"tools\": true,\n        \"searchTopK\": 10,\n        \"searchMaxDistance\": 0.6,\n        \"maxConclusions\": 15, // how many conclusions Honcho RETURNS\n        \"maxRenderedConclusions\": 4, // how many survive filtering into the prompt\n        \"contextTokens\": 1500,\n        \"cadence\": { \"dialectic\": 5, \"ttlSeconds\": 300 },\n        \"dialectic\": {\n          \"reasoning\": \"low\", // minimal | low | medium | high | max\n          \"maxChars\": 600,\n        },\n      },\n      \"capture\": {\n        \"saveMessages\": true,\n        \"saveToolUse\": false, // one-line summaries of tool activity\n        \"writeFrequency\": \"async\", // async | sync\n        \"noisePatterns\": [], // additive to the built-in secret patterns\n      },\n      \"messageUpload\": {\n        \"maxUserTokens\": 6000,\n        \"maxAssistantTokens\": 6000,\n      },\n    },\n  },\n}\n```\n\n\n\n[4] plastic-labs/dsh-honcho — dsh-honcho > Configuration > Injection components\n### Injection components\n\nThe two menus differ in **cadence**, not in what they can carry.\n\n`injection.sessionStart` is injected once when a session opens: `directives` (guidance on using memory),\n`summary`, `peerCard`, `representation`.\n\n`injection.perTurn` refreshes as you work:\n\n- **`userContext`** — a fresh, prompt-scoped peer context blob: **representation + peer card**, retrieved using\n  your current message as the search query so recall is associative rather than merely recent. It is a bundle,\n  so it supplies both regardless of what `sessionStart` names. To get one without the other, name it in\n  `sessionStart` and set `perTurn: []` — at the cost of per-turn refresh.\n- **`dialectic`** — a reasoned answer about you, run every `cadence.dialectic` turns and shaped by\n  `injection.dialectic`. Nothing waits on it after the first turn, so a late answer reaches the next one.\n\nComponents the canonical schema names but this plugin does not implement — `briefing`, `assistantContext`,\n`sessionContext` — are reported at startup rather than silently dropped, as are schema keys it does not act on\n(`showContents`, `statusline`, `globalOverride`, granular `observation`, `multiUser`) and any key renamed since\nan earlier version. Nothing here is accepted and quietly ignored.\n\nThe plugin's own `cordis.yml` config carries plumbing only — `configPath`, `apiKeyRef`, `host`, `enabled`. Set\n`host` to run a credential-isolated profile (`\"dsh_work\"`) against the same install.\n\n\n\n[5] plastic-labs/dsh-honcho — dsh-honcho > Configuration > Sharing memory with other integrations\n### Sharing memory with other integrations\n\nEach integration defaults to its own Honcho `workspace` — `dsh` here, `claude_code` for claude-honcho — and a\nworkspace is the isolation boundary, so **by default they do not see each other's memory.** Point them at the\nsame `workspace` to merge them:\n\n```jsonc\n\"hosts\": {\n  \"dsh\":         { \"workspace\": \"shared\" },\n  \"claude_code\": { \"workspace\": \"shared\" }\n}\n```\n\nKeep `peerName` identical across them too, since conclusions are stored per peer. `sessionStrategy:\n\"git-remote\"` and `sessionPrefix` are proposed for claude-honcho as well, so a repo worked on from both can be\npointed at one session on purpose rather than by accident.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What can I get from the `/honcho` slash command in dsh-honcho — can I see sync status and the config it actually resolved?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2458
+ },
+ "generation": {
+  "text": "The `/honcho` command in `plastic-labs/dsh-honcho` shows status and a link to the session in the Honcho dashboard [2]. The passages do not state whether this command displays the sync status or the actual resolved configuration values.",
+  "raw_text": "The `/honcho` command in `plastic-labs/dsh-honcho` shows status and a link to the session in the Honcho dashboard [2]. The passages do not state whether this command displays the sync status or the actual resolved configuration values.",
+  "thinking": "",
+  "prompt_tokens": 2458,
+  "completion_tokens": 54,
+  "ttft_ms": 911.05,
+  "generation_ms": 5082.71,
+  "decode_ms": 4171.66,
+  "tokens_per_sec": 12.94,
+  "tokens_per_sec_incl_prefill": 10.62,
+  "finish_reason": "stop"
+ },
+ "answer": "The `/honcho` command in `plastic-labs/dsh-honcho` shows status and a link to the session in the Honcho dashboard [2]. The passages do not state whether this command displays the sync status or the actual resolved configuration values.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "plastic-labs/dsh-honcho",
+   "chunk_id": "md_cap512-b78274f7fa201ed0",
+   "heading_path": "dsh-honcho",
+   "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#dsh-honcho",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "plastic-labs/dsh-honcho",
+   "chunk_id": "md_cap512-3ca515158713e78e",
+   "heading_path": "dsh-honcho > What it does",
+   "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "plastic-labs/dsh-honcho",
+   "chunk_id": "md_cap512-d01fa88713a777ca",
+   "heading_path": "dsh-honcho > Configuration",
+   "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "plastic-labs/dsh-honcho",
+   "chunk_id": "md_cap512-cf2a8ff3bfd51b88",
+   "heading_path": "dsh-honcho > Configuration > Injection components",
+   "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#injection-components",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "plastic-labs/dsh-honcho",
+   "chunk_id": "md_cap512-d6be51ff27c140d7",
+   "heading_path": "dsh-honcho > Configuration > Sharing memory with other integrations",
+   "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#sharing-memory-with-other-integrations",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "plastic-labs/dsh-honcho",
+    "chunk_id": "md_cap512-3ca515158713e78e",
+    "heading_path": "dsh-honcho > What it does",
+    "citation_status": "head_only",
+    "url": "https://github.com/plastic-labs/dsh-honcho/blob/HEAD/README.md#what-it-does"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The passages do not state whether this command displays the sync status or the actual resolved configuration values."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 1,
+  "n_sentences": 2,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 92.424,
+  "evidence_ms": 35.49,
+  "generation_ms": 5082.71,
+  "ttft_ms": 911.05,
+  "end_to_end_ms": 5210.63,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:59:10Z",
+   "generation_ms": 5087.31,
+   "finish_reason": "stop",
+   "completion_tokens": 54
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:59:10Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:59:10Z"
+ }
+}

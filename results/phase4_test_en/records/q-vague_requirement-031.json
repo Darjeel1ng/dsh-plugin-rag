@@ -1,0 +1,551 @@
+{
+ "question_id": "q-vague_requirement-031",
+ "task_type": null,
+ "subtype": null,
+ "question": "Is there a way to drive dsh-supervisor from a script — create a session, send it a mission, and tail what it is doing?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 97.836,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.436,
+    "encode_ms": 0.0,
+    "search_ms": 11.153
+   },
+   "dense": {
+    "retrieve_ms": 83.744,
+    "encode_ms": 62.243,
+    "search_ms": 20.999
+   },
+   "fusion_ms": 0.629,
+   "evidence_ms": 0.327,
+   "total_ms": 97.667
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "btspoony/dsh-supervision",
+    "rrf_score": 0.215909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-895fcb83fc960327",
+     "md_cap512-d399c811423426e7",
+     "md_cap512-dff0210bad961403"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "dat-lequoc/dsh-supervisor",
+    "rrf_score": 0.173400673401,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d2cfa8a17af58ad2",
+     "md_cap512-43ad2d4945f03fb4",
+     "md_cap512-8dfde75a48d7b347"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "Dax233/dsh-session-bridge",
+    "rrf_score": 0.138111888112,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dca1446aaa56c272",
+     "md_cap512-8ff7bb0faa7f572d",
+     "md_cap512-9e561eb451d28483"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "StarChen-Cycler/dsh-ctl",
+    "rrf_score": 0.108181818182,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d6b84bb786666c39",
+     "md_cap512-082e802e69f8c5ca",
+     "md_cap512-02578d0dd2331382"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "a0035s/dsh-workspace-mgr",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f63a2fdeaf1c17a5"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Harzva/dsh-supervisor",
+    "rrf_score": 0.106312292359,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-84a1f5e577b3417c",
+     "md_cap512-d1320305517366bb",
+     "md_cap512-5734fc1cd7748be8"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "LoveStudyXin/dsh-sticky-notes",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-89786ac201ad6915"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "heartmove/dsh-session-bridge",
+    "rrf_score": 0.09456928839,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-31f251f953d1805f",
+     "md_cap512-11172790416eb8f1",
+     "md_cap512-70d4cbbbfd30624d"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "liush2yuxjtu/dsh-channels",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1641ac7b9064a4f0",
+     "md_cap512-4a35eab704ef7156"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "robert-krzeminski/retire-this-session",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3203b9fde70fc5e2"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "dat-lequoc/dsh-supervisor",
+   "chunk_id": "md_cap512-97309490625080d0",
+   "heading_path": "dsh-supervisor — an Always-On Supervisor Agent for DeepSeek Harness",
+   "repo_rank": 2,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/dat-lequoc/dsh-supervisor/blob/84cc8eeee85e800242d30ee15f9b672aa2aea9b9/README.md#dsh-supervisor-an-always-on-supervisor-agent-for-deepseek-harness",
+   "citation_status": "pinned_commit",
+   "commit_sha": "84cc8eeee85e800242d30ee15f9b672aa2aea9b9",
+   "readme_sha256": "8d1fac91bb91d6e628c051867b210ba17314cbc2fbd34ff81f59a2511051cc3a",
+   "readme_path": "README.md",
+   "quote": "# dsh-supervisor — an Always-On Supervisor Agent for DeepSeek Harness\n\nA 24/7 **Main Agent** that records a reviewable goal, then loops unattended: spawn a dev\nsubagent → sleep → wake on settle / report / timer / your message → inspect → steer,\nkill, or continue. Built **native-first** on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)\n(dsh): the core is one agent preset, a persona, and one schedule-service row — zero custom\nloop machinery. This repo **is an installable dsh plugin bundle**: one command puts the\nwhole setup on any machine running dsh.\n\nTested end-to-end on `glm-5.3` (Z.AI): goal setup, grounded delegation, mid-flight\nsteering, a mid-turn kill + tighter respawn, the silent-question → recorded-assumption\nflow, deliverable verification (it caught its own buggy link-checker and re-ran it),\nand full process-restart resume. Grader scores: m0–m5 and m7 at 100%.\n\n## Run the local course on a new PC\n\nInstall Git and Python 3, clone this repository, then run its course launcher:\n\n```sh\nmkdir -p \"$HOME/src\"\ngit clone https://github.com/dat-lequoc/dsh-supervisor.git \"$HOME/src/dsh-supervisor\"\ncd \"$HOME/src/dsh-supervisor\"\n./tutorial/setup.sh\n```\n\nThe launcher keeps its environment under `tutorial/.venv`, installs the grader-only Python dependencies, selects\nan unused `127.0.0.1` port, and prints the tutorial URL. Its local server powers the grade\nbuttons embedded in each milestone. It intentionally does not install dsh, clone DeepSeek Harness,\nconfigure a model, or create workspaces; the setup chapter teaches those steps explicitly.\n\n",
+   "full_chars": 1584,
+   "sent_chars": 1584,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Harzva/dsh-supervisor",
+   "chunk_id": "md_cap512-84a1f5e577b3417c",
+   "heading_path": "dsh-supervisor",
+   "repo_rank": 6,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Harzva/dsh-supervisor/blob/HEAD/README.md#dsh-supervisor",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "637751fb37425d249813a5ec65aebddd544ce6a95fc80459ad80e997a3c476cc",
+   "readme_path": "README.md",
+   "quote": "# dsh-supervisor\n\nDSH Host + Client plugin for per-session supervision, role-aware Supervisors, durable responsibility assignments, context-health warnings and recoverable Handoff workflows.\n\n## Platform repositories\n\nThis repository contains the DSH plugin. The independently developed Codex\nedition lives at [Harzva/codex-supervisor](https://github.com/Harzva/codex-supervisor).\n\n## Session matrix preview\n\nThe screenshot shows Supervisor 0.2.7 in DSH 0.2.2-rc.1 with the separate\nBetter Sidebar and session-board plugins. The matrix is optional and is not\nprovided by this package.\n\n## Installation\n\nSupervisor requires the separately installed `@harzva/dsh-role-registry`\nversion `0.1.0-alpha.1`. Install the registry first in the same web profile:\n\n```sh\ndsh plugin --profile web add https://github.com/Harzva/dsh-role-registry/archive/refs/tags/v0.1.0-alpha.1.tar.gz\ndsh plugin --profile web add https://github.com/Harzva/dsh-supervisor/archive/refs/tags/v0.2.7.tar.gz\n```\n\nRestart the DSH profile after installation. The built Host and Client modules\nare included in both archives. The role registry is also available as\n[source under Apache-2.0](https://github.com/Harzva/dsh-role-registry).\n\nThe optional GroupX council integration requires a compatible GroupX provider\nimplementing `groupxCouncil` protocol version 1; the current public GroupX\nrelease has not been verified to provide that service. Without a compatible\nprovider, council features are unavailable.\n\n",
+   "full_chars": 1475,
+   "sent_chars": 1475,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "dat-lequoc/dsh-supervisor",
+   "chunk_id": "md_cap512-00f82ab80708cff5",
+   "heading_path": "dsh-supervisor — an Always-On Supervisor Agent for DeepSeek Harness > Install the supervisor (chapter 6)",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/dat-lequoc/dsh-supervisor/blob/84cc8eeee85e800242d30ee15f9b672aa2aea9b9/README.md#install-the-supervisor-chapter-6",
+   "citation_status": "pinned_commit",
+   "commit_sha": "84cc8eeee85e800242d30ee15f9b672aa2aea9b9",
+   "readme_sha256": "8d1fac91bb91d6e628c051867b210ba17314cbc2fbd34ff81f59a2511051cc3a",
+   "readme_path": "README.md",
+   "quote": "## Install the supervisor (chapter 6)\n\nPrerequisites: Node.js 22.19+ in the 22.x line, or Node.js 24+, and dsh\n(`npm i -g @deepseek-ai/dsh`), with a model configured (web UI → Settings → Models;\ntested with Z.AI `glm-5.3`).\n\n```sh\n# When chapter 6 tells you to install the already-cloned package:\ncd \"$HOME/src/dsh-supervisor\"\ndsh plugin --profile web add \"file:$PWD\"\n\n# restart dsh once (bundle layers compose at boot):\ndsh web\n```\n\nThat's the whole install. The one command registers the package as a **profile bundle**\n(dependency + `dsh.profile.bundles` entry), and at boot the bundle:\n\n1. mounts the schedule service (`dsh-schedule`) the supervisor's timers need\n   (no `dsh-time-context` — it would inject a timestamp block into every request,\n   and Schedule does not depend on it), and\n2. runs this package's setup plugin (`lib/index.js`), which installs the bundled\n   **`main-agent` preset** into `${DSH_HOME:-~/.dsh}/.agent-presets/` — only if absent,\n   never clobbering your edits (row config `syncPreset: always | if-absent | never`).\n\nThen create a workspace for the supervisor's state:\n\n```sh\nmkdir -p \"$HOME/agi-lab/.agi/subagents\"\ncp \"$HOME/src/dsh-supervisor/agi-template/config.json\" \"$HOME/agi-lab/.agi/config.json\"\n```\n\n<details>\n<summary>Alternative: manual install without the plugin manager</summary>\n\n`./scripts/install-manual.sh ~/agi-lab` copies the preset into the user preset root\nand writes the schedule rows into your profile's `cordis.patch.yml` instead. Use ONE\npath, not both — the schedule service registers once per process, so the bundle rows\nand manual patch rows must not coexist. If your profile already mounts\n`dsh-schedule` from elsewhere, disable this bundle's copy with an id-targeted\n`disabled: true` patch on `agi-schedule`.\n</details>\n\n",
+   "full_chars": 1784,
+   "sent_chars": 1784,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Harzva/dsh-supervisor",
+   "chunk_id": "md_cap512-fe3b83255778c5dd",
+   "heading_path": "dsh-supervisor > Supervisor configuration",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/Harzva/dsh-supervisor/blob/HEAD/README.md#supervisor-configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "637751fb37425d249813a5ec65aebddd544ce6a95fc80459ad80e997a3c476cc",
+   "readme_path": "README.md",
+   "quote": "## Supervisor configuration\n\nLoad `@harzva/dsh-role-registry` before this plugin. The neutral plugin owns the shared role instance and browser picker. Supervisor contributes its configured faculties once; selected expert definitions are resolved from that shared instance. A missing exact role version blocks execution.\n\nExisting `faculties` configurations contribute domain experts. The optional legacy-compatible `mentors` array controls responsibility assignment and execution routes; it does not supply a separate fallback expert definition. Mentor-only configurations must reference a role contributed to the shared registry.\n\n```yaml\n- id: dsh-supervisor\n  config:\n    handoffWarnCompactions: 2\n    handoffRecommendCompactions: 3\n    opinionMaxTokens: 4096\n    opinionTimeoutMs: 60000\n    faculties:\n      - id: code\n        name: Code Faculty\n        route: provider/model\n        prompt: Review implementation evidence, correctness and delivery quality.\n    mentors:\n      - id: code\n        name: Forge\n        role: execution\n        route: provider/model\n        color: '#b45309'\n        responsibilities:\n          tags: [开发, 实现, 调试]\n          workspacePatterns: ['*/engineering/*']\n          presets: [standard]\n          description: 负责工程实现、调试和交付闭环\n```\n\nSupported roles are `architecture`, `research`, `execution`, `verification`, and `handoff`.\n\nThese legacy responsibility categories are independent of the selected shared expert. The picker saves an exact `{ id, version }`; model overrides, output token budget and request timeout remain execution settings. Both expert calls and chair synthesis honor the configured budget (256–32768 tokens) and timeout (1–300 seconds). Empty or too-short expert responses get at most one reinforced retry. Repeated failed rounds use increasing backoff.\n\nEach round records the exact selected role version. Its opinion attempts retain the actual prompt, provider/model, budget, timestamp and response, including a reinforced retry when used. Historical attempts remain readable after role removal or a later selection change. The public role directory omits prompt bodies.\n\n",
+   "full_chars": 2127,
+   "sent_chars": 2127,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Harzva/dsh-supervisor",
+   "chunk_id": "md_cap512-850292731f9b3518",
+   "heading_path": "dsh-supervisor > Checks",
+   "repo_rank": 6,
+   "repo_slot": 5,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/Harzva/dsh-supervisor/blob/HEAD/README.md#checks",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "637751fb37425d249813a5ec65aebddd544ce6a95fc80459ad80e997a3c476cc",
+   "readme_path": "README.md",
+   "quote": "## Checks\n\n```bash\npnpm install --frozen-lockfile\nnpm run verify:p0\n```\n\n`src/` is the canonical editable source. `lib/` is derived by the single\ndependency-free build script and is retained in the package because DSH loads\nthe JavaScript artifact directly. `npm run check` preserves the existing test\nentry point; `npm run verify:p0` additionally checks the public package,\ncredential/private-path hygiene and pack contents.\n\nThe pinned `artifacts/dsh-supervisor-0.2.4.tgz` is the pre-P0 rollback\nartifact. Its historical documentation contains a runtime session identifier,\nso it is a Git-ignored local-private input and must never be uploaded. Its\ndigest and the explained post-tarball Client delta are recorded in the\nrepository-only `evidence/p0/` bundle. A clean clone does not require the\nprivate artifact to build, test or pack, and P0 verification never overwrites\nthe originating machine's copy.\n\n可靠性与 GroupX 会诊协议见 [升级说明](docs/groupx-supervisor-upgrade.md)。\n",
+   "full_chars": 968,
+   "sent_chars": 968,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "Harzva/dsh-supervisor",
+   "dat-lequoc/dsh-supervisor"
+  ],
+  "expanded_from_readme": 13,
+  "unique_after_dedupe": 19,
+  "selected": 5,
+  "selected_repos": 2,
+  "dropped_duplicates": 0,
+  "dropped_budget": 11,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "Harzva/dsh-supervisor",
+   "dat-lequoc/dsh-supervisor"
+  ],
+  "sent_tokens": 1941,
+  "prompt_tokens": 2595,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-c237d52093b2f765",
+   "repo": "dat-lequoc/dsh-supervisor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d1320305517366bb",
+   "repo": "Harzva/dsh-supervisor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-df79f78bbc429a7f",
+   "repo": "dat-lequoc/dsh-supervisor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5734fc1cd7748be8",
+   "repo": "Harzva/dsh-supervisor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d3b46c070bb4509b",
+   "repo": "dat-lequoc/dsh-supervisor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-65bf0d8b0799a240",
+   "repo": "Harzva/dsh-supervisor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-7ac25eac735638b7",
+   "repo": "dat-lequoc/dsh-supervisor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-43ad2d4945f03fb4",
+   "repo": "dat-lequoc/dsh-supervisor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-611c3971af96fb03",
+   "repo": "dat-lequoc/dsh-supervisor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8dfde75a48d7b347",
+   "repo": "dat-lequoc/dsh-supervisor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d2cfa8a17af58ad2",
+   "repo": "dat-lequoc/dsh-supervisor",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] dat-lequoc/dsh-supervisor — dsh-supervisor — an Always-On Supervisor Agent for DeepSeek Harness\n# dsh-supervisor — an Always-On Supervisor Agent for DeepSeek Harness\n\nA 24/7 **Main Agent** that records a reviewable goal, then loops unattended: spawn a dev\nsubagent → sleep → wake on settle / report / timer / your message → inspect → steer,\nkill, or continue. Built **native-first** on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)\n(dsh): the core is one agent preset, a persona, and one schedule-service row — zero custom\nloop machinery. This repo **is an installable dsh plugin bundle**: one command puts the\nwhole setup on any machine running dsh.\n\nTested end-to-end on `glm-5.3` (Z.AI): goal setup, grounded delegation, mid-flight\nsteering, a mid-turn kill + tighter respawn, the silent-question → recorded-assumption\nflow, deliverable verification (it caught its own buggy link-checker and re-ran it),\nand full process-restart resume. Grader scores: m0–m5 and m7 at 100%.\n\n## Run the local course on a new PC\n\nInstall Git and Python 3, clone this repository, then run its course launcher:\n\n```sh\nmkdir -p \"$HOME/src\"\ngit clone https://github.com/dat-lequoc/dsh-supervisor.git \"$HOME/src/dsh-supervisor\"\ncd \"$HOME/src/dsh-supervisor\"\n./tutorial/setup.sh\n```\n\nThe launcher keeps its environment under `tutorial/.venv`, installs the grader-only Python dependencies, selects\nan unused `127.0.0.1` port, and prints the tutorial URL. Its local server powers the grade\nbuttons embedded in each milestone. It intentionally does not install dsh, clone DeepSeek Harness,\nconfigure a model, or create workspaces; the setup chapter teaches those steps explicitly.\n\n\n\n[2] Harzva/dsh-supervisor — dsh-supervisor\n# dsh-supervisor\n\nDSH Host + Client plugin for per-session supervision, role-aware Supervisors, durable responsibility assignments, context-health warnings and recoverable Handoff workflows.\n\n## Platform repositories\n\nThis repository contains the DSH plugin. The independently developed Codex\nedition lives at [Harzva/codex-supervisor](https://github.com/Harzva/codex-supervisor).\n\n## Session matrix preview\n\nThe screenshot shows Supervisor 0.2.7 in DSH 0.2.2-rc.1 with the separate\nBetter Sidebar and session-board plugins. The matrix is optional and is not\nprovided by this package.\n\n## Installation\n\nSupervisor requires the separately installed `@harzva/dsh-role-registry`\nversion `0.1.0-alpha.1`. Install the registry first in the same web profile:\n\n```sh\ndsh plugin --profile web add https://github.com/Harzva/dsh-role-registry/archive/refs/tags/v0.1.0-alpha.1.tar.gz\ndsh plugin --profile web add https://github.com/Harzva/dsh-supervisor/archive/refs/tags/v0.2.7.tar.gz\n```\n\nRestart the DSH profile after installation. The built Host and Client modules\nare included in both archives. The role registry is also available as\n[source under Apache-2.0](https://github.com/Harzva/dsh-role-registry).\n\nThe optional GroupX council integration requires a compatible GroupX provider\nimplementing `groupxCouncil` protocol version 1; the current public GroupX\nrelease has not been verified to provide that service. Without a compatible\nprovider, council features are unavailable.\n\n\n\n[3] dat-lequoc/dsh-supervisor — dsh-supervisor — an Always-On Supervisor Agent for DeepSeek Harness > Install the supervisor (chapter 6)\n## Install the supervisor (chapter 6)\n\nPrerequisites: Node.js 22.19+ in the 22.x line, or Node.js 24+, and dsh\n(`npm i -g @deepseek-ai/dsh`), with a model configured (web UI → Settings → Models;\ntested with Z.AI `glm-5.3`).\n\n```sh\n# When chapter 6 tells you to install the already-cloned package:\ncd \"$HOME/src/dsh-supervisor\"\ndsh plugin --profile web add \"file:$PWD\"\n\n# restart dsh once (bundle layers compose at boot):\ndsh web\n```\n\nThat's the whole install. The one command registers the package as a **profile bundle**\n(dependency + `dsh.profile.bundles` entry), and at boot the bundle:\n\n1. mounts the schedule service (`dsh-schedule`) the supervisor's timers need\n   (no `dsh-time-context` — it would inject a timestamp block into every request,\n   and Schedule does not depend on it), and\n2. runs this package's setup plugin (`lib/index.js`), which installs the bundled\n   **`main-agent` preset** into `${DSH_HOME:-~/.dsh}/.agent-presets/` — only if absent,\n   never clobbering your edits (row config `syncPreset: always | if-absent | never`).\n\nThen create a workspace for the supervisor's state:\n\n```sh\nmkdir -p \"$HOME/agi-lab/.agi/subagents\"\ncp \"$HOME/src/dsh-supervisor/agi-template/config.json\" \"$HOME/agi-lab/.agi/config.json\"\n```\n\n<details>\n<summary>Alternative: manual install without the plugin manager</summary>\n\n`./scripts/install-manual.sh ~/agi-lab` copies the preset into the user preset root\nand writes the schedule rows into your profile's `cordis.patch.yml` instead. Use ONE\npath, not both — the schedule service registers once per process, so the bundle rows\nand manual patch rows must not coexist. If your profile already mounts\n`dsh-schedule` from elsewhere, disable this bundle's copy with an id-targeted\n`disabled: true` patch on `agi-schedule`.\n</details>\n\n\n\n[4] Harzva/dsh-supervisor — dsh-supervisor > Supervisor configuration\n## Supervisor configuration\n\nLoad `@harzva/dsh-role-registry` before this plugin. The neutral plugin owns the shared role instance and browser picker. Supervisor contributes its configured faculties once; selected expert definitions are resolved from that shared instance. A missing exact role version blocks execution.\n\nExisting `faculties` configurations contribute domain experts. The optional legacy-compatible `mentors` array controls responsibility assignment and execution routes; it does not supply a separate fallback expert definition. Mentor-only configurations must reference a role contributed to the shared registry.\n\n```yaml\n- id: dsh-supervisor\n  config:\n    handoffWarnCompactions: 2\n    handoffRecommendCompactions: 3\n    opinionMaxTokens: 4096\n    opinionTimeoutMs: 60000\n    faculties:\n      - id: code\n        name: Code Faculty\n        route: provider/model\n        prompt: Review implementation evidence, correctness and delivery quality.\n    mentors:\n      - id: code\n        name: Forge\n        role: execution\n        route: provider/model\n        color: '#b45309'\n        responsibilities:\n          tags: [开发, 实现, 调试]\n          workspacePatterns: ['*/engineering/*']\n          presets: [standard]\n          description: 负责工程实现、调试和交付闭环\n```\n\nSupported roles are `architecture`, `research`, `execution`, `verification`, and `handoff`.\n\nThese legacy responsibility categories are independent of the selected shared expert. The picker saves an exact `{ id, version }`; model overrides, output token budget and request timeout remain execution settings. Both expert calls and chair synthesis honor the configured budget (256–32768 tokens) and timeout (1–300 seconds). Empty or too-short expert responses get at most one reinforced retry. Repeated failed rounds use increasing backoff.\n\nEach round records the exact selected role version. Its opinion attempts retain the actual prompt, provider/model, budget, timestamp and response, including a reinforced retry when used. Historical attempts remain readable after role removal or a later selection change. The public role directory omits prompt bodies.\n\n\n\n[5] Harzva/dsh-supervisor — dsh-supervisor > Checks\n## Checks\n\n```bash\npnpm install --frozen-lockfile\nnpm run verify:p0\n```\n\n`src/` is the canonical editable source. `lib/` is derived by the single\ndependency-free build script and is retained in the package because DSH loads\nthe JavaScript artifact directly. `npm run check` preserves the existing test\nentry point; `npm run verify:p0` additionally checks the public package,\ncredential/private-path hygiene and pack contents.\n\nThe pinned `artifacts/dsh-supervisor-0.2.4.tgz` is the pre-P0 rollback\nartifact. Its historical documentation contains a runtime session identifier,\nso it is a Git-ignored local-private input and must never be uploaded. Its\ndigest and the explained post-tarball Client delta are recorded in the\nrepository-only `evidence/p0/` bundle. A clean clone does not require the\nprivate artifact to build, test or pack, and P0 verification never overwrites\nthe originating machine's copy.\n\n可靠性与 GroupX 会诊协议见 [升级说明](docs/groupx-supervisor-upgrade.md)。\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Is there a way to drive dsh-supervisor from a script — create a session, send it a mission, and tail what it is doing?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2595
+ },
+ "generation": {
+  "text": "The provided passages do not describe a method to drive `dsh-supervisor` from a script to create a session, send a mission, or tail its output.\n\nPassage [1] describes a \"local course\" for `dat-lequoc/dsh-supervisor` that uses a `tutorial/setup.sh` launcher to set up a local server for grade buttons, but it explicitly states this setup \"intentionally does not install dsh, clone DeepSeek Harness, configure a model, or create workspaces\" and does not mention scripting the agent's execution or tailing its logs.\n\nPassage [2] describes `Harzva/dsh-supervisor` as a \"DSH Host + Client plugin\" intended for \"per-session supervision\" within the DSH web profile. It details installation via `dsh plugin --profile web add` and mentions that the built-in Host and Client modules are included in the archives, but it does not provide specific commands or documentation for creating a session programmatically, sending a mission via script, or tailing the agent's activity.\n\nPassage [3] details the installation of `dat-lequoc/dsh-supervisor` as a \"profile bundle\" using `dsh plugin --profile web add`, which registers the package and runs a setup plugin to install a `main-agent` preset. It does not describe a scriptable",
+  "raw_text": "The provided passages do not describe a method to drive `dsh-supervisor` from a script to create a session, send a mission, or tail its output.\n\nPassage [1] describes a \"local course\" for `dat-lequoc/dsh-supervisor` that uses a `tutorial/setup.sh` launcher to set up a local server for grade buttons, but it explicitly states this setup \"intentionally does not install dsh, clone DeepSeek Harness, configure a model, or create workspaces\" and does not mention scripting the agent's execution or tailing its logs.\n\nPassage [2] describes `Harzva/dsh-supervisor` as a \"DSH Host + Client plugin\" intended for \"per-session supervision\" within the DSH web profile. It details installation via `dsh plugin --profile web add` and mentions that the built-in Host and Client modules are included in the archives, but it does not provide specific commands or documentation for creating a session programmatically, sending a mission via script, or tailing the agent's activity.\n\nPassage [3] details the installation of `dat-lequoc/dsh-supervisor` as a \"profile bundle\" using `dsh plugin --profile web add`, which registers the package and runs a setup plugin to install a `main-agent` preset. It does not describe a scriptable",
+  "thinking": "",
+  "prompt_tokens": 2595,
+  "completion_tokens": 280,
+  "ttft_ms": 1001.24,
+  "generation_ms": 24352.33,
+  "decode_ms": 23351.09,
+  "tokens_per_sec": 11.99,
+  "tokens_per_sec_incl_prefill": 11.5,
+  "finish_reason": "length"
+ },
+ "answer": "The provided passages do not describe a method to drive `dsh-supervisor` from a script to create a session, send a mission, or tail its output.\n\nPassage [1] describes a \"local course\" for `dat-lequoc/dsh-supervisor` that uses a `tutorial/setup.sh` launcher to set up a local server for grade buttons, but it explicitly states this setup \"intentionally does not install dsh, clone DeepSeek Harness, configure a model, or create workspaces\" and does not mention scripting the agent's execution or tailing its logs.\n\nPassage [2] describes `Harzva/dsh-supervisor` as a \"DSH Host + Client plugin\" intended for \"per-session supervision\" within the DSH web profile. It details installation via `dsh plugin --profile web add` and mentions that the built-in Host and Client modules are included in the archives, but it does not provide specific commands or documentation for creating a session programmatically, sending a mission via script, or tailing the agent's activity.\n\nPassage [3] details the installation of `dat-lequoc/dsh-supervisor` as a \"profile bundle\" using `dsh plugin --profile web add`, which registers the package and runs a setup plugin to install a `main-agent` preset. It does not describe a scriptable",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "dat-lequoc/dsh-supervisor",
+   "chunk_id": "md_cap512-97309490625080d0",
+   "heading_path": "dsh-supervisor — an Always-On Supervisor Agent for DeepSeek Harness",
+   "url": "https://github.com/dat-lequoc/dsh-supervisor/blob/84cc8eeee85e800242d30ee15f9b672aa2aea9b9/README.md#dsh-supervisor-an-always-on-supervisor-agent-for-deepseek-harness",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "Harzva/dsh-supervisor",
+   "chunk_id": "md_cap512-84a1f5e577b3417c",
+   "heading_path": "dsh-supervisor",
+   "url": "https://github.com/Harzva/dsh-supervisor/blob/HEAD/README.md#dsh-supervisor",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "dat-lequoc/dsh-supervisor",
+   "chunk_id": "md_cap512-00f82ab80708cff5",
+   "heading_path": "dsh-supervisor — an Always-On Supervisor Agent for DeepSeek Harness > Install the supervisor (chapter 6)",
+   "url": "https://github.com/dat-lequoc/dsh-supervisor/blob/84cc8eeee85e800242d30ee15f9b672aa2aea9b9/README.md#install-the-supervisor-chapter-6",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "Harzva/dsh-supervisor",
+   "chunk_id": "md_cap512-fe3b83255778c5dd",
+   "heading_path": "dsh-supervisor > Supervisor configuration",
+   "url": "https://github.com/Harzva/dsh-supervisor/blob/HEAD/README.md#supervisor-configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "Harzva/dsh-supervisor",
+   "chunk_id": "md_cap512-850292731f9b3518",
+   "heading_path": "dsh-supervisor > Checks",
+   "url": "https://github.com/Harzva/dsh-supervisor/blob/HEAD/README.md#checks",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "dat-lequoc/dsh-supervisor",
+    "chunk_id": "md_cap512-97309490625080d0",
+    "heading_path": "dsh-supervisor — an Always-On Supervisor Agent for DeepSeek Harness",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/dat-lequoc/dsh-supervisor/blob/84cc8eeee85e800242d30ee15f9b672aa2aea9b9/README.md#dsh-supervisor-an-always-on-supervisor-agent-for-deepseek-harness"
+   },
+   {
+    "number": 2,
+    "repo": "Harzva/dsh-supervisor",
+    "chunk_id": "md_cap512-84a1f5e577b3417c",
+    "heading_path": "dsh-supervisor",
+    "citation_status": "head_only",
+    "url": "https://github.com/Harzva/dsh-supervisor/blob/HEAD/README.md#dsh-supervisor"
+   },
+   {
+    "number": 3,
+    "repo": "dat-lequoc/dsh-supervisor",
+    "chunk_id": "md_cap512-00f82ab80708cff5",
+    "heading_path": "dsh-supervisor — an Always-On Supervisor Agent for DeepSeek Harness > Install the supervisor (chapter 6)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/dat-lequoc/dsh-supervisor/blob/84cc8eeee85e800242d30ee15f9b672aa2aea9b9/README.md#install-the-supervisor-chapter-6"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The provided passages do not describe a method to drive `dsh-supervisor` from a script to create a session, send a mission, or tail its output.",
+   "It details installation via `dsh plugin --profile web add` and mentions that the built-in Host and Client modules are included in the archives, but it does not provide specific commands or documentation for creating a session programmatical"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 97.836,
+  "evidence_ms": 75.47,
+  "generation_ms": 24352.33,
+  "ttft_ms": 1001.24,
+  "end_to_end_ms": 24525.64,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:59:34Z",
+   "generation_ms": 24357.73,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:59:34Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:59:34Z"
+ }
+}

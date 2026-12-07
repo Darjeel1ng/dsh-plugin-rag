@@ -1,0 +1,512 @@
+{
+ "question_id": "q-devops_infra-009",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want the agent to build, launch, poll and collect results from a finite-element model on an open-source solver, and every part I care about is a box or a cylinder.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 92.091,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.852,
+    "encode_ms": 0.0,
+    "search_ms": 9.077
+   },
+   "dense": {
+    "retrieve_ms": 79.574,
+    "encode_ms": 57.311,
+    "search_ms": 22.478
+   },
+   "fusion_ms": 0.618,
+   "evidence_ms": 0.371,
+   "total_ms": 91.913
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "feihong-li/dsh-abaqus",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1f3f985447a88de5",
+     "md_cap512-d9375cede3b5d16b",
+     "md_cap512-1c9e2ed9963cc5f6"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "kittimzhe/dsh-favorites-digest",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-17d920a4b9df0bf2"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "euuuuuuzer/dsh-loop-dock",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d8521e756d34e198"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "TT-Wang/dsh-assembler",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ea10d2c81c1da58a",
+     "md_cap512-e15d3c434a3e0b2c"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "unclecode/toolshrink",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-18a01b2c5eb09945"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "khglobal/dsh-nocco",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-23603680735c6cf5",
+     "md_cap512-fe995a22fac7a6b7",
+     "md_cap512-999c9f5b354a4f5e"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "daoing/dsh-daoing-memory",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f8f60cfb73c9f58d"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Twofruitsgrape/dsh-comsol",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-38a2506575884733",
+     "md_cap512-4782a33558dc58fb"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "quirekit/dsh-quirekit-md-editor",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-34265728b2da6435"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "MathieuPortmann/dsh-classic-tools",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dc58c445efd1e422"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-1f3f985447a88de5",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#dsh-abaqus-abaqus-calculix-modelling-driver-for-deepseek-harness",
+   "citation_status": "pinned_commit",
+   "commit_sha": "7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd",
+   "readme_sha256": "b45da3518ba47358297245dd414048ed6463671119596100509750059bd80d69",
+   "readme_path": "README.md",
+   "quote": "# dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness\n\nA DeepSeek Harness Host plugin that lets the agent build, solve and inspect\nfinite-element models. One declarative JSON spec drives two backends:\n\n| backend | geometry | meshing | deck | solve | results |\n|---|---|---|---|---|---|\n| `abaqus` | real CAD features in the CAE kernel | the Abaqus CAE mesher | written by `writeInput` | `abaqus job=<name> interactive` | `.odb` read with `odbAccess` |\n| `calculix` | `box` / `cylinder` in the built-in mesher | structured hex (wedge core for a solid cylinder) | written directly | `ccx -i <name>` | `.frd` parsed in-process |\n\nThe CalculiX backend is what makes the plugin usable **today, without an Abaqus\nlicence**: it produces a genuine runnable deck, and the sections, steps, BCs,\nloads and set vocabulary are the same ones the Abaqus path writes.\n\n",
+   "full_chars": 870,
+   "sent_chars": 870,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "kittimzhe/dsh-favorites-digest",
+   "chunk_id": "md_cap512-17d920a4b9df0bf2",
+   "heading_path": "dsh-favorites-digest > Commands",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/kittimzhe/dsh-favorites-digest/blob/HEAD/README.md#commands",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "53ac1744d8abce1e811f61be1e21ea5165b7c9b56db52f3ccc79b6fbddf220e4",
+   "readme_path": "README.md",
+   "quote": "## Commands\n\n| Input | Result |\n| --- | --- |\n| `/favorites login` | Open Douyin + Xiaohongshu and wait until the web session is logged in |\n| `/favorites` / `/favorites run` | Collect + write Markdown/JSON (LLM digest if an API key is set) |\n| `/favorites collect` | Collect only (still writes the Markdown catalog, no LLM call) |\n| `/favorites digest` | Rebuild Markdown from the latest JSON in the output dir |\n| `/favorites --platform xiaohongshu` | One site |\n| `/favorites --limit 50` | Cap per site (debug) |\n| `/favorites --likes` | Also export Douyin 喜欢 |\n| `/favorites --cdp-url http://127.0.0.1:9222` | Attach to an already-logged-in Chrome |\n| `/favorites --no-llm` | Skip the digest section |\n| `/favorites --out /path` | Output directory |\n\nSame as other `ctx.commands` handlers: results stay off the model transcript (zero tokens).\n\n## Optional model tool\n\nOff by default. Set `exposeTool: true` on the plugin row to register `favorites_digest` for the agent.\n\n```yaml\n- insert:\n    - id: favorites-digest\n      name: dsh-favorites-digest\n      config:\n        exposeTool: true\n```\n\n## Optional LLM digest\nIf `OPENAI_API_KEY` or `DEEPSEEK_API_KEY` is set, `/favorites run` appends an AI 综述 section. Compatible OpenAI-style bases work via `OPENAI_BASE_URL` / `OPENAI_MODEL`. Topic grouping still works with no key.\n\n## Open-source project identification\n`run`/`digest` also scan titles and descriptions for open-source projects — explicit `github.com/<owner>/<repo>` links plus dashed/camelCase names like `open-code-review` or `Windows-MCP` — and verify them against the GitHub search API, so the Markdown gains a 开源项目 section with repo, star count and which favorite mentioned it. Anonymous GitHub search is rate-limited (10 req/min), so at most 8 candidates are checked with spacing and the step degrades silently on 403. Set `identifyProjects: false` to turn it off; `digest` re-renders the stored list without re-querying.\n\n",
+   "full_chars": 1943,
+   "sent_chars": 1943,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "euuuuuuzer/dsh-loop-dock",
+   "chunk_id": "md_cap512-d8521e756d34e198",
+   "heading_path": "dsh-loop-dock > A brick, not the building",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/euuuuuuzer/dsh-loop-dock/blob/aa5a461c2ed1036b066d4288493b8dc466dc9399/README.md#a-brick-not-the-building",
+   "citation_status": "pinned_commit",
+   "commit_sha": "aa5a461c2ed1036b066d4288493b8dc466dc9399",
+   "readme_sha256": "6121bba3dea77192212a51e3fd9fc8789c911408585532e7833db85c29699bca",
+   "readme_path": "README.md",
+   "quote": "## A brick, not the building\n\nRouting is the easy part. The dock is deliberately small and boring —\nregister, select, bind, delegate — any competent plugin author could write\nit in a weekend.\n\nThe hard part, and the reason this project exists, is that **nobody has\nwritten a second agent loop yet**. DSH made the Agent Loop a plugin — in my\nview, the only harness with that ambition — but the slot has stayed empty.\nThis project is a dock: a working routing hub that proves the seam is real.\n\nI believe DSH is the harness that can most easily push **model × harness\ncapability** to its limit: a model's ceiling is not the model alone, but the\nmodel driven by the right turn structure, budget, and tool discipline. An\nextreme example: GPT-5.6 Sol and GPT-5.6 Luna sharing the same Codex loop\nwould not both run at full strength; whether it is GLM-5.3, Kimi K3, or\nGPT-5.6, each deserves a dedicated DSH loop, just as a\ndeepseek-v4-pro-class model benefits from a loop shaped for it. The future\nthis project points to is multi-agent by default, where every agent picks\nthe model best suited to it and the agent loop best suited to that model —\none agent, one model, one model-specific loop — with DSH as the platform\nwhere the model × harness matrix is freely recombined.\n\nI personally believe DSH is clearly moving in this direction, but it will\ntake an extremely long time and an enormous amount of work — work that, in\nmy view, only the open-source community can carry.\n",
+   "full_chars": 1471,
+   "sent_chars": 1471,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "TT-Wang/dsh-assembler",
+   "chunk_id": "md_cap512-ea10d2c81c1da58a",
+   "heading_path": "dsh-assembler — Vibe Assembly for DSH",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/TT-Wang/dsh-assembler/blob/HEAD/README.md#dsh-assembler-vibe-assembly-for-dsh",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "233280c044b258cefc6c08f05c5d666c8856d60a299c701376011cc447ff009e",
+   "readme_path": "README.md",
+   "quote": "# dsh-assembler — Vibe Assembly for DSH\n\nEnglish | [中文](README.zh.md)\n\n**Assemble a working AI agent from one sentence — and be able to hand it over.**\n\n`dsh-assembler` is a [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) plugin. You describe the agent you want in plain language (\"build me a support bot that can look up orders, open tickets, and hand off to a human\"); the assembler matches parts from a **capability catalog**, emits an **agent preset**, and then **proves it works by running it in a real session**. New sessions pick that preset from the roster and go.\n\nThe catalog grows through an **induction pipeline**: open-source libraries, public APIs, a client's own HTTP interfaces, and a client's documents all enter through one command each — and only past a quality gate. No glue code, only configuration.\n\n**How it works, from your seat:** you describe the agent you want in one sentence. The assistant first shows you the architecture — capabilities, data model, workflow, and any gaps the catalog cannot cover (each gap is your call: build the missing part on the spot, degrade, or drop it) — and waits for your go-ahead. Parts are then found by instant catalog search, with every candidate priced (what its manual adds to the agent's prompt each turn, whether it spawns a process, which credentials it needs). The preset is emitted deterministically with every safety gate intact, and an **independent examiner** proves it works by running it in a real session before it reaches you — together with its web page, a supply-chain BOM, and a self-check pack it can re-run after any later change.\n\n**No graduation penalty:** everything is a real, inspectable artifact — parts are ordinary processes with pinned provenance, a delivered agent is a git-diffable text composition plus its BOM, and the execution layer is framework-agnostic. Outgrow the assembler and you keep everything: the parts keep running, the presets keep mounting, nothing is held hostage.\n\n",
+   "full_chars": 2002,
+   "sent_chars": 2002,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "daoing/dsh-daoing-memory",
+   "chunk_id": "md_cap512-f8f60cfb73c9f58d",
+   "heading_path": "dsh-daoing-memory > Why",
+   "repo_rank": 7,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/daoing/dsh-daoing-memory/blob/18e0009ee2ca593f19f0271ccce3f93ddd3bd053/README.md#why",
+   "citation_status": "pinned_commit",
+   "commit_sha": "18e0009ee2ca593f19f0271ccce3f93ddd3bd053",
+   "readme_sha256": "bb1b0a12368e3ad196b7e0ede35f74039702b112072d0cf06bcd1460a034133c",
+   "readme_path": "README.md",
+   "quote": "## Why\n\nMost \"memory\" bolt-ons either dump raw conversation into a vector store, or let the model write anything it likes into a key-value blob. Both fail in practice: the first buries signal in noise, the second lets a single hallucination poison every future session.\n\n`dsh-daoing-memory` takes a different stance:\n\n- **Memory must be earned.** An experience starts as a low-trust *candidate* and is promoted only after it is corroborated by real use. Nothing reaches high trust by fiat.\n- **Two distinct memories.** *Semantic* memory (durable facts about the user + open concerns they care about) is separated from *experiential* memory (how-to knowledge with a lifecycle). They are written, recalled, and governed differently.\n- **Every write is auditable.** An append-only ledger records each mutation, so memory drift or poisoning can be detected, attributed, and rolled back.\n- **The human stays in the loop.** A browser workbench lets you read, correct, promote, and delete memories — memory is a shared artifact, not a black box.\n\n",
+   "full_chars": 1040,
+   "sent_chars": 1040,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 16,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 16,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1803,
+  "prompt_tokens": 2475,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-18a01b2c5eb09945",
+   "repo": "unclecode/toolshrink",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-23603680735c6cf5",
+   "repo": "khglobal/dsh-nocco",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-38a2506575884733",
+   "repo": "Twofruitsgrape/dsh-comsol",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-34265728b2da6435",
+   "repo": "quirekit/dsh-quirekit-md-editor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-dc58c445efd1e422",
+   "repo": "MathieuPortmann/dsh-classic-tools",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d9375cede3b5d16b",
+   "repo": "feihong-li/dsh-abaqus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e15d3c434a3e0b2c",
+   "repo": "TT-Wang/dsh-assembler",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] feihong-li/dsh-abaqus — dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness\n# dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness\n\nA DeepSeek Harness Host plugin that lets the agent build, solve and inspect\nfinite-element models. One declarative JSON spec drives two backends:\n\n| backend | geometry | meshing | deck | solve | results |\n|---|---|---|---|---|---|\n| `abaqus` | real CAD features in the CAE kernel | the Abaqus CAE mesher | written by `writeInput` | `abaqus job=<name> interactive` | `.odb` read with `odbAccess` |\n| `calculix` | `box` / `cylinder` in the built-in mesher | structured hex (wedge core for a solid cylinder) | written directly | `ccx -i <name>` | `.frd` parsed in-process |\n\nThe CalculiX backend is what makes the plugin usable **today, without an Abaqus\nlicence**: it produces a genuine runnable deck, and the sections, steps, BCs,\nloads and set vocabulary are the same ones the Abaqus path writes.\n\n\n\n[2] kittimzhe/dsh-favorites-digest — dsh-favorites-digest > Commands\n## Commands\n\n| Input | Result |\n| --- | --- |\n| `/favorites login` | Open Douyin + Xiaohongshu and wait until the web session is logged in |\n| `/favorites` / `/favorites run` | Collect + write Markdown/JSON (LLM digest if an API key is set) |\n| `/favorites collect` | Collect only (still writes the Markdown catalog, no LLM call) |\n| `/favorites digest` | Rebuild Markdown from the latest JSON in the output dir |\n| `/favorites --platform xiaohongshu` | One site |\n| `/favorites --limit 50` | Cap per site (debug) |\n| `/favorites --likes` | Also export Douyin 喜欢 |\n| `/favorites --cdp-url http://127.0.0.1:9222` | Attach to an already-logged-in Chrome |\n| `/favorites --no-llm` | Skip the digest section |\n| `/favorites --out /path` | Output directory |\n\nSame as other `ctx.commands` handlers: results stay off the model transcript (zero tokens).\n\n## Optional model tool\n\nOff by default. Set `exposeTool: true` on the plugin row to register `favorites_digest` for the agent.\n\n```yaml\n- insert:\n    - id: favorites-digest\n      name: dsh-favorites-digest\n      config:\n        exposeTool: true\n```\n\n## Optional LLM digest\nIf `OPENAI_API_KEY` or `DEEPSEEK_API_KEY` is set, `/favorites run` appends an AI 综述 section. Compatible OpenAI-style bases work via `OPENAI_BASE_URL` / `OPENAI_MODEL`. Topic grouping still works with no key.\n\n## Open-source project identification\n`run`/`digest` also scan titles and descriptions for open-source projects — explicit `github.com/<owner>/<repo>` links plus dashed/camelCase names like `open-code-review` or `Windows-MCP` — and verify them against the GitHub search API, so the Markdown gains a 开源项目 section with repo, star count and which favorite mentioned it. Anonymous GitHub search is rate-limited (10 req/min), so at most 8 candidates are checked with spacing and the step degrades silently on 403. Set `identifyProjects: false` to turn it off; `digest` re-renders the stored list without re-querying.\n\n\n\n[3] euuuuuuzer/dsh-loop-dock — dsh-loop-dock > A brick, not the building\n## A brick, not the building\n\nRouting is the easy part. The dock is deliberately small and boring —\nregister, select, bind, delegate — any competent plugin author could write\nit in a weekend.\n\nThe hard part, and the reason this project exists, is that **nobody has\nwritten a second agent loop yet**. DSH made the Agent Loop a plugin — in my\nview, the only harness with that ambition — but the slot has stayed empty.\nThis project is a dock: a working routing hub that proves the seam is real.\n\nI believe DSH is the harness that can most easily push **model × harness\ncapability** to its limit: a model's ceiling is not the model alone, but the\nmodel driven by the right turn structure, budget, and tool discipline. An\nextreme example: GPT-5.6 Sol and GPT-5.6 Luna sharing the same Codex loop\nwould not both run at full strength; whether it is GLM-5.3, Kimi K3, or\nGPT-5.6, each deserves a dedicated DSH loop, just as a\ndeepseek-v4-pro-class model benefits from a loop shaped for it. The future\nthis project points to is multi-agent by default, where every agent picks\nthe model best suited to it and the agent loop best suited to that model —\none agent, one model, one model-specific loop — with DSH as the platform\nwhere the model × harness matrix is freely recombined.\n\nI personally believe DSH is clearly moving in this direction, but it will\ntake an extremely long time and an enormous amount of work — work that, in\nmy view, only the open-source community can carry.\n\n\n[4] TT-Wang/dsh-assembler — dsh-assembler — Vibe Assembly for DSH\n# dsh-assembler — Vibe Assembly for DSH\n\nEnglish | [中文](README.zh.md)\n\n**Assemble a working AI agent from one sentence — and be able to hand it over.**\n\n`dsh-assembler` is a [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) plugin. You describe the agent you want in plain language (\"build me a support bot that can look up orders, open tickets, and hand off to a human\"); the assembler matches parts from a **capability catalog**, emits an **agent preset**, and then **proves it works by running it in a real session**. New sessions pick that preset from the roster and go.\n\nThe catalog grows through an **induction pipeline**: open-source libraries, public APIs, a client's own HTTP interfaces, and a client's documents all enter through one command each — and only past a quality gate. No glue code, only configuration.\n\n**How it works, from your seat:** you describe the agent you want in one sentence. The assistant first shows you the architecture — capabilities, data model, workflow, and any gaps the catalog cannot cover (each gap is your call: build the missing part on the spot, degrade, or drop it) — and waits for your go-ahead. Parts are then found by instant catalog search, with every candidate priced (what its manual adds to the agent's prompt each turn, whether it spawns a process, which credentials it needs). The preset is emitted deterministically with every safety gate intact, and an **independent examiner** proves it works by running it in a real session before it reaches you — together with its web page, a supply-chain BOM, and a self-check pack it can re-run after any later change.\n\n**No graduation penalty:** everything is a real, inspectable artifact — parts are ordinary processes with pinned provenance, a delivered agent is a git-diffable text composition plus its BOM, and the execution layer is framework-agnostic. Outgrow the assembler and you keep everything: the parts keep running, the presets keep mounting, nothing is held hostage.\n\n\n\n[5] daoing/dsh-daoing-memory — dsh-daoing-memory > Why\n## Why\n\nMost \"memory\" bolt-ons either dump raw conversation into a vector store, or let the model write anything it likes into a key-value blob. Both fail in practice: the first buries signal in noise, the second lets a single hallucination poison every future session.\n\n`dsh-daoing-memory` takes a different stance:\n\n- **Memory must be earned.** An experience starts as a low-trust *candidate* and is promoted only after it is corroborated by real use. Nothing reaches high trust by fiat.\n- **Two distinct memories.** *Semantic* memory (durable facts about the user + open concerns they care about) is separated from *experiential* memory (how-to knowledge with a lifecycle). They are written, recalled, and governed differently.\n- **Every write is auditable.** An append-only ledger records each mutation, so memory drift or poisoning can be detected, attributed, and rolled back.\n- **The human stays in the loop.** A browser workbench lets you read, correct, promote, and delete memories — memory is a shared artifact, not a black box.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want the agent to build, launch, poll and collect results from a finite-element model on an open-source solver, and every part I care about is a box or a cylinder.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2475
+ },
+ "generation": {
+  "text": "The `feihong-li/dsh-abaqus` plugin supports building, solving, and inspecting finite-element models using an open-source solver (CalculiX) that accepts `box` and `cylinder` geometries via its built-in mesher [1].\n\n*   **Backend**: The `calculix` backend is used for open-source operation without an Abaqus license [1].\n*   **Geometry**: It supports `box` and `cylinder` shapes using the built-in mesher [1].\n*   **Meshing**: It produces structured hex meshes (with a wedge core for solid cylinders) [1].\n*   **Solving**: The solver is invoked via the command `ccx -i <name>` [1].\n*   **Results**: Results are parsed in-process from `.frd` files [1].\n*   **Configuration**: The plugin uses a declarative JSON spec to drive the backend selection and configuration [1].\n\nThe `kittimzhe/dsh-favorites-digest` plugin does not support finite-element modeling or geometry generation [2].\nThe `euuuuuuzer/dsh-loop-dock` plugin is a routing hub and does not perform modeling or solving [3].\nThe `TT-Wang/dsh-assembler` plugin assembles AI agents from a capability catalog but does",
+  "raw_text": "The `feihong-li/dsh-abaqus` plugin supports building, solving, and inspecting finite-element models using an open-source solver (CalculiX) that accepts `box` and `cylinder` geometries via its built-in mesher [1].\n\n*   **Backend**: The `calculix` backend is used for open-source operation without an Abaqus license [1].\n*   **Geometry**: It supports `box` and `cylinder` shapes using the built-in mesher [1].\n*   **Meshing**: It produces structured hex meshes (with a wedge core for solid cylinders) [1].\n*   **Solving**: The solver is invoked via the command `ccx -i <name>` [1].\n*   **Results**: Results are parsed in-process from `.frd` files [1].\n*   **Configuration**: The plugin uses a declarative JSON spec to drive the backend selection and configuration [1].\n\nThe `kittimzhe/dsh-favorites-digest` plugin does not support finite-element modeling or geometry generation [2].\nThe `euuuuuuzer/dsh-loop-dock` plugin is a routing hub and does not perform modeling or solving [3].\nThe `TT-Wang/dsh-assembler` plugin assembles AI agents from a capability catalog but does",
+  "thinking": "",
+  "prompt_tokens": 2475,
+  "completion_tokens": 280,
+  "ttft_ms": 1025.61,
+  "generation_ms": 26259.33,
+  "decode_ms": 25233.72,
+  "tokens_per_sec": 11.1,
+  "tokens_per_sec_incl_prefill": 10.66,
+  "finish_reason": "length"
+ },
+ "answer": "The `feihong-li/dsh-abaqus` plugin supports building, solving, and inspecting finite-element models using an open-source solver (CalculiX) that accepts `box` and `cylinder` geometries via its built-in mesher [1].\n\n*   **Backend**: The `calculix` backend is used for open-source operation without an Abaqus license [1].\n*   **Geometry**: It supports `box` and `cylinder` shapes using the built-in mesher [1].\n*   **Meshing**: It produces structured hex meshes (with a wedge core for solid cylinders) [1].\n*   **Solving**: The solver is invoked via the command `ccx -i <name>` [1].\n*   **Results**: Results are parsed in-process from `.frd` files [1].\n*   **Configuration**: The plugin uses a declarative JSON spec to drive the backend selection and configuration [1].\n\nThe `kittimzhe/dsh-favorites-digest` plugin does not support finite-element modeling or geometry generation [2].\nThe `euuuuuuzer/dsh-loop-dock` plugin is a routing hub and does not perform modeling or solving [3].\nThe `TT-Wang/dsh-assembler` plugin assembles AI agents from a capability catalog but does",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "feihong-li/dsh-abaqus",
+   "chunk_id": "md_cap512-1f3f985447a88de5",
+   "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness",
+   "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#dsh-abaqus-abaqus-calculix-modelling-driver-for-deepseek-harness",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "kittimzhe/dsh-favorites-digest",
+   "chunk_id": "md_cap512-17d920a4b9df0bf2",
+   "heading_path": "dsh-favorites-digest > Commands",
+   "url": "https://github.com/kittimzhe/dsh-favorites-digest/blob/HEAD/README.md#commands",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "euuuuuuzer/dsh-loop-dock",
+   "chunk_id": "md_cap512-d8521e756d34e198",
+   "heading_path": "dsh-loop-dock > A brick, not the building",
+   "url": "https://github.com/euuuuuuzer/dsh-loop-dock/blob/aa5a461c2ed1036b066d4288493b8dc466dc9399/README.md#a-brick-not-the-building",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "TT-Wang/dsh-assembler",
+   "chunk_id": "md_cap512-ea10d2c81c1da58a",
+   "heading_path": "dsh-assembler — Vibe Assembly for DSH",
+   "url": "https://github.com/TT-Wang/dsh-assembler/blob/HEAD/README.md#dsh-assembler-vibe-assembly-for-dsh",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "daoing/dsh-daoing-memory",
+   "chunk_id": "md_cap512-f8f60cfb73c9f58d",
+   "heading_path": "dsh-daoing-memory > Why",
+   "url": "https://github.com/daoing/dsh-daoing-memory/blob/18e0009ee2ca593f19f0271ccce3f93ddd3bd053/README.md#why",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "feihong-li/dsh-abaqus",
+    "chunk_id": "md_cap512-1f3f985447a88de5",
+    "heading_path": "dsh-abaqus — Abaqus / CalculiX modelling driver for DeepSeek Harness",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/feihong-li/dsh-abaqus/blob/7b7b1d5f965c5a0b5ab8ce10b70269ff26e97fcd/README.md#dsh-abaqus-abaqus-calculix-modelling-driver-for-deepseek-harness"
+   },
+   {
+    "number": 2,
+    "repo": "kittimzhe/dsh-favorites-digest",
+    "chunk_id": "md_cap512-17d920a4b9df0bf2",
+    "heading_path": "dsh-favorites-digest > Commands",
+    "citation_status": "head_only",
+    "url": "https://github.com/kittimzhe/dsh-favorites-digest/blob/HEAD/README.md#commands"
+   },
+   {
+    "number": 3,
+    "repo": "euuuuuuzer/dsh-loop-dock",
+    "chunk_id": "md_cap512-d8521e756d34e198",
+    "heading_path": "dsh-loop-dock > A brick, not the building",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/euuuuuuzer/dsh-loop-dock/blob/aa5a461c2ed1036b066d4288493b8dc466dc9399/README.md#a-brick-not-the-building"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The `TT-Wang/dsh-assembler` plugin assembles AI agents from a capability catalog but does"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 9,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 92.091,
+  "evidence_ms": 62.09,
+  "generation_ms": 26259.33,
+  "ttft_ms": 1025.61,
+  "end_to_end_ms": 26413.51,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:24:17Z",
+   "generation_ms": 26264.96,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:24:17Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:24:17Z"
+ }
+}

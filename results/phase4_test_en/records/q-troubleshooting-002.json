@@ -1,0 +1,527 @@
+{
+ "question_id": "q-troubleshooting-002",
+ "task_type": null,
+ "subtype": null,
+ "question": "Opening the harness on my phone is painful: the buttons are tiny, the conversation doesn't use the screen, and nothing sits at the bottom for navigation. I'd like the interface to rearrange itself when the window gets narrow.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 84.563,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.157,
+    "encode_ms": 0.0,
+    "search_ms": 9.079
+   },
+   "dense": {
+    "retrieve_ms": 71.902,
+    "encode_ms": 50.135,
+    "search_ms": 22.0
+   },
+   "fusion_ms": 0.575,
+   "evidence_ms": 0.323,
+   "total_ms": 84.423
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "donoteatme/dsh-local-link",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-30da40c00a1be624",
+     "md_cap512-5d4513fcfe07e057",
+     "md_cap512-94e210b6af48868b"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "omdsh-plugins/omdsh-remctrl",
+    "rrf_score": 0.165909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-39e43bfd138727c6",
+     "md_cap512-a52af0a953664b97"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "ericleoo/dsh-mobile",
+    "rrf_score": 0.134502923977,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2d68814448d98cde",
+     "md_cap512-05576f7d11c74bb4"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "TecFancy/dsh-mobile",
+    "rrf_score": 0.127005347594,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d8418b55507d5aca"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "lan450/dsh-mobile-ui",
+    "rrf_score": 0.126620570441,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e938e82092f5ad75",
+     "md_cap512-2b64bb29feabc99c",
+     "md_cap512-6d1487cd587d8251"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "uigdwunm/dsh-conversation-jump",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-68828ed836316f5c"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "hisence999/dsh-computer-use",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-09d3116202687feb",
+     "md_cap512-a582ec723d2b0357",
+     "md_cap512-4fb18f63ae4bc726"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "jiangdunchun/dsh-feishu-beacon",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1a98ba1bc92dfdf6",
+     "md_cap512-24f43b54770b1f5a",
+     "md_cap512-e537545bea65a54b"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "kinocode-jp/dsh-mobile",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bd85ce9e12d1093c",
+     "md_cap512-7a45bc9aef1ea407",
+     "md_cap512-7a52c00d7afaafd0"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Alphainfix/wechat-clawbot",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6df721b2a0f0fee0"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "donoteatme/dsh-local-link",
+   "chunk_id": "md_cap512-30da40c00a1be624",
+   "heading_path": "dsh-local-link > Mobile View",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/donoteatme/dsh-local-link/blob/c1568c5afdc4933832b07c1921346d6657afb354/README.md#mobile-view",
+   "citation_status": "pinned_commit",
+   "commit_sha": "c1568c5afdc4933832b07c1921346d6657afb354",
+   "readme_sha256": "a9d85ee23d1df0a1bb87664734a7848d16888389a1e6295d42ad1804aa632cc3",
+   "readme_path": "README.md",
+   "quote": "## Mobile View\n\nThe stock Harness Web interface is difficult to operate on a phone: persistent desktop navigation consumes the viewport, session controls compete with the conversation title, several actions depend on hover or long press, and subagent information is too dense for a narrow screen. Mobile View makes that existing interface usable without introducing a second client or duplicating Harness business logic.\n\n| Stock narrow-screen behavior | Mobile View in `1.2.x` |\n| --- | --- |\n| Desktop navigation competes with the conversation | Workspace and session navigation opens as a dismissible left drawer |\n| Session metadata crowds the header | Context, model, access, preset, activity, and export move into a compact right drawer |\n| Subagent details are difficult to scan or reach | On 0.1.5, a composer chip opens the catalog in a bottom sheet; on 0.1.7 and 0.2, Harness owns its header catalog and navigation |\n| Hover-oriented session and workspace actions | Overflow actions remain visible and touch-accessible |\n| Session changes can summon the software keyboard | Automatic composer focus is suppressed while intentional input focus still works |\n| Desktop spacing ignores phone safe areas | Header, composer, tabs, media, overlays, and scrolling adapt to narrow viewports |\n\nThe implementation changes presentation, not Harness ownership or behavior:\n\n",
+   "full_chars": 1373,
+   "sent_chars": 1373,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "omdsh-plugins/omdsh-remctrl",
+   "chunk_id": "md_cap512-39e43bfd138727c6",
+   "heading_path": "omdsh-remctrl > On a phone",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/omdsh-plugins/omdsh-remctrl/blob/HEAD/README.md#on-a-phone",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2f4c6726d374059b6ce6ba8b7b91f718bc2183fb518999c2eda7b5f037ddc721",
+   "readme_path": "README.md",
+   "quote": "## On a phone\n\nThe harness's interface has no width media query anywhere in it. What it does\nhave is one breakpoint in JavaScript: below 1024px it collapses the sidebar to a\n56px rail, so a phone already gets a rail plus a conversation rather than three\ncolumns fighting over 390px.\n\nTwo things it does not handle, and this plugin adds both — to the forwarded copy\nonly, never to the window on your desk:\n\n- **The keyboard.** The harness sizes itself at `height: 100%`, which on iOS\n  resolves against the layout viewport — and the layout viewport does not shrink\n  when the on-screen keyboard appears, so the composer ends up behind it with no\n  page scroll to reach it. A few lines of script publish `visualViewport` as a\n  custom property and the app is sized from that instead.\n- **The expanded sidebar.** Tapping the rail re-expands it to 280px and leaves\n  the conversation about 110px wide. On a narrow viewport it overlays the\n  conversation instead of taking a track from it.\n\nBoth hang off `data-shell-overlay` and `data-sidebar-collapsed`, the two\nattributes the harness's frame writes deliberately — never a CSS-module class,\nevery one of which is a build hash. A harness that stopped writing them leaves\nthe page exactly as it ships rather than broken.\n\n",
+   "full_chars": 1267,
+   "sent_chars": 1267,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "ericleoo/dsh-mobile",
+   "chunk_id": "md_cap512-2d68814448d98cde",
+   "heading_path": "@ericleoo/dsh-mobile > What it does",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ericleoo/dsh-mobile/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "20c658971f68ab83571f6797fd2dc1f337a0b39de5945dcd8ba7042c298f3540",
+   "readme_path": "README.md",
+   "quote": "## What it does\n\nAt viewports **< 1024px** (matching the layout plugin's own \"narrow\"\nbreakpoint):\n\n- **Full-bleed chat** — the sidebar rail and details track collapse to 0, so\n  the conversation gets the whole viewport.\n- **Sidebar as a drawer** — the rail is hidden; a hamburger in the\n  conversation header (and a floating button on the blank/hero screen) opens\n  the sidebar as an overlay drawer with a backdrop. Esc, the backdrop, the\n  sidebar's own fold toggle, and switching sessions all close it.\n- **Details panel as a sheet** — opening a tool's details covers the chat as\n  a full-screen sheet instead of rendering off-screen.\n- **Settings as a full-screen sheet** — the built-in settings modal is an\n  800px two-column dialog (188px nav rail + content column), which leaves\n  the content column at ~150px on a phone. At the narrow breakpoint the\n  shell is restacked into a full-bleed sheet: the nav rail becomes a\n  horizontal section strip (title + per-section icons dropped) and the\n  content column takes the full width. The sheet's own overlay already\n  covers the open drawer, so no drawer coordination is needed.\n- **Directory picker as a full-screen sheet** — \"Select Workspace Directory\"\n  is a `min(680px, 100%)` dialog with a two-pane Miller column (each pane\n  min-width 256px), so on a phone the panes overflow and the footer wraps\n  to two rows. At the narrow breakpoint the dialog goes full-bleed, the\n  panes become full-width scroll-snap pages (the picker already\n  auto-scrolls to the newly opened child pane; swipe back to the parent),\n  and the footer becomes a single non-wrapping row that scrolls\n  horizontally when tight. The create-folder subdialog stays a centered\n  card.\n- **Touch polish** — safe-area insets for notched phones, overscroll\n  containment, `touch-action: manipulation` (no double-tap zoom delay), no\n  tap-highlight flash, and a bottom-safe-area composer.\n\nDesktop (≥ 1024px) is untouched: the plugin contributes nothing there.\n\n",
+   "full_chars": 1984,
+   "sent_chars": 1984,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "TecFancy/dsh-mobile",
+   "chunk_id": "md_cap512-d8418b55507d5aca",
+   "heading_path": "dsh-mobile",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/TecFancy/dsh-mobile/blob/HEAD/README.md#dsh-mobile",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a2aabee5c5723ceb796b38b21372e7424f3f90ebb2e530de2a55c8849839f5c8",
+   "readme_path": "README.md",
+   "quote": "# dsh-mobile\n\n**English** | [简体中文](README.zh.md)\n\n**A mobile adapter for the DeepSeek Harness (DSH) web shell.** The stock\nshell is desktop-first: below 1024px the sidebar only collapses to a rail, and\non phones the expanded drawer squeezes the main column to ~110px, composer\nbuttons overlap, and the settings dialog shrinks to a sliver. `dsh-mobile`\nadds the missing phone tier (< 768px) as a client plugin — no shell fork, no\ndesktop changes.\n\n## Features\n\n- **Overlay sidebar drawer** — opening the sidebar on a phone floats it over\n  the content with a scrim instead of squeezing the main column to 110px;\n  tapping outside closes it.\n- **Overlay details panel** — the tool-details panel opens as a right-side\n  overlay and never squeezes the conversation.\n- **Non-overlapping composer** — the mode buttons and the model selector wrap\n  onto separate rows instead of covering each other.\n- **Re-flowed settings dialog** — the dialog stacks vertically with a\n  horizontally scrollable tab bar; the content column gets full width.\n- **Zero desktop regression** — every rule hangs under a narrow-viewport\n  marker; viewports ≥ 1024px behave exactly like the stock shell.\n\n## Screenshots\n\nVerified on Ubuntu 24.04 (x86_64) with DSH `0.1.0-rc.6`, iPhone-15 viewport\n(390×844). Screenshots show the English UI.\n\n**New-session screen on a phone** (hero + composer with a workspace\nselected, laid out for the narrow viewport):\n\n**Sidebar drawer: before (stock shell) vs after**\n\n| Before — content squeezed to 110px              | After — overlay drawer + scrim                |\n| ----------------------------------------------- | --------------------------------------------- |\n| ![before](assets/screenshots/before-drawer.png) | ![after](assets/screenshots/after-drawer.png) |\n\n**Settings dialog on a phone** (vertical layout, full-width content):\n\n**Desktop ≥ 1024px — untouched**:\n\n",
+   "full_chars": 1883,
+   "sent_chars": 1883,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "uigdwunm/dsh-conversation-jump",
+   "chunk_id": "md_cap512-68828ed836316f5c",
+   "heading_path": "dsh-conversation-jump",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/uigdwunm/dsh-conversation-jump/blob/HEAD/README.md#dsh-conversation-jump",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7f0b71a549fc3a4f0aa93f35e095f1c83d7d652acb86adc8b75a1bcd65eac1ff",
+   "readme_path": "README.md",
+   "quote": "# dsh-conversation-jump\n\nEnglish | [中文](#中文)\n\nA rail of four circular buttons for the DSH Web conversation: **to top**, **previous user message**, **next user message**, **to bottom**. It floats above the composer at the right edge of the conversation, and replaces the product's single built-in \"to bottom\" button.\n\n## What makes it different\n\nSibling plugins mostly draw a **minimap**, a **table of contents**, or **inline anchors**. This one does none of that. It steps through the conversation **one user message at a time** — a click lands exactly on the previous or next thing *you* asked — and pages older history in automatically when the target sits outside the loaded window.\n\nNavigation targets are only `user` and `steering` entries. Tool calls, context injections, compaction markers and other process nodes are skipped, so \"previous\" means \"my previous question\", not \"the previous DOM block\".\n\n",
+   "full_chars": 909,
+   "sent_chars": 909,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1767,
+  "prompt_tokens": 2425,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-e938e82092f5ad75",
+   "repo": "lan450/dsh-mobile-ui",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-09d3116202687feb",
+   "repo": "hisence999/dsh-computer-use",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1a98ba1bc92dfdf6",
+   "repo": "jiangdunchun/dsh-feishu-beacon",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-bd85ce9e12d1093c",
+   "repo": "kinocode-jp/dsh-mobile",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-6df721b2a0f0fee0",
+   "repo": "Alphainfix/wechat-clawbot",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5d4513fcfe07e057",
+   "repo": "donoteatme/dsh-local-link",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a52af0a953664b97",
+   "repo": "omdsh-plugins/omdsh-remctrl",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] donoteatme/dsh-local-link — dsh-local-link > Mobile View\n## Mobile View\n\nThe stock Harness Web interface is difficult to operate on a phone: persistent desktop navigation consumes the viewport, session controls compete with the conversation title, several actions depend on hover or long press, and subagent information is too dense for a narrow screen. Mobile View makes that existing interface usable without introducing a second client or duplicating Harness business logic.\n\n| Stock narrow-screen behavior | Mobile View in `1.2.x` |\n| --- | --- |\n| Desktop navigation competes with the conversation | Workspace and session navigation opens as a dismissible left drawer |\n| Session metadata crowds the header | Context, model, access, preset, activity, and export move into a compact right drawer |\n| Subagent details are difficult to scan or reach | On 0.1.5, a composer chip opens the catalog in a bottom sheet; on 0.1.7 and 0.2, Harness owns its header catalog and navigation |\n| Hover-oriented session and workspace actions | Overflow actions remain visible and touch-accessible |\n| Session changes can summon the software keyboard | Automatic composer focus is suppressed while intentional input focus still works |\n| Desktop spacing ignores phone safe areas | Header, composer, tabs, media, overlays, and scrolling adapt to narrow viewports |\n\nThe implementation changes presentation, not Harness ownership or behavior:\n\n\n\n[2] omdsh-plugins/omdsh-remctrl — omdsh-remctrl > On a phone\n## On a phone\n\nThe harness's interface has no width media query anywhere in it. What it does\nhave is one breakpoint in JavaScript: below 1024px it collapses the sidebar to a\n56px rail, so a phone already gets a rail plus a conversation rather than three\ncolumns fighting over 390px.\n\nTwo things it does not handle, and this plugin adds both — to the forwarded copy\nonly, never to the window on your desk:\n\n- **The keyboard.** The harness sizes itself at `height: 100%`, which on iOS\n  resolves against the layout viewport — and the layout viewport does not shrink\n  when the on-screen keyboard appears, so the composer ends up behind it with no\n  page scroll to reach it. A few lines of script publish `visualViewport` as a\n  custom property and the app is sized from that instead.\n- **The expanded sidebar.** Tapping the rail re-expands it to 280px and leaves\n  the conversation about 110px wide. On a narrow viewport it overlays the\n  conversation instead of taking a track from it.\n\nBoth hang off `data-shell-overlay` and `data-sidebar-collapsed`, the two\nattributes the harness's frame writes deliberately — never a CSS-module class,\nevery one of which is a build hash. A harness that stopped writing them leaves\nthe page exactly as it ships rather than broken.\n\n\n\n[3] ericleoo/dsh-mobile — @ericleoo/dsh-mobile > What it does\n## What it does\n\nAt viewports **< 1024px** (matching the layout plugin's own \"narrow\"\nbreakpoint):\n\n- **Full-bleed chat** — the sidebar rail and details track collapse to 0, so\n  the conversation gets the whole viewport.\n- **Sidebar as a drawer** — the rail is hidden; a hamburger in the\n  conversation header (and a floating button on the blank/hero screen) opens\n  the sidebar as an overlay drawer with a backdrop. Esc, the backdrop, the\n  sidebar's own fold toggle, and switching sessions all close it.\n- **Details panel as a sheet** — opening a tool's details covers the chat as\n  a full-screen sheet instead of rendering off-screen.\n- **Settings as a full-screen sheet** — the built-in settings modal is an\n  800px two-column dialog (188px nav rail + content column), which leaves\n  the content column at ~150px on a phone. At the narrow breakpoint the\n  shell is restacked into a full-bleed sheet: the nav rail becomes a\n  horizontal section strip (title + per-section icons dropped) and the\n  content column takes the full width. The sheet's own overlay already\n  covers the open drawer, so no drawer coordination is needed.\n- **Directory picker as a full-screen sheet** — \"Select Workspace Directory\"\n  is a `min(680px, 100%)` dialog with a two-pane Miller column (each pane\n  min-width 256px), so on a phone the panes overflow and the footer wraps\n  to two rows. At the narrow breakpoint the dialog goes full-bleed, the\n  panes become full-width scroll-snap pages (the picker already\n  auto-scrolls to the newly opened child pane; swipe back to the parent),\n  and the footer becomes a single non-wrapping row that scrolls\n  horizontally when tight. The create-folder subdialog stays a centered\n  card.\n- **Touch polish** — safe-area insets for notched phones, overscroll\n  containment, `touch-action: manipulation` (no double-tap zoom delay), no\n  tap-highlight flash, and a bottom-safe-area composer.\n\nDesktop (≥ 1024px) is untouched: the plugin contributes nothing there.\n\n\n\n[4] TecFancy/dsh-mobile — dsh-mobile\n# dsh-mobile\n\n**English** | [简体中文](README.zh.md)\n\n**A mobile adapter for the DeepSeek Harness (DSH) web shell.** The stock\nshell is desktop-first: below 1024px the sidebar only collapses to a rail, and\non phones the expanded drawer squeezes the main column to ~110px, composer\nbuttons overlap, and the settings dialog shrinks to a sliver. `dsh-mobile`\nadds the missing phone tier (< 768px) as a client plugin — no shell fork, no\ndesktop changes.\n\n## Features\n\n- **Overlay sidebar drawer** — opening the sidebar on a phone floats it over\n  the content with a scrim instead of squeezing the main column to 110px;\n  tapping outside closes it.\n- **Overlay details panel** — the tool-details panel opens as a right-side\n  overlay and never squeezes the conversation.\n- **Non-overlapping composer** — the mode buttons and the model selector wrap\n  onto separate rows instead of covering each other.\n- **Re-flowed settings dialog** — the dialog stacks vertically with a\n  horizontally scrollable tab bar; the content column gets full width.\n- **Zero desktop regression** — every rule hangs under a narrow-viewport\n  marker; viewports ≥ 1024px behave exactly like the stock shell.\n\n## Screenshots\n\nVerified on Ubuntu 24.04 (x86_64) with DSH `0.1.0-rc.6`, iPhone-15 viewport\n(390×844). Screenshots show the English UI.\n\n**New-session screen on a phone** (hero + composer with a workspace\nselected, laid out for the narrow viewport):\n\n**Sidebar drawer: before (stock shell) vs after**\n\n| Before — content squeezed to 110px              | After — overlay drawer + scrim                |\n| ----------------------------------------------- | --------------------------------------------- |\n| ![before](assets/screenshots/before-drawer.png) | ![after](assets/screenshots/after-drawer.png) |\n\n**Settings dialog on a phone** (vertical layout, full-width content):\n\n**Desktop ≥ 1024px — untouched**:\n\n\n\n[5] uigdwunm/dsh-conversation-jump — dsh-conversation-jump\n# dsh-conversation-jump\n\nEnglish | [中文](#中文)\n\nA rail of four circular buttons for the DSH Web conversation: **to top**, **previous user message**, **next user message**, **to bottom**. It floats above the composer at the right edge of the conversation, and replaces the product's single built-in \"to bottom\" button.\n\n## What makes it different\n\nSibling plugins mostly draw a **minimap**, a **table of contents**, or **inline anchors**. This one does none of that. It steps through the conversation **one user message at a time** — a click lands exactly on the previous or next thing *you* asked — and pages older history in automatically when the target sits outside the loaded window.\n\nNavigation targets are only `user` and `steering` entries. Tool calls, context injections, compaction markers and other process nodes are skipped, so \"previous\" means \"my previous question\", not \"the previous DOM block\".\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Opening the harness on my phone is painful: the buttons are tiny, the conversation doesn't use the screen, and nothing sits at the bottom for navigation. I'd like the interface to rearrange itself when the window gets narrow.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2425
+ },
+ "generation": {
+  "text": "Several plugins address mobile interface issues by rearranging the layout when the viewport is narrow (< 1024px), but they differ in their specific implementations and features:\n\n*   **donoteatme/dsh-local-link** [1]: This plugin makes the existing stock interface usable on phones without duplicating business logic. It changes presentation by moving workspace and session navigation into a dismissible left drawer, pushing context/model/access/preset/activity/export into a compact right drawer, and adapting header/composer/media to narrow viewports. It suppresses automatic composer focus to prevent the software keyboard from summoning unexpectedly while allowing intentional input focus.\n*   **omdsh-plugins/omdsh-remctrl** [2]: This plugin adds handling for the keyboard and expanded sidebar on phones. It uses a `visualViewport` custom property to size the app correctly when the on-screen keyboard appears (preventing the composer from being hidden behind it) and makes the expanded sidebar overlay the conversation instead of squeezing the main column to ~110px. It attaches to `data-shell-overlay` and `data-sidebar-collapsed` attributes.\n*   **ericleoo/dsh-mobile** [3]: This plugin provides a full-bleed chat experience where the sidebar rail and details track collapse to 0. It implements a sidebar as a drawer (opened via a hamburger in the header",
+  "raw_text": "Several plugins address mobile interface issues by rearranging the layout when the viewport is narrow (< 1024px), but they differ in their specific implementations and features:\n\n*   **donoteatme/dsh-local-link** [1]: This plugin makes the existing stock interface usable on phones without duplicating business logic. It changes presentation by moving workspace and session navigation into a dismissible left drawer, pushing context/model/access/preset/activity/export into a compact right drawer, and adapting header/composer/media to narrow viewports. It suppresses automatic composer focus to prevent the software keyboard from summoning unexpectedly while allowing intentional input focus.\n*   **omdsh-plugins/omdsh-remctrl** [2]: This plugin adds handling for the keyboard and expanded sidebar on phones. It uses a `visualViewport` custom property to size the app correctly when the on-screen keyboard appears (preventing the composer from being hidden behind it) and makes the expanded sidebar overlay the conversation instead of squeezing the main column to ~110px. It attaches to `data-shell-overlay` and `data-sidebar-collapsed` attributes.\n*   **ericleoo/dsh-mobile** [3]: This plugin provides a full-bleed chat experience where the sidebar rail and details track collapse to 0. It implements a sidebar as a drawer (opened via a hamburger in the header",
+  "thinking": "",
+  "prompt_tokens": 2425,
+  "completion_tokens": 280,
+  "ttft_ms": 902.35,
+  "generation_ms": 24518.73,
+  "decode_ms": 23616.38,
+  "tokens_per_sec": 11.86,
+  "tokens_per_sec_incl_prefill": 11.42,
+  "finish_reason": "length"
+ },
+ "answer": "Several plugins address mobile interface issues by rearranging the layout when the viewport is narrow (< 1024px), but they differ in their specific implementations and features:\n\n*   **donoteatme/dsh-local-link** [1]: This plugin makes the existing stock interface usable on phones without duplicating business logic. It changes presentation by moving workspace and session navigation into a dismissible left drawer, pushing context/model/access/preset/activity/export into a compact right drawer, and adapting header/composer/media to narrow viewports. It suppresses automatic composer focus to prevent the software keyboard from summoning unexpectedly while allowing intentional input focus.\n*   **omdsh-plugins/omdsh-remctrl** [2]: This plugin adds handling for the keyboard and expanded sidebar on phones. It uses a `visualViewport` custom property to size the app correctly when the on-screen keyboard appears (preventing the composer from being hidden behind it) and makes the expanded sidebar overlay the conversation instead of squeezing the main column to ~110px. It attaches to `data-shell-overlay` and `data-sidebar-collapsed` attributes.\n*   **ericleoo/dsh-mobile** [3]: This plugin provides a full-bleed chat experience where the sidebar rail and details track collapse to 0. It implements a sidebar as a drawer (opened via a hamburger in the header",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "donoteatme/dsh-local-link",
+   "chunk_id": "md_cap512-30da40c00a1be624",
+   "heading_path": "dsh-local-link > Mobile View",
+   "url": "https://github.com/donoteatme/dsh-local-link/blob/c1568c5afdc4933832b07c1921346d6657afb354/README.md#mobile-view",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "omdsh-plugins/omdsh-remctrl",
+   "chunk_id": "md_cap512-39e43bfd138727c6",
+   "heading_path": "omdsh-remctrl > On a phone",
+   "url": "https://github.com/omdsh-plugins/omdsh-remctrl/blob/HEAD/README.md#on-a-phone",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "ericleoo/dsh-mobile",
+   "chunk_id": "md_cap512-2d68814448d98cde",
+   "heading_path": "@ericleoo/dsh-mobile > What it does",
+   "url": "https://github.com/ericleoo/dsh-mobile/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "TecFancy/dsh-mobile",
+   "chunk_id": "md_cap512-d8418b55507d5aca",
+   "heading_path": "dsh-mobile",
+   "url": "https://github.com/TecFancy/dsh-mobile/blob/HEAD/README.md#dsh-mobile",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "uigdwunm/dsh-conversation-jump",
+   "chunk_id": "md_cap512-68828ed836316f5c",
+   "heading_path": "dsh-conversation-jump",
+   "url": "https://github.com/uigdwunm/dsh-conversation-jump/blob/HEAD/README.md#dsh-conversation-jump",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "donoteatme/dsh-local-link",
+    "chunk_id": "md_cap512-30da40c00a1be624",
+    "heading_path": "dsh-local-link > Mobile View",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/donoteatme/dsh-local-link/blob/c1568c5afdc4933832b07c1921346d6657afb354/README.md#mobile-view"
+   },
+   {
+    "number": 2,
+    "repo": "omdsh-plugins/omdsh-remctrl",
+    "chunk_id": "md_cap512-39e43bfd138727c6",
+    "heading_path": "omdsh-remctrl > On a phone",
+    "citation_status": "head_only",
+    "url": "https://github.com/omdsh-plugins/omdsh-remctrl/blob/HEAD/README.md#on-a-phone"
+   },
+   {
+    "number": 3,
+    "repo": "ericleoo/dsh-mobile",
+    "chunk_id": "md_cap512-2d68814448d98cde",
+    "heading_path": "@ericleoo/dsh-mobile > What it does",
+    "citation_status": "head_only",
+    "url": "https://github.com/ericleoo/dsh-mobile/blob/HEAD/README.md#what-it-does"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "Several plugins address mobile interface issues by rearranging the layout when the viewport is narrow (< 1024px), but they differ in their specific implementations and features:",
+   "It changes presentation by moving workspace and session navigation into a dismissible left drawer, pushing context/model/access/preset/activity/export into a compact right drawer, and adapting header/composer/media to narrow viewports.",
+   "It suppresses automatic composer focus to prevent the software keyboard from summoning unexpectedly while allowing intentional input focus.",
+   "It uses a `visualViewport` custom property to size the app correctly when the on-screen keyboard appears (preventing the composer from being hidden behind it) and makes the expanded sidebar overlay the conversation instead of squeezing the ",
+   "It attaches to `data-shell-overlay` and `data-sidebar-collapsed` attributes.",
+   "It implements a sidebar as a drawer (opened via a hamburger in the header"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 9,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 84.563,
+  "evidence_ms": 57.35,
+  "generation_ms": 24518.73,
+  "ttft_ms": 902.35,
+  "end_to_end_ms": 24660.64,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:47:44Z",
+   "generation_ms": 24524.17,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:47:44Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:47:44Z"
+ }
+}

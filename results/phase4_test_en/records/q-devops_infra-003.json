@@ -1,0 +1,541 @@
+{
+ "question_id": "q-devops_infra-003",
+ "task_type": null,
+ "subtype": null,
+ "question": "Most of my jobs run unattended and I wander off, so I want a short audible cue at the exact moment a turn finishes or the agent stops and waits for me to approve something.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 88.255,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.839,
+    "encode_ms": 0.0,
+    "search_ms": 9.061
+   },
+   "dense": {
+    "retrieve_ms": 76.644,
+    "encode_ms": 54.298,
+    "search_ms": 21.693
+   },
+   "fusion_ms": 0.374,
+   "evidence_ms": 0.206,
+   "total_ms": 88.089
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "mkpoli/dsh-finish-sound",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1164849b4a2b64b9"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "DevTarlow/dsh-response-chime",
+    "rrf_score": 0.165,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2b57eb513063ce8c",
+     "md_cap512-9f757e25b7016302",
+     "md_cap512-c75fb3144a595f87"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "hifengzy/dsh-sound-notify",
+    "rrf_score": 0.115555555556,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-446410b3a2f7f1cc"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ee10c601c87b8bda",
+     "md_cap512-eec50e59d4dab9fd",
+     "md_cap512-338fd28556755067"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "wzy816/dsh-plugin-cue",
+    "rrf_score": 0.114583333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b632fc93fab41e62",
+     "md_cap512-b648f70af7ebf844"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "ruazero/dsh-task-chime",
+    "rrf_score": 0.110909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-61876c86766698a5",
+     "md_cap512-823b6c6bf681606c",
+     "md_cap512-5621775d4baf39d6"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "DoreiHime/dsh-help-me-to-ask",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f99507dfa53b3ff5",
+     "md_cap512-d9aa52348660a98a",
+     "md_cap512-7e552a2f7f7d0b18"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Manta-Network/lifeclaw",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d3ec9b72a7bb9a13"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "mili1360/dsh-proactive",
+    "rrf_score": 0.089285714286,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1fc785c97d9a7c37"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "QingYunA/answer-me-with-html",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-404e49e039a0f5b1",
+     "md_cap512-9a0bbefb554af557"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "mkpoli/dsh-finish-sound",
+   "chunk_id": "md_cap512-1164849b4a2b64b9",
+   "heading_path": "dsh-finish-sound",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/mkpoli/dsh-finish-sound/blob/HEAD/README.md#dsh-finish-sound",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b213ad38c4a23d4ff09a8f28ac7375cdc06c1e4de5bc9f40245275b2f3dde7de",
+   "readme_path": "README.md",
+   "quote": "# dsh-finish-sound\n\nDSH Web UI plugin that plays a short cue when a turn finishes, and a different cue when the agent asks you something.\n\n- **Two events, two cues.** A finish cue plays when a turn ends in any session, not only the one on screen. Subagent turns never ring the finish cue, so one parent turn rings once however many delegates it runs. A question cue plays when `ask_user_question` or an approval starts waiting for you. A run of queued turns only rings once, at the end.\n- **One setting for every session.** Settings → General → Event sounds turns both cues on or off for this browser, sets the volume and previews either cue.\n- **Your own sounds.** Either cue can be replaced with an audio file of up to 2 MB and 10 seconds that the browser can decode (WAV, MP3, OGG, …). The file stays in this browser's IndexedDB; **Use built-in** returns to the shipped clip.\n- **Generated clips.** Both cues are WAV files generated with [MOSS-SoundEffect-v2.0](https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0) (Apache-2.0) and ship inside the plugin, so they play offline.\n\n## Cues\n\n| Event | Sound | Clip |\n| --- | --- | --- |\n| Turn finishes | Two bright marimba notes one step apart | `assets/finish.wav` |\n| Agent asks | Two quick bright marimba notes going up, higher and softer than the finish cue | `assets/question.wav` |\n\nExact prompt and seed for each clip are in `CLIP_PROVENANCE` in [lib/sounds.js](lib/sounds.js).\n\n",
+   "full_chars": 1443,
+   "sent_chars": 1443,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "DevTarlow/dsh-response-chime",
+   "chunk_id": "md_cap512-2b57eb513063ce8c",
+   "heading_path": "Response Chime",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/DevTarlow/dsh-response-chime/blob/82a2781fcecd13328749c849bb586474e4c4dca6/README.md#response-chime",
+   "citation_status": "pinned_commit",
+   "commit_sha": "82a2781fcecd13328749c849bb586474e4c4dca6",
+   "readme_sha256": "c53842973443ddf9645b8e176b36c714647779ec0cdf8af31fa540dd8f888e24",
+   "readme_path": "README.md",
+   "quote": "# Response Chime\n\nHear when the agent has finished answering.\n\nSend a prompt, walk away, and a chime plays when the turn ends. It rings for a\nlong plan-and-goal run, for the moment an agent stops to ask you something, and\nfor a turn that finishes while you are reading another conversation, so you can\nstop checking the tab.\n\nThe speaker row sits above **Settings** at the foot of the left sidebar. Click it\nto open **Audio settings**. That is where you turn the chime on or off, set the\nvolume, choose one of four sounds, add a WAV or MP3 of your own, or keep it quiet\nwhile you are looking at the page.\n\nNothing is uploaded. The built-in sounds are generated in your browser, and a\ncustom file stays in this browser's storage.\n\n<p align=\"center\">\n  \n</p>\n\n",
+   "full_chars": 758,
+   "sent_chars": 758,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "hifengzy/dsh-sound-notify",
+   "chunk_id": "md_cap512-446410b3a2f7f1cc",
+   "heading_path": "dsh-sound-notify",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/hifengzy/dsh-sound-notify/blob/HEAD/README.md#dsh-sound-notify",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6691ca3a467a249ca245c76d2e54b8a3f11d55413fa7c3128f0e74e63605cbf8",
+   "readme_path": "README.md",
+   "quote": "# dsh-sound-notify\n\n**English** | [简体中文](README.zh.md)\n\nSound notifications for **DeepSeek Harness (DSH)**. When a DSH task finishes, fails, or stops to wait for you, this plugin plays a short sound on the machine running DSH — and gives you a switch for each category.\n\n## Why\n\nDSH sessions are long-running. Without a sound, you keep alt-tabbing back to the window to check whether the agent is done. This plugin makes \"it stopped\" audible:\n\n| Event | Trigger | Sound |\n| --- | --- | --- |\n| Task completed | turn ends with `completed` | `sounds/success.aac` |\n| Task failed | turn ends with `error` / `max-tokens`, or an API request failed and a retry was scheduled (`llm/retry`) | `sounds/fail.aac` |\n| Waiting for you | approval prompt (`approval/asked`), `ask_user_question`, turn aborted / blocked / interrupted | `sounds/stop.aac` |\n\nPlayback happens in the **DSH host process** with the OS audio player (macOS `afplay`, Linux `paplay`), so it works even when the browser tab is backgrounded, minimized, or closed. The sound plays on the machine that runs DSH.\n\n",
+   "full_chars": 1070,
+   "sent_chars": 1070,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-ee10c601c87b8bda",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+   "readme_path": "README.md",
+   "quote": "**How do I collapse all projects in the dsh sidebar at once?** Click the collapse button next to the view options (sliders icon). It shows while at least one project is open.\n\n**How do I get macOS / Windows notifications when a dsh task finishes or needs approval?** Keep **Background notifications** on (default) and allow notifications for DeepSeek Harness in the OS settings.\n\n**Can dsh open the chat that asks me a question by itself?** Yes, with **Open waiting chat when idle** (on by default): when a chat waits for an answer, an approval or a plan review and you do not use dsh for 30 seconds, dsh opens it. A chat that finished a turn that you have not read (the green dot) opens the same way, after the orange ones. While you type, scroll or move the mouse, it waits.\n\n**Can I jump to the next chat that waits for me?** Yes, with **Next waiting chat** (on by default): press `Cmd+Shift+E` (`Ctrl+Shift+E` on Windows and Linux) or click the button with the count in the sidebar header. Chats that ask a question or wait for an approval come first, then chats that finished a turn that you have not read.\n\n**Can I answer an agent's options with one click?** Yes, with **Option buttons** (on by default): when an answer ends with an \"Options\" list, click a button under it. It sends \"Option N: …\" as your message. On a question card of the agent, press 1–9.\n\n**Can I send the agent's approval sentence without typing it?** Yes, with **Approve button** (on by default): when the agent needs a written approval, it writes the sentence in an `onay` block. Click **Approve** under the answer: the exact sentence goes as your message, so Auto review sees it from you.\n\n**How do I switch the DeepSeek Harness interface to Turkish, Spanish, Japanese…?** Settings → Composer Plus → **Application language**.\n\n",
+   "full_chars": 1807,
+   "sent_chars": 1807,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "wzy816/dsh-plugin-cue",
+   "chunk_id": "md_cap512-b632fc93fab41e62",
+   "heading_path": "dsh-plugin-cue",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wzy816/dsh-plugin-cue/blob/HEAD/README.md#dsh-plugin-cue",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "48a1fb87fd4f9ea4cbbefad7d4966443ac3faa12ed80c0880cc9a16d2c47c4e0",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-cue\n\nEnglish | [中文](#中文)\n\nA DSH Web plugin that plays a short cue when the harness is waiting for you. It\nlistens to the Client's unified Session status and synthesises its sounds with\nWeb Audio, so the bundle ships no audio files.\n\n## Sounds\n\n| Moment | Sound |\n| --- | --- |\n| A top-level Session's agent finishes a turn and goes idle | Soft rising two-note cue (E5 → B5) |\n| An approval, question, or plan review appears and waits for your decision | Brighter three-note alert (A5, A5, D6) |\n\nNotes:\n\n- Only top-level Sessions notify. Subagent Sessions finish constantly and would\n  make the cues meaningless.\n- The first Session status observed after page load is treated as the current\n  state, not news, so reloading the page does not replay a cue for an approval\n  that was already pending. New requests after that do play.\n- Browsers block audio until the page has seen a user gesture. The plugin resumes\n  its AudioContext on the first pointer or key event and holds a cue for up to\n  five seconds while it waits for that gesture.\n- One cue is suppressed if another played within the previous 800 ms, so several\n  Sessions finishing together do not stack.\n\n## Install\n\n```sh\ndsh plugin install /absolute/path/to/dsh-plugin-cue\n```\n\nOr point `plugin_manager` at the package directory and let the profile link it.\n\n## Disable\n\nDisable the `dsh-plugin-cue` row in Settings → Plugins, or remove the bundle from\nthe profile.\n\n## 中文\n\n中文 | [English](#dsh-plugin-cue)\n\n一个 DSH Web 插件：当 harness 在等你的时候播放一声短提示。它监听 Client 中统一的\nSession 状态，并用 Web Audio 合成声音，因此插件包不包含任何音频文件。\n\n",
+   "full_chars": 1583,
+   "sent_chars": 1583,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "ruazero/dsh-task-chime",
+   "chunk_id": "md_cap512-61876c86766698a5",
+   "heading_path": "dsh-task-chime",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ruazero/dsh-task-chime/blob/HEAD/README.md#dsh-task-chime",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4182acc35a982aa3063fc9469740e92bfad1218bd9138ad05316156b31d9eb4d",
+   "readme_path": "README.md",
+   "quote": "# dsh-task-chime\n\nEnglish | [中文](README.zh.md)\n\nA plugin for **DeepSeek Harness (DSH)** that plays a real **operating-system sound** every time an agent turn finishes — so you can look away from the screen during a long task and still know the moment it is done.\n\nUnlike a browser notification, the sound is produced by the Host process through the system audio device, so it reaches you when the DSH window is minimized, in the background, or on another virtual desktop.\n\n```\nturn ends  ──►  agent/status: idle  ──►  ctx.shell  ──►  🔔 C:\\Windows\\Media\\notify.wav\n```\n\n",
+   "full_chars": 569,
+   "sent_chars": 569,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 20,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 20,
+  "selected": 6,
+  "selected_repos": 6,
+  "dropped_duplicates": 0,
+  "dropped_budget": 6,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1848,
+  "prompt_tokens": 2519,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-f99507dfa53b3ff5",
+   "repo": "DoreiHime/dsh-help-me-to-ask",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d3ec9b72a7bb9a13",
+   "repo": "Manta-Network/lifeclaw",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1fc785c97d9a7c37",
+   "repo": "mili1360/dsh-proactive",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-404e49e039a0f5b1",
+   "repo": "QingYunA/answer-me-with-html",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9f757e25b7016302",
+   "repo": "DevTarlow/dsh-response-chime",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-eec50e59d4dab9fd",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] mkpoli/dsh-finish-sound — dsh-finish-sound\n# dsh-finish-sound\n\nDSH Web UI plugin that plays a short cue when a turn finishes, and a different cue when the agent asks you something.\n\n- **Two events, two cues.** A finish cue plays when a turn ends in any session, not only the one on screen. Subagent turns never ring the finish cue, so one parent turn rings once however many delegates it runs. A question cue plays when `ask_user_question` or an approval starts waiting for you. A run of queued turns only rings once, at the end.\n- **One setting for every session.** Settings → General → Event sounds turns both cues on or off for this browser, sets the volume and previews either cue.\n- **Your own sounds.** Either cue can be replaced with an audio file of up to 2 MB and 10 seconds that the browser can decode (WAV, MP3, OGG, …). The file stays in this browser's IndexedDB; **Use built-in** returns to the shipped clip.\n- **Generated clips.** Both cues are WAV files generated with [MOSS-SoundEffect-v2.0](https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0) (Apache-2.0) and ship inside the plugin, so they play offline.\n\n## Cues\n\n| Event | Sound | Clip |\n| --- | --- | --- |\n| Turn finishes | Two bright marimba notes one step apart | `assets/finish.wav` |\n| Agent asks | Two quick bright marimba notes going up, higher and softer than the finish cue | `assets/question.wav` |\n\nExact prompt and seed for each clip are in `CLIP_PROVENANCE` in [lib/sounds.js](lib/sounds.js).\n\n\n\n[2] DevTarlow/dsh-response-chime — Response Chime\n# Response Chime\n\nHear when the agent has finished answering.\n\nSend a prompt, walk away, and a chime plays when the turn ends. It rings for a\nlong plan-and-goal run, for the moment an agent stops to ask you something, and\nfor a turn that finishes while you are reading another conversation, so you can\nstop checking the tab.\n\nThe speaker row sits above **Settings** at the foot of the left sidebar. Click it\nto open **Audio settings**. That is where you turn the chime on or off, set the\nvolume, choose one of four sounds, add a WAV or MP3 of your own, or keep it quiet\nwhile you are looking at the page.\n\nNothing is uploaded. The built-in sounds are generated in your browser, and a\ncustom file stays in this browser's storage.\n\n<p align=\"center\">\n  \n</p>\n\n\n\n[3] hifengzy/dsh-sound-notify — dsh-sound-notify\n# dsh-sound-notify\n\n**English** | [简体中文](README.zh.md)\n\nSound notifications for **DeepSeek Harness (DSH)**. When a DSH task finishes, fails, or stops to wait for you, this plugin plays a short sound on the machine running DSH — and gives you a switch for each category.\n\n## Why\n\nDSH sessions are long-running. Without a sound, you keep alt-tabbing back to the window to check whether the agent is done. This plugin makes \"it stopped\" audible:\n\n| Event | Trigger | Sound |\n| --- | --- | --- |\n| Task completed | turn ends with `completed` | `sounds/success.aac` |\n| Task failed | turn ends with `error` / `max-tokens`, or an API request failed and a retry was scheduled (`llm/retry`) | `sounds/fail.aac` |\n| Waiting for you | approval prompt (`approval/asked`), `ask_user_question`, turn aborted / blocked / interrupted | `sounds/stop.aac` |\n\nPlayback happens in the **DSH host process** with the OS audio player (macOS `afplay`, Linux `paplay`), so it works even when the browser tab is backgrounded, minimized, or closed. The sound plays on the machine that runs DSH.\n\n\n\n[4] furkancak1r/dsh-composer-plus — dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ\n**How do I collapse all projects in the dsh sidebar at once?** Click the collapse button next to the view options (sliders icon). It shows while at least one project is open.\n\n**How do I get macOS / Windows notifications when a dsh task finishes or needs approval?** Keep **Background notifications** on (default) and allow notifications for DeepSeek Harness in the OS settings.\n\n**Can dsh open the chat that asks me a question by itself?** Yes, with **Open waiting chat when idle** (on by default): when a chat waits for an answer, an approval or a plan review and you do not use dsh for 30 seconds, dsh opens it. A chat that finished a turn that you have not read (the green dot) opens the same way, after the orange ones. While you type, scroll or move the mouse, it waits.\n\n**Can I jump to the next chat that waits for me?** Yes, with **Next waiting chat** (on by default): press `Cmd+Shift+E` (`Ctrl+Shift+E` on Windows and Linux) or click the button with the count in the sidebar header. Chats that ask a question or wait for an approval come first, then chats that finished a turn that you have not read.\n\n**Can I answer an agent's options with one click?** Yes, with **Option buttons** (on by default): when an answer ends with an \"Options\" list, click a button under it. It sends \"Option N: …\" as your message. On a question card of the agent, press 1–9.\n\n**Can I send the agent's approval sentence without typing it?** Yes, with **Approve button** (on by default): when the agent needs a written approval, it writes the sentence in an `onay` block. Click **Approve** under the answer: the exact sentence goes as your message, so Auto review sees it from you.\n\n**How do I switch the DeepSeek Harness interface to Turkish, Spanish, Japanese…?** Settings → Composer Plus → **Application language**.\n\n\n\n[5] wzy816/dsh-plugin-cue — dsh-plugin-cue\n# dsh-plugin-cue\n\nEnglish | [中文](#中文)\n\nA DSH Web plugin that plays a short cue when the harness is waiting for you. It\nlistens to the Client's unified Session status and synthesises its sounds with\nWeb Audio, so the bundle ships no audio files.\n\n## Sounds\n\n| Moment | Sound |\n| --- | --- |\n| A top-level Session's agent finishes a turn and goes idle | Soft rising two-note cue (E5 → B5) |\n| An approval, question, or plan review appears and waits for your decision | Brighter three-note alert (A5, A5, D6) |\n\nNotes:\n\n- Only top-level Sessions notify. Subagent Sessions finish constantly and would\n  make the cues meaningless.\n- The first Session status observed after page load is treated as the current\n  state, not news, so reloading the page does not replay a cue for an approval\n  that was already pending. New requests after that do play.\n- Browsers block audio until the page has seen a user gesture. The plugin resumes\n  its AudioContext on the first pointer or key event and holds a cue for up to\n  five seconds while it waits for that gesture.\n- One cue is suppressed if another played within the previous 800 ms, so several\n  Sessions finishing together do not stack.\n\n## Install\n\n```sh\ndsh plugin install /absolute/path/to/dsh-plugin-cue\n```\n\nOr point `plugin_manager` at the package directory and let the profile link it.\n\n## Disable\n\nDisable the `dsh-plugin-cue` row in Settings → Plugins, or remove the bundle from\nthe profile.\n\n## 中文\n\n中文 | [English](#dsh-plugin-cue)\n\n一个 DSH Web 插件：当 harness 在等你的时候播放一声短提示。它监听 Client 中统一的\nSession 状态，并用 Web Audio 合成声音，因此插件包不包含任何音频文件。\n\n\n\n[6] ruazero/dsh-task-chime — dsh-task-chime\n# dsh-task-chime\n\nEnglish | [中文](README.zh.md)\n\nA plugin for **DeepSeek Harness (DSH)** that plays a real **operating-system sound** every time an agent turn finishes — so you can look away from the screen during a long task and still know the moment it is done.\n\nUnlike a browser notification, the sound is produced by the Host process through the system audio device, so it reaches you when the DSH window is minimized, in the background, or on another virtual desktop.\n\n```\nturn ends  ──►  agent/status: idle  ──►  ctx.shell  ──►  🔔 C:\\Windows\\Media\\notify.wav\n```\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Most of my jobs run unattended and I wander off, so I want a short audible cue at the exact moment a turn finishes or the agent stops and waits for me to approve something.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2519
+ },
+ "generation": {
+  "text": "To get an audible cue at the exact moment a turn finishes or the agent stops waiting, you can use plugins that play sounds via the operating system or Web Audio, depending on your preference for browser-based or host-process audio.\n\n**Option 1: Host-process OS sound (works when minimized/backgrounded)**\n*   **Plugin:** `ruazero/dsh-task-chime` [6]\n    *   **Trigger:** Plays a real operating-system sound every time an agent turn finishes (`turn ends` → `agent/status: idle`) [6].\n    *   **Mechanism:** Produced by the Host process through the system audio device, so it works when the DSH window is minimized, in the background, or on another virtual desktop [6].\n    *   **Configuration:** No specific configuration keys listed for enabling/disabling in the provided text, but it is described as playing \"every time\" [6].\n\n**Option 2: Browser-based Web Audio (requires tab/window to be active)**\n*   **Plugin:** `wzy816/dsh-plugin-cue` [5]\n    *   **Trigger:** Plays a short cue when a top-level Session's agent finishes a turn and goes idle, or when an approval/question/plan review appears and waits [5].\n    *   **Mechanism:** Synthesizes sounds",
+  "raw_text": "To get an audible cue at the exact moment a turn finishes or the agent stops waiting, you can use plugins that play sounds via the operating system or Web Audio, depending on your preference for browser-based or host-process audio.\n\n**Option 1: Host-process OS sound (works when minimized/backgrounded)**\n*   **Plugin:** `ruazero/dsh-task-chime` [6]\n    *   **Trigger:** Plays a real operating-system sound every time an agent turn finishes (`turn ends` → `agent/status: idle`) [6].\n    *   **Mechanism:** Produced by the Host process through the system audio device, so it works when the DSH window is minimized, in the background, or on another virtual desktop [6].\n    *   **Configuration:** No specific configuration keys listed for enabling/disabling in the provided text, but it is described as playing \"every time\" [6].\n\n**Option 2: Browser-based Web Audio (requires tab/window to be active)**\n*   **Plugin:** `wzy816/dsh-plugin-cue` [5]\n    *   **Trigger:** Plays a short cue when a top-level Session's agent finishes a turn and goes idle, or when an approval/question/plan review appears and waits [5].\n    *   **Mechanism:** Synthesizes sounds",
+  "thinking": "",
+  "prompt_tokens": 2519,
+  "completion_tokens": 280,
+  "ttft_ms": 1191.49,
+  "generation_ms": 27844.14,
+  "decode_ms": 26652.65,
+  "tokens_per_sec": 10.51,
+  "tokens_per_sec_incl_prefill": 10.06,
+  "finish_reason": "length"
+ },
+ "answer": "To get an audible cue at the exact moment a turn finishes or the agent stops waiting, you can use plugins that play sounds via the operating system or Web Audio, depending on your preference for browser-based or host-process audio.\n\n**Option 1: Host-process OS sound (works when minimized/backgrounded)**\n*   **Plugin:** `ruazero/dsh-task-chime` [6]\n    *   **Trigger:** Plays a real operating-system sound every time an agent turn finishes (`turn ends` → `agent/status: idle`) [6].\n    *   **Mechanism:** Produced by the Host process through the system audio device, so it works when the DSH window is minimized, in the background, or on another virtual desktop [6].\n    *   **Configuration:** No specific configuration keys listed for enabling/disabling in the provided text, but it is described as playing \"every time\" [6].\n\n**Option 2: Browser-based Web Audio (requires tab/window to be active)**\n*   **Plugin:** `wzy816/dsh-plugin-cue` [5]\n    *   **Trigger:** Plays a short cue when a top-level Session's agent finishes a turn and goes idle, or when an approval/question/plan review appears and waits [5].\n    *   **Mechanism:** Synthesizes sounds",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "mkpoli/dsh-finish-sound",
+   "chunk_id": "md_cap512-1164849b4a2b64b9",
+   "heading_path": "dsh-finish-sound",
+   "url": "https://github.com/mkpoli/dsh-finish-sound/blob/HEAD/README.md#dsh-finish-sound",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "DevTarlow/dsh-response-chime",
+   "chunk_id": "md_cap512-2b57eb513063ce8c",
+   "heading_path": "Response Chime",
+   "url": "https://github.com/DevTarlow/dsh-response-chime/blob/82a2781fcecd13328749c849bb586474e4c4dca6/README.md#response-chime",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "hifengzy/dsh-sound-notify",
+   "chunk_id": "md_cap512-446410b3a2f7f1cc",
+   "heading_path": "dsh-sound-notify",
+   "url": "https://github.com/hifengzy/dsh-sound-notify/blob/HEAD/README.md#dsh-sound-notify",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-ee10c601c87b8bda",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "wzy816/dsh-plugin-cue",
+   "chunk_id": "md_cap512-b632fc93fab41e62",
+   "heading_path": "dsh-plugin-cue",
+   "url": "https://github.com/wzy816/dsh-plugin-cue/blob/HEAD/README.md#dsh-plugin-cue",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "ruazero/dsh-task-chime",
+   "chunk_id": "md_cap512-61876c86766698a5",
+   "heading_path": "dsh-task-chime",
+   "url": "https://github.com/ruazero/dsh-task-chime/blob/HEAD/README.md#dsh-task-chime",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 6,
+    "repo": "ruazero/dsh-task-chime",
+    "chunk_id": "md_cap512-61876c86766698a5",
+    "heading_path": "dsh-task-chime",
+    "citation_status": "head_only",
+    "url": "https://github.com/ruazero/dsh-task-chime/blob/HEAD/README.md#dsh-task-chime"
+   },
+   {
+    "number": 5,
+    "repo": "wzy816/dsh-plugin-cue",
+    "chunk_id": "md_cap512-b632fc93fab41e62",
+    "heading_path": "dsh-plugin-cue",
+    "citation_status": "head_only",
+    "url": "https://github.com/wzy816/dsh-plugin-cue/blob/HEAD/README.md#dsh-plugin-cue"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "uncited_claims": [
+   "To get an audible cue at the exact moment a turn finishes or the agent stops waiting, you can use plugins that play sounds via the operating system or Web Audio, depending on your preference for browser-based or host-process audio.",
+   "**Option 1: Host-process OS sound (works when minimized/backgrounded)**",
+   "**Option 2: Browser-based Web Audio (requires tab/window to be active)**",
+   "**Mechanism:** Synthesizes sounds"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 6,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 88.255,
+  "evidence_ms": 62.87,
+  "generation_ms": 27844.14,
+  "ttft_ms": 1191.49,
+  "end_to_end_ms": 27995.27,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:22:11Z",
+   "generation_ms": 27850.09,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:22:11Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:22:11Z"
+ }
+}

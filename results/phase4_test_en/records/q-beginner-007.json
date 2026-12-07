@@ -1,0 +1,524 @@
+{
+ "question_id": "q-beginner-007",
+ "task_type": null,
+ "subtype": null,
+ "question": "I already have the Codex command-line tool installed. Can the assistant read how much plan quota is left and hand a really hard task over to it with the right model?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 86.142,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.228,
+    "encode_ms": 0.0,
+    "search_ms": 8.062
+   },
+   "dense": {
+    "retrieve_ms": 74.531,
+    "encode_ms": 52.326,
+    "search_ms": 22.364
+   },
+   "fusion_ms": 0.551,
+   "evidence_ms": 0.205,
+   "total_ms": 86.023
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "AK-blank/dsh-codex-bridge",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-166b2ecb9b7cad05",
+     "md_cap512-e477e5ac6b6a30f6",
+     "md_cap512-b11a24cbe6bbf1ee"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Xantares330/dsh-codex-consult",
+    "rrf_score": 0.146464646465,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-00d84c0b7600503f",
+     "md_cap512-e92d95f6da66e694",
+     "md_cap512-dc1a67c2fc34dd7f"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "mia-wong1016/dsh-codex-plus",
+    "rrf_score": 0.142857142857,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cc59d1e446c4bc84",
+     "md_cap512-509df0f8d73fe98f",
+     "md_cap512-e68fedebd1f62dc7"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Paprikas/dsh-usage-meter",
+    "rrf_score": 0.135714285714,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-49c9a771bba7e49f",
+     "md_cap512-aa687d40b80c974d"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "chen8923/dsh-task-progress",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-af0de4a28958d198"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "cningan/dsh-startup-check",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9ae69e930a52b6ac"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "xcisxc29/dsh-qq-plugin",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d40718a503a890fd"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "qiuyiwu1989-star/dsh-yingnao",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c5a85476d546d132"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "598934321/dsh-quota-pill",
+    "rrf_score": 0.089048378522,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a54dbab75f03a8c7",
+     "md_cap512-995ec67ec68ff825"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "xiamubumu/dsh-context-reclaim",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8aa0d8a759b159d4"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "AK-blank/dsh-codex-bridge",
+   "chunk_id": "md_cap512-166b2ecb9b7cad05",
+   "heading_path": "dsh-codex-bridge",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/AK-blank/dsh-codex-bridge/blob/a1983e49aed212c87cc82e06bccd1f4e1760c4d2/README.md#dsh-codex-bridge",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a1983e49aed212c87cc82e06bccd1f4e1760c4d2",
+   "readme_sha256": "086406a3282a7cb9c1c1b66160fee0ab3a48ad6f456e0a3e5438d5a871c15357",
+   "readme_path": "README.md",
+   "quote": "# dsh-codex-bridge\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) bundle that lets the agent read the local **Codex CLI** quota and delegate hard tasks to `codex exec` with a model and reasoning effort that fit the current ChatGPT-plan budget.\n\nIt is a host-only DSH plugin: two tools, no browser half, no build step, and no npm dependencies.\n\n> Unofficial community plugin. Not affiliated with or endorsed by OpenAI, Codex, or DeepSeek.\n\n## What it adds\n\n| Tool | What it does | Codex usage |\n|---|---|---|\n| `codex_status` | Reads the 5-hour and weekly ChatGPT-plan windows, reset times, credits, the model ladder, and the quota-aware recommendation. | none |\n| `codex_delegate` | Runs one non-interactive `codex exec` task in a chosen directory and returns the answer, token usage, thread id, and the quota left afterwards. | yes |\n\n`codex_status` talks to `codex app-server` (`account/rateLimits/read`, `model/list`). `codex_delegate` is the only path that spends model usage.\n\n",
+   "full_chars": 1006,
+   "sent_chars": 1006,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Xantares330/dsh-codex-consult",
+   "chunk_id": "md_cap512-00d84c0b7600503f",
+   "heading_path": "dsh-codex-consult",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Xantares330/dsh-codex-consult/blob/HEAD/README.md#dsh-codex-consult",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "0c5318a1b1565b0cbf45b2b87b015ea282bb00b1c6bfae62069916559bfe1a1f",
+   "readme_path": "README.md",
+   "quote": "# dsh-codex-consult\n\n> Bring **OpenAI Codex CLI** into **DeepSeek Harness** as an on-demand consultant.\n\n`dsh-codex-consult` gives every DSH agent three tools:\n\n| Tool | What it does |\n| --- | --- |\n| `codex_consult` | Ask Codex to plan, review or diagnose something — with evidence inlined, the **served** model/effort verified, quota snapshotted before *and* after, and a durable call log. |\n| `codex_quota` | Read the latest Codex quota snapshot (5-hour window + weekly window) **without any API call**. |\n| `codex_calls` | Inspect recent consultant calls: status, model, duration, verification, label. |\n\nThe goal is a **low-friction, auditable second opinion**: DSH agents can consult a\ndifferent family of models for architecture decisions, review of user-facing\nreports, hard debugging and acceptance verdicts — and the transcript proves\nwhich model actually answered.\n\n",
+   "full_chars": 877,
+   "sent_chars": 877,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "mia-wong1016/dsh-codex-plus",
+   "chunk_id": "md_cap512-cc59d1e446c4bc84",
+   "heading_path": "dsh-codex-plus > What it does",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/mia-wong1016/dsh-codex-plus/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "04096970afb82417aea69e18922b68d5b47b615127127a0350f2f403fd570144",
+   "readme_path": "README.md",
+   "quote": "`codex` hands a self-contained task to the local Codex agent and returns its final answer —\nuseful for a second opinion, a fresh-context review, or an independent subtask.\n\n| Tool | Purpose |\n| --- | --- |\n| `codex` | Run a task through `codex exec` and return the answer |\n| `codex_quota` | Read the quota and re-sync the provider route |\n| `codex_models_sync` | Refresh the token and re-register the models now |\n| `codexprobe` | Diagnostics: resolved CLI, Codex home, cached catalog, quota read |\n\n## Requirements\n\n- **Linux and Windows are supported.**\n- A Codex CLI on this machine that is already signed in with a ChatGPT account\n  (`codex login`); its login lives in `<codexHome>/auth.json`.\n- The CLI lookup order is `DSH_CODEX_BIN`, the established Linux locations, PATH,\n  then Windows fallbacks under `%LOCALAPPDATA%\\OpenAI\\Codex\\bin\\<hash>\\codex.exe`\n  and `%APPDATA%\\npm\\codex.cmd|exe`. A real `.exe` is preferred over command shims.\n- The Codex home is `DSH_CODEX_HOME`, else `~/.codex` on both platforms.\n- Node 20 or newer. No Python, no extra npm dependency.\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-codex-plus\n```\n\nThen restart the profile and refresh the page. Switch the conversation's model to\n**Codex (ChatGPT Plus/Pro)** to use the subscription for that session.\n\n",
+   "full_chars": 1298,
+   "sent_chars": 1298,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "Paprikas/dsh-usage-meter",
+   "chunk_id": "md_cap512-49c9a771bba7e49f",
+   "heading_path": "dsh-usage-meter",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Paprikas/dsh-usage-meter/blob/HEAD/README.md#dsh-usage-meter",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9d196e09e2ee1277f72afe8952123fca121253a7719838d65f7c443c2d4ab6d2",
+   "readme_path": "README.md",
+   "quote": "# dsh-usage-meter\n\nPlan and credit meter for DeepSeek Harness: a row in the sidebar foot, under\nyour avatar, carrying your Codex rate-limit windows, your Google Gemini (AI Pro)\nquota, your OpenRouter balance and your DeepSeek wallets — with the full picture\none hover away.\n\nIt answers for the providers whose quota the harness never surfaces:\n\n| Provider | Source | What it shows |\n| --- | --- | --- |\n| **OpenAI Codex** | `GET https://chatgpt.com/backend-api/wham/usage` | both plan windows (5-hour and weekly) as the share left, their reset countdowns, the plan name, the extra limit resets, and any model currently out of quota |\n| **Google Gemini (AI Pro)** | `POST https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuota` | independent remaining quota percentages and reset countdowns for Gemini (Flash & Pro), Argon, and third-party subscription models (Claude & GPT-OSS) |\n| **OpenRouter** | `GET https://openrouter.ai/api/v1/credits` | the prepaid balance out of the total |\n| **DeepSeek** | the harness's own `deepseekAccount` service | the recharge wallet and every granted bonus wallet |\n\nThe harness talks to the Codex backend with the same OAuth grant but only ever\nlearns a quota *failure* from a response — it never asks how much is left. The\nanswer lives behind the Codex backend's own usage endpoint, which this plugin\ncalls with the access token the credentials service already holds.\n\nGoogle quota requests use `antigravity/hub/2.23.0 darwin/arm64`; older client versions hide Argon buckets. Quotas are read from the daily generation backend, never substituted with the production backend's different pools. Each bucket's explicit `remainingFraction` and `resetTime` stay together; absent or invalid Argon data is not guessed from Flash or Claude.\n\n",
+   "full_chars": 1784,
+   "sent_chars": 1784,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "chen8923/dsh-task-progress",
+   "chunk_id": "md_cap512-af0de4a28958d198",
+   "heading_path": "dsh-task-progress > Use > Out of the box",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/chen8923/dsh-task-progress/blob/3e3e67db5b08c3d0432cbdd182b3b45b9de9e502/README.md#out-of-the-box",
+   "citation_status": "pinned_commit",
+   "commit_sha": "3e3e67db5b08c3d0432cbdd182b3b45b9de9e502",
+   "readme_sha256": "6c8649889187783275bc117d8a697fecb4536f5e535491adc317b95cc34bef25",
+   "readme_path": "README.md",
+   "quote": "### Out of the box\n\nInstalling the plugin is enough for the *agent* to know the convention: the host\nhalf contributes a short section to the system prompt, right where the\nbackground-jobs guidance already is, so the model arranges progress reporting for\nlong commands on its own. There is nothing to configure and no `AGENTS.md` edit —\na feature that only works after you edit your own instructions is not one you can\ninstall.\n\nIf you want it stronger, or you run a composition without that prompt seam, the\nsame instruction can live in your workspace `AGENTS.md`:\n\n```markdown\n## Long-running tasks\nFor any command expected to run longer than ~30s, wrap it:\n\n```\nnode \"$env:DSH_PROGRESS_CLI\" run --task <id> -- <your command>\n```\n\nThat announces the task, follows the output, reports a percentage when it can read\none, and writes the ending from the exit code — no script to write, no redirection\nor encoding to get right, and the task id ends up in the command line, which is\nwhat ties the row to the job. Anything it cannot express can still report by hand:\none JSON line per event to `$DSH_PROGRESS_DIR/<task>.jsonl` (see the\ndsh-task-progress protocol), or\n`node \"$env:DSH_PROGRESS_CLI\" emit --task <id> --pct N --msg \"...\"`.\nNever read the progress file back — it is for the human.\n```\n\n### When nothing appears\n\nThe panel draws two kinds of row.\n\nA task a **script** reported arrives with its percentage, its counters and its\nmessages. A background job nobody reported for still shows up: DSH already pushes\na per-session job mirror for its own job list, and that mirror carries the command\nline, how long the job has run and how it ended — so the plugin draws those rows\ninstead of showing nothing. What it will not do is invent detail: with no script\nreporting there is no percentage, and the group's own note says so rather than\nimplying a bar that does not exist.\n\nA job in a session you are not looking at stays invisible, because every surface\nhere is scoped to the session in view.\n\n",
+   "full_chars": 1997,
+   "sent_chars": 1997,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 18,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 18,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1760,
+  "prompt_tokens": 2421,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-9ae69e930a52b6ac",
+   "repo": "cningan/dsh-startup-check",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d40718a503a890fd",
+   "repo": "xcisxc29/dsh-qq-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c5a85476d546d132",
+   "repo": "qiuyiwu1989-star/dsh-yingnao",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a54dbab75f03a8c7",
+   "repo": "598934321/dsh-quota-pill",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8aa0d8a759b159d4",
+   "repo": "xiamubumu/dsh-context-reclaim",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e477e5ac6b6a30f6",
+   "repo": "AK-blank/dsh-codex-bridge",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e92d95f6da66e694",
+   "repo": "Xantares330/dsh-codex-consult",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] AK-blank/dsh-codex-bridge — dsh-codex-bridge\n# dsh-codex-bridge\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) bundle that lets the agent read the local **Codex CLI** quota and delegate hard tasks to `codex exec` with a model and reasoning effort that fit the current ChatGPT-plan budget.\n\nIt is a host-only DSH plugin: two tools, no browser half, no build step, and no npm dependencies.\n\n> Unofficial community plugin. Not affiliated with or endorsed by OpenAI, Codex, or DeepSeek.\n\n## What it adds\n\n| Tool | What it does | Codex usage |\n|---|---|---|\n| `codex_status` | Reads the 5-hour and weekly ChatGPT-plan windows, reset times, credits, the model ladder, and the quota-aware recommendation. | none |\n| `codex_delegate` | Runs one non-interactive `codex exec` task in a chosen directory and returns the answer, token usage, thread id, and the quota left afterwards. | yes |\n\n`codex_status` talks to `codex app-server` (`account/rateLimits/read`, `model/list`). `codex_delegate` is the only path that spends model usage.\n\n\n\n[2] Xantares330/dsh-codex-consult — dsh-codex-consult\n# dsh-codex-consult\n\n> Bring **OpenAI Codex CLI** into **DeepSeek Harness** as an on-demand consultant.\n\n`dsh-codex-consult` gives every DSH agent three tools:\n\n| Tool | What it does |\n| --- | --- |\n| `codex_consult` | Ask Codex to plan, review or diagnose something — with evidence inlined, the **served** model/effort verified, quota snapshotted before *and* after, and a durable call log. |\n| `codex_quota` | Read the latest Codex quota snapshot (5-hour window + weekly window) **without any API call**. |\n| `codex_calls` | Inspect recent consultant calls: status, model, duration, verification, label. |\n\nThe goal is a **low-friction, auditable second opinion**: DSH agents can consult a\ndifferent family of models for architecture decisions, review of user-facing\nreports, hard debugging and acceptance verdicts — and the transcript proves\nwhich model actually answered.\n\n\n\n[3] mia-wong1016/dsh-codex-plus — dsh-codex-plus > What it does\n`codex` hands a self-contained task to the local Codex agent and returns its final answer —\nuseful for a second opinion, a fresh-context review, or an independent subtask.\n\n| Tool | Purpose |\n| --- | --- |\n| `codex` | Run a task through `codex exec` and return the answer |\n| `codex_quota` | Read the quota and re-sync the provider route |\n| `codex_models_sync` | Refresh the token and re-register the models now |\n| `codexprobe` | Diagnostics: resolved CLI, Codex home, cached catalog, quota read |\n\n## Requirements\n\n- **Linux and Windows are supported.**\n- A Codex CLI on this machine that is already signed in with a ChatGPT account\n  (`codex login`); its login lives in `<codexHome>/auth.json`.\n- The CLI lookup order is `DSH_CODEX_BIN`, the established Linux locations, PATH,\n  then Windows fallbacks under `%LOCALAPPDATA%\\OpenAI\\Codex\\bin\\<hash>\\codex.exe`\n  and `%APPDATA%\\npm\\codex.cmd|exe`. A real `.exe` is preferred over command shims.\n- The Codex home is `DSH_CODEX_HOME`, else `~/.codex` on both platforms.\n- Node 20 or newer. No Python, no extra npm dependency.\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-codex-plus\n```\n\nThen restart the profile and refresh the page. Switch the conversation's model to\n**Codex (ChatGPT Plus/Pro)** to use the subscription for that session.\n\n\n\n[4] Paprikas/dsh-usage-meter — dsh-usage-meter\n# dsh-usage-meter\n\nPlan and credit meter for DeepSeek Harness: a row in the sidebar foot, under\nyour avatar, carrying your Codex rate-limit windows, your Google Gemini (AI Pro)\nquota, your OpenRouter balance and your DeepSeek wallets — with the full picture\none hover away.\n\nIt answers for the providers whose quota the harness never surfaces:\n\n| Provider | Source | What it shows |\n| --- | --- | --- |\n| **OpenAI Codex** | `GET https://chatgpt.com/backend-api/wham/usage` | both plan windows (5-hour and weekly) as the share left, their reset countdowns, the plan name, the extra limit resets, and any model currently out of quota |\n| **Google Gemini (AI Pro)** | `POST https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuota` | independent remaining quota percentages and reset countdowns for Gemini (Flash & Pro), Argon, and third-party subscription models (Claude & GPT-OSS) |\n| **OpenRouter** | `GET https://openrouter.ai/api/v1/credits` | the prepaid balance out of the total |\n| **DeepSeek** | the harness's own `deepseekAccount` service | the recharge wallet and every granted bonus wallet |\n\nThe harness talks to the Codex backend with the same OAuth grant but only ever\nlearns a quota *failure* from a response — it never asks how much is left. The\nanswer lives behind the Codex backend's own usage endpoint, which this plugin\ncalls with the access token the credentials service already holds.\n\nGoogle quota requests use `antigravity/hub/2.23.0 darwin/arm64`; older client versions hide Argon buckets. Quotas are read from the daily generation backend, never substituted with the production backend's different pools. Each bucket's explicit `remainingFraction` and `resetTime` stay together; absent or invalid Argon data is not guessed from Flash or Claude.\n\n\n\n[5] chen8923/dsh-task-progress — dsh-task-progress > Use > Out of the box\n### Out of the box\n\nInstalling the plugin is enough for the *agent* to know the convention: the host\nhalf contributes a short section to the system prompt, right where the\nbackground-jobs guidance already is, so the model arranges progress reporting for\nlong commands on its own. There is nothing to configure and no `AGENTS.md` edit —\na feature that only works after you edit your own instructions is not one you can\ninstall.\n\nIf you want it stronger, or you run a composition without that prompt seam, the\nsame instruction can live in your workspace `AGENTS.md`:\n\n```markdown\n## Long-running tasks\nFor any command expected to run longer than ~30s, wrap it:\n\n```\nnode \"$env:DSH_PROGRESS_CLI\" run --task <id> -- <your command>\n```\n\nThat announces the task, follows the output, reports a percentage when it can read\none, and writes the ending from the exit code — no script to write, no redirection\nor encoding to get right, and the task id ends up in the command line, which is\nwhat ties the row to the job. Anything it cannot express can still report by hand:\none JSON line per event to `$DSH_PROGRESS_DIR/<task>.jsonl` (see the\ndsh-task-progress protocol), or\n`node \"$env:DSH_PROGRESS_CLI\" emit --task <id> --pct N --msg \"...\"`.\nNever read the progress file back — it is for the human.\n```\n\n### When nothing appears\n\nThe panel draws two kinds of row.\n\nA task a **script** reported arrives with its percentage, its counters and its\nmessages. A background job nobody reported for still shows up: DSH already pushes\na per-session job mirror for its own job list, and that mirror carries the command\nline, how long the job has run and how it ended — so the plugin draws those rows\ninstead of showing nothing. What it will not do is invent detail: with no script\nreporting there is no percentage, and the group's own note says so rather than\nimplying a bar that does not exist.\n\nA job in a session you are not looking at stays invisible, because every surface\nhere is scoped to the session in view.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I already have the Codex command-line tool installed. Can the assistant read how much plan quota is left and hand a really hard task over to it with the right model?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2421
+ },
+ "generation": {
+  "text": "Yes, the assistant can read the remaining plan quota and delegate hard tasks to Codex using specific plugins, though the exact behavior depends on which plugin is installed:\n\n*   **dsh-codex-bridge** ([1]): This is a host-only plugin that provides two tools. The `codex_status` tool reads the 5-hour and weekly ChatGPT-plan windows, reset times, credits, the model ladder, and quota-aware recommendations. The `codex_delegate` tool runs one non-interactive `codex exec` task in a chosen directory and returns the answer, token usage, thread id, and the quota left afterwards. It fits the current ChatGPT-plan budget.\n*   **dsh-codex-consult** ([2]): This plugin provides a `codex_consult` tool that asks Codex to plan, review, or diagnose something. It verifies the served model/effort and snaps the quota before and after the call. It also includes a `codex_quota` tool to read the latest Codex quota snapshot (5-hour window + weekly window) without any API call.\n*   **dsh-codex-plus** ([3]): This plugin provides a `codex` tool that runs a task through `codex exec` and returns the final answer. It also includes a `codex_quota` tool to read",
+  "raw_text": "Yes, the assistant can read the remaining plan quota and delegate hard tasks to Codex using specific plugins, though the exact behavior depends on which plugin is installed:\n\n*   **dsh-codex-bridge** ([1]): This is a host-only plugin that provides two tools. The `codex_status` tool reads the 5-hour and weekly ChatGPT-plan windows, reset times, credits, the model ladder, and quota-aware recommendations. The `codex_delegate` tool runs one non-interactive `codex exec` task in a chosen directory and returns the answer, token usage, thread id, and the quota left afterwards. It fits the current ChatGPT-plan budget.\n*   **dsh-codex-consult** ([2]): This plugin provides a `codex_consult` tool that asks Codex to plan, review, or diagnose something. It verifies the served model/effort and snaps the quota before and after the call. It also includes a `codex_quota` tool to read the latest Codex quota snapshot (5-hour window + weekly window) without any API call.\n*   **dsh-codex-plus** ([3]): This plugin provides a `codex` tool that runs a task through `codex exec` and returns the final answer. It also includes a `codex_quota` tool to read",
+  "thinking": "",
+  "prompt_tokens": 2421,
+  "completion_tokens": 280,
+  "ttft_ms": 1061.82,
+  "generation_ms": 21245.19,
+  "decode_ms": 20183.37,
+  "tokens_per_sec": 13.87,
+  "tokens_per_sec_incl_prefill": 13.18,
+  "finish_reason": "length"
+ },
+ "answer": "Yes, the assistant can read the remaining plan quota and delegate hard tasks to Codex using specific plugins, though the exact behavior depends on which plugin is installed:\n\n*   **dsh-codex-bridge** ([1]): This is a host-only plugin that provides two tools. The `codex_status` tool reads the 5-hour and weekly ChatGPT-plan windows, reset times, credits, the model ladder, and quota-aware recommendations. The `codex_delegate` tool runs one non-interactive `codex exec` task in a chosen directory and returns the answer, token usage, thread id, and the quota left afterwards. It fits the current ChatGPT-plan budget.\n*   **dsh-codex-consult** ([2]): This plugin provides a `codex_consult` tool that asks Codex to plan, review, or diagnose something. It verifies the served model/effort and snaps the quota before and after the call. It also includes a `codex_quota` tool to read the latest Codex quota snapshot (5-hour window + weekly window) without any API call.\n*   **dsh-codex-plus** ([3]): This plugin provides a `codex` tool that runs a task through `codex exec` and returns the final answer. It also includes a `codex_quota` tool to read",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "AK-blank/dsh-codex-bridge",
+   "chunk_id": "md_cap512-166b2ecb9b7cad05",
+   "heading_path": "dsh-codex-bridge",
+   "url": "https://github.com/AK-blank/dsh-codex-bridge/blob/a1983e49aed212c87cc82e06bccd1f4e1760c4d2/README.md#dsh-codex-bridge",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "Xantares330/dsh-codex-consult",
+   "chunk_id": "md_cap512-00d84c0b7600503f",
+   "heading_path": "dsh-codex-consult",
+   "url": "https://github.com/Xantares330/dsh-codex-consult/blob/HEAD/README.md#dsh-codex-consult",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "mia-wong1016/dsh-codex-plus",
+   "chunk_id": "md_cap512-cc59d1e446c4bc84",
+   "heading_path": "dsh-codex-plus > What it does",
+   "url": "https://github.com/mia-wong1016/dsh-codex-plus/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "Paprikas/dsh-usage-meter",
+   "chunk_id": "md_cap512-49c9a771bba7e49f",
+   "heading_path": "dsh-usage-meter",
+   "url": "https://github.com/Paprikas/dsh-usage-meter/blob/HEAD/README.md#dsh-usage-meter",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "chen8923/dsh-task-progress",
+   "chunk_id": "md_cap512-af0de4a28958d198",
+   "heading_path": "dsh-task-progress > Use > Out of the box",
+   "url": "https://github.com/chen8923/dsh-task-progress/blob/3e3e67db5b08c3d0432cbdd182b3b45b9de9e502/README.md#out-of-the-box",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "AK-blank/dsh-codex-bridge",
+    "chunk_id": "md_cap512-166b2ecb9b7cad05",
+    "heading_path": "dsh-codex-bridge",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/AK-blank/dsh-codex-bridge/blob/a1983e49aed212c87cc82e06bccd1f4e1760c4d2/README.md#dsh-codex-bridge"
+   },
+   {
+    "number": 2,
+    "repo": "Xantares330/dsh-codex-consult",
+    "chunk_id": "md_cap512-00d84c0b7600503f",
+    "heading_path": "dsh-codex-consult",
+    "citation_status": "head_only",
+    "url": "https://github.com/Xantares330/dsh-codex-consult/blob/HEAD/README.md#dsh-codex-consult"
+   },
+   {
+    "number": 3,
+    "repo": "mia-wong1016/dsh-codex-plus",
+    "chunk_id": "md_cap512-cc59d1e446c4bc84",
+    "heading_path": "dsh-codex-plus > What it does",
+    "citation_status": "head_only",
+    "url": "https://github.com/mia-wong1016/dsh-codex-plus/blob/HEAD/README.md#what-it-does"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "Yes, the assistant can read the remaining plan quota and delegate hard tasks to Codex using specific plugins, though the exact behavior depends on which plugin is installed:",
+   "The `codex_status` tool reads the 5-hour and weekly ChatGPT-plan windows, reset times, credits, the model ladder, and quota-aware recommendations.",
+   "The `codex_delegate` tool runs one non-interactive `codex exec` task in a chosen directory and returns the answer, token usage, thread id, and the quota left afterwards.",
+   "It fits the current ChatGPT-plan budget.",
+   "It verifies the served model/effort and snaps the quota before and after the call.",
+   "It also includes a `codex_quota` tool to read the latest Codex quota snapshot (5-hour window + weekly window) without any API call.",
+   "It also includes a `codex_quota` tool to read"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 86.142,
+  "evidence_ms": 58.88,
+  "generation_ms": 21245.19,
+  "ttft_ms": 1061.82,
+  "end_to_end_ms": 21390.21,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:17:05Z",
+   "generation_ms": 21251.29,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:17:05Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:17:05Z"
+ }
+}

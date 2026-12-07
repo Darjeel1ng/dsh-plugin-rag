@@ -1,0 +1,151 @@
+{
+  "bench_version": "phase3b-hybrid-latency/v1",
+  "generated_at": "2026-12-06T01:10:24Z",
+  "hardware": {
+    "torch": "2.13.0+cu130",
+    "torch_cuda_build": "13.0",
+    "cuda_available": true,
+    "torch_path": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.deps\\torch_cu130\\torch\\__init__.py",
+    "device_name": "NVIDIA GeForce RTX 5070",
+    "capability": "12.0",
+    "total_memory_gb": 12.79,
+    "multi_processor_count": 48
+  },
+  "cpu_cores": 16,
+  "config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "timing_source": "time.perf_counter, per-query wall clock",
+  "process_isolated": true,
+  "mode": "parallel",
+  "result": {
+    "mode": "parallel",
+    "passes": 3,
+    "queries_per_pass": 171,
+    "cold": {
+      "prepare_seconds": 9.52,
+      "first_query_ms": 15456.14,
+      "note": "prepare = BM25 index + dense index + model load; first query includes CUDA context and kernel warm-up"
+    },
+    "warm_total": {
+      "n": 513,
+      "mean_ms": 66.969,
+      "p50_ms": 66.744,
+      "p90_ms": 68.839,
+      "p95_ms": 69.648,
+      "p99_ms": 71.689,
+      "max_ms": 79.574,
+      "min_ms": 63.402
+    },
+    "warm_stages": {
+      "bm25_encode_ms": {
+        "n": 513,
+        "mean_ms": 0.0,
+        "p50_ms": 0.0,
+        "p90_ms": 0.0,
+        "p95_ms": 0.0,
+        "p99_ms": 0.0,
+        "max_ms": 0.0,
+        "min_ms": 0.0
+      },
+      "bm25_search_ms": {
+        "n": 513,
+        "mean_ms": 11.317,
+        "p50_ms": 11.001,
+        "p90_ms": 14.002,
+        "p95_ms": 15.001,
+        "p99_ms": 16.002,
+        "max_ms": 18.002,
+        "min_ms": 5.001
+      },
+      "dense_encode_ms": {
+        "n": 513,
+        "mean_ms": 45.725,
+        "p50_ms": 45.754,
+        "p90_ms": 47.526,
+        "p95_ms": 48.003,
+        "p99_ms": 50.002,
+        "max_ms": 58.002,
+        "min_ms": 42.0
+      },
+      "dense_search_ms": {
+        "n": 513,
+        "mean_ms": 19.701,
+        "p50_ms": 19.997,
+        "p90_ms": 20.001,
+        "p95_ms": 20.996,
+        "p99_ms": 21.0,
+        "max_ms": 21.005,
+        "min_ms": 18.984
+      },
+      "evidence_ms": {
+        "n": 513,
+        "mean_ms": 0.212,
+        "p50_ms": 0.207,
+        "p90_ms": 0.254,
+        "p95_ms": 0.268,
+        "p99_ms": 0.321,
+        "max_ms": 0.396,
+        "min_ms": 0.091
+      },
+      "fusion_ms": {
+        "n": 513,
+        "mean_ms": 0.403,
+        "p50_ms": 0.385,
+        "p90_ms": 0.472,
+        "p95_ms": 0.502,
+        "p99_ms": 0.556,
+        "max_ms": 0.709,
+        "min_ms": 0.316
+      },
+      "retrieval_wall_ms": {
+        "n": 513,
+        "mean_ms": 66.353,
+        "p50_ms": 66.124,
+        "p90_ms": 68.258,
+        "p95_ms": 69.0,
+        "p99_ms": 71.093,
+        "max_ms": 78.851,
+        "min_ms": 62.765
+      },
+      "total_ms": {
+        "n": 513,
+        "mean_ms": 66.969,
+        "p50_ms": 66.744,
+        "p90_ms": 68.839,
+        "p95_ms": 69.648,
+        "p99_ms": 71.689,
+        "max_ms": 79.574,
+        "min_ms": 63.402
+      }
+    },
+    "peak_ram_mb": 3615.6,
+    "gpu": {
+      "peak_allocated_mb": 1240.5,
+      "peak_reserved_mb": 1264.6
+    },
+    "selection": {
+      "weights": {
+        "bm25": 1.5,
+        "dense": 1.0
+      },
+      "rrf_k": 10,
+      "label": "bm25_x1.5",
+      "source": "HYBRID_SELECTION.json"
+    },
+    "weights": {
+      "bm25": 1.5,
+      "dense": 1.0
+    },
+    "rrf_k": 10
+  },
+  "cached_fusion": {
+    "what": "RRF fusion + evidence selection only (rankings already cached)",
+    "n": 171,
+    "mean_ms": 0.467,
+    "p50_ms": 0.457,
+    "p90_ms": 0.519,
+    "p95_ms": 0.545,
+    "p99_ms": 0.743,
+    "max_ms": 0.855,
+    "min_ms": 0.337
+  }
+}

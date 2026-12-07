@@ -1,0 +1,211 @@
+{
+  "stage": "bm25",
+  "queries": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\data\\eval\\eval_dev.jsonl",
+  "queries_sha256": "20f53ba0843744663cdc9b1b696a327fc3983cd749a8bc4e847395354803debc",
+  "runs": [
+    {
+      "config": "md_cap512",
+      "agg": "max",
+      "k1": 2.0,
+      "b": 0.75,
+      "n": 171,
+      "overall": {
+        "recall@1": 0.6267,
+        "recall@5": 0.8232,
+        "recall@10": 0.8709,
+        "ndcg@5": 0.7876,
+        "ndcg@10": 0.8058,
+        "mrr": 0.8169
+      },
+      "by_task_type": {
+        "documentation_qa": {
+          "recall@1": 0.8158,
+          "recall@5": 0.9474,
+          "recall@10": 0.9605,
+          "ndcg@5": 0.8924,
+          "ndcg@10": 0.8971,
+          "mrr": 0.8768
+        },
+        "plugin_discovery": {
+          "recall@1": 0.4755,
+          "recall@5": 0.7238,
+          "recall@10": 0.7993,
+          "ndcg@5": 0.7038,
+          "ndcg@10": 0.7328,
+          "mrr": 0.769
+        }
+      },
+      "evidence": {
+        "evidence_hit@10": 0.6023,
+        "evidence_hit@20": 0.6491
+      },
+      "result_file": "results\\dev\\md_cap512__max__k2.0_b0.75.json"
+    },
+    {
+      "config": "md_cap512",
+      "agg": "max",
+      "k1": 1.5,
+      "b": 0.75,
+      "n": 171,
+      "overall": {
+        "recall@1": 0.6243,
+        "recall@5": 0.818,
+        "recall@10": 0.8697,
+        "ndcg@5": 0.7844,
+        "ndcg@10": 0.8043,
+        "mrr": 0.8116
+      },
+      "by_task_type": {
+        "documentation_qa": {
+          "recall@1": 0.8158,
+          "recall@5": 0.9211,
+          "recall@10": 0.9605,
+          "ndcg@5": 0.8773,
+          "ndcg@10": 0.891,
+          "mrr": 0.8694
+        },
+        "plugin_discovery": {
+          "recall@1": 0.4711,
+          "recall@5": 0.7356,
+          "recall@10": 0.797,
+          "ndcg@5": 0.7102,
+          "ndcg@10": 0.735,
+          "mrr": 0.7654
+        }
+      },
+      "evidence": {
+        "evidence_hit@10": 0.6082,
+        "evidence_hit@20": 0.6374
+      },
+      "result_file": "results\\dev\\md_cap512__max__k1.5_b0.75.json"
+    },
+    {
+      "config": "md_cap512",
+      "agg": "max",
+      "k1": 1.2,
+      "b": 0.75,
+      "n": 171,
+      "overall": {
+        "recall@1": 0.6184,
+        "recall@5": 0.8048,
+        "recall@10": 0.8697,
+        "ndcg@5": 0.7757,
+        "ndcg@10": 0.8004,
+        "mrr": 0.8059
+      },
+      "by_task_type": {
+        "documentation_qa": {
+          "recall@1": 0.8026,
+          "recall@5": 0.8947,
+          "recall@10": 0.9605,
+          "ndcg@5": 0.859,
+          "ndcg@10": 0.8813,
+          "mrr": 0.8569
+        },
+        "plugin_discovery": {
+          "recall@1": 0.4711,
+          "recall@5": 0.7329,
+          "recall@10": 0.797,
+          "ndcg@5": 0.709,
+          "ndcg@10": 0.7358,
+          "mrr": 0.765
+        }
+      },
+      "evidence": {
+        "evidence_hit@10": 0.6082,
+        "evidence_hit@20": 0.6374
+      },
+      "result_file": "results\\dev\\md_cap512__max__k1.2_b0.75.json"
+    },
+    {
+      "config": "md_cap512",
+      "agg": "max",
+      "k1": 1.5,
+      "b": 0.5,
+      "n": 171,
+      "overall": {
+        "recall@1": 0.6272,
+        "recall@5": 0.7992,
+        "recall@10": 0.8477,
+        "ndcg@5": 0.7701,
+        "ndcg@10": 0.7898,
+        "mrr": 0.8088
+      },
+      "by_task_type": {
+        "documentation_qa": {
+          "recall@1": 0.8158,
+          "recall@5": 0.9211,
+          "recall@10": 0.9342,
+          "ndcg@5": 0.872,
+          "ndcg@10": 0.8767,
+          "mrr": 0.8601
+        },
+        "plugin_discovery": {
+          "recall@1": 0.4763,
+          "recall@5": 0.7018,
+          "recall@10": 0.7785,
+          "ndcg@5": 0.6886,
+          "ndcg@10": 0.7204,
+          "mrr": 0.7677
+        }
+      },
+      "evidence": {
+        "evidence_hit@10": 0.6082,
+        "evidence_hit@20": 0.6316
+      },
+      "result_file": "results\\dev\\md_cap512__max__k1.5_b0.5.json"
+    },
+    {
+      "config": "md_cap512",
+      "agg": "max",
+      "k1": 0.9,
+      "b": 0.5,
+      "n": 171,
+      "overall": {
+        "recall@1": 0.6033,
+        "recall@5": 0.7885,
+        "recall@10": 0.8437,
+        "ndcg@5": 0.752,
+        "ndcg@10": 0.7748,
+        "mrr": 0.7866
+      },
+      "by_task_type": {
+        "documentation_qa": {
+          "recall@1": 0.7895,
+          "recall@5": 0.8947,
+          "recall@10": 0.9211,
+          "ndcg@5": 0.8443,
+          "ndcg@10": 0.8531,
+          "mrr": 0.8341
+        },
+        "plugin_discovery": {
+          "recall@1": 0.4544,
+          "recall@5": 0.7035,
+          "recall@10": 0.7818,
+          "ndcg@5": 0.6781,
+          "ndcg@10": 0.7122,
+          "mrr": 0.7486
+        }
+      },
+      "evidence": {
+        "evidence_hit@10": 0.6082,
+        "evidence_hit@20": 0.6374
+      },
+      "result_file": "results\\dev\\md_cap512__max__k0.9_b0.5.json"
+    }
+  ],
+  "best": {
+    "config": "md_cap512",
+    "agg": "max",
+    "k1": 2.0,
+    "b": 0.75,
+    "overall": {
+      "recall@1": 0.6267,
+      "recall@5": 0.8232,
+      "recall@10": 0.8709,
+      "ndcg@5": 0.7876,
+      "ndcg@10": 0.8058,
+      "mrr": 0.8169
+    }
+  }
+}

@@ -1,0 +1,549 @@
+{
+ "question_id": "q-security_privacy-018",
+ "task_type": null,
+ "subtype": null,
+ "question": "I'm after the bundle whose budget policy is created in one call with `scope: 'tree'`, `enforcement: 'hard'`, `tokenLimit` and `wallTimeMs`.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 97.21,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.828,
+    "encode_ms": 0.0,
+    "search_ms": 8.068
+   },
+   "dense": {
+    "retrieve_ms": 86.398,
+    "encode_ms": 65.373,
+    "search_ms": 21.294
+   },
+   "fusion_ms": 0.403,
+   "evidence_ms": 0.184,
+   "total_ms": 97.123
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "vibeinging/dsh-agent-budget",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6e2773602fa8268b",
+     "md_cap512-01086b39176b7480",
+     "md_cap512-14da588af9c94719"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "winter-street/dsh-plugin-agent-budget",
+    "rrf_score": 0.201923076923,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-acdcd6a242bb1827",
+     "md_cap512-f55a8baf6c7a8751",
+     "md_cap512-65f2e9558b1960c4"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "argszero/cordis-plugin-tool-deadline-guard",
+    "rrf_score": 0.155555555556,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-20b4be4221d80f85",
+     "md_cap512-cadcddd254df1398",
+     "md_cap512-a10d98f5488210b9"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "173787247/dsh-tool-budget",
+    "rrf_score": 0.14375,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2879e869b46bbf05",
+     "md_cap512-f9c16fdcc2433358"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "PerryLink/dsh-budget",
+    "rrf_score": 0.123333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9c8f2f903afbb69e",
+     "md_cap512-96cb4cbabea9f9d5",
+     "md_cap512-80df413b366ed38e"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "GooDAnDReaDY/dsh-key-rotation",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4878408c4eda71fd",
+     "md_cap512-57a7eb6872ca31bc"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "longnb47/dsh-agent-gateway",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2b438e195a1f1122"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Andromder/dsh-task-budget",
+    "rrf_score": 0.106770833333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3c2f996b8bf457b8",
+     "md_cap512-6166c0bf17b19d2d",
+     "md_cap512-76d16eec7955f647"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Nunchakus888/dsh-turn-budget",
+    "rrf_score": 0.098461538462,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a1968a7f21cd6c2f",
+     "md_cap512-9a55f1ffb78dfd78"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "troytse/dsh-plugin-subagent-roles",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c6b5b5039f1080c3",
+     "md_cap512-ae468fea1eec18a1",
+     "md_cap512-cf81fcd6c66c1702"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "vibeinging/dsh-agent-budget",
+   "chunk_id": "md_cap512-6e2773602fa8268b",
+   "heading_path": "@deepseek-ai/dsh-agent-budget > Service API",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/vibeinging/dsh-agent-budget/blob/HEAD/README.md#service-api",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1abc833fb97fe89bbd26cd7b864082f47588ac3759a57fe698594cde7ef0fc8a",
+   "readme_path": "README.md",
+   "quote": "## Service API\n\n`ctx.agentBudget` exposes the policy service. Ordinary integrations create and inspect accounts; integrations that own provider attempts use the explicit lifecycle methods.\n\n```ts ignore-check\nconst view = await ctx.agentBudget.create(agent, {\n  scope: 'tree',\n  enforcement: 'hard',\n  tokenLimit: 200_000,\n  wallTimeMs: 30 * 60_000,\n})\n\nctx.agentBudget.get(agent)\n\nconst reservation = await ctx.agentBudget.reserve({\n  sessionId: agent.id,\n  provider: 'deepseek-official',\n  model: 'deepseek-v4-flash',\n  purpose: 'conversation',\n  estimatedInputTokens: 12_000,\n  maxOutputTokens: 8_000,\n})\n\nawait ctx.agentBudget.increase(agent, {\n  additionalTokens: 1_000_000,\n  additionalWallTimeMs: 15 * 60_000,\n})\n```\n\nAn account cannot be replaced or reset. Only its exact root Agent can increase its Token limit or extend its deadline. Additional capacity can restore exhausted or expired admission, but it never clears uncertain usage. `markDispatched()`, `settle()`, `release()`, and `markUncertain()` are idempotent for an attempt that is no longer present, allowing cleanup paths to converge without double charging.\n\n",
+   "full_chars": 1130,
+   "sent_chars": 1130,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "winter-street/dsh-plugin-agent-budget",
+   "chunk_id": "md_cap512-acdcd6a242bb1827",
+   "heading_path": "dsh-plugin-agent-budget > Install",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/winter-street/dsh-plugin-agent-budget/blob/HEAD/README.md#install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ffccb49d8c29c1182d596e62f88d8f73e8221be9078baac28cee0ab093c2ede6",
+   "readme_path": "README.md",
+   "quote": "## Install\n\n> The package is not published to npm yet. The commands below assume the\n> package is available in your profile workspace (for example via a local\n> checkout with `dsh plugin --profile <name> add -w .`, or from a GitHub\n> bundle once this repository is public).\n\nInstall as a bundle into a profile (recommended after publishing):\n\n```bash\ndsh plugin --profile <name> add dsh-plugin-agent-budget\n```\n\nOr install directly with npm/pnpm:\n\n```bash\npnpm add dsh-plugin-agent-budget\n```\n\nFor git installs, the package builds during install via its `prepare` script.\npnpm ≥10 blocks build scripts for git dependencies by default, so the first\n`add` fails; add the exact package key pnpm printed to the profile's\n`pnpm-workspace.yaml` and re-run:\n\n```yaml\nallowBuilds:\n  dsh-plugin-agent-budget: true\n```\n\nThe package declares `dsh.bundle`, so `dsh plugin` adds it to the profile's\n`dsh.profile.bundles` automatically and `--dump-config` shows the\n`# == dsh-plugin-agent-budget` layer. The layer is provided by the root\n`cordis.patch.yml`:\n\n```yaml\n- insert:\n    - id: agent-budget\n      name: dsh-plugin-agent-budget\n      config:\n        maxTokens: 200000\n        missingUsage: exhaust\n        scope: tree\n```\n\n`maxTokens` is required and must be a positive safe integer. `missingUsage`\ndefaults to `exhaust`; set it to `ignore` only when a provider intentionally\nomits usage and you accept incomplete enforcement. `scope` defaults to `tree`;\nset it to `session` for one independent budget per session. `storageDir` is\noptional and defaults to `~/.dsh/agent-budget/`.\n\n",
+   "full_chars": 1575,
+   "sent_chars": 1575,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "argszero/cordis-plugin-tool-deadline-guard",
+   "chunk_id": "md_cap512-20b4be4221d80f85",
+   "heading_path": "@argszero/cordis-plugin-tool-deadline-guard > Honest limits",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/argszero/cordis-plugin-tool-deadline-guard/blob/2ba9b629ffc3c3507058efe185d80e58bb21a42b/README.md#honest-limits",
+   "citation_status": "pinned_commit",
+   "commit_sha": "2ba9b629ffc3c3507058efe185d80e58bb21a42b",
+   "readme_sha256": "4454b1f325f7051f11a0cb0920ecff5861afc249a515c9bdae17a70ce9b1064f",
+   "readme_path": "README.md",
+   "quote": "**`onExpiry: 'replace'` buys a usable turn with a weaker guarantee.** The wrapper\nreturns the deadline failure as soon as its timer fires and lets the call keep\nrunning, unobserved. It does **not** leave an orphan `tool/call` in the log —\nthe loop records a `tool/result` for the call it dispatched, ours\n(`packages/core/agent-loop/src/tool-calls.ts:282`), so the transcript stays\nbalanced and the next request is accepted; the abandoned call's rejection is\ncaptured into a value, so it cannot surface as an unhandled rejection in the host\nprocess. What it does do is let a tool's side effects happen **after** the model\nwas told the call failed, so a model that retries may duplicate them. For a tool\nthat never settles, this is the only mode that returns at all.\n\n**`applyTo: 'all'` is for deployments without the core policy.** The base bundle\nmounts `timeout-policy` unconditionally, so on a stock profile `undeclared` is\nthe correct default: two wrappers racing one budget would produce two\ncontradictory codes for one call. `all` exists for a composition that dropped the\npolicy — and for the case where a tool's declared budget is larger than the\ndeployment is willing to wait.\n\nBecause this is the only mode that arms a tool which declared a budget, the\nreplacement message says so: the declared arm names the `timeoutMs` it overrode\nand what became of the call — `abandoned`, still running, under `replace`, or\n`replaced` after it settled late — while the undeclared arm keeps the sentence it\nhas always had, in which \"the tool declares no timeoutMs of its own\" is a fact and\nnot a falsehood. Until `0.2.2` both arms shared the second wording, so `all`\nhanded a model a sentence that denied the declaration of the very tool it was\nreporting.\n\n",
+   "full_chars": 1752,
+   "sent_chars": 1752,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "173787247/dsh-tool-budget",
+   "chunk_id": "md_cap512-2879e869b46bbf05",
+   "heading_path": "dsh-tool-budget",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/173787247/dsh-tool-budget/blob/83c01dcd522ed83b5fdcac47ebb5819cb3b781dd/README.md#dsh-tool-budget",
+   "citation_status": "pinned_commit",
+   "commit_sha": "83c01dcd522ed83b5fdcac47ebb5819cb3b781dd",
+   "readme_sha256": "5464c4ee389ecd6cdc2f53c866388b0f635e1882461639f525be817bc9616cf9",
+   "readme_path": "README.md",
+   "quote": "# dsh-tool-budget\n\nDeepSeek Harness plugin: **hard-stop** tool use after a **per-session** call budget.\n\nPairs with [dsh-repeat-stop](https://github.com/173787247/dsh-repeat-stop). Part of **[dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit)**.\n\n[中文说明 → README.zh.md](./README.zh.md)\n\n## Where it sits\n\nHard-stops tool use after a per-session budget. Identical-call loops are dsh-repeat-stop.\n\n```mermaid\nflowchart LR\n  calls[\"tool calls in one session\"] --> budget[\"dsh-tool-budget\"] --> stop[\"hard stop\"]\n```\n\nSuite diagram and version snapshot: [dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit#how-the-pieces-fit). This plugin is **0.1.2** (daily). Do not copy that matrix into this README.\n\n",
+   "full_chars": 706,
+   "sent_chars": 706,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "PerryLink/dsh-budget",
+   "chunk_id": "md_cap512-9c8f2f903afbb69e",
+   "heading_path": "dsh-budget > Permissions & data",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/PerryLink/dsh-budget/blob/HEAD/README.md#permissions-data",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "e5cc0ad140dbef5ad9aba5a9117b5d0001ea058ad4178ba2c46a67aab1e19990",
+   "readme_path": "README.md",
+   "quote": "## Permissions & data\n\n- **Permissions**: `network:outbound` (the optional alert webhook only), `session:append` (audit events), `native-code:none`.\n- **Data**: everything displayed comes from the session event stream; the only host-side network call is the configured webhook, whose URL is validated at load and credential-stripped before any log. No prompts or payloads ever leave the host.\n- **Session log**: `budget/alert`, `budget/block`, and `budget/degrade` are log-only audit events carrying scope names and USD amounts (microtask-deferred past the session-append reentrancy guard). On harnesses `0.1.2-rc.1` and later they are not written — the fail-closed event vocabulary rejects logs with unregistered event types and offers no external registration surface — so the audit trail degrades to the budget logger and webhook only.\n\n## Security boundaries\n\n- **No fabrication**: a budget block yields a corrective error finish on the `llm/stream` waterfall — the plugin never invents model output.\n- **Frozen loop requests**: loop-built requests arrive frozen; `degrade` therefore names the target model in the corrective message instead of swapping the request. The one request-level rewrite is `degradeThinking`: above `warnRatio` (and before a block) the request is re-dispatched from a shallow copy with `reasoningEffort: 'off'`; the hard block keeps its exact semantics.\n- **Fail loud**: invalid prices, URLs, ratios, regions, and bounds fail the mount.\n- **Honest scope**: runtime edits from the panel are session-scoped; a reload restores the cordis.yml values.\n\n",
+   "full_chars": 1577,
+   "sent_chars": 1577,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 25,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 25,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1724,
+  "prompt_tokens": 2385,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-4878408c4eda71fd",
+   "repo": "GooDAnDReaDY/dsh-key-rotation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2b438e195a1f1122",
+   "repo": "longnb47/dsh-agent-gateway",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3c2f996b8bf457b8",
+   "repo": "Andromder/dsh-task-budget",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a1968a7f21cd6c2f",
+   "repo": "Nunchakus888/dsh-turn-budget",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c6b5b5039f1080c3",
+   "repo": "troytse/dsh-plugin-subagent-roles",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-01086b39176b7480",
+   "repo": "vibeinging/dsh-agent-budget",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f55a8baf6c7a8751",
+   "repo": "winter-street/dsh-plugin-agent-budget",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] vibeinging/dsh-agent-budget — @deepseek-ai/dsh-agent-budget > Service API\n## Service API\n\n`ctx.agentBudget` exposes the policy service. Ordinary integrations create and inspect accounts; integrations that own provider attempts use the explicit lifecycle methods.\n\n```ts ignore-check\nconst view = await ctx.agentBudget.create(agent, {\n  scope: 'tree',\n  enforcement: 'hard',\n  tokenLimit: 200_000,\n  wallTimeMs: 30 * 60_000,\n})\n\nctx.agentBudget.get(agent)\n\nconst reservation = await ctx.agentBudget.reserve({\n  sessionId: agent.id,\n  provider: 'deepseek-official',\n  model: 'deepseek-v4-flash',\n  purpose: 'conversation',\n  estimatedInputTokens: 12_000,\n  maxOutputTokens: 8_000,\n})\n\nawait ctx.agentBudget.increase(agent, {\n  additionalTokens: 1_000_000,\n  additionalWallTimeMs: 15 * 60_000,\n})\n```\n\nAn account cannot be replaced or reset. Only its exact root Agent can increase its Token limit or extend its deadline. Additional capacity can restore exhausted or expired admission, but it never clears uncertain usage. `markDispatched()`, `settle()`, `release()`, and `markUncertain()` are idempotent for an attempt that is no longer present, allowing cleanup paths to converge without double charging.\n\n\n\n[2] winter-street/dsh-plugin-agent-budget — dsh-plugin-agent-budget > Install\n## Install\n\n> The package is not published to npm yet. The commands below assume the\n> package is available in your profile workspace (for example via a local\n> checkout with `dsh plugin --profile <name> add -w .`, or from a GitHub\n> bundle once this repository is public).\n\nInstall as a bundle into a profile (recommended after publishing):\n\n```bash\ndsh plugin --profile <name> add dsh-plugin-agent-budget\n```\n\nOr install directly with npm/pnpm:\n\n```bash\npnpm add dsh-plugin-agent-budget\n```\n\nFor git installs, the package builds during install via its `prepare` script.\npnpm ≥10 blocks build scripts for git dependencies by default, so the first\n`add` fails; add the exact package key pnpm printed to the profile's\n`pnpm-workspace.yaml` and re-run:\n\n```yaml\nallowBuilds:\n  dsh-plugin-agent-budget: true\n```\n\nThe package declares `dsh.bundle`, so `dsh plugin` adds it to the profile's\n`dsh.profile.bundles` automatically and `--dump-config` shows the\n`# == dsh-plugin-agent-budget` layer. The layer is provided by the root\n`cordis.patch.yml`:\n\n```yaml\n- insert:\n    - id: agent-budget\n      name: dsh-plugin-agent-budget\n      config:\n        maxTokens: 200000\n        missingUsage: exhaust\n        scope: tree\n```\n\n`maxTokens` is required and must be a positive safe integer. `missingUsage`\ndefaults to `exhaust`; set it to `ignore` only when a provider intentionally\nomits usage and you accept incomplete enforcement. `scope` defaults to `tree`;\nset it to `session` for one independent budget per session. `storageDir` is\noptional and defaults to `~/.dsh/agent-budget/`.\n\n\n\n[3] argszero/cordis-plugin-tool-deadline-guard — @argszero/cordis-plugin-tool-deadline-guard > Honest limits\n**`onExpiry: 'replace'` buys a usable turn with a weaker guarantee.** The wrapper\nreturns the deadline failure as soon as its timer fires and lets the call keep\nrunning, unobserved. It does **not** leave an orphan `tool/call` in the log —\nthe loop records a `tool/result` for the call it dispatched, ours\n(`packages/core/agent-loop/src/tool-calls.ts:282`), so the transcript stays\nbalanced and the next request is accepted; the abandoned call's rejection is\ncaptured into a value, so it cannot surface as an unhandled rejection in the host\nprocess. What it does do is let a tool's side effects happen **after** the model\nwas told the call failed, so a model that retries may duplicate them. For a tool\nthat never settles, this is the only mode that returns at all.\n\n**`applyTo: 'all'` is for deployments without the core policy.** The base bundle\nmounts `timeout-policy` unconditionally, so on a stock profile `undeclared` is\nthe correct default: two wrappers racing one budget would produce two\ncontradictory codes for one call. `all` exists for a composition that dropped the\npolicy — and for the case where a tool's declared budget is larger than the\ndeployment is willing to wait.\n\nBecause this is the only mode that arms a tool which declared a budget, the\nreplacement message says so: the declared arm names the `timeoutMs` it overrode\nand what became of the call — `abandoned`, still running, under `replace`, or\n`replaced` after it settled late — while the undeclared arm keeps the sentence it\nhas always had, in which \"the tool declares no timeoutMs of its own\" is a fact and\nnot a falsehood. Until `0.2.2` both arms shared the second wording, so `all`\nhanded a model a sentence that denied the declaration of the very tool it was\nreporting.\n\n\n\n[4] 173787247/dsh-tool-budget — dsh-tool-budget\n# dsh-tool-budget\n\nDeepSeek Harness plugin: **hard-stop** tool use after a **per-session** call budget.\n\nPairs with [dsh-repeat-stop](https://github.com/173787247/dsh-repeat-stop). Part of **[dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit)**.\n\n[中文说明 → README.zh.md](./README.zh.md)\n\n## Where it sits\n\nHard-stops tool use after a per-session budget. Identical-call loops are dsh-repeat-stop.\n\n```mermaid\nflowchart LR\n  calls[\"tool calls in one session\"] --> budget[\"dsh-tool-budget\"] --> stop[\"hard stop\"]\n```\n\nSuite diagram and version snapshot: [dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit#how-the-pieces-fit). This plugin is **0.1.2** (daily). Do not copy that matrix into this README.\n\n\n\n[5] PerryLink/dsh-budget — dsh-budget > Permissions & data\n## Permissions & data\n\n- **Permissions**: `network:outbound` (the optional alert webhook only), `session:append` (audit events), `native-code:none`.\n- **Data**: everything displayed comes from the session event stream; the only host-side network call is the configured webhook, whose URL is validated at load and credential-stripped before any log. No prompts or payloads ever leave the host.\n- **Session log**: `budget/alert`, `budget/block`, and `budget/degrade` are log-only audit events carrying scope names and USD amounts (microtask-deferred past the session-append reentrancy guard). On harnesses `0.1.2-rc.1` and later they are not written — the fail-closed event vocabulary rejects logs with unregistered event types and offers no external registration surface — so the audit trail degrades to the budget logger and webhook only.\n\n## Security boundaries\n\n- **No fabrication**: a budget block yields a corrective error finish on the `llm/stream` waterfall — the plugin never invents model output.\n- **Frozen loop requests**: loop-built requests arrive frozen; `degrade` therefore names the target model in the corrective message instead of swapping the request. The one request-level rewrite is `degradeThinking`: above `warnRatio` (and before a block) the request is re-dispatched from a shallow copy with `reasoningEffort: 'off'`; the hard block keeps its exact semantics.\n- **Fail loud**: invalid prices, URLs, ratios, regions, and bounds fail the mount.\n- **Honest scope**: runtime edits from the panel are session-scoped; a reload restores the cordis.yml values.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I'm after the bundle whose budget policy is created in one call with `scope: 'tree'`, `enforcement: 'hard'`, `tokenLimit` and `wallTimeMs`.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2385
+ },
+ "generation": {
+  "text": "The bundle `vibeinging/dsh-agent-budget` creates a budget policy in a single call using `ctx.agentBudget.create`, which accepts `scope: 'tree'`, `enforcement: 'hard'`, `tokenLimit`, and `wallTimeMs` as parameters [1].\n\nIn contrast, `winter-street/dsh-plugin-agent-budget` is a plugin that installs a configuration layer with `maxTokens`, `missingUsage`, and `scope` settings, but it does not provide the `create` method with `enforcement` or `wallTimeMs` options in a single call [2].\n\nThe other repositories (`argszero/cordis-plugin-tool-deadline-guard`, `173787247/dsh-tool-budget`, `PerryLink/dsh-budget`) do not offer a single-call API matching the specified parameters [3][4][5].",
+  "raw_text": "The bundle `vibeinging/dsh-agent-budget` creates a budget policy in a single call using `ctx.agentBudget.create`, which accepts `scope: 'tree'`, `enforcement: 'hard'`, `tokenLimit`, and `wallTimeMs` as parameters [1].\n\nIn contrast, `winter-street/dsh-plugin-agent-budget` is a plugin that installs a configuration layer with `maxTokens`, `missingUsage`, and `scope` settings, but it does not provide the `create` method with `enforcement` or `wallTimeMs` options in a single call [2].\n\nThe other repositories (`argszero/cordis-plugin-tool-deadline-guard`, `173787247/dsh-tool-budget`, `PerryLink/dsh-budget`) do not offer a single-call API matching the specified parameters [3][4][5].",
+  "thinking": "",
+  "prompt_tokens": 2385,
+  "completion_tokens": 183,
+  "ttft_ms": 1176.39,
+  "generation_ms": 19068.23,
+  "decode_ms": 17891.84,
+  "tokens_per_sec": 10.23,
+  "tokens_per_sec_incl_prefill": 9.6,
+  "finish_reason": "stop"
+ },
+ "answer": "The bundle `vibeinging/dsh-agent-budget` creates a budget policy in a single call using `ctx.agentBudget.create`, which accepts `scope: 'tree'`, `enforcement: 'hard'`, `tokenLimit`, and `wallTimeMs` as parameters [1].\n\nIn contrast, `winter-street/dsh-plugin-agent-budget` is a plugin that installs a configuration layer with `maxTokens`, `missingUsage`, and `scope` settings, but it does not provide the `create` method with `enforcement` or `wallTimeMs` options in a single call [2].\n\nThe other repositories (`argszero/cordis-plugin-tool-deadline-guard`, `173787247/dsh-tool-budget`, `PerryLink/dsh-budget`) do not offer a single-call API matching the specified parameters [3][4][5].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "vibeinging/dsh-agent-budget",
+   "chunk_id": "md_cap512-6e2773602fa8268b",
+   "heading_path": "@deepseek-ai/dsh-agent-budget > Service API",
+   "url": "https://github.com/vibeinging/dsh-agent-budget/blob/HEAD/README.md#service-api",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "winter-street/dsh-plugin-agent-budget",
+   "chunk_id": "md_cap512-acdcd6a242bb1827",
+   "heading_path": "dsh-plugin-agent-budget > Install",
+   "url": "https://github.com/winter-street/dsh-plugin-agent-budget/blob/HEAD/README.md#install",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "argszero/cordis-plugin-tool-deadline-guard",
+   "chunk_id": "md_cap512-20b4be4221d80f85",
+   "heading_path": "@argszero/cordis-plugin-tool-deadline-guard > Honest limits",
+   "url": "https://github.com/argszero/cordis-plugin-tool-deadline-guard/blob/2ba9b629ffc3c3507058efe185d80e58bb21a42b/README.md#honest-limits",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "173787247/dsh-tool-budget",
+   "chunk_id": "md_cap512-2879e869b46bbf05",
+   "heading_path": "dsh-tool-budget",
+   "url": "https://github.com/173787247/dsh-tool-budget/blob/83c01dcd522ed83b5fdcac47ebb5819cb3b781dd/README.md#dsh-tool-budget",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "PerryLink/dsh-budget",
+   "chunk_id": "md_cap512-9c8f2f903afbb69e",
+   "heading_path": "dsh-budget > Permissions & data",
+   "url": "https://github.com/PerryLink/dsh-budget/blob/HEAD/README.md#permissions-data",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "vibeinging/dsh-agent-budget",
+    "chunk_id": "md_cap512-6e2773602fa8268b",
+    "heading_path": "@deepseek-ai/dsh-agent-budget > Service API",
+    "citation_status": "head_only",
+    "url": "https://github.com/vibeinging/dsh-agent-budget/blob/HEAD/README.md#service-api"
+   },
+   {
+    "number": 2,
+    "repo": "winter-street/dsh-plugin-agent-budget",
+    "chunk_id": "md_cap512-acdcd6a242bb1827",
+    "heading_path": "dsh-plugin-agent-budget > Install",
+    "citation_status": "head_only",
+    "url": "https://github.com/winter-street/dsh-plugin-agent-budget/blob/HEAD/README.md#install"
+   },
+   {
+    "number": 3,
+    "repo": "argszero/cordis-plugin-tool-deadline-guard",
+    "chunk_id": "md_cap512-20b4be4221d80f85",
+    "heading_path": "@argszero/cordis-plugin-tool-deadline-guard > Honest limits",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/argszero/cordis-plugin-tool-deadline-guard/blob/2ba9b629ffc3c3507058efe185d80e58bb21a42b/README.md#honest-limits"
+   },
+   {
+    "number": 4,
+    "repo": "173787247/dsh-tool-budget",
+    "chunk_id": "md_cap512-2879e869b46bbf05",
+    "heading_path": "dsh-tool-budget",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/173787247/dsh-tool-budget/blob/83c01dcd522ed83b5fdcac47ebb5819cb3b781dd/README.md#dsh-tool-budget"
+   },
+   {
+    "number": 5,
+    "repo": "PerryLink/dsh-budget",
+    "chunk_id": "md_cap512-9c8f2f903afbb69e",
+    "heading_path": "dsh-budget > Permissions & data",
+    "citation_status": "head_only",
+    "url": "https://github.com/PerryLink/dsh-budget/blob/HEAD/README.md#permissions-data"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "In contrast, `winter-street/dsh-plugin-agent-budget` is a plugin that installs a configuration layer with `maxTokens`, `missingUsage`, and `scope` settings, but it does not provide the `create` method with `enforcement` or `wallTimeMs` opti",
+    "identifiers": [
+     "create",
+     "wallTimeMs"
+    ],
+    "cited_numbers": [
+     2
+    ]
+   }
+  ],
+  "n_markers": 5,
+  "n_sentences": 3,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 97.21,
+  "evidence_ms": 63.43,
+  "generation_ms": 19068.23,
+  "ttft_ms": 1176.39,
+  "end_to_end_ms": 19228.87,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:39:11Z",
+   "generation_ms": 19073.48,
+   "finish_reason": "stop",
+   "completion_tokens": 183
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:39:11Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:39:11Z"
+ }
+}

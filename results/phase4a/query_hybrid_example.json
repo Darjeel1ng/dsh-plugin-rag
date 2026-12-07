@@ -1,0 +1,823 @@
+{
+  "query": "How do I configure a Gmail account in dsh-mail?",
+  "hybrid": {
+    "weights": {
+      "bm25": 1.5,
+      "dense": 1.0
+    },
+    "rrf_k": 10,
+    "selection": {
+      "weights": {
+        "bm25": 1.5,
+        "dense": 1.0
+      },
+      "rrf_k": 10,
+      "label": "bm25_x1.5",
+      "source": "HYBRID_SELECTION.json"
+    }
+  },
+  "results": [
+    {
+      "rank": 1,
+      "repo": "lucagiftzek/dsh-mail",
+      "rrf_score": 0.213286713287,
+      "ranks": {
+        "bm25": 1,
+        "dense": 3
+      },
+      "contrib": {
+        "bm25": 0.136363636364,
+        "dense": 0.076923076923
+      },
+      "found_by": [
+        "bm25",
+        "dense"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-7579794561f92aaa",
+          "repo": "lucagiftzek/dsh-mail",
+          "heading_path": "dsh-mail",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 1,
+            "dense": 5
+          },
+          "score_by": {
+            "bm25": 50.302498,
+            "dense": 0.796616
+          },
+          "chunk_preview": "# dsh-mail\n\nMail in the DSH sidebar and mail tools for your agents: IMAP, POP3, SMTP and OAuth2 accounts.\n\n```bash\ndsh plugin --profile web add dsh-better-sidebar   # the tab host, skip if installed\ndsh plugin --profile web add @lucagiftzek/dsh-mail\n# or from GitHub: dsh plugin --profile web add github:lucagiftzek/dsh-mail\n# restart dsh web, then add an account in Settings, Mail\n```\n\n<sub>Screensh",
+          "readme_url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#dsh-mail",
+          "readme_url_raw": "https://raw.githubusercontent.com/lucagiftzek/dsh-mail/HEAD/README.md",
+          "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "dsh-mail"
+        },
+        {
+          "chunk_id": "md_cap512-b7a5d42db3ba389f",
+          "repo": "lucagiftzek/dsh-mail",
+          "heading_path": "dsh-mail > Accounts",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 3,
+            "dense": 54
+          },
+          "score_by": {
+            "bm25": 41.789204,
+            "dense": 0.708971
+          },
+          "chunk_preview": "## Accounts\n\nOpen **Settings, Mail** (or the gear in the Mail tab), pick a type and fill in\nthe form. **Test connection** logs in (IMAP LIST, POP3 STAT, SMTP verify or an\nAPI call) and reports each step; it never shows a secret.\n\n| Type | Incoming | Outgoing | Credentials |\n|---|---|---|---|\n| IMAP + SMTP | IMAP (TLS 993 or STARTTLS 143) | SMTP (TLS 465 or STARTTLS 587) | password or app password ",
+          "readme_url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#accounts",
+          "readme_url_raw": "https://raw.githubusercontent.com/lucagiftzek/dsh-mail/HEAD/README.md",
+          "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "accounts"
+        },
+        {
+          "chunk_id": "md_cap512-15419bdc87e3a57f",
+          "repo": "lucagiftzek/dsh-mail",
+          "heading_path": "dsh-mail > Install",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 6
+          },
+          "score_by": {
+            "bm25": 37.84549
+          },
+          "chunk_preview": "## Install\n\nInstall from npm: `dsh plugin --profile web add @lucagiftzek/dsh-mail`, or from GitHub: `dsh plugin --profile web add github:lucagiftzek/dsh-mail`.\n\n```bash\ndsh plugin --profile web add @lucagiftzek/dsh-mail\n# or from GitHub: dsh plugin --profile web add github:lucagiftzek/dsh-mail\n# then restart dsh-web: the host half loads at start only\n```\n\nThe package declares `dsh.bundle`, so `dsh",
+          "readme_url": "https://github.com/lucagiftzek/dsh-mail/blob/HEAD/README.md#install",
+          "readme_url_raw": "https://raw.githubusercontent.com/lucagiftzek/dsh-mail/HEAD/README.md",
+          "readme_sha256": "2e42506095942a84ce5b87e5ac718b68b17b25a2d38e52824e01ff34f1a4b001",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "install"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "charonpi/dsh-mail",
+      "rrf_score": 0.206293706294,
+      "ranks": {
+        "bm25": 3,
+        "dense": 1
+      },
+      "contrib": {
+        "bm25": 0.115384615385,
+        "dense": 0.090909090909
+      },
+      "found_by": [
+        "bm25",
+        "dense"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-50cb523666d190ea",
+          "repo": "charonpi/dsh-mail",
+          "heading_path": "dsh-mail > 各服务商预设",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 40,
+            "dense": 1
+          },
+          "score_by": {
+            "bm25": 25.267027,
+            "dense": 0.808847
+          },
+          "chunk_preview": "多数账号已停用基础认证，需要 OAuth2** |\n| `icloud` | iCloud 邮箱 | `imap.mail.me.com:993` TLS | `smtp.mail.me.com:587` STARTTLS | App 专用密码 |\n| `yahoo` | Yahoo Mail | `imap.mail.yahoo.com:993` TLS | `smtp.mail.yahoo.com:465` TLS | App password |\n| `zoho` | Zoho Mail | `imap.zoho.com:993` TLS | `smtp.zoho.com:465` TLS | App password（跨数据中心要自己填 `imap/smtp`） |\n| `fastmail` | Fastmail | `imap.fastmail.com:993` TLS | `s",
+          "readme_url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#各服务商预设",
+          "readme_url_raw": "https://raw.githubusercontent.com/charonpi/dsh-mail/HEAD/README.md",
+          "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+          "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+          "citation_status": "pinned_commit",
+          "heading_anchor": "各服务商预设"
+        },
+        {
+          "chunk_id": "md_cap512-c204613e6a8ebd6a",
+          "repo": "charonpi/dsh-mail",
+          "heading_path": "dsh-mail > 安装 > 命令行 `dsh web` 用户",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 21,
+            "dense": 3
+          },
+          "score_by": {
+            "bm25": 28.604706,
+            "dense": 0.797887
+          },
+          "chunk_preview": "### 命令行 `dsh web` 用户\n\n```bash\ndsh plugin --profile web add github:charonpi/dsh-mail\n```\n\n本地开发时用 link（源码留在可写目录里，改完重启即可）：\n\n```bash\ncd /path/to/dsh-mail && npm install\ndsh plugin --profile web add link:/absolute/path/to/dsh-mail\n```\n\n> `dsh plugin add` 会把这个包写进 profile 的 `dsh.profile.bundles` 并叠加插件的\n> `cordis.patch.yml`。**不要手工编辑** profile 的 `package.json` 或 `cordis.patch.yml`。\n\n> ⚠️ **npm 上的 `dsh-mail",
+          "readme_url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#命令行-dsh-web-用户",
+          "readme_url_raw": "https://raw.githubusercontent.com/charonpi/dsh-mail/HEAD/README.md",
+          "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+          "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+          "citation_status": "pinned_commit",
+          "heading_anchor": "命令行-dsh-web-用户"
+        },
+        {
+          "chunk_id": "md_cap512-632289eaa0d50d8f",
+          "repo": "charonpi/dsh-mail",
+          "heading_path": "dsh-mail > 配置邮箱账号 > 也可以直接写 config",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 4
+          },
+          "score_by": {
+            "bm25": 38.294647
+          },
+          "chunk_preview": "### 也可以直接写 config\n\n设置页读写的就是这一份数据，直接编辑等价：\n\n```yaml\n- insert:\n    - id: dsh-mail\n      name: dsh-mail\n      config:\n        defaultAccount: qq          # 多账号时必填；只有一个账号可省略\n        attachmentDir: mail-attachments   # 附件默认落地目录（相对会话工作目录）\n        maxBodyChars: 20000         # 单封正文回传给模型的最大字符数\n        timeoutMs: 30000            # 连接/命令超时\n        accounts:\n          - id: qq\n            label: QQ 邮箱\n      ",
+          "readme_url": "https://github.com/charonpi/dsh-mail/blob/37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7/README.md#也可以直接写-config",
+          "readme_url_raw": "https://raw.githubusercontent.com/charonpi/dsh-mail/HEAD/README.md",
+          "readme_sha256": "3c2dadfac4f92c40f81dedb074785d506daaf7eb6ed988f86234a803136c6e37",
+          "commit_sha": "37f7fdaa02cfd0fb530c3d5e19db45662b43f8a7",
+          "citation_status": "pinned_commit",
+          "heading_anchor": "也可以直接写-config"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "secondlgn/dsh-mail",
+      "rrf_score": 0.183333333333,
+      "ranks": {
+        "bm25": 5,
+        "dense": 2
+      },
+      "contrib": {
+        "bm25": 0.1,
+        "dense": 0.083333333333
+      },
+      "found_by": [
+        "bm25",
+        "dense"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-516a069c0e6031ba",
+          "repo": "secondlgn/dsh-mail",
+          "heading_path": "dsh-mail > 配置项",
+          "found_by": [
+            "dense"
+          ],
+          "rank_by": {
+            "dense": 2
+          },
+          "score_by": {
+            "dense": 0.799711
+          },
+          "chunk_preview": "| 键 | 默认 | 说明 |\n|---|---|---|\n| `enabled` | `true` | 关掉后插件不建立任何连接 |\n| `imap.host` / `imap.user` | 必填 | IMAP 服务器与账号 |\n| `imap.port` / `imap.secure` | `993` / `true` | 隐式 TLS |\n| `imap.password` / `imap.passwordEnv` | `''` / `DSH_MAIL_PASSWORD` | 密码内联或环境变量名 |\n| `imap.mailbox` | `INBOX` | 轮询的文件夹 |\n| `imap.sentMailbox` | `''` | 留空则自动识别 `\\Sent`，再按常见名称兜底 |\n| `imap.pollIntervalMs` | `20000` | 轮询间隔（有效下限 2",
+          "readme_url": "https://github.com/secondlgn/dsh-mail/blob/HEAD/README.md#配置项",
+          "readme_url_raw": "https://cdn.jsdelivr.net/gh/secondlgn/dsh-mail@HEAD/README.md",
+          "readme_sha256": "451ed0bcdf8652b70af6281c9df5c7bf4db6b70c5c8b76a79d328b81d5980bab",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "配置项"
+        },
+        {
+          "chunk_id": "md_cap512-188a43b1d5ea6aac",
+          "repo": "secondlgn/dsh-mail",
+          "heading_path": "dsh-mail",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 230,
+            "dense": 6
+          },
+          "score_by": {
+            "bm25": 19.248024,
+            "dense": 0.790943
+          },
+          "chunk_preview": "# dsh-mail\n\n给一台机器上的 DSH 配一个**专属邮箱**作为会话入口：邮件即会话，回复即续接上下文，答复自动回信，长任务可被打断。\n\n- **纯出站**：IMAP 轮询收信 + SMTP 发信。机器不需要公网 IP，不开放任何入站端口，没有回调地址。\n- **准入靠白名单**：只认 `From` 精确地址，其余一律丢弃，连回执都不发。\n- **回复判定双保险**：`In-Reply-To`/`References` 优先，主题里的 `[dsh-xxxx]` 标签兜底。\n- **零运行时依赖**：IMAP/SMTP 客户端与 MIME 解析都是本包自己实现的，只用 Node 内置模块。\n\n设计取舍与逐条决策记录见 [docs/design-spec.md](docs/design-spec.md)。\n\n",
+          "readme_url": "https://github.com/secondlgn/dsh-mail/blob/HEAD/README.md#dsh-mail",
+          "readme_url_raw": "https://cdn.jsdelivr.net/gh/secondlgn/dsh-mail@HEAD/README.md",
+          "readme_sha256": "451ed0bcdf8652b70af6281c9df5c7bf4db6b70c5c8b76a79d328b81d5980bab",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "dsh-mail"
+        },
+        {
+          "chunk_id": "md_cap512-8a9f79fff0a2522d",
+          "repo": "secondlgn/dsh-mail",
+          "heading_path": "dsh-mail > 安装 > 从 GitHub 安装",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 7,
+            "dense": 7
+          },
+          "score_by": {
+            "bm25": 34.013405,
+            "dense": 0.786213
+          },
+          "chunk_preview": "### 从 GitHub 安装\n\n```sh\ngit clone https://github.com/secondlgn/dsh-mail\n```\n\n然后在你的 profile 目录（`$DSH_HOME/profiles/<name>/`）里做两处改动：\n\n```jsonc\n// <profile>/package.json\n{\n  \"dependencies\": {\n    // 二选一：指向本地克隆，或用 GitHub 源\n    \"dsh-mail\": \"file:C:/path/to/dsh-mail\",\n    // \"dsh-mail\": \"github:secondlgn/dsh-mail\"\n  },\n  \"dsh\": {\n    \"profile\": {\n      \"bundles\": [\"@deepseek-ai/dsh-base\", \"@deepseek-ai/d",
+          "readme_url": "https://github.com/secondlgn/dsh-mail/blob/HEAD/README.md#从-github-安装",
+          "readme_url_raw": "https://cdn.jsdelivr.net/gh/secondlgn/dsh-mail@HEAD/README.md",
+          "readme_sha256": "451ed0bcdf8652b70af6281c9df5c7bf4db6b70c5c8b76a79d328b81d5980bab",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "从-github-安装"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "takasurazeem/gmail-dsh",
+      "rrf_score": 0.154761904762,
+      "ranks": {
+        "bm25": 4,
+        "dense": 11
+      },
+      "contrib": {
+        "bm25": 0.107142857143,
+        "dense": 0.047619047619
+      },
+      "found_by": [
+        "bm25",
+        "dense"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-f0349042b35ce901",
+          "repo": "takasurazeem/gmail-dsh",
+          "heading_path": "gmail-dsh",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 5,
+            "dense": 30
+          },
+          "score_by": {
+            "bm25": 38.111347,
+            "dense": 0.733233
+          },
+          "chunk_preview": "# gmail-dsh\n\nA native [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that gives the agent your Gmail: search and read the mailbox, send mail (thread-aware replies included), and manage labels — with a browser-based Google OAuth flow, per-account grants in the DSH credential store, and approval prompts on every mutating operation.\n\nMIT-licensed. Sister plugin: [websearch",
+          "readme_url": "https://github.com/takasurazeem/gmail-dsh/blob/HEAD/README.md#gmail-dsh",
+          "readme_url_raw": "https://raw.githack.com/takasurazeem/gmail-dsh/HEAD/README.md",
+          "readme_sha256": "b0d63b27e34624aba93e7787a6a76d8e360dfc609b3e9ce6ea1cf14a62f84097",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "gmail-dsh"
+        },
+        {
+          "chunk_id": "md_cap512-3df3eccebe0da8b6",
+          "repo": "takasurazeem/gmail-dsh",
+          "heading_path": "gmail-dsh > How it works",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 11
+          },
+          "score_by": {
+            "bm25": 31.562717
+          },
+          "chunk_preview": "## How it works\n\n```\n/gmail auth\n  └─ PKCE (S256) + state → browser → accounts.google.com\n       └─ callback to http://127.0.0.1:<ephemeral port>/gmail/callback\n            └─ code → https://oauth2.googleapis.com/token  (+client secret)\n                 └─ refresh_token ── stored ──▶ credential store\n                                          ~/.dsh/.credentials.yaml\n                               ",
+          "readme_url": "https://github.com/takasurazeem/gmail-dsh/blob/HEAD/README.md#how-it-works",
+          "readme_url_raw": "https://raw.githack.com/takasurazeem/gmail-dsh/HEAD/README.md",
+          "readme_sha256": "b0d63b27e34624aba93e7787a6a76d8e360dfc609b3e9ce6ea1cf14a62f84097",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "how-it-works"
+        },
+        {
+          "chunk_id": "md_cap512-b1a2c12b7302e501",
+          "repo": "takasurazeem/gmail-dsh",
+          "heading_path": "gmail-dsh > Configuration",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 13,
+            "dense": 93
+          },
+          "score_by": {
+            "bm25": 30.787113,
+            "dense": 0.670393
+          },
+          "chunk_preview": "## Configuration\n\nRow config for the `gmail` row (full row replacement semantics — patches restate every field):\n\n| Field | Default | Meaning |\n| --- | --- | --- |\n| `clientIdEnv` | `GMAIL_OAUTH_CLIENT_ID` | Credential-store ref / env name for the client id |\n| `clientSecretEnv` | `GMAIL_OAUTH_CLIENT_SECRET` | Credential-store ref / env name for the client secret |\n| `clientId` | `''` | Literal fa",
+          "readme_url": "https://github.com/takasurazeem/gmail-dsh/blob/HEAD/README.md#configuration",
+          "readme_url_raw": "https://raw.githack.com/takasurazeem/gmail-dsh/HEAD/README.md",
+          "readme_sha256": "b0d63b27e34624aba93e7787a6a76d8e360dfc609b3e9ce6ea1cf14a62f84097",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "configuration"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "Char-AAA/dsh-inbox-planner",
+      "rrf_score": 0.145408163265,
+      "ranks": {
+        "bm25": 2,
+        "dense": 39
+      },
+      "contrib": {
+        "bm25": 0.125,
+        "dense": 0.020408163265
+      },
+      "found_by": [
+        "bm25",
+        "dense"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-e87a2964f58ba712",
+          "repo": "Char-AAA/dsh-inbox-planner",
+          "heading_path": "dsh-inbox-planner",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 2,
+            "dense": 296
+          },
+          "score_by": {
+            "bm25": 44.97599,
+            "dense": 0.600178
+          },
+          "chunk_preview": "# dsh-inbox-planner\n\nEnglish | [中文](README.zh.md)\n\n**Inbox → to-dos → calendar for DeepSeek Harness (DSH).** New mail that needs you to do something (reply, confirm, pay, submit, attend) becomes a dated to-do in the built-in to-do panel, which has a list and a month calendar. When a later mail moves or cancels it, the to-do follows. You get a reminder before it starts and a daily brief in the morn",
+          "readme_url": "https://github.com/Char-AAA/dsh-inbox-planner/blob/14877a4ecb2346a1de47ae8dccb42700d7ad06f7/README.md#dsh-inbox-planner",
+          "readme_url_raw": "https://raw.githubusercontent.com/Char-AAA/dsh-inbox-planner/HEAD/README.md",
+          "readme_sha256": "15c431b3e870dd443cc6c410936cb8472a6616dda86d132f9f5bc6b83e328472",
+          "commit_sha": "14877a4ecb2346a1de47ae8dccb42700d7ad06f7",
+          "citation_status": "pinned_commit",
+          "heading_anchor": "dsh-inbox-planner"
+        },
+        {
+          "chunk_id": "md_cap512-9478041e9a967a6a",
+          "repo": "Char-AAA/dsh-inbox-planner",
+          "heading_path": "dsh-inbox-planner > Settings",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 23,
+            "dense": 126
+          },
+          "score_by": {
+            "bm25": 27.982769,
+            "dense": 0.654958
+          },
+          "chunk_preview": "| Key | Default | |\n|---|---|---|\n| `accounts` | all | dsh-email account names, comma separated |\n| `pollSeconds` | 60 | 0 turns off automatic checks |\n| `backfillDays` | 3 | first-run window |\n| `category` | `Mail` / `邮件` | to-do category |\n| `language` | auto | reports and notes; follows the DSH UI language |\n| `titleLanguage` | system | `system` = titles in the language above · `mail` = keep ea",
+          "readme_url": "https://github.com/Char-AAA/dsh-inbox-planner/blob/14877a4ecb2346a1de47ae8dccb42700d7ad06f7/README.md#settings",
+          "readme_url_raw": "https://raw.githubusercontent.com/Char-AAA/dsh-inbox-planner/HEAD/README.md",
+          "readme_sha256": "15c431b3e870dd443cc6c410936cb8472a6616dda86d132f9f5bc6b83e328472",
+          "commit_sha": "14877a4ecb2346a1de47ae8dccb42700d7ad06f7",
+          "citation_status": "pinned_commit",
+          "heading_anchor": "settings"
+        },
+        {
+          "chunk_id": "md_cap512-ac627cd0cdc477fb",
+          "repo": "Char-AAA/dsh-inbox-planner",
+          "heading_path": "dsh-inbox-planner > Use",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 24
+          },
+          "score_by": {
+            "bm25": 27.703455
+          },
+          "chunk_preview": "## Use\n\n- Nothing to do: items appear in the to-do panel (filter by the `Mail` category).\n- **Three icons next to the To-do panel title:**\n  - **Refresh** checks mail now and reloads the list. `/inbox-sync` does the same from the chat box without involving the model.\n  - **Activity** lists what happened to each recent mail and why (to-do added, rescheduled, cancelled, noise, CC only, ignored…), wi",
+          "readme_url": "https://github.com/Char-AAA/dsh-inbox-planner/blob/14877a4ecb2346a1de47ae8dccb42700d7ad06f7/README.md#use",
+          "readme_url_raw": "https://raw.githubusercontent.com/Char-AAA/dsh-inbox-planner/HEAD/README.md",
+          "readme_sha256": "15c431b3e870dd443cc6c410936cb8472a6616dda86d132f9f5bc6b83e328472",
+          "commit_sha": "14877a4ecb2346a1de47ae8dccb42700d7ad06f7",
+          "citation_status": "pinned_commit",
+          "heading_anchor": "use"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "repo": "AIcivilization/dsh-mishu",
+      "rrf_score": 0.104588394062,
+      "ranks": {
+        "bm25": 9,
+        "dense": 29
+      },
+      "contrib": {
+        "bm25": 0.078947368421,
+        "dense": 0.025641025641
+      },
+      "found_by": [
+        "bm25",
+        "dense"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-3d6218578cfe7982",
+          "repo": "AIcivilization/dsh-mishu",
+          "heading_path": "dsh-mishu > English > Install and configure",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 19
+          },
+          "score_by": {
+            "bm25": 28.994768
+          },
+          "chunk_preview": "Agent tools: `mishu_note_capture`, `mishu_note_search`, `mishu_note_get`, `mishu_note_promote` (render as delivery Markdown), `mishu_note_to_reminder`, `mishu_note_append` (put a conclusion back on a note — append only, never replaced).\n\n### Not done yet\n\n- Push to your phone (channels not chosen yet). For now the brief is only in DSH.\n- Notifications the rules do not recognise (`unclassified`) ar",
+          "readme_url": "https://github.com/AIcivilization/dsh-mishu/blob/f192314c829356b38ffa1552aab9521a3e6b6022/README.md#install-and-configure",
+          "readme_url_raw": "https://raw.githubusercontent.com/AIcivilization/dsh-mishu/HEAD/README.md",
+          "readme_sha256": "8049fd6cf63981d290d867a2a64ced7392d9436b1f6eb320f4b9800f2605f603",
+          "commit_sha": "f192314c829356b38ffa1552aab9521a3e6b6022",
+          "citation_status": "pinned_commit",
+          "heading_anchor": "install-and-configure"
+        },
+        {
+          "chunk_id": "md_cap512-d4f259fe1b7eec85",
+          "repo": "AIcivilization/dsh-mishu",
+          "heading_path": "dsh-mishu > English > What it does",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 68
+          },
+          "score_by": {
+            "bm25": 23.826487
+          },
+          "chunk_preview": "**Passwords live in the system keychain**: the macOS Keychain, Windows Credential Manager or the Linux keyring (Secret Service). You type a password once on the settings page; it goes straight to the keychain, is never written to a file and is never returned by any endpoint. On a computer without one (a Linux server with no desktop, say), passwords and tokens go to `secrets.json` in the notebook d",
+          "readme_url": "https://github.com/AIcivilization/dsh-mishu/blob/f192314c829356b38ffa1552aab9521a3e6b6022/README.md#what-it-does",
+          "readme_url_raw": "https://raw.githubusercontent.com/AIcivilization/dsh-mishu/HEAD/README.md",
+          "readme_sha256": "8049fd6cf63981d290d867a2a64ced7392d9436b1f6eb320f4b9800f2605f603",
+          "commit_sha": "f192314c829356b38ffa1552aab9521a3e6b6022",
+          "citation_status": "pinned_commit",
+          "heading_anchor": "what-it-does"
+        },
+        {
+          "chunk_id": "md_cap512-73cc68a5cc5e9be0",
+          "repo": "AIcivilization/dsh-mishu",
+          "heading_path": "dsh-mishu > English > What it does",
+          "found_by": [
+            "bm25",
+            "dense"
+          ],
+          "rank_by": {
+            "bm25": 82,
+            "dense": 218
+          },
+          "score_by": {
+            "bm25": 23.135199,
+            "dense": 0.620372
+          },
+          "chunk_preview": "1. **Watching**: on a timer it reads recent unread mail in the inbox — sender, recipients, subject and a few headers only — and decides whether a message needs you. That path never reads a body and never changes the mailbox.\n2. **Reading and searching**: the \"Mail\" tab lists any folder with paging, opens a message in full (HTML reduced to text, long bodies truncated), searches subject / from / to ",
+          "readme_url": "https://github.com/AIcivilization/dsh-mishu/blob/f192314c829356b38ffa1552aab9521a3e6b6022/README.md#what-it-does",
+          "readme_url_raw": "https://raw.githubusercontent.com/AIcivilization/dsh-mishu/HEAD/README.md",
+          "readme_sha256": "8049fd6cf63981d290d867a2a64ced7392d9436b1f6eb320f4b9800f2605f603",
+          "commit_sha": "f192314c829356b38ffa1552aab9521a3e6b6022",
+          "citation_status": "pinned_commit",
+          "heading_anchor": "what-it-does"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "repo": "LaynePeng/dsh-email",
+      "rrf_score": 0.10325203252,
+      "ranks": {
+        "bm25": 31,
+        "dense": 5
+      },
+      "contrib": {
+        "bm25": 0.036585365854,
+        "dense": 0.066666666667
+      },
+      "found_by": [
+        "bm25",
+        "dense"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-c4f6f197670ed69d",
+          "repo": "LaynePeng/dsh-email",
+          "heading_path": "dsh-email —— 让 AI 真正把邮件发出去 > 配置",
+          "found_by": [
+            "dense"
+          ],
+          "rank_by": {
+            "dense": 10
+          },
+          "score_by": {
+            "dense": 0.767665
+          },
+          "chunk_preview": "| 字段 | 说明 | 默认 |\n|---|---|---|\n| `provider` | 服务商：`outlook`（Hotmail/Outlook）/ `qq` / `163` / `126` / `gmail` / `sina` / `aliyun` / `icloud` / `zoho` / `fastmail` / `custom` | `outlook` |\n| `auth` | `auto` / `oauth2`（微软设备码）/ `basic`（密码/授权码）；auto 按服务商选。选错会自动纠正 | `auto` |\n| `username` | 完整邮箱地址 | — |\n| `password` | basic 模式的密码/授权码（secret，不回显） | — |\n| `fromName` | 发件人显示名 | 空 |\n| `fromAddress` | 发件人地址，留",
+          "readme_url": "https://github.com/LaynePeng/dsh-email/blob/HEAD/README.md#配置",
+          "readme_url_raw": "https://raw.githubusercontent.com/LaynePeng/dsh-email/HEAD/README.md",
+          "readme_sha256": "5a4ca0fb397040257dc24a1c83077eb48cbc0a95ca898279598de0d0681a1d3a",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "配置"
+        },
+        {
+          "chunk_id": "md_cap512-4eb81e61c5cff718",
+          "repo": "LaynePeng/dsh-email",
+          "heading_path": "dsh-email —— 让 AI 真正把邮件发出去 > 安装 > 三分钟跑通",
+          "found_by": [
+            "dense"
+          ],
+          "rank_by": {
+            "dense": 12
+          },
+          "score_by": {
+            "dense": 0.76414
+          },
+          "chunk_preview": "### 三分钟跑通\n\n1. 安装并重启 DSH（见上）。\n2. **设置 → 插件 → 邮件助手**：\n   - Hotmail/Outlook：服务商选 `outlook`，认证方式 `auto`（走 OAuth2），填邮箱账号。\n   - QQ/163/Gmail 等：服务商选对应项，填邮箱账号 + **授权码**（不是登录密码）。\n   - 保存。\n3. 对 AI 说「**授权邮件**」→ 按返回的网址和 8 位代码在浏览器完成授权（仅 Hotmail/Outlook）。\n4. 对 AI 说：「**给 xxx@example.com 发一封测试邮件，主题『测试』，正文『你好』，先预览**」。\n5. 对话里出现邮件预览卡，确认无误后说「**发送**」。\n\n<a id=\"config\"></a>\n## 配置\n\n位置：**设置 → 插件 → 邮件助手**。字段都声明为 `volatile`",
+          "readme_url": "https://github.com/LaynePeng/dsh-email/blob/HEAD/README.md#三分钟跑通",
+          "readme_url_raw": "https://raw.githubusercontent.com/LaynePeng/dsh-email/HEAD/README.md",
+          "readme_sha256": "5a4ca0fb397040257dc24a1c83077eb48cbc0a95ca898279598de0d0681a1d3a",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "三分钟跑通"
+        },
+        {
+          "chunk_id": "md_cap512-fc52587a5b13154c",
+          "repo": "LaynePeng/dsh-email",
+          "heading_path": "dsh-email —— 让 AI 真正把邮件发出去 > 已知限制",
+          "found_by": [
+            "dense"
+          ],
+          "rank_by": {
+            "dense": 13
+          },
+          "score_by": {
+            "dense": 0.763651
+          },
+          "chunk_preview": "- **单账号**：一次只配置一个邮箱。多账号需要多套配置（可后续加 accounts 数组）。\n- **没有回复/转发专用工具**：可以 `email_mailbox(action=read)` 拿到原文后用 `email_send` 手工带 `in_reply_to` / `references` 回复（不会自动引用原文、不会自动抄送）。Graph 通道会忽略这两个头（Graph 用自己的会话机制），SMTP 通道会正常带上。\n- **不下载附件**：只列附件名/类型/大小。需要附件内容时请用户自己从客户端取。\n- **SMTP 发信不自动存「已发送」**：Graph 会存；SMTP 需要 IMAP APPEND，暂未实现。\n- **IMAP 只支持 993 隐式 TLS**，不支持 143 + STARTTLS。\n- **Graph 通道只解决发信**：Graph 令牌不含 IMAP",
+          "readme_url": "https://github.com/LaynePeng/dsh-email/blob/HEAD/README.md#已知限制",
+          "readme_url_raw": "https://raw.githubusercontent.com/LaynePeng/dsh-email/HEAD/README.md",
+          "readme_sha256": "5a4ca0fb397040257dc24a1c83077eb48cbc0a95ca898279598de0d0681a1d3a",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "已知限制"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "repo": "HanphoneJan/dsh-a2a",
+      "rrf_score": 0.09375,
+      "ranks": {
+        "bm25": 6
+      },
+      "contrib": {
+        "bm25": 0.09375
+      },
+      "found_by": [
+        "bm25"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-a1dac89e1977a347",
+          "repo": "HanphoneJan/dsh-a2a",
+          "heading_path": "dsh-a2a > Documentation",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 14
+          },
+          "score_by": {
+            "bm25": 30.338884
+          },
+          "chunk_preview": "## Documentation\n\n| Document | Answers |\n|---|---|\n| [Getting started](docs/guide/getting-started.md) | How do I install it, publish an agent and call a remote one? |\n| [Concepts](docs/guide/concepts.md) | What are instances, presets, skills, tasks, contexts and executors? |\n| [Operations](docs/guide/operations.md) | How do the panel and `/a2a` command work, and how do I configure storage and acce",
+          "readme_url": "https://github.com/HanphoneJan/dsh-a2a/blob/HEAD/README.md#documentation",
+          "readme_url_raw": "https://raw.githubusercontent.com/HanphoneJan/dsh-a2a/HEAD/README.md",
+          "readme_sha256": "881f4df2231c03ed2bb6b20594d5a68551c84ac4c03aa301d5eab10ae9a5ccc1",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "documentation"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "repo": "furkancak1r/dsh-composer-plus",
+      "rrf_score": 0.088235294118,
+      "ranks": {
+        "bm25": 7
+      },
+      "contrib": {
+        "bm25": 0.088235294118
+      },
+      "found_by": [
+        "bm25"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-9cd6df21145d56c3",
+          "repo": "furkancak1r/dsh-composer-plus",
+          "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 15
+          },
+          "score_by": {
+            "bm25": 30.003622
+          },
+          "chunk_preview": "**How do I move dsh to a new computer?** On the old one: **Backup** → **For another computer** next to a backup. Copy that folder to the new computer, install dsh there, quit it, open `Composer Plus Rescue` in the copied folder and restore. Enter your API keys again (they stay on the old computer).\n\n**A chat does not open after a crash. Can I repair it?** **Settings → Composer Plus → Session log c",
+          "readme_url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+          "readme_url_raw": "https://raw.githubusercontent.com/furkancak1r/dsh-composer-plus/HEAD/README.md",
+          "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "faq"
+        },
+        {
+          "chunk_id": "md_cap512-2bca9f37c5c1e70f",
+          "repo": "furkancak1r/dsh-composer-plus",
+          "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 16
+          },
+          "score_by": {
+            "bm25": 29.845976
+          },
+          "chunk_preview": "**How do I tell the agent what to change in its diff?** In **Changes panel**, open the file's diff, click **+** at a line and write a note (**Diff notes**, on by default). Then click **Send to composer**: the notes go into the composer with the file, the line numbers and the lines.\n\n**How do I stop Auto Review asking about the same tool in one chat?** Click **Allow for this chat** on the approval ",
+          "readme_url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+          "readme_url_raw": "https://raw.githubusercontent.com/furkancak1r/dsh-composer-plus/HEAD/README.md",
+          "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "faq"
+        },
+        {
+          "chunk_id": "md_cap512-6c804f2336067211",
+          "repo": "furkancak1r/dsh-composer-plus",
+          "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 22
+          },
+          "score_by": {
+            "bm25": 28.434504
+          },
+          "chunk_preview": "## FAQ\n\n**How do I add a Changes / git diff panel to DeepSeek Harness?** Install `dsh-composer-plus`, then right sidebar → `+` → **Changes**.\n\n**Can dsh suggest features for my project, like swiping Tinder cards?** Yes: right sidebar → `+` → **Feature ideas** → **Suggest features**. Swipe right to start a new chat that plans the feature, click **▶ Build now** to start a chat that builds it at once",
+          "readme_url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+          "readme_url_raw": "https://raw.githubusercontent.com/furkancak1r/dsh-composer-plus/HEAD/README.md",
+          "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "faq"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "repo": "Phocinae/dsh-batch-triage",
+      "rrf_score": 0.083333333333,
+      "ranks": {
+        "bm25": 8
+      },
+      "contrib": {
+        "bm25": 0.083333333333
+      },
+      "found_by": [
+        "bm25"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "md_cap512-70dcd4bc567889ba",
+          "repo": "Phocinae/dsh-batch-triage",
+          "heading_path": "dsh-batch-triage > What the rules look at",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 18
+          },
+          "score_by": {
+            "bm25": 29.032534
+          },
+          "chunk_preview": "Precedence by class is chosen over \"most specific wins\" deliberately. A scoring system\nwould need weights nobody could defend; a class ladder needs none, and the table stays\ninspectable — a rule that never fires is a bug you can see.\n\nThe wordings the fix was measured against, verbatim from the audit. All six were\n`routine` with exit **0** on 0.1.1:\n\n| ticket | 0.1.1 | 0.1.2 |\n|---|---|---|\n| `How",
+          "readme_url": "https://github.com/Phocinae/dsh-batch-triage/blob/HEAD/README.md#what-the-rules-look-at",
+          "readme_url_raw": "https://cdn.jsdelivr.net/gh/Phocinae/dsh-batch-triage@HEAD/README.md",
+          "readme_sha256": "21cbd3cd4fffda596ed251ff98b9615dbb402b0bd98fe02e69a34509ce8ee19e",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "what-the-rules-look-at"
+        },
+        {
+          "chunk_id": "md_cap512-6bf1f252810455bd",
+          "repo": "Phocinae/dsh-batch-triage",
+          "heading_path": "dsh-batch-triage > What the rules look at",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 155
+          },
+          "score_by": {
+            "bm25": 20.612539
+          },
+          "chunk_preview": "**What the guard costs, stated rather than discovered later.** It is conservative on\npurpose, so a question that merely *mentions* a failure word is bumped as well:\n`How do I handle errors returned by the parser?` comes out `needs_review` instead of\n`routine`. The class changes; the exit code does not, because a `needs_review` the\nprefilter decided is not a finding in this release. That is a real ",
+          "readme_url": "https://github.com/Phocinae/dsh-batch-triage/blob/HEAD/README.md#what-the-rules-look-at",
+          "readme_url_raw": "https://cdn.jsdelivr.net/gh/Phocinae/dsh-batch-triage@HEAD/README.md",
+          "readme_sha256": "21cbd3cd4fffda596ed251ff98b9615dbb402b0bd98fe02e69a34509ce8ee19e",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "what-the-rules-look-at"
+        },
+        {
+          "chunk_id": "md_cap512-27f0fbc6a0fb7b18",
+          "repo": "Phocinae/dsh-batch-triage",
+          "heading_path": "dsh-batch-triage",
+          "found_by": [
+            "bm25"
+          ],
+          "rank_by": {
+            "bm25": 193
+          },
+          "score_by": {
+            "bm25": 19.851795
+          },
+          "chunk_preview": "# dsh-batch-triage\n\n**Rules decide the easy tickets. Anything the rules cannot place is handed to a\nhuman — never quietly filed as routine.**\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin.\nNo model, no service, no network, no API key.\n\n```\n$ node -e \"\n  import('dsh-batch-triage').then(m => {\n    const r = m.triageBatch([\n      { id: 'a', text: 'The service is down f",
+          "readme_url": "https://github.com/Phocinae/dsh-batch-triage/blob/HEAD/README.md#dsh-batch-triage",
+          "readme_url_raw": "https://cdn.jsdelivr.net/gh/Phocinae/dsh-batch-triage@HEAD/README.md",
+          "readme_sha256": "21cbd3cd4fffda596ed251ff98b9615dbb402b0bd98fe02e69a34509ce8ee19e",
+          "commit_sha": null,
+          "citation_status": "head_only",
+          "heading_anchor": "dsh-batch-triage"
+        }
+      ]
+    }
+  ]
+}

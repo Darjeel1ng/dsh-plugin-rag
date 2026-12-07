@@ -1,0 +1,516 @@
+{
+ "question_id": "q-advanced_dsh_user-008",
+ "task_type": null,
+ "subtype": null,
+ "question": "Can I get one settings surface that enumerates every live plugin's Config leaves in a single searchable list, where the live-tunable values apply on the spot without reloading that plugin?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 107.492,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 11.793,
+    "encode_ms": 0.0,
+    "search_ms": 12.079
+   },
+   "dense": {
+    "retrieve_ms": 91.434,
+    "encode_ms": 70.551,
+    "search_ms": 21.496
+   },
+   "fusion_ms": 0.588,
+   "evidence_ms": 0.423,
+   "total_ms": 107.301
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "genius-alray/dsh-advanced-settings",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e633e4276f61fb69"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "fan56/dsh-tui-pi",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4b72139d235af28a"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "orfeomorello/dsh-websearch-stack",
+    "rrf_score": 0.115972222222,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-54f8b907ac335b60",
+     "md_cap512-5eac5585b36479c9"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "woshi-Tom/dsh-status-plugin",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2a5e8105e6c740f8"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Gum97/dsh-telegram",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9312221f258ca8c8"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "oneinitAI/dsh-settings-plus",
+    "rrf_score": 0.102756892231,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ad581613770db8ce",
+     "md_cap512-f764c8b45c62131c",
+     "md_cap512-bf557a251e95a817"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "DWJZ/dsh-allow",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e51a62b35794cd9b",
+     "md_cap512-73974318379d1e83"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "wendaokeliu-sys/dsh-skill-console",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0742d0fcb88ca23b"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "fishOfOUC/plugin-ui-controls",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d52803c13030f643",
+     "md_cap512-768974561dc9dc69"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "MeruSu/dsh-better-notice",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-63f83c37834e502c",
+     "md_cap512-7f09ad375bba6fef"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "genius-alray/dsh-advanced-settings",
+   "chunk_id": "md_cap512-e633e4276f61fb69",
+   "heading_path": "dsh-advanced-settings",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/genius-alray/dsh-advanced-settings/blob/HEAD/README.md#dsh-advanced-settings",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6c43c34fc3732b113bc158b5bd0567df8f7930e43d6e37ca40257acb2183ed74",
+   "readme_path": "README.md",
+   "quote": "# dsh-advanced-settings\n\nEnglish | [中文](README.zh.md)\n\nA searchable, Visual Studio Code-style settings page inside the Harness **Settings** panel, generated from every live plugin's Cordis `Config` schema.\n\n## Features\n\n- **One row per Config leaf field**, grouped by plugin, with a search box that matches plugin names, field paths and labels, plus a \"modified only\" filter.\n- **Volatile fields save immediately** through `ctx.settings.mutate` (revision-guarded, no plugin reload). Counters, caps, providers and other live-tunable values apply on the spot.\n- **Ordinary fields ask first**: the row's Apply opens a confirmation listing the plugin about to reload; the write goes through `ctx.configEditor.edit` and is rolled back by the runtime if it fails.\n- **Secrets stay on the Host.** Schema `role('secret')` fields and credential-looking names (`apiKey`, `token`, `password`, …) are stripped server-side; the page only shows a masked *set / not set* marker. Names ending in `Env` are variable names, not values, so they stay visible.\n- **Complex schemas degrade gracefully**: nested objects flatten into rows (deeper than four levels becomes a JSON row), `enum`s use a DSH dropdown, primitive arrays use chips, object/map/union values open a JSON editor.\n- **JSON editing uses CodeMirror 6** with the official `@codemirror/theme-one-dark` on dark pages and CodeMirror's built-in light theme otherwise, plus JSON linting. A **Edit as text** action opens the profile's configuration document for anything the forms cannot express.\n- **Local-only writes**: the Host API accepts writes from loopback clients (or a loopback browser origin) only, and never returns a secret value.\n\n## Install\n\n### With the DSH Plugin Manager\n\nInstall the npm package as a bundle in the active profile:\n\n```\nplugin_manager install_bundle  →  dsh-advanced-settings\n```\n\nThen open **Settings → Advanced settings**. The page registers as a `settings.section` with id `advanced-settings`, order `40`.\n\n### From a local checkout\n\n```\nplugin_manager install_bundle  →  /absolute/path/to/dsh-plugins/advanced-settings\n```\n\n",
+   "full_chars": 2099,
+   "sent_chars": 2099,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "fan56/dsh-tui-pi",
+   "chunk_id": "md_cap512-4b72139d235af28a",
+   "heading_path": "dsh-tui-pi > Configuration",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/fan56/dsh-tui-pi/blob/d917ab9b9c2d094d3b9a3ef21e3ef7f5ebd3b02e/README.md#configuration",
+   "citation_status": "pinned_commit",
+   "commit_sha": "d917ab9b9c2d094d3b9a3ef21e3ef7f5ebd3b02e",
+   "readme_sha256": "613dd018c43b8eb81ad689f5d1519445d735f35f26903cff27bccda6df376d4c",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nEverything lives in the plugin's `dsh-tui` entry config inside your profile's `cordis.patch.yml` (dsh 0.1.7 projects every volatile field of a plugin's declared Config schema into the settings surface) — but you rarely touch the file: **`/settings` browses and edits it in place** (searchable categories — Agent Presets / General / Models / Plugins / TUI — with live values, per-field descriptions, and an add-provider flow under Models). Language, theme, panel height, footer hints and icon set hot-apply on change; the rest reads at the next launch.\n\nMost knobs have sensible defaults and need no configuration. The few you might actually set:\n\n```yaml\n- id: dsh-tui         # the plugin's entry row in the profile patch\n  config:\n    language: zh-CN   # UI language — or just /language (asks on any surface; bundled: en, zh-CN, ja, ko)\n    theme: auto       # auto / light / dark / any registered theme name — or /theme\n    maxAgents: 4      # subagent concurrency, 0 = unlimited (also tunable in /agents → l)\n```\n\n`/agents → l` also mirrors the OFFICIAL dsh-subagent caps (`maxActiveSubagents`, default 8; `maxDepth`, default 1) as read-only rows — those belong to the `subagent` plugin entry and are edited in `/settings`, while the panel's own rows (maxAgents / maxRounds / maxRoundsGrace / the two fences) stay hot-editable here.\n\nUpgrading from dsh 0.1.5? Your old `~/.dsh/settings.yaml` `dsh-tui:` section is imported into the profile automatically on the first 0.1.7 boot (the original file is kept next to it as `settings.yaml.imported`).\n\nAdding a UI language is one JSON file in `~/.dsh/locales/` — a same-id file merges per key over the bundled one, a new id registers (details: [Settings browser & UI languages](docs/features/settings-i18n.md)). The session-store janitors (`retention` / `resume`) and ask-user timeouts (`askUser`) live in the same entry config with documented defaults.\n\n",
+   "full_chars": 1922,
+   "sent_chars": 1922,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "orfeomorello/dsh-websearch-stack",
+   "chunk_id": "md_cap512-54f8b907ac335b60",
+   "heading_path": "dsh-websearch-stack > Configuration",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/orfeomorello/dsh-websearch-stack/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "41ea962c645af0ef847342d7f4c39925bd5d68555b5237c131aa323956ef016a",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nTwo surfaces, because the web client's Plugins page can only write credentials:\n\n| What | Where | When it takes effect |\n|---|---|---|\n| API keys (`TAVILY_API_KEY`, `BRAVE_SEARCH_API_KEY`, `TINYFISH_API_KEY`, `EXA_API_KEY`) | the **Plugins page** → this bundle's page, through the settings card | the next request, no restart |\n| `enabled_providers`, `searxng_url`, `default_max_results`, `default_timeout_ms`, `cache_ttl_seconds` | your profile's `cordis.patch.yml` (or a `--patch` overlay) | at the next profile boot |\n\nThe second list is a host limitation, not a plugin one: in `@deepseek-ai/dsh-client-ui-plugin-manager` 0.2.0-rc.2 the page renders `plugins.bundle.config` **without** a config form, so a bundle's own fields never get a widget. The fields are declared volatile (each one a reference the Host can rewrite in place), so a form written against `plugins.row.config` — or any CLI tooling that writes the namespace — would apply them live; today the profile patch is the way.\n\n",
+   "full_chars": 1010,
+   "sent_chars": 1010,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "woshi-Tom/dsh-status-plugin",
+   "chunk_id": "md_cap512-2a5e8105e6c740f8",
+   "heading_path": "dsh-status-plugin > Usage > Runtime settings (settings page)",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/woshi-Tom/dsh-status-plugin/blob/HEAD/README.md#runtime-settings-settings-page",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2337bc629928384c0a82c93472467e07e7797a6dfaa34a02ced671cd99c3ba0e",
+   "readme_path": "README.md",
+   "quote": "### Runtime settings (settings page)\n\nSince 0.4.0 the plugin registers a **`dsh-status` settings namespace** (`@deepseek-ai/dsh-settings`). When the profile mounts the settings service, a **Status page appears in the web UI settings panel** (contributed to the `settings.section` slot) and the fields below become **live-tunable — a write takes effect without restarting the harness**:\n\n| Field | Default | Effect timing |\n|---|---|---|\n| `cpuWarning`, `memoryWarning`, `diskWarning`, `eventLoopWarning` | as above | live — the alert monitor re-judges on the next sample |\n| `hysteresis` | `0.1` | live |\n| `heartbeatMs`, `checkIntervalMs` | as above | live — timers are re-armed |\n| `exposeLanAddresses` | `false` | live — the next snapshot honors it |\n| `rateLimitPerMinute` | `300` | live — the limiter's cap is replaced |\n\n**Security boundary.** The settings page deliberately edits only this subset. `authToken` (a secret), `allowedOrigins`, `webhookUrl`/`webhookTimeoutMs` (channel endpoints), and `maxSubscribers`/`maxBufferedBytes` (hub caps) stay in cordis.yml — secrets and endpoints are never reachable from the browser surface. Without a settings service, the plugin runs exactly on its entry config, as before.\n\nThe settings transport is loopback-only (like the SSE auth constraint): a browser on a remote machine cannot read or write the namespace — it renders an unavailable state. Per-field \"reset\" buttons drop the user override so the field re-inherits the cordis.yml entry value.\n\n",
+   "full_chars": 1500,
+   "sent_chars": 1500,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Gum97/dsh-telegram",
+   "chunk_id": "md_cap512-9312221f258ca8c8",
+   "heading_path": "dsh-telegram > Settings page",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Gum97/dsh-telegram/blob/HEAD/README.md#settings-page",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1cacf220330644b95b54a3e194c6ed43a9b03556818a183ff8899b641d466154",
+   "readme_path": "README.md",
+   "quote": "## Settings page\n\nThe plugin registers the `telegram` settings namespace and ships a browser card\nkeyed on it, so the bot token, the allowed-user list, the working directory and\nthe display switches are editable from Settings → Plugins without touching a\nfile.\n\nTwo behaviours are worth knowing:\n\n- **The token is not stored in the settings document.** Secrets are stripped\n  from every wire response, so the card can only report *whether* a token is\n  configured, never show one. It writes through the credentials domain, and a\n  blank field leaves the stored token alone.\n- **Not every change applies live.** The allowed-user list and the display\n  switches take effect on the next message. The token reference, the working\n  directory and the on/off switch are read when the channel starts, so they\n  apply after DSH restarts — the card says so before you save, and the log\n  repeats it afterwards.\n\nValues pinned in the profile's `cordis.patch.yml` become the namespace's `base`\nlayer, so a deployment's choice survives until a user deliberately overrides it,\nand **Reset** on a field returns it to that value.\n\n",
+   "full_chars": 1116,
+   "sent_chars": 1116,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 16,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 16,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1871,
+  "prompt_tokens": 2522,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-ad581613770db8ce",
+   "repo": "oneinitAI/dsh-settings-plus",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e51a62b35794cd9b",
+   "repo": "DWJZ/dsh-allow",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0742d0fcb88ca23b",
+   "repo": "wendaokeliu-sys/dsh-skill-console",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d52803c13030f643",
+   "repo": "fishOfOUC/plugin-ui-controls",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-63f83c37834e502c",
+   "repo": "MeruSu/dsh-better-notice",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5eac5585b36479c9",
+   "repo": "orfeomorello/dsh-websearch-stack",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f764c8b45c62131c",
+   "repo": "oneinitAI/dsh-settings-plus",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] genius-alray/dsh-advanced-settings — dsh-advanced-settings\n# dsh-advanced-settings\n\nEnglish | [中文](README.zh.md)\n\nA searchable, Visual Studio Code-style settings page inside the Harness **Settings** panel, generated from every live plugin's Cordis `Config` schema.\n\n## Features\n\n- **One row per Config leaf field**, grouped by plugin, with a search box that matches plugin names, field paths and labels, plus a \"modified only\" filter.\n- **Volatile fields save immediately** through `ctx.settings.mutate` (revision-guarded, no plugin reload). Counters, caps, providers and other live-tunable values apply on the spot.\n- **Ordinary fields ask first**: the row's Apply opens a confirmation listing the plugin about to reload; the write goes through `ctx.configEditor.edit` and is rolled back by the runtime if it fails.\n- **Secrets stay on the Host.** Schema `role('secret')` fields and credential-looking names (`apiKey`, `token`, `password`, …) are stripped server-side; the page only shows a masked *set / not set* marker. Names ending in `Env` are variable names, not values, so they stay visible.\n- **Complex schemas degrade gracefully**: nested objects flatten into rows (deeper than four levels becomes a JSON row), `enum`s use a DSH dropdown, primitive arrays use chips, object/map/union values open a JSON editor.\n- **JSON editing uses CodeMirror 6** with the official `@codemirror/theme-one-dark` on dark pages and CodeMirror's built-in light theme otherwise, plus JSON linting. A **Edit as text** action opens the profile's configuration document for anything the forms cannot express.\n- **Local-only writes**: the Host API accepts writes from loopback clients (or a loopback browser origin) only, and never returns a secret value.\n\n## Install\n\n### With the DSH Plugin Manager\n\nInstall the npm package as a bundle in the active profile:\n\n```\nplugin_manager install_bundle  →  dsh-advanced-settings\n```\n\nThen open **Settings → Advanced settings**. The page registers as a `settings.section` with id `advanced-settings`, order `40`.\n\n### From a local checkout\n\n```\nplugin_manager install_bundle  →  /absolute/path/to/dsh-plugins/advanced-settings\n```\n\n\n\n[2] fan56/dsh-tui-pi — dsh-tui-pi > Configuration\n## Configuration\n\nEverything lives in the plugin's `dsh-tui` entry config inside your profile's `cordis.patch.yml` (dsh 0.1.7 projects every volatile field of a plugin's declared Config schema into the settings surface) — but you rarely touch the file: **`/settings` browses and edits it in place** (searchable categories — Agent Presets / General / Models / Plugins / TUI — with live values, per-field descriptions, and an add-provider flow under Models). Language, theme, panel height, footer hints and icon set hot-apply on change; the rest reads at the next launch.\n\nMost knobs have sensible defaults and need no configuration. The few you might actually set:\n\n```yaml\n- id: dsh-tui         # the plugin's entry row in the profile patch\n  config:\n    language: zh-CN   # UI language — or just /language (asks on any surface; bundled: en, zh-CN, ja, ko)\n    theme: auto       # auto / light / dark / any registered theme name — or /theme\n    maxAgents: 4      # subagent concurrency, 0 = unlimited (also tunable in /agents → l)\n```\n\n`/agents → l` also mirrors the OFFICIAL dsh-subagent caps (`maxActiveSubagents`, default 8; `maxDepth`, default 1) as read-only rows — those belong to the `subagent` plugin entry and are edited in `/settings`, while the panel's own rows (maxAgents / maxRounds / maxRoundsGrace / the two fences) stay hot-editable here.\n\nUpgrading from dsh 0.1.5? Your old `~/.dsh/settings.yaml` `dsh-tui:` section is imported into the profile automatically on the first 0.1.7 boot (the original file is kept next to it as `settings.yaml.imported`).\n\nAdding a UI language is one JSON file in `~/.dsh/locales/` — a same-id file merges per key over the bundled one, a new id registers (details: [Settings browser & UI languages](docs/features/settings-i18n.md)). The session-store janitors (`retention` / `resume`) and ask-user timeouts (`askUser`) live in the same entry config with documented defaults.\n\n\n\n[3] orfeomorello/dsh-websearch-stack — dsh-websearch-stack > Configuration\n## Configuration\n\nTwo surfaces, because the web client's Plugins page can only write credentials:\n\n| What | Where | When it takes effect |\n|---|---|---|\n| API keys (`TAVILY_API_KEY`, `BRAVE_SEARCH_API_KEY`, `TINYFISH_API_KEY`, `EXA_API_KEY`) | the **Plugins page** → this bundle's page, through the settings card | the next request, no restart |\n| `enabled_providers`, `searxng_url`, `default_max_results`, `default_timeout_ms`, `cache_ttl_seconds` | your profile's `cordis.patch.yml` (or a `--patch` overlay) | at the next profile boot |\n\nThe second list is a host limitation, not a plugin one: in `@deepseek-ai/dsh-client-ui-plugin-manager` 0.2.0-rc.2 the page renders `plugins.bundle.config` **without** a config form, so a bundle's own fields never get a widget. The fields are declared volatile (each one a reference the Host can rewrite in place), so a form written against `plugins.row.config` — or any CLI tooling that writes the namespace — would apply them live; today the profile patch is the way.\n\n\n\n[4] woshi-Tom/dsh-status-plugin — dsh-status-plugin > Usage > Runtime settings (settings page)\n### Runtime settings (settings page)\n\nSince 0.4.0 the plugin registers a **`dsh-status` settings namespace** (`@deepseek-ai/dsh-settings`). When the profile mounts the settings service, a **Status page appears in the web UI settings panel** (contributed to the `settings.section` slot) and the fields below become **live-tunable — a write takes effect without restarting the harness**:\n\n| Field | Default | Effect timing |\n|---|---|---|\n| `cpuWarning`, `memoryWarning`, `diskWarning`, `eventLoopWarning` | as above | live — the alert monitor re-judges on the next sample |\n| `hysteresis` | `0.1` | live |\n| `heartbeatMs`, `checkIntervalMs` | as above | live — timers are re-armed |\n| `exposeLanAddresses` | `false` | live — the next snapshot honors it |\n| `rateLimitPerMinute` | `300` | live — the limiter's cap is replaced |\n\n**Security boundary.** The settings page deliberately edits only this subset. `authToken` (a secret), `allowedOrigins`, `webhookUrl`/`webhookTimeoutMs` (channel endpoints), and `maxSubscribers`/`maxBufferedBytes` (hub caps) stay in cordis.yml — secrets and endpoints are never reachable from the browser surface. Without a settings service, the plugin runs exactly on its entry config, as before.\n\nThe settings transport is loopback-only (like the SSE auth constraint): a browser on a remote machine cannot read or write the namespace — it renders an unavailable state. Per-field \"reset\" buttons drop the user override so the field re-inherits the cordis.yml entry value.\n\n\n\n[5] Gum97/dsh-telegram — dsh-telegram > Settings page\n## Settings page\n\nThe plugin registers the `telegram` settings namespace and ships a browser card\nkeyed on it, so the bot token, the allowed-user list, the working directory and\nthe display switches are editable from Settings → Plugins without touching a\nfile.\n\nTwo behaviours are worth knowing:\n\n- **The token is not stored in the settings document.** Secrets are stripped\n  from every wire response, so the card can only report *whether* a token is\n  configured, never show one. It writes through the credentials domain, and a\n  blank field leaves the stored token alone.\n- **Not every change applies live.** The allowed-user list and the display\n  switches take effect on the next message. The token reference, the working\n  directory and the on/off switch are read when the channel starts, so they\n  apply after DSH restarts — the card says so before you save, and the log\n  repeats it afterwards.\n\nValues pinned in the profile's `cordis.patch.yml` become the namespace's `base`\nlayer, so a deployment's choice survives until a user deliberately overrides it,\nand **Reset** on a field returns it to that value.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Can I get one settings surface that enumerates every live plugin's Config leaves in a single searchable list, where the live-tunable values apply on the spot without reloading that plugin?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2522
+ },
+ "generation": {
+  "text": "Yes, the `genius-alray/dsh-advanced-settings` plugin provides a searchable, Visual Studio Code-style settings page inside the Harness **Settings** panel that enumerates every live plugin's Cordis `Config` schema leaf field [1]. It supports live-tunable values applying on the spot through `ctx.settings.mutate` for volatile fields (such as counters, caps, and providers) without requiring a plugin reload [1].\n\nIn contrast, the `fan56/dsh-tui-pi` plugin offers a settings surface via `/settings` that browses and edits volatile fields in place with live values, but it does not explicitly enumerate every live plugin's Config leaves in a single searchable list; instead, it organizes settings into categories like Agent Presets, General, Models, and Plugins [2].\n\nThe `orfeomorello/dsh-websearch-stack` plugin does not provide a settings surface for its own configuration fields; in version 0.2.0-rc.2, the Plugins page renders `plugins.bundle.config` without a config form, meaning a bundle's own fields never get a widget and must be set via a profile patch (`cordis.patch.yml`) instead [3].\n\nThe `woshi-Tom/dsh-status-plugin` registers a `dsh-status` settings namespace that appears in the web UI settings panel with live-t",
+  "raw_text": "Yes, the `genius-alray/dsh-advanced-settings` plugin provides a searchable, Visual Studio Code-style settings page inside the Harness **Settings** panel that enumerates every live plugin's Cordis `Config` schema leaf field [1]. It supports live-tunable values applying on the spot through `ctx.settings.mutate` for volatile fields (such as counters, caps, and providers) without requiring a plugin reload [1].\n\nIn contrast, the `fan56/dsh-tui-pi` plugin offers a settings surface via `/settings` that browses and edits volatile fields in place with live values, but it does not explicitly enumerate every live plugin's Config leaves in a single searchable list; instead, it organizes settings into categories like Agent Presets, General, Models, and Plugins [2].\n\nThe `orfeomorello/dsh-websearch-stack` plugin does not provide a settings surface for its own configuration fields; in version 0.2.0-rc.2, the Plugins page renders `plugins.bundle.config` without a config form, meaning a bundle's own fields never get a widget and must be set via a profile patch (`cordis.patch.yml`) instead [3].\n\nThe `woshi-Tom/dsh-status-plugin` registers a `dsh-status` settings namespace that appears in the web UI settings panel with live-t",
+  "thinking": "",
+  "prompt_tokens": 2522,
+  "completion_tokens": 280,
+  "ttft_ms": 1021.69,
+  "generation_ms": 17261.44,
+  "decode_ms": 16239.74,
+  "tokens_per_sec": 17.24,
+  "tokens_per_sec_incl_prefill": 16.22,
+  "finish_reason": "length"
+ },
+ "answer": "Yes, the `genius-alray/dsh-advanced-settings` plugin provides a searchable, Visual Studio Code-style settings page inside the Harness **Settings** panel that enumerates every live plugin's Cordis `Config` schema leaf field [1]. It supports live-tunable values applying on the spot through `ctx.settings.mutate` for volatile fields (such as counters, caps, and providers) without requiring a plugin reload [1].\n\nIn contrast, the `fan56/dsh-tui-pi` plugin offers a settings surface via `/settings` that browses and edits volatile fields in place with live values, but it does not explicitly enumerate every live plugin's Config leaves in a single searchable list; instead, it organizes settings into categories like Agent Presets, General, Models, and Plugins [2].\n\nThe `orfeomorello/dsh-websearch-stack` plugin does not provide a settings surface for its own configuration fields; in version 0.2.0-rc.2, the Plugins page renders `plugins.bundle.config` without a config form, meaning a bundle's own fields never get a widget and must be set via a profile patch (`cordis.patch.yml`) instead [3].\n\nThe `woshi-Tom/dsh-status-plugin` registers a `dsh-status` settings namespace that appears in the web UI settings panel with live-t",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "genius-alray/dsh-advanced-settings",
+   "chunk_id": "md_cap512-e633e4276f61fb69",
+   "heading_path": "dsh-advanced-settings",
+   "url": "https://github.com/genius-alray/dsh-advanced-settings/blob/HEAD/README.md#dsh-advanced-settings",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "fan56/dsh-tui-pi",
+   "chunk_id": "md_cap512-4b72139d235af28a",
+   "heading_path": "dsh-tui-pi > Configuration",
+   "url": "https://github.com/fan56/dsh-tui-pi/blob/d917ab9b9c2d094d3b9a3ef21e3ef7f5ebd3b02e/README.md#configuration",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "orfeomorello/dsh-websearch-stack",
+   "chunk_id": "md_cap512-54f8b907ac335b60",
+   "heading_path": "dsh-websearch-stack > Configuration",
+   "url": "https://github.com/orfeomorello/dsh-websearch-stack/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "woshi-Tom/dsh-status-plugin",
+   "chunk_id": "md_cap512-2a5e8105e6c740f8",
+   "heading_path": "dsh-status-plugin > Usage > Runtime settings (settings page)",
+   "url": "https://github.com/woshi-Tom/dsh-status-plugin/blob/HEAD/README.md#runtime-settings-settings-page",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "Gum97/dsh-telegram",
+   "chunk_id": "md_cap512-9312221f258ca8c8",
+   "heading_path": "dsh-telegram > Settings page",
+   "url": "https://github.com/Gum97/dsh-telegram/blob/HEAD/README.md#settings-page",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "genius-alray/dsh-advanced-settings",
+    "chunk_id": "md_cap512-e633e4276f61fb69",
+    "heading_path": "dsh-advanced-settings",
+    "citation_status": "head_only",
+    "url": "https://github.com/genius-alray/dsh-advanced-settings/blob/HEAD/README.md#dsh-advanced-settings"
+   },
+   {
+    "number": 2,
+    "repo": "fan56/dsh-tui-pi",
+    "chunk_id": "md_cap512-4b72139d235af28a",
+    "heading_path": "dsh-tui-pi > Configuration",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/fan56/dsh-tui-pi/blob/d917ab9b9c2d094d3b9a3ef21e3ef7f5ebd3b02e/README.md#configuration"
+   },
+   {
+    "number": 3,
+    "repo": "orfeomorello/dsh-websearch-stack",
+    "chunk_id": "md_cap512-54f8b907ac335b60",
+    "heading_path": "dsh-websearch-stack > Configuration",
+    "citation_status": "head_only",
+    "url": "https://github.com/orfeomorello/dsh-websearch-stack/blob/HEAD/README.md#configuration"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "In contrast, the `fan56/dsh-tui-pi` plugin offers a settings surface via `/settings` that browses and edits volatile fields in place with live values, but it does not explicitly enumerate every live plugin's Config leaves in a single search",
+   "The `orfeomorello/dsh-websearch-stack` plugin does not provide a settings surface for its own configuration fields;",
+   "The `woshi-Tom/dsh-status-plugin` registers a `dsh-status` settings namespace that appears in the web UI settings panel with live-t"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 107.492,
+  "evidence_ms": 61.66,
+  "generation_ms": 17261.44,
+  "ttft_ms": 1021.69,
+  "end_to_end_ms": 17430.59,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:14:36Z",
+   "generation_ms": 17266.6,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:14:36Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:14:36Z"
+ }
+}

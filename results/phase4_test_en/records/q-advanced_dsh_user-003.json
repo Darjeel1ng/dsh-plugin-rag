@@ -1,0 +1,516 @@
+{
+ "question_id": "q-advanced_dsh_user-003",
+ "task_type": null,
+ "subtype": null,
+ "question": "I have a screen recording of a UI bug sitting in a folder, and I want to watch it beside the conversation while I explain what goes wrong, with the clip's real resolution and frame count visible.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 140.869,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 11.256,
+    "encode_ms": 0.0,
+    "search_ms": 11.166
+   },
+   "dense": {
+    "retrieve_ms": 125.988,
+    "encode_ms": 104.401,
+    "search_ms": 21.779
+   },
+   "fusion_ms": 0.653,
+   "evidence_ms": 0.361,
+   "total_ms": 140.75
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "tyouter/dsh-recorder",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-32fb81a98fce9ae2",
+     "md_cap512-4b1060a78acdb11f",
+     "md_cap512-6a2f9935d4123bd0"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "Eclipse-NotFound/dsh-incident-studio",
+    "rrf_score": 0.170673076923,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b33b0069259da1ed",
+     "md_cap512-c32d4978cd64ba89",
+     "md_cap512-4759533fa4e6fba4"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "davidmercer0620-ai/dsh-game-preview",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d412755dc619772b"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "BillCx330/dsh-plugin-notify-sounds",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0797017490bb6c00"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Anilams/dsh-session-observer",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fa3e621517aa7ce5"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "linxuhao/Deepseek-Continuity",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-750213b9423e64e5",
+     "md_cap512-4839f92118d57c5e"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "haonan108/dsh-plugin-screenshot-tool",
+    "rrf_score": 0.091428571429,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-11a69798f20af464",
+     "md_cap512-e3443441512ecd21"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "DevTarlow/dsh-response-chime",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c75fb3144a595f87",
+     "md_cap512-e300c5d46a29fd42"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "citydirector/ui-locate-mcp",
+    "rrf_score": 0.084942084942,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e86245eccb83cd5a"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "thegabopacheco-sudo/dsh-plugin-screen-recorder",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c1e2d1669d3acf53"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "tyouter/dsh-recorder",
+   "chunk_id": "md_cap512-32fb81a98fce9ae2",
+   "heading_path": "dsh-recorder > The panel > Script syntax",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/tyouter/dsh-recorder/blob/HEAD/README.md#script-syntax",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4b6840eb20b3658707934955757dd549084f66f0c3c0348e2618aa61c69787da",
+   "readme_path": "README.md",
+   "quote": "The full, versioned grammar is in [docs/script-spec.md](docs/script-spec.md). Before spending a\nrecording, press **排练（不录制）**: it runs the same steps for real and lists `✓`/`✗` per step, so a\nwrong selector shows up in a second instead of in a wasted GIF.\n\n### Writing a script with another agent\n\nThe plugin's own agent knows its components and class names, but not the recorder's grammar. Hand it\nthe prompt:\n\n1. Press **复制给插件 agent 的 prompt**.\n2. Paste it into that plugin's agent conversation, replace the last paragraph with what you want to\n   see (`打开记录页，点 Structure，输入一句话…`), and send.\n3. The agent answers with one code block. Paste it into 录制脚本, press **排练（不录制）**, then **开始录制**.\n\nThe prompt carries the whole spec, so the other agent does not need this repository. If you also want\nit to use *real* selectors, send it the output of `recorder_scan` (the agent tool) for the panel you\nmean; the prompt tells it to prefer that list.\n\n## Agent tools\n\n| Tool | What it does |\n| --- | --- |\n| `recorder_windows` | Lists recordable windows (title, screen rect, size) and reports the capture backend. |\n| `recorder_scan` | Reads the live DOM and returns the visible interactive elements with real CSS selectors. |\n| `recorder_start` / `recorder_stop` | Manual start/stop; `start` returns a `probe` frame to check the target. |\n| `recorder_drive` | Runs steps against the live page without recording, or while a recording runs. |\n| `recorder_demo` | start → drive → settle → stop in one call. |\n\n",
+   "full_chars": 1497,
+   "sent_chars": 1497,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "Eclipse-NotFound/dsh-incident-studio",
+   "chunk_id": "md_cap512-b33b0069259da1ed",
+   "heading_path": "Incident Studio · dsh-incident-studio",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Eclipse-NotFound/dsh-incident-studio/blob/97592e6ce14527a323f42ec7fa9d50d8ff1d2f8f/README.md#incident-studio-dsh-incident-studio",
+   "citation_status": "pinned_commit",
+   "commit_sha": "97592e6ce14527a323f42ec7fa9d50d8ff1d2f8f",
+   "readme_sha256": "a56932935699df1da2dcecc416efeacd4202e22458c814014bd6daac10d4b081",
+   "readme_path": "README.md",
+   "quote": "# Incident Studio · dsh-incident-studio\n\nEnglish | [中文](README.zh.md)\n\nA right-sidebar plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that **puts screen frames, log lines and keyboard/mouse input on one millisecond timeline**. Record, mark the seconds that went wrong, drag boxes on the frame, type one sentence — then hand the agent a keyframe strip, an animated GIF, the aligned log slice and your description, straight into the composer.\n\nNothing here is game- or project-specific: log sources are configured, any program that writes a file works, programs can push events directly, and the input recorder is told which process to watch.\n\n## The problem it solves\n\nA hands-on bug report (\"I picked up the chest and the character floats\") is obvious **on screen** and obscure **in the log**. You write a sentence, the agent has to guess which of the last 900 log lines was \"that moment\" — and which key you happened to press.\n\nThis plugin ties four things to one clock:\n\n| Evidence | Where it comes from | Precision |\n|---|---|---|\n| Picture | Host-side frame capture (three paths, below) | 6 fps by default, every frame carries wall-clock time |\n| Events | Log file tailing, markers, HTTP ingest | line-write time, tens of ms; ingest can be exact |\n| Keys/mouse | Polling helper, only while a target owns the foreground | ~30 Hz, ±1 sample |\n| Your words | boxes drawn on the frame + one sentence | attached to the selected range |\n\nEvery delivered log line is prefixed with `[00:12.340]` relative to the recording start — the same origin as the frames and the key events — so the agent never has to guess the moment, or what you pressed.\n\n",
+   "full_chars": 1675,
+   "sent_chars": 1675,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "davidmercer0620-ai/dsh-game-preview",
+   "chunk_id": "md_cap512-d412755dc619772b",
+   "heading_path": "DSH Game Preview > Not a screen mirror",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/davidmercer0620-ai/dsh-game-preview/blob/7368b4cfd5b9f2fa8222416b4942dd5b9befaee4/README.md#not-a-screen-mirror",
+   "citation_status": "pinned_commit",
+   "commit_sha": "7368b4cfd5b9f2fa8222416b4942dd5b9befaee4",
+   "readme_sha256": "0c656fa49481437aebb575c9124e81dbf0aa76fd476be550a7e45c9bcebd6506",
+   "readme_path": "README.md",
+   "quote": "## Not a screen mirror\n\nA senior developer reviewed an early build and said it plainly:\n\n> *\"The preview is just a screen recording in the sidebar — useless with two monitors. The agent drives Unity through scripts in the background, the editor does nothing until the final test, then it flashes and the scene is finished.\"*\n\nThat is right, and it changed the design. Watching a live feed of an idle editor is pointless. What you actually want is **the moment the agent was done**:\n\n- **⏺ Result timeline** keeps a still only when the picture really changes (hash-gated, at most one every 4 s), so ten minutes of agent work becomes a handful of frames — a few hundred KB, near-zero CPU.\n- **One click makes a GIF** of those frames, straight into your project folder, ready to paste into a review or a PR.\n- **🗂 Project board** for the other half of the complaint — one screen, several games. Every workspace DSH knows appears as a card with its newest frame, frame count and last change; click one to switch the panel to it.\n- Recording is on by default and change-gated (8 s floor), so there is nothing to press and an idle editor stores nothing.\n- No continuous rendering, no second monitor required: open the panel when you want to *check the result*, not to babysit it.\n\n<p align=\"center\">\n  \n</p>\n\n<p align=\"center\"><em>Eight stills out of a 45-second recording of a finished build — what the agent produced, not a live feed.</em></p>\n\n",
+   "full_chars": 1441,
+   "sent_chars": 1441,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "BillCx330/dsh-plugin-notify-sounds",
+   "chunk_id": "md_cap512-0797017490bb6c00",
+   "heading_path": "dsh-plugin-notify-sounds > 📜 Changelog",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/BillCx330/dsh-plugin-notify-sounds/blob/bb258df3ddd25a02ddf9ba8ca4c04623436866a5/README.md#changelog",
+   "citation_status": "pinned_commit",
+   "commit_sha": "bb258df3ddd25a02ddf9ba8ca4c04623436866a5",
+   "readme_sha256": "82a5eb1c823b2eb98cd76b6ba5ed95ee36274515eaaf91fb73f5b9d0f8907aea",
+   "readme_path": "README.md",
+   "quote": "explorer.exe`: the previous launcher **failed silently** while the window was hidden — exit code 0, nothing happened, so a click did nothing at all. **Cost**: clicking while the page is hidden goes through the deep link, so the window takes about 0.5–1.5s longer.\n- **v1.9.3** (2026-11-02) **A visible-but-unfocused window now raises a system notification.** Notifications used to fire only while the page was hidden, but a window sitting in plain sight behind another app — or on a second screen while you type elsewhere — still reports `visible`, so that whole case was silent ([#5](https://github.com/BillCx330/dsh-plugin-notify-sounds/issues/5), thanks @myzc1000). The gate is now \"hidden **or** unfocused\". Minimised, tray-hidden and fully covered windows behave as before (Chromium's occlusion tracking marks those hidden).Two small fixes came along: a refused write while adding a clip left its uploaded file behind (it is deleted now), and a multi-line conversation title broke the toast title across lines (it is flattened to one).\n- **v1.9.2** (2026-10-30) **System notifications are titled with the conversation name.** They used to read \"Task finished / The agent has finished the current task\", so with several conversations open you had to click through to learn which one. The title now carries the conversation's name (from the `title` already on DSH's session rows, falling back to the workspace folder — and treating DSH's own \"Working directory: …\" fallback as unnamed, so only the folder segment shows), and the body is unchanged; a decision toast prefixes its body with the event so nothing is lost. Titles are trimmed at 48 characters, an untitled session keeps the old wording, and a raw session id is never shown. These fields exist since DSH 0.2.0 — not a new API — and when they are missing the behaviour is exactly what it was. **One cross-platform fix came along**: on Windows two windows uploading the same clip at once made the second report \"not audio\" (415) — POSIX lets `rename` overwrite, Windows refuses — and that refusal is now treated as success. ([#4](https://github.com/BillCx330/dsh-plugin-notify-sounds/issues/4), thanks @AdySnow",
+   "full_chars": 2171,
+   "sent_chars": 2171,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "thegabopacheco-sudo/dsh-plugin-screen-recorder",
+   "chunk_id": "md_cap512-c1e2d1669d3acf53",
+   "heading_path": "dsh-plugin-screen-recorder — Screen Recorder",
+   "repo_rank": 10,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/thegabopacheco-sudo/dsh-plugin-screen-recorder/blob/HEAD/README.md#dsh-plugin-screen-recorder-screen-recorder",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "78192a244f173147a0add3db92e0d50475cd585eb8f9f3e129afd49bf615189d",
+   "readme_path": "README.md",
+   "quote": "# dsh-plugin-screen-recorder — Screen Recorder\n\nGrabador de pantalla para DeepSeek Harness: graba el escritorio o una region con ffmpeg (gdigrab), lista grabaciones y usa rutas permitidas, confirmacion y auditoria.\n\n## Herramientas\n\n| Tool | Qué hace |\n|---|---|\n| `status` | Estado |\n| `record` | Grabar pantalla |\n| `list` | Listar grabaciones |\n\n## Instalación\n\nDesde **DSH → Settings → Plugins** instala `github:thegabopacheco-sudo/dsh-plugin-screen-recorder` y permite el script de instalación.\n\n```\ndsh plugin --profile <perfil> add github:thegabopacheco-sudo/dsh-plugin-screen-recorder\n```\n\n## Seguridad\n\n- Lectura por defecto; escritura solo con `confirm:true` y pedido explícito.\n- `DSH_SCREEN_RECORDER_MODE=read-only` desactiva acciones.\n- Listas blancas y auditoría en `<DSH_HOME>\\cache\\screen-recorder\\audit.jsonl`.\n\n## Licencia\n\nMIT © thegabopacheco-sudo\n",
+   "full_chars": 868,
+   "sent_chars": 868,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 17,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 17,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1920,
+  "prompt_tokens": 2598,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-fa3e621517aa7ce5",
+   "repo": "Anilams/dsh-session-observer",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-750213b9423e64e5",
+   "repo": "linxuhao/Deepseek-Continuity",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-11a69798f20af464",
+   "repo": "haonan108/dsh-plugin-screenshot-tool",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c75fb3144a595f87",
+   "repo": "DevTarlow/dsh-response-chime",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e86245eccb83cd5a",
+   "repo": "citydirector/ui-locate-mcp",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4b1060a78acdb11f",
+   "repo": "tyouter/dsh-recorder",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c32d4978cd64ba89",
+   "repo": "Eclipse-NotFound/dsh-incident-studio",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] tyouter/dsh-recorder — dsh-recorder > The panel > Script syntax\nThe full, versioned grammar is in [docs/script-spec.md](docs/script-spec.md). Before spending a\nrecording, press **排练（不录制）**: it runs the same steps for real and lists `✓`/`✗` per step, so a\nwrong selector shows up in a second instead of in a wasted GIF.\n\n### Writing a script with another agent\n\nThe plugin's own agent knows its components and class names, but not the recorder's grammar. Hand it\nthe prompt:\n\n1. Press **复制给插件 agent 的 prompt**.\n2. Paste it into that plugin's agent conversation, replace the last paragraph with what you want to\n   see (`打开记录页，点 Structure，输入一句话…`), and send.\n3. The agent answers with one code block. Paste it into 录制脚本, press **排练（不录制）**, then **开始录制**.\n\nThe prompt carries the whole spec, so the other agent does not need this repository. If you also want\nit to use *real* selectors, send it the output of `recorder_scan` (the agent tool) for the panel you\nmean; the prompt tells it to prefer that list.\n\n## Agent tools\n\n| Tool | What it does |\n| --- | --- |\n| `recorder_windows` | Lists recordable windows (title, screen rect, size) and reports the capture backend. |\n| `recorder_scan` | Reads the live DOM and returns the visible interactive elements with real CSS selectors. |\n| `recorder_start` / `recorder_stop` | Manual start/stop; `start` returns a `probe` frame to check the target. |\n| `recorder_drive` | Runs steps against the live page without recording, or while a recording runs. |\n| `recorder_demo` | start → drive → settle → stop in one call. |\n\n\n\n[2] Eclipse-NotFound/dsh-incident-studio — Incident Studio · dsh-incident-studio\n# Incident Studio · dsh-incident-studio\n\nEnglish | [中文](README.zh.md)\n\nA right-sidebar plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that **puts screen frames, log lines and keyboard/mouse input on one millisecond timeline**. Record, mark the seconds that went wrong, drag boxes on the frame, type one sentence — then hand the agent a keyframe strip, an animated GIF, the aligned log slice and your description, straight into the composer.\n\nNothing here is game- or project-specific: log sources are configured, any program that writes a file works, programs can push events directly, and the input recorder is told which process to watch.\n\n## The problem it solves\n\nA hands-on bug report (\"I picked up the chest and the character floats\") is obvious **on screen** and obscure **in the log**. You write a sentence, the agent has to guess which of the last 900 log lines was \"that moment\" — and which key you happened to press.\n\nThis plugin ties four things to one clock:\n\n| Evidence | Where it comes from | Precision |\n|---|---|---|\n| Picture | Host-side frame capture (three paths, below) | 6 fps by default, every frame carries wall-clock time |\n| Events | Log file tailing, markers, HTTP ingest | line-write time, tens of ms; ingest can be exact |\n| Keys/mouse | Polling helper, only while a target owns the foreground | ~30 Hz, ±1 sample |\n| Your words | boxes drawn on the frame + one sentence | attached to the selected range |\n\nEvery delivered log line is prefixed with `[00:12.340]` relative to the recording start — the same origin as the frames and the key events — so the agent never has to guess the moment, or what you pressed.\n\n\n\n[3] davidmercer0620-ai/dsh-game-preview — DSH Game Preview > Not a screen mirror\n## Not a screen mirror\n\nA senior developer reviewed an early build and said it plainly:\n\n> *\"The preview is just a screen recording in the sidebar — useless with two monitors. The agent drives Unity through scripts in the background, the editor does nothing until the final test, then it flashes and the scene is finished.\"*\n\nThat is right, and it changed the design. Watching a live feed of an idle editor is pointless. What you actually want is **the moment the agent was done**:\n\n- **⏺ Result timeline** keeps a still only when the picture really changes (hash-gated, at most one every 4 s), so ten minutes of agent work becomes a handful of frames — a few hundred KB, near-zero CPU.\n- **One click makes a GIF** of those frames, straight into your project folder, ready to paste into a review or a PR.\n- **🗂 Project board** for the other half of the complaint — one screen, several games. Every workspace DSH knows appears as a card with its newest frame, frame count and last change; click one to switch the panel to it.\n- Recording is on by default and change-gated (8 s floor), so there is nothing to press and an idle editor stores nothing.\n- No continuous rendering, no second monitor required: open the panel when you want to *check the result*, not to babysit it.\n\n<p align=\"center\">\n  \n</p>\n\n<p align=\"center\"><em>Eight stills out of a 45-second recording of a finished build — what the agent produced, not a live feed.</em></p>\n\n\n\n[4] BillCx330/dsh-plugin-notify-sounds — dsh-plugin-notify-sounds > 📜 Changelog\nexplorer.exe`: the previous launcher **failed silently** while the window was hidden — exit code 0, nothing happened, so a click did nothing at all. **Cost**: clicking while the page is hidden goes through the deep link, so the window takes about 0.5–1.5s longer.\n- **v1.9.3** (2026-11-02) **A visible-but-unfocused window now raises a system notification.** Notifications used to fire only while the page was hidden, but a window sitting in plain sight behind another app — or on a second screen while you type elsewhere — still reports `visible`, so that whole case was silent ([#5](https://github.com/BillCx330/dsh-plugin-notify-sounds/issues/5), thanks @myzc1000). The gate is now \"hidden **or** unfocused\". Minimised, tray-hidden and fully covered windows behave as before (Chromium's occlusion tracking marks those hidden).Two small fixes came along: a refused write while adding a clip left its uploaded file behind (it is deleted now), and a multi-line conversation title broke the toast title across lines (it is flattened to one).\n- **v1.9.2** (2026-10-30) **System notifications are titled with the conversation name.** They used to read \"Task finished / The agent has finished the current task\", so with several conversations open you had to click through to learn which one. The title now carries the conversation's name (from the `title` already on DSH's session rows, falling back to the workspace folder — and treating DSH's own \"Working directory: …\" fallback as unnamed, so only the folder segment shows), and the body is unchanged; a decision toast prefixes its body with the event so nothing is lost. Titles are trimmed at 48 characters, an untitled session keeps the old wording, and a raw session id is never shown. These fields exist since DSH 0.2.0 — not a new API — and when they are missing the behaviour is exactly what it was. **One cross-platform fix came along**: on Windows two windows uploading the same clip at once made the second report \"not audio\" (415) — POSIX lets `rename` overwrite, Windows refuses — and that refusal is now treated as success. ([#4](https://github.com/BillCx330/dsh-plugin-notify-sounds/issues/4), thanks @AdySnow\n\n[5] thegabopacheco-sudo/dsh-plugin-screen-recorder — dsh-plugin-screen-recorder — Screen Recorder\n# dsh-plugin-screen-recorder — Screen Recorder\n\nGrabador de pantalla para DeepSeek Harness: graba el escritorio o una region con ffmpeg (gdigrab), lista grabaciones y usa rutas permitidas, confirmacion y auditoria.\n\n## Herramientas\n\n| Tool | Qué hace |\n|---|---|\n| `status` | Estado |\n| `record` | Grabar pantalla |\n| `list` | Listar grabaciones |\n\n## Instalación\n\nDesde **DSH → Settings → Plugins** instala `github:thegabopacheco-sudo/dsh-plugin-screen-recorder` y permite el script de instalación.\n\n```\ndsh plugin --profile <perfil> add github:thegabopacheco-sudo/dsh-plugin-screen-recorder\n```\n\n## Seguridad\n\n- Lectura por defecto; escritura solo con `confirm:true` y pedido explícito.\n- `DSH_SCREEN_RECORDER_MODE=read-only` desactiva acciones.\n- Listas blancas y auditoría en `<DSH_HOME>\\cache\\screen-recorder\\audit.jsonl`.\n\n## Licencia\n\nMIT © thegabopacheco-sudo\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I have a screen recording of a UI bug sitting in a folder, and I want to watch it beside the conversation while I explain what goes wrong, with the clip's real resolution and frame count visible.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2598
+ },
+ "generation": {
+  "text": "The provided passages do not describe a plugin that plays back a screen recording file from a local folder while displaying it in the conversation sidebar with visible resolution and frame count.\n\nPassage [5] describes `dsh-plugin-screen-recorder` (owner: `thegabopacheco-sudo/dsh-plugin-screen-recorder`), which uses `ffmpeg` (gdigrab) to **record** the screen or a region, lists recordings, and uses allowed paths, but it does not mention a playback feature for existing files in a folder or a UI to show resolution/frame count during a conversation.\n\nPassage [3] describes `dsh-game-preview` (owner: `davidmercer0620-ai/dsh-game-preview`), which shows a **result timeline** of frames from a finished build (hash-gated, at most one every 4s) and allows generating a GIF, but it is designed for checking agent results, not for playing back a specific user-provided recording file in the conversation context.\n\nPassage [2] describes `dsh-incident-studio` (owner: `Eclipse-NotFound/dsh-incident-studio`), which puts screen frames, logs, and input on a timeline and allows dragging boxes on frames, but it focuses on recording and marking errors in real-time rather than playing a pre-existing file",
+  "raw_text": "The provided passages do not describe a plugin that plays back a screen recording file from a local folder while displaying it in the conversation sidebar with visible resolution and frame count.\n\nPassage [5] describes `dsh-plugin-screen-recorder` (owner: `thegabopacheco-sudo/dsh-plugin-screen-recorder`), which uses `ffmpeg` (gdigrab) to **record** the screen or a region, lists recordings, and uses allowed paths, but it does not mention a playback feature for existing files in a folder or a UI to show resolution/frame count during a conversation.\n\nPassage [3] describes `dsh-game-preview` (owner: `davidmercer0620-ai/dsh-game-preview`), which shows a **result timeline** of frames from a finished build (hash-gated, at most one every 4s) and allows generating a GIF, but it is designed for checking agent results, not for playing back a specific user-provided recording file in the conversation context.\n\nPassage [2] describes `dsh-incident-studio` (owner: `Eclipse-NotFound/dsh-incident-studio`), which puts screen frames, logs, and input on a timeline and allows dragging boxes on frames, but it focuses on recording and marking errors in real-time rather than playing a pre-existing file",
+  "thinking": "",
+  "prompt_tokens": 2598,
+  "completion_tokens": 280,
+  "ttft_ms": 1006.83,
+  "generation_ms": 17370.1,
+  "decode_ms": 16363.27,
+  "tokens_per_sec": 17.11,
+  "tokens_per_sec_incl_prefill": 16.12,
+  "finish_reason": "length"
+ },
+ "answer": "The provided passages do not describe a plugin that plays back a screen recording file from a local folder while displaying it in the conversation sidebar with visible resolution and frame count.\n\nPassage [5] describes `dsh-plugin-screen-recorder` (owner: `thegabopacheco-sudo/dsh-plugin-screen-recorder`), which uses `ffmpeg` (gdigrab) to **record** the screen or a region, lists recordings, and uses allowed paths, but it does not mention a playback feature for existing files in a folder or a UI to show resolution/frame count during a conversation.\n\nPassage [3] describes `dsh-game-preview` (owner: `davidmercer0620-ai/dsh-game-preview`), which shows a **result timeline** of frames from a finished build (hash-gated, at most one every 4s) and allows generating a GIF, but it is designed for checking agent results, not for playing back a specific user-provided recording file in the conversation context.\n\nPassage [2] describes `dsh-incident-studio` (owner: `Eclipse-NotFound/dsh-incident-studio`), which puts screen frames, logs, and input on a timeline and allows dragging boxes on frames, but it focuses on recording and marking errors in real-time rather than playing a pre-existing file",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "tyouter/dsh-recorder",
+   "chunk_id": "md_cap512-32fb81a98fce9ae2",
+   "heading_path": "dsh-recorder > The panel > Script syntax",
+   "url": "https://github.com/tyouter/dsh-recorder/blob/HEAD/README.md#script-syntax",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "Eclipse-NotFound/dsh-incident-studio",
+   "chunk_id": "md_cap512-b33b0069259da1ed",
+   "heading_path": "Incident Studio · dsh-incident-studio",
+   "url": "https://github.com/Eclipse-NotFound/dsh-incident-studio/blob/97592e6ce14527a323f42ec7fa9d50d8ff1d2f8f/README.md#incident-studio-dsh-incident-studio",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "davidmercer0620-ai/dsh-game-preview",
+   "chunk_id": "md_cap512-d412755dc619772b",
+   "heading_path": "DSH Game Preview > Not a screen mirror",
+   "url": "https://github.com/davidmercer0620-ai/dsh-game-preview/blob/7368b4cfd5b9f2fa8222416b4942dd5b9befaee4/README.md#not-a-screen-mirror",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "BillCx330/dsh-plugin-notify-sounds",
+   "chunk_id": "md_cap512-0797017490bb6c00",
+   "heading_path": "dsh-plugin-notify-sounds > 📜 Changelog",
+   "url": "https://github.com/BillCx330/dsh-plugin-notify-sounds/blob/bb258df3ddd25a02ddf9ba8ca4c04623436866a5/README.md#changelog",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "thegabopacheco-sudo/dsh-plugin-screen-recorder",
+   "chunk_id": "md_cap512-c1e2d1669d3acf53",
+   "heading_path": "dsh-plugin-screen-recorder — Screen Recorder",
+   "url": "https://github.com/thegabopacheco-sudo/dsh-plugin-screen-recorder/blob/HEAD/README.md#dsh-plugin-screen-recorder-screen-recorder",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 5,
+    "repo": "thegabopacheco-sudo/dsh-plugin-screen-recorder",
+    "chunk_id": "md_cap512-c1e2d1669d3acf53",
+    "heading_path": "dsh-plugin-screen-recorder — Screen Recorder",
+    "citation_status": "head_only",
+    "url": "https://github.com/thegabopacheco-sudo/dsh-plugin-screen-recorder/blob/HEAD/README.md#dsh-plugin-screen-recorder-screen-recorder"
+   },
+   {
+    "number": 3,
+    "repo": "davidmercer0620-ai/dsh-game-preview",
+    "chunk_id": "md_cap512-d412755dc619772b",
+    "heading_path": "DSH Game Preview > Not a screen mirror",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/davidmercer0620-ai/dsh-game-preview/blob/7368b4cfd5b9f2fa8222416b4942dd5b9befaee4/README.md#not-a-screen-mirror"
+   },
+   {
+    "number": 2,
+    "repo": "Eclipse-NotFound/dsh-incident-studio",
+    "chunk_id": "md_cap512-b33b0069259da1ed",
+    "heading_path": "Incident Studio · dsh-incident-studio",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Eclipse-NotFound/dsh-incident-studio/blob/97592e6ce14527a323f42ec7fa9d50d8ff1d2f8f/README.md#incident-studio-dsh-incident-studio"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   4
+  ],
+  "uncited_claims": [
+   "The provided passages do not describe a plugin that plays back a screen recording file from a local folder while displaying it in the conversation sidebar with visible resolution and frame count."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 140.869,
+  "evidence_ms": 63.0,
+  "generation_ms": 17370.1,
+  "ttft_ms": 1006.83,
+  "end_to_end_ms": 17573.97,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:13:27Z",
+   "generation_ms": 17375.69,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:13:27Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:13:27Z"
+ }
+}

@@ -1,0 +1,476 @@
+{
+ "question_id": "q-vague_requirement-033",
+ "task_type": null,
+ "subtype": null,
+ "question": "What can I tune about the dsh-git-ops commit agent — the model, extra commit instructions, output tokens and a timeout?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 89.468,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.048,
+    "encode_ms": 0.0,
+    "search_ms": 10.077
+   },
+   "dense": {
+    "retrieve_ms": 76.461,
+    "encode_ms": 54.532,
+    "search_ms": 21.613
+   },
+   "fusion_ms": 0.4,
+   "evidence_ms": 0.206,
+   "total_ms": 89.373
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "codehz/dsh-git-ops",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-948884acdae1e1f3",
+     "md_cap512-342676f36cd80ad8",
+     "md_cap512-0d12d53aeb18f9a2"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "William20100221/dsh-context-graph",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-937f68daf53764a7",
+     "md_cap512-cba2d0023340e549",
+     "md_cap512-1c6043d66168db3d"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "ruaibeite/dsh-agent-ci",
+    "rrf_score": 0.123333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e0b3a091451de963",
+     "md_cap512-6b4ead75bd0e5ad1"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "unclecode/toolshrink",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-18a01b2c5eb09945",
+     "md_cap512-c4fc812414ef93e1"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "smwyylc/dsh-work-diary",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-38e26f7b05410c8d"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "qingyou002/dsh-git-commit",
+    "rrf_score": 0.10394265233,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c27ae9b44d3ca364",
+     "md_cap512-c2dc1fc13fe4aaf6",
+     "md_cap512-06a2f9ac7540e8f8"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "viztor/dsh-jujutsu",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a292323b7847a012",
+     "md_cap512-9dfa80ea2a2865f2",
+     "md_cap512-7b6ee0c15de14bf0"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "havoc-rao/dsh-git-commit-agent",
+    "rrf_score": 0.098701298701,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-28b81bc7fcb023a9",
+     "md_cap512-7a169ef38a7535de",
+     "md_cap512-839e84dc41b118a8"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "nmindz/stupid-comments",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0067e0a04a9432c7"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "auggie246/dsh-output-styles",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-daf359453daf567e"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "codehz/dsh-git-ops",
+   "chunk_id": "md_cap512-948884acdae1e1f3",
+   "heading_path": "dsh-git-ops",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#dsh-git-ops",
+   "citation_status": "pinned_commit",
+   "commit_sha": "78ea657f1ad519ba7db874e498b101c3c7abad93",
+   "readme_sha256": "316e81950edd9a69055f8ce8691a2f20300f5709253692168c8585cb8b437579",
+   "readme_path": "README.md",
+   "quote": "# dsh-git-ops\n\nA standalone DeepSeek Harness plugin that shows safe Git action recommendations above the conversation composer.\n\nThe plugin combines Git status recommendations with two deliberately narrow Host-side write operations:\n\n- the Host runs a bounded, local, read-only `git status --porcelain=v2 --branch --untracked-files=normal` probe;\n- the browser derives Commit and Push recommendations from those facts;\n- outside a repository, the panel can initialize Git without staging files or creating a commit;\n- Commit and Commit & Push ask the Host to start a one-shot `spawn` child and inject a capped user/assistant transcript into its initial prompt;\n- the child can use an independently configured provider/model and only reviews, stages, and creates the commit;\n- Push runs directly on the Host as a bounded, non-interactive plain `git push`; Commit & Push does the same only after the Host verifies the child-created commit;\n- the panel can list local branches and immediately switch to one by asking the Host to run a guarded `git switch`;\n- the Host owns run status, cancellation, timeout, post-run Git verification, and refresh-safe result display without adding a message to the parent conversation.\n\n",
+   "full_chars": 1218,
+   "sent_chars": 1218,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "codehz/dsh-git-ops",
+   "chunk_id": "md_cap512-eb9c6ad36731c865",
+   "heading_path": "dsh-git-ops > Recommendations",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#recommendations",
+   "citation_status": "pinned_commit",
+   "commit_sha": "78ea657f1ad519ba7db874e498b101c3c7abad93",
+   "readme_sha256": "316e81950edd9a69055f8ce8691a2f20300f5709253692168c8585cb8b437579",
+   "readme_path": "README.md",
+   "quote": "## Recommendations\n\n| Repository state | Panel behavior |\n| --- | --- |\n| Dirty, no conflicts | Commit; also Commit & Push when an upstream exists and the branch is not behind |\n| Clean and ahead of a configured upstream | Push |\n| Diverged | Sync guidance; Commit remains available when safe |\n| Conflicted | Conflict guidance; only an already-safe Push may remain |\n| Detached HEAD | Unsupported guidance |\n| Clean, behind-only, or without upstream | Persistent branch entry; status details remain available |\n| Non-repository | Initialize Git entry |\n| No working directory or unavailable Git executable | Hidden |\n\n`ahead` and `behind` are relative to the Host's **locally known upstream tracking ref**. The branch selector reads only `refs/heads`; it never displays remote branches or creates tracking branches. The plugin never runs `git fetch`, accesses the network, selects a remote, or configures an upstream.\n\n",
+   "full_chars": 920,
+   "sent_chars": 920,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "codehz/dsh-git-ops",
+   "chunk_id": "md_cap512-342676f36cd80ad8",
+   "heading_path": "dsh-git-ops > Commit agent settings",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#commit-agent-settings",
+   "citation_status": "pinned_commit",
+   "commit_sha": "78ea657f1ad519ba7db874e498b101c3c7abad93",
+   "readme_sha256": "316e81950edd9a69055f8ce8691a2f20300f5709253692168c8585cb8b437579",
+   "readme_path": "README.md",
+   "quote": "## Commit agent settings\n\n**Settings → Plugins** selects one provider/model for Commit and Commit & Push, accepts optional custom commit instructions, and configures maximum output tokens (default 8192) and total timeout (default 10 minutes). The selector uses the Host-wide `llm.models` catalog. A saved route remains visible when temporarily absent from the catalog; execution still validates the route strictly.\n\nWhen no commit model is configured, each run follows the parent Agent's current provider/model without persisting that choice. Once a fixed route is configured, an unavailable model fails explicitly and never falls back to the parent model. Custom commit instructions are trimmed, limited to 4000 characters, and appended to the Host-owned action prompt. They cannot override the built-in safety boundary.\n\nThe spawn child receives a Host-built user/assistant transcript (tool calls and results omitted), a structured output schema, a commit-specific persona, an absolute depth cap, and a parent-tool allow-list of `read` / `grep` / `glob` (names the parent does not have are dropped). The Host then registers a scoped `git` tool on that child only — the main session never sees it, and `bash` / `write` / `edit` stay stripped. That git tool has no `sandbox_permissions` / `justification` fields: it runs argv-equivalent Git through `ctx.subprocess`. Inspect commands include `status`, `diff` (including `--no-index`), `log`, `show`, `blame`, and listing `branch` / `tag` / `stash`; mutations stay limited to `add`, `rm --cached`, `commit -m`, and `restore --staged`. It must not amend, rebase, reset, rewrite history, ask questions, or silently include unrelated changes. Switching the commit model therefore starts a fresh prompt instead of replaying a fork seed that cannot reuse the parent KV cache.\n\n",
+   "full_chars": 1821,
+   "sent_chars": 1821,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "codehz/dsh-git-ops",
+   "chunk_id": "md_cap512-5e587251ae8bcc1f",
+   "heading_path": "dsh-git-ops > Safety boundary",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#safety-boundary",
+   "citation_status": "pinned_commit",
+   "commit_sha": "78ea657f1ad519ba7db874e498b101c3c7abad93",
+   "readme_sha256": "316e81950edd9a69055f8ce8691a2f20300f5709253692168c8585cb8b437579",
+   "readme_path": "README.md",
+   "quote": "## Safety boundary\n\nThe Client sends only the current Session-scoped Remote request; it cannot supply a filesystem path. The Host resolves the live Agent and reads `agent.session.header.cwd`. Read-only Git commands are spawned without a shell, with optional locks disabled, cancellation forwarding, timeouts, and bounded stdout/stderr.\n\nRepository initialization and branch switching are the only direct Host-side write operations. Initialization is offered only when the status probe reports that the working directory is outside a repository. The Host rechecks that condition under the Agent's idle maintenance phase and runs only `git init`; it does not stage files or create an initial commit. Initialization is single-flight per canonical working directory and never accepts a browser-supplied path.\n\nBranch switching is disabled in the UI while the Agent is running or the status is dirty. The Host also requires and atomically claims the Agent's idle maintenance phase, so a stale or direct Remote caller cannot switch underneath a running Agent. Before switching, the Host independently verifies that the exact target exists in the local `refs/heads` allowlist and that staged, unstaged, untracked, and conflicted changes are all absent. Switches are single-flight per working directory, keep normal Git locking enabled, use an independent bounded timeout, and run as argv-equivalent `git -c core.hooksPath=/dev/null switch --no-guess -- <branch>` so checkout hooks cannot execute. The plugin never stashes automatically and does not fetch or create a branch from a remote reference.\n\nThe Host does not execute regular commit commands itself. It starts a registered `spawn` provider inside `agent.runMaintenance()`, and the child only prepares one commit; it is explicitly forbidden from pushing. The Host records HEAD/branch/upstream status before and after the run and treats repository facts as authoritative. For Push, it directly spawns argv-equivalent `git push` without a shell or extra Git arguments, disables terminal credential prompts, bounds output and runtime, and preserves normal Git configuration and pre-push hooks. Commit & Push invokes that same operation only after the Host verifies the child-created commit hash, parent, branch, and upstream. A created commit with failed push, cancellation, timeout, or contradictory model output is partial success rather than a rollback. Cancellation never resets, unstages, deletes, or otherwise rewinds user work.\n\n",
+   "full_chars": 2483,
+   "sent_chars": 2483,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "codehz/dsh-git-ops",
+   "chunk_id": "md_cap512-0d12d53aeb18f9a2",
+   "heading_path": "dsh-git-ops > Install in a DSH profile",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#install-in-a-dsh-profile",
+   "citation_status": "pinned_commit",
+   "commit_sha": "78ea657f1ad519ba7db874e498b101c3c7abad93",
+   "readme_sha256": "316e81950edd9a69055f8ce8691a2f20300f5709253692168c8585cb8b437579",
+   "readme_path": "README.md",
+   "quote": "## Install in a DSH profile\n\nBuild the package first when installing from a local checkout:\n\n```bash\nbun install\nbun run check\ndsh plugin --profile web add .\n```\n\nThe package declares `dsh.bundle.patch`, so DSH adds its bundle to the profile automatically. The shipped patch inserts the independent Host entry; the Host loader discovers the package's `dsh.client` export and adds its web bundle to the client roster.\n\nRemove it with:\n\n```bash\ndsh plugin --profile web remove dsh-git-ops\n```\n\nNo DSH source checkout changes are required.\n\n## Refresh behavior\n\nThere is no Git-status polling, file watcher, or network operation such as `git fetch`. While a Git action run is active, the panel polls only the Host's in-memory run view so it can survive page refresh and offer cancellation. A probe runs when the Panel mounts, when its Session changes, when the Agent transitions from running to idle, after a completed or partial initialization, and after a successful or refused branch-switch attempt. Opening the Git status panel, returning to a visible browser tab, or refocusing the browser window also schedules a deduplicated refresh while the Agent is idle. Automatic panel, visibility, and focus refreshes are skipped while the Agent is running; the existing running-to-idle transition refreshes afterward.\n\nEvery visible panel state—repository status, non-repository initialization, and probe error—has a manual refresh button in its header. Manual refresh remains available while the Agent is running. The button is disabled while its probe is in flight, and newer probes supersede older results. External Git changes can remain stale until one of these event-driven or manual refreshes; no periodic polling is used.\n\n## Development\n\n```bash\nbun run typecheck\nbun run test\nbun run build\n# or all three:\nbun run check\n```\n\nMain exports:\n\n- `dsh-git-ops` — Host service and probe helpers\n- `dsh-git-ops/client` — browser plugin\n- `dsh-git-ops/types` — shared DTOs\n- `dsh-git-ops/policy` — browser-safe recommendation policy\n- `dsh-git-ops/typert` — Host Typert contribution\n- `dsh-git-ops/remote` — Client Typert contribution\n",
+   "full_chars": 2131,
+   "sent_chars": 2131,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 5,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "codehz/dsh-git-ops"
+  ],
+  "expanded_from_readme": 2,
+  "unique_after_dedupe": 5,
+  "selected": 5,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "codehz/dsh-git-ops"
+  ],
+  "sent_tokens": 1813,
+  "prompt_tokens": 2449,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] codehz/dsh-git-ops — dsh-git-ops\n# dsh-git-ops\n\nA standalone DeepSeek Harness plugin that shows safe Git action recommendations above the conversation composer.\n\nThe plugin combines Git status recommendations with two deliberately narrow Host-side write operations:\n\n- the Host runs a bounded, local, read-only `git status --porcelain=v2 --branch --untracked-files=normal` probe;\n- the browser derives Commit and Push recommendations from those facts;\n- outside a repository, the panel can initialize Git without staging files or creating a commit;\n- Commit and Commit & Push ask the Host to start a one-shot `spawn` child and inject a capped user/assistant transcript into its initial prompt;\n- the child can use an independently configured provider/model and only reviews, stages, and creates the commit;\n- Push runs directly on the Host as a bounded, non-interactive plain `git push`; Commit & Push does the same only after the Host verifies the child-created commit;\n- the panel can list local branches and immediately switch to one by asking the Host to run a guarded `git switch`;\n- the Host owns run status, cancellation, timeout, post-run Git verification, and refresh-safe result display without adding a message to the parent conversation.\n\n\n\n[2] codehz/dsh-git-ops — dsh-git-ops > Recommendations\n## Recommendations\n\n| Repository state | Panel behavior |\n| --- | --- |\n| Dirty, no conflicts | Commit; also Commit & Push when an upstream exists and the branch is not behind |\n| Clean and ahead of a configured upstream | Push |\n| Diverged | Sync guidance; Commit remains available when safe |\n| Conflicted | Conflict guidance; only an already-safe Push may remain |\n| Detached HEAD | Unsupported guidance |\n| Clean, behind-only, or without upstream | Persistent branch entry; status details remain available |\n| Non-repository | Initialize Git entry |\n| No working directory or unavailable Git executable | Hidden |\n\n`ahead` and `behind` are relative to the Host's **locally known upstream tracking ref**. The branch selector reads only `refs/heads`; it never displays remote branches or creates tracking branches. The plugin never runs `git fetch`, accesses the network, selects a remote, or configures an upstream.\n\n\n\n[3] codehz/dsh-git-ops — dsh-git-ops > Commit agent settings\n## Commit agent settings\n\n**Settings → Plugins** selects one provider/model for Commit and Commit & Push, accepts optional custom commit instructions, and configures maximum output tokens (default 8192) and total timeout (default 10 minutes). The selector uses the Host-wide `llm.models` catalog. A saved route remains visible when temporarily absent from the catalog; execution still validates the route strictly.\n\nWhen no commit model is configured, each run follows the parent Agent's current provider/model without persisting that choice. Once a fixed route is configured, an unavailable model fails explicitly and never falls back to the parent model. Custom commit instructions are trimmed, limited to 4000 characters, and appended to the Host-owned action prompt. They cannot override the built-in safety boundary.\n\nThe spawn child receives a Host-built user/assistant transcript (tool calls and results omitted), a structured output schema, a commit-specific persona, an absolute depth cap, and a parent-tool allow-list of `read` / `grep` / `glob` (names the parent does not have are dropped). The Host then registers a scoped `git` tool on that child only — the main session never sees it, and `bash` / `write` / `edit` stay stripped. That git tool has no `sandbox_permissions` / `justification` fields: it runs argv-equivalent Git through `ctx.subprocess`. Inspect commands include `status`, `diff` (including `--no-index`), `log`, `show`, `blame`, and listing `branch` / `tag` / `stash`; mutations stay limited to `add`, `rm --cached`, `commit -m`, and `restore --staged`. It must not amend, rebase, reset, rewrite history, ask questions, or silently include unrelated changes. Switching the commit model therefore starts a fresh prompt instead of replaying a fork seed that cannot reuse the parent KV cache.\n\n\n\n[4] codehz/dsh-git-ops — dsh-git-ops > Safety boundary\n## Safety boundary\n\nThe Client sends only the current Session-scoped Remote request; it cannot supply a filesystem path. The Host resolves the live Agent and reads `agent.session.header.cwd`. Read-only Git commands are spawned without a shell, with optional locks disabled, cancellation forwarding, timeouts, and bounded stdout/stderr.\n\nRepository initialization and branch switching are the only direct Host-side write operations. Initialization is offered only when the status probe reports that the working directory is outside a repository. The Host rechecks that condition under the Agent's idle maintenance phase and runs only `git init`; it does not stage files or create an initial commit. Initialization is single-flight per canonical working directory and never accepts a browser-supplied path.\n\nBranch switching is disabled in the UI while the Agent is running or the status is dirty. The Host also requires and atomically claims the Agent's idle maintenance phase, so a stale or direct Remote caller cannot switch underneath a running Agent. Before switching, the Host independently verifies that the exact target exists in the local `refs/heads` allowlist and that staged, unstaged, untracked, and conflicted changes are all absent. Switches are single-flight per working directory, keep normal Git locking enabled, use an independent bounded timeout, and run as argv-equivalent `git -c core.hooksPath=/dev/null switch --no-guess -- <branch>` so checkout hooks cannot execute. The plugin never stashes automatically and does not fetch or create a branch from a remote reference.\n\nThe Host does not execute regular commit commands itself. It starts a registered `spawn` provider inside `agent.runMaintenance()`, and the child only prepares one commit; it is explicitly forbidden from pushing. The Host records HEAD/branch/upstream status before and after the run and treats repository facts as authoritative. For Push, it directly spawns argv-equivalent `git push` without a shell or extra Git arguments, disables terminal credential prompts, bounds output and runtime, and preserves normal Git configuration and pre-push hooks. Commit & Push invokes that same operation only after the Host verifies the child-created commit hash, parent, branch, and upstream. A created commit with failed push, cancellation, timeout, or contradictory model output is partial success rather than a rollback. Cancellation never resets, unstages, deletes, or otherwise rewinds user work.\n\n\n\n[5] codehz/dsh-git-ops — dsh-git-ops > Install in a DSH profile\n## Install in a DSH profile\n\nBuild the package first when installing from a local checkout:\n\n```bash\nbun install\nbun run check\ndsh plugin --profile web add .\n```\n\nThe package declares `dsh.bundle.patch`, so DSH adds its bundle to the profile automatically. The shipped patch inserts the independent Host entry; the Host loader discovers the package's `dsh.client` export and adds its web bundle to the client roster.\n\nRemove it with:\n\n```bash\ndsh plugin --profile web remove dsh-git-ops\n```\n\nNo DSH source checkout changes are required.\n\n## Refresh behavior\n\nThere is no Git-status polling, file watcher, or network operation such as `git fetch`. While a Git action run is active, the panel polls only the Host's in-memory run view so it can survive page refresh and offer cancellation. A probe runs when the Panel mounts, when its Session changes, when the Agent transitions from running to idle, after a completed or partial initialization, and after a successful or refused branch-switch attempt. Opening the Git status panel, returning to a visible browser tab, or refocusing the browser window also schedules a deduplicated refresh while the Agent is idle. Automatic panel, visibility, and focus refreshes are skipped while the Agent is running; the existing running-to-idle transition refreshes afterward.\n\nEvery visible panel state—repository status, non-repository initialization, and probe error—has a manual refresh button in its header. Manual refresh remains available while the Agent is running. The button is disabled while its probe is in flight, and newer probes supersede older results. External Git changes can remain stale until one of these event-driven or manual refreshes; no periodic polling is used.\n\n## Development\n\n```bash\nbun run typecheck\nbun run test\nbun run build\n# or all three:\nbun run check\n```\n\nMain exports:\n\n- `dsh-git-ops` — Host service and probe helpers\n- `dsh-git-ops/client` — browser plugin\n- `dsh-git-ops/types` — shared DTOs\n- `dsh-git-ops/policy` — browser-safe recommendation policy\n- `dsh-git-ops/typert` — Host Typert contribution\n- `dsh-git-ops/remote` — Client Typert contribution\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What can I tune about the dsh-git-ops commit agent — the model, extra commit instructions, output tokens and a timeout?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2449
+ },
+ "generation": {
+  "text": "For the `codehz/dsh-git-ops` commit agent, you can tune the following settings via **Settings → Plugins**:\n\n*   **Model**: Select one provider/model from the Host-wide `llm.models` catalog [3]. If no model is configured, the run follows the parent Agent's current provider/model; if a fixed route is configured, an unavailable model fails explicitly without falling back [3].\n*   **Extra Commit Instructions**: Provide optional custom instructions that are trimmed to a maximum of 4000 characters and appended to the Host-owned action prompt [3]. These cannot override the built-in safety boundary [3].\n*   **Output Tokens**: Configure the maximum output tokens, with a default value of 8192 [3].\n*   **Timeout**: Configure the total timeout, with a default value of 10 minutes [3].\n\nNote: The passages do not specify whether these settings can be tuned for the `Commit & Push` action separately from the `Commit` action, only that the selector configures settings for \"Commit and Commit & Push\" [3].",
+  "raw_text": "For the `codehz/dsh-git-ops` commit agent, you can tune the following settings via **Settings → Plugins**:\n\n*   **Model**: Select one provider/model from the Host-wide `llm.models` catalog [3]. If no model is configured, the run follows the parent Agent's current provider/model; if a fixed route is configured, an unavailable model fails explicitly without falling back [3].\n*   **Extra Commit Instructions**: Provide optional custom instructions that are trimmed to a maximum of 4000 characters and appended to the Host-owned action prompt [3]. These cannot override the built-in safety boundary [3].\n*   **Output Tokens**: Configure the maximum output tokens, with a default value of 8192 [3].\n*   **Timeout**: Configure the total timeout, with a default value of 10 minutes [3].\n\nNote: The passages do not specify whether these settings can be tuned for the `Commit & Push` action separately from the `Commit` action, only that the selector configures settings for \"Commit and Commit & Push\" [3].",
+  "thinking": "",
+  "prompt_tokens": 2449,
+  "completion_tokens": 229,
+  "ttft_ms": 1103.07,
+  "generation_ms": 24050.11,
+  "decode_ms": 22947.03,
+  "tokens_per_sec": 9.98,
+  "tokens_per_sec_incl_prefill": 9.52,
+  "finish_reason": "stop"
+ },
+ "answer": "For the `codehz/dsh-git-ops` commit agent, you can tune the following settings via **Settings → Plugins**:\n\n*   **Model**: Select one provider/model from the Host-wide `llm.models` catalog [3]. If no model is configured, the run follows the parent Agent's current provider/model; if a fixed route is configured, an unavailable model fails explicitly without falling back [3].\n*   **Extra Commit Instructions**: Provide optional custom instructions that are trimmed to a maximum of 4000 characters and appended to the Host-owned action prompt [3]. These cannot override the built-in safety boundary [3].\n*   **Output Tokens**: Configure the maximum output tokens, with a default value of 8192 [3].\n*   **Timeout**: Configure the total timeout, with a default value of 10 minutes [3].\n\nNote: The passages do not specify whether these settings can be tuned for the `Commit & Push` action separately from the `Commit` action, only that the selector configures settings for \"Commit and Commit & Push\" [3].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "codehz/dsh-git-ops",
+   "chunk_id": "md_cap512-948884acdae1e1f3",
+   "heading_path": "dsh-git-ops",
+   "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#dsh-git-ops",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "codehz/dsh-git-ops",
+   "chunk_id": "md_cap512-eb9c6ad36731c865",
+   "heading_path": "dsh-git-ops > Recommendations",
+   "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#recommendations",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "codehz/dsh-git-ops",
+   "chunk_id": "md_cap512-342676f36cd80ad8",
+   "heading_path": "dsh-git-ops > Commit agent settings",
+   "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#commit-agent-settings",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "codehz/dsh-git-ops",
+   "chunk_id": "md_cap512-5e587251ae8bcc1f",
+   "heading_path": "dsh-git-ops > Safety boundary",
+   "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#safety-boundary",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "codehz/dsh-git-ops",
+   "chunk_id": "md_cap512-0d12d53aeb18f9a2",
+   "heading_path": "dsh-git-ops > Install in a DSH profile",
+   "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#install-in-a-dsh-profile",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "codehz/dsh-git-ops",
+    "chunk_id": "md_cap512-342676f36cd80ad8",
+    "heading_path": "dsh-git-ops > Commit agent settings",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/codehz/dsh-git-ops/blob/78ea657f1ad519ba7db874e498b101c3c7abad93/README.md#commit-agent-settings"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "For the `codehz/dsh-git-ops` commit agent, you can tune the following settings via **Settings → Plugins**:",
+   "If no model is configured, the run follows the parent Agent's current provider/model;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 7,
+  "n_sentences": 9,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 89.468,
+  "evidence_ms": 22.42,
+  "generation_ms": 24050.11,
+  "ttft_ms": 1103.07,
+  "end_to_end_ms": 24162.0,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:00:11Z",
+   "generation_ms": 24055.43,
+   "finish_reason": "stop",
+   "completion_tokens": 229
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:00:11Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:00:11Z"
+ }
+}

@@ -1,0 +1,102 @@
+{
+  "dataset_manifest_version": "dsh-readme-rag/frozen-dataset/v1",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "generated_at": "2026-11-20T06:43:08Z",
+  "source_snapshot": {
+    "snapshot_name": "dsh-plugin-readme-corpus-20261118",
+    "snapshot_path": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-plugin-readme-corpus-20261118\\dsh-plugin-readme-corpus-20261118",
+    "schema_version": "dsh-plugin-readme-corpus/v2",
+    "readme_corpus": {
+      "file": "readme_corpus.jsonl",
+      "size_bytes": 318791054,
+      "sha256": "f187a7813dd083aa0f033c44b4a4710a78eeddbdcbe867cb3b054a5f5968537f"
+    },
+    "distribution_archive": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-plugin-readme-corpus-20261118.tar.zst",
+    "distribution_archive_sha256": "f2bfe522f71c25f97a912574da943bf5803bb20cbe858a1b6ffa4910fe89226d",
+    "per_file_checksums": "checksums.sha256 (shipped inside the snapshot)",
+    "modified": false
+  },
+  "processed_corpus": {
+    "path": "data/processed/tier_a_corpus.jsonl",
+    "size_bytes": 311717830,
+    "sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "records": 24339,
+    "format": "JSON Lines, UTF-8, one object per line, '\\n' terminated",
+    "record_order": "source readme_corpus.jsonl order (stable for a fixed snapshot)",
+    "fields": "all source fields preserved verbatim; see schema_version"
+  },
+  "processed_manifest": {
+    "path": "data/processed/tier_a_manifest.jsonl",
+    "size_bytes": 41333477,
+    "sha256": "e665a53d96f82842ce04b1f7d80d36bb40cbcf2dc61446d33d8051a732fb1369",
+    "records": 24339,
+    "note": "identical to processed_corpus minus the 'readme' field"
+  },
+  "holdout_corpus": {
+    "path": "data/holdout/tier_b_corpus.jsonl",
+    "size_bytes": 2230637,
+    "sha256": "c8613e7ba15403ddedea358ca490dc766af46d8a9c183932189e4fb4d24bdc57",
+    "records": 233,
+    "tier": "B",
+    "status": "retained, excluded from the main experiment corpus"
+  },
+  "excluded_corpus": {
+    "path": "data/holdout/excluded_corpus.jsonl",
+    "size_bytes": 2514314,
+    "sha256": "54ef2b030a05835112c98a55b87953e4ccc61254929043c53e6274a520f4b8a7",
+    "records": 1,
+    "status": "deliberately removed from the main corpus; kept verbatim for audit",
+    "reason_by_repo": {
+      "losebird/dsh-plugin-market": "README truncated by the 2.5 MB fetch cap (raw.truncated=true); cleaned length 2,097,323 chars is a 4.8x outlier against the next longest README (437,293), and the captured text is provably incomplete"
+    }
+  },
+  "lineage": {
+    "previous_dataset": {
+      "dataset_id": "sha256:ca29cfdde9682b0817c6462a76206f6bd45f7d54151142c53d1e10e7ec560962",
+      "records": 24340,
+      "created_at": "2026-11-20T04:53:37Z"
+    },
+    "current_dataset": {
+      "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+      "records": 24339
+    },
+    "removed_repos": [
+      "losebird/dsh-plugin-market"
+    ],
+    "removal_reason": "source README acquisition truncation (2.5 MB fetch cap)",
+    "change_type": "exclusion_only",
+    "note": "One repository was removed from the main corpus. No record was re-classified, re-validated, edited, or otherwise changed; the excluded record is preserved verbatim in excluded_corpus."
+  },
+  "counts": {
+    "source_records": 24573,
+    "tier_a": 24339,
+    "tier_b": 233,
+    "excluded_tier_a": 1,
+    "other_tier": 0
+  },
+  "checks": {
+    "expected_tier_a": 24339,
+    "expected_tier_b": 233,
+    "tier_a_matches": true,
+    "tier_b_matches": true,
+    "no_duplicate_repo_id_in_tier_a": true,
+    "no_duplicate_content_sha256_in_tier_a": true,
+    "no_empty_readme_in_tier_a": true,
+    "no_missing_required_fields_in_source": true,
+    "excluded_records": 1,
+    "exclusion_list_fully_applied": true,
+    "all_records_routed": true
+  },
+  "generation": {
+    "script": "scripts/prepare_corpus.py",
+    "script_sha256": "e274d8ee90ccb7ebb8dbc33edf05f82900a2c9412ed2445c2c226d43019c8768",
+    "command": "python.exe scripts/prepare_corpus.py",
+    "python": "3.12.10",
+    "cwd": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project",
+    "duration_seconds": 5.7,
+    "deterministic": true,
+    "determinism_note": "Corpus bytes are reproducible for a fixed snapshot. generated_at, duration_seconds and command are run metadata and are not part of the corpus; pass --generated-at to reproduce this manifest byte-for-byte."
+  },
+  "schema_version": "dsh-plugin-readme-corpus/v2",
+  "tier_a_stats_file": "data/processed/tier_a_stats.json"
+}

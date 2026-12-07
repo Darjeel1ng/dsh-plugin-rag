@@ -1,0 +1,486 @@
+{
+ "question_id": "q-beginner-024",
+ "task_type": null,
+ "subtype": null,
+ "question": "I've just finished a messy session with dsh-report-studio. What do I actually say to the agent to get a handoff document, and where does the saved file go?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 85.566,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 10.284,
+    "encode_ms": 0.0,
+    "search_ms": 10.069
+   },
+   "dense": {
+    "retrieve_ms": 72.698,
+    "encode_ms": 51.283,
+    "search_ms": 21.217
+   },
+   "fusion_ms": 0.441,
+   "evidence_ms": 0.197,
+   "total_ms": 85.466
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "ciceroyang/dsh-report-studio",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e273955c87706efb",
+     "md_cap512-af78e54a3deb2136",
+     "md_cap512-2a05738033021e7a"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "MacilyDots/dsh-session-inherit",
+    "rrf_score": 0.139492753623,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3eac848d1d4dd7ea",
+     "md_cap512-f53a3685a37aa0ea",
+     "md_cap512-4da00dbc98a18f58"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "dyrcjqlgcj/dsh-hindsight-local",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-950adcbb1cffd897"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "Iambatman1928/dsh-xingye",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8a4f5b258386f8c8"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Danceiny/gotry",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bb8e69b27988db87"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "geml-spec/gemworks",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f06f5f0f7d48ee8e"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "whiteS18/dsh-handoff-button",
+    "rrf_score": 0.096078431373,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9e87f2585105650e",
+     "md_cap512-7bd5165d515a8ee5",
+     "md_cap512-b117b72f163a2796"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "StephenEvenson/dsh-plugin-elevenlabs-callback",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4834d01d342445b1",
+     "md_cap512-9ee7699b188ffc67"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "fangqian616/dsh-say",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8be18e634ce8d544"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "ElioFanyu/dsh-handoff-doc",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e789102478c6b8ef",
+     "md_cap512-510b4ff37210d1e5",
+     "md_cap512-a6d52cddf8a71f34"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "ciceroyang/dsh-report-studio",
+   "chunk_id": "md_cap512-e273955c87706efb",
+   "heading_path": "dsh-report-studio",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#dsh-report-studio",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8cadf5e9e0c30b47540146b69d334ee84b8b5265",
+   "readme_sha256": "cfd477a48e0ee3ac123130bdafd31fa6598e79000de7cbbb0c48fe4305bb82e5",
+   "readme_path": "README.md",
+   "quote": "# dsh-report-studio\n\n**When your agent finishes work, have it write up what happened — into something you can actually hand over.**\n\nTurn one session into a **daily report / weekly report / handoff document / WeChat-article draft**,\neach sealed with a verifiable receipt block (report hash + artifact hashes) so later\nchanges to the saved report or referenced artifacts are detectable.\n\n> Status: usable. See [Releases](https://github.com/ciceroyang/dsh-report-studio/releases) for current versions. Tracks the Harness developer preview; interfaces may change.\n\n## Features\n\n- **4 ready templates**: `daily`, `weekly`, `handoff`, `article`\n- **Deterministic session extraction**: user asks, todo snapshots, turn/step stats,\n  token ledger, tool calls, produced files, shell commands, errors and blocks —\n  all read from the durable session event log, never from the model's memory\n- **Verifiable receipt block**: session id, workspace, generation time, report\n  SHA-256 and artifact SHA-256 appended to every saved report\n- **Safe persistence**: target paths are confined to the session workspace;\n  absolute-path escapes and `..` traversal are rejected\n- **Report index**: `report_index` lists every saved report with kind, date, session and verification status, and can write the index as Markdown or HTML\n- **Customizable templates**: override built-in templates wholesale (placeholders below)\n- **No build step**: plain ESM; install via `dsh plugin` or load with a `--patch` overlay\n\n## Install\n\nRequires Node.js ≥ 18 and DeepSeek Harness.\n\n### Option 1: plugin install (needs pnpm)\n\n    dsh plugin --profile web add github:ciceroyang/dsh-report-studio#v0.4.7\n\n### Option 2: local source overlay (no pnpm)\n\n    git clone https://github.com/ciceroyang/dsh-report-studio.git\n\n    # my-report.yml (the plugin path MUST be absolute):\n    # - insert:\n    #     - id: report-studio\n    #       name: '/absolute/path/to/dsh-report-studio/index.js'\n\n    dsh web --patch ./my-report.yml\n\n",
+   "full_chars": 1983,
+   "sent_chars": 1983,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "ciceroyang/dsh-report-studio",
+   "chunk_id": "md_cap512-af78e54a3deb2136",
+   "heading_path": "dsh-report-studio > Usage",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#usage",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8cadf5e9e0c30b47540146b69d334ee84b8b5265",
+   "readme_sha256": "cfd477a48e0ee3ac123130bdafd31fa6598e79000de7cbbb0c48fe4305bb82e5",
+   "readme_path": "README.md",
+   "quote": "## Usage\n\nTell the agent either of:\n\n- \"Write today's work report.\"\n- \"Turn this session into a handoff document for the next person.\"\n\nThe bundled `work-report` skill teaches the agent the full workflow:\n\n1. `report_generate` produces a draft with hard data plus `[[待写:…]]` prose slots;\n2. the agent fills the slots from session facts only;\n3. `report_save` writes the file and appends the receipt;\n4. the agent replies with the saved path and the report hash.\n\nDefault save location: `reports/<kind>-<date>.md` inside the workspace.\n\nFor an instant draft preview without a model round trip, type the slash command:\n\n    /report daily     # weekly / handoff / article also work\n\n## Tools\n\n### report_generate\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `kind` | yes | `daily` / `weekly` / `handoff` / `article` |\n| `title` | no | custom title; falls back to the session title |\n| `period` | no | period label (e.g. \"2026-08-11 ~ 2026-08-17\") for weekly |\n\nReturns the full Markdown draft; prose sections are `[[待写:…]]` markers.\n\n### report_save\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `content` | yes | final Markdown (receipt is appended automatically) |\n| `path` | no | target path; defaults to `reports/<kind>-<date>.md` |\n| `kind` | no | used for the default filename |\n| `artifacts` | no | produced file paths; existing files get hashed into the receipt |\n| `format` | no | `md` (default) / `html` — standalone forwardable document; the original Markdown is embedded in a hidden source block so `report_verify` still verifies it |\n\nReturns the absolute path, report SHA-256, and verified artifact hashes.\n\n### report_week\n\nAggregates every persisted session of the current workspace (logs under\n`$DSH_HOME/sessions`) plus the live session into a weekly draft with a\nper-session table. Reading historical logs needs Node ≥ 22.15 (built-in zstd);\nolder Node degrades gracefully to the current session only.\n\n",
+   "full_chars": 1930,
+   "sent_chars": 1930,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "ciceroyang/dsh-report-studio",
+   "chunk_id": "md_cap512-993e6bfb56075d77",
+   "heading_path": "dsh-report-studio > Tools > report_verify",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#reportverify",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8cadf5e9e0c30b47540146b69d334ee84b8b5265",
+   "readme_sha256": "cfd477a48e0ee3ac123130bdafd31fa6598e79000de7cbbb0c48fe4305bb82e5",
+   "readme_path": "README.md",
+   "quote": "### report_verify\n\nIndependently re-checks a saved report's receipt: recomputes the report SHA-256 and every artifact hash, reporting match/missing per item.\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `path` | yes | saved report file (inside the workspace) |\n| `dir` | no | batch mode: verify every `.md` **and `.html`** report under this workspace-relative directory; returns matched/mismatched/no-receipt summary |\n\n### report_index\n\nLists every saved report under a directory (default `reports/`, recursive, `.md` and `.html`) as an index: kind, date, session, verification status and artifact count. Verification reuses `report_verify`'s logic, so the index shows at a glance which reports are still intact.\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `dir` | no | directory to index (workspace-relative); default `reports` |\n| `format` | no | `md` (default) or `html` |\n| `save` | no | optional path to write the index to; without it the tool returns text only and writes nothing |\n\n",
+   "full_chars": 1003,
+   "sent_chars": 1003,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "ciceroyang/dsh-report-studio",
+   "chunk_id": "md_cap512-c630e8cf7b0f69ab",
+   "heading_path": "dsh-report-studio > Tools > report_publish",
+   "repo_rank": 1,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#reportpublish",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8cadf5e9e0c30b47540146b69d334ee84b8b5265",
+   "readme_sha256": "cfd477a48e0ee3ac123130bdafd31fa6598e79000de7cbbb0c48fe4305bb82e5",
+   "readme_path": "README.md",
+   "quote": "### report_publish\n\nPublish a report to Feishu (custom bot webhook) or Notion (page); `target=dry` previews the payload without sending anything.\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `target` | yes | `feishu` / `notion` / `dry` |\n| `content` | no | report text; otherwise read from `path` |\n| `path` | no | saved report file (inside the workspace) |\n| `title` | no | Feishu prefix / Notion page title |\n\nConfiguration: plugin config `publish.feishuWebhook` / `publish.notionToken` + `publish.notionParentPageId`, or env vars `FEISHU_WEBHOOK` / `NOTION_TOKEN` / `NOTION_PARENT_PAGE_ID`. Real publishing fails loudly without them; dry mode always works.\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `title` | no | custom title |\n| `period` | no | period label, e.g. \"2026-08-11 ~ 2026-08-17\" |\n\n",
+   "full_chars": 813,
+   "sent_chars": 813,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "ciceroyang/dsh-report-studio",
+   "chunk_id": "md_cap512-2a05738033021e7a",
+   "heading_path": "dsh-report-studio > Custom templates",
+   "repo_rank": 1,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#custom-templates",
+   "citation_status": "pinned_commit",
+   "commit_sha": "8cadf5e9e0c30b47540146b69d334ee84b8b5265",
+   "readme_sha256": "cfd477a48e0ee3ac123130bdafd31fa6598e79000de7cbbb0c48fe4305bb82e5",
+   "readme_path": "README.md",
+   "quote": "## Custom templates\n\nTemplates are plain Markdown with stable placeholders (data sections are filled\ndeterministically by the plugin):\n\n    {{TITLE}} {{DATE}} {{PERIOD}}\n    {{META}}    session id / workspace / time range / title\n    {{TASKS}}   user asks + latest todo snapshot\n    {{STATS}}   turns / steps / tool calls / token ledger / end reasons\n    {{TOOLS}}   tool call table\n    {{FILES}}   produced and read files\n    {{COMMANDS}} shell commands run\n    {{ERRORS}}  tool errors and blocks\n    {{TIMELINE}} per-turn timeline\n    {{SESSIONS}} weekly session table (report_week aggregation)\n\nProse sections are written as `[[待写:…]]` and must be filled before saving.\n\nPoint the plugin at a custom directory:\n\n    - insert:\n        - id: report-studio\n          name: dsh-report-studio\n          config:\n            templatesDirs:\n              - '/absolute/path/to/my-templates'\n\nCopy any file from this repo's `templates/` directory as a starting point.\n\n## Receipt example\n\n    ## 报告凭据 Report Receipt\n\n    | 项 | 值 |\n    |---|---|\n    | 会话 Session | session-1c1e5d0c-… |\n    | 工作区 Workspace | /Users/you/project |\n    | 生成时间 Generated | 2026-08-14T08:00:00.000Z |\n    | 报告哈希 Report SHA-256 | 9f2c… |\n    | 产物 Artifacts | README.md → 3a1b… |\n\n",
+   "full_chars": 1249,
+   "sent_chars": 1249,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 6,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "ciceroyang/dsh-report-studio"
+  ],
+  "expanded_from_readme": 3,
+  "unique_after_dedupe": 6,
+  "selected": 5,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 1,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "ciceroyang/dsh-report-studio"
+  ],
+  "sent_tokens": 1901,
+  "prompt_tokens": 2556,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-025335d915e178ee",
+   "repo": "ciceroyang/dsh-report-studio",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] ciceroyang/dsh-report-studio — dsh-report-studio\n# dsh-report-studio\n\n**When your agent finishes work, have it write up what happened — into something you can actually hand over.**\n\nTurn one session into a **daily report / weekly report / handoff document / WeChat-article draft**,\neach sealed with a verifiable receipt block (report hash + artifact hashes) so later\nchanges to the saved report or referenced artifacts are detectable.\n\n> Status: usable. See [Releases](https://github.com/ciceroyang/dsh-report-studio/releases) for current versions. Tracks the Harness developer preview; interfaces may change.\n\n## Features\n\n- **4 ready templates**: `daily`, `weekly`, `handoff`, `article`\n- **Deterministic session extraction**: user asks, todo snapshots, turn/step stats,\n  token ledger, tool calls, produced files, shell commands, errors and blocks —\n  all read from the durable session event log, never from the model's memory\n- **Verifiable receipt block**: session id, workspace, generation time, report\n  SHA-256 and artifact SHA-256 appended to every saved report\n- **Safe persistence**: target paths are confined to the session workspace;\n  absolute-path escapes and `..` traversal are rejected\n- **Report index**: `report_index` lists every saved report with kind, date, session and verification status, and can write the index as Markdown or HTML\n- **Customizable templates**: override built-in templates wholesale (placeholders below)\n- **No build step**: plain ESM; install via `dsh plugin` or load with a `--patch` overlay\n\n## Install\n\nRequires Node.js ≥ 18 and DeepSeek Harness.\n\n### Option 1: plugin install (needs pnpm)\n\n    dsh plugin --profile web add github:ciceroyang/dsh-report-studio#v0.4.7\n\n### Option 2: local source overlay (no pnpm)\n\n    git clone https://github.com/ciceroyang/dsh-report-studio.git\n\n    # my-report.yml (the plugin path MUST be absolute):\n    # - insert:\n    #     - id: report-studio\n    #       name: '/absolute/path/to/dsh-report-studio/index.js'\n\n    dsh web --patch ./my-report.yml\n\n\n\n[2] ciceroyang/dsh-report-studio — dsh-report-studio > Usage\n## Usage\n\nTell the agent either of:\n\n- \"Write today's work report.\"\n- \"Turn this session into a handoff document for the next person.\"\n\nThe bundled `work-report` skill teaches the agent the full workflow:\n\n1. `report_generate` produces a draft with hard data plus `[[待写:…]]` prose slots;\n2. the agent fills the slots from session facts only;\n3. `report_save` writes the file and appends the receipt;\n4. the agent replies with the saved path and the report hash.\n\nDefault save location: `reports/<kind>-<date>.md` inside the workspace.\n\nFor an instant draft preview without a model round trip, type the slash command:\n\n    /report daily     # weekly / handoff / article also work\n\n## Tools\n\n### report_generate\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `kind` | yes | `daily` / `weekly` / `handoff` / `article` |\n| `title` | no | custom title; falls back to the session title |\n| `period` | no | period label (e.g. \"2026-08-11 ~ 2026-08-17\") for weekly |\n\nReturns the full Markdown draft; prose sections are `[[待写:…]]` markers.\n\n### report_save\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `content` | yes | final Markdown (receipt is appended automatically) |\n| `path` | no | target path; defaults to `reports/<kind>-<date>.md` |\n| `kind` | no | used for the default filename |\n| `artifacts` | no | produced file paths; existing files get hashed into the receipt |\n| `format` | no | `md` (default) / `html` — standalone forwardable document; the original Markdown is embedded in a hidden source block so `report_verify` still verifies it |\n\nReturns the absolute path, report SHA-256, and verified artifact hashes.\n\n### report_week\n\nAggregates every persisted session of the current workspace (logs under\n`$DSH_HOME/sessions`) plus the live session into a weekly draft with a\nper-session table. Reading historical logs needs Node ≥ 22.15 (built-in zstd);\nolder Node degrades gracefully to the current session only.\n\n\n\n[3] ciceroyang/dsh-report-studio — dsh-report-studio > Tools > report_verify\n### report_verify\n\nIndependently re-checks a saved report's receipt: recomputes the report SHA-256 and every artifact hash, reporting match/missing per item.\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `path` | yes | saved report file (inside the workspace) |\n| `dir` | no | batch mode: verify every `.md` **and `.html`** report under this workspace-relative directory; returns matched/mismatched/no-receipt summary |\n\n### report_index\n\nLists every saved report under a directory (default `reports/`, recursive, `.md` and `.html`) as an index: kind, date, session, verification status and artifact count. Verification reuses `report_verify`'s logic, so the index shows at a glance which reports are still intact.\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `dir` | no | directory to index (workspace-relative); default `reports` |\n| `format` | no | `md` (default) or `html` |\n| `save` | no | optional path to write the index to; without it the tool returns text only and writes nothing |\n\n\n\n[4] ciceroyang/dsh-report-studio — dsh-report-studio > Tools > report_publish\n### report_publish\n\nPublish a report to Feishu (custom bot webhook) or Notion (page); `target=dry` previews the payload without sending anything.\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `target` | yes | `feishu` / `notion` / `dry` |\n| `content` | no | report text; otherwise read from `path` |\n| `path` | no | saved report file (inside the workspace) |\n| `title` | no | Feishu prefix / Notion page title |\n\nConfiguration: plugin config `publish.feishuWebhook` / `publish.notionToken` + `publish.notionParentPageId`, or env vars `FEISHU_WEBHOOK` / `NOTION_TOKEN` / `NOTION_PARENT_PAGE_ID`. Real publishing fails loudly without them; dry mode always works.\n\n| Argument | Required | Meaning |\n|---|---|---|\n| `title` | no | custom title |\n| `period` | no | period label, e.g. \"2026-08-11 ~ 2026-08-17\" |\n\n\n\n[5] ciceroyang/dsh-report-studio — dsh-report-studio > Custom templates\n## Custom templates\n\nTemplates are plain Markdown with stable placeholders (data sections are filled\ndeterministically by the plugin):\n\n    {{TITLE}} {{DATE}} {{PERIOD}}\n    {{META}}    session id / workspace / time range / title\n    {{TASKS}}   user asks + latest todo snapshot\n    {{STATS}}   turns / steps / tool calls / token ledger / end reasons\n    {{TOOLS}}   tool call table\n    {{FILES}}   produced and read files\n    {{COMMANDS}} shell commands run\n    {{ERRORS}}  tool errors and blocks\n    {{TIMELINE}} per-turn timeline\n    {{SESSIONS}} weekly session table (report_week aggregation)\n\nProse sections are written as `[[待写:…]]` and must be filled before saving.\n\nPoint the plugin at a custom directory:\n\n    - insert:\n        - id: report-studio\n          name: dsh-report-studio\n          config:\n            templatesDirs:\n              - '/absolute/path/to/my-templates'\n\nCopy any file from this repo's `templates/` directory as a starting point.\n\n## Receipt example\n\n    ## 报告凭据 Report Receipt\n\n    | 项 | 值 |\n    |---|---|\n    | 会话 Session | session-1c1e5d0c-… |\n    | 工作区 Workspace | /Users/you/project |\n    | 生成时间 Generated | 2026-08-14T08:00:00.000Z |\n    | 报告哈希 Report SHA-256 | 9f2c… |\n    | 产物 Artifacts | README.md → 3a1b… |\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I've just finished a messy session with dsh-report-studio. What do I actually say to the agent to get a handoff document, and where does the saved file go?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2556
+ },
+ "generation": {
+  "text": "To get a handoff document, tell the agent: **\"Turn this session into a handoff document for the next person.\"** [2]\n\nThe saved file goes to the default location: `reports/handoff-<date>.md` inside the workspace. [2]",
+  "raw_text": "To get a handoff document, tell the agent: **\"Turn this session into a handoff document for the next person.\"** [2]\n\nThe saved file goes to the default location: `reports/handoff-<date>.md` inside the workspace. [2]",
+  "thinking": "",
+  "prompt_tokens": 2556,
+  "completion_tokens": 58,
+  "ttft_ms": 1253.18,
+  "generation_ms": 7445.38,
+  "decode_ms": 6192.19,
+  "tokens_per_sec": 9.37,
+  "tokens_per_sec_incl_prefill": 7.79,
+  "finish_reason": "stop"
+ },
+ "answer": "To get a handoff document, tell the agent: **\"Turn this session into a handoff document for the next person.\"** [2]\n\nThe saved file goes to the default location: `reports/handoff-<date>.md` inside the workspace. [2]",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "ciceroyang/dsh-report-studio",
+   "chunk_id": "md_cap512-e273955c87706efb",
+   "heading_path": "dsh-report-studio",
+   "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#dsh-report-studio",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "ciceroyang/dsh-report-studio",
+   "chunk_id": "md_cap512-af78e54a3deb2136",
+   "heading_path": "dsh-report-studio > Usage",
+   "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#usage",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "ciceroyang/dsh-report-studio",
+   "chunk_id": "md_cap512-993e6bfb56075d77",
+   "heading_path": "dsh-report-studio > Tools > report_verify",
+   "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#reportverify",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "ciceroyang/dsh-report-studio",
+   "chunk_id": "md_cap512-c630e8cf7b0f69ab",
+   "heading_path": "dsh-report-studio > Tools > report_publish",
+   "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#reportpublish",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "ciceroyang/dsh-report-studio",
+   "chunk_id": "md_cap512-2a05738033021e7a",
+   "heading_path": "dsh-report-studio > Custom templates",
+   "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#custom-templates",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "ciceroyang/dsh-report-studio",
+    "chunk_id": "md_cap512-af78e54a3deb2136",
+    "heading_path": "dsh-report-studio > Usage",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/ciceroyang/dsh-report-studio/blob/8cadf5e9e0c30b47540146b69d334ee84b8b5265/README.md#usage"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "The saved file goes to the default location: `reports/handoff-<date>.md` inside the workspace. [2]",
+    "identifiers": [
+     "reports/handoff-<date>.md"
+    ],
+    "cited_numbers": [
+     2
+    ]
+   }
+  ],
+  "n_markers": 2,
+  "n_sentences": 2,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 85.566,
+  "evidence_ms": 34.51,
+  "generation_ms": 7445.38,
+  "ttft_ms": 1253.18,
+  "end_to_end_ms": 7565.46,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:19:23Z",
+   "generation_ms": 7451.78,
+   "finish_reason": "stop",
+   "completion_tokens": 58
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:19:23Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:19:23Z"
+ }
+}

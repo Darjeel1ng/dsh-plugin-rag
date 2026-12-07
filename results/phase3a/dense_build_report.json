@@ -1,0 +1,587 @@
+{
+  "created_at": "2026-12-04T11:27:02Z",
+  "chunk_config": "md_cap512",
+  "limit": 0,
+  "device": {
+    "torch": "2.13.0+cu130",
+    "torch_cuda_build": "13.0",
+    "cuda_available": true,
+    "torch_path": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.deps\\torch_cu130\\torch\\__init__.py",
+    "device_name": "NVIDIA GeForce RTX 5070",
+    "capability": "12.0",
+    "total_memory_gb": 12.79,
+    "multi_processor_count": 48
+  },
+  "models": {
+    "bge_small_en_v15": {
+      "verify": {
+        "model_key": "bge_small_en_v15",
+        "ok": true,
+        "checks": {
+          "manifest_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "dataset_id_matches": {
+            "ok": true,
+            "detail": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c"
+          },
+          "chunk_stream_matches": {
+            "ok": true,
+            "detail": "ced4dfbb3139561a"
+          },
+          "chunk_file_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "all_shards_present": {
+            "ok": true,
+            "detail": "48 shards"
+          },
+          "chunk_count_matches_stats": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "chunk_id_count": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "matrix_shape": {
+            "ok": true,
+            "detail": "(239037, 384)"
+          },
+          "matrix_dtype": {
+            "ok": true,
+            "detail": "float16"
+          },
+          "finite_values": {
+            "ok": true,
+            "detail": "0 non-finite entries"
+          },
+          "unit_norms": {
+            "ok": true,
+            "detail": "[0.999677, 1.000307]"
+          },
+          "shard_order_matches_chunk_stream": {
+            "ok": true,
+            "detail": "covered 239037"
+          },
+          "index_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "index_rows_match": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "index_dim_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_revision_matches": {
+            "ok": true,
+            "detail": "5c38ec7c405e"
+          },
+          "index_dataset_id_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_chunk_ids_match": {
+            "ok": true,
+            "detail": null
+          },
+          "index_sha256": {
+            "ok": true,
+            "detail": "b5c8ace9c1a4101b"
+          }
+        },
+        "failures": [],
+        "chunks": 239037,
+        "dim": 384,
+        "truncation": {
+          "max_length": 512,
+          "truncated_chunks": 29433,
+          "truncated_rate": 0.123132,
+          "record_file": "truncated_chunks.jsonl",
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "verified_at": "2026-12-04T11:27:08Z"
+      }
+    },
+    "bge_m3": {
+      "verify": {
+        "model_key": "bge_m3",
+        "ok": true,
+        "checks": {
+          "manifest_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "dataset_id_matches": {
+            "ok": true,
+            "detail": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c"
+          },
+          "chunk_stream_matches": {
+            "ok": true,
+            "detail": "ced4dfbb3139561a"
+          },
+          "chunk_file_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "all_shards_present": {
+            "ok": true,
+            "detail": "48 shards"
+          },
+          "chunk_count_matches_stats": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "chunk_id_count": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "matrix_shape": {
+            "ok": true,
+            "detail": "(239037, 1024)"
+          },
+          "matrix_dtype": {
+            "ok": true,
+            "detail": "float16"
+          },
+          "finite_values": {
+            "ok": true,
+            "detail": "0 non-finite entries"
+          },
+          "unit_norms": {
+            "ok": true,
+            "detail": "[0.999744, 1.000246]"
+          },
+          "shard_order_matches_chunk_stream": {
+            "ok": true,
+            "detail": "covered 239037"
+          },
+          "index_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "index_rows_match": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "index_dim_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_revision_matches": {
+            "ok": true,
+            "detail": "5617a9f61b02"
+          },
+          "index_dataset_id_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_chunk_ids_match": {
+            "ok": true,
+            "detail": null
+          },
+          "index_sha256": {
+            "ok": true,
+            "detail": "6057d190d8ce2117"
+          }
+        },
+        "failures": [],
+        "chunks": 239037,
+        "dim": 1024,
+        "truncation": {
+          "max_length": 1024,
+          "truncated_chunks": 0,
+          "truncated_rate": 0.0,
+          "record_file": null,
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "verified_at": "2026-12-04T11:27:14Z"
+      }
+    },
+    "qwen3_emb_06b": {
+      "verify": {
+        "model_key": "qwen3_emb_06b",
+        "ok": true,
+        "checks": {
+          "manifest_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "dataset_id_matches": {
+            "ok": true,
+            "detail": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c"
+          },
+          "chunk_stream_matches": {
+            "ok": true,
+            "detail": "ced4dfbb3139561a"
+          },
+          "chunk_file_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "all_shards_present": {
+            "ok": true,
+            "detail": "48 shards"
+          },
+          "chunk_count_matches_stats": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "chunk_id_count": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "matrix_shape": {
+            "ok": true,
+            "detail": "(239037, 1024)"
+          },
+          "matrix_dtype": {
+            "ok": true,
+            "detail": "float16"
+          },
+          "finite_values": {
+            "ok": true,
+            "detail": "0 non-finite entries"
+          },
+          "unit_norms": {
+            "ok": true,
+            "detail": "[0.999755, 1.000245]"
+          },
+          "shard_order_matches_chunk_stream": {
+            "ok": true,
+            "detail": "covered 239037"
+          },
+          "index_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "index_rows_match": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "index_dim_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_revision_matches": {
+            "ok": true,
+            "detail": "97b0c614be4d"
+          },
+          "index_dataset_id_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_chunk_ids_match": {
+            "ok": true,
+            "detail": null
+          },
+          "index_sha256": {
+            "ok": true,
+            "detail": "e47c37611b58e9ab"
+          }
+        },
+        "failures": [],
+        "chunks": 239037,
+        "dim": 1024,
+        "truncation": {
+          "max_length": 2048,
+          "truncated_chunks": 0,
+          "truncated_rate": 0.0,
+          "record_file": null,
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "verified_at": "2026-12-04T11:27:20Z"
+      }
+    },
+    "bge_small_en_v15_hctx": {
+      "verify": {
+        "model_key": "bge_small_en_v15_hctx",
+        "ok": true,
+        "checks": {
+          "manifest_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "dataset_id_matches": {
+            "ok": true,
+            "detail": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c"
+          },
+          "chunk_stream_matches": {
+            "ok": true,
+            "detail": "ced4dfbb3139561a"
+          },
+          "chunk_file_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "all_shards_present": {
+            "ok": true,
+            "detail": "48 shards"
+          },
+          "chunk_count_matches_stats": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "chunk_id_count": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "matrix_shape": {
+            "ok": true,
+            "detail": "(239037, 384)"
+          },
+          "matrix_dtype": {
+            "ok": true,
+            "detail": "float16"
+          },
+          "finite_values": {
+            "ok": true,
+            "detail": "0 non-finite entries"
+          },
+          "unit_norms": {
+            "ok": true,
+            "detail": "[0.999696, 1.000302]"
+          },
+          "shard_order_matches_chunk_stream": {
+            "ok": true,
+            "detail": "covered 239037"
+          },
+          "index_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "index_rows_match": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "index_dim_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_revision_matches": {
+            "ok": true,
+            "detail": "5c38ec7c405e"
+          },
+          "index_dataset_id_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_chunk_ids_match": {
+            "ok": true,
+            "detail": null
+          },
+          "index_sha256": {
+            "ok": true,
+            "detail": "5e385b70d7851d8d"
+          }
+        },
+        "failures": [],
+        "chunks": 239037,
+        "dim": 384,
+        "truncation": {
+          "max_length": 512,
+          "truncated_chunks": 40472,
+          "truncated_rate": 0.169313,
+          "record_file": "truncated_chunks.jsonl",
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "verified_at": "2026-12-04T11:27:25Z"
+      }
+    },
+    "bge_m3_hctx": {
+      "verify": {
+        "model_key": "bge_m3_hctx",
+        "ok": true,
+        "checks": {
+          "manifest_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "dataset_id_matches": {
+            "ok": true,
+            "detail": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c"
+          },
+          "chunk_stream_matches": {
+            "ok": true,
+            "detail": "ced4dfbb3139561a"
+          },
+          "chunk_file_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "all_shards_present": {
+            "ok": true,
+            "detail": "48 shards"
+          },
+          "chunk_count_matches_stats": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "chunk_id_count": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "matrix_shape": {
+            "ok": true,
+            "detail": "(239037, 1024)"
+          },
+          "matrix_dtype": {
+            "ok": true,
+            "detail": "float16"
+          },
+          "finite_values": {
+            "ok": true,
+            "detail": "0 non-finite entries"
+          },
+          "unit_norms": {
+            "ok": true,
+            "detail": "[0.999753, 1.000251]"
+          },
+          "shard_order_matches_chunk_stream": {
+            "ok": true,
+            "detail": "covered 239037"
+          },
+          "index_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "index_rows_match": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "index_dim_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_revision_matches": {
+            "ok": true,
+            "detail": "5617a9f61b02"
+          },
+          "index_dataset_id_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_chunk_ids_match": {
+            "ok": true,
+            "detail": null
+          },
+          "index_sha256": {
+            "ok": true,
+            "detail": "893aa71e4e63e837"
+          }
+        },
+        "failures": [],
+        "chunks": 239037,
+        "dim": 1024,
+        "truncation": {
+          "max_length": 1024,
+          "truncated_chunks": 0,
+          "truncated_rate": 0.0,
+          "record_file": null,
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "verified_at": "2026-12-04T11:27:31Z"
+      }
+    },
+    "qwen3_emb_06b_hctx": {
+      "verify": {
+        "model_key": "qwen3_emb_06b_hctx",
+        "ok": true,
+        "checks": {
+          "manifest_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "dataset_id_matches": {
+            "ok": true,
+            "detail": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c"
+          },
+          "chunk_stream_matches": {
+            "ok": true,
+            "detail": "ced4dfbb3139561a"
+          },
+          "chunk_file_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "all_shards_present": {
+            "ok": true,
+            "detail": "48 shards"
+          },
+          "chunk_count_matches_stats": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "chunk_id_count": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "matrix_shape": {
+            "ok": true,
+            "detail": "(239037, 1024)"
+          },
+          "matrix_dtype": {
+            "ok": true,
+            "detail": "float16"
+          },
+          "finite_values": {
+            "ok": true,
+            "detail": "0 non-finite entries"
+          },
+          "unit_norms": {
+            "ok": true,
+            "detail": "[0.999755, 1.000244]"
+          },
+          "shard_order_matches_chunk_stream": {
+            "ok": true,
+            "detail": "covered 239037"
+          },
+          "index_exists": {
+            "ok": true,
+            "detail": null
+          },
+          "index_rows_match": {
+            "ok": true,
+            "detail": "239037 vs 239037"
+          },
+          "index_dim_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_revision_matches": {
+            "ok": true,
+            "detail": "97b0c614be4d"
+          },
+          "index_dataset_id_matches": {
+            "ok": true,
+            "detail": null
+          },
+          "index_chunk_ids_match": {
+            "ok": true,
+            "detail": null
+          },
+          "index_sha256": {
+            "ok": true,
+            "detail": "4262f66635eec346"
+          }
+        },
+        "failures": [],
+        "chunks": 239037,
+        "dim": 1024,
+        "truncation": {
+          "max_length": 2048,
+          "truncated_chunks": 0,
+          "truncated_rate": 0.0,
+          "record_file": null,
+          "note": "a truncated chunk is encoded from its first max_length model tokens; chunks beyond the window are recorded, never silently dropped"
+        },
+        "verified_at": "2026-12-04T11:27:36Z"
+      }
+    }
+  }
+}

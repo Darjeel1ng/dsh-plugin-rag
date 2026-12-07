@@ -1,0 +1,539 @@
+{
+ "question_id": "q-vague_requirement-008",
+ "task_type": null,
+ "subtype": null,
+ "question": "The built-in compaction only ever folds the oldest stretch of a conversation. I want to choose specific finished turns — like a debugging detour — and compact just those.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 79.507,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.309,
+    "encode_ms": 0.0,
+    "search_ms": 7.064
+   },
+   "dense": {
+    "retrieve_ms": 69.49,
+    "encode_ms": 49.279,
+    "search_ms": 19.892
+   },
+   "fusion_ms": 0.536,
+   "evidence_ms": 0.337,
+   "total_ms": 79.386
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "DerekZhangbj/dsh-compaction-selective",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-89e5720e3ed8f327",
+     "md_cap512-1fdce4303a3912a3",
+     "md_cap512-954512314dd44729"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "MimicHunterZ/dsh-agent-compact",
+    "rrf_score": 0.198717948718,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dec102a5ee616c08",
+     "md_cap512-3392684270632685",
+     "md_cap512-c79170f80bdc15a2"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "TsFreddie/dsh-compaction-instant",
+    "rrf_score": 0.171428571429,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b14f2b78bb3149fd",
+     "md_cap512-564defd998238ea1",
+     "md_cap512-f15326ea416609b1"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "tingfeng-droid/dsh-compaction-vcc",
+    "rrf_score": 0.132211538462,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-90b89e59e08179d7",
+     "md_cap512-0de8295661b971f2",
+     "md_cap512-d08d66921adb3a53"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Locietta/dsh-rewind-retry",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5fa5f0f3707f8b2a"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "mrbeandev/dsh-hypercompact",
+    "rrf_score": 0.124040920716,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-85ada540c74fe77f",
+     "md_cap512-fbcaa9c91724f589",
+     "md_cap512-1243b90fe8705ce4"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "kolawong/fast-compaction-dsh",
+    "rrf_score": 0.115053763441,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-390eaf9c0bcf4538",
+     "md_cap512-cb480bcbd87af9ec",
+     "md_cap512-e412f4fb7afabcf5"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "howie79794-sys/dsh-voice-polish",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-70987a40963b77db"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "falling-ts/dsh-force-compact",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-261a17d0ee60d7d9",
+     "md_cap512-d00e2885a9fbd437",
+     "md_cap512-edf4840bba07a70e"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Alice-Marx/ppt-master-for-MGR",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-16e2e47557f362bc"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "DerekZhangbj/dsh-compaction-selective",
+   "chunk_id": "md_cap512-89e5720e3ed8f327",
+   "heading_path": "dsh-compaction-selective",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/DerekZhangbj/dsh-compaction-selective/blob/b423c8f4be3e7f68e9353a7582e4b801738eeb41/README.md#dsh-compaction-selective",
+   "citation_status": "pinned_commit",
+   "commit_sha": "b423c8f4be3e7f68e9353a7582e4b801738eeb41",
+   "readme_sha256": "59a6c855a6260d897526b1ebe6504daf6cc201891c26c52101e296de995d4721",
+   "readme_path": "README.md",
+   "quote": "# dsh-compaction-selective\n\n**Human-directed selective compaction for DeepSeek Harness (DSH).**\n\nDSH's built-in compaction always folds *the oldest span*, and `/compact` accepts no arguments.\nBut the span you usually want to get rid of is a *recent* side branch — a debugging detour, a dead-end\nQ&A, a pile of tool output. This plugin adds the missing entry point: **you say which finished turns to\ncompact**, and exactly that span is folded into one summary.\n\nBuilt on DeepSeek Harness — an unofficial community plugin, not affiliated with or endorsed by DeepSeek.\n\n由人指定「压缩哪几轮」的 DeepSeek Harness 插件——把已经结束的一段对话折成一条摘要，\n而不是只能让系统挑最老的那段。工具调用、输入框面板、`+` 菜单三个入口，执行前必须人工确认。\n\n**English** | [简体中文](README.zh.md)\n\n",
+   "full_chars": 704,
+   "sent_chars": 704,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "MimicHunterZ/dsh-agent-compact",
+   "chunk_id": "md_cap512-dec102a5ee616c08",
+   "heading_path": "agent-compact",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/MimicHunterZ/dsh-agent-compact/blob/HEAD/README.md#agent-compact",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7095e1f5af5e3c5e4f83d51ca834efe2f8cc44eac7f1da2b8960556d6f3aa3ed",
+   "readme_path": "README.md",
+   "quote": "# agent-compact\n\nEnglish · [简体中文](README.zh-CN.md)\n\nContext compression for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness): lets the **agent autonomously call** `context_compact` to compress a span of the conversation it chooses — the finished, no-longer-needed middle — and replace it with a checkpoint the agent writes itself.\n\n## Why\n\nCompaction is normally a full-context sweep: the official engine only ever compresses from the start of the conversation, so the opening's task plan and direction are **partially lost along with the compressed information**. `context_compact` compresses **only the span the agent selects** — a finished step, a debugged log exchange, an off-track discussion — while the important opening and the recent context stay intact. Span compaction keeps **information loss from compaction as small as possible** — like human memory, the middle is not compressed indiscriminately: what can be summarized is consolidated into a checkpoint, and important details stay word-for-word — the agent decides what is truly dead, and only that gets condensed.\n\nTypical moments to use it:\n\n- a task step is done — compress it, keep the remaining steps and the active instruction live;\n- a bug hunt or a wrong research direction is over — compress that exchange into a short \"what went wrong / root cause / fix\" note;\n- the opening requirements are stale — compress the start and restate the current intent.\n\n",
+   "full_chars": 1447,
+   "sent_chars": 1447,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "TsFreddie/dsh-compaction-instant",
+   "chunk_id": "md_cap512-b14f2b78bb3149fd",
+   "heading_path": "dsh-compaction-instant > Installation > Method 1 — Drop-in replace the built-in engine (alias)",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/TsFreddie/dsh-compaction-instant/blob/HEAD/README.md#method-1-drop-in-replace-the-built-in-engine-alias",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c43a9693c2f31d3e8c9f9dc1bd9fbc70242227e22315eaed764f3855a967ff0e",
+   "readme_path": "README.md",
+   "quote": "### Method 1 — Drop-in replace the built-in engine (alias)\n\n```bash\ndsh plugin --profile web add \"@deepseek-ai/dsh-compaction-basic@npm:dsh-compaction-instant\"\n```\n\n**dsh currently has no way to choose the compaction engine**, and the built-in agent presets (`standard`, `code`, `cordis`) pin the package name `@deepseek-ai/dsh-compaction-basic` in their compositions. To use this engine inside those built-in presets you therefore **masquerade as the built-in plugin**: preset rows resolve bare package names from the profile's `node_modules` (which outranks the harness installation), so installing our package under the built-in name makes every built-in preset load this engine automatically — no preset files are touched, and preset upgrades keep working.\n\nThe masquerade is safe by construction: this engine is a contract-exact drop-in — the same `ctx.compaction` seam, the **identical inject list** (`llm`, `tokenMeter`, `sessions`), the same event protocol and error vocabulary, and its `Config` accepts every key of basic's configuration surface. Removing the alias dependency restores the real basic.\n\nThis install is **not** recognized as a bundle (the harness resolves the name `@deepseek-ai/dsh-compaction-basic` from its own installation, which declares no `dsh.bundle`), so nothing is automatic — add the recall tools and `/recall` command to the profile's `cordis.patch.yml` yourself (new rows ride an `insert` list; the file hot-reloads, no restart needed). Row names must use the **alias package name**, the only one resolvable in this install; the engine row is optional, needed only as a host fallback for presets without compaction (e.g. `minimal`):\n\n```yaml\n- id: compaction-basic\n  disabled: true                     # host-level swap (optional fallback)\n- insert:\n    - id: compaction-instant\n      name: '@deepseek-ai/dsh-compaction-basic'   # host fallback for presets without compaction\n    - id: tool-recall\n      name: '@deepseek-ai/dsh-compaction-basic/tool'\n    - id: command-recall\n      name: '@deepseek-ai/dsh-compaction-basic/command'\n```\n\n",
+   "full_chars": 2075,
+   "sent_chars": 2075,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "tingfeng-droid/dsh-compaction-vcc",
+   "chunk_id": "md_cap512-90b89e59e08179d7",
+   "heading_path": "dsh-compaction-vcc > Installation > Method 1 — Drop-in replace the built-in engine (alias)",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/tingfeng-droid/dsh-compaction-vcc/blob/HEAD/README.md#method-1-drop-in-replace-the-built-in-engine-alias",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "015478d977a82693dd2634306cea3bf9cac3fafec7d0a5933afc98eb02bd31dd",
+   "readme_path": "README.md",
+   "quote": "### Method 1 — Drop-in replace the built-in engine (alias)\n\n```bash\ndsh plugin --profile web add \"@deepseek-ai/dsh-compaction-basic@npm:dsh-compaction-vcc\"\n```\n\n**dsh currently has no way to choose the compaction engine**, and the built-in agent presets (`standard`, `code`, `cordis`) pin the package name `@deepseek-ai/dsh-compaction-basic` in their compositions. To use this engine inside those built-in presets you therefore **masquerade as the built-in plugin**: preset rows resolve bare package names from the profile's `node_modules` (which outranks the harness installation), so installing our package under the built-in name makes every built-in preset load this engine automatically — no preset files are touched, and preset upgrades keep working.\n\nThe masquerade is safe by construction: this engine is a contract-exact drop-in — the same `ctx.compaction` seam, the **identical inject list** (`llm`, `tokenMeter`, `sessions`), the same event protocol and error vocabulary, and its `Config` accepts every key of basic's configuration surface. Removing the alias dependency restores the real basic.\n\nThis install is **not** recognized as a bundle (the harness resolves the name `@deepseek-ai/dsh-compaction-basic` from its own installation, which declares no `dsh.bundle`), so nothing is automatic — add the recall tools and `/recall` command to the profile's `cordis.patch.yml` yourself (new rows ride an `insert` list; the file hot-reloads, no restart needed). Row names must use the **alias package name**, the only one resolvable in this install; the engine row is optional, needed only as a host fallback for presets without compaction (e.g. `minimal`):\n\n```yaml\n- id: compaction-basic\n  disabled: true                     # host-level swap (optional fallback)\n- insert:\n    - id: compaction-instant\n      name: '@deepseek-ai/dsh-compaction-basic'   # host fallback for presets without compaction\n    - id: tool-recall\n      name: '@deepseek-ai/dsh-compaction-basic/tool'\n    - id: command-recall\n      name: '@deepseek-ai/dsh-compaction-basic/command'\n```\n\n",
+   "full_chars": 2071,
+   "sent_chars": 2071,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Locietta/dsh-rewind-retry",
+   "chunk_id": "md_cap512-5fa5f0f3707f8b2a",
+   "heading_path": "dsh-rewind-retry",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Locietta/dsh-rewind-retry/blob/HEAD/README.md#dsh-rewind-retry",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c517e8fbe0710ffb2dfb116211d7abc5b9ca6505bc0936e13276de40f8fcb153",
+   "readme_path": "README.md",
+   "quote": "# dsh-rewind-retry\n\nA [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) plugin that adds **Retry**, **Edit prompt**, and **Continue** actions to finished turns in the Web / Desktop chat UI.\n\nDSH has no built-in way to edit your last message or retry a turn that failed (for example, one halted by a network error). This plugin adds those actions.\n\n## Actions\n\n| Action | Where | What it does |\n|---|---|---|\n| ↺ **Retry** | every finished turn you started with a prompt | Forks the session right before that prompt and sends the same prompt again in the fork. |\n| ✎ **Edit** | same | Forks at the same point and puts the old prompt into the fork's composer so you can change it before sending. |\n| ⏭ **Continue** | latest turn only, when it failed or produced no reply | Sends \"Continue from where you left off.\" in the **same** session, keeping all work already done. |\n\nTurns that ended with a reply get the actions as icons in the existing copy / branch row (revealed on hover, like the built-in icons). Turns that ended without a reply, such as failed or stopped turns, get a visible row of labelled buttons, because DSH shows no action row for them.\n\n",
+   "full_chars": 1180,
+   "sent_chars": 1180,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 24,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 23,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 1,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1799,
+  "prompt_tokens": 2477,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-f15326ea416609b1",
+   "repo": "TsFreddie/dsh-compaction-instant",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-0de8295661b971f2"
+  },
+  {
+   "chunk_id": "md_cap512-85ada540c74fe77f",
+   "repo": "mrbeandev/dsh-hypercompact",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-390eaf9c0bcf4538",
+   "repo": "kolawong/fast-compaction-dsh",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-70987a40963b77db",
+   "repo": "howie79794-sys/dsh-voice-polish",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-261a17d0ee60d7d9",
+   "repo": "falling-ts/dsh-force-compact",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-16e2e47557f362bc",
+   "repo": "Alice-Marx/ppt-master-for-MGR",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1fdce4303a3912a3",
+   "repo": "DerekZhangbj/dsh-compaction-selective",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3392684270632685",
+   "repo": "MimicHunterZ/dsh-agent-compact",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] DerekZhangbj/dsh-compaction-selective — dsh-compaction-selective\n# dsh-compaction-selective\n\n**Human-directed selective compaction for DeepSeek Harness (DSH).**\n\nDSH's built-in compaction always folds *the oldest span*, and `/compact` accepts no arguments.\nBut the span you usually want to get rid of is a *recent* side branch — a debugging detour, a dead-end\nQ&A, a pile of tool output. This plugin adds the missing entry point: **you say which finished turns to\ncompact**, and exactly that span is folded into one summary.\n\nBuilt on DeepSeek Harness — an unofficial community plugin, not affiliated with or endorsed by DeepSeek.\n\n由人指定「压缩哪几轮」的 DeepSeek Harness 插件——把已经结束的一段对话折成一条摘要，\n而不是只能让系统挑最老的那段。工具调用、输入框面板、`+` 菜单三个入口，执行前必须人工确认。\n\n**English** | [简体中文](README.zh.md)\n\n\n\n[2] MimicHunterZ/dsh-agent-compact — agent-compact\n# agent-compact\n\nEnglish · [简体中文](README.zh-CN.md)\n\nContext compression for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness): lets the **agent autonomously call** `context_compact` to compress a span of the conversation it chooses — the finished, no-longer-needed middle — and replace it with a checkpoint the agent writes itself.\n\n## Why\n\nCompaction is normally a full-context sweep: the official engine only ever compresses from the start of the conversation, so the opening's task plan and direction are **partially lost along with the compressed information**. `context_compact` compresses **only the span the agent selects** — a finished step, a debugged log exchange, an off-track discussion — while the important opening and the recent context stay intact. Span compaction keeps **information loss from compaction as small as possible** — like human memory, the middle is not compressed indiscriminately: what can be summarized is consolidated into a checkpoint, and important details stay word-for-word — the agent decides what is truly dead, and only that gets condensed.\n\nTypical moments to use it:\n\n- a task step is done — compress it, keep the remaining steps and the active instruction live;\n- a bug hunt or a wrong research direction is over — compress that exchange into a short \"what went wrong / root cause / fix\" note;\n- the opening requirements are stale — compress the start and restate the current intent.\n\n\n\n[3] TsFreddie/dsh-compaction-instant — dsh-compaction-instant > Installation > Method 1 — Drop-in replace the built-in engine (alias)\n### Method 1 — Drop-in replace the built-in engine (alias)\n\n```bash\ndsh plugin --profile web add \"@deepseek-ai/dsh-compaction-basic@npm:dsh-compaction-instant\"\n```\n\n**dsh currently has no way to choose the compaction engine**, and the built-in agent presets (`standard`, `code`, `cordis`) pin the package name `@deepseek-ai/dsh-compaction-basic` in their compositions. To use this engine inside those built-in presets you therefore **masquerade as the built-in plugin**: preset rows resolve bare package names from the profile's `node_modules` (which outranks the harness installation), so installing our package under the built-in name makes every built-in preset load this engine automatically — no preset files are touched, and preset upgrades keep working.\n\nThe masquerade is safe by construction: this engine is a contract-exact drop-in — the same `ctx.compaction` seam, the **identical inject list** (`llm`, `tokenMeter`, `sessions`), the same event protocol and error vocabulary, and its `Config` accepts every key of basic's configuration surface. Removing the alias dependency restores the real basic.\n\nThis install is **not** recognized as a bundle (the harness resolves the name `@deepseek-ai/dsh-compaction-basic` from its own installation, which declares no `dsh.bundle`), so nothing is automatic — add the recall tools and `/recall` command to the profile's `cordis.patch.yml` yourself (new rows ride an `insert` list; the file hot-reloads, no restart needed). Row names must use the **alias package name**, the only one resolvable in this install; the engine row is optional, needed only as a host fallback for presets without compaction (e.g. `minimal`):\n\n```yaml\n- id: compaction-basic\n  disabled: true                     # host-level swap (optional fallback)\n- insert:\n    - id: compaction-instant\n      name: '@deepseek-ai/dsh-compaction-basic'   # host fallback for presets without compaction\n    - id: tool-recall\n      name: '@deepseek-ai/dsh-compaction-basic/tool'\n    - id: command-recall\n      name: '@deepseek-ai/dsh-compaction-basic/command'\n```\n\n\n\n[4] tingfeng-droid/dsh-compaction-vcc — dsh-compaction-vcc > Installation > Method 1 — Drop-in replace the built-in engine (alias)\n### Method 1 — Drop-in replace the built-in engine (alias)\n\n```bash\ndsh plugin --profile web add \"@deepseek-ai/dsh-compaction-basic@npm:dsh-compaction-vcc\"\n```\n\n**dsh currently has no way to choose the compaction engine**, and the built-in agent presets (`standard`, `code`, `cordis`) pin the package name `@deepseek-ai/dsh-compaction-basic` in their compositions. To use this engine inside those built-in presets you therefore **masquerade as the built-in plugin**: preset rows resolve bare package names from the profile's `node_modules` (which outranks the harness installation), so installing our package under the built-in name makes every built-in preset load this engine automatically — no preset files are touched, and preset upgrades keep working.\n\nThe masquerade is safe by construction: this engine is a contract-exact drop-in — the same `ctx.compaction` seam, the **identical inject list** (`llm`, `tokenMeter`, `sessions`), the same event protocol and error vocabulary, and its `Config` accepts every key of basic's configuration surface. Removing the alias dependency restores the real basic.\n\nThis install is **not** recognized as a bundle (the harness resolves the name `@deepseek-ai/dsh-compaction-basic` from its own installation, which declares no `dsh.bundle`), so nothing is automatic — add the recall tools and `/recall` command to the profile's `cordis.patch.yml` yourself (new rows ride an `insert` list; the file hot-reloads, no restart needed). Row names must use the **alias package name**, the only one resolvable in this install; the engine row is optional, needed only as a host fallback for presets without compaction (e.g. `minimal`):\n\n```yaml\n- id: compaction-basic\n  disabled: true                     # host-level swap (optional fallback)\n- insert:\n    - id: compaction-instant\n      name: '@deepseek-ai/dsh-compaction-basic'   # host fallback for presets without compaction\n    - id: tool-recall\n      name: '@deepseek-ai/dsh-compaction-basic/tool'\n    - id: command-recall\n      name: '@deepseek-ai/dsh-compaction-basic/command'\n```\n\n\n\n[5] Locietta/dsh-rewind-retry — dsh-rewind-retry\n# dsh-rewind-retry\n\nA [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) plugin that adds **Retry**, **Edit prompt**, and **Continue** actions to finished turns in the Web / Desktop chat UI.\n\nDSH has no built-in way to edit your last message or retry a turn that failed (for example, one halted by a network error). This plugin adds those actions.\n\n## Actions\n\n| Action | Where | What it does |\n|---|---|---|\n| ↺ **Retry** | every finished turn you started with a prompt | Forks the session right before that prompt and sends the same prompt again in the fork. |\n| ✎ **Edit** | same | Forks at the same point and puts the old prompt into the fork's composer so you can change it before sending. |\n| ⏭ **Continue** | latest turn only, when it failed or produced no reply | Sends \"Continue from where you left off.\" in the **same** session, keeping all work already done. |\n\nTurns that ended with a reply get the actions as icons in the existing copy / branch row (revealed on hover, like the built-in icons). Turns that ended without a reply, such as failed or stopped turns, get a visible row of labelled buttons, because DSH shows no action row for them.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: The built-in compaction only ever folds the oldest stretch of a conversation. I want to choose specific finished turns — like a debugging detour — and compact just those.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2477
+ },
+ "generation": {
+  "text": "The built-in compaction folds the oldest span, and `/compact` accepts no arguments [1]. To compact specific finished turns (e.g., a debugging detour) instead of the oldest span, you can use the following plugins:\n\n*   **dsh-compaction-selective** (DerekZhangbj/dsh-compaction-selective): Allows you to specify which finished turns to compact, folding exactly that span into one summary [1].\n*   **dsh-agent-compact** (MimicHunterZ/dsh-agent-compact): Lets the agent autonomously call `context_compact` to compress a span of the conversation it chooses (e.g., a finished step or debugged log exchange) while keeping the opening and recent context intact [2].\n\nNote: The built-in agent presets (`standard`, `code`, `cordis`) pin the package name `@deepseek-ai/dsh-compaction-basic`, so to use these plugins inside those presets, you must masquerade as the built-in plugin by installing the plugin under that name in the profile's `node_modules` [3][4]. Additionally, you must manually add the recall tools and `/recall` command to the profile's `cordis.patch.yml` file, as the install is not recognized as a bundle [3][4].",
+  "raw_text": "The built-in compaction folds the oldest span, and `/compact` accepts no arguments [1]. To compact specific finished turns (e.g., a debugging detour) instead of the oldest span, you can use the following plugins:\n\n*   **dsh-compaction-selective** (DerekZhangbj/dsh-compaction-selective): Allows you to specify which finished turns to compact, folding exactly that span into one summary [1].\n*   **dsh-agent-compact** (MimicHunterZ/dsh-agent-compact): Lets the agent autonomously call `context_compact` to compress a span of the conversation it chooses (e.g., a finished step or debugged log exchange) while keeping the opening and recent context intact [2].\n\nNote: The built-in agent presets (`standard`, `code`, `cordis`) pin the package name `@deepseek-ai/dsh-compaction-basic`, so to use these plugins inside those presets, you must masquerade as the built-in plugin by installing the plugin under that name in the profile's `node_modules` [3][4]. Additionally, you must manually add the recall tools and `/recall` command to the profile's `cordis.patch.yml` file, as the install is not recognized as a bundle [3][4].",
+  "thinking": "",
+  "prompt_tokens": 2477,
+  "completion_tokens": 271,
+  "ttft_ms": 921.33,
+  "generation_ms": 24092.81,
+  "decode_ms": 23171.49,
+  "tokens_per_sec": 11.7,
+  "tokens_per_sec_incl_prefill": 11.25,
+  "finish_reason": "stop"
+ },
+ "answer": "The built-in compaction folds the oldest span, and `/compact` accepts no arguments [1]. To compact specific finished turns (e.g., a debugging detour) instead of the oldest span, you can use the following plugins:\n\n*   **dsh-compaction-selective** (DerekZhangbj/dsh-compaction-selective): Allows you to specify which finished turns to compact, folding exactly that span into one summary [1].\n*   **dsh-agent-compact** (MimicHunterZ/dsh-agent-compact): Lets the agent autonomously call `context_compact` to compress a span of the conversation it chooses (e.g., a finished step or debugged log exchange) while keeping the opening and recent context intact [2].\n\nNote: The built-in agent presets (`standard`, `code`, `cordis`) pin the package name `@deepseek-ai/dsh-compaction-basic`, so to use these plugins inside those presets, you must masquerade as the built-in plugin by installing the plugin under that name in the profile's `node_modules` [3][4]. Additionally, you must manually add the recall tools and `/recall` command to the profile's `cordis.patch.yml` file, as the install is not recognized as a bundle [3][4].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "DerekZhangbj/dsh-compaction-selective",
+   "chunk_id": "md_cap512-89e5720e3ed8f327",
+   "heading_path": "dsh-compaction-selective",
+   "url": "https://github.com/DerekZhangbj/dsh-compaction-selective/blob/b423c8f4be3e7f68e9353a7582e4b801738eeb41/README.md#dsh-compaction-selective",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "MimicHunterZ/dsh-agent-compact",
+   "chunk_id": "md_cap512-dec102a5ee616c08",
+   "heading_path": "agent-compact",
+   "url": "https://github.com/MimicHunterZ/dsh-agent-compact/blob/HEAD/README.md#agent-compact",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "TsFreddie/dsh-compaction-instant",
+   "chunk_id": "md_cap512-b14f2b78bb3149fd",
+   "heading_path": "dsh-compaction-instant > Installation > Method 1 — Drop-in replace the built-in engine (alias)",
+   "url": "https://github.com/TsFreddie/dsh-compaction-instant/blob/HEAD/README.md#method-1-drop-in-replace-the-built-in-engine-alias",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "tingfeng-droid/dsh-compaction-vcc",
+   "chunk_id": "md_cap512-90b89e59e08179d7",
+   "heading_path": "dsh-compaction-vcc > Installation > Method 1 — Drop-in replace the built-in engine (alias)",
+   "url": "https://github.com/tingfeng-droid/dsh-compaction-vcc/blob/HEAD/README.md#method-1-drop-in-replace-the-built-in-engine-alias",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "Locietta/dsh-rewind-retry",
+   "chunk_id": "md_cap512-5fa5f0f3707f8b2a",
+   "heading_path": "dsh-rewind-retry",
+   "url": "https://github.com/Locietta/dsh-rewind-retry/blob/HEAD/README.md#dsh-rewind-retry",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "DerekZhangbj/dsh-compaction-selective",
+    "chunk_id": "md_cap512-89e5720e3ed8f327",
+    "heading_path": "dsh-compaction-selective",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/DerekZhangbj/dsh-compaction-selective/blob/b423c8f4be3e7f68e9353a7582e4b801738eeb41/README.md#dsh-compaction-selective"
+   },
+   {
+    "number": 2,
+    "repo": "MimicHunterZ/dsh-agent-compact",
+    "chunk_id": "md_cap512-dec102a5ee616c08",
+    "heading_path": "agent-compact",
+    "citation_status": "head_only",
+    "url": "https://github.com/MimicHunterZ/dsh-agent-compact/blob/HEAD/README.md#agent-compact"
+   },
+   {
+    "number": 3,
+    "repo": "TsFreddie/dsh-compaction-instant",
+    "chunk_id": "md_cap512-b14f2b78bb3149fd",
+    "heading_path": "dsh-compaction-instant > Installation > Method 1 — Drop-in replace the built-in engine (alias)",
+    "citation_status": "head_only",
+    "url": "https://github.com/TsFreddie/dsh-compaction-instant/blob/HEAD/README.md#method-1-drop-in-replace-the-built-in-engine-alias"
+   },
+   {
+    "number": 4,
+    "repo": "tingfeng-droid/dsh-compaction-vcc",
+    "chunk_id": "md_cap512-90b89e59e08179d7",
+    "heading_path": "dsh-compaction-vcc > Installation > Method 1 — Drop-in replace the built-in engine (alias)",
+    "citation_status": "head_only",
+    "url": "https://github.com/tingfeng-droid/dsh-compaction-vcc/blob/HEAD/README.md#method-1-drop-in-replace-the-built-in-engine-alias"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   5
+  ],
+  "uncited_claims": [
+   "To compact specific finished turns (e.g., a debugging detour) instead of the oldest span, you can use the following plugins:"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 7,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 79.507,
+  "evidence_ms": 54.69,
+  "generation_ms": 24092.81,
+  "ttft_ms": 921.33,
+  "end_to_end_ms": 24227.01,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:54:11Z",
+   "generation_ms": 24097.81,
+   "finish_reason": "stop",
+   "completion_tokens": 271
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:54:11Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:54:11Z"
+ }
+}

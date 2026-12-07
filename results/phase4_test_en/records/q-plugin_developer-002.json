@@ -1,0 +1,520 @@
+{
+ "question_id": "q-plugin_developer-002",
+ "task_type": null,
+ "subtype": null,
+ "question": "Long transcripts become impossible to re-read. I want a find bar over the conversation that jumps me to the matching turn with the hit highlighted, and the usual keyboard shortcut should open it.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 88.372,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.033,
+    "encode_ms": 0.0,
+    "search_ms": 9.095
+   },
+   "dense": {
+    "retrieve_ms": 76.617,
+    "encode_ms": 55.329,
+    "search_ms": 21.797
+   },
+   "fusion_ms": 0.436,
+   "evidence_ms": 0.218,
+   "total_ms": 88.271
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "iamwaller/dsh-find",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b0569c1950728a30",
+     "md_cap512-8c01f201938208c9"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "sinvacn/dsh-conversation-find",
+    "rrf_score": 0.165909090909,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2d325c3dcbf67cd7",
+     "md_cap512-8002519daf8bcb21"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "Makk9609/dsh-find-viewer",
+    "rrf_score": 0.163461538462,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-12cac94414f63555",
+     "md_cap512-3998b86618e74090",
+     "md_cap512-cff6c2493f5df82d"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "minhaoli/dsh-session-search",
+    "rrf_score": 0.163003663004,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ea398f0dceb56b4c",
+     "md_cap512-9ff47dd9a31102b0"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "rex178178/dsh-turnbar",
+    "rrf_score": 0.14375,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7f68ccd3843a2416",
+     "md_cap512-9d9156428157c95f",
+     "md_cap512-15369279e6c63e6a"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Timur-Ziyangareev/find-in-chat",
+    "rrf_score": 0.140866873065,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-afe33c9c1ded293a",
+     "md_cap512-49de75187c5fcc7a",
+     "md_cap512-daf556cc4e92295c"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "donggongailv/dsh-find-in-conversation",
+    "rrf_score": 0.131428571429,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3caec3c205ef23c3",
+     "md_cap512-6f4c1e3f0ee72892",
+     "md_cap512-22defb586f9075c2"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Victue/dsh-session-search",
+    "rrf_score": 0.130494505495,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b52f8f3be4280c2f",
+     "md_cap512-221b6a37fea5a374",
+     "md_cap512-1c04ab68da011626"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "bulzz1233/dsh-chat-find",
+    "rrf_score": 0.126984126984,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-44dc9d6f9c246f82",
+     "md_cap512-dbab354a796aa70f"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "hisence999/dsh-computer-use",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fc7c78f022d42a67",
+     "md_cap512-09d3116202687feb"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "iamwaller/dsh-find",
+   "chunk_id": "md_cap512-b0569c1950728a30",
+   "heading_path": "Find in conversation (dsh-find)",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/iamwaller/dsh-find/blob/HEAD/README.md#find-in-conversation-dsh-find",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ef17fc683ed936dfbdf3aa86e8f6c1484bab688cf7d522bdbdb78f4c14238a21",
+   "readme_path": "README.md",
+   "quote": "# Find in conversation (dsh-find)\n\nFind inside a DSH session: searches the **complete session history** (including turns that are not loaded yet), highlights every hit in the transcript, and walks through them with `Enter`.\n\n## What you get\n\n- A **search icon in the session header**, plus a shortcut:\n  - Desktop: `Ctrl/Cmd+F`\n  - Plain Web / browser: `Ctrl/Cmd+Alt+F`, so the browser's own find bar keeps working\n- Typing a query scans the persisted session log through the host's `sessionQuery.filterEvents` (no SQLite FTS) and returns snippets from user and assistant messages.\n- Every hit in the rendered transcript is painted; the active one is darker, and the counter reads `3/17`.\n- `Enter` goes to the next hit, `Shift+Enter` to the previous one, loading the turn with `session.loadThrough(seq)` when it crosses the loaded boundary.\n- Clicking a result loads that turn, jumps to its first hit and flashes the message.\n- There is no \"current view\" mode and no configuration: the row switch on the Plugins page is the only setting.\n\n## Install\n\n```sh\ndsh plugin --profile <profile> add dsh-find\n```\n\nOr in DSH Desktop / Web open **Plugins → Add plugin**, enter `dsh-find`, then choose **Enable now**. Restart or reload afterwards.\n\nOpen **Plugins** and confirm the `conversation-find` row in the **Find in conversation** card is on.\n\nTurning the row off removes the header icon, the find bar and the shortcut, and unregisters the host route.\n\n## Usage\n\n- Click the search icon in the session header, or press the shortcut.\n- Type a query; results (role, time, snippet) appear after roughly 250 ms of debounce.\n- Hits in the transcript light up; `Enter` next hit, `Shift+Enter` previous hit, `Esc` closes and clears the paint.\n- Clicking a result jumps to the first hit inside that message.\n\n",
+   "full_chars": 1798,
+   "sent_chars": 1798,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "sinvacn/dsh-conversation-find",
+   "chunk_id": "md_cap512-2d325c3dcbf67cd7",
+   "heading_path": "dsh-conversation-find",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sinvacn/dsh-conversation-find/blob/HEAD/README.md#dsh-conversation-find",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "cff6e526879ef1b364df892b308c53bb8994fc1d95af3813797128d265bc53d7",
+   "readme_path": "README.md",
+   "quote": "# dsh-conversation-find\n\nA VS Code-style find bar for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) conversation window: press `Cmd+F` / `Ctrl+F` to search the loaded transcript, highlight every match, and jump between them without leaving the conversation.\n\n中文见 [README.zh.md](README.zh.md).\n\n## Features\n\n- **Find in the conversation** — the bar opens over the transcript and searches visible message text, Markdown, code blocks, and expanded tool details. The composer, message actions, and toolbar labels are excluded.\n- **Highlight and navigate** — all matches are highlighted with the CSS Custom Highlight API and the current match uses a stronger colour. `Enter` / `Shift+Enter`, the arrow buttons, or `F3` / `Shift+F3` move through matches and wrap at the ends.\n- **Case / whole word / regex** — `Aa`, `ab`, and `.*` switch matching modes, with a live match count and an invalid-regex state.\n- **Selection prefill** — a short single-line selection in the conversation becomes the initial query.\n- **Earlier history** — when the loaded window still has earlier turns, a **Partial** button appears. Clicking it loads the next older page from the conversation and the results update automatically. The current match is kept by DOM anchor while older content is prepended.\n- **Surface-aware shortcut** — `Cmd/Ctrl+F` in the composer, sidebars, or other panels is left to the browser; only the conversation transcript is claimed. It coexists with the file preview's find bar because each plugin only handles its own surface.\n\nThe conversation's history is paged. Until **Partial** loads the remaining pages, only the currently loaded turns are searched.\n\n## Install\n\nBuilt against DSH `0.2.2-rc.1`.\n\n```sh\ndsh plugin --profile desktop add github:sinvacn/dsh-conversation-find\n```\n\nOr ask the agent in chat:\n\n> Install the dsh-conversation-find plugin: `dsh plugin --profile desktop add github:sinvacn/dsh-conversation-find`\n\nFor local development, install the package directory through the plugin manager. The plugin is client-only; after installation, **refresh the page**. No desktop restart or Host route is needed.\n\n",
+   "full_chars": 2155,
+   "sent_chars": 2155,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "Makk9609/dsh-find-viewer",
+   "chunk_id": "md_cap512-12cac94414f63555",
+   "heading_path": "dsh-find-viewer",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Makk9609/dsh-find-viewer/blob/HEAD/README.md#dsh-find-viewer",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "410dec014ce043a956c35864ea66384e58e5aa11b44b5d68aa0ad2a262fb97b5",
+   "readme_path": "README.md",
+   "quote": "# dsh-find-viewer\n\nA find bar for the DeepSeek Harness sidebar's text preview, added to the document\ntoolbar the preview already has. It searches the file, shows the match count, highlights\nthe hits, and jumps between them.\n\nEnglish | [中文](README.zh.md)\n\n## What it does\n\n- **A magnifier button in the document toolbar**, next to *Open in app*. It appears only\n  while the pane shows a text file, so PDF, image, HTML, spreadsheet and Office previews\n  keep their toolbar unchanged.\n- **A find bar** with an input, `n/m` count, previous/next, match case (`Aa`), whole word\n  (`W`) and close. `Enter` goes to the next hit, `Shift+Enter` to the previous one, `Esc`\n  closes.\n- **`Cmd/Ctrl+F`** opens it while the preview is the pane you last clicked in.\n- **Search a selection**: select text in the preview, then open the bar — the selection\n  becomes the keyword. A multi-line selection uses its first line; a selection longer than\n  200 characters is ignored.\n- **Hits are highlighted in the colours Edge and Chrome use for find-on-page**: yellow\n  `#FFFF00` for hits, orange `#FF9632` for the current one, black text on both. Typing a\n  keyword scrolls to the first hit.\n\n",
+   "full_chars": 1172,
+   "sent_chars": 1172,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "minhaoli/dsh-session-search",
+   "chunk_id": "md_cap512-ea398f0dceb56b4c",
+   "heading_path": "dsh-session-search",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/minhaoli/dsh-session-search/blob/HEAD/README.md#dsh-session-search",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "caa7f557a359849244f975a9032dda212390759c332a09c99c504872e9c14e90",
+   "readme_path": "README.md",
+   "quote": "# dsh-session-search\n\nA find bar for the conversation transcript in DSH: a search button in the conversation session header opens a floating panel that scans the loaded conversation, lists matches, and jumps to a hit with it highlighted. <kbd>Ctrl</kbd>+<kbd>F</kbd> / <kbd>Cmd</kbd>+<kbd>F</kbd> does the same.\n\nScope is the whole transcript — user messages, assistant replies, tool calls and their results, system prompts, commands and injected context — because a model's tool output and the injected prompt are routinely what you want to find again. The one exclusion is the model's reasoning: it is a long private scratchpad, usually folded away, and hits inside it would bury the real ones. Reasoning shares the `assistant-step` kind with the answer and is told apart by `data-chat-group-part`, so a kind filter alone is not enough.\n\n## Requirements\n\n| | |\n|---|---|\n| DSH | `0.2.1-rc.2` (developed and tested against it) |\n| `@deepseek-ai/cordis` | `~4.0.5` |\n| Mode | Web UI (`web` or `desktop` profile) — there is no CLI surface |\n\nEarlier DSH releases are untested. The plugin mounts into the slot `conversation.session.header.utilities`; a release that renames or removes that slot leaves the button unrendered.\n\n## Install\n\n```bash\ndsh plugin --profile <your-profile> add github:minhaoli/dsh-session-search\n```\n\nThe package declares `dsh.bundle.patch`, so the row is appended to `dsh.profile.bundles` and the loader mounts it on the next start. Reload the page once after installing — the client half is served as a separate module.\n\nManual install:\n\n```yaml\n# ~/.dsh/profiles/<profile>/cordis.patch.yml\n- insert:\n    - id: session-search\n      name: 'dsh-session-search'\n```\n\n",
+   "full_chars": 1689,
+   "sent_chars": 1689,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "sinvacn/dsh-conversation-find",
+   "chunk_id": "md_cap512-8002519daf8bcb21",
+   "heading_path": "dsh-conversation-find > Use",
+   "repo_rank": 2,
+   "repo_slot": 2,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/sinvacn/dsh-conversation-find/blob/HEAD/README.md#use",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "cff6e526879ef1b364df892b308c53bb8994fc1d95af3813797128d265bc53d7",
+   "readme_path": "README.md",
+   "quote": "## Use\n\n1. Click into the conversation transcript or select text in a message.\n2. Press `Cmd+F` on macOS or `Ctrl+F` on Windows/Linux.\n3. Type a query. `Aa`, `ab`, and `.*` switch case sensitivity, whole-word matching, and regex mode.\n4. Use `Enter` / `Shift+Enter` or ↑ / ↓ to step through matches. `Escape` closes the bar and clears the highlights.\n5. If **Partial** is visible, click it to load an earlier page of history; matches in that page are added to the active search.\n\n## Limitations\n\n- Only loaded, rendered conversation content is searched. Earlier history must be loaded with **Partial**, and collapsed tool details or hidden rows are not part of the search.\n- A match that is not rendered yet cannot be scrolled to until its history page is loaded.\n- The bar does not include the composer draft or other panels; browser find remains available outside the conversation.\n- No replace action.\n\n## License\n\n[MIT](LICENSE)\n",
+   "full_chars": 933,
+   "sent_chars": 933,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 25,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 25,
+  "selected": 5,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1915,
+  "prompt_tokens": 2553,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-7f68ccd3843a2416",
+   "repo": "rex178178/dsh-turnbar",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-afe33c9c1ded293a",
+   "repo": "Timur-Ziyangareev/find-in-chat",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-3caec3c205ef23c3",
+   "repo": "donggongailv/dsh-find-in-conversation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b52f8f3be4280c2f",
+   "repo": "Victue/dsh-session-search",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-44dc9d6f9c246f82",
+   "repo": "bulzz1233/dsh-chat-find",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-fc7c78f022d42a67",
+   "repo": "hisence999/dsh-computer-use",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8c01f201938208c9",
+   "repo": "iamwaller/dsh-find",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] iamwaller/dsh-find — Find in conversation (dsh-find)\n# Find in conversation (dsh-find)\n\nFind inside a DSH session: searches the **complete session history** (including turns that are not loaded yet), highlights every hit in the transcript, and walks through them with `Enter`.\n\n## What you get\n\n- A **search icon in the session header**, plus a shortcut:\n  - Desktop: `Ctrl/Cmd+F`\n  - Plain Web / browser: `Ctrl/Cmd+Alt+F`, so the browser's own find bar keeps working\n- Typing a query scans the persisted session log through the host's `sessionQuery.filterEvents` (no SQLite FTS) and returns snippets from user and assistant messages.\n- Every hit in the rendered transcript is painted; the active one is darker, and the counter reads `3/17`.\n- `Enter` goes to the next hit, `Shift+Enter` to the previous one, loading the turn with `session.loadThrough(seq)` when it crosses the loaded boundary.\n- Clicking a result loads that turn, jumps to its first hit and flashes the message.\n- There is no \"current view\" mode and no configuration: the row switch on the Plugins page is the only setting.\n\n## Install\n\n```sh\ndsh plugin --profile <profile> add dsh-find\n```\n\nOr in DSH Desktop / Web open **Plugins → Add plugin**, enter `dsh-find`, then choose **Enable now**. Restart or reload afterwards.\n\nOpen **Plugins** and confirm the `conversation-find` row in the **Find in conversation** card is on.\n\nTurning the row off removes the header icon, the find bar and the shortcut, and unregisters the host route.\n\n## Usage\n\n- Click the search icon in the session header, or press the shortcut.\n- Type a query; results (role, time, snippet) appear after roughly 250 ms of debounce.\n- Hits in the transcript light up; `Enter` next hit, `Shift+Enter` previous hit, `Esc` closes and clears the paint.\n- Clicking a result jumps to the first hit inside that message.\n\n\n\n[2] sinvacn/dsh-conversation-find — dsh-conversation-find\n# dsh-conversation-find\n\nA VS Code-style find bar for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) conversation window: press `Cmd+F` / `Ctrl+F` to search the loaded transcript, highlight every match, and jump between them without leaving the conversation.\n\n中文见 [README.zh.md](README.zh.md).\n\n## Features\n\n- **Find in the conversation** — the bar opens over the transcript and searches visible message text, Markdown, code blocks, and expanded tool details. The composer, message actions, and toolbar labels are excluded.\n- **Highlight and navigate** — all matches are highlighted with the CSS Custom Highlight API and the current match uses a stronger colour. `Enter` / `Shift+Enter`, the arrow buttons, or `F3` / `Shift+F3` move through matches and wrap at the ends.\n- **Case / whole word / regex** — `Aa`, `ab`, and `.*` switch matching modes, with a live match count and an invalid-regex state.\n- **Selection prefill** — a short single-line selection in the conversation becomes the initial query.\n- **Earlier history** — when the loaded window still has earlier turns, a **Partial** button appears. Clicking it loads the next older page from the conversation and the results update automatically. The current match is kept by DOM anchor while older content is prepended.\n- **Surface-aware shortcut** — `Cmd/Ctrl+F` in the composer, sidebars, or other panels is left to the browser; only the conversation transcript is claimed. It coexists with the file preview's find bar because each plugin only handles its own surface.\n\nThe conversation's history is paged. Until **Partial** loads the remaining pages, only the currently loaded turns are searched.\n\n## Install\n\nBuilt against DSH `0.2.2-rc.1`.\n\n```sh\ndsh plugin --profile desktop add github:sinvacn/dsh-conversation-find\n```\n\nOr ask the agent in chat:\n\n> Install the dsh-conversation-find plugin: `dsh plugin --profile desktop add github:sinvacn/dsh-conversation-find`\n\nFor local development, install the package directory through the plugin manager. The plugin is client-only; after installation, **refresh the page**. No desktop restart or Host route is needed.\n\n\n\n[3] Makk9609/dsh-find-viewer — dsh-find-viewer\n# dsh-find-viewer\n\nA find bar for the DeepSeek Harness sidebar's text preview, added to the document\ntoolbar the preview already has. It searches the file, shows the match count, highlights\nthe hits, and jumps between them.\n\nEnglish | [中文](README.zh.md)\n\n## What it does\n\n- **A magnifier button in the document toolbar**, next to *Open in app*. It appears only\n  while the pane shows a text file, so PDF, image, HTML, spreadsheet and Office previews\n  keep their toolbar unchanged.\n- **A find bar** with an input, `n/m` count, previous/next, match case (`Aa`), whole word\n  (`W`) and close. `Enter` goes to the next hit, `Shift+Enter` to the previous one, `Esc`\n  closes.\n- **`Cmd/Ctrl+F`** opens it while the preview is the pane you last clicked in.\n- **Search a selection**: select text in the preview, then open the bar — the selection\n  becomes the keyword. A multi-line selection uses its first line; a selection longer than\n  200 characters is ignored.\n- **Hits are highlighted in the colours Edge and Chrome use for find-on-page**: yellow\n  `#FFFF00` for hits, orange `#FF9632` for the current one, black text on both. Typing a\n  keyword scrolls to the first hit.\n\n\n\n[4] minhaoli/dsh-session-search — dsh-session-search\n# dsh-session-search\n\nA find bar for the conversation transcript in DSH: a search button in the conversation session header opens a floating panel that scans the loaded conversation, lists matches, and jumps to a hit with it highlighted. <kbd>Ctrl</kbd>+<kbd>F</kbd> / <kbd>Cmd</kbd>+<kbd>F</kbd> does the same.\n\nScope is the whole transcript — user messages, assistant replies, tool calls and their results, system prompts, commands and injected context — because a model's tool output and the injected prompt are routinely what you want to find again. The one exclusion is the model's reasoning: it is a long private scratchpad, usually folded away, and hits inside it would bury the real ones. Reasoning shares the `assistant-step` kind with the answer and is told apart by `data-chat-group-part`, so a kind filter alone is not enough.\n\n## Requirements\n\n| | |\n|---|---|\n| DSH | `0.2.1-rc.2` (developed and tested against it) |\n| `@deepseek-ai/cordis` | `~4.0.5` |\n| Mode | Web UI (`web` or `desktop` profile) — there is no CLI surface |\n\nEarlier DSH releases are untested. The plugin mounts into the slot `conversation.session.header.utilities`; a release that renames or removes that slot leaves the button unrendered.\n\n## Install\n\n```bash\ndsh plugin --profile <your-profile> add github:minhaoli/dsh-session-search\n```\n\nThe package declares `dsh.bundle.patch`, so the row is appended to `dsh.profile.bundles` and the loader mounts it on the next start. Reload the page once after installing — the client half is served as a separate module.\n\nManual install:\n\n```yaml\n# ~/.dsh/profiles/<profile>/cordis.patch.yml\n- insert:\n    - id: session-search\n      name: 'dsh-session-search'\n```\n\n\n\n[5] sinvacn/dsh-conversation-find — dsh-conversation-find > Use\n## Use\n\n1. Click into the conversation transcript or select text in a message.\n2. Press `Cmd+F` on macOS or `Ctrl+F` on Windows/Linux.\n3. Type a query. `Aa`, `ab`, and `.*` switch case sensitivity, whole-word matching, and regex mode.\n4. Use `Enter` / `Shift+Enter` or ↑ / ↓ to step through matches. `Escape` closes the bar and clears the highlights.\n5. If **Partial** is visible, click it to load an earlier page of history; matches in that page are added to the active search.\n\n## Limitations\n\n- Only loaded, rendered conversation content is searched. Earlier history must be loaded with **Partial**, and collapsed tool details or hidden rows are not part of the search.\n- A match that is not rendered yet cannot be scrolled to until its history page is loaded.\n- The bar does not include the composer draft or other panels; browser find remains available outside the conversation.\n- No replace action.\n\n## License\n\n[MIT](LICENSE)\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Long transcripts become impossible to re-read. I want a find bar over the conversation that jumps me to the matching turn with the hit highlighted, and the usual keyboard shortcut should open it.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2553
+ },
+ "generation": {
+  "text": "Two plugins provide a find bar over the conversation transcript with keyboard shortcuts and highlighting:\n\n*   **iamwaller/dsh-find**:\n    *   **Functionality**: Opens a search icon in the session header and a find bar that scans the **complete session history** (including turns not yet loaded), highlights hits, and allows navigation with `Enter`/`Shift+Enter` [1].\n    *   **Shortcuts**: Uses `Ctrl/Cmd+F` on Desktop and `Ctrl/Cmd+Alt+F` on Plain Web/browser [1].\n    *   **Behavior**: Typing scans the persisted log via `sessionQuery.filterEvents` (no SQLite FTS); results appear after ~250ms debounce; clicking a result loads the turn and jumps to its first hit [1].\n    *   **Configuration**: No configuration keys; the row switch on the Plugins page is the only setting [1].\n    *   **Requirements**: No specific DSH version listed in the text, but relies on the host's `sessionQuery.filterEvents` [1].\n\n*   **sinvacn/dsh-conversation-find**:\n    *   **Functionality**: A VS Code-style find bar that searches visible message text, Markdown, code blocks, and expanded tool details; highlights matches using CSS Custom Highlight API and allows navigation with `Enter`",
+  "raw_text": "Two plugins provide a find bar over the conversation transcript with keyboard shortcuts and highlighting:\n\n*   **iamwaller/dsh-find**:\n    *   **Functionality**: Opens a search icon in the session header and a find bar that scans the **complete session history** (including turns not yet loaded), highlights hits, and allows navigation with `Enter`/`Shift+Enter` [1].\n    *   **Shortcuts**: Uses `Ctrl/Cmd+F` on Desktop and `Ctrl/Cmd+Alt+F` on Plain Web/browser [1].\n    *   **Behavior**: Typing scans the persisted log via `sessionQuery.filterEvents` (no SQLite FTS); results appear after ~250ms debounce; clicking a result loads the turn and jumps to its first hit [1].\n    *   **Configuration**: No configuration keys; the row switch on the Plugins page is the only setting [1].\n    *   **Requirements**: No specific DSH version listed in the text, but relies on the host's `sessionQuery.filterEvents` [1].\n\n*   **sinvacn/dsh-conversation-find**:\n    *   **Functionality**: A VS Code-style find bar that searches visible message text, Markdown, code blocks, and expanded tool details; highlights matches using CSS Custom Highlight API and allows navigation with `Enter`",
+  "thinking": "",
+  "prompt_tokens": 2553,
+  "completion_tokens": 280,
+  "ttft_ms": 1042.7,
+  "generation_ms": 25894.7,
+  "decode_ms": 24852.0,
+  "tokens_per_sec": 11.27,
+  "tokens_per_sec_incl_prefill": 10.81,
+  "finish_reason": "length"
+ },
+ "answer": "Two plugins provide a find bar over the conversation transcript with keyboard shortcuts and highlighting:\n\n*   **iamwaller/dsh-find**:\n    *   **Functionality**: Opens a search icon in the session header and a find bar that scans the **complete session history** (including turns not yet loaded), highlights hits, and allows navigation with `Enter`/`Shift+Enter` [1].\n    *   **Shortcuts**: Uses `Ctrl/Cmd+F` on Desktop and `Ctrl/Cmd+Alt+F` on Plain Web/browser [1].\n    *   **Behavior**: Typing scans the persisted log via `sessionQuery.filterEvents` (no SQLite FTS); results appear after ~250ms debounce; clicking a result loads the turn and jumps to its first hit [1].\n    *   **Configuration**: No configuration keys; the row switch on the Plugins page is the only setting [1].\n    *   **Requirements**: No specific DSH version listed in the text, but relies on the host's `sessionQuery.filterEvents` [1].\n\n*   **sinvacn/dsh-conversation-find**:\n    *   **Functionality**: A VS Code-style find bar that searches visible message text, Markdown, code blocks, and expanded tool details; highlights matches using CSS Custom Highlight API and allows navigation with `Enter`",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "iamwaller/dsh-find",
+   "chunk_id": "md_cap512-b0569c1950728a30",
+   "heading_path": "Find in conversation (dsh-find)",
+   "url": "https://github.com/iamwaller/dsh-find/blob/HEAD/README.md#find-in-conversation-dsh-find",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "sinvacn/dsh-conversation-find",
+   "chunk_id": "md_cap512-2d325c3dcbf67cd7",
+   "heading_path": "dsh-conversation-find",
+   "url": "https://github.com/sinvacn/dsh-conversation-find/blob/HEAD/README.md#dsh-conversation-find",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "Makk9609/dsh-find-viewer",
+   "chunk_id": "md_cap512-12cac94414f63555",
+   "heading_path": "dsh-find-viewer",
+   "url": "https://github.com/Makk9609/dsh-find-viewer/blob/HEAD/README.md#dsh-find-viewer",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "minhaoli/dsh-session-search",
+   "chunk_id": "md_cap512-ea398f0dceb56b4c",
+   "heading_path": "dsh-session-search",
+   "url": "https://github.com/minhaoli/dsh-session-search/blob/HEAD/README.md#dsh-session-search",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "sinvacn/dsh-conversation-find",
+   "chunk_id": "md_cap512-8002519daf8bcb21",
+   "heading_path": "dsh-conversation-find > Use",
+   "url": "https://github.com/sinvacn/dsh-conversation-find/blob/HEAD/README.md#use",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "iamwaller/dsh-find",
+    "chunk_id": "md_cap512-b0569c1950728a30",
+    "heading_path": "Find in conversation (dsh-find)",
+    "citation_status": "head_only",
+    "url": "https://github.com/iamwaller/dsh-find/blob/HEAD/README.md#find-in-conversation-dsh-find"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "Two plugins provide a find bar over the conversation transcript with keyboard shortcuts and highlighting:",
+   "**Behavior**: Typing scans the persisted log via `sessionQuery.filterEvents` (no SQLite FTS);",
+   "results appear after ~250ms debounce;",
+   "**Configuration**: No configuration keys;",
+   "**Functionality**: A VS Code-style find bar that searches visible message text, Markdown, code blocks, and expanded tool details;",
+   "highlights matches using CSS Custom Highlight API and allows navigation with `Enter`"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 5,
+  "n_sentences": 13,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 88.372,
+  "evidence_ms": 61.55,
+  "generation_ms": 25894.7,
+  "ttft_ms": 1042.7,
+  "end_to_end_ms": 26044.62,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:28:50Z",
+   "generation_ms": 25900.64,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:28:50Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:28:50Z"
+ }
+}

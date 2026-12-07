@@ -1,0 +1,496 @@
+{
+ "question_id": "q-windows_desktop-018",
+ "task_type": null,
+ "subtype": null,
+ "question": "What do `maxReturnedRows` and `maxCellChars` cap, and will GBK or UTF-16 exports load at all?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 89.397,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 4.721,
+    "encode_ms": 0.0,
+    "search_ms": 5.079
+   },
+   "dense": {
+    "retrieve_ms": 81.263,
+    "encode_ms": 59.232,
+    "search_ms": 22.353
+   },
+   "fusion_ms": 0.532,
+   "evidence_ms": 0.306,
+   "total_ms": 89.26
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "ningbonb/dsh-csv-analyst",
+    "rrf_score": 0.213286713287,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dd4ff2ac0ef8f518",
+     "md_cap512-c531f5049c791e28",
+     "md_cap512-983264613509920c"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "taxueseek/dsh-files",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-56585ee597fa9aea"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "Sivan757/dsh-plugin-session-fleet",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-44868d76c6601e27",
+     "md_cap512-79050ef19df0fe15",
+     "md_cap512-5e8fa93153d8ccb3"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "kirarikaryuu/dsh-gbk-text",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-43c1f289c334b886",
+     "md_cap512-13629b4e76262595",
+     "md_cap512-ac114f14db40cf70"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "2672243194/dsh-read-url",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ac9f6c94d4babbd1",
+     "md_cap512-7ae3b8efd206e8bb",
+     "md_cap512-be33ddd58ad85b5e"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "XIAOZHAOXSXH/dsh-moyu-reader",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-98bd070abc55ef1e"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "howtimeschange/dsh-crawshrimp-data",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9689c58f99c8bf56",
+     "md_cap512-e134a0dde6bece88"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "MrWeiCodes/dsh-fs-encoding",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b423cf185c7d2079",
+     "md_cap512-0f8d4e2b070ce5a0",
+     "md_cap512-aceb640182e30a2a"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "HeShen-1/dsh-pg-grid",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5171f3c07666b60a",
+     "md_cap512-f4ace5f8ca480a57",
+     "md_cap512-663fb4e362bb900a"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "KSF1216/chinese-script-policy",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-460590f60ea58ddd",
+     "md_cap512-2b4be14a4e9b4c69"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "ningbonb/dsh-csv-analyst",
+   "chunk_id": "md_cap512-dd4ff2ac0ef8f518",
+   "heading_path": "DSH CSV Analyst > Configuration",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ningbonb/dsh-csv-analyst/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "556e5908399bf9b5eb573168216fb7aca6092d032288cb1caac4c4abb31f516d",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\nOverride the row in your profile's `cordis.patch.yml`. DSH replaces its entire config, and Schemastery supplies omitted defaults.\n\n```yaml\n- id: csv-analyst\n  config:\n    maxBytes: 8388608\n    maxRows: 100000\n    maxReturnedRows: 200\n    averageDecimalPlaces: 12\n```\n\n| Field | Default | Meaning |\n| --- | ---: | --- |\n| `maxBytes` | 8388608 | Complete file byte cap, enforced at the filesystem read |\n| `maxRows` | 100000 | Complete data record cap |\n| `maxColumns` | 200 | Header field cap |\n| `maxCellChars` | 4096 | UTF-16 code units per header or cell |\n| `maxReturnedRows` | 200 | Maximum preview or result page size |\n| `defaultPreviewRows` | 5 | Default preview size, capped by `maxReturnedRows`; zero disables previews |\n| `defaultPageRows` | 100 | Default query page size, capped by `maxReturnedRows` |\n| `maxOperations` | 20 | Maximum entries per explicit select/filter/group/metric/sort list |\n| `maxGroups` | 10000 | Distinct aggregate group cap |\n| `maxOutputBytes` | 262144 | UTF-8 byte cap for the serialized result |\n| `maxNumericDigits` | 100 | Digits per numeric input, including leading zeros |\n| `averageDecimalPlaces` | 12 | Half-up rounding places for averages |\n| `batchRows` | 1000 | Records between cooperative analysis yields |\n\nInvalid configuration fails at load. Oversized input or output fails without partial totals or silently clipped cells. Lower the preview/page size, select fewer fields, split the file or deliberately raise the corresponding limit.\n\n",
+   "full_chars": 1506,
+   "sent_chars": 1506,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "taxueseek/dsh-files",
+   "chunk_id": "md_cap512-56585ee597fa9aea",
+   "heading_path": "dsh-files > Capabilities",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/taxueseek/dsh-files/blob/HEAD/README.md#capabilities",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "f2250a3fd4a52e0eb5f3d578dc512c427a8ca13b57ad7ecabfe091e574f08835",
+   "readme_path": "README.md",
+   "quote": "## Capabilities\n\n- **Content sniffing**: PDF header / OLE Compound File (Word 97-2003) / ZIP central-directory members / UTF-8 (fatal) / UTF-16 BOM / GB18030 — decided from bytes, never from extensions; disguised files (an exe renamed .pdf) are rejected. The format hint is only a last resort when bytes are fully unknown\n- **PPTX presentations (0.7.0)**: pure JS / zero native dependency parser for PresentationML, extracting slides in sequence with body paragraphs, shapes, and tables (formatted as Markdown tables), with `page_range` support\n- **Page slicing (`page_range`)**: PDF and PPTX support targeted extraction of specific pages/slides (e.g. `\"1-3, 5\"`), saving significant context budget on large documents\n- **Markdown structured output (`output_format`)**: DOCX and XLSX intelligently output structured Markdown headings and tables (default), or can be toggled to plain unformatted `text`\n- **Legacy .doc**: macOS uses the system `textutil` (most complete body and date lines in the gold-standard comparison), other platforms fall back to pure-JS `word-extractor`\n- **Encoding chain**: UTF-16 BOM → UTF-8 (fatal, NUL rejected) → GB18030 (fatal) → UTF-16 without BOM (high-confidence guard); GBK Chinese and BOM-less UTF-16 both read\n- **Paged reads**: line numbers + offset/limit; the per-call character budget differs by format (text full, xlsx 3/4, pdf/doc/docx 1/2), overflow truncates with an explicit remaining-lines marker\n- **Line-number policy**: text (code/config) carries line numbers for precise edits; PDF/DOC/DOCX/XLSX are paragraph flows without line numbers (saves tokens)\n- **XLSX sheet-level reads**: `list_sheets` names the sheets, the `sheet` parameter reads one sheet in full (no row cap), out-of-range errors list the available sheets\n\n<p align=\"center\">\n  \n",
+   "full_chars": 1792,
+   "sent_chars": 1792,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "Sivan757/dsh-plugin-session-fleet",
+   "chunk_id": "md_cap512-44868d76c6601e27",
+   "heading_path": "dsh-plugin-session-fleet > Native detail interaction",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Sivan757/dsh-plugin-session-fleet/blob/HEAD/README.md#native-detail-interaction",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "2a51cf5b589204f7dc2195b8c5bb038c6c2901a9dbe6aa02d465c1d54e76f5a1",
+   "readme_path": "README.md",
+   "quote": "## Native detail interaction\n\n1. Call `inspect_session({ session_id })` for the outline. Counts cover raw user, assistant, and tool-call events. `recentPrompts` contains human (`user`) and Fleet peer (`session-fleet`) inputs. Injected context and coordination notices do not displace them. `lastAssistant` is the latest nonempty textual answer, and `asOfSeq` identifies the captured log boundary. Inputs are clipped to 200 UTF-16 units and replies to 300, with clipping metadata.\n2. Supply your keyword in `detailAccess.search.arguments` and call the named tool. Search accepts `query` (1–500 UTF-16 units) and `limit` (default min(20, `maxListRows`)). Hits contain `seq`, type, time, surface, and a snippet of at most 240 UTF-16 units. If `hasMore` is true, narrow the query. Native provider cursors are not exposed here. A search of the caller’s session excludes its current active step.\n3. Execute `detailAccess.read.arguments` or replace its `seq` with a hit. `before` and `after` default to 2 and accept 0–10. Print the top-level `text` to read the selected message, tool input or tool result directly. It joins text blocks with newlines and omits reasoning, attachments and replay metadata. The preview is at most 8000 UTF-16 units; `truncated: true` and `fullLength` identify clipping without splitting surrogate pairs. Nontext events have empty text. The target `event` remains complete native JSON, including tool results and other event types. `context` contains neighboring metadata and previews of at most 300 UTF-16 units, excluding the target. `startSeq` and `endSeq` identify the observed window. Empty outlines and searches without hits omit the read example.\n\nFor tool audits, execute `detailAccess.calls` or call `inspect_session({ session_id, mode: \"calls\", errors_only: true })`. Rows distinguish outer calls from nested PTC dispatches and provide the input `seq`, optional `resultSeq` and `parentSeq`, tool name, status, and duration when a start and result are paired. A successful wrapper can contain failed nested calls. Names longer than 160 UTF-16 units carry `nameTruncated: true`; bodies remain available through read mode.\n\n",
+   "full_chars": 2153,
+   "sent_chars": 2153,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "kirarikaryuu/dsh-gbk-text",
+   "chunk_id": "md_cap512-43c1f289c334b886",
+   "heading_path": "dsh-gbk-text > English",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/kirarikaryuu/dsh-gbk-text/blob/HEAD/README.md#english",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "1e29ab9cb111a6830a6a47d73064af4f5e182732368938fca2ac29ad34dd3904",
+   "readme_path": "README.md",
+   "quote": "## English\n\n**Fixes “Preview is not available for this file type yet” for GBK-encoded files in DeepSeek Harness.** The host's filesystem seam decodes text with a strict UTF-8 `TextDecoder` and throws `FS_NOT_TEXT` on the first invalid byte, so the sidebar preview can never show a GBK file. This plugin wraps `fs.readText` / `fs.streamText`: the original read is tried first (UTF-8 and BOM-marked UTF-16 are untouched), and only an `FS_NOT_TEXT` refusal triggers a GB18030 decode, still refusing anything that does not look like text. Because the fix sits at the filesystem seam, the plain-text, Markdown, code and table renderers all recover at once; writes are never touched.\n\nInstall from the GUI (Plugins → install a third-party plugin → absolute path) or with `dsh plugin --profile <name> add /absolute/path/to/dsh-gbk-text`. Only GB18030 is enabled by default; add Big5 / Shift-JIS via `config.encodings` (order = priority), or drop one with `config.excludeEncodings`. Fallback reads are capped at 8 MiB. Complementary to dsh-fs-encoding, which governs the model-facing tools and never touches `ctx.fs`. Verified with 19 dependency-free unit checks plus an end-to-end read inside a real DSH host on Windows (DSH `0.2.1-rc.5`).\n\n## License\n\nMIT\n",
+   "full_chars": 1250,
+   "sent_chars": 1250,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 24,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 24,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1750,
+  "prompt_tokens": 2372,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-ac9f6c94d4babbd1",
+   "repo": "2672243194/dsh-read-url",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-98bd070abc55ef1e",
+   "repo": "XIAOZHAOXSXH/dsh-moyu-reader",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9689c58f99c8bf56",
+   "repo": "howtimeschange/dsh-crawshrimp-data",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b423cf185c7d2079",
+   "repo": "MrWeiCodes/dsh-fs-encoding",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5171f3c07666b60a",
+   "repo": "HeShen-1/dsh-pg-grid",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-460590f60ea58ddd",
+   "repo": "KSF1216/chinese-script-policy",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c531f5049c791e28",
+   "repo": "ningbonb/dsh-csv-analyst",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-79050ef19df0fe15",
+   "repo": "Sivan757/dsh-plugin-session-fleet",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] ningbonb/dsh-csv-analyst — DSH CSV Analyst > Configuration\n## Configuration\n\nOverride the row in your profile's `cordis.patch.yml`. DSH replaces its entire config, and Schemastery supplies omitted defaults.\n\n```yaml\n- id: csv-analyst\n  config:\n    maxBytes: 8388608\n    maxRows: 100000\n    maxReturnedRows: 200\n    averageDecimalPlaces: 12\n```\n\n| Field | Default | Meaning |\n| --- | ---: | --- |\n| `maxBytes` | 8388608 | Complete file byte cap, enforced at the filesystem read |\n| `maxRows` | 100000 | Complete data record cap |\n| `maxColumns` | 200 | Header field cap |\n| `maxCellChars` | 4096 | UTF-16 code units per header or cell |\n| `maxReturnedRows` | 200 | Maximum preview or result page size |\n| `defaultPreviewRows` | 5 | Default preview size, capped by `maxReturnedRows`; zero disables previews |\n| `defaultPageRows` | 100 | Default query page size, capped by `maxReturnedRows` |\n| `maxOperations` | 20 | Maximum entries per explicit select/filter/group/metric/sort list |\n| `maxGroups` | 10000 | Distinct aggregate group cap |\n| `maxOutputBytes` | 262144 | UTF-8 byte cap for the serialized result |\n| `maxNumericDigits` | 100 | Digits per numeric input, including leading zeros |\n| `averageDecimalPlaces` | 12 | Half-up rounding places for averages |\n| `batchRows` | 1000 | Records between cooperative analysis yields |\n\nInvalid configuration fails at load. Oversized input or output fails without partial totals or silently clipped cells. Lower the preview/page size, select fewer fields, split the file or deliberately raise the corresponding limit.\n\n\n\n[2] taxueseek/dsh-files — dsh-files > Capabilities\n## Capabilities\n\n- **Content sniffing**: PDF header / OLE Compound File (Word 97-2003) / ZIP central-directory members / UTF-8 (fatal) / UTF-16 BOM / GB18030 — decided from bytes, never from extensions; disguised files (an exe renamed .pdf) are rejected. The format hint is only a last resort when bytes are fully unknown\n- **PPTX presentations (0.7.0)**: pure JS / zero native dependency parser for PresentationML, extracting slides in sequence with body paragraphs, shapes, and tables (formatted as Markdown tables), with `page_range` support\n- **Page slicing (`page_range`)**: PDF and PPTX support targeted extraction of specific pages/slides (e.g. `\"1-3, 5\"`), saving significant context budget on large documents\n- **Markdown structured output (`output_format`)**: DOCX and XLSX intelligently output structured Markdown headings and tables (default), or can be toggled to plain unformatted `text`\n- **Legacy .doc**: macOS uses the system `textutil` (most complete body and date lines in the gold-standard comparison), other platforms fall back to pure-JS `word-extractor`\n- **Encoding chain**: UTF-16 BOM → UTF-8 (fatal, NUL rejected) → GB18030 (fatal) → UTF-16 without BOM (high-confidence guard); GBK Chinese and BOM-less UTF-16 both read\n- **Paged reads**: line numbers + offset/limit; the per-call character budget differs by format (text full, xlsx 3/4, pdf/doc/docx 1/2), overflow truncates with an explicit remaining-lines marker\n- **Line-number policy**: text (code/config) carries line numbers for precise edits; PDF/DOC/DOCX/XLSX are paragraph flows without line numbers (saves tokens)\n- **XLSX sheet-level reads**: `list_sheets` names the sheets, the `sheet` parameter reads one sheet in full (no row cap), out-of-range errors list the available sheets\n\n<p align=\"center\">\n  \n\n\n[3] Sivan757/dsh-plugin-session-fleet — dsh-plugin-session-fleet > Native detail interaction\n## Native detail interaction\n\n1. Call `inspect_session({ session_id })` for the outline. Counts cover raw user, assistant, and tool-call events. `recentPrompts` contains human (`user`) and Fleet peer (`session-fleet`) inputs. Injected context and coordination notices do not displace them. `lastAssistant` is the latest nonempty textual answer, and `asOfSeq` identifies the captured log boundary. Inputs are clipped to 200 UTF-16 units and replies to 300, with clipping metadata.\n2. Supply your keyword in `detailAccess.search.arguments` and call the named tool. Search accepts `query` (1–500 UTF-16 units) and `limit` (default min(20, `maxListRows`)). Hits contain `seq`, type, time, surface, and a snippet of at most 240 UTF-16 units. If `hasMore` is true, narrow the query. Native provider cursors are not exposed here. A search of the caller’s session excludes its current active step.\n3. Execute `detailAccess.read.arguments` or replace its `seq` with a hit. `before` and `after` default to 2 and accept 0–10. Print the top-level `text` to read the selected message, tool input or tool result directly. It joins text blocks with newlines and omits reasoning, attachments and replay metadata. The preview is at most 8000 UTF-16 units; `truncated: true` and `fullLength` identify clipping without splitting surrogate pairs. Nontext events have empty text. The target `event` remains complete native JSON, including tool results and other event types. `context` contains neighboring metadata and previews of at most 300 UTF-16 units, excluding the target. `startSeq` and `endSeq` identify the observed window. Empty outlines and searches without hits omit the read example.\n\nFor tool audits, execute `detailAccess.calls` or call `inspect_session({ session_id, mode: \"calls\", errors_only: true })`. Rows distinguish outer calls from nested PTC dispatches and provide the input `seq`, optional `resultSeq` and `parentSeq`, tool name, status, and duration when a start and result are paired. A successful wrapper can contain failed nested calls. Names longer than 160 UTF-16 units carry `nameTruncated: true`; bodies remain available through read mode.\n\n\n\n[4] kirarikaryuu/dsh-gbk-text — dsh-gbk-text > English\n## English\n\n**Fixes “Preview is not available for this file type yet” for GBK-encoded files in DeepSeek Harness.** The host's filesystem seam decodes text with a strict UTF-8 `TextDecoder` and throws `FS_NOT_TEXT` on the first invalid byte, so the sidebar preview can never show a GBK file. This plugin wraps `fs.readText` / `fs.streamText`: the original read is tried first (UTF-8 and BOM-marked UTF-16 are untouched), and only an `FS_NOT_TEXT` refusal triggers a GB18030 decode, still refusing anything that does not look like text. Because the fix sits at the filesystem seam, the plain-text, Markdown, code and table renderers all recover at once; writes are never touched.\n\nInstall from the GUI (Plugins → install a third-party plugin → absolute path) or with `dsh plugin --profile <name> add /absolute/path/to/dsh-gbk-text`. Only GB18030 is enabled by default; add Big5 / Shift-JIS via `config.encodings` (order = priority), or drop one with `config.excludeEncodings`. Fallback reads are capped at 8 MiB. Complementary to dsh-fs-encoding, which governs the model-facing tools and never touches `ctx.fs`. Verified with 19 dependency-free unit checks plus an end-to-end read inside a real DSH host on Windows (DSH `0.2.1-rc.5`).\n\n## License\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What do `maxReturnedRows` and `maxCellChars` cap, and will GBK or UTF-16 exports load at all?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2372
+ },
+ "generation": {
+  "text": "In the `ningbonb/dsh-csv-analyst` repository, `maxReturnedRows` caps the maximum preview or result page size at 200, and `maxCellChars` caps the UTF-16 code units per header or cell at 4096 [1].\n\nRegarding GBK or UTF-16 exports loading, the `taxueseek/dsh-files` repository indicates that UTF-16 BOM is supported in the encoding chain, while GB18030 is also supported; however, GBK is not explicitly listed as a supported encoding in the provided passages [2]. The `dsh-gbk-text` repository specifically addresses GBK-encoded files by wrapping `fs.readText`/`fs.streamText` to decode them using GB18030 when UTF-8 fails, but it does not confirm that GBK exports will load directly without this plugin intervention [4].",
+  "raw_text": "In the `ningbonb/dsh-csv-analyst` repository, `maxReturnedRows` caps the maximum preview or result page size at 200, and `maxCellChars` caps the UTF-16 code units per header or cell at 4096 [1].\n\nRegarding GBK or UTF-16 exports loading, the `taxueseek/dsh-files` repository indicates that UTF-16 BOM is supported in the encoding chain, while GB18030 is also supported; however, GBK is not explicitly listed as a supported encoding in the provided passages [2]. The `dsh-gbk-text` repository specifically addresses GBK-encoded files by wrapping `fs.readText`/`fs.streamText` to decode them using GB18030 when UTF-8 fails, but it does not confirm that GBK exports will load directly without this plugin intervention [4].",
+  "thinking": "",
+  "prompt_tokens": 2372,
+  "completion_tokens": 193,
+  "ttft_ms": 965.74,
+  "generation_ms": 12592.47,
+  "decode_ms": 11626.72,
+  "tokens_per_sec": 16.6,
+  "tokens_per_sec_incl_prefill": 15.33,
+  "finish_reason": "stop"
+ },
+ "answer": "In the `ningbonb/dsh-csv-analyst` repository, `maxReturnedRows` caps the maximum preview or result page size at 200, and `maxCellChars` caps the UTF-16 code units per header or cell at 4096 [1].\n\nRegarding GBK or UTF-16 exports loading, the `taxueseek/dsh-files` repository indicates that UTF-16 BOM is supported in the encoding chain, while GB18030 is also supported; however, GBK is not explicitly listed as a supported encoding in the provided passages [2]. The `dsh-gbk-text` repository specifically addresses GBK-encoded files by wrapping `fs.readText`/`fs.streamText` to decode them using GB18030 when UTF-8 fails, but it does not confirm that GBK exports will load directly without this plugin intervention [4].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "ningbonb/dsh-csv-analyst",
+   "chunk_id": "md_cap512-dd4ff2ac0ef8f518",
+   "heading_path": "DSH CSV Analyst > Configuration",
+   "url": "https://github.com/ningbonb/dsh-csv-analyst/blob/HEAD/README.md#configuration",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "taxueseek/dsh-files",
+   "chunk_id": "md_cap512-56585ee597fa9aea",
+   "heading_path": "dsh-files > Capabilities",
+   "url": "https://github.com/taxueseek/dsh-files/blob/HEAD/README.md#capabilities",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "Sivan757/dsh-plugin-session-fleet",
+   "chunk_id": "md_cap512-44868d76c6601e27",
+   "heading_path": "dsh-plugin-session-fleet > Native detail interaction",
+   "url": "https://github.com/Sivan757/dsh-plugin-session-fleet/blob/HEAD/README.md#native-detail-interaction",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "kirarikaryuu/dsh-gbk-text",
+   "chunk_id": "md_cap512-43c1f289c334b886",
+   "heading_path": "dsh-gbk-text > English",
+   "url": "https://github.com/kirarikaryuu/dsh-gbk-text/blob/HEAD/README.md#english",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "ningbonb/dsh-csv-analyst",
+    "chunk_id": "md_cap512-dd4ff2ac0ef8f518",
+    "heading_path": "DSH CSV Analyst > Configuration",
+    "citation_status": "head_only",
+    "url": "https://github.com/ningbonb/dsh-csv-analyst/blob/HEAD/README.md#configuration"
+   },
+   {
+    "number": 2,
+    "repo": "taxueseek/dsh-files",
+    "chunk_id": "md_cap512-56585ee597fa9aea",
+    "heading_path": "dsh-files > Capabilities",
+    "citation_status": "head_only",
+    "url": "https://github.com/taxueseek/dsh-files/blob/HEAD/README.md#capabilities"
+   },
+   {
+    "number": 4,
+    "repo": "kirarikaryuu/dsh-gbk-text",
+    "chunk_id": "md_cap512-43c1f289c334b886",
+    "heading_path": "dsh-gbk-text > English",
+    "citation_status": "head_only",
+    "url": "https://github.com/kirarikaryuu/dsh-gbk-text/blob/HEAD/README.md#english"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3
+  ],
+  "uncited_claims": [
+   "Regarding GBK or UTF-16 exports loading, the `taxueseek/dsh-files` repository indicates that UTF-16 BOM is supported in the encoding chain, while GB18030 is also supported;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 4,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 89.397,
+  "evidence_ms": 63.04,
+  "generation_ms": 12592.47,
+  "ttft_ms": 965.74,
+  "end_to_end_ms": 12744.91,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:05:55Z",
+   "generation_ms": 12598.33,
+   "finish_reason": "stop",
+   "completion_tokens": 193
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:05:55Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:05:55Z"
+ }
+}

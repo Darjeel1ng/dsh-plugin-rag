@@ -1,0 +1,499 @@
+{
+ "question_id": "q-advanced_dsh_user-018",
+ "task_type": null,
+ "subtype": null,
+ "question": "Which subcommand lists only programs that no Windows installer manages, and does `method --output scan.json` dump how the scan itself works?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 109.028,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.488,
+    "encode_ms": 0.0,
+    "search_ms": 10.092
+   },
+   "dense": {
+    "retrieve_ms": 96.078,
+    "encode_ms": 74.481,
+    "search_ms": 21.999
+   },
+   "fusion_ms": 0.595,
+   "evidence_ms": 0.333,
+   "total_ms": 108.914
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "BlankDevil/dsh-app-manager",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-461766643226f729",
+     "md_cap512-eada372ac2f320bf",
+     "md_cap512-c2b3968c12652b15"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "lpeixin/dsh-project-compass",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b8bbd44579b13b93",
+     "md_cap512-dd7e6269542db426"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "liuhuan007/dsh-service-hub",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d5d17df347dcfe95"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "kangtsang/dsh-worktree-space",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-5403b0a04ac968e8",
+     "md_cap512-a9f86c0f6cfe6ddf",
+     "md_cap512-31e50edb041967d6"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Nesarf/dsh-shell-surfaces",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c3fcafc0ff76768b"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "JayYuen666/dsh-scrapling",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ab3c1697f359d61e"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "kun2-5code/dsh-plugin-installer",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bd9a0dc2a0fcb5dc",
+     "md_cap512-5bbb518924de6381"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "shaoshi20/dshscan",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-31cd47344080a7fc",
+     "md_cap512-bdd65ea1ab1733e5",
+     "md_cap512-4ca44b58051f0c77"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "7starsseeker/dsh-fact-check",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b6643ce65c02a65e"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "hisence999/dsh-computer-use",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-09d3116202687feb",
+     "md_cap512-a582ec723d2b0357"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "BlankDevil/dsh-app-manager",
+   "chunk_id": "md_cap512-461766643226f729",
+   "heading_path": "DSH App Manager > 🚀 Usage / 使用方法 > CLI Commands / CLI 命令",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/BlankDevil/dsh-app-manager/blob/a7404eafbd2582a5aa768ea9127a6911d6375755/README.md#cli-commands-cli-命令",
+   "citation_status": "pinned_commit",
+   "commit_sha": "a7404eafbd2582a5aa768ea9127a6911d6375755",
+   "readme_sha256": "9e3c95e902953b7551a5ed553e5e983b587a5e9eb6f85d7b992bab3658643681",
+   "readme_path": "README.md",
+   "quote": "### CLI Commands / CLI 命令\n\n```bash\n# List all installed CLI apps\napp-manager list\napp-manager ls\n\n# List programs NOT managed by a Windows installer (portable / manual)\napp-manager unmanaged\napp-manager portable\n\n# Show how the scan works (sources + techniques)\napp-manager method\napp-manager method --output scan.json\n\n# Filter list by source / category\napp-manager list --source npm\napp-manager list --category ai\n\n# Check for updates\napp-manager check\napp-manager outdated\n\n# Show app details\napp-manager info claude\napp-manager info dsh\n\n# Update an app\napp-manager update dsh\napp-manager upgrade dsh\n\n# Update all outdated apps\napp-manager update-all\n\n# Health check\napp-manager doctor\n\n# Monitor running processes\napp-manager monitor\n\n# Search apps\napp-manager search ai\n\n# Export registry to JSON\napp-manager export --output my-apps.json\n```\n\n### DSH AI Tools / DSH AI 工具\n\nInstall into DSH profile to register AI-callable tools:\n\n```bash\ndsh plugin --profile web add dsh-app-manager\n```\n\nRegistered tools:\n- `app_manager_list` — List all CLI apps (markdown table)\n- `app_manager_info` — Show details of one app\n- `app_manager_check_updates` — Check for available updates\n- `app_manager_update` — Update a specific app ⚠️ **requires approval**\n- `app_manager_doctor` — Run health check\n- `app_manager_unmanaged` — List programs not managed by a Windows installer\n- `app_manager_scan_method` — Explain the scan sources & techniques\n\n",
+   "full_chars": 1438,
+   "sent_chars": 1438,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "lpeixin/dsh-project-compass",
+   "chunk_id": "md_cap512-b8bbd44579b13b93",
+   "heading_path": "dsh-project-compass · Project Compass 项目罗盘 > Privacy and security",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lpeixin/dsh-project-compass/blob/HEAD/README.md#privacy-and-security",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b5653f1cd82885bafeaea426498874bd92dbf97e3565b42cb764fda47dfb7619",
+   "readme_path": "README.md",
+   "quote": "## Privacy and security\n\n| Boundary | How it is handled |\n| --- | --- |\n| **Local first** | Scanning, parsing, retrieval and Q&A all happen on your machine; the plugin itself **makes no network requests** |\n| **Sensitive files are never read** | When `.env`, private keys, credential files and the like match a sensitive rule, only a `stat` is done to register the path and kind; the contents never enter memory, cache or reports |\n| **LLM off by default** | `llm.enabled: false` is the default. Unless you turn it on explicitly, no code fragment is ever sent to a model |\n| **When the LLM is on** | Only the minimal context needed to generate narrative is sent; the response goes through the validator first (paths / line numbers / symbols must really exist), failing claims are dropped and counted, and the report states how many were dropped |\n| **Write scope** | Only the target project's `.project-compass/` (machine state) and `docs/project-compass/` (human artifacts); no business code is ever modified |\n| **Zero dependency surface** | No npm dependencies, no install scripts, no build output, so there is no supply-chain surface to introduce |\n\n**The machine-state directory ignores itself.** On first write the plugin drops a `.gitignore` whose rule is `*` into\n`<project>/.project-compass/`, because `scan.json` / `ir.json` / `state.json` record the **absolute project root** —\nthat is, your local filesystem layout. `git add .` therefore does not commit it even if you have configured nothing.\nDelete that file if you deliberately want to version the state. It is only written when missing, so it never\noverwrites content of your own.\n\nThe full explanation and the vulnerability reporting process are in **[SECURITY.md](SECURITY.md)**.\n\n",
+   "full_chars": 1749,
+   "sent_chars": 1749,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "liuhuan007/dsh-service-hub",
+   "chunk_id": "md_cap512-d5d17df347dcfe95",
+   "heading_path": "dsh-service-hub > Permissions and external services",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/liuhuan007/dsh-service-hub/blob/HEAD/README.md#permissions-and-external-services",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5f7cbaaf8e7f8916cd1f7dbbcc45780d30023268a8a92881f2352500c769c23b",
+   "readme_path": "README.md",
+   "quote": "## Permissions and external services\n\n- The client bundle only performs `fetch` against `http://127.0.0.1:3999` (localhost).\n- The bundled daemon binds `127.0.0.1` only, never a public interface.\n- No telemetry, no outbound network calls from the plugin itself.\n- The daemon starts and stops processes that **you registered**; it does not run anything\n  on its own. Each entry's command is visible in the panel and stored in\n  `~/.dsh-service-hub/data/registry.json`.\n\n## Compatibility\n\n- DSH: `>=0.2.1`\n- UI: Web / Desktop (session-header panel, optionally a sidebar tab); no effect on the\n  TUI or headless profiles\n- OS: Windows\n\n## Known limitations\n\n- The panel opens from the session header (⚙ 服务). Installing `dsh-better-sidebar` additionally adds the same panel as a left sidebar tab; it is optional.\n- Panel text is currently Chinese only; `locale/` ships `meta.title` /\n  `meta.description` in English and Chinese for the plugin inventory.\n- Console URL is fixed to `127.0.0.1:3999`.\n\n### Discovery tries to classify each candidate\n\n`Scan` lists unregistered executables and listening ports. Every candidate carries a\nsuggested kind before you add it — `app` for install-directory programs and shortcuts,\n`service` for programs that listen on a port, `terminal` for command wrappers in npm or\nuser bin directories, `script` for other batch files — and the discovery dialog shows a\nkind selector, so the guess is always overridable. System directories (`C:\\Windows\\...`)\nare skipped.\n",
+   "full_chars": 1493,
+   "sent_chars": 1493,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "kangtsang/dsh-worktree-space",
+   "chunk_id": "md_cap512-5403b0a04ac968e8",
+   "heading_path": "Worktree Space (English) > 🔐 Permissions and failure boundaries",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/kangtsang/dsh-worktree-space/blob/HEAD/README.md#permissions-and-failure-boundaries",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b85e9273abf84d454c3ad89405565b785630a9f3919ad2b7447c1b6e03195262",
+   "readme_path": "README.md",
+   "quote": "| Permission | Scope |\n| --- | --- |\n| File reads | The selected Workspace directories (breadth-first scan, skipping `node_modules`, `dist`, `build`, `vendor` and hidden directories except `.worktrees`); the record files in the task space and at the Worktree Space container root; each worktree's `.git` marker file; and, at finish, the contents of the files git lists, read only to decide whether a merge still carries conflict markers |\n| File writes | Only inside the task space, the Worktree Space container root, and the archive directory the configuration names (see Configuration); finishing a task removes only the worktrees and documents the plugin itself created, and a merge also `git worktree add`s one temporary checkout under the **system temporary directory** and deletes it right after. It does **not** write the files of a source repository's checkout and does **not** write the DSH data directory |\n| Command execution | `git` only, always as `git -C <dir> <subcommand>` with fixed argv through a single `runGit` seam — no shell; plus the task's own entry script (`up` / `smoke`), and only for a task created with deployment ticked. **`add` and `commit` are not among them**: the plugin writes no commit, uncommitted work stops that repository (see below), and a commit handed to an agent is run by the host's own session |\n| Operation log | `worktree-space-log.jsonl` at the container root, **on by default**: the git commands that change repository state, any git command that fails, the outcome of every operation, and every error and warning with an error code. Switchable in the plugin settings; switching it off leaves any log already there alone. **No file contents**, credentials in a URL masked before the write; nothing sends it anywhere and it leaves this machine |\n| Network | None: the plugin itself makes no HTTP requests and runs no `git push`; every `git` subcommand it runs is local |\n| Credentials | Reads, stores and forwards none; the plugin never touches keys |\n| Global resources | No global installs, no daemon or resident service, no writes to system directories |\n\n",
+   "full_chars": 2108,
+   "sent_chars": 2108,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "7starsseeker/dsh-fact-check",
+   "chunk_id": "md_cap512-b6643ce65c02a65e",
+   "heading_path": "dsh-fact-check > How it works",
+   "repo_rank": 9,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/7starsseeker/dsh-fact-check/blob/2f82711c50a2345484118c81b04e49d651899fc6/README.md#how-it-works",
+   "citation_status": "pinned_commit",
+   "commit_sha": "2f82711c50a2345484118c81b04e49d651899fc6",
+   "readme_sha256": "59fe9d068db90724de79e120ade32e7aaa305ff1b0e54957bb9b861acde4c485",
+   "readme_path": "README.md",
+   "quote": "## How it works\n\n```\npremise scan + decompose into units (premise / definition / analysis)\n      →  type the request: verdict · explainer · causal mechanism · comparison · survey map · metric card\n      →  [confirm the direction + feasibility check: how obtainable is each unit, is it worth starting]\n      →  parallel search (domestic + international + vertical + debunking)\n      →  fetch primary pages  →  cross-compare and grade sources  →  adversarial re-search\n      →  the skeleton that matches, not a one-size verdict\n```\n\nTwo optional offline tools sit alongside it:\n\n| Tool | What it does |\n|---|---|\n| `node tools/route.mjs plan --task \"…\"` | Deterministic planning: which source ladder and which channels this kind of claim needs, plus the failure-action table. A pure data table — no model, no tokens. A claim that matches no known fact type still gets the general fact-check ladder (flagged `fallback: true` in the output), never a software-release one. |\n| `node tools/jev-verdict.mjs` | The judgement client described below. |\n\n",
+   "full_chars": 1044,
+   "sent_chars": 1044,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1867,
+  "prompt_tokens": 2539,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-c3fcafc0ff76768b",
+   "repo": "Nesarf/dsh-shell-surfaces",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ab3c1697f359d61e",
+   "repo": "JayYuen666/dsh-scrapling",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-bd9a0dc2a0fcb5dc",
+   "repo": "kun2-5code/dsh-plugin-installer",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-31cd47344080a7fc",
+   "repo": "shaoshi20/dshscan",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-09d3116202687feb",
+   "repo": "hisence999/dsh-computer-use",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-eada372ac2f320bf",
+   "repo": "BlankDevil/dsh-app-manager",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-dd7e6269542db426",
+   "repo": "lpeixin/dsh-project-compass",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] BlankDevil/dsh-app-manager — DSH App Manager > 🚀 Usage / 使用方法 > CLI Commands / CLI 命令\n### CLI Commands / CLI 命令\n\n```bash\n# List all installed CLI apps\napp-manager list\napp-manager ls\n\n# List programs NOT managed by a Windows installer (portable / manual)\napp-manager unmanaged\napp-manager portable\n\n# Show how the scan works (sources + techniques)\napp-manager method\napp-manager method --output scan.json\n\n# Filter list by source / category\napp-manager list --source npm\napp-manager list --category ai\n\n# Check for updates\napp-manager check\napp-manager outdated\n\n# Show app details\napp-manager info claude\napp-manager info dsh\n\n# Update an app\napp-manager update dsh\napp-manager upgrade dsh\n\n# Update all outdated apps\napp-manager update-all\n\n# Health check\napp-manager doctor\n\n# Monitor running processes\napp-manager monitor\n\n# Search apps\napp-manager search ai\n\n# Export registry to JSON\napp-manager export --output my-apps.json\n```\n\n### DSH AI Tools / DSH AI 工具\n\nInstall into DSH profile to register AI-callable tools:\n\n```bash\ndsh plugin --profile web add dsh-app-manager\n```\n\nRegistered tools:\n- `app_manager_list` — List all CLI apps (markdown table)\n- `app_manager_info` — Show details of one app\n- `app_manager_check_updates` — Check for available updates\n- `app_manager_update` — Update a specific app ⚠️ **requires approval**\n- `app_manager_doctor` — Run health check\n- `app_manager_unmanaged` — List programs not managed by a Windows installer\n- `app_manager_scan_method` — Explain the scan sources & techniques\n\n\n\n[2] lpeixin/dsh-project-compass — dsh-project-compass · Project Compass 项目罗盘 > Privacy and security\n## Privacy and security\n\n| Boundary | How it is handled |\n| --- | --- |\n| **Local first** | Scanning, parsing, retrieval and Q&A all happen on your machine; the plugin itself **makes no network requests** |\n| **Sensitive files are never read** | When `.env`, private keys, credential files and the like match a sensitive rule, only a `stat` is done to register the path and kind; the contents never enter memory, cache or reports |\n| **LLM off by default** | `llm.enabled: false` is the default. Unless you turn it on explicitly, no code fragment is ever sent to a model |\n| **When the LLM is on** | Only the minimal context needed to generate narrative is sent; the response goes through the validator first (paths / line numbers / symbols must really exist), failing claims are dropped and counted, and the report states how many were dropped |\n| **Write scope** | Only the target project's `.project-compass/` (machine state) and `docs/project-compass/` (human artifacts); no business code is ever modified |\n| **Zero dependency surface** | No npm dependencies, no install scripts, no build output, so there is no supply-chain surface to introduce |\n\n**The machine-state directory ignores itself.** On first write the plugin drops a `.gitignore` whose rule is `*` into\n`<project>/.project-compass/`, because `scan.json` / `ir.json` / `state.json` record the **absolute project root** —\nthat is, your local filesystem layout. `git add .` therefore does not commit it even if you have configured nothing.\nDelete that file if you deliberately want to version the state. It is only written when missing, so it never\noverwrites content of your own.\n\nThe full explanation and the vulnerability reporting process are in **[SECURITY.md](SECURITY.md)**.\n\n\n\n[3] liuhuan007/dsh-service-hub — dsh-service-hub > Permissions and external services\n## Permissions and external services\n\n- The client bundle only performs `fetch` against `http://127.0.0.1:3999` (localhost).\n- The bundled daemon binds `127.0.0.1` only, never a public interface.\n- No telemetry, no outbound network calls from the plugin itself.\n- The daemon starts and stops processes that **you registered**; it does not run anything\n  on its own. Each entry's command is visible in the panel and stored in\n  `~/.dsh-service-hub/data/registry.json`.\n\n## Compatibility\n\n- DSH: `>=0.2.1`\n- UI: Web / Desktop (session-header panel, optionally a sidebar tab); no effect on the\n  TUI or headless profiles\n- OS: Windows\n\n## Known limitations\n\n- The panel opens from the session header (⚙ 服务). Installing `dsh-better-sidebar` additionally adds the same panel as a left sidebar tab; it is optional.\n- Panel text is currently Chinese only; `locale/` ships `meta.title` /\n  `meta.description` in English and Chinese for the plugin inventory.\n- Console URL is fixed to `127.0.0.1:3999`.\n\n### Discovery tries to classify each candidate\n\n`Scan` lists unregistered executables and listening ports. Every candidate carries a\nsuggested kind before you add it — `app` for install-directory programs and shortcuts,\n`service` for programs that listen on a port, `terminal` for command wrappers in npm or\nuser bin directories, `script` for other batch files — and the discovery dialog shows a\nkind selector, so the guess is always overridable. System directories (`C:\\Windows\\...`)\nare skipped.\n\n\n[4] kangtsang/dsh-worktree-space — Worktree Space (English) > 🔐 Permissions and failure boundaries\n| Permission | Scope |\n| --- | --- |\n| File reads | The selected Workspace directories (breadth-first scan, skipping `node_modules`, `dist`, `build`, `vendor` and hidden directories except `.worktrees`); the record files in the task space and at the Worktree Space container root; each worktree's `.git` marker file; and, at finish, the contents of the files git lists, read only to decide whether a merge still carries conflict markers |\n| File writes | Only inside the task space, the Worktree Space container root, and the archive directory the configuration names (see Configuration); finishing a task removes only the worktrees and documents the plugin itself created, and a merge also `git worktree add`s one temporary checkout under the **system temporary directory** and deletes it right after. It does **not** write the files of a source repository's checkout and does **not** write the DSH data directory |\n| Command execution | `git` only, always as `git -C <dir> <subcommand>` with fixed argv through a single `runGit` seam — no shell; plus the task's own entry script (`up` / `smoke`), and only for a task created with deployment ticked. **`add` and `commit` are not among them**: the plugin writes no commit, uncommitted work stops that repository (see below), and a commit handed to an agent is run by the host's own session |\n| Operation log | `worktree-space-log.jsonl` at the container root, **on by default**: the git commands that change repository state, any git command that fails, the outcome of every operation, and every error and warning with an error code. Switchable in the plugin settings; switching it off leaves any log already there alone. **No file contents**, credentials in a URL masked before the write; nothing sends it anywhere and it leaves this machine |\n| Network | None: the plugin itself makes no HTTP requests and runs no `git push`; every `git` subcommand it runs is local |\n| Credentials | Reads, stores and forwards none; the plugin never touches keys |\n| Global resources | No global installs, no daemon or resident service, no writes to system directories |\n\n\n\n[5] 7starsseeker/dsh-fact-check — dsh-fact-check > How it works\n## How it works\n\n```\npremise scan + decompose into units (premise / definition / analysis)\n      →  type the request: verdict · explainer · causal mechanism · comparison · survey map · metric card\n      →  [confirm the direction + feasibility check: how obtainable is each unit, is it worth starting]\n      →  parallel search (domestic + international + vertical + debunking)\n      →  fetch primary pages  →  cross-compare and grade sources  →  adversarial re-search\n      →  the skeleton that matches, not a one-size verdict\n```\n\nTwo optional offline tools sit alongside it:\n\n| Tool | What it does |\n|---|---|\n| `node tools/route.mjs plan --task \"…\"` | Deterministic planning: which source ladder and which channels this kind of claim needs, plus the failure-action table. A pure data table — no model, no tokens. A claim that matches no known fact type still gets the general fact-check ladder (flagged `fallback: true` in the output), never a software-release one. |\n| `node tools/jev-verdict.mjs` | The judgement client described below. |\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Which subcommand lists only programs that no Windows installer manages, and does `method --output scan.json` dump how the scan itself works?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2539
+ },
+ "generation": {
+  "text": "The subcommand `app-manager unmanaged` (or `app-manager portable`) lists programs NOT managed by a Windows installer [1]. The command `app-manager method --output scan.json` shows how the scan works, including its sources and techniques [1].",
+  "raw_text": "The subcommand `app-manager unmanaged` (or `app-manager portable`) lists programs NOT managed by a Windows installer [1]. The command `app-manager method --output scan.json` shows how the scan works, including its sources and techniques [1].",
+  "thinking": "",
+  "prompt_tokens": 2539,
+  "completion_tokens": 53,
+  "ttft_ms": 978.16,
+  "generation_ms": 3947.74,
+  "decode_ms": 2969.58,
+  "tokens_per_sec": 17.85,
+  "tokens_per_sec_incl_prefill": 13.43,
+  "finish_reason": "stop"
+ },
+ "answer": "The subcommand `app-manager unmanaged` (or `app-manager portable`) lists programs NOT managed by a Windows installer [1]. The command `app-manager method --output scan.json` shows how the scan works, including its sources and techniques [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "BlankDevil/dsh-app-manager",
+   "chunk_id": "md_cap512-461766643226f729",
+   "heading_path": "DSH App Manager > 🚀 Usage / 使用方法 > CLI Commands / CLI 命令",
+   "url": "https://github.com/BlankDevil/dsh-app-manager/blob/a7404eafbd2582a5aa768ea9127a6911d6375755/README.md#cli-commands-cli-命令",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "lpeixin/dsh-project-compass",
+   "chunk_id": "md_cap512-b8bbd44579b13b93",
+   "heading_path": "dsh-project-compass · Project Compass 项目罗盘 > Privacy and security",
+   "url": "https://github.com/lpeixin/dsh-project-compass/blob/HEAD/README.md#privacy-and-security",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "liuhuan007/dsh-service-hub",
+   "chunk_id": "md_cap512-d5d17df347dcfe95",
+   "heading_path": "dsh-service-hub > Permissions and external services",
+   "url": "https://github.com/liuhuan007/dsh-service-hub/blob/HEAD/README.md#permissions-and-external-services",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "kangtsang/dsh-worktree-space",
+   "chunk_id": "md_cap512-5403b0a04ac968e8",
+   "heading_path": "Worktree Space (English) > 🔐 Permissions and failure boundaries",
+   "url": "https://github.com/kangtsang/dsh-worktree-space/blob/HEAD/README.md#permissions-and-failure-boundaries",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "7starsseeker/dsh-fact-check",
+   "chunk_id": "md_cap512-b6643ce65c02a65e",
+   "heading_path": "dsh-fact-check > How it works",
+   "url": "https://github.com/7starsseeker/dsh-fact-check/blob/2f82711c50a2345484118c81b04e49d651899fc6/README.md#how-it-works",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "BlankDevil/dsh-app-manager",
+    "chunk_id": "md_cap512-461766643226f729",
+    "heading_path": "DSH App Manager > 🚀 Usage / 使用方法 > CLI Commands / CLI 命令",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/BlankDevil/dsh-app-manager/blob/a7404eafbd2582a5aa768ea9127a6911d6375755/README.md#cli-commands-cli-命令"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 2,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 109.028,
+  "evidence_ms": 61.85,
+  "generation_ms": 3947.74,
+  "ttft_ms": 978.16,
+  "end_to_end_ms": 4118.62,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:15:14Z",
+   "generation_ms": 3952.72,
+   "finish_reason": "stop",
+   "completion_tokens": 53
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:15:14Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:15:14Z"
+ }
+}

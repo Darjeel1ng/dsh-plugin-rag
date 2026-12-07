@@ -1,0 +1,518 @@
+{
+ "question_id": "q-technical_power_user-004",
+ "task_type": null,
+ "subtype": null,
+ "question": "I keep hitting error messages I do not understand in the web UI; I would like to select one and get a plain-language explanation in a side panel that I can keep questioning.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 83.967,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.453,
+    "encode_ms": 0.0,
+    "search_ms": 9.058
+   },
+   "dense": {
+    "retrieve_ms": 72.558,
+    "encode_ms": 52.322,
+    "search_ms": 20.626
+   },
+   "fusion_ms": 0.379,
+   "evidence_ms": 0.193,
+   "total_ms": 83.878
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "pandarayc/dsh-eli5",
+    "rrf_score": 0.181818181818,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7d878f7e69622aa7",
+     "md_cap512-f2f640804a6cb7fc",
+     "md_cap512-1cd0031dbf49b0ec"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "QuinnKevin/dsh-concept-explainer",
+    "rrf_score": 0.169642857143,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9f5cd7de74e6f4c5"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6c804f2336067211",
+     "md_cap512-9cd6df21145d56c3",
+     "md_cap512-dc6d1f66760a346e"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "JujiuYey/dsh-quick-explain",
+    "rrf_score": 0.118390804598,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b7d2da3637d05ec3",
+     "md_cap512-d946144904e241c0",
+     "md_cap512-51ca6baf8a7772fc"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "Noob-stupid/dsh-connection-card-host",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2d4949c244fa9f82"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "oxygenforce/dsh-agent-activity",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-994a1810836eff01",
+     "md_cap512-4eb173b8204c4cb1"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "misswell/dsh-advanced-provider-settings",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-30a3896d54669780"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "gosomea/dsh-sidecar-conversation",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ae0d630593c8e7d9"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "WasifAlamDip/dsh-fde-tool-planner",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0c5bb22985328496"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "HEArtattaCK2332/dsh-text-explain",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-49ab84863b9f8a53",
+     "md_cap512-91633cbb4be55ef1",
+     "md_cap512-fdb3dbe521ede70f"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "pandarayc/dsh-eli5",
+   "chunk_id": "md_cap512-7d878f7e69622aa7",
+   "heading_path": "dsh-eli5 — plain words",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/pandarayc/dsh-eli5/blob/HEAD/README.md#dsh-eli5-plain-words",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3d5c8725a2152e8fab053ea0ae8e9d7efd1e31b651c7bfd093ed2418d3a10c3e",
+   "readme_path": "README.md",
+   "quote": "# dsh-eli5 — plain words\n\n**[English](README.md) · [中文](README.zh.md)**\n\nSelect a word, a sentence, a piece of code or an error message in the DSH Web UI, click the `✦`, and pick one of four actions from the wheel. A side panel answers in the plainest words it can, and you can keep asking follow-ups. When the answer depends on the repository, it reads the conversation's workspace **read-only** and shows exactly what it opened under \"looked at\".\n\nThe name is Explain Like I'm 5, but the point is not baby talk: the first line has to be plain speech — \"this thing is …\" — with no unexplained jargon, and any term that must appear gets translated on the spot. No guessing, no jargon padding, no restating your question.\n\nThe other reason it exists: **it never touches the main conversation**. Answers come from a separate auxiliary model call; nothing is appended to the Session, so the turn count, token usage and compaction threshold of the conversation you are reading do not move.\n\n",
+   "full_chars": 987,
+   "sent_chars": 987,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "QuinnKevin/dsh-concept-explainer",
+   "chunk_id": "md_cap512-9f5cd7de74e6f4c5",
+   "heading_path": "Concept explainer",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/QuinnKevin/dsh-concept-explainer/blob/HEAD/README.md#concept-explainer",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "634b31be462efd912295664fa3eea7e6d2a81719afe062c032956edbae1cdfc2",
+   "readme_path": "README.md",
+   "quote": "# Concept explainer\n\nEnglish | [简体中文](README.zh.md)\n\nSelect an unfamiliar term in a DeepSeek Harness conversation and get an explanation grounded in the discussion around it, in the right sidebar. The explanation and your follow-ups stay there; the conversation gains, loses, and rewrites nothing.\n\n## Usage\n\n1. Select the term you do not understand — in an assistant answer or in your own prompt.\n2. Two equivalent entry points:\n   - Click **Explain** in the composer's left tool row. It uses the current selection; with nothing selected it just opens the panel.\n   - Or right-click the selection and choose **Explain this**.\n3. The right sidebar opens the **Concept explainer** tab, streams the answer, and lists which conversation fragments it used.\n4. Keep asking follow-ups at the bottom: Enter sends, Shift+Enter adds a line.\n5. **Customize prompt** at the top of the tab edits the system prompt sent to the model. Saved changes apply to later answers; **Restore default** brings back the built-in rules.\n6. The tab is also listed in the sidebar's `+` menu; its empty state explains how to start.\n\n## Why the conversation stays untouched\n\n- Requests go to the plugin's own `POST /api/concept-explainer/stream`, which only **reads** the session's messages as context.\n- The answer is written into the tab's React state only; no message is appended to the host session log.\n- The transcript lives in the panel's memory. Switching tabs keeps it (the tab stays mounted); restarting Harness clears it.\n- The panel header always states: \"Reads conversation fragments as context only; never writes to the conversation\".\n\n",
+   "full_chars": 1620,
+   "sent_chars": 1620,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-6c804f2336067211",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+   "readme_path": "README.md",
+   "quote": "## FAQ\n\n**How do I add a Changes / git diff panel to DeepSeek Harness?** Install `dsh-composer-plus`, then right sidebar → `+` → **Changes**.\n\n**Can dsh suggest features for my project, like swiping Tinder cards?** Yes: right sidebar → `+` → **Feature ideas** → **Suggest features**. Swipe right to start a new chat that plans the feature, click **▶ Build now** to start a chat that builds it at once without a plan, swipe left to skip.\n\n**Can the dsh sidebar search find a chat by a word in its messages, not only its title?** Yes, with **Content search** (on by default): restart dsh once after you install the plugin, then use the magnifier next to **Workspaces**. Matching chats show the text around the word.\n\n**Can I undo a turn and edit my prompt, like in OpenCode or Claude Code?** Yes, with **Turn rollback**: click **↶** on the message, choose **Chat and files**, edit the text that comes back in the composer and send it.\n\n**Can I delete a chat instead of archiving it?** Yes, with **Delete chat**: **…** → **Delete…**. The history goes to the Trash, so a mistake can be undone.\n\n**How do I see which project a chat belongs to?** Look at the row under the composer: with **Project name in the composer** (on by default) it starts with the project name. Hover it for the folder path.\n\n**How do I get ↑/↓ message history in the dsh composer?** Install this plugin; in an empty composer `↑` / `↓` walk through messages you sent.\n\n**How do I continue a stopped or failed dsh turn without typing \"continue\"?** With this plugin the Send button becomes **▶** after a stopped, failed or cut-off turn; one click resumes it.\n\n**Does dsh continue running chats after I quit and open it again?** Not by itself: dsh marks such a turn as interrupted and waits (a goal also waits for `/goal resume`). Switch on **Settings → Composer Plus → Resume after restart**: the chats that were working when dsh quit then continue by themselves at the next start.\n\n",
+   "full_chars": 1950,
+   "sent_chars": 1950,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "JujiuYey/dsh-quick-explain",
+   "chunk_id": "md_cap512-b7d2da3637d05ec3",
+   "heading_path": "Features",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JujiuYey/dsh-quick-explain/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "af5676219cd40adc83f0a89b74ea25efd19a46d3bc34a60ed66a0d2b32cf6d74",
+   "readme_path": "README.md",
+   "quote": "## Features\n\n- **Selection → aside.** Highlight 1–1200 characters in the transcript; a small chip appears next to the selection.\n- **Explains in place.** The side panel streams a short explanation of the selected text, using the paragraph around it as context.\n- **Follow-up questions.** Keep digging in the panel; each question stays in the side conversation.\n- **Zero impact on the main session.** Nothing is appended to the session log, no message is added to the conversation, and the main model request is untouched.\n- **Uses your own model.** The side calls go through DSH's own `ctx.llm.stream` with your configured default model.\n- **Native chrome.** The panel is a right-edge sheet built from DSH's own theme tokens — same hairlines, radii, type scale and motion — so it reads as part of the app instead of a third-party card.\n- **Disposable by design.** Closing the panel, or 30 minutes of inactivity, drops the side conversation from host memory.\n- **Local only.** The panel talks to a route inside your running DSH process; no extra service, no telemetry.\n\n## Install\n\nIn DSH Desktop: open the **Plugins** page (sidebar, or Settings → Plugins) → **Add plugin**:\n\n1. In **Package name or address**, enter `dsh-quick-explain`.\n2. Select **Install**, then **Enable now**. If DSH says the change takes effect at the next start, quit DSH completely and open it again.\n\nIf npm is not reachable, you can instead enter the full path of a `.tgz` (`npm pack dsh-quick-explain`), or `github:JujiuYey/dsh-quick-explain`.\n\n## Usage\n\n1. Select text in a message.\n2. Click **💡 Explain** next to the selection.\n3. Read the explanation; type a follow-up and press `Cmd/Ctrl + Enter`.\n4. Close with `×` or `Esc` — the side chat is discarded.\n\n",
+   "full_chars": 1737,
+   "sent_chars": 1737,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "WasifAlamDip/dsh-fde-tool-planner",
+   "chunk_id": "md_cap512-0c5bb22985328496",
+   "heading_path": "dsh-tool-planner",
+   "repo_rank": 9,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/WasifAlamDip/dsh-fde-tool-planner/blob/HEAD/README.md#dsh-tool-planner",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "ec6904f9ac88c0bd775ecd028352b8462cf9b93c2a1a3d006e6b1761da350ac2",
+   "readme_path": "README.md",
+   "quote": "# dsh-tool-planner\n\nA DSH skill that helps non-programmers plan and build a tool by interview.\n\nIt walks the user through how they do the task by hand today, one plain-language step at a time, turning each step into a flowchart node. Then a short round of automation questions, a plain-language plan, and explicit approval before building.\n\n## Install\n\n**Desktop app:** open **Plugins → Add Plugin**, paste the source below, click install, then restart the app.\n\n```\ngithub:WasifAlamDip/dsh-fde-tool-planner\n```\n\n**Terminal:**\n\n```sh\ndsh plugin --profile web add github:WasifAlamDip/dsh-fde-tool-planner\n```\n\nIf `dsh` is not on your PATH, put `npx @deepseek-ai/dsh` in place of `dsh`. Restart dsh after installing.\n\nTo pin a release, add a tag: `github:WasifAlamDip/dsh-fde-tool-planner#v0.1.0`.\n\n## Usage\n\nDescribe what you want in 3–4 lines. Answer in plain language — no technical knowledge needed.\n\n## Uninstall\n\n```sh\ndsh plugin --profile web remove dsh-tool-planner\n```\n\n## Credits\n\nBuilt by [Wasif Alam Dip](https://github.com/WasifAlamDip).\n\n## License\n\nMIT\n",
+   "full_chars": 1066,
+   "sent_chars": 1066,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1817,
+  "prompt_tokens": 2469,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-2d4949c244fa9f82",
+   "repo": "Noob-stupid/dsh-connection-card-host",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-994a1810836eff01",
+   "repo": "oxygenforce/dsh-agent-activity",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-30a3896d54669780",
+   "repo": "misswell/dsh-advanced-provider-settings",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ae0d630593c8e7d9",
+   "repo": "gosomea/dsh-sidecar-conversation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-49ab84863b9f8a53",
+   "repo": "HEArtattaCK2332/dsh-text-explain",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f2f640804a6cb7fc",
+   "repo": "pandarayc/dsh-eli5",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9cd6df21145d56c3",
+   "repo": "furkancak1r/dsh-composer-plus",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] pandarayc/dsh-eli5 — dsh-eli5 — plain words\n# dsh-eli5 — plain words\n\n**[English](README.md) · [中文](README.zh.md)**\n\nSelect a word, a sentence, a piece of code or an error message in the DSH Web UI, click the `✦`, and pick one of four actions from the wheel. A side panel answers in the plainest words it can, and you can keep asking follow-ups. When the answer depends on the repository, it reads the conversation's workspace **read-only** and shows exactly what it opened under \"looked at\".\n\nThe name is Explain Like I'm 5, but the point is not baby talk: the first line has to be plain speech — \"this thing is …\" — with no unexplained jargon, and any term that must appear gets translated on the spot. No guessing, no jargon padding, no restating your question.\n\nThe other reason it exists: **it never touches the main conversation**. Answers come from a separate auxiliary model call; nothing is appended to the Session, so the turn count, token usage and compaction threshold of the conversation you are reading do not move.\n\n\n\n[2] QuinnKevin/dsh-concept-explainer — Concept explainer\n# Concept explainer\n\nEnglish | [简体中文](README.zh.md)\n\nSelect an unfamiliar term in a DeepSeek Harness conversation and get an explanation grounded in the discussion around it, in the right sidebar. The explanation and your follow-ups stay there; the conversation gains, loses, and rewrites nothing.\n\n## Usage\n\n1. Select the term you do not understand — in an assistant answer or in your own prompt.\n2. Two equivalent entry points:\n   - Click **Explain** in the composer's left tool row. It uses the current selection; with nothing selected it just opens the panel.\n   - Or right-click the selection and choose **Explain this**.\n3. The right sidebar opens the **Concept explainer** tab, streams the answer, and lists which conversation fragments it used.\n4. Keep asking follow-ups at the bottom: Enter sends, Shift+Enter adds a line.\n5. **Customize prompt** at the top of the tab edits the system prompt sent to the model. Saved changes apply to later answers; **Restore default** brings back the built-in rules.\n6. The tab is also listed in the sidebar's `+` menu; its empty state explains how to start.\n\n## Why the conversation stays untouched\n\n- Requests go to the plugin's own `POST /api/concept-explainer/stream`, which only **reads** the session's messages as context.\n- The answer is written into the tab's React state only; no message is appended to the host session log.\n- The transcript lives in the panel's memory. Switching tabs keeps it (the tab stays mounted); restarting Harness clears it.\n- The panel header always states: \"Reads conversation fragments as context only; never writes to the conversation\".\n\n\n\n[3] furkancak1r/dsh-composer-plus — dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ\n## FAQ\n\n**How do I add a Changes / git diff panel to DeepSeek Harness?** Install `dsh-composer-plus`, then right sidebar → `+` → **Changes**.\n\n**Can dsh suggest features for my project, like swiping Tinder cards?** Yes: right sidebar → `+` → **Feature ideas** → **Suggest features**. Swipe right to start a new chat that plans the feature, click **▶ Build now** to start a chat that builds it at once without a plan, swipe left to skip.\n\n**Can the dsh sidebar search find a chat by a word in its messages, not only its title?** Yes, with **Content search** (on by default): restart dsh once after you install the plugin, then use the magnifier next to **Workspaces**. Matching chats show the text around the word.\n\n**Can I undo a turn and edit my prompt, like in OpenCode or Claude Code?** Yes, with **Turn rollback**: click **↶** on the message, choose **Chat and files**, edit the text that comes back in the composer and send it.\n\n**Can I delete a chat instead of archiving it?** Yes, with **Delete chat**: **…** → **Delete…**. The history goes to the Trash, so a mistake can be undone.\n\n**How do I see which project a chat belongs to?** Look at the row under the composer: with **Project name in the composer** (on by default) it starts with the project name. Hover it for the folder path.\n\n**How do I get ↑/↓ message history in the dsh composer?** Install this plugin; in an empty composer `↑` / `↓` walk through messages you sent.\n\n**How do I continue a stopped or failed dsh turn without typing \"continue\"?** With this plugin the Send button becomes **▶** after a stopped, failed or cut-off turn; one click resumes it.\n\n**Does dsh continue running chats after I quit and open it again?** Not by itself: dsh marks such a turn as interrupted and waits (a goal also waits for `/goal resume`). Switch on **Settings → Composer Plus → Resume after restart**: the chats that were working when dsh quit then continue by themselves at the next start.\n\n\n\n[4] JujiuYey/dsh-quick-explain — Features\n## Features\n\n- **Selection → aside.** Highlight 1–1200 characters in the transcript; a small chip appears next to the selection.\n- **Explains in place.** The side panel streams a short explanation of the selected text, using the paragraph around it as context.\n- **Follow-up questions.** Keep digging in the panel; each question stays in the side conversation.\n- **Zero impact on the main session.** Nothing is appended to the session log, no message is added to the conversation, and the main model request is untouched.\n- **Uses your own model.** The side calls go through DSH's own `ctx.llm.stream` with your configured default model.\n- **Native chrome.** The panel is a right-edge sheet built from DSH's own theme tokens — same hairlines, radii, type scale and motion — so it reads as part of the app instead of a third-party card.\n- **Disposable by design.** Closing the panel, or 30 minutes of inactivity, drops the side conversation from host memory.\n- **Local only.** The panel talks to a route inside your running DSH process; no extra service, no telemetry.\n\n## Install\n\nIn DSH Desktop: open the **Plugins** page (sidebar, or Settings → Plugins) → **Add plugin**:\n\n1. In **Package name or address**, enter `dsh-quick-explain`.\n2. Select **Install**, then **Enable now**. If DSH says the change takes effect at the next start, quit DSH completely and open it again.\n\nIf npm is not reachable, you can instead enter the full path of a `.tgz` (`npm pack dsh-quick-explain`), or `github:JujiuYey/dsh-quick-explain`.\n\n## Usage\n\n1. Select text in a message.\n2. Click **💡 Explain** next to the selection.\n3. Read the explanation; type a follow-up and press `Cmd/Ctrl + Enter`.\n4. Close with `×` or `Esc` — the side chat is discarded.\n\n\n\n[5] WasifAlamDip/dsh-fde-tool-planner — dsh-tool-planner\n# dsh-tool-planner\n\nA DSH skill that helps non-programmers plan and build a tool by interview.\n\nIt walks the user through how they do the task by hand today, one plain-language step at a time, turning each step into a flowchart node. Then a short round of automation questions, a plain-language plan, and explicit approval before building.\n\n## Install\n\n**Desktop app:** open **Plugins → Add Plugin**, paste the source below, click install, then restart the app.\n\n```\ngithub:WasifAlamDip/dsh-fde-tool-planner\n```\n\n**Terminal:**\n\n```sh\ndsh plugin --profile web add github:WasifAlamDip/dsh-fde-tool-planner\n```\n\nIf `dsh` is not on your PATH, put `npx @deepseek-ai/dsh` in place of `dsh`. Restart dsh after installing.\n\nTo pin a release, add a tag: `github:WasifAlamDip/dsh-fde-tool-planner#v0.1.0`.\n\n## Usage\n\nDescribe what you want in 3–4 lines. Answer in plain language — no technical knowledge needed.\n\n## Uninstall\n\n```sh\ndsh plugin --profile web remove dsh-tool-planner\n```\n\n## Credits\n\nBuilt by [Wasif Alam Dip](https://github.com/WasifAlamDip).\n\n## License\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I keep hitting error messages I do not understand in the web UI; I would like to select one and get a plain-language explanation in a side panel that I can keep questioning.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2469
+ },
+ "generation": {
+  "text": "Two plugins can provide plain-language explanations for error messages in a side panel:\n\n*   **pandarayc/dsh-eli5**: Select an error message in the DSH Web UI, click the `✦` icon, and choose an action from the wheel. A side panel answers in plain words and allows follow-ups. It reads the conversation's workspace **read-only** and shows exactly what it opened under \"looked at\". The answers come from a separate auxiliary model call and are never appended to the Session, so the turn count, token usage, and compaction threshold remain unchanged [1].\n*   **JujiuYey/dsh-quick-explain**: Highlight 1–1200 characters in the transcript (including error messages), and a small chip appears next to the selection. Click **💡 Explain** to stream a short explanation using the paragraph around it as context. You can keep asking follow-up questions within the side panel. This plugin has zero impact on the main session (nothing is appended to the session log) and uses your own configured default model via DSH's `ctx.llm.stream` [4].\n\nBoth plugins allow you to keep questioning the explanation in the side panel. Neither passage explicitly states that one is better suited for \"error messages\" specifically versus other text types, though `dsh-eli5` mentions",
+  "raw_text": "Two plugins can provide plain-language explanations for error messages in a side panel:\n\n*   **pandarayc/dsh-eli5**: Select an error message in the DSH Web UI, click the `✦` icon, and choose an action from the wheel. A side panel answers in plain words and allows follow-ups. It reads the conversation's workspace **read-only** and shows exactly what it opened under \"looked at\". The answers come from a separate auxiliary model call and are never appended to the Session, so the turn count, token usage, and compaction threshold remain unchanged [1].\n*   **JujiuYey/dsh-quick-explain**: Highlight 1–1200 characters in the transcript (including error messages), and a small chip appears next to the selection. Click **💡 Explain** to stream a short explanation using the paragraph around it as context. You can keep asking follow-up questions within the side panel. This plugin has zero impact on the main session (nothing is appended to the session log) and uses your own configured default model via DSH's `ctx.llm.stream` [4].\n\nBoth plugins allow you to keep questioning the explanation in the side panel. Neither passage explicitly states that one is better suited for \"error messages\" specifically versus other text types, though `dsh-eli5` mentions",
+  "thinking": "",
+  "prompt_tokens": 2469,
+  "completion_tokens": 280,
+  "ttft_ms": 1215.55,
+  "generation_ms": 31119.97,
+  "decode_ms": 29904.42,
+  "tokens_per_sec": 9.36,
+  "tokens_per_sec_incl_prefill": 9.0,
+  "finish_reason": "length"
+ },
+ "answer": "Two plugins can provide plain-language explanations for error messages in a side panel:\n\n*   **pandarayc/dsh-eli5**: Select an error message in the DSH Web UI, click the `✦` icon, and choose an action from the wheel. A side panel answers in plain words and allows follow-ups. It reads the conversation's workspace **read-only** and shows exactly what it opened under \"looked at\". The answers come from a separate auxiliary model call and are never appended to the Session, so the turn count, token usage, and compaction threshold remain unchanged [1].\n*   **JujiuYey/dsh-quick-explain**: Highlight 1–1200 characters in the transcript (including error messages), and a small chip appears next to the selection. Click **💡 Explain** to stream a short explanation using the paragraph around it as context. You can keep asking follow-up questions within the side panel. This plugin has zero impact on the main session (nothing is appended to the session log) and uses your own configured default model via DSH's `ctx.llm.stream` [4].\n\nBoth plugins allow you to keep questioning the explanation in the side panel. Neither passage explicitly states that one is better suited for \"error messages\" specifically versus other text types, though `dsh-eli5` mentions",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "pandarayc/dsh-eli5",
+   "chunk_id": "md_cap512-7d878f7e69622aa7",
+   "heading_path": "dsh-eli5 — plain words",
+   "url": "https://github.com/pandarayc/dsh-eli5/blob/HEAD/README.md#dsh-eli5-plain-words",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "QuinnKevin/dsh-concept-explainer",
+   "chunk_id": "md_cap512-9f5cd7de74e6f4c5",
+   "heading_path": "Concept explainer",
+   "url": "https://github.com/QuinnKevin/dsh-concept-explainer/blob/HEAD/README.md#concept-explainer",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-6c804f2336067211",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "JujiuYey/dsh-quick-explain",
+   "chunk_id": "md_cap512-b7d2da3637d05ec3",
+   "heading_path": "Features",
+   "url": "https://github.com/JujiuYey/dsh-quick-explain/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "WasifAlamDip/dsh-fde-tool-planner",
+   "chunk_id": "md_cap512-0c5bb22985328496",
+   "heading_path": "dsh-tool-planner",
+   "url": "https://github.com/WasifAlamDip/dsh-fde-tool-planner/blob/HEAD/README.md#dsh-tool-planner",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "pandarayc/dsh-eli5",
+    "chunk_id": "md_cap512-7d878f7e69622aa7",
+    "heading_path": "dsh-eli5 — plain words",
+    "citation_status": "head_only",
+    "url": "https://github.com/pandarayc/dsh-eli5/blob/HEAD/README.md#dsh-eli5-plain-words"
+   },
+   {
+    "number": 4,
+    "repo": "JujiuYey/dsh-quick-explain",
+    "chunk_id": "md_cap512-b7d2da3637d05ec3",
+    "heading_path": "Features",
+    "citation_status": "head_only",
+    "url": "https://github.com/JujiuYey/dsh-quick-explain/blob/HEAD/README.md#features"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3,
+   5
+  ],
+  "uncited_claims": [
+   "Two plugins can provide plain-language explanations for error messages in a side panel:",
+   "**pandarayc/dsh-eli5**: Select an error message in the DSH Web UI, click the `✦` icon, and choose an action from the wheel.",
+   "A side panel answers in plain words and allows follow-ups.",
+   "It reads the conversation's workspace **read-only** and shows exactly what it opened under \"looked at\".",
+   "**JujiuYey/dsh-quick-explain**: Highlight 1–1200 characters in the transcript (including error messages), and a small chip appears next to the selection.",
+   "Click **💡 Explain** to stream a short explanation using the paragraph around it as context.",
+   "You can keep asking follow-up questions within the side panel.",
+   "Both plugins allow you to keep questioning the explanation in the side panel.",
+   "Neither passage explicitly states that one is better suited for \"error messages\" specifically versus other text types, though `dsh-eli5` mentions"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 11,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 83.967,
+  "evidence_ms": 68.9,
+  "generation_ms": 31119.97,
+  "ttft_ms": 1215.55,
+  "end_to_end_ms": 31272.84,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:42:44Z",
+   "generation_ms": 31126.17,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:42:44Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:42:44Z"
+ }
+}

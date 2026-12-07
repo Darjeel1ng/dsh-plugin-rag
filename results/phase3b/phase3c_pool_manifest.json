@@ -1,0 +1,98 @@
+{
+  "pool_version": "phase3c-pool-dev/v1",
+  "generated_at": "2026-12-06T01:11:52Z",
+  "split": "dev",
+  "queries": 171,
+  "systems": [
+    "bm25",
+    "dense (qwen3_emb_06b_hctx)",
+    "hybrid (rrf k=10, w_bm25=1.5, w_dense=1.0)"
+  ],
+  "hybrid_selection": {
+    "weights": {
+      "bm25": 1.5,
+      "dense": 1.0
+    },
+    "rrf_k": 10,
+    "label": "bm25_x1.5",
+    "source": "HYBRID_SELECTION.json"
+  },
+  "config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "pooling_depth": {
+    "rule": "plugin_discovery 10, documentation_qa 5 (Phase 3 protocol §3.1)",
+    "queries_per_task": {
+      "plugin_discovery@10": 95,
+      "documentation_qa@5": 76
+    }
+  },
+  "totals": {
+    "pooled_pairs": 2493,
+    "inherited_judgments": 704,
+    "new_to_judge": 1789,
+    "by_task_type": {
+      "plugin_discovery": 1799,
+      "documentation_qa": 694
+    },
+    "new_by_task_type": {
+      "plugin_discovery": 1169,
+      "documentation_qa": 620
+    },
+    "by_found_by": {
+      "bm25+hybrid": 814,
+      "dense+hybrid": 207,
+      "bm25+dense+hybrid": 238,
+      "dense": 885,
+      "bm25": 278,
+      "hybrid": 71
+    },
+    "distinct_repos": 2017,
+    "seed_pairs": 157
+  },
+  "depth10_superset": {
+    "extra_new_pairs_if_depth_10_everywhere": 907,
+    "note": "not built; reported so the judging budget can be sized"
+  },
+  "judged_set": {
+    "pairs": 743,
+    "precedence": [
+      "qrels_v2_label",
+      "qrels_v2_revision",
+      "phase2_expansion_v1"
+    ]
+  },
+  "blind_view": {
+    "path": "phase3c_pool_dev_v1_blind.jsonl",
+    "hidden_fields": [
+      "found_by",
+      "ranks",
+      "best_rank",
+      "n_systems",
+      "inherited_label",
+      "inherited_source"
+    ],
+    "order": "sha256(query_id + repo + salt), per query",
+    "salt": "phase3c-dsh-readme-dev-2026-12-05",
+    "salt_policy": "publish after judging; needed only to reproduce the card order"
+  },
+  "provenance_view": {
+    "path": "phase3c_pool_dev_v1.jsonl",
+    "kept_fields": [
+      "found_by",
+      "ranks",
+      "best_rank",
+      "n_systems",
+      "inherited_label",
+      "inherited_source"
+    ]
+  },
+  "files": {
+    "phase3c_pool_dev_v1.jsonl": {
+      "bytes": 3860089,
+      "sha256": "d9a165230b63ceb5f675d8efe425cff3fbd6ede9da1398ae4f62e51f0b3ec1a5"
+    },
+    "phase3c_pool_dev_v1_blind.jsonl": {
+      "bytes": 3582327,
+      "sha256": "2f01a6558bc9244f664077bfd99bfa56fe272117ac6b4df7059d81fcf4af8424"
+    }
+  }
+}

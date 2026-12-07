@@ -1,0 +1,547 @@
+{
+ "question_id": "q-technical_power_user-019",
+ "task_type": null,
+ "subtype": null,
+ "question": "A sidebar utility panel with js-beautify formatting for HTML/CSS/JS, Base64 and image conversion, and JWT verification: which package ships the `__ModuleLoader__`-wrapped client build?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 82.744,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.138,
+    "encode_ms": 0.0,
+    "search_ms": 8.126
+   },
+   "dense": {
+    "retrieve_ms": 71.347,
+    "encode_ms": 51.317,
+    "search_ms": 20.412
+   },
+   "fusion_ms": 0.801,
+   "evidence_ms": 0.371,
+   "total_ms": 82.586
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Qingzhou-Joshua/dsh-dev-toolbox",
+    "rrf_score": 0.148128342246,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c85a61c7ce1904e5",
+     "md_cap512-e6daa87c19741ca7",
+     "md_cap512-d11bbed49ac8daf7"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "nikitafedorov008/dsh-flutter-tools",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-86f67a281ea3be73"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "proDreams/dsh-tidewatch",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4bc5971946b38371"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "ana0643/dsh-skill-panel",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-75853362437c507a"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "tippykafuu/dsh-client-ui-wallpaper",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3e8b62b69e834e60",
+     "md_cap512-a0c8089d2cc6c69e"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "lhf6623/dsh-usage-heatmap",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c711e5222d9bfb76",
+     "md_cap512-48ec01cc265814b9"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "linguiyii/dsh-sidebar-settings",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e9a01464acfd2b87"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "hasan007-sudo/dsh-terminal-pane",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-52f44158d7ec9cd2"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "fishOfOUC/dsh-price-monitor",
+    "rrf_score": 0.084345794393,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b1589950660b7d27",
+     "md_cap512-3880f5b512f0630d",
+     "md_cap512-de2d2c5d702c7a68"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "blanit/dsh-session-dashboard",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-20266f8cc95f5eeb"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Qingzhou-Joshua/dsh-dev-toolbox",
+   "chunk_id": "md_cap512-c85a61c7ce1904e5",
+   "heading_path": "dsh-dev-toolbox > English > Features",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Qingzhou-Joshua/dsh-dev-toolbox/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c855e432db558e3c9457bb7abc66a9925e5c2832fbf0d1c745437e77e24bd31d",
+   "readme_path": "README.md",
+   "quote": "### Features\n\n**JSON**\n- JSON formatter (indent 2/4/Tab, minify, validation errors)\n- JSON escape / unescape\n- JSON ↔ URL params\n- JSON → entity classes (TypeScript / Java / C# / Go / Swift)\n\n**Formatters**\n- HTML / JavaScript / CSS / JSON / XML (js-beautify)\n- C / C++ / C# / Java / PHP (js-beautify C-family modes)\n- SQL (lightweight keyword indentation)\n- Yaml / Python (safe cleanup: trailing whitespace, blank-line normalization)\n- Nginx (brace indentation)\n\n**URL**\n- URL params formatter\n- URL params ↔ JSON\n- URL encode/decode (encodeURIComponent / encodeURI and inverses)\n- Bulk URL generator\n\n**Encode / Decode**\n- Base64 (URL-safe) / image ↔ Base64 / Unicode escapes / Hex\n- Mojibake recovery (scores combinations across UTF-8/GBK/Big5/Shift_JIS etc.)\n- Radix conversion (2-36 BigInt, two's-complement mode) / endianness (LE/BE u16/u32/f32/f64)\n- JWT parse & verify / Gzip·Deflate / Punycode·IDN / Quoted-Printable\n- Base32 / Base58 / Base62 / Base85 (ASCII85) / signed ↔ unsigned byte arrays\n\n**Hash & Crypto**\n- All-in-one digests: MD5 / SHA1 / SHA256 / SHA384 / SHA512 / CRC-8/16/32 / BCC·LRC\n- File hash (≤64MB) / HMAC (SHA family + MD5)\n- AES-CBC (PKCS7) / XOR / RC4 / Morse code / Caesar cipher\n\n**Text**\n- Text diff (LCS) / dedupe / counters / advanced line ops / regex tester / KV-to-code\n\n**Numbers & Dates**\n- chmod calculator / IEEE754 floats / sign-magnitude·ones'·two's complement / modular exponentiation / hex calculator\n- RMB uppercase / BMI / unit conversion (length·weight·data·area)\n- Unix timestamp / Cron parser / date difference / leap year\n\n**Random & Generators**\n- UUID v4 / password generator / random numbers / QR code (PNG Data URL)\n\n**Color & Devices**\n- RGB·HEX·HSL conversion / screen color picker (EyeDropper)\n- Keyboard / mouse key testers\n\n",
+   "full_chars": 1785,
+   "sent_chars": 1785,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "nikitafedorov008/dsh-flutter-tools",
+   "chunk_id": "md_cap512-86f67a281ea3be73",
+   "heading_path": "dsh-flutter-tools > Install",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/nikitafedorov008/dsh-flutter-tools/blob/HEAD/README.md#install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "70b2aff747ae6b8aa4563c7586ba0780532f39a4dc5bab4e47a08ed8643c8bc4",
+   "readme_path": "README.md",
+   "quote": "## Install\n\nDeepSeek Harness → **Settings → Add plugin**, then paste this repository's address. That field takes\na plugin package name, a GitHub repository address or a local directory. The CLI takes the same spec\n(`dsh plugin add …`); note that a profile the desktop app manages refuses CLI changes, so the plugin\nmanager is the usual route.\n\nRequirements:\n\n- a Flutter SDK (the workspace pin is preferred, `PATH` is the fallback);\n- `npx` on `PATH` — `flutter-devtools-mcp` is fetched on first use;\n- [`dsh-better-sidebar`](https://www.npmjs.com/package/dsh-better-sidebar) for the sidebar tab;\n- a Flutter app running in `debug` (rebuild tracking) or `profile` (metrics).\n\n## How it is put together\n\n| File | Half | Role |\n| --- | --- | --- |\n| `index.js` | host (Cordis) | registers the `/flutter` routes, owns the `flutter daemon`, the `flutter run` child and the `flutter-devtools-mcp` child, serves `panel.html` |\n| `panel.html` | served page | the whole UI, plain HTML/CSS/JS — no build step |\n| `client.js` | client bundle | registers the sidebar tab whose body is an iframe onto `/flutter` |\n| `icon.svg` | manifest asset | the icon the plugin manager shows, declared as `icon` in `package.json` |\n| `cordis.patch.yml` | bundle patch | the mount row; its `name` must equal the package name so the client bundle is served at `/plugins/dsh-flutter-tools/client.js` |\n| `dev-server.mjs` | development | runs the same routes outside DSH for UI iteration |\n| `docs/` | development | the screenshots above |\n\n",
+   "full_chars": 1513,
+   "sent_chars": 1513,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "proDreams/dsh-tidewatch",
+   "chunk_id": "md_cap512-4bc5971946b38371",
+   "heading_path": "Napkin Tools: DSH Tidewatch > Project layout",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/proDreams/dsh-tidewatch/blob/HEAD/README.md#project-layout",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "b071018eab69f4cd1fdcd92c07578e20734876bff12f09f7290a818b48f70f46",
+   "readme_path": "README.md",
+   "quote": "## Project layout\n\n```\ndsh-tidewatch\n├── package.json          # dsh.bundle.patch + dsh.client.platform manifest\n├── cordis.patch.yml      # bundle patch row\n├── scripts/build.sh      # build: syntax check + zod junction\n├── lib/\n│   ├── pricing.js        # pure functions: windows, isPeakHour/peakPhaseAt, three price eras, costOf\n│   ├── index.js          # host: costUsage session projection (billed per event time)\n│   └── client.js         # browser: floating tide card + i18n dictionaries (__ModuleLoader__ bundle)\n├── docs/PORTING.md       # adaptation notes for other hosts\n└── test/verify.mjs       # pure-module self-test (node test/verify.mjs)\n```\n\n## Data flow\n\n```\nmodel-call usage blocks (assistant/chunk, assistant/message events)\n        │  lib/index.js: costUsage session projection (zod-schema validated)\n        ▼\n  token buckets + USD cost (per-event-time peak/off-peak tier)\n        │  useProjection('costUsage') (browser)\n        ▼\n  lib/client.js: card rendering (per-second countdown, Intl formatting, FX conversion)\n```\n\n## Development and verification\n\n```sh\nDSH_CHECKOUT=<harness source root> bash scripts/build.sh   # syntax check + zod junction\nnode test/verify.mjs                                       # 90 checks: peak math, billing, i18n, time zones\n```\n\nThe suite materializes the real client bundle against a stub React and a fake plugin context, so it exercises the\nshipped dictionaries, the fallback chain, locale-aware formatting and the time-zone window table rather than a copy of\nthem.\n\n",
+   "full_chars": 1528,
+   "sent_chars": 1528,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "ana0643/dsh-skill-panel",
+   "chunk_id": "md_cap512-75853362437c507a",
+   "heading_path": "dsh-skill-panel > Layout",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ana0643/dsh-skill-panel/blob/e1d87477c3287db66f7d5562c6aa02d0167aa900/README.md#layout",
+   "citation_status": "pinned_commit",
+   "commit_sha": "e1d87477c3287db66f7d5562c6aa02d0167aa900",
+   "readme_sha256": "4708f78d7e9445ce9a30a6c91ab6602e7ba6b386c4f69e56530f114fc675fd8c",
+   "readme_path": "README.md",
+   "quote": "## Layout\n\n```text\npackage.json          dsh.bundle + dsh.client manifests\ncordis.patch.yml      mounts the host plugin row\ndsh.plugin.json       registry manifest\nbuild.mjs             esbuild: lib/index.js (ESM host) + lib/client.js (CJS, ModuleLoader)\nsrc/index.ts          host: webServer route GET /skill-panel/skills\nsrc/client/index.tsx  client: two-stage right-sidebar registration\nsrc/client/view.tsx   the panel UI\nsrc/client/styles.ts  CSS injected at mount\n```\n\n## How it works\n\n**Host half** (`src/index.ts`) registers one route on `ctx.webServer`:\n\n```ts\nctx.webServer.register({\n  kind: 'exact',\n  path: '/skill-panel/skills',\n  handler: (req, res) => { /* scan + JSON */ },\n})\n```\n\n**Client half** (`src/client/index.tsx`) registers a tab type and its body:\n\n```ts\nctx.sidebarRightTabs.register({ id, kind, priority: 'extension', title, guide })\nctx.slots.inject('sidebar.right.pane.tab', () =>\n  ctx.slots.register({ name: 'sidebar.right.pane.tab', key: id }, Body))\n```\n\nThe client bundle must be wrapped in `window.__ModuleLoader__.load(...)` -- `build.mjs` does that with esbuild's `banner`/`footer`.\n\n## Compatibility\n\n- DSH **>= 0.2.0-rc.2** (peer range pinned in `package.json`).\n- Node >= 22.19.\n- Tested on Windows 11 + DSH Desktop 0.2.1-rc.2.\n\n## License\n\nMIT\n",
+   "full_chars": 1286,
+   "sent_chars": 1286,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "Qingzhou-Joshua/dsh-dev-toolbox",
+   "chunk_id": "md_cap512-e6daa87c19741ca7",
+   "heading_path": "dsh-dev-toolbox > English > Features",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Qingzhou-Joshua/dsh-dev-toolbox/blob/HEAD/README.md#features",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "c855e432db558e3c9457bb7abc66a9925e5c2832fbf0d1c745437e77e24bd31d",
+   "readme_path": "README.md",
+   "quote": "**HTML & Reference**\n- HTML entity escape / meta tag extractor / text → HTML table / Markdown preview\n- HTTP status codes / methods / MIME types / ASCII tables\n\n### Build & Mount\n\n```bash\nnpm run build        # esbuild bundles the client (js-beautify, qrcode included), hand-wraps the __ModuleLoader__ wrapper\nnpm test             # node scripts/smoke.mjs (169 assertions, requires Node 22)\n```\n\nMount into the desktop profile (`~/.dsh/profiles/desktop`):\n\n1. Add `\"dsh-dev-toolbox\": \"link:/Users/joshuachen/AIProject/dsh-dev-toolbox\"` to `package.json` dependencies\n2. Add `\"dsh-dev-toolbox\"` to `dsh.profile.bundles`\n3. `pnpm install` (creates the node_modules link)\n4. Hard-refresh the browser (client semi-hot reload)\n\n",
+   "full_chars": 723,
+   "sent_chars": 723,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 16,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 16,
+  "selected": 5,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1911,
+  "prompt_tokens": 2583,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-3e8b62b69e834e60",
+   "repo": "tippykafuu/dsh-client-ui-wallpaper",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-c711e5222d9bfb76",
+   "repo": "lhf6623/dsh-usage-heatmap",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e9a01464acfd2b87",
+   "repo": "linguiyii/dsh-sidebar-settings",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-52f44158d7ec9cd2",
+   "repo": "hasan007-sudo/dsh-terminal-pane",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b1589950660b7d27",
+   "repo": "fishOfOUC/dsh-price-monitor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-20266f8cc95f5eeb",
+   "repo": "blanit/dsh-session-dashboard",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a0c8089d2cc6c69e",
+   "repo": "tippykafuu/dsh-client-ui-wallpaper",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Qingzhou-Joshua/dsh-dev-toolbox — dsh-dev-toolbox > English > Features\n### Features\n\n**JSON**\n- JSON formatter (indent 2/4/Tab, minify, validation errors)\n- JSON escape / unescape\n- JSON ↔ URL params\n- JSON → entity classes (TypeScript / Java / C# / Go / Swift)\n\n**Formatters**\n- HTML / JavaScript / CSS / JSON / XML (js-beautify)\n- C / C++ / C# / Java / PHP (js-beautify C-family modes)\n- SQL (lightweight keyword indentation)\n- Yaml / Python (safe cleanup: trailing whitespace, blank-line normalization)\n- Nginx (brace indentation)\n\n**URL**\n- URL params formatter\n- URL params ↔ JSON\n- URL encode/decode (encodeURIComponent / encodeURI and inverses)\n- Bulk URL generator\n\n**Encode / Decode**\n- Base64 (URL-safe) / image ↔ Base64 / Unicode escapes / Hex\n- Mojibake recovery (scores combinations across UTF-8/GBK/Big5/Shift_JIS etc.)\n- Radix conversion (2-36 BigInt, two's-complement mode) / endianness (LE/BE u16/u32/f32/f64)\n- JWT parse & verify / Gzip·Deflate / Punycode·IDN / Quoted-Printable\n- Base32 / Base58 / Base62 / Base85 (ASCII85) / signed ↔ unsigned byte arrays\n\n**Hash & Crypto**\n- All-in-one digests: MD5 / SHA1 / SHA256 / SHA384 / SHA512 / CRC-8/16/32 / BCC·LRC\n- File hash (≤64MB) / HMAC (SHA family + MD5)\n- AES-CBC (PKCS7) / XOR / RC4 / Morse code / Caesar cipher\n\n**Text**\n- Text diff (LCS) / dedupe / counters / advanced line ops / regex tester / KV-to-code\n\n**Numbers & Dates**\n- chmod calculator / IEEE754 floats / sign-magnitude·ones'·two's complement / modular exponentiation / hex calculator\n- RMB uppercase / BMI / unit conversion (length·weight·data·area)\n- Unix timestamp / Cron parser / date difference / leap year\n\n**Random & Generators**\n- UUID v4 / password generator / random numbers / QR code (PNG Data URL)\n\n**Color & Devices**\n- RGB·HEX·HSL conversion / screen color picker (EyeDropper)\n- Keyboard / mouse key testers\n\n\n\n[2] nikitafedorov008/dsh-flutter-tools — dsh-flutter-tools > Install\n## Install\n\nDeepSeek Harness → **Settings → Add plugin**, then paste this repository's address. That field takes\na plugin package name, a GitHub repository address or a local directory. The CLI takes the same spec\n(`dsh plugin add …`); note that a profile the desktop app manages refuses CLI changes, so the plugin\nmanager is the usual route.\n\nRequirements:\n\n- a Flutter SDK (the workspace pin is preferred, `PATH` is the fallback);\n- `npx` on `PATH` — `flutter-devtools-mcp` is fetched on first use;\n- [`dsh-better-sidebar`](https://www.npmjs.com/package/dsh-better-sidebar) for the sidebar tab;\n- a Flutter app running in `debug` (rebuild tracking) or `profile` (metrics).\n\n## How it is put together\n\n| File | Half | Role |\n| --- | --- | --- |\n| `index.js` | host (Cordis) | registers the `/flutter` routes, owns the `flutter daemon`, the `flutter run` child and the `flutter-devtools-mcp` child, serves `panel.html` |\n| `panel.html` | served page | the whole UI, plain HTML/CSS/JS — no build step |\n| `client.js` | client bundle | registers the sidebar tab whose body is an iframe onto `/flutter` |\n| `icon.svg` | manifest asset | the icon the plugin manager shows, declared as `icon` in `package.json` |\n| `cordis.patch.yml` | bundle patch | the mount row; its `name` must equal the package name so the client bundle is served at `/plugins/dsh-flutter-tools/client.js` |\n| `dev-server.mjs` | development | runs the same routes outside DSH for UI iteration |\n| `docs/` | development | the screenshots above |\n\n\n\n[3] proDreams/dsh-tidewatch — Napkin Tools: DSH Tidewatch > Project layout\n## Project layout\n\n```\ndsh-tidewatch\n├── package.json          # dsh.bundle.patch + dsh.client.platform manifest\n├── cordis.patch.yml      # bundle patch row\n├── scripts/build.sh      # build: syntax check + zod junction\n├── lib/\n│   ├── pricing.js        # pure functions: windows, isPeakHour/peakPhaseAt, three price eras, costOf\n│   ├── index.js          # host: costUsage session projection (billed per event time)\n│   └── client.js         # browser: floating tide card + i18n dictionaries (__ModuleLoader__ bundle)\n├── docs/PORTING.md       # adaptation notes for other hosts\n└── test/verify.mjs       # pure-module self-test (node test/verify.mjs)\n```\n\n## Data flow\n\n```\nmodel-call usage blocks (assistant/chunk, assistant/message events)\n        │  lib/index.js: costUsage session projection (zod-schema validated)\n        ▼\n  token buckets + USD cost (per-event-time peak/off-peak tier)\n        │  useProjection('costUsage') (browser)\n        ▼\n  lib/client.js: card rendering (per-second countdown, Intl formatting, FX conversion)\n```\n\n## Development and verification\n\n```sh\nDSH_CHECKOUT=<harness source root> bash scripts/build.sh   # syntax check + zod junction\nnode test/verify.mjs                                       # 90 checks: peak math, billing, i18n, time zones\n```\n\nThe suite materializes the real client bundle against a stub React and a fake plugin context, so it exercises the\nshipped dictionaries, the fallback chain, locale-aware formatting and the time-zone window table rather than a copy of\nthem.\n\n\n\n[4] ana0643/dsh-skill-panel — dsh-skill-panel > Layout\n## Layout\n\n```text\npackage.json          dsh.bundle + dsh.client manifests\ncordis.patch.yml      mounts the host plugin row\ndsh.plugin.json       registry manifest\nbuild.mjs             esbuild: lib/index.js (ESM host) + lib/client.js (CJS, ModuleLoader)\nsrc/index.ts          host: webServer route GET /skill-panel/skills\nsrc/client/index.tsx  client: two-stage right-sidebar registration\nsrc/client/view.tsx   the panel UI\nsrc/client/styles.ts  CSS injected at mount\n```\n\n## How it works\n\n**Host half** (`src/index.ts`) registers one route on `ctx.webServer`:\n\n```ts\nctx.webServer.register({\n  kind: 'exact',\n  path: '/skill-panel/skills',\n  handler: (req, res) => { /* scan + JSON */ },\n})\n```\n\n**Client half** (`src/client/index.tsx`) registers a tab type and its body:\n\n```ts\nctx.sidebarRightTabs.register({ id, kind, priority: 'extension', title, guide })\nctx.slots.inject('sidebar.right.pane.tab', () =>\n  ctx.slots.register({ name: 'sidebar.right.pane.tab', key: id }, Body))\n```\n\nThe client bundle must be wrapped in `window.__ModuleLoader__.load(...)` -- `build.mjs` does that with esbuild's `banner`/`footer`.\n\n## Compatibility\n\n- DSH **>= 0.2.0-rc.2** (peer range pinned in `package.json`).\n- Node >= 22.19.\n- Tested on Windows 11 + DSH Desktop 0.2.1-rc.2.\n\n## License\n\nMIT\n\n\n[5] Qingzhou-Joshua/dsh-dev-toolbox — dsh-dev-toolbox > English > Features\n**HTML & Reference**\n- HTML entity escape / meta tag extractor / text → HTML table / Markdown preview\n- HTTP status codes / methods / MIME types / ASCII tables\n\n### Build & Mount\n\n```bash\nnpm run build        # esbuild bundles the client (js-beautify, qrcode included), hand-wraps the __ModuleLoader__ wrapper\nnpm test             # node scripts/smoke.mjs (169 assertions, requires Node 22)\n```\n\nMount into the desktop profile (`~/.dsh/profiles/desktop`):\n\n1. Add `\"dsh-dev-toolbox\": \"link:/Users/joshuachen/AIProject/dsh-dev-toolbox\"` to `package.json` dependencies\n2. Add `\"dsh-dev-toolbox\"` to `dsh.profile.bundles`\n3. `pnpm install` (creates the node_modules link)\n4. Hard-refresh the browser (client semi-hot reload)\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: A sidebar utility panel with js-beautify formatting for HTML/CSS/JS, Base64 and image conversion, and JWT verification: which package ships the `__ModuleLoader__`-wrapped client build?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2583
+ },
+ "generation": {
+  "text": "The package that ships the `__ModuleLoader__`-wrapped client build is **Qingzhou-Joshua/dsh-dev-toolbox**.\n\n*   **Build & Mount**: The `npm run build` command uses esbuild to bundle the client, explicitly \"hand-wraps the `__ModuleLoader__` wrapper\" [5].\n*   **Features**: It includes the requested capabilities:\n    *   **Formatters**: HTML, JavaScript, CSS, and JSON using `js-beautify` [1].\n    *   **Encode / Decode**: Base64 (URL-safe) and image ↔ Base64 conversion [1].\n    *   **Hash & Crypto**: JWT parse & verify [1].\n\nOther repositories mentioned do not match the full criteria:\n*   **nikitafutter-tools** [2] is a Flutter-specific tool that serves a plain HTML/CSS/JS `panel.html` without mentioning `__ModuleLoader__` wrapping or the specific formatting/crypto features listed.\n*   **proDreams/dsh-tidewatch** [3] focuses on cost usage projection and billing, lacking the formatting and crypto features.\n*   **ana0643/dsh-skill-panel** [4] registers a sidebar tab but does not mention `js-beautify`, Base64, or JWT verification",
+  "raw_text": "The package that ships the `__ModuleLoader__`-wrapped client build is **Qingzhou-Joshua/dsh-dev-toolbox**.\n\n*   **Build & Mount**: The `npm run build` command uses esbuild to bundle the client, explicitly \"hand-wraps the `__ModuleLoader__` wrapper\" [5].\n*   **Features**: It includes the requested capabilities:\n    *   **Formatters**: HTML, JavaScript, CSS, and JSON using `js-beautify` [1].\n    *   **Encode / Decode**: Base64 (URL-safe) and image ↔ Base64 conversion [1].\n    *   **Hash & Crypto**: JWT parse & verify [1].\n\nOther repositories mentioned do not match the full criteria:\n*   **nikitafutter-tools** [2] is a Flutter-specific tool that serves a plain HTML/CSS/JS `panel.html` without mentioning `__ModuleLoader__` wrapping or the specific formatting/crypto features listed.\n*   **proDreams/dsh-tidewatch** [3] focuses on cost usage projection and billing, lacking the formatting and crypto features.\n*   **ana0643/dsh-skill-panel** [4] registers a sidebar tab but does not mention `js-beautify`, Base64, or JWT verification",
+  "thinking": "",
+  "prompt_tokens": 2583,
+  "completion_tokens": 280,
+  "ttft_ms": 1271.74,
+  "generation_ms": 27452.0,
+  "decode_ms": 26180.26,
+  "tokens_per_sec": 10.7,
+  "tokens_per_sec_incl_prefill": 10.2,
+  "finish_reason": "length"
+ },
+ "answer": "The package that ships the `__ModuleLoader__`-wrapped client build is **Qingzhou-Joshua/dsh-dev-toolbox**.\n\n*   **Build & Mount**: The `npm run build` command uses esbuild to bundle the client, explicitly \"hand-wraps the `__ModuleLoader__` wrapper\" [5].\n*   **Features**: It includes the requested capabilities:\n    *   **Formatters**: HTML, JavaScript, CSS, and JSON using `js-beautify` [1].\n    *   **Encode / Decode**: Base64 (URL-safe) and image ↔ Base64 conversion [1].\n    *   **Hash & Crypto**: JWT parse & verify [1].\n\nOther repositories mentioned do not match the full criteria:\n*   **nikitafutter-tools** [2] is a Flutter-specific tool that serves a plain HTML/CSS/JS `panel.html` without mentioning `__ModuleLoader__` wrapping or the specific formatting/crypto features listed.\n*   **proDreams/dsh-tidewatch** [3] focuses on cost usage projection and billing, lacking the formatting and crypto features.\n*   **ana0643/dsh-skill-panel** [4] registers a sidebar tab but does not mention `js-beautify`, Base64, or JWT verification",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Qingzhou-Joshua/dsh-dev-toolbox",
+   "chunk_id": "md_cap512-c85a61c7ce1904e5",
+   "heading_path": "dsh-dev-toolbox > English > Features",
+   "url": "https://github.com/Qingzhou-Joshua/dsh-dev-toolbox/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "nikitafedorov008/dsh-flutter-tools",
+   "chunk_id": "md_cap512-86f67a281ea3be73",
+   "heading_path": "dsh-flutter-tools > Install",
+   "url": "https://github.com/nikitafedorov008/dsh-flutter-tools/blob/HEAD/README.md#install",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "proDreams/dsh-tidewatch",
+   "chunk_id": "md_cap512-4bc5971946b38371",
+   "heading_path": "Napkin Tools: DSH Tidewatch > Project layout",
+   "url": "https://github.com/proDreams/dsh-tidewatch/blob/HEAD/README.md#project-layout",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "ana0643/dsh-skill-panel",
+   "chunk_id": "md_cap512-75853362437c507a",
+   "heading_path": "dsh-skill-panel > Layout",
+   "url": "https://github.com/ana0643/dsh-skill-panel/blob/e1d87477c3287db66f7d5562c6aa02d0167aa900/README.md#layout",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "Qingzhou-Joshua/dsh-dev-toolbox",
+   "chunk_id": "md_cap512-e6daa87c19741ca7",
+   "heading_path": "dsh-dev-toolbox > English > Features",
+   "url": "https://github.com/Qingzhou-Joshua/dsh-dev-toolbox/blob/HEAD/README.md#features",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 5,
+    "repo": "Qingzhou-Joshua/dsh-dev-toolbox",
+    "chunk_id": "md_cap512-e6daa87c19741ca7",
+    "heading_path": "dsh-dev-toolbox > English > Features",
+    "citation_status": "head_only",
+    "url": "https://github.com/Qingzhou-Joshua/dsh-dev-toolbox/blob/HEAD/README.md#features"
+   },
+   {
+    "number": 1,
+    "repo": "Qingzhou-Joshua/dsh-dev-toolbox",
+    "chunk_id": "md_cap512-c85a61c7ce1904e5",
+    "heading_path": "dsh-dev-toolbox > English > Features",
+    "citation_status": "head_only",
+    "url": "https://github.com/Qingzhou-Joshua/dsh-dev-toolbox/blob/HEAD/README.md#features"
+   },
+   {
+    "number": 2,
+    "repo": "nikitafedorov008/dsh-flutter-tools",
+    "chunk_id": "md_cap512-86f67a281ea3be73",
+    "heading_path": "dsh-flutter-tools > Install",
+    "citation_status": "head_only",
+    "url": "https://github.com/nikitafedorov008/dsh-flutter-tools/blob/HEAD/README.md#install"
+   },
+   {
+    "number": 3,
+    "repo": "proDreams/dsh-tidewatch",
+    "chunk_id": "md_cap512-4bc5971946b38371",
+    "heading_path": "Napkin Tools: DSH Tidewatch > Project layout",
+    "citation_status": "head_only",
+    "url": "https://github.com/proDreams/dsh-tidewatch/blob/HEAD/README.md#project-layout"
+   },
+   {
+    "number": 4,
+    "repo": "ana0643/dsh-skill-panel",
+    "chunk_id": "md_cap512-75853362437c507a",
+    "heading_path": "dsh-skill-panel > Layout",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/ana0643/dsh-skill-panel/blob/e1d87477c3287db66f7d5562c6aa02d0167aa900/README.md#layout"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "The package that ships the `__ModuleLoader__`-wrapped client build is **Qingzhou-Joshua/dsh-dev-toolbox**.",
+   "**Features**: It includes the requested capabilities:",
+   "Other repositories mentioned do not match the full criteria:"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "**nikitafutter-tools** [2] is a Flutter-specific tool that serves a plain HTML/CSS/JS `panel.html` without mentioning `__ModuleLoader__` wrapping or the specific formatting/crypto features listed.",
+    "identifiers": [
+     "__ModuleLoader__"
+    ],
+    "cited_numbers": [
+     2
+    ]
+   },
+   {
+    "sentence": "**ana0643/dsh-skill-panel** [4] registers a sidebar tab but does not mention `js-beautify`, Base64, or JWT verification",
+    "identifiers": [
+     "js-beautify"
+    ],
+    "cited_numbers": [
+     4
+    ]
+   }
+  ],
+  "n_markers": 7,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 82.744,
+  "evidence_ms": 67.95,
+  "generation_ms": 27452.0,
+  "ttft_ms": 1271.74,
+  "end_to_end_ms": 27602.69,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:45:18Z",
+   "generation_ms": 27458.72,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:45:18Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:45:18Z"
+ }
+}

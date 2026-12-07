@@ -1,0 +1,129 @@
+{
+  "experiment_version": "phase3b-hybrid/v1",
+  "created_at": "2026-12-05T17:10:00Z",
+  "status": "FROZEN BEFORE ANY FUSION RUN",
+  "note": [
+    "This file was written and hashed before a single fusion configuration was scored.",
+    "Changing anything here invalidates the dev comparison and requires rerunning every stage.",
+    "Everything below is executed by scripts/hybridlib.py; nothing is implicit."
+  ],
+
+  "protocol": {
+    "selection_split": "dev",
+    "test_policy": "Phase 3B never retrieves the test split. Pooled judging, rerankers and answer generation are out of scope.",
+    "qrels_version": "dsh-readme-eval/v2",
+    "qrels_dev_path": "data/eval_reviewed/v2/eval_dev.jsonl",
+    "qrels_dev_sha256": "1ba92e1d522db6f2f08202af1a2973288cc87df22b0cceddf16bfa7e6c498451",
+    "judged_set_policy": "judged = v2 labels UNION v1 expansion verdicts UNION v2 explicit revisions; explicit v2 revision beats v1 history; every pair keeps its source. A pair that is judged not_relevant is judged, and therefore is NOT unjudged."
+  },
+
+  "inputs": {
+    "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+    "chunk_config": "md_cap512",
+    "chunk_stream_sha256": "ced4dfbb3139561a38dc8cc466311748cb1a5a877acf383595859bd5152e8cae",
+    "chunk_file_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+    "chunks": 239037,
+    "repos": 24339,
+    "bm25": {
+      "config": "md_cap512",
+      "k1": 2.0,
+      "b": 0.75,
+      "aggregation": "max",
+      "agg_topn": 3,
+      "index_sha256": "4d33f1b33758f480a55598a54096c9166360e8d38f310da510d7ed0c60b9155c",
+      "frozen": true
+    },
+    "dense": {
+      "model_key": "qwen3_emb_06b_hctx",
+      "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "dim": 1024,
+      "max_length": 2048,
+      "doc_context": "heading_path",
+      "aggregation": "max",
+      "agg_topn": 3,
+      "index_sha256": "4262f66635eec3466d31e00f261ddf5241157d05ef40716f1ff976e7980df0dd",
+      "frozen": true
+    },
+    "chunk_id_alignment": "both indexes report chunk_ids_sha256 208a5fd3f5bc78124a1c5f6348901d2a7aa085bb1204bc9c5ee779f5decbcd94, so a chunk id means the same thing in both systems"
+  },
+
+  "retrieval": {
+    "chunk_topk": 300,
+    "candidate_depth": 100,
+    "final_depth": 10,
+    "aggregation": "max",
+    "report_depth": 100
+  },
+
+  "fusion": {
+    "method": "weighted reciprocal rank fusion over REPOSITORY rankings",
+    "formula": "rrf(repo) = sum_over_retrievers( w_i / (rrf_k + rank_i) )",
+    "rank_base": 1,
+    "missing_from_a_list": "contributes 0.0 from that retriever; it is not penalised further and is not dropped, so a repo found by only one retriever can still enter the top-10",
+    "dedup_key": "repo full_name (the Phase 2 aggregation key); chunk-level duplicates are handled separately in evidence selection",
+    "tie_break": [
+      "1. higher fused score",
+      "2. lower best rank achieved in any single retriever (favours the system that ranked it highest)",
+      "3. lexicographically smaller repo full_name (deterministic, model-independent)"
+    ],
+    "rrf_k_grid": [10, 60, 100],
+    "weight_grid": [
+      {"bm25": 1.0, "dense": 1.0, "label": "equal"},
+      {"bm25": 1.25, "dense": 1.0, "label": "bm25_x1.25"},
+      {"bm25": 1.5, "dense": 1.0, "label": "bm25_x1.5"},
+      {"bm25": 2.0, "dense": 1.0, "label": "bm25_x2"},
+      {"bm25": 3.0, "dense": 1.0, "label": "bm25_x3"},
+      {"bm25": 1.0, "dense": 1.25, "label": "dense_x1.25"},
+      {"bm25": 1.0, "dense": 1.5, "label": "dense_x1.5"},
+      {"bm25": 1.0, "dense": 2.0, "label": "dense_x2"}
+    ],
+    "baseline": "equal-weight RRF (weights bm25=1.0, dense=1.0) at rrf_k=60; every weighted variant is reported against it",
+    "grid_size": 24
+  },
+
+  "selection_rule": {
+    "primary_metric": "repo-level strict nDCG@10",
+    "direction": "higher is better",
+    "tie_threshold_abs": 0.002,
+    "tie_break_order": [
+      "1. repo-level strict nDCG@10 (higher)",
+      "2. repo-level strict Recall@10 (higher)",
+      "3. MRR strict (higher)",
+      "4. span recall@10 (higher)",
+      "5. smaller rrf_k (lower latency)",
+      "6. smaller |log(w_bm25 / w_dense)| (closer to equal weight)"
+    ],
+    "rationale": "0.002 is the resolution below which the 171-query paired bootstrap cannot separate two configurations; the remaining criteria prefer the configuration that is cheaper and less tuned.",
+    "no_test_use": "the rule is applied to dev only and is recorded here before the grid is scored"
+  },
+
+  "evidence": {
+    "budget_chunks_per_repo": 3,
+    "note": "identical to Phase 3A so repository-level and evidence-level numbers stay comparable",
+    "selection": [
+      "1. take each retriever's chunk ranking (chunk_topk deep) and keep the first N chunks belonging to the fused repo",
+      "2. union them by chunk_id; a chunk found by both retrievers is stored once",
+      "3. order by best original rank across retrievers, then by descending chunk score",
+      "4. cap at budget_chunks_per_repo"
+    ],
+    "provenance_fields": ["chunk_id", "heading_path", "repo", "found_by[{retriever, rank}]", "chunk_score_by_retriever"]
+  },
+
+  "metrics": {
+    "repo_level": ["recall@1", "recall@5", "recall@10", "mrr", "ndcg@5", "ndcg@10",
+                   "lenient_recall@10", "lenient_mrr", "lenient_ndcg@10", "graded_ndcg@10",
+                   "unjudged@10 (corrected)"],
+    "evidence_level": ["evidence_hit@10", "span_recall@10", "full_evidence@10", "constraint_coverage@10"],
+    "splits": ["overall", "plugin_discovery", "documentation_qa", "plugin_discovery:semantic"],
+    "significance": "paired bootstrap, 10,000 resamples, 95% percentile CI, final hybrid vs BM25 on nDCG@10 / Recall@10 / span recall@10"
+  },
+
+  "latency": {
+    "mode": "serial (BM25 then dense) by default; parallel is measured separately and labelled",
+    "regimes": ["cold: index load + model load + first query", "warm: steady state, P50 / P95"],
+    "includes": ["query encoding", "BM25 chunk search", "dense chunk search", "repo aggregation", "RRF fusion", "evidence selection"],
+    "hardware": "RTX 5070 (sm 12.0, 12.79 GB) + 16-core CPU + 33.4 GB RAM, Windows 11",
+    "timing_source": "time.perf_counter, per-query wall clock, 3 warm passes over 171 dev queries"
+  }
+}

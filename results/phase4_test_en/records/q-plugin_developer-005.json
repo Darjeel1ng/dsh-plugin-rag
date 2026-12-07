@@ -1,0 +1,503 @@
+{
+ "question_id": "q-plugin_developer-005",
+ "task_type": null,
+ "subtype": null,
+ "question": "Two small things annoy me: I can't start a chat without first picking a workspace, and switching an installed plugin off means hand-editing YAML. I would like both from the UI.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 91.503,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.823,
+    "encode_ms": 0.0,
+    "search_ms": 9.072
+   },
+   "dense": {
+    "retrieve_ms": 79.945,
+    "encode_ms": 57.622,
+    "search_ms": 21.566
+   },
+   "fusion_ms": 0.399,
+   "evidence_ms": 0.268,
+   "total_ms": 91.327
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "Alphainfix/wechat-clawbot",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6df721b2a0f0fee0",
+     "md_cap512-4a65e18fb029777f",
+     "md_cap512-a631094f9f7b7d93"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "TellToday/dsh-narrative-voice",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8d8f2f008c3e154b"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "taxueqinyin/dsh-tweaks",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-edc1b1aceda48e62"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "2nd1st/dsh-plugin-open-app",
+    "rrf_score": 0.109615384615,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3d54872cdb8a290f",
+     "md_cap512-da7055dac407a371"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "kazecreator/dsh-settings-pro",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-34043d2a24004e3c"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "kolawong/dsh-plugin-toolkit",
+    "rrf_score": 0.106334841629,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-436e4681750a4af9",
+     "md_cap512-04da4efdb0bb359c",
+     "md_cap512-e94e51da9a661a46"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "Wldpm/dsh-fileguard",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f608ef3d09e3a9bf"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "liaoyuqing/dsh_workspace_switch",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d1b5127f02f8d44b",
+     "md_cap512-29f43625ef42b7c6"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "DoreiHime/dsh-help-me-to-ask",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-d56d3bd991b3caf1",
+     "md_cap512-d9aa52348660a98a",
+     "md_cap512-f99507dfa53b3ff5"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "fenxin-fx/dsh-default-workspace-plugin",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f040cfd1f1550f85",
+     "md_cap512-75af05d6e1dad4c4"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "Alphainfix/wechat-clawbot",
+   "chunk_id": "md_cap512-6df721b2a0f0fee0",
+   "heading_path": "wechat-clawbot > All-day secretary: plan your days and set alarms from WeChat (new; macOS only, off until you turn it on)",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/Alphainfix/wechat-clawbot/blob/dbe77afd7eaf51934ea91295942aa11b7c5b9781/README.md#all-day-secretary-plan-your-days-and-set-alarms-from-wechat-new-macos-only-off-until-you-turn-it-on",
+   "citation_status": "pinned_commit",
+   "commit_sha": "dbe77afd7eaf51934ea91295942aa11b7c5b9781",
+   "readme_sha256": "2cb69dd2baef8e8bb119da4adbc16c8c0c307557ffa38e7be1a2b543ee7ff005",
+   "readme_path": "README.md",
+   "quote": "- **Sees your whole schedule**: reads every account in the Mac Calendar app (iCloud, Google, Exchange, subscribed calendars), notes included. Ask \"am I free tomorrow afternoon?\" and it checks the calendar before answering.\n- **Plans straight into your calendar**: tell it \"the report is due Thursday and I still have two papers to read\". It finds free time, puts the work into **a dedicated calendar you name yourself**, and replies in a few lines: what happens when, what got moved, where things clash. The calendar is created in iCloud when you have it, so the events show up on your phone too, and it still reminds you on WeChat when it's time.\n- **Free hand only in its own calendar**: it adds, changes and deletes events in the dedicated calendar by itself. For anything in your other calendars it asks you on WeChat first and waits for a yes, unless you switch off **改别的日历前先问我** in the settings (it still asks first about a change that would notify other attendees).\n- **Reminders stay reminders**: a plain \"remind me to…\" becomes a WeChat reminder and stays out of the calendar. Only things that take up time go into the calendar.\n- **Alarms that really ring**: \"wake me at 6:30 tomorrow\", \"set an alarm for my flight\". The bot sets an urgent reminder in its own Reminders list, and when the time comes your iPhone rings like an alarm clock, even if it is silenced or a Focus is on. It doesn't go through WeChat, so it rings even when WeChat won't let the bot message you. See [Requirements](#requirements) for the Mac and phone it needs.\n- **Routines you set up in chat**: for example \"every evening at 9, look at tomorrow's calendar and wake me an hour and a half before my first event, none at weekends\". The bot creates a daily task and carries it out by your rules, without bothering you when there is nothing to say. To change the rules, just tell it. The Mac has to be awake, with DSH running, at that time: a task it sleeps through runs when it wakes, and alarm times that have passed by then are skipped.\n- **Your rules**: how it plans and sets alarms is written in the `## 全天候秘书` section of your long-term memory file, `memory.md`. Edit it however you like: the **",
+   "full_chars": 2181,
+   "sent_chars": 2181,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "TellToday/dsh-narrative-voice",
+   "chunk_id": "md_cap512-8d8f2f008c3e154b",
+   "heading_path": "dsh-narrative-voice > What it does",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/TellToday/dsh-narrative-voice/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "9e2dc9700d5459b2f4322e5abe45ad56cbeb1644bf974d7b274e389687109352",
+   "readme_path": "README.md",
+   "quote": "## What it does\n\nThe rule splits the tool's fields into two groups:\n\n- **question and header** — **identical in both schemes**, always written from\n  the AI's point of view: \"I\" = the AI, \"You\" = the person answering (the user).\n- **label and description** — follow the selected scheme:\n  - **Scheme B (default, `voice: \"user\"`)** — the answerer narrates: \"I\" = the\n    person answering, \"You\" = the AI.\n  - **Scheme A (`voice: \"ai\"`)** — the AI narrates: \"I\" = the AI, \"You\" = the\n    person answering.\n\n**Why this design? Why split the tool's fields into two groups?**\n\n**question and header — this is the AI asking the user a question.** The asker\nnaturally speaks in the first person: \"I (the AI) would like to ask you (the\nuser) a question\". So these two fields are fixed in the AI's point of view:\n**\"I\" = the AI, \"You\" = the user**, identical in both schemes and never\nchanged — otherwise an \"I\" referring to the user would appear inside a question,\nand the reader would think the user is asking themselves.\n\n**label and description — this is the answer the user is about to give.** An\noption is essentially a reply that the AI guessed in advance and wrote on the\nuser's behalf. But whose voice should that reply use? There are two equally\nreasonable views — this is exactly where Scheme A and Scheme B diverge:\n\n- **Scheme B (the answerer narrates)**: the user treats the option as a reply\n  typed with their own hand — the first person is in the user's hands, and the\n  AI merely guesses what the user would type and hands it back as an option. So\n  inside an option: \"I\" = the user (\"I'll restart it myself…\"), \"You\" = the AI\n  (\"you'll guide me…\").\n\n",
+   "full_chars": 1661,
+   "sent_chars": 1661,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "taxueqinyin/dsh-tweaks",
+   "chunk_id": "md_cap512-edc1b1aceda48e62",
+   "heading_path": "dsh-tweaks",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/taxueqinyin/dsh-tweaks/blob/HEAD/README.md#dsh-tweaks",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4366a238f28b05c2dfaddf567a4732c802fb70b366f75a35019cc739440016c4",
+   "readme_path": "README.md",
+   "quote": "# dsh-tweaks\n\nTwo small quality-of-life add-ons for [DeepSeek Harness](https://github.com/deepseek-ai) (DSH).\n\n[简体中文](README.zh-CN.md)\n\n## Why\n\nTwo rough edges in the built-in settings screen:\n\n1. **No way to let a model see images.** Models you write by hand in your config\n   default to text-only — even when the model actually supports images. Turning it\n   on meant hand-editing a config file, with no way to tell whether it worked.\n\n2. **Standing preferences have to be retyped every session.** Things like \"answer\n   in Chinese\", \"don't flatter me\", or \"lead with the conclusion\" — you end up\n   repeating yourself in every new conversation.\n\n## What you get\n\n### 1. Image input per model (Settings → Models)\n\nEach provider card gains an **Image input** panel. Just tick the models.\n\n- Ticked — that model accepts images\n- Unticked — back to text-only\n\nLong lists collapse, so they never take over the screen.\n\n### 2. General system instruction (Settings → Personalization)\n\nOne text box. Write it once, it applies everywhere.\n\nWhatever you put here is injected at the **very beginning of every conversation**,\nso it acts as a standing rule for all sessions. For example:\n\n> Always answer in Chinese; lead with the conclusion, then the reasoning; don't\n> flatter me, point out my mistakes directly.\n\nIt saves when you click away (same as the built-in settings rows — there is no\nSave button). **Leave it empty and nothing is injected at all.**\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-tweaks\n```\n\nThen **restart DSH**. No code changes needed.\n\n## Good to know\n\n- The image toggle only applies to models **you wrote by hand**. Routes that use\n  the official model catalog, or a self-hosted gateway, are not covered — edit\n  your config file directly for those.\n- The toggle is a *declaration*, not a *test*: nothing asks the endpoint what it\n  actually accepts, so switching it on for a model that cannot handle images gets\n  the request rejected by the provider.\n\n## Development\n\n```sh\npnpm install\npnpm run build   # build both halves\npnpm run watch   # rebuild on change\n```\n\n",
+   "full_chars": 2095,
+   "sent_chars": 2095,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "kazecreator/dsh-settings-pro",
+   "chunk_id": "md_cap512-34043d2a24004e3c",
+   "heading_path": "@kazecreator/dsh-settings-pro > Install & enable with one prompt",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/kazecreator/dsh-settings-pro/blob/HEAD/README.md#install-enable-with-one-prompt",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "52534c6293544372e49c3b05d8340c17cc0bd34c0ad7ecd75ad4dbb9b903fac8",
+   "readme_path": "README.md",
+   "quote": "## Install & enable with one prompt\n\nThis replaces the whole [Quick start](#quick-start) above — you do **not** need to do those steps first. DSH's agent has file access, so just paste one prompt and it does both install and enable for you. Replace the `[...]` list with the features you want:\n\nUsage and Memory are optional and off by default, so you can leave them out of the list entirely — only the features you name get enabled.\n\n```text\nInstall the @kazecreator/dsh-settings-pro plugin into this DSH profile and enable these features: [usage, memory, pets, vision, telegram, wechat]. Keep anything I didn't list disabled.\n\n1. Install the package: run `dsh plugin --profile <profile> add @kazecreator/dsh-settings-pro` (or `pnpm add @kazecreator/dsh-settings-pro` in the profile directory).\n2. Add an `insert` entry for plugin id `dsh-settings-pro` (name `@kazecreator/dsh-settings-pro`) to the profile's `cordis.patch.yml`, and in its `config` turn on only the features I named:\n   - usage    → `usageEnabled: true`\n   - memory   → `memoryEnabled: true`\n   - pets     → `petsEnabled: true`\n   - vision   → `visionEnabled: true` (plus `visionBaseUrl`, `visionModel`, `visionApiKeyEnv` — ask me for these if I didn't give them)\n   - telegram → `telegramEnabled: true` (plus `telegramBotToken`, `telegramAllowedUserIds` — ask me for these if I didn't give them)\n   - wechat   → `wechatEnabled: true`\n3. Restart DSH so the new plugin loads.\n```\n\nThe agent installs the package, writes the patch, sets exactly the `*Enabled` keys you named, and leaves everything else off. After a restart the features run; from then on you can still flip any toggle live in **Settings Pro**.\n\n",
+   "full_chars": 1678,
+   "sent_chars": 1678,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1904,
+  "prompt_tokens": 2567,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-3d54872cdb8a290f",
+   "repo": "2nd1st/dsh-plugin-open-app",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-436e4681750a4af9",
+   "repo": "kolawong/dsh-plugin-toolkit",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f608ef3d09e3a9bf",
+   "repo": "Wldpm/dsh-fileguard",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d1b5127f02f8d44b",
+   "repo": "liaoyuqing/dsh_workspace_switch",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-d56d3bd991b3caf1",
+   "repo": "DoreiHime/dsh-help-me-to-ask",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-f040cfd1f1550f85",
+   "repo": "fenxin-fx/dsh-default-workspace-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-4a65e18fb029777f",
+   "repo": "Alphainfix/wechat-clawbot",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-da7055dac407a371",
+   "repo": "2nd1st/dsh-plugin-open-app",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] Alphainfix/wechat-clawbot — wechat-clawbot > All-day secretary: plan your days and set alarms from WeChat (new; macOS only, off until you turn it on)\n- **Sees your whole schedule**: reads every account in the Mac Calendar app (iCloud, Google, Exchange, subscribed calendars), notes included. Ask \"am I free tomorrow afternoon?\" and it checks the calendar before answering.\n- **Plans straight into your calendar**: tell it \"the report is due Thursday and I still have two papers to read\". It finds free time, puts the work into **a dedicated calendar you name yourself**, and replies in a few lines: what happens when, what got moved, where things clash. The calendar is created in iCloud when you have it, so the events show up on your phone too, and it still reminds you on WeChat when it's time.\n- **Free hand only in its own calendar**: it adds, changes and deletes events in the dedicated calendar by itself. For anything in your other calendars it asks you on WeChat first and waits for a yes, unless you switch off **改别的日历前先问我** in the settings (it still asks first about a change that would notify other attendees).\n- **Reminders stay reminders**: a plain \"remind me to…\" becomes a WeChat reminder and stays out of the calendar. Only things that take up time go into the calendar.\n- **Alarms that really ring**: \"wake me at 6:30 tomorrow\", \"set an alarm for my flight\". The bot sets an urgent reminder in its own Reminders list, and when the time comes your iPhone rings like an alarm clock, even if it is silenced or a Focus is on. It doesn't go through WeChat, so it rings even when WeChat won't let the bot message you. See [Requirements](#requirements) for the Mac and phone it needs.\n- **Routines you set up in chat**: for example \"every evening at 9, look at tomorrow's calendar and wake me an hour and a half before my first event, none at weekends\". The bot creates a daily task and carries it out by your rules, without bothering you when there is nothing to say. To change the rules, just tell it. The Mac has to be awake, with DSH running, at that time: a task it sleeps through runs when it wakes, and alarm times that have passed by then are skipped.\n- **Your rules**: how it plans and sets alarms is written in the `## 全天候秘书` section of your long-term memory file, `memory.md`. Edit it however you like: the **\n\n[2] TellToday/dsh-narrative-voice — dsh-narrative-voice > What it does\n## What it does\n\nThe rule splits the tool's fields into two groups:\n\n- **question and header** — **identical in both schemes**, always written from\n  the AI's point of view: \"I\" = the AI, \"You\" = the person answering (the user).\n- **label and description** — follow the selected scheme:\n  - **Scheme B (default, `voice: \"user\"`)** — the answerer narrates: \"I\" = the\n    person answering, \"You\" = the AI.\n  - **Scheme A (`voice: \"ai\"`)** — the AI narrates: \"I\" = the AI, \"You\" = the\n    person answering.\n\n**Why this design? Why split the tool's fields into two groups?**\n\n**question and header — this is the AI asking the user a question.** The asker\nnaturally speaks in the first person: \"I (the AI) would like to ask you (the\nuser) a question\". So these two fields are fixed in the AI's point of view:\n**\"I\" = the AI, \"You\" = the user**, identical in both schemes and never\nchanged — otherwise an \"I\" referring to the user would appear inside a question,\nand the reader would think the user is asking themselves.\n\n**label and description — this is the answer the user is about to give.** An\noption is essentially a reply that the AI guessed in advance and wrote on the\nuser's behalf. But whose voice should that reply use? There are two equally\nreasonable views — this is exactly where Scheme A and Scheme B diverge:\n\n- **Scheme B (the answerer narrates)**: the user treats the option as a reply\n  typed with their own hand — the first person is in the user's hands, and the\n  AI merely guesses what the user would type and hands it back as an option. So\n  inside an option: \"I\" = the user (\"I'll restart it myself…\"), \"You\" = the AI\n  (\"you'll guide me…\").\n\n\n\n[3] taxueqinyin/dsh-tweaks — dsh-tweaks\n# dsh-tweaks\n\nTwo small quality-of-life add-ons for [DeepSeek Harness](https://github.com/deepseek-ai) (DSH).\n\n[简体中文](README.zh-CN.md)\n\n## Why\n\nTwo rough edges in the built-in settings screen:\n\n1. **No way to let a model see images.** Models you write by hand in your config\n   default to text-only — even when the model actually supports images. Turning it\n   on meant hand-editing a config file, with no way to tell whether it worked.\n\n2. **Standing preferences have to be retyped every session.** Things like \"answer\n   in Chinese\", \"don't flatter me\", or \"lead with the conclusion\" — you end up\n   repeating yourself in every new conversation.\n\n## What you get\n\n### 1. Image input per model (Settings → Models)\n\nEach provider card gains an **Image input** panel. Just tick the models.\n\n- Ticked — that model accepts images\n- Unticked — back to text-only\n\nLong lists collapse, so they never take over the screen.\n\n### 2. General system instruction (Settings → Personalization)\n\nOne text box. Write it once, it applies everywhere.\n\nWhatever you put here is injected at the **very beginning of every conversation**,\nso it acts as a standing rule for all sessions. For example:\n\n> Always answer in Chinese; lead with the conclusion, then the reasoning; don't\n> flatter me, point out my mistakes directly.\n\nIt saves when you click away (same as the built-in settings rows — there is no\nSave button). **Leave it empty and nothing is injected at all.**\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-tweaks\n```\n\nThen **restart DSH**. No code changes needed.\n\n## Good to know\n\n- The image toggle only applies to models **you wrote by hand**. Routes that use\n  the official model catalog, or a self-hosted gateway, are not covered — edit\n  your config file directly for those.\n- The toggle is a *declaration*, not a *test*: nothing asks the endpoint what it\n  actually accepts, so switching it on for a model that cannot handle images gets\n  the request rejected by the provider.\n\n## Development\n\n```sh\npnpm install\npnpm run build   # build both halves\npnpm run watch   # rebuild on change\n```\n\n\n\n[4] kazecreator/dsh-settings-pro — @kazecreator/dsh-settings-pro > Install & enable with one prompt\n## Install & enable with one prompt\n\nThis replaces the whole [Quick start](#quick-start) above — you do **not** need to do those steps first. DSH's agent has file access, so just paste one prompt and it does both install and enable for you. Replace the `[...]` list with the features you want:\n\nUsage and Memory are optional and off by default, so you can leave them out of the list entirely — only the features you name get enabled.\n\n```text\nInstall the @kazecreator/dsh-settings-pro plugin into this DSH profile and enable these features: [usage, memory, pets, vision, telegram, wechat]. Keep anything I didn't list disabled.\n\n1. Install the package: run `dsh plugin --profile <profile> add @kazecreator/dsh-settings-pro` (or `pnpm add @kazecreator/dsh-settings-pro` in the profile directory).\n2. Add an `insert` entry for plugin id `dsh-settings-pro` (name `@kazecreator/dsh-settings-pro`) to the profile's `cordis.patch.yml`, and in its `config` turn on only the features I named:\n   - usage    → `usageEnabled: true`\n   - memory   → `memoryEnabled: true`\n   - pets     → `petsEnabled: true`\n   - vision   → `visionEnabled: true` (plus `visionBaseUrl`, `visionModel`, `visionApiKeyEnv` — ask me for these if I didn't give them)\n   - telegram → `telegramEnabled: true` (plus `telegramBotToken`, `telegramAllowedUserIds` — ask me for these if I didn't give them)\n   - wechat   → `wechatEnabled: true`\n3. Restart DSH so the new plugin loads.\n```\n\nThe agent installs the package, writes the patch, sets exactly the `*Enabled` keys you named, and leaves everything else off. After a restart the features run; from then on you can still flip any toggle live in **Settings Pro**.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Two small things annoy me: I can't start a chat without first picking a workspace, and switching an installed plugin off means hand-editing YAML. I would like both from the UI.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2567
+ },
+ "generation": {
+  "text": "The provided passages do not contain a plugin that removes the requirement to pick a workspace before starting a chat or that allows switching plugins on/off via the UI without hand-editing YAML.\n\n- **Workspace selection**: Passage [1] describes a WeChat assistant that reads calendars and sets alarms but does not mention any UI feature to skip workspace selection when starting a chat.\n- **Plugin toggle via UI**: Passage [3] (`taxueqinyin/dsh-tweaks`) adds an \"Image input\" toggle per model and a \"General system instruction\" box in the Settings UI, but it does not provide a mechanism to enable/disable installed plugins directly from the UI.\n- **Plugin configuration**: Passage [4] (`kazecreator/dsh-settings-pro`) allows enabling/disabling specific features (like `vision`, `telegram`, `wechat`) by editing the `cordis.patch.yml` file via a prompt or manually, but it does not offer a UI toggle to switch plugins on/off without YAML edits.\n\nThe current evidence does not state whether any plugin exists to remove the workspace selection requirement before starting a chat or to allow live on/off toggling of installed plugins via the UI without editing YAML files.",
+  "raw_text": "The provided passages do not contain a plugin that removes the requirement to pick a workspace before starting a chat or that allows switching plugins on/off via the UI without hand-editing YAML.\n\n- **Workspace selection**: Passage [1] describes a WeChat assistant that reads calendars and sets alarms but does not mention any UI feature to skip workspace selection when starting a chat.\n- **Plugin toggle via UI**: Passage [3] (`taxueqinyin/dsh-tweaks`) adds an \"Image input\" toggle per model and a \"General system instruction\" box in the Settings UI, but it does not provide a mechanism to enable/disable installed plugins directly from the UI.\n- **Plugin configuration**: Passage [4] (`kazecreator/dsh-settings-pro`) allows enabling/disabling specific features (like `vision`, `telegram`, `wechat`) by editing the `cordis.patch.yml` file via a prompt or manually, but it does not offer a UI toggle to switch plugins on/off without YAML edits.\n\nThe current evidence does not state whether any plugin exists to remove the workspace selection requirement before starting a chat or to allow live on/off toggling of installed plugins via the UI without editing YAML files.",
+  "thinking": "",
+  "prompt_tokens": 2567,
+  "completion_tokens": 245,
+  "ttft_ms": 1068.29,
+  "generation_ms": 23933.98,
+  "decode_ms": 22865.69,
+  "tokens_per_sec": 10.71,
+  "tokens_per_sec_incl_prefill": 10.24,
+  "finish_reason": "stop"
+ },
+ "answer": "The provided passages do not contain a plugin that removes the requirement to pick a workspace before starting a chat or that allows switching plugins on/off via the UI without hand-editing YAML.\n\n- **Workspace selection**: Passage [1] describes a WeChat assistant that reads calendars and sets alarms but does not mention any UI feature to skip workspace selection when starting a chat.\n- **Plugin toggle via UI**: Passage [3] (`taxueqinyin/dsh-tweaks`) adds an \"Image input\" toggle per model and a \"General system instruction\" box in the Settings UI, but it does not provide a mechanism to enable/disable installed plugins directly from the UI.\n- **Plugin configuration**: Passage [4] (`kazecreator/dsh-settings-pro`) allows enabling/disabling specific features (like `vision`, `telegram`, `wechat`) by editing the `cordis.patch.yml` file via a prompt or manually, but it does not offer a UI toggle to switch plugins on/off without YAML edits.\n\nThe current evidence does not state whether any plugin exists to remove the workspace selection requirement before starting a chat or to allow live on/off toggling of installed plugins via the UI without editing YAML files.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "Alphainfix/wechat-clawbot",
+   "chunk_id": "md_cap512-6df721b2a0f0fee0",
+   "heading_path": "wechat-clawbot > All-day secretary: plan your days and set alarms from WeChat (new; macOS only, off until you turn it on)",
+   "url": "https://github.com/Alphainfix/wechat-clawbot/blob/dbe77afd7eaf51934ea91295942aa11b7c5b9781/README.md#all-day-secretary-plan-your-days-and-set-alarms-from-wechat-new-macos-only-off-until-you-turn-it-on",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "TellToday/dsh-narrative-voice",
+   "chunk_id": "md_cap512-8d8f2f008c3e154b",
+   "heading_path": "dsh-narrative-voice > What it does",
+   "url": "https://github.com/TellToday/dsh-narrative-voice/blob/HEAD/README.md#what-it-does",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "taxueqinyin/dsh-tweaks",
+   "chunk_id": "md_cap512-edc1b1aceda48e62",
+   "heading_path": "dsh-tweaks",
+   "url": "https://github.com/taxueqinyin/dsh-tweaks/blob/HEAD/README.md#dsh-tweaks",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "kazecreator/dsh-settings-pro",
+   "chunk_id": "md_cap512-34043d2a24004e3c",
+   "heading_path": "@kazecreator/dsh-settings-pro > Install & enable with one prompt",
+   "url": "https://github.com/kazecreator/dsh-settings-pro/blob/HEAD/README.md#install-enable-with-one-prompt",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "Alphainfix/wechat-clawbot",
+    "chunk_id": "md_cap512-6df721b2a0f0fee0",
+    "heading_path": "wechat-clawbot > All-day secretary: plan your days and set alarms from WeChat (new; macOS only, off until you turn it on)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/Alphainfix/wechat-clawbot/blob/dbe77afd7eaf51934ea91295942aa11b7c5b9781/README.md#all-day-secretary-plan-your-days-and-set-alarms-from-wechat-new-macos-only-off-until-you-turn-it-on"
+   },
+   {
+    "number": 3,
+    "repo": "taxueqinyin/dsh-tweaks",
+    "chunk_id": "md_cap512-edc1b1aceda48e62",
+    "heading_path": "dsh-tweaks",
+    "citation_status": "head_only",
+    "url": "https://github.com/taxueqinyin/dsh-tweaks/blob/HEAD/README.md#dsh-tweaks"
+   },
+   {
+    "number": 4,
+    "repo": "kazecreator/dsh-settings-pro",
+    "chunk_id": "md_cap512-34043d2a24004e3c",
+    "heading_path": "@kazecreator/dsh-settings-pro > Install & enable with one prompt",
+    "citation_status": "head_only",
+    "url": "https://github.com/kazecreator/dsh-settings-pro/blob/HEAD/README.md#install-enable-with-one-prompt"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2
+  ],
+  "uncited_claims": [
+   "The provided passages do not contain a plugin that removes the requirement to pick a workspace before starting a chat or that allows switching plugins on/off via the UI without hand-editing YAML.",
+   "The current evidence does not state whether any plugin exists to remove the workspace selection requirement before starting a chat or to allow live on/off toggling of installed plugins via the UI without editing YAML files."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "**Plugin configuration**: Passage [4] (`kazecreator/dsh-settings-pro`) allows enabling/disabling specific features (like `vision`, `telegram`, `wechat`) by editing the `cordis.patch.yml` file via a prompt or manually, but it does not offer ",
+    "identifiers": [
+     "YAML"
+    ],
+    "cited_numbers": [
+     4
+    ]
+   }
+  ],
+  "n_markers": 3,
+  "n_sentences": 5,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 91.503,
+  "evidence_ms": 65.03,
+  "generation_ms": 23933.98,
+  "ttft_ms": 1068.29,
+  "end_to_end_ms": 24090.52,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:29:40Z",
+   "generation_ms": 23944.99,
+   "finish_reason": "stop",
+   "completion_tokens": 245
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:29:40Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:29:40Z"
+ }
+}

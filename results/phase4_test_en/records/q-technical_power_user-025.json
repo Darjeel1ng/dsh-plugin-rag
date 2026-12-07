@@ -1,0 +1,485 @@
+{
+ "question_id": "q-technical_power_user-025",
+ "task_type": null,
+ "subtype": null,
+ "question": "How do I declare an HTTP MCP server with a bearer header in dsh-mcp-autoload's config file, and what is the difference between `enabled: false` and `disabled: true`?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 88.667,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 11.426,
+    "encode_ms": 0.0,
+    "search_ms": 12.137
+   },
+   "dense": {
+    "retrieve_ms": 74.569,
+    "encode_ms": 54.108,
+    "search_ms": 20.812
+   },
+   "fusion_ms": 0.538,
+   "evidence_ms": 0.345,
+   "total_ms": 88.494
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "hyqhyq3/dsh-mcp-manager",
+    "rrf_score": 0.144480519481,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a980250cfb467a14",
+     "md_cap512-1f23cf9397a88f5f",
+     "md_cap512-2e70d54c9cd1a833"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "inkyi/dsh-mcp-management",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b31af0398a1a2066"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "l33tdawg/dsh-workbench",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-f3ecd35dc9aa742c",
+     "md_cap512-c11a9070ea90a0a5",
+     "md_cap512-0947c6d3c5dd2418"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "micln/dsh-mcp-autoload",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c10e16392b2fa5d3",
+     "md_cap512-1e426b97c8b1dca4",
+     "md_cap512-c19fc6aac6189e97"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "HalcyonAzure/dsh-mcp-manager",
+    "rrf_score": 0.114224137931,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-13c9f3ce2c3fc527",
+     "md_cap512-dfe8df3191a133b5"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "chihy525/dsh-mcp-skill-manager",
+    "rrf_score": 0.109974424552,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ffef66e4c0939b18"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "pinch-eng/dsh-audio-dub",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6a66f417d98d8af6"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Chhlafiu4312/dsh-mcp-bridge",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-33c03dfd33f4a2b1",
+     "md_cap512-689317a3d6460190",
+     "md_cap512-fb74724ee9324c44"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "aka-danielZhang/dsh-mcp-settings",
+    "rrf_score": 0.096923076923,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cc777b0e0c6a7e8f",
+     "md_cap512-8d0197c95447019c"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "google-q-dot/dsh-mcp-bridge",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-98ca927e20e09711",
+     "md_cap512-68418b0095b60108",
+     "md_cap512-46118ffd500f2b6a"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "micln/dsh-mcp-autoload",
+   "chunk_id": "md_cap512-c10e16392b2fa5d3",
+   "heading_path": "dsh-mcp-autoload",
+   "repo_rank": 4,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#dsh-mcp-autoload",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "609767182e153c61564fbc6b48248b298d887df0215693b165cd16469bb05077",
+   "readme_path": "README.md",
+   "quote": "# dsh-mcp-autoload\n\nAuto-discover project-level MCP servers for DeepSeek Harness (DSH).\n\nPlace a `.agents/mcp.json` at your project root (the nearest ancestor with a\n`.git` marker). Every DSH agent session whose working directory is inside that\nproject automatically mounts the declared servers; connections close when the\nsession ends. Servers from other projects never leak in.\n\nEnglish | [中文](README.zh.md)\n\n<p align=\"center\">\n  \n</p>\n\nThe panel above is the session MCP inventory. `time` comes from the project's `.agents/mcp.json` (marked 项目级 / project level); `codegraph` comes from the profile (用户级 / user level).\n\n## Install\n\nRequires DSH `>=0.2.1-0 <0.3.0` and Node.js `^22.19.0 || >=24.0.0`. `dsh plugin`\nforwards its arguments to pnpm inside the profile directory.\n\n```sh\ndsh plugin --profile web add dsh-mcp-autoload\n```\n\nThe package declares `dsh.bundle.patch`, so the CLI registers it under the\nprofile's `dsh.profile.bundles` for you. Restart `dsh web` afterwards — the host\nhalf loads at startup — then hard-refresh the browser (Cmd/Ctrl+Shift+R).\n\nWorking on the plugin from a local clone instead (the dependency is recorded as\na `link:`):\n\n```sh\ndsh plugin --profile web add /absolute/path/to/dsh-mcp-autoload\n```\n\nUpdate with `dsh plugin --profile web add dsh-mcp-autoload@latest`; uninstall with\n`dsh plugin --profile web remove dsh-mcp-autoload`.\n\n## Minimal example\n\n```json\n{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"command\": \"npx\",\n      \"args\": [\"@playwright/mcp@latest\"]\n    }\n  }\n}\n```\n\n",
+   "full_chars": 1519,
+   "sent_chars": 1519,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "micln/dsh-mcp-autoload",
+   "chunk_id": "md_cap512-3a4268e3303c9a0b",
+   "heading_path": "dsh-mcp-autoload > Full example",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#full-example",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "609767182e153c61564fbc6b48248b298d887df0215693b165cd16469bb05077",
+   "readme_path": "README.md",
+   "quote": "## Full example\n\nFour entries cover every field and both toggle spellings:\n\n```json\n{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"type\": \"stdio\",\n      \"command\": \"npx\",\n      \"args\": [\"@playwright/mcp@latest\"],\n      \"env\": { \"PLAYWRIGHT_BROWSERS_PATH\": \"~/.cache/ms-playwright\" }\n    },\n    \"postgres_local\": {\n      \"type\": \"http\",\n      \"url\": \"http://localhost:3000/mcp\",\n      \"headers\": { \"Authorization\": \"Bearer local-dev-token\" }\n    },\n    \"experimental_server\": {\n      \"enabled\": false,\n      \"command\": \"uvx\",\n      \"args\": [\"some-experimental-mcp@latest\"]\n    },\n    \"legacy_server\": {\n      \"disabled\": true,\n      \"url\": \"http://old-mcp.internal/mcp\"\n    }\n  }\n}\n```\n\n",
+   "full_chars": 686,
+   "sent_chars": 686,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "micln/dsh-mcp-autoload",
+   "chunk_id": "md_cap512-c19fc6aac6189e97",
+   "heading_path": "dsh-mcp-autoload > Field reference",
+   "repo_rank": 4,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#field-reference",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "609767182e153c61564fbc6b48248b298d887df0215693b165cd16469bb05077",
+   "readme_path": "README.md",
+   "quote": "## Field reference\n\n| Field | Transport | Notes |\n|---|---|---|\n| `command` | stdio | Executable: a bare name resolved from `PATH` (`npx`, `uvx`) or an absolute path. Required for stdio |\n| `args` | stdio | Optional string array, passed through without shell interpolation |\n| `env` | stdio | Optional string map merged over the scrubbed child environment; explicit entries survive the scrub |\n| `url` | Streamable HTTP | Absolute `http(s)://` URL. Required for HTTP |\n| `headers` | Streamable HTTP | Optional string map of extra request headers |\n| `type` | — | Optional; accepted values are `stdio` and `http`. `sse` is rejected with a log line |\n| `disabled` / `enabled` | — | Optional; `disabled: true` or `enabled: false` skips the entry silently (both Claude Code and Codex spellings). The popover removes both fields to enable, or writes `disabled: true` to disable |\n\n**Transport selection:** an entry with `url` mounts over Streamable HTTP;\notherwise `command` mounts a stdio child process whose working directory is\nthe session's cwd. An entry with neither is skipped with an error log.\n\n**Server names.** A name matching `[A-Za-z0-9_-]{1,32}` passes through\nunchanged (`postgres_local`, `experimental_server` stay as-is). Any other name — Chinese\ncharacters, spaces, over-long — is normalized to a deterministic slug (the\nsame algorithm the DSH ACP bridge uses), e.g. `我的服务器` → `server_<hash>`.\n\n**Tool names.** Each server's tools register for that session as\n`mcp__<serverName>__<rawToolName>`, e.g. `mcp__playwright__browser_navigate`.\n\n",
+   "full_chars": 1551,
+   "sent_chars": 1551,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "micln/dsh-mcp-autoload",
+   "chunk_id": "md_cap512-f6b93d79baa6a412",
+   "heading_path": "dsh-mcp-autoload > Behavior",
+   "repo_rank": 4,
+   "repo_slot": 3,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#behavior",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "609767182e153c61564fbc6b48248b298d887df0215693b165cd16469bb05077",
+   "readme_path": "README.md",
+   "quote": "## Behavior\n\n- **Per-session scope.** Each server mounts inside the agent's Cordis scope:\n  tools apply to that session only, and connections close when the agent is\n  disposed. Two sessions in different projects can use the same server name\n  independently.\n- **Startup.** Mounting runs in the **background** after the session is\n  created: a new session returns immediately instead of waiting for the MCP\n  handshake and tool discovery (a single connection may take up to its own\n  request timeout). Opening the popover lists **every server declared in the\n  manifest right away** (disabled entries included), and each server connects\n  and updates **its own row** independently: once connected, that row shows the\n  tools it registered and their count, while a failing server shows its error on\n  that row only. The dock trigger reports progress as \"connected n/N\" (n =\n  enabled servers mounted, N = enabled servers). While discovery is in flight,\n  opening the popover keeps re-querying until the host reports it settled\n  (bounded retries — a failed or hanging mount never polls forever), and\n  Refresh re-checks on demand. Project tools can therefore be missing from the\n  first turns until the mount completes. Servers connect in parallel; one slow\n  or broken server never blocks the others (`failOnStartupError` stays false). A\n  server that fails to connect is skipped with an error log and the rest keep\n  working.\n- **In-session management.** The popover can enable/disable project MCP servers;\n  a click applies immediately — no browser confirmation dialog in either\n  direction (the row's own state and the notice below are the feedback).\n  The manifest is locked, backed up (only the five\n  newest backups are kept) and replaced atomically; a symlinked manifest is\n  followed so the link itself survives. Disabling unloads its tools at once. If\n  re-enabling cannot mount, the manifest is rolled back to its previous state and\n  the failure is reported — the file never claims a state the session could not\n  actually mount.\n- **User-level MCPs.** Profile-configured entries are listed but cannot be toggled here; only project manifest entries are writable.\n- **No external hot reload.** The manifest is read once per session start (including resume). Manual edits require a new session to apply.\n- **Plugin config** (in the patch row):\n\n",
+   "full_chars": 2354,
+   "sent_chars": 2354,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "micln/dsh-mcp-autoload",
+   "chunk_id": "md_cap512-1e426b97c8b1dca4",
+   "heading_path": "dsh-mcp-autoload > Behavior",
+   "repo_rank": 4,
+   "repo_slot": 4,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#behavior",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "609767182e153c61564fbc6b48248b298d887df0215693b165cd16469bb05077",
+   "readme_path": "README.md",
+   "quote": "```yaml\n- id: mcp-autoload\n  name: dsh-mcp-autoload\n  config:\n    configPath: .agents/mcp.json   # absolute, or relative to the project root\n    projectRootMarkers: ['.git']   # directory entries that mark the root\n```\n\n## Security\n\n`.agents/mcp.json` entries are **executed** on session start. A cloned\nrepository containing this file gets to run arbitrary `command` lines on your\nmachine — the same trust level as an npm postinstall script. Only add this\nfile to projects you trust, and review it when cloning others'.\n\n## Compatibility\n\nPeer packages (`@deepseek-ai/cordis`, `@deepseek-ai/schemastery`,\n`@deepseek-ai/dsh-mcp-client`) are provided by the DSH installation; the\nbundle declares them only for version checks. Requires DSH >= 0.2.1-0 < 0.3.0.\n\n## Development\n\nAll ESM, no build step: the source is the published artifact. `npm test` runs\n`node --test`; `npm pack --dry-run` must list every runtime file. Conventions\nlive in [AGENTS.md](https://github.com/micln/dsh-mcp-autoload/blob/master/AGENTS.md);\nrelease and awesome-list submission are documented in\n[PUBLISHING.md](https://github.com/micln/dsh-mcp-autoload/blob/master/PUBLISHING.md).\n",
+   "full_chars": 1157,
+   "sent_chars": 1157,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 5,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "micln/dsh-mcp-autoload"
+  ],
+  "expanded_from_readme": 2,
+  "unique_after_dedupe": 5,
+  "selected": 5,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "micln/dsh-mcp-autoload"
+  ],
+  "sent_tokens": 1897,
+  "prompt_tokens": 2551,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] micln/dsh-mcp-autoload — dsh-mcp-autoload\n# dsh-mcp-autoload\n\nAuto-discover project-level MCP servers for DeepSeek Harness (DSH).\n\nPlace a `.agents/mcp.json` at your project root (the nearest ancestor with a\n`.git` marker). Every DSH agent session whose working directory is inside that\nproject automatically mounts the declared servers; connections close when the\nsession ends. Servers from other projects never leak in.\n\nEnglish | [中文](README.zh.md)\n\n<p align=\"center\">\n  \n</p>\n\nThe panel above is the session MCP inventory. `time` comes from the project's `.agents/mcp.json` (marked 项目级 / project level); `codegraph` comes from the profile (用户级 / user level).\n\n## Install\n\nRequires DSH `>=0.2.1-0 <0.3.0` and Node.js `^22.19.0 || >=24.0.0`. `dsh plugin`\nforwards its arguments to pnpm inside the profile directory.\n\n```sh\ndsh plugin --profile web add dsh-mcp-autoload\n```\n\nThe package declares `dsh.bundle.patch`, so the CLI registers it under the\nprofile's `dsh.profile.bundles` for you. Restart `dsh web` afterwards — the host\nhalf loads at startup — then hard-refresh the browser (Cmd/Ctrl+Shift+R).\n\nWorking on the plugin from a local clone instead (the dependency is recorded as\na `link:`):\n\n```sh\ndsh plugin --profile web add /absolute/path/to/dsh-mcp-autoload\n```\n\nUpdate with `dsh plugin --profile web add dsh-mcp-autoload@latest`; uninstall with\n`dsh plugin --profile web remove dsh-mcp-autoload`.\n\n## Minimal example\n\n```json\n{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"command\": \"npx\",\n      \"args\": [\"@playwright/mcp@latest\"]\n    }\n  }\n}\n```\n\n\n\n[2] micln/dsh-mcp-autoload — dsh-mcp-autoload > Full example\n## Full example\n\nFour entries cover every field and both toggle spellings:\n\n```json\n{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"type\": \"stdio\",\n      \"command\": \"npx\",\n      \"args\": [\"@playwright/mcp@latest\"],\n      \"env\": { \"PLAYWRIGHT_BROWSERS_PATH\": \"~/.cache/ms-playwright\" }\n    },\n    \"postgres_local\": {\n      \"type\": \"http\",\n      \"url\": \"http://localhost:3000/mcp\",\n      \"headers\": { \"Authorization\": \"Bearer local-dev-token\" }\n    },\n    \"experimental_server\": {\n      \"enabled\": false,\n      \"command\": \"uvx\",\n      \"args\": [\"some-experimental-mcp@latest\"]\n    },\n    \"legacy_server\": {\n      \"disabled\": true,\n      \"url\": \"http://old-mcp.internal/mcp\"\n    }\n  }\n}\n```\n\n\n\n[3] micln/dsh-mcp-autoload — dsh-mcp-autoload > Field reference\n## Field reference\n\n| Field | Transport | Notes |\n|---|---|---|\n| `command` | stdio | Executable: a bare name resolved from `PATH` (`npx`, `uvx`) or an absolute path. Required for stdio |\n| `args` | stdio | Optional string array, passed through without shell interpolation |\n| `env` | stdio | Optional string map merged over the scrubbed child environment; explicit entries survive the scrub |\n| `url` | Streamable HTTP | Absolute `http(s)://` URL. Required for HTTP |\n| `headers` | Streamable HTTP | Optional string map of extra request headers |\n| `type` | — | Optional; accepted values are `stdio` and `http`. `sse` is rejected with a log line |\n| `disabled` / `enabled` | — | Optional; `disabled: true` or `enabled: false` skips the entry silently (both Claude Code and Codex spellings). The popover removes both fields to enable, or writes `disabled: true` to disable |\n\n**Transport selection:** an entry with `url` mounts over Streamable HTTP;\notherwise `command` mounts a stdio child process whose working directory is\nthe session's cwd. An entry with neither is skipped with an error log.\n\n**Server names.** A name matching `[A-Za-z0-9_-]{1,32}` passes through\nunchanged (`postgres_local`, `experimental_server` stay as-is). Any other name — Chinese\ncharacters, spaces, over-long — is normalized to a deterministic slug (the\nsame algorithm the DSH ACP bridge uses), e.g. `我的服务器` → `server_<hash>`.\n\n**Tool names.** Each server's tools register for that session as\n`mcp__<serverName>__<rawToolName>`, e.g. `mcp__playwright__browser_navigate`.\n\n\n\n[4] micln/dsh-mcp-autoload — dsh-mcp-autoload > Behavior\n## Behavior\n\n- **Per-session scope.** Each server mounts inside the agent's Cordis scope:\n  tools apply to that session only, and connections close when the agent is\n  disposed. Two sessions in different projects can use the same server name\n  independently.\n- **Startup.** Mounting runs in the **background** after the session is\n  created: a new session returns immediately instead of waiting for the MCP\n  handshake and tool discovery (a single connection may take up to its own\n  request timeout). Opening the popover lists **every server declared in the\n  manifest right away** (disabled entries included), and each server connects\n  and updates **its own row** independently: once connected, that row shows the\n  tools it registered and their count, while a failing server shows its error on\n  that row only. The dock trigger reports progress as \"connected n/N\" (n =\n  enabled servers mounted, N = enabled servers). While discovery is in flight,\n  opening the popover keeps re-querying until the host reports it settled\n  (bounded retries — a failed or hanging mount never polls forever), and\n  Refresh re-checks on demand. Project tools can therefore be missing from the\n  first turns until the mount completes. Servers connect in parallel; one slow\n  or broken server never blocks the others (`failOnStartupError` stays false). A\n  server that fails to connect is skipped with an error log and the rest keep\n  working.\n- **In-session management.** The popover can enable/disable project MCP servers;\n  a click applies immediately — no browser confirmation dialog in either\n  direction (the row's own state and the notice below are the feedback).\n  The manifest is locked, backed up (only the five\n  newest backups are kept) and replaced atomically; a symlinked manifest is\n  followed so the link itself survives. Disabling unloads its tools at once. If\n  re-enabling cannot mount, the manifest is rolled back to its previous state and\n  the failure is reported — the file never claims a state the session could not\n  actually mount.\n- **User-level MCPs.** Profile-configured entries are listed but cannot be toggled here; only project manifest entries are writable.\n- **No external hot reload.** The manifest is read once per session start (including resume). Manual edits require a new session to apply.\n- **Plugin config** (in the patch row):\n\n\n\n[5] micln/dsh-mcp-autoload — dsh-mcp-autoload > Behavior\n```yaml\n- id: mcp-autoload\n  name: dsh-mcp-autoload\n  config:\n    configPath: .agents/mcp.json   # absolute, or relative to the project root\n    projectRootMarkers: ['.git']   # directory entries that mark the root\n```\n\n## Security\n\n`.agents/mcp.json` entries are **executed** on session start. A cloned\nrepository containing this file gets to run arbitrary `command` lines on your\nmachine — the same trust level as an npm postinstall script. Only add this\nfile to projects you trust, and review it when cloning others'.\n\n## Compatibility\n\nPeer packages (`@deepseek-ai/cordis`, `@deepseek-ai/schemastery`,\n`@deepseek-ai/dsh-mcp-client`) are provided by the DSH installation; the\nbundle declares them only for version checks. Requires DSH >= 0.2.1-0 < 0.3.0.\n\n## Development\n\nAll ESM, no build step: the source is the published artifact. `npm test` runs\n`node --test`; `npm pack --dry-run` must list every runtime file. Conventions\nlive in [AGENTS.md](https://github.com/micln/dsh-mcp-autoload/blob/master/AGENTS.md);\nrelease and awesome-list submission are documented in\n[PUBLISHING.md](https://github.com/micln/dsh-mcp-autoload/blob/master/PUBLISHING.md).\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: How do I declare an HTTP MCP server with a bearer header in dsh-mcp-autoload's config file, and what is the difference between `enabled: false` and `disabled: true`?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2551
+ },
+ "generation": {
+  "text": "To declare an HTTP MCP server with a bearer header in `dsh-mcp-autoload`, place an entry in the `.agents/mcp.json` file at your project root using the `http` transport type, specifying the `url` and `headers` fields:\n\n```json\n{\n  \"mcpServers\": {\n    \"server_name\": {\n      \"type\": \"http\",\n      \"url\": \"http://localhost:3000/mcp\",\n      \"headers\": { \"Authorization\": \"Bearer your-token\" }\n    }\n  }\n}\n```\n[2][3]\n\nThe difference between `enabled: false` and `disabled: true` is that both result in the server entry being skipped silently, and the popover UI removes both fields to enable or writes the corresponding field to disable; however, the specific field name used depends on the UI interaction (e.g., the popover removes both to enable, or writes `disabled: true` to disable). Both spellings are accepted. [3]",
+  "raw_text": "To declare an HTTP MCP server with a bearer header in `dsh-mcp-autoload`, place an entry in the `.agents/mcp.json` file at your project root using the `http` transport type, specifying the `url` and `headers` fields:\n\n```json\n{\n  \"mcpServers\": {\n    \"server_name\": {\n      \"type\": \"http\",\n      \"url\": \"http://localhost:3000/mcp\",\n      \"headers\": { \"Authorization\": \"Bearer your-token\" }\n    }\n  }\n}\n```\n[2][3]\n\nThe difference between `enabled: false` and `disabled: true` is that both result in the server entry being skipped silently, and the popover UI removes both fields to enable or writes the corresponding field to disable; however, the specific field name used depends on the UI interaction (e.g., the popover removes both to enable, or writes `disabled: true` to disable). Both spellings are accepted. [3]",
+  "thinking": "",
+  "prompt_tokens": 2551,
+  "completion_tokens": 217,
+  "ttft_ms": 1080.56,
+  "generation_ms": 17589.52,
+  "decode_ms": 16508.96,
+  "tokens_per_sec": 13.14,
+  "tokens_per_sec_incl_prefill": 12.34,
+  "finish_reason": "stop"
+ },
+ "answer": "To declare an HTTP MCP server with a bearer header in `dsh-mcp-autoload`, place an entry in the `.agents/mcp.json` file at your project root using the `http` transport type, specifying the `url` and `headers` fields:\n\n```json\n{\n  \"mcpServers\": {\n    \"server_name\": {\n      \"type\": \"http\",\n      \"url\": \"http://localhost:3000/mcp\",\n      \"headers\": { \"Authorization\": \"Bearer your-token\" }\n    }\n  }\n}\n```\n[2][3]\n\nThe difference between `enabled: false` and `disabled: true` is that both result in the server entry being skipped silently, and the popover UI removes both fields to enable or writes the corresponding field to disable; however, the specific field name used depends on the UI interaction (e.g., the popover removes both to enable, or writes `disabled: true` to disable). Both spellings are accepted. [3]",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "micln/dsh-mcp-autoload",
+   "chunk_id": "md_cap512-c10e16392b2fa5d3",
+   "heading_path": "dsh-mcp-autoload",
+   "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#dsh-mcp-autoload",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "micln/dsh-mcp-autoload",
+   "chunk_id": "md_cap512-3a4268e3303c9a0b",
+   "heading_path": "dsh-mcp-autoload > Full example",
+   "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#full-example",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "micln/dsh-mcp-autoload",
+   "chunk_id": "md_cap512-c19fc6aac6189e97",
+   "heading_path": "dsh-mcp-autoload > Field reference",
+   "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#field-reference",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "micln/dsh-mcp-autoload",
+   "chunk_id": "md_cap512-f6b93d79baa6a412",
+   "heading_path": "dsh-mcp-autoload > Behavior",
+   "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#behavior",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "micln/dsh-mcp-autoload",
+   "chunk_id": "md_cap512-1e426b97c8b1dca4",
+   "heading_path": "dsh-mcp-autoload > Behavior",
+   "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#behavior",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 2,
+    "repo": "micln/dsh-mcp-autoload",
+    "chunk_id": "md_cap512-3a4268e3303c9a0b",
+    "heading_path": "dsh-mcp-autoload > Full example",
+    "citation_status": "head_only",
+    "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#full-example"
+   },
+   {
+    "number": 3,
+    "repo": "micln/dsh-mcp-autoload",
+    "chunk_id": "md_cap512-c19fc6aac6189e97",
+    "heading_path": "dsh-mcp-autoload > Field reference",
+    "citation_status": "head_only",
+    "url": "https://github.com/micln/dsh-mcp-autoload/blob/HEAD/README.md#field-reference"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "To declare an HTTP MCP server with a bearer header in `dsh-mcp-autoload`, place an entry in the `.agents/mcp.json` file at your project root using the `http` transport type, specifying the `url` and `headers` fields:",
+   "\"headers\": { \"Authorization\": \"Bearer your-token\" }",
+   "The difference between `enabled: false` and `disabled: true` is that both result in the server entry being skipped silently, and the popover UI removes both fields to enable or writes the corresponding field to disable;",
+   "however, the specific field name used depends on the UI interaction (e.g., the popover removes both to enable, or writes `disabled: true` to disable)."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 16,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 88.667,
+  "evidence_ms": 26.96,
+  "generation_ms": 17589.52,
+  "ttft_ms": 1080.56,
+  "end_to_end_ms": 17705.15,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:45:57Z",
+   "generation_ms": 17595.56,
+   "finish_reason": "stop",
+   "completion_tokens": 217
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:45:57Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:45:57Z"
+ }
+}

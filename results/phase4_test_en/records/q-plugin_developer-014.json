@@ -1,0 +1,517 @@
+{
+ "question_id": "q-plugin_developer-014",
+ "task_type": null,
+ "subtype": null,
+ "question": "Windows machine where the harness, its package manager and the Python runner each sit on a different PATH. I need one setup step that preflights read-only, is safe to re-run, and fails visibly instead of reporting a success it never achieved.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 96.762,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 12.176,
+    "encode_ms": 0.0,
+    "search_ms": 12.075
+   },
+   "dense": {
+    "retrieve_ms": 81.051,
+    "encode_ms": 59.368,
+    "search_ms": 21.475
+   },
+   "fusion_ms": 0.58,
+   "evidence_ms": 0.244,
+   "total_ms": 96.63
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "MYiYang/dsh-win-bash",
+    "rrf_score": 0.136363636364,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-132ecf4bfe4092bf"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "cilarx/dsh-attention-group",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7441c999c06e69aa"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "starsinc1708/dsh-tool-council",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9e94fe0b6361e5ef",
+     "md_cap512-bc66a23025c8019a"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "sole373/dsh-agent-checkin",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-35aa05d165149521",
+     "md_cap512-b84e62ab6b0d4d8f"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "qwq1999/dsh-panellist",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bf1d45609c40c468"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "nishuoyang/dsh-workbench-ecs",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9922fa525f96e743",
+     "md_cap512-12a3b28bed6a27ce",
+     "md_cap512-beda60df4aa75c45"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "dengyier/openworkproof-dsh-plugin",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2f3e11195b0fd46a",
+     "md_cap512-b5fb1cfedae8e8d2",
+     "md_cap512-7fbccc40a227836e"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "27painter/dsh-sw-cad",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fa1816250a6d1143"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "AphyTOT/dsh-plugin-preflight",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-19e2c3043a467ff5",
+     "md_cap512-3cc116c1dadf307b"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "ROY32172310/dsh-ego-webqa",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ac8894df710a7158",
+     "md_cap512-3bb033591c14bfe0"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "MYiYang/dsh-win-bash",
+   "chunk_id": "md_cap512-132ecf4bfe4092bf",
+   "heading_path": "dsh-win-bash > Known limitations",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/MYiYang/dsh-win-bash/blob/HEAD/README.md#known-limitations",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "3b79bda2d0a48ac036c9618f85bc4eb17eb83c8fea48b4b9f1dedb4b3bdc753a",
+   "readme_path": "README.md",
+   "quote": "## Known limitations\n\n- **Windows only.** The row is gated `process.platform !== 'win32'`; on POSIX\n  the shipped bash stack already runs and a second `bash` tool would collide.\n- **`pwsh` remains available.** Removing it would mean restating an agent\n  preset's whole plugin list, which silently drifts on every DSH upgrade (a\n  renamed package there fails the preset mount for every session). The\n  `promptHint` section steers the model to `bash` instead; sessions that\n  should never see pwsh can use a preset without it.\n- **Git Bash path semantics are MSYS semantics.** `/f/...` paths, and Windows\n  paths with backslashes may need quoting — ordinary Git Bash behavior, the\n  same model-facing surface as any Git Bash user.\n- **The confined sandbox path is inherited, not re-implemented.** In\n  `workspace-write`/`read-only` modes the upstream windows-acl runner wraps\n  our argv; only the wrapped executable changes.\n- **No Windows host can sandbox Git Bash today.** Two independent routes kill\n  the confined child before the command runs: a console-less GUI host (the\n  runner's own documented limitation — launching DSH from a terminal avoids\n  only this one), and the msys runtime's denied `\\BaseNamedObjects\\msys-*`\n  object under the restricted token, which hits every host regardless of how\n  DSH was launched. Both are upstream limitations of the ACL runner, not\n  something the plugin can fix by choosing a different shell — `pwsh` dies\n  the same way on the first route. Under `sandboxFallback: auto` the plugin\n  answers such a call with a denial and lets the user authorize a wider mode.\n- **Confined Git Bash is broken on every Windows host, not just desktops.**\n  Under the runner's restricted token the msys runtime cannot create its\n  `\\BaseNamedObjects\\msys-*` shared object (`0xC0000022` → bash dies\n  `0xC0000142`); reproduced with the real shipped runner, where cmd and pwsh\n  survive the identical spawn. `sandboxFallback` is therefore the working\n  configuration for Windows — under `auto` it routes every such call through\n  user authorization instead of quietly running unconfined.\n",
+   "full_chars": 2112,
+   "sent_chars": 2112,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "cilarx/dsh-attention-group",
+   "chunk_id": "md_cap512-7441c999c06e69aa",
+   "heading_path": "dsh-attention-group > Known limitations",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/cilarx/dsh-attention-group/blob/c8f7ef3735fbaa2d02424875503e7db4e7395498/README.md#known-limitations",
+   "citation_status": "pinned_commit",
+   "commit_sha": "c8f7ef3735fbaa2d02424875503e7db4e7395498",
+   "readme_sha256": "ee6ff7df2f8b2bc239cb24d3ec0c4341ccd7f2fdee5b2c6d64a5f1a4acba3ed8",
+   "readme_path": "README.md",
+   "quote": "space waking is implemented but not machine-verified.** Membership takes any\n  session id, and a stored session is cold-resumed with its own route and preset — verified\n  end to end **for a session in this workspace**. Waking a session that belongs to a\n  *different* workspace is not yet verified on a real target (`unverified`); it needs one\n  clean target session. If it fails, it fails visibly: `attention_probe_session` reports\n  `wouldDo`, and the audit records the path and the reason.\n- **A deployment without session persistence loses the cold path.** If `sessionQuery` is\n  absent, a stored session's route cannot be read and the wake-up is refused with\n  `no route could be resolved` instead of silently doing nothing. Whether a bare-minimum\n  profile still loads every other capability is `unverified`; the optional services are\n  probed with `ctx.get()`, never declared as hard dependencies, so a missing one can only\n  cost its own feature.\n- **A summary exists only once the manager writes it back.** Delivery into another session is\n  one-way, so the plugin cannot collect the answer itself. If the manager never calls\n  `attention_record_summary` — or the click was refused, for any of the three reasons above —\n  nothing is stored and the reminder keeps counting. That is the honest outcome, and why the\n  panel reports what it did instead of promising a summary.\n- **DSB integration is deliberately shelved.** DSB is still changing in destructive ways, so\n  no DSB support is implemented; the `liaison` member kind exists as the reserved place for\n  it. Nothing else about DSB is claimed.\n- **The panel's rendering is only asserted structurally.** Panel tests run the real browser\n  bundle against a React stand-in, so which controls exist and what each click sends is\n  asserted — pixels, layout and CSS are not, and the panel is not a screenshot-verified UI.\n\n",
+   "full_chars": 1881,
+   "sent_chars": 1881,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "starsinc1708/dsh-tool-council",
+   "chunk_id": "md_cap512-9e94fe0b6361e5ef",
+   "heading_path": "@starsinc1708/dsh-tool-council > Known Limitations and Deferred Work",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/starsinc1708/dsh-tool-council/blob/HEAD/README.md#known-limitations-and-deferred-work",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "42a73e18335a29d5b5c1f0ee9779f2f66ad10f22f298531f489d24f36b38a127",
+   "readme_path": "README.md",
+   "quote": "- **A role cannot restrict its own tools or persona** — the workflow `agent()` hook exposes neither, so per-role isolation would mean leaving the workflow engine for `ctx.subagents.start()` and re-owning the concurrency gate, cancellation, and progress UI.\n- **The designer and the tool sit on different planes** — the designer is served by the bare-name host row (host plane) and the tool runs inside the published preset (agent plane). The link between them is the `council` settings namespace: the host owns it, the tool reads it at call time. A deployment that mounts the tool row by hand without the host row gets the tool but no designer and no session setups.\n- **Votes measure agreement among correlated agents** — distinct lenses and per-role model and provider routes reduce the correlation between members but do not remove it. A quorum is a count of self-reports, not certification.\n- **The merge step is a judgement, not a proof** — the deterministic key is lexical, and the merge child that resolves same-location ambiguity is an LLM with its own failure modes. It is scoped to the one decision the key cannot make, its candidates are capped, and a wrong merge is the way a finding can silently disappear. Set `mergeSameLocation: false` to keep the lexical behaviour.\n- **The run budget is checked between layers** — `maxRunMs` cannot stop a layer that is already running; it stops the next one and falls back on a host `cancel()` after a grace period. It is a ceiling on how long a run keeps spending, not a deadline it will hit precisely.\n- **The parent's table is capped at 100 rows** — a deployment that raises `maxFindings` above that gets a counted truncation notice and the full table in the Council tab, rather than a table the report ceiling cuts off mid-row.\n- **The Council tab is read-only** — it shows and exports a run; it cannot cancel or re-run one. A cancel button would have to reach for `session.cancel`, which stops the parent's whole turn rather than this run, so a documented instruction is honestly better than a button that does something else. Precise cancel and one-click re-run both need a Host RPC namespace, which is the Client composition owner's call, not this package's. Cancel the parent step instead: the tool cancels its run with it.\n- **The model menu needs the harness's model directory to be composed** — the picker",
+   "full_chars": 2367,
+   "sent_chars": 2367,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "qwq1999/dsh-panellist",
+   "chunk_id": "md_cap512-bf1d45609c40c468",
+   "heading_path": "dsh-panellist > 5. Compatibility, self-checks, and degradation",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/qwq1999/dsh-panellist/blob/HEAD/README.md#5-compatibility-self-checks-and-degradation",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "42bfc5e2df98a1d00f90fadec1acf0d57e2122de59dd7bcc19a3fe8378195320",
+   "readme_path": "README.md",
+   "quote": "; on a build that paints no such row, an unconfigured row is not listed at all |\n\n- **The probes wait for the rail slot to exist before measuring.** `sidebar.panellist` is declared by the sidebar entry's children table and this plugin can mount before it; registering a probe row then is refused, and that one refusal is what read-only keys off. The run waits on the shell's own \"run this when the seat exists\" seam (`slots.inject`) first, bounded at 5 s, so a boot-order race can never park the plugin in read-only. A shell that never declares the slot is reported honestly after the wait.\n- If any self-check fails → **degrade to read-only**: no further rewriting is done, the top of the management panel gives a clear notice (which item failed, what it affects, and how to report it), and the \"Re-run self-check\" button is kept.\n- It never silently half-breaks, and never blocks plugin loading (the UI is still usable after a DSH upgrade).\n- Known uncertainty: DSH's style class names are **build hashes** and are re-rolled at release time. So selectors always match on a \"stable suffix\" (for example `[class*=\"_panelRow\"]`, measured to work; `[class$=\"_panelRow\"]` fails on the active row), and probing is repeated on every mount.\n\n## 6. Installation and development\n\n### User installation (after release)\n\n```bash\ndsh plugin --profile desktop add dsh-panellist\n```\n\nThe package manifest declares the auto-mount layer, so there is no need to hand-edit the profile config.\n\n",
+   "full_chars": 1477,
+   "sent_chars": 1477,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 18,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 18,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 0,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1806,
+  "prompt_tokens": 2477,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-35aa05d165149521",
+   "repo": "sole373/dsh-agent-checkin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9922fa525f96e743",
+   "repo": "nishuoyang/dsh-workbench-ecs",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2f3e11195b0fd46a",
+   "repo": "dengyier/openworkproof-dsh-plugin",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-fa1816250a6d1143",
+   "repo": "27painter/dsh-sw-cad",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-19e2c3043a467ff5",
+   "repo": "AphyTOT/dsh-plugin-preflight",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ac8894df710a7158",
+   "repo": "ROY32172310/dsh-ego-webqa",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-bc66a23025c8019a",
+   "repo": "starsinc1708/dsh-tool-council",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b84e62ab6b0d4d8f",
+   "repo": "sole373/dsh-agent-checkin",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] MYiYang/dsh-win-bash — dsh-win-bash > Known limitations\n## Known limitations\n\n- **Windows only.** The row is gated `process.platform !== 'win32'`; on POSIX\n  the shipped bash stack already runs and a second `bash` tool would collide.\n- **`pwsh` remains available.** Removing it would mean restating an agent\n  preset's whole plugin list, which silently drifts on every DSH upgrade (a\n  renamed package there fails the preset mount for every session). The\n  `promptHint` section steers the model to `bash` instead; sessions that\n  should never see pwsh can use a preset without it.\n- **Git Bash path semantics are MSYS semantics.** `/f/...` paths, and Windows\n  paths with backslashes may need quoting — ordinary Git Bash behavior, the\n  same model-facing surface as any Git Bash user.\n- **The confined sandbox path is inherited, not re-implemented.** In\n  `workspace-write`/`read-only` modes the upstream windows-acl runner wraps\n  our argv; only the wrapped executable changes.\n- **No Windows host can sandbox Git Bash today.** Two independent routes kill\n  the confined child before the command runs: a console-less GUI host (the\n  runner's own documented limitation — launching DSH from a terminal avoids\n  only this one), and the msys runtime's denied `\\BaseNamedObjects\\msys-*`\n  object under the restricted token, which hits every host regardless of how\n  DSH was launched. Both are upstream limitations of the ACL runner, not\n  something the plugin can fix by choosing a different shell — `pwsh` dies\n  the same way on the first route. Under `sandboxFallback: auto` the plugin\n  answers such a call with a denial and lets the user authorize a wider mode.\n- **Confined Git Bash is broken on every Windows host, not just desktops.**\n  Under the runner's restricted token the msys runtime cannot create its\n  `\\BaseNamedObjects\\msys-*` shared object (`0xC0000022` → bash dies\n  `0xC0000142`); reproduced with the real shipped runner, where cmd and pwsh\n  survive the identical spawn. `sandboxFallback` is therefore the working\n  configuration for Windows — under `auto` it routes every such call through\n  user authorization instead of quietly running unconfined.\n\n\n[2] cilarx/dsh-attention-group — dsh-attention-group > Known limitations\nspace waking is implemented but not machine-verified.** Membership takes any\n  session id, and a stored session is cold-resumed with its own route and preset — verified\n  end to end **for a session in this workspace**. Waking a session that belongs to a\n  *different* workspace is not yet verified on a real target (`unverified`); it needs one\n  clean target session. If it fails, it fails visibly: `attention_probe_session` reports\n  `wouldDo`, and the audit records the path and the reason.\n- **A deployment without session persistence loses the cold path.** If `sessionQuery` is\n  absent, a stored session's route cannot be read and the wake-up is refused with\n  `no route could be resolved` instead of silently doing nothing. Whether a bare-minimum\n  profile still loads every other capability is `unverified`; the optional services are\n  probed with `ctx.get()`, never declared as hard dependencies, so a missing one can only\n  cost its own feature.\n- **A summary exists only once the manager writes it back.** Delivery into another session is\n  one-way, so the plugin cannot collect the answer itself. If the manager never calls\n  `attention_record_summary` — or the click was refused, for any of the three reasons above —\n  nothing is stored and the reminder keeps counting. That is the honest outcome, and why the\n  panel reports what it did instead of promising a summary.\n- **DSB integration is deliberately shelved.** DSB is still changing in destructive ways, so\n  no DSB support is implemented; the `liaison` member kind exists as the reserved place for\n  it. Nothing else about DSB is claimed.\n- **The panel's rendering is only asserted structurally.** Panel tests run the real browser\n  bundle against a React stand-in, so which controls exist and what each click sends is\n  asserted — pixels, layout and CSS are not, and the panel is not a screenshot-verified UI.\n\n\n\n[3] starsinc1708/dsh-tool-council — @starsinc1708/dsh-tool-council > Known Limitations and Deferred Work\n- **A role cannot restrict its own tools or persona** — the workflow `agent()` hook exposes neither, so per-role isolation would mean leaving the workflow engine for `ctx.subagents.start()` and re-owning the concurrency gate, cancellation, and progress UI.\n- **The designer and the tool sit on different planes** — the designer is served by the bare-name host row (host plane) and the tool runs inside the published preset (agent plane). The link between them is the `council` settings namespace: the host owns it, the tool reads it at call time. A deployment that mounts the tool row by hand without the host row gets the tool but no designer and no session setups.\n- **Votes measure agreement among correlated agents** — distinct lenses and per-role model and provider routes reduce the correlation between members but do not remove it. A quorum is a count of self-reports, not certification.\n- **The merge step is a judgement, not a proof** — the deterministic key is lexical, and the merge child that resolves same-location ambiguity is an LLM with its own failure modes. It is scoped to the one decision the key cannot make, its candidates are capped, and a wrong merge is the way a finding can silently disappear. Set `mergeSameLocation: false` to keep the lexical behaviour.\n- **The run budget is checked between layers** — `maxRunMs` cannot stop a layer that is already running; it stops the next one and falls back on a host `cancel()` after a grace period. It is a ceiling on how long a run keeps spending, not a deadline it will hit precisely.\n- **The parent's table is capped at 100 rows** — a deployment that raises `maxFindings` above that gets a counted truncation notice and the full table in the Council tab, rather than a table the report ceiling cuts off mid-row.\n- **The Council tab is read-only** — it shows and exports a run; it cannot cancel or re-run one. A cancel button would have to reach for `session.cancel`, which stops the parent's whole turn rather than this run, so a documented instruction is honestly better than a button that does something else. Precise cancel and one-click re-run both need a Host RPC namespace, which is the Client composition owner's call, not this package's. Cancel the parent step instead: the tool cancels its run with it.\n- **The model menu needs the harness's model directory to be composed** — the picker\n\n[4] qwq1999/dsh-panellist — dsh-panellist > 5. Compatibility, self-checks, and degradation\n; on a build that paints no such row, an unconfigured row is not listed at all |\n\n- **The probes wait for the rail slot to exist before measuring.** `sidebar.panellist` is declared by the sidebar entry's children table and this plugin can mount before it; registering a probe row then is refused, and that one refusal is what read-only keys off. The run waits on the shell's own \"run this when the seat exists\" seam (`slots.inject`) first, bounded at 5 s, so a boot-order race can never park the plugin in read-only. A shell that never declares the slot is reported honestly after the wait.\n- If any self-check fails → **degrade to read-only**: no further rewriting is done, the top of the management panel gives a clear notice (which item failed, what it affects, and how to report it), and the \"Re-run self-check\" button is kept.\n- It never silently half-breaks, and never blocks plugin loading (the UI is still usable after a DSH upgrade).\n- Known uncertainty: DSH's style class names are **build hashes** and are re-rolled at release time. So selectors always match on a \"stable suffix\" (for example `[class*=\"_panelRow\"]`, measured to work; `[class$=\"_panelRow\"]` fails on the active row), and probing is repeated on every mount.\n\n## 6. Installation and development\n\n### User installation (after release)\n\n```bash\ndsh plugin --profile desktop add dsh-panellist\n```\n\nThe package manifest declares the auto-mount layer, so there is no need to hand-edit the profile config.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Windows machine where the harness, its package manager and the Python runner each sit on a different PATH. I need one setup step that preflights read-only, is safe to re-run, and fails visibly instead of reporting a success it never achieved.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2477
+ },
+ "generation": {
+  "text": "The provided passages do not contain a setup step that satisfies all your requirements (preflights read-only, safe to re-run, fails visibly instead of reporting success) for a Windows machine with the harness, package manager, and Python runner on different PATHs.\n\nPassage [4] describes `dsh-panellist` degrading to read-only if self-checks fail, but it does not specify behavior regarding PATH separation or the specific failure mode of \"reporting success it never achieved.\"\n\nPassage [1] describes `dsh-win-bash` limitations on Windows, including sandbox failures and PATH semantics, but it does not describe a preflight setup step with the specific failure behavior you requested.\n\nPassage [2] describes `dsh-attention-group` limitations regarding session persistence and wake-up, but it does not address PATH separation or the specific preflight failure mode.\n\nPassage [3] describes `dsh-tool-council` limitations regarding roles, designers, and merge steps, but it does not address PATH separation or the specific preflight failure mode.\n\nNone of the passages explicitly state a setup step that:\n1. Preflights read-only.\n2. Is safe to re-run.\n3. Fails visibly instead of reporting a success it never achieved.\n4. Specifically addresses a scenario where the harness, package manager, and Python runner",
+  "raw_text": "The provided passages do not contain a setup step that satisfies all your requirements (preflights read-only, safe to re-run, fails visibly instead of reporting success) for a Windows machine with the harness, package manager, and Python runner on different PATHs.\n\nPassage [4] describes `dsh-panellist` degrading to read-only if self-checks fail, but it does not specify behavior regarding PATH separation or the specific failure mode of \"reporting success it never achieved.\"\n\nPassage [1] describes `dsh-win-bash` limitations on Windows, including sandbox failures and PATH semantics, but it does not describe a preflight setup step with the specific failure behavior you requested.\n\nPassage [2] describes `dsh-attention-group` limitations regarding session persistence and wake-up, but it does not address PATH separation or the specific preflight failure mode.\n\nPassage [3] describes `dsh-tool-council` limitations regarding roles, designers, and merge steps, but it does not address PATH separation or the specific preflight failure mode.\n\nNone of the passages explicitly state a setup step that:\n1. Preflights read-only.\n2. Is safe to re-run.\n3. Fails visibly instead of reporting a success it never achieved.\n4. Specifically addresses a scenario where the harness, package manager, and Python runner",
+  "thinking": "",
+  "prompt_tokens": 2477,
+  "completion_tokens": 280,
+  "ttft_ms": 1002.15,
+  "generation_ms": 26357.96,
+  "decode_ms": 25355.81,
+  "tokens_per_sec": 11.04,
+  "tokens_per_sec_incl_prefill": 10.62,
+  "finish_reason": "length"
+ },
+ "answer": "The provided passages do not contain a setup step that satisfies all your requirements (preflights read-only, safe to re-run, fails visibly instead of reporting success) for a Windows machine with the harness, package manager, and Python runner on different PATHs.\n\nPassage [4] describes `dsh-panellist` degrading to read-only if self-checks fail, but it does not specify behavior regarding PATH separation or the specific failure mode of \"reporting success it never achieved.\"\n\nPassage [1] describes `dsh-win-bash` limitations on Windows, including sandbox failures and PATH semantics, but it does not describe a preflight setup step with the specific failure behavior you requested.\n\nPassage [2] describes `dsh-attention-group` limitations regarding session persistence and wake-up, but it does not address PATH separation or the specific preflight failure mode.\n\nPassage [3] describes `dsh-tool-council` limitations regarding roles, designers, and merge steps, but it does not address PATH separation or the specific preflight failure mode.\n\nNone of the passages explicitly state a setup step that:\n1. Preflights read-only.\n2. Is safe to re-run.\n3. Fails visibly instead of reporting a success it never achieved.\n4. Specifically addresses a scenario where the harness, package manager, and Python runner",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "MYiYang/dsh-win-bash",
+   "chunk_id": "md_cap512-132ecf4bfe4092bf",
+   "heading_path": "dsh-win-bash > Known limitations",
+   "url": "https://github.com/MYiYang/dsh-win-bash/blob/HEAD/README.md#known-limitations",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "cilarx/dsh-attention-group",
+   "chunk_id": "md_cap512-7441c999c06e69aa",
+   "heading_path": "dsh-attention-group > Known limitations",
+   "url": "https://github.com/cilarx/dsh-attention-group/blob/c8f7ef3735fbaa2d02424875503e7db4e7395498/README.md#known-limitations",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "starsinc1708/dsh-tool-council",
+   "chunk_id": "md_cap512-9e94fe0b6361e5ef",
+   "heading_path": "@starsinc1708/dsh-tool-council > Known Limitations and Deferred Work",
+   "url": "https://github.com/starsinc1708/dsh-tool-council/blob/HEAD/README.md#known-limitations-and-deferred-work",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "qwq1999/dsh-panellist",
+   "chunk_id": "md_cap512-bf1d45609c40c468",
+   "heading_path": "dsh-panellist > 5. Compatibility, self-checks, and degradation",
+   "url": "https://github.com/qwq1999/dsh-panellist/blob/HEAD/README.md#5-compatibility-self-checks-and-degradation",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 4,
+    "repo": "qwq1999/dsh-panellist",
+    "chunk_id": "md_cap512-bf1d45609c40c468",
+    "heading_path": "dsh-panellist > 5. Compatibility, self-checks, and degradation",
+    "citation_status": "head_only",
+    "url": "https://github.com/qwq1999/dsh-panellist/blob/HEAD/README.md#5-compatibility-self-checks-and-degradation"
+   },
+   {
+    "number": 1,
+    "repo": "MYiYang/dsh-win-bash",
+    "chunk_id": "md_cap512-132ecf4bfe4092bf",
+    "heading_path": "dsh-win-bash > Known limitations",
+    "citation_status": "head_only",
+    "url": "https://github.com/MYiYang/dsh-win-bash/blob/HEAD/README.md#known-limitations"
+   },
+   {
+    "number": 2,
+    "repo": "cilarx/dsh-attention-group",
+    "chunk_id": "md_cap512-7441c999c06e69aa",
+    "heading_path": "dsh-attention-group > Known limitations",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/cilarx/dsh-attention-group/blob/c8f7ef3735fbaa2d02424875503e7db4e7395498/README.md#known-limitations"
+   },
+   {
+    "number": 3,
+    "repo": "starsinc1708/dsh-tool-council",
+    "chunk_id": "md_cap512-9e94fe0b6361e5ef",
+    "heading_path": "@starsinc1708/dsh-tool-council > Known Limitations and Deferred Work",
+    "citation_status": "head_only",
+    "url": "https://github.com/starsinc1708/dsh-tool-council/blob/HEAD/README.md#known-limitations-and-deferred-work"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "The provided passages do not contain a setup step that satisfies all your requirements (preflights read-only, safe to re-run, fails visibly instead of reporting success) for a Windows machine with the harness, package manager, and Python ru",
+   "None of the passages explicitly state a setup step that:",
+   "Fails visibly instead of reporting a success it never achieved.",
+   "Specifically addresses a scenario where the harness, package manager, and Python runner"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "Passage [4] describes `dsh-panellist` degrading to read-only if self-checks fail, but it does not specify behavior regarding PATH separation or the specific failure mode of \"reporting success it never achieved.\"",
+    "identifiers": [
+     "PATH"
+    ],
+    "cited_numbers": [
+     4
+    ]
+   },
+   {
+    "sentence": "Passage [3] describes `dsh-tool-council` limitations regarding roles, designers, and merge steps, but it does not address PATH separation or the specific preflight failure mode.",
+    "identifiers": [
+     "PATH"
+    ],
+    "cited_numbers": [
+     3
+    ]
+   }
+  ],
+  "n_markers": 4,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 96.762,
+  "evidence_ms": 66.35,
+  "generation_ms": 26357.96,
+  "ttft_ms": 1002.15,
+  "end_to_end_ms": 26521.08,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:31:24Z",
+   "generation_ms": 26363.46,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:31:24Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:31:24Z"
+ }
+}

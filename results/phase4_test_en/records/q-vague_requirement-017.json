@@ -1,0 +1,520 @@
+{
+ "question_id": "q-vague_requirement-017",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want the files listed through `@` references in AGENTS.md and CLAUDE.md pulled in automatically, followed three levels deep, with a 65536-byte cap per file.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 93.076,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 7.77,
+    "encode_ms": 0.0,
+    "search_ms": 7.999
+   },
+   "dense": {
+    "retrieve_ms": 82.354,
+    "encode_ms": 62.348,
+    "search_ms": 20.343
+   },
+   "fusion_ms": 0.442,
+   "evidence_ms": 0.186,
+   "total_ms": 93.003
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "ciskonc/dsh-context-imports",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6878217af9c1bdec",
+     "md_cap512-e34059f4013fcc08",
+     "md_cap512-e42047e370e0d9ad"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "icrefin/dsh-agent-prompt",
+    "rrf_score": 0.172619047619,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-6bca30784e909bb2",
+     "md_cap512-60fc1436e24cba43",
+     "md_cap512-dd6bd2f6dda14883"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "felixzhang-glitch/dsh-harness-panel",
+    "rrf_score": 0.142140468227,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-af46d51aa82fc10b",
+     "md_cap512-1261d0166b8940a1"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "savageops/dsh-rich-context",
+    "rrf_score": 0.125272331155,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e887c32de13183bb"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "vidgewong/dsh-omniloop",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-980f7809d054b426"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Charlie-Wang-03/dsh-sightline",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a676e80a18a03d3d",
+     "md_cap512-1f3abd50ecd9e456"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "LINGTIAN303/dsh-agents-visualization",
+    "rrf_score": 0.10625,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0181f33d1ac582d9",
+     "md_cap512-62e3d1c7af7b4ecf",
+     "md_cap512-c660450db87066a1"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "rj-jiangyichen/dsh-rules",
+    "rrf_score": 0.105377906977,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9036ad4581943b4a",
+     "md_cap512-afcf14345079947a",
+     "md_cap512-b404e498a58e518c"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "TURIING/dsh-glob-rules",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-19613dcedd042e08",
+     "md_cap512-37cb4a1e355453b9",
+     "md_cap512-e97845466d70c874"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "nmindz/stupid-comments",
+    "rrf_score": 0.097593582888,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-fc41a21dbc520e80"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "ciskonc/dsh-context-imports",
+   "chunk_id": "md_cap512-6878217af9c1bdec",
+   "heading_path": "dsh-context-imports > Configuration",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/ciskonc/dsh-context-imports/blob/30aee94dc01262d309231246717abefb30d7af7a/README.md#configuration",
+   "citation_status": "pinned_commit",
+   "commit_sha": "30aee94dc01262d309231246717abefb30d7af7a",
+   "readme_sha256": "e19e8c5052d63359676feb7bc9136320ea6e08d135d78fbcb19d42a4aa56e3fb",
+   "readme_path": "README.md",
+   "quote": "## Configuration\n\n| Field | Default | Description |\n|---|---|---|\n| `files` | `[]` | Extra files to inject, relative to the session working directory or absolute |\n| `scanImports` | `true` | Scan AGENTS.md and the other instruction files for @imports |\n| `instructionFiles` | `[\"AGENTS.md\", \"CLAUDE.md\"]` | Files to scan. They are never re-injected themselves |\n| `expandLoadedInstructions` | `true` | Also follow the imports of the instruction files the harness itself loaded, including a project AGENTS.md it brought in mid-session |\n| `maxDepth` | `3` | How many levels of nested imports to follow |\n| `maxFileBytes` | `65536` | Per-file cap in bytes; larger files are truncated |\n| `maxTotalBytes` | `131072` | Total budget; files beyond it are skipped with a note |\n| `injectOn` | all four | Which session-start scenes trigger injection |\n| `liveMode` | `off` | Optional live mode (default off). Set in the settings page: `off` = same as 0.3.1, `inject` = re-inject changed files on next interaction, `inject+wake` = wake an idle agent right away |\n| `watchDebounceMs` | `30000` | Debounce window for file-change events |\n| `minReinjectIntervalMs` | `300000` | Minimum interval between re-injections of the same file (churn throttle) |\n| `template` | `\"\"` | Custom wrapper text. `{{content}}` marks where the files go; empty uses the plain wrapper |\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-context-imports\n```\n\nIt works with no configuration: AGENTS.md and CLAUDE.md are scanned and their imports injected. To build from source instead:\n\n```sh\ngit clone https://github.com/ciskonc/dsh-context-imports.git\ncd dsh-context-imports\nnpm install\nDSH_CHECKOUT=<path-to-your-dsh-installation> npm run build\nnpm run build:client\n```\n\n## Compatibility\n\n",
+   "full_chars": 1760,
+   "sent_chars": 1760,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "icrefin/dsh-agent-prompt",
+   "chunk_id": "md_cap512-6bca30784e909bb2",
+   "heading_path": "dsh-agent-prompt > Which files it edits, and why those",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/icrefin/dsh-agent-prompt/blob/HEAD/README.md#which-files-it-edits-and-why-those",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "7c392ace00657dcd2affdc676958c91eeaaaf99e017c4682b4b8e36888f6dc96",
+   "readme_path": "README.md",
+   "quote": "## Which files it edits, and why those\n\nThe host half resolves paths with the same rules as\n[`@deepseek-ai/dsh-agent-instructions`](https://www.npmjs.com/package/@deepseek-ai/dsh-agent-instructions),\nthe package that loads these files. Its shipped defaults are\n`projectRootMarkers: ['.git']`, `instructionFileCandidates: ['AGENTS.md', 'CLAUDE.md']`\nand `dshHome: $DSH_HOME || ~/.dsh`; the `agent-instructions` row in\n`@deepseek-ai/dsh-base` sets only `maxBytes`, so no path in this deployment is\noverridden.\n\n| Node | Resolution |\n|---|---|\n| **User-global** | `$DSH_HOME/AGENTS.md`, falling back to `~/.dsh/AGENTS.md`. An empty or blank `$DSH_HOME` counts as unset, matching the loader. |\n| **A workspace** | Walk up from the registered workspace directory to the first ancestor containing `.git`; the file is `<that directory>/AGENTS.md`. With no marker anywhere the walk ends at the workspace directory itself. |\n\nThe tree shows the resolved absolute path for each node, and marks a file\n`not created` when it does not exist yet — saving creates it. A workspace whose\nproject root differs from its directory (a monorepo package, say) is shown\nagainst its repository root, not the package.\n\n**Only `AGENTS.md` is offered.** The loader also accepts `CLAUDE.md`,\n`AGENTS.local.md` and `CLAUDE.local.md` at every level of the project chain, and\nedits them too. Those are out of scope here; this panel is deliberately one file\nper scope.\n\n",
+   "full_chars": 1437,
+   "sent_chars": 1437,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "felixzhang-glitch/dsh-harness-panel",
+   "chunk_id": "md_cap512-af46d51aa82fc10b",
+   "heading_path": "dsh-harness-panel > Features",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/felixzhang-glitch/dsh-harness-panel/blob/0e73c86d633aff0523ecb8658c103e94998197d1/README.md#features",
+   "citation_status": "pinned_commit",
+   "commit_sha": "0e73c86d633aff0523ecb8658c103e94998197d1",
+   "readme_sha256": "d606e79f30f9c04c8aa4e603546ecb41f47d820ca6ddc71193bf9fbb6cec57a2",
+   "readme_path": "README.md",
+   "quote": "- Mounted hook bridges (`@deepseek-ai/dsh-hooks-claude-code` / `@deepseek-ai/dsh-hooks-codex`): each row's `configPath` file parsed into event → matcher → command views\n- A per-command switch inside each expanded group: turning one hook off flips its `type` to the sentinel the bridges skip, records the original value, and reloads the bridge row so it takes effect immediately. The bridge row itself deliberately carries no whole-row switch — the loader's live re-enable of a row is unreliable, so the page stays at the granularity the file edit serves\n- Conventional on-disk locations (`~/.claude/settings.json`, `~/.codex/hooks.json`, project-level, …) scanned read-only and clearly marked **not mounted**\n\n**AGENTS.md**\n\n- The workspace-instruction chain the current session loads, in the loader's own order: `$DSH_HOME/AGENTS.md`, `$DSH_AGENTS_HOME/AGENTS.md`, then the project root down to the session working directory, base candidates before each directory's `.local` overlays\n- Every candidate's disposition: loaded, empty, truncated, omitted by the byte budget, duplicate within its candidate group, over the per-source cap, unreadable, or missing. The same budget algorithm the loader uses decides statuses and produces an exact **content that will be injected** preview\n- The active agent preset is resolved through the session projection, the preset's `plugins` list, and the root fallback, so the displayed `maxBytes`/candidate configuration is the one in effect\n- An inline editor per file, backed by a host write route with an allowlisted candidate path, a 1 MiB content cap, and an mtime precondition; saving through `~/.dsh/AGENTS.md -> ~/.agents/AGENTS.md` preserves the symlink. Missing candidates can be created from their directory card\n\n",
+   "full_chars": 1760,
+   "sent_chars": 1760,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "savageops/dsh-rich-context",
+   "chunk_id": "md_cap512-e887c32de13183bb",
+   "heading_path": "dsh-rich-context",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/savageops/dsh-rich-context/blob/HEAD/README.md#dsh-rich-context",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "446a976cb371a07a0a2ca94a242866662d2b54178db8098d87841d9d12110ff8",
+   "readme_path": "README.md",
+   "quote": "# dsh-rich-context\n\n**Agent instruction manager for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)** — edit, refine, and route the `AGENTS.md` files your agents actually read, from a sidebar panel under the Skill Center.\n\n> 管理 AGENTS.md——agent 实际读取的指令文件：全局/工作区编辑、自定义路径、跨工具源扫描与默认切换。\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-rich-context\n```\n\nRestart the `dsh web` process. A **Context** entry appears in the sidebar (under Skill Center).\n\n## What it manages\n\nThe harness reads instruction files from two scopes (verified in `dsh-agent-instructions`):\n- **User-global**: `~/.dsh/AGENTS.md` — injected into every session\n- **Per-workspace**: `<workspace-root>/AGENTS.md` — scoped to that workspace's sessions\n\nPlus **custom paths** — click the path in the header to route to any absolute file path.\n\n## The panel\n\nTwo tabs (segmented, bleed grammar):\n\n- **Global** — edit `~/.dsh/AGENTS.md` with the monospace editor (Ctrl+S saves)\n- **Workspace** — pick a workspace from the dropdown, edit its root `AGENTS.md`\n\nThe **path field** in the header is click-to-edit: click it, type any absolute path, Enter to load that file instead. The editor follows.\n\n## Source scanning + default switching\n\nOn the Global tab, the **AGENTS.md sources** section scans 10 tool directories (`.dsh`, `.codex`, `.claude`, `.omp`, `.pi`, `.cursor`, `.aider`, `.gemini`, `.copilot`, `.continue` — plus home root) for `AGENTS.md` and `CLAUDE.md` files. Each detected file lists with its line count and a **Set as default** button — clicking it **symlinks** `~/.dsh/AGENTS.md` to that file, so the harness transparently reads whichever tool's instructions you designate as the single source of truth. Reset restores a plain file.\n\n",
+   "full_chars": 1735,
+   "sent_chars": 1735,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 20,
+  "selected": 4,
+  "selected_repos": 4,
+  "dropped_duplicates": 2,
+  "dropped_budget": 8,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1737,
+  "prompt_tokens": 2371,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-19613dcedd042e08",
+   "repo": "TURIING/dsh-glob-rules",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-9036ad4581943b4a"
+  },
+  {
+   "chunk_id": "md_cap512-e97845466d70c874",
+   "repo": "TURIING/dsh-glob-rules",
+   "reason": "duplicate_text",
+   "same_as": "md_cap512-b404e498a58e518c"
+  },
+  {
+   "chunk_id": "md_cap512-980f7809d054b426",
+   "repo": "vidgewong/dsh-omniloop",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-a676e80a18a03d3d",
+   "repo": "Charlie-Wang-03/dsh-sightline",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0181f33d1ac582d9",
+   "repo": "LINGTIAN303/dsh-agents-visualization",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-9036ad4581943b4a",
+   "repo": "rj-jiangyichen/dsh-rules",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-fc41a21dbc520e80",
+   "repo": "nmindz/stupid-comments",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e34059f4013fcc08",
+   "repo": "ciskonc/dsh-context-imports",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-60fc1436e24cba43",
+   "repo": "icrefin/dsh-agent-prompt",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1261d0166b8940a1",
+   "repo": "felixzhang-glitch/dsh-harness-panel",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] ciskonc/dsh-context-imports — dsh-context-imports > Configuration\n## Configuration\n\n| Field | Default | Description |\n|---|---|---|\n| `files` | `[]` | Extra files to inject, relative to the session working directory or absolute |\n| `scanImports` | `true` | Scan AGENTS.md and the other instruction files for @imports |\n| `instructionFiles` | `[\"AGENTS.md\", \"CLAUDE.md\"]` | Files to scan. They are never re-injected themselves |\n| `expandLoadedInstructions` | `true` | Also follow the imports of the instruction files the harness itself loaded, including a project AGENTS.md it brought in mid-session |\n| `maxDepth` | `3` | How many levels of nested imports to follow |\n| `maxFileBytes` | `65536` | Per-file cap in bytes; larger files are truncated |\n| `maxTotalBytes` | `131072` | Total budget; files beyond it are skipped with a note |\n| `injectOn` | all four | Which session-start scenes trigger injection |\n| `liveMode` | `off` | Optional live mode (default off). Set in the settings page: `off` = same as 0.3.1, `inject` = re-inject changed files on next interaction, `inject+wake` = wake an idle agent right away |\n| `watchDebounceMs` | `30000` | Debounce window for file-change events |\n| `minReinjectIntervalMs` | `300000` | Minimum interval between re-injections of the same file (churn throttle) |\n| `template` | `\"\"` | Custom wrapper text. `{{content}}` marks where the files go; empty uses the plain wrapper |\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-context-imports\n```\n\nIt works with no configuration: AGENTS.md and CLAUDE.md are scanned and their imports injected. To build from source instead:\n\n```sh\ngit clone https://github.com/ciskonc/dsh-context-imports.git\ncd dsh-context-imports\nnpm install\nDSH_CHECKOUT=<path-to-your-dsh-installation> npm run build\nnpm run build:client\n```\n\n## Compatibility\n\n\n\n[2] icrefin/dsh-agent-prompt — dsh-agent-prompt > Which files it edits, and why those\n## Which files it edits, and why those\n\nThe host half resolves paths with the same rules as\n[`@deepseek-ai/dsh-agent-instructions`](https://www.npmjs.com/package/@deepseek-ai/dsh-agent-instructions),\nthe package that loads these files. Its shipped defaults are\n`projectRootMarkers: ['.git']`, `instructionFileCandidates: ['AGENTS.md', 'CLAUDE.md']`\nand `dshHome: $DSH_HOME || ~/.dsh`; the `agent-instructions` row in\n`@deepseek-ai/dsh-base` sets only `maxBytes`, so no path in this deployment is\noverridden.\n\n| Node | Resolution |\n|---|---|\n| **User-global** | `$DSH_HOME/AGENTS.md`, falling back to `~/.dsh/AGENTS.md`. An empty or blank `$DSH_HOME` counts as unset, matching the loader. |\n| **A workspace** | Walk up from the registered workspace directory to the first ancestor containing `.git`; the file is `<that directory>/AGENTS.md`. With no marker anywhere the walk ends at the workspace directory itself. |\n\nThe tree shows the resolved absolute path for each node, and marks a file\n`not created` when it does not exist yet — saving creates it. A workspace whose\nproject root differs from its directory (a monorepo package, say) is shown\nagainst its repository root, not the package.\n\n**Only `AGENTS.md` is offered.** The loader also accepts `CLAUDE.md`,\n`AGENTS.local.md` and `CLAUDE.local.md` at every level of the project chain, and\nedits them too. Those are out of scope here; this panel is deliberately one file\nper scope.\n\n\n\n[3] felixzhang-glitch/dsh-harness-panel — dsh-harness-panel > Features\n- Mounted hook bridges (`@deepseek-ai/dsh-hooks-claude-code` / `@deepseek-ai/dsh-hooks-codex`): each row's `configPath` file parsed into event → matcher → command views\n- A per-command switch inside each expanded group: turning one hook off flips its `type` to the sentinel the bridges skip, records the original value, and reloads the bridge row so it takes effect immediately. The bridge row itself deliberately carries no whole-row switch — the loader's live re-enable of a row is unreliable, so the page stays at the granularity the file edit serves\n- Conventional on-disk locations (`~/.claude/settings.json`, `~/.codex/hooks.json`, project-level, …) scanned read-only and clearly marked **not mounted**\n\n**AGENTS.md**\n\n- The workspace-instruction chain the current session loads, in the loader's own order: `$DSH_HOME/AGENTS.md`, `$DSH_AGENTS_HOME/AGENTS.md`, then the project root down to the session working directory, base candidates before each directory's `.local` overlays\n- Every candidate's disposition: loaded, empty, truncated, omitted by the byte budget, duplicate within its candidate group, over the per-source cap, unreadable, or missing. The same budget algorithm the loader uses decides statuses and produces an exact **content that will be injected** preview\n- The active agent preset is resolved through the session projection, the preset's `plugins` list, and the root fallback, so the displayed `maxBytes`/candidate configuration is the one in effect\n- An inline editor per file, backed by a host write route with an allowlisted candidate path, a 1 MiB content cap, and an mtime precondition; saving through `~/.dsh/AGENTS.md -> ~/.agents/AGENTS.md` preserves the symlink. Missing candidates can be created from their directory card\n\n\n\n[4] savageops/dsh-rich-context — dsh-rich-context\n# dsh-rich-context\n\n**Agent instruction manager for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)** — edit, refine, and route the `AGENTS.md` files your agents actually read, from a sidebar panel under the Skill Center.\n\n> 管理 AGENTS.md——agent 实际读取的指令文件：全局/工作区编辑、自定义路径、跨工具源扫描与默认切换。\n\n## Install\n\n```sh\ndsh plugin --profile web add dsh-rich-context\n```\n\nRestart the `dsh web` process. A **Context** entry appears in the sidebar (under Skill Center).\n\n## What it manages\n\nThe harness reads instruction files from two scopes (verified in `dsh-agent-instructions`):\n- **User-global**: `~/.dsh/AGENTS.md` — injected into every session\n- **Per-workspace**: `<workspace-root>/AGENTS.md` — scoped to that workspace's sessions\n\nPlus **custom paths** — click the path in the header to route to any absolute file path.\n\n## The panel\n\nTwo tabs (segmented, bleed grammar):\n\n- **Global** — edit `~/.dsh/AGENTS.md` with the monospace editor (Ctrl+S saves)\n- **Workspace** — pick a workspace from the dropdown, edit its root `AGENTS.md`\n\nThe **path field** in the header is click-to-edit: click it, type any absolute path, Enter to load that file instead. The editor follows.\n\n## Source scanning + default switching\n\nOn the Global tab, the **AGENTS.md sources** section scans 10 tool directories (`.dsh`, `.codex`, `.claude`, `.omp`, `.pi`, `.cursor`, `.aider`, `.gemini`, `.copilot`, `.continue` — plus home root) for `AGENTS.md` and `CLAUDE.md` files. Each detected file lists with its line count and a **Set as default** button — clicking it **symlinks** `~/.dsh/AGENTS.md` to that file, so the harness transparently reads whichever tool's instructions you designate as the single source of truth. Reset restores a plain file.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want the files listed through `@` references in AGENTS.md and CLAUDE.md pulled in automatically, followed three levels deep, with a 65536-byte cap per file.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2371
+ },
+ "generation": {
+  "text": "The `dsh-context-imports` plugin automatically scans `AGENTS.md` and `CLAUDE.md` for `@imports` and follows nested imports up to three levels deep, with a per-file byte cap of 65536: [1]\n\n- **Automatic import scanning**: Enabled by default via the `scanImports` setting, which scans `AGENTS.md` and other instruction files for `@imports` [1].\n- **Depth limit**: The `maxDepth` setting controls how many levels of nested imports to follow; its default value is 3 [1].\n- **Per-file size cap**: The `maxFileBytes` setting sets a per-file cap in bytes; its default value is 65536, and files exceeding this are truncated [1].\n\nThe `dsh-agent-prompt` plugin does not handle `@` reference imports or nested import resolution; it only resolves paths for `AGENTS.md` and `CLAUDE.md` files based on workspace or user-global rules [2]. The `dsh-harness-panel` and `dsh-rich-context` plugins manage instruction file content and sources but do not perform automatic import scanning or nested import following [3][4].",
+  "raw_text": "The `dsh-context-imports` plugin automatically scans `AGENTS.md` and `CLAUDE.md` for `@imports` and follows nested imports up to three levels deep, with a per-file byte cap of 65536: [1]\n\n- **Automatic import scanning**: Enabled by default via the `scanImports` setting, which scans `AGENTS.md` and other instruction files for `@imports` [1].\n- **Depth limit**: The `maxDepth` setting controls how many levels of nested imports to follow; its default value is 3 [1].\n- **Per-file size cap**: The `maxFileBytes` setting sets a per-file cap in bytes; its default value is 65536, and files exceeding this are truncated [1].\n\nThe `dsh-agent-prompt` plugin does not handle `@` reference imports or nested import resolution; it only resolves paths for `AGENTS.md` and `CLAUDE.md` files based on workspace or user-global rules [2]. The `dsh-harness-panel` and `dsh-rich-context` plugins manage instruction file content and sources but do not perform automatic import scanning or nested import following [3][4].",
+  "thinking": "",
+  "prompt_tokens": 2371,
+  "completion_tokens": 256,
+  "ttft_ms": 1029.65,
+  "generation_ms": 22733.65,
+  "decode_ms": 21704.0,
+  "tokens_per_sec": 11.8,
+  "tokens_per_sec_incl_prefill": 11.26,
+  "finish_reason": "stop"
+ },
+ "answer": "The `dsh-context-imports` plugin automatically scans `AGENTS.md` and `CLAUDE.md` for `@imports` and follows nested imports up to three levels deep, with a per-file byte cap of 65536: [1]\n\n- **Automatic import scanning**: Enabled by default via the `scanImports` setting, which scans `AGENTS.md` and other instruction files for `@imports` [1].\n- **Depth limit**: The `maxDepth` setting controls how many levels of nested imports to follow; its default value is 3 [1].\n- **Per-file size cap**: The `maxFileBytes` setting sets a per-file cap in bytes; its default value is 65536, and files exceeding this are truncated [1].\n\nThe `dsh-agent-prompt` plugin does not handle `@` reference imports or nested import resolution; it only resolves paths for `AGENTS.md` and `CLAUDE.md` files based on workspace or user-global rules [2]. The `dsh-harness-panel` and `dsh-rich-context` plugins manage instruction file content and sources but do not perform automatic import scanning or nested import following [3][4].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "ciskonc/dsh-context-imports",
+   "chunk_id": "md_cap512-6878217af9c1bdec",
+   "heading_path": "dsh-context-imports > Configuration",
+   "url": "https://github.com/ciskonc/dsh-context-imports/blob/30aee94dc01262d309231246717abefb30d7af7a/README.md#configuration",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "icrefin/dsh-agent-prompt",
+   "chunk_id": "md_cap512-6bca30784e909bb2",
+   "heading_path": "dsh-agent-prompt > Which files it edits, and why those",
+   "url": "https://github.com/icrefin/dsh-agent-prompt/blob/HEAD/README.md#which-files-it-edits-and-why-those",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "felixzhang-glitch/dsh-harness-panel",
+   "chunk_id": "md_cap512-af46d51aa82fc10b",
+   "heading_path": "dsh-harness-panel > Features",
+   "url": "https://github.com/felixzhang-glitch/dsh-harness-panel/blob/0e73c86d633aff0523ecb8658c103e94998197d1/README.md#features",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "savageops/dsh-rich-context",
+   "chunk_id": "md_cap512-e887c32de13183bb",
+   "heading_path": "dsh-rich-context",
+   "url": "https://github.com/savageops/dsh-rich-context/blob/HEAD/README.md#dsh-rich-context",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "ciskonc/dsh-context-imports",
+    "chunk_id": "md_cap512-6878217af9c1bdec",
+    "heading_path": "dsh-context-imports > Configuration",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/ciskonc/dsh-context-imports/blob/30aee94dc01262d309231246717abefb30d7af7a/README.md#configuration"
+   },
+   {
+    "number": 2,
+    "repo": "icrefin/dsh-agent-prompt",
+    "chunk_id": "md_cap512-6bca30784e909bb2",
+    "heading_path": "dsh-agent-prompt > Which files it edits, and why those",
+    "citation_status": "head_only",
+    "url": "https://github.com/icrefin/dsh-agent-prompt/blob/HEAD/README.md#which-files-it-edits-and-why-those"
+   },
+   {
+    "number": 3,
+    "repo": "felixzhang-glitch/dsh-harness-panel",
+    "chunk_id": "md_cap512-af46d51aa82fc10b",
+    "heading_path": "dsh-harness-panel > Features",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/felixzhang-glitch/dsh-harness-panel/blob/0e73c86d633aff0523ecb8658c103e94998197d1/README.md#features"
+   },
+   {
+    "number": 4,
+    "repo": "savageops/dsh-rich-context",
+    "chunk_id": "md_cap512-e887c32de13183bb",
+    "heading_path": "dsh-rich-context",
+    "citation_status": "head_only",
+    "url": "https://github.com/savageops/dsh-rich-context/blob/HEAD/README.md#dsh-rich-context"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [],
+  "uncited_claims": [
+   "**Depth limit**: The `maxDepth` setting controls how many levels of nested imports to follow;",
+   "**Per-file size cap**: The `maxFileBytes` setting sets a per-file cap in bytes;",
+   "The `dsh-agent-prompt` plugin does not handle `@` reference imports or nested import resolution;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 7,
+  "n_sentences": 9,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 93.076,
+  "evidence_ms": 52.58,
+  "generation_ms": 22733.65,
+  "ttft_ms": 1029.65,
+  "end_to_end_ms": 22879.3,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:56:08Z",
+   "generation_ms": 22738.47,
+   "finish_reason": "stop",
+   "completion_tokens": 256
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:56:08Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:56:08Z"
+ }
+}

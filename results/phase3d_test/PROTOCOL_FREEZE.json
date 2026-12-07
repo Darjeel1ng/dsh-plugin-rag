@@ -1,0 +1,86 @@
+{
+  "freeze_version": "phase3d-freeze/v1",
+  "frozen_at": "2026-12-06T06:21:39Z",
+  "status": "FROZEN_BEFORE_TEST_RETRIEVAL",
+  "split": "test",
+  "queries": 164,
+  "declared_before_retrieval": true,
+  "prior_test_use": "Phase 2 reported BM25 on this same test split (R@10 0.865 / MRR 0.796 / nDCG@10 0.787). Phase 3D is the first three-system comparison on a unified re-judged test qrels; test is still never used for tuning.",
+  "artifacts": [
+    {
+      "path": "reports/PHASE3D_PROTOCOL.md",
+      "bytes": 18081,
+      "sha256": "117f5f353b7b0283d705d42001960b136ed25df95b5b2680f86c878d71b16dea"
+    },
+    {
+      "path": "configs/phase3d_test.json",
+      "bytes": 17117,
+      "sha256": "6dbcb38e4bbdf7c85ff015d91150b8a701ae0a3ee6f158e73a7b2f2137f45a01"
+    }
+  ],
+  "inputs": [
+    {
+      "key": "qrels_input",
+      "path": "data/eval_reviewed/v2/eval_test.jsonl",
+      "exists": true,
+      "sha256": "b7243585c7c88299ac50aee25b55e7c135014520518099cda14c5ea10fb31152"
+    },
+    {
+      "key": "corpus",
+      "path": "data/processed/tier_a_corpus.jsonl",
+      "exists": true,
+      "sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c"
+    },
+    {
+      "key": "chunk_file",
+      "path": "data/chunks/md_cap512.jsonl.gz",
+      "exists": true,
+      "sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd"
+    },
+    {
+      "key": "content_store",
+      "path": "data/index/content.sqlite",
+      "exists": true,
+      "sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188"
+    },
+    {
+      "key": "hybrid_config",
+      "path": "configs/hybrid_experiments.json",
+      "exists": true,
+      "sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6"
+    },
+    {
+      "key": "hybrid_selection",
+      "path": "results/phase3b/HYBRID_SELECTION.json",
+      "exists": true,
+      "sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea"
+    }
+  ],
+  "input_hash_mismatches": [],
+  "retrieval_artifacts_before_freeze": [
+    {
+      "path": "results/phase3d_test/rankings",
+      "exists_with_content": false
+    },
+    {
+      "path": "results/phase3d_test/pool",
+      "exists_with_content": false
+    },
+    {
+      "path": "data/phase3d_test/out",
+      "exists_with_content": false
+    },
+    {
+      "path": "data/eval_reviewed/v4_test",
+      "exists_with_content": false
+    }
+  ],
+  "checks": {
+    "protocol_and_config_present": true,
+    "input_hashes_match_declared": true,
+    "no_retrieval_artifacts_yet": true,
+    "test_rankings_not_seen": true
+  },
+  "note": "Written before the first test retrieval. The only pre-existing test result is Phase 2's BM25 summary, disclosed in the protocol.",
+  "all_checks_pass": true
+}

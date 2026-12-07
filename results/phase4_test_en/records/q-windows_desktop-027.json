@@ -1,0 +1,518 @@
+{
+ "question_id": "q-windows_desktop-027",
+ "task_type": null,
+ "subtype": null,
+ "question": "What does the Cost Tracker plugin actually put on screen - only a total for the chat, or also my real DeepSeek balance and the price of each reply?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 94.267,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.826,
+    "encode_ms": 0.0,
+    "search_ms": 10.082
+   },
+   "dense": {
+    "retrieve_ms": 81.607,
+    "encode_ms": 60.377,
+    "search_ms": 21.546
+   },
+   "fusion_ms": 0.354,
+   "evidence_ms": 0.204,
+   "total_ms": 94.185
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "rayadesune/DeepSeek-Harness-chat-billing",
+    "rrf_score": 0.158862876254,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-34e1efd4af49b6f7",
+     "md_cap512-36ae93da5d4196ab"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "AGImentu/dsh-cost-stats",
+    "rrf_score": 0.15625,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b3acbde1f3cfc176",
+     "md_cap512-5418a89398ebff89"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "divineeagleblackhand/dsh-cost-receipt",
+    "rrf_score": 0.147857889237,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c4f402bdbc4f86a9"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "spoon-man569/dsh-token-price",
+    "rrf_score": 0.14224137931,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-caf734f729330487"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "octisfall/dsh-account-balance",
+    "rrf_score": 0.11801242236,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0e77948a4b7e7b75",
+     "md_cap512-bfcb10fde70a3267",
+     "md_cap512-d118c020bbcbc95e"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "NeutronStar714/dsh-budget-watcher",
+    "rrf_score": 0.104609929078,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-38ce516ff5d5d3f3",
+     "md_cap512-7a96afa141f50b80",
+     "md_cap512-c13c336e91b691d8"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "JackGuo0310/dsh-cost",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-872f1e1866bad006",
+     "md_cap512-0f5c710900c7363c"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "OkliaoliO/dsh-token-counter",
+    "rrf_score": 0.090995561192,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8ce7a54474c875b6",
+     "md_cap512-485934840f3e5145"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "dexwebcode/dsh-plugin-cost-tracker",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-eb875e9be62e2f64",
+     "md_cap512-21eb4d80a5150df1"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Physicolor/dsh-widgets",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-307c58154845cdf2"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "rayadesune/DeepSeek-Harness-chat-billing",
+   "chunk_id": "md_cap512-34e1efd4af49b6f7",
+   "heading_path": "DeepSeek Harness billing plugin",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/rayadesune/DeepSeek-Harness-chat-billing/blob/HEAD/README.md#deepseek-harness-billing-plugin",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "15d72dd2010f6b10f19f0511de7a1dde01df91782f11c4e1ccb300d33e871fb3",
+   "readme_path": "README.md",
+   "quote": "# DeepSeek Harness billing plugin\n\nEnglish | [中文](README.zh.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that shows your **DeepSeek account balance** and **today's total spend across all sessions** directly in the web session header, and **this conversation's own billed spend** on a pill under the composer; each completed turn also shows its **turn cost** as a static amount at the end of the message actions row, and the detail panel ends with a **today session-spend ranking**.\n\n> The balance is the real `GET /user/balance` figure; the session, turn, and today spends price each message's billed tokens at the official peak/off-peak rates and are estimates, not billing promises.\n\n## What it shows\n\n",
+   "full_chars": 741,
+   "sent_chars": 741,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "AGImentu/dsh-cost-stats",
+   "chunk_id": "md_cap512-b3acbde1f3cfc176",
+   "heading_path": "dsh-cost-stats > English (overview)",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/AGImentu/dsh-cost-stats/blob/31d0c47dec555cde3e1c79a4119133c6e006fb69/README.md#english-overview",
+   "citation_status": "pinned_commit",
+   "commit_sha": "31d0c47dec555cde3e1c79a4119133c6e006fb69",
+   "readme_sha256": "1b445ded51ae54b78dc39db534bebf62450f42a368c22e1986279d1cb890b614",
+   "readme_path": "README.md",
+   "quote": "## English (overview)\n\n`dsh-cost-stats` is a DeepSeek Harness Web plugin that shows the **cost of each assistant turn** next to\nthe native turn-usage pill, using the provider-reported token buckets (exact) and the official published\nDeepSeek price tables in both CNY and USD. Clicking the chip opens an itemized panel (billed model,\npeak/off-peak window, cache-hit ratio, uncached / cached input and output lines, turn total, session total\nover the loaded turns) — see the screenshots above. A **Cost stats** settings page lists every billed item\nof every stored session, per reply and per context compaction, with day/month pickers and 15-row pages.\n\nIt renders **nothing** when an item cannot be priced and needs no core change: it\nregisters into the documented `conversation.chat.assistant-actions` and `settings.section` slots, depends\nonly on the frozen platform modules, and reads the durable session logs from its own host route\n(`GET /cost-stats/usage`, same origin, no external network). Both entries sit behind an error boundary, so\na plugin failure can only remove the plugin's own UI, never the official controls beside it.\n\nThe settings page also shows the **account balance** (`GET /user/balance`) and, since 0.9.0, lets the reader\n**pick which API key to query**: a dropdown lists the credential NAMES this harness knows\n(`DEEPSEEK_API_KEY`, a relay's key, …) plus a \"paste a key\" entry, and **Check key balance** asks DeepSeek\nwith the picked one. A name is all the page ever holds — the host resolves the value through DSH's own\ncredential service and its `describe` member (which never returns a value); a pasted key travels in a POST\nbody, lives in the page's memory only, and is written to DSH's credential store solely when the reader ticks\nthe box that says so. Both credential routes answer loopback callers only, and no key value reaches a\nresponse, a log line or a URL.\n\nVerified against the account balance: three reconciliation windows on 2026-09-11 matched to within one cent\n(0.25 vs 0.249, 0.78 vs 0.77, and 0.200 vs 0.200), with context compactions folded in from 0.6.0 on.\n\n",
+   "full_chars": 2106,
+   "sent_chars": 2106,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "divineeagleblackhand/dsh-cost-receipt",
+   "chunk_id": "md_cap512-c4f402bdbc4f86a9",
+   "heading_path": "dsh-cost-receipt",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/divineeagleblackhand/dsh-cost-receipt/blob/ad7cc6492e51c8f1a0f5b6f5e40870602dc82c70/README.md#dsh-cost-receipt",
+   "citation_status": "pinned_commit",
+   "commit_sha": "ad7cc6492e51c8f1a0f5b6f5e40870602dc82c70",
+   "readme_sha256": "6161f554b55b70d6ce4b9ab0979d591b5980dd84fe5cb52c3001ab82b47136bd",
+   "readme_path": "README.md",
+   "quote": "# dsh-cost-receipt\n\nEnglish | [中文](README.zh.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (dsh) plugin that adds one line under every reply telling you what that exchange cost, plus the account balance. Hover for a pie chart of the cost breakdown, drawn by cost share.\n\n```\nThis exchange ¥0.165824    Account balance ¥6.2164    Bonus balance ¥1.5366\n```\n\n## What it does\n\n- **Priced per exchange**: one line under every reply, showing what the exchange you just had cost. Historical turns carry their own numbers too, priced at the rate of their own time window, so opening an old session still computes.\n- **The balance is two numbers**: `account balance` counts top-up funds only, `bonus balance` gets its own line, and only their sum is the wallet total. The second line disappears when there is no bonus. Balances appear only on the newest turn of a conversation, because showing historical balances would be meaningless.\n- **Hover for the breakdown**: the current exchange and the whole conversation are drawn as **two rings side by side, by cost share, not by token share**. Cached tokens are usually ~99% of the token count but under 40% of the cost; a token-based chart collapses into an invisible sliver.\n- **When a price cannot be computed it says why**, never silently: the badge reads `unpriced model xxx`, `mixed models (a + b)`, `usage without a model`. Applying another model's unit price would be off by several times and invisible.\n- **The timestamp on the badge means \"unchanged\", not \"just read\"**: the host caches account queries, so that `HH:MM:SS` is **when the balance last changed** — a still timestamp means the number has not moved. Hovering also shows the last query time, so comparing the two tells you whether the reading is stale or the balance genuinely did not change.\n\n",
+   "full_chars": 1832,
+   "sent_chars": 1832,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "spoon-man569/dsh-token-price",
+   "chunk_id": "md_cap512-caf734f729330487",
+   "heading_path": "dsh-token-price",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/spoon-man569/dsh-token-price/blob/HEAD/README.md#dsh-token-price",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "4ed890df1311bac511d5042cf70797a16dc54434760bcb67dc2acc0c2ba282f7",
+   "readme_path": "README.md",
+   "quote": "# dsh-token-price\n\n**English** | [汉语](./README.zh-CN.md)\n\nAccurate token-cost and account-balance readouts for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) Web chat UI.\n\n## What it shows\n\n- **Per-message cost**: the cost for completed request steps in that turn, shown as `¥...` after each assistant reply's statistics line on hover.\n- **Session total**: the sum of every reported request step, including a cancelled request that emitted usage but no final assistant message.\n- **Estimated CNY**: a market-rate USD/CNY conversion shown as `¥...`. USD is not rendered in the UI. This is not an account debit or official per-request CNY charge.\n- **Account balance**: the official `GET /user/balance` result. The plugin prefers the returned CNY balance and otherwise preserves the API's returned currency.\n\nUSD remains the internal accounting value. An unknown provider/model route is shown as **未定价**, never as a zero-cost amount.\n\n## Install\n\nOne command (requires pnpm):\n\n```sh\ndsh plugin --profile web add dsh-token-price\n```\n\nThe package declares `dsh.bundle` and `dsh.client`, so this activates both the host service and browser readouts.\n\n## Configuration\n\n```yaml\n- id: token-price\n  name: dsh-token-price\n  config:\n    balanceBaseURL: https://api.deepseek.com\n    balanceApiKeyEnv: DEEPSEEK_API_KEY\n    balanceRefreshIntervalMs: 60000\n    referenceRateRefreshIntervalMs: 3600000\n    requestTimeoutMs: 5000\n```\n\n`balanceApiKeyEnv` names the credential holding the DeepSeek API key used for the balance request. The key remains on the host. A failed refresh keeps the last balance sample.\n\n",
+   "full_chars": 1622,
+   "sent_chars": 1622,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "JackGuo0310/dsh-cost",
+   "chunk_id": "md_cap512-872f1e1866bad006",
+   "heading_path": "dsh-cost > What it shows",
+   "repo_rank": 7,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/JackGuo0310/dsh-cost/blob/HEAD/README.md#what-it-shows",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "cd24232652a05fcd64661fe9352b1bcaf8f16ff42ab6c402ecde8d98a4a69d28",
+   "readme_path": "README.md",
+   "quote": "## What it shows\n\nThe cost pill sits under each reply, directly above DSH's own token/time pills.\n\n- `本轮 ¥x` — this turn's cost. A `≈` prefix means the figure is an estimate: the\n  model is not in the price list, or the turn was served by more than one model.\n- `累计 ¥y` — the running total for the session.\n- `缓存 z%` — share of prompt tokens served from cache.\n\nClick it for the breakdown: turn total, model, billing window (peak / off-peak),\neach bucket's `tokens × rate`, the session total, `已计价 n/m 轮`, and the price\nlist version.\n\nA turn is shown as `未计价` rather than guessed when no registered price list owns\nthe provider.\n\n",
+   "full_chars": 630,
+   "sent_chars": 630,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 19,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 19,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1719,
+  "prompt_tokens": 2362,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-0e77948a4b7e7b75",
+   "repo": "octisfall/dsh-account-balance",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-38ce516ff5d5d3f3",
+   "repo": "NeutronStar714/dsh-budget-watcher",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8ce7a54474c875b6",
+   "repo": "OkliaoliO/dsh-token-counter",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-eb875e9be62e2f64",
+   "repo": "dexwebcode/dsh-plugin-cost-tracker",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-307c58154845cdf2",
+   "repo": "Physicolor/dsh-widgets",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-36ae93da5d4196ab",
+   "repo": "rayadesune/DeepSeek-Harness-chat-billing",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-5418a89398ebff89",
+   "repo": "AGImentu/dsh-cost-stats",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] rayadesune/DeepSeek-Harness-chat-billing — DeepSeek Harness billing plugin\n# DeepSeek Harness billing plugin\n\nEnglish | [中文](README.zh.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that shows your **DeepSeek account balance** and **today's total spend across all sessions** directly in the web session header, and **this conversation's own billed spend** on a pill under the composer; each completed turn also shows its **turn cost** as a static amount at the end of the message actions row, and the detail panel ends with a **today session-spend ranking**.\n\n> The balance is the real `GET /user/balance` figure; the session, turn, and today spends price each message's billed tokens at the official peak/off-peak rates and are estimates, not billing promises.\n\n## What it shows\n\n\n\n[2] AGImentu/dsh-cost-stats — dsh-cost-stats > English (overview)\n## English (overview)\n\n`dsh-cost-stats` is a DeepSeek Harness Web plugin that shows the **cost of each assistant turn** next to\nthe native turn-usage pill, using the provider-reported token buckets (exact) and the official published\nDeepSeek price tables in both CNY and USD. Clicking the chip opens an itemized panel (billed model,\npeak/off-peak window, cache-hit ratio, uncached / cached input and output lines, turn total, session total\nover the loaded turns) — see the screenshots above. A **Cost stats** settings page lists every billed item\nof every stored session, per reply and per context compaction, with day/month pickers and 15-row pages.\n\nIt renders **nothing** when an item cannot be priced and needs no core change: it\nregisters into the documented `conversation.chat.assistant-actions` and `settings.section` slots, depends\nonly on the frozen platform modules, and reads the durable session logs from its own host route\n(`GET /cost-stats/usage`, same origin, no external network). Both entries sit behind an error boundary, so\na plugin failure can only remove the plugin's own UI, never the official controls beside it.\n\nThe settings page also shows the **account balance** (`GET /user/balance`) and, since 0.9.0, lets the reader\n**pick which API key to query**: a dropdown lists the credential NAMES this harness knows\n(`DEEPSEEK_API_KEY`, a relay's key, …) plus a \"paste a key\" entry, and **Check key balance** asks DeepSeek\nwith the picked one. A name is all the page ever holds — the host resolves the value through DSH's own\ncredential service and its `describe` member (which never returns a value); a pasted key travels in a POST\nbody, lives in the page's memory only, and is written to DSH's credential store solely when the reader ticks\nthe box that says so. Both credential routes answer loopback callers only, and no key value reaches a\nresponse, a log line or a URL.\n\nVerified against the account balance: three reconciliation windows on 2026-09-11 matched to within one cent\n(0.25 vs 0.249, 0.78 vs 0.77, and 0.200 vs 0.200), with context compactions folded in from 0.6.0 on.\n\n\n\n[3] divineeagleblackhand/dsh-cost-receipt — dsh-cost-receipt\n# dsh-cost-receipt\n\nEnglish | [中文](README.zh.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (dsh) plugin that adds one line under every reply telling you what that exchange cost, plus the account balance. Hover for a pie chart of the cost breakdown, drawn by cost share.\n\n```\nThis exchange ¥0.165824    Account balance ¥6.2164    Bonus balance ¥1.5366\n```\n\n## What it does\n\n- **Priced per exchange**: one line under every reply, showing what the exchange you just had cost. Historical turns carry their own numbers too, priced at the rate of their own time window, so opening an old session still computes.\n- **The balance is two numbers**: `account balance` counts top-up funds only, `bonus balance` gets its own line, and only their sum is the wallet total. The second line disappears when there is no bonus. Balances appear only on the newest turn of a conversation, because showing historical balances would be meaningless.\n- **Hover for the breakdown**: the current exchange and the whole conversation are drawn as **two rings side by side, by cost share, not by token share**. Cached tokens are usually ~99% of the token count but under 40% of the cost; a token-based chart collapses into an invisible sliver.\n- **When a price cannot be computed it says why**, never silently: the badge reads `unpriced model xxx`, `mixed models (a + b)`, `usage without a model`. Applying another model's unit price would be off by several times and invisible.\n- **The timestamp on the badge means \"unchanged\", not \"just read\"**: the host caches account queries, so that `HH:MM:SS` is **when the balance last changed** — a still timestamp means the number has not moved. Hovering also shows the last query time, so comparing the two tells you whether the reading is stale or the balance genuinely did not change.\n\n\n\n[4] spoon-man569/dsh-token-price — dsh-token-price\n# dsh-token-price\n\n**English** | [汉语](./README.zh-CN.md)\n\nAccurate token-cost and account-balance readouts for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) Web chat UI.\n\n## What it shows\n\n- **Per-message cost**: the cost for completed request steps in that turn, shown as `¥...` after each assistant reply's statistics line on hover.\n- **Session total**: the sum of every reported request step, including a cancelled request that emitted usage but no final assistant message.\n- **Estimated CNY**: a market-rate USD/CNY conversion shown as `¥...`. USD is not rendered in the UI. This is not an account debit or official per-request CNY charge.\n- **Account balance**: the official `GET /user/balance` result. The plugin prefers the returned CNY balance and otherwise preserves the API's returned currency.\n\nUSD remains the internal accounting value. An unknown provider/model route is shown as **未定价**, never as a zero-cost amount.\n\n## Install\n\nOne command (requires pnpm):\n\n```sh\ndsh plugin --profile web add dsh-token-price\n```\n\nThe package declares `dsh.bundle` and `dsh.client`, so this activates both the host service and browser readouts.\n\n## Configuration\n\n```yaml\n- id: token-price\n  name: dsh-token-price\n  config:\n    balanceBaseURL: https://api.deepseek.com\n    balanceApiKeyEnv: DEEPSEEK_API_KEY\n    balanceRefreshIntervalMs: 60000\n    referenceRateRefreshIntervalMs: 3600000\n    requestTimeoutMs: 5000\n```\n\n`balanceApiKeyEnv` names the credential holding the DeepSeek API key used for the balance request. The key remains on the host. A failed refresh keeps the last balance sample.\n\n\n\n[5] JackGuo0310/dsh-cost — dsh-cost > What it shows\n## What it shows\n\nThe cost pill sits under each reply, directly above DSH's own token/time pills.\n\n- `本轮 ¥x` — this turn's cost. A `≈` prefix means the figure is an estimate: the\n  model is not in the price list, or the turn was served by more than one model.\n- `累计 ¥y` — the running total for the session.\n- `缓存 z%` — share of prompt tokens served from cache.\n\nClick it for the breakdown: turn total, model, billing window (peak / off-peak),\neach bucket's `tokens × rate`, the session total, `已计价 n/m 轮`, and the price\nlist version.\n\nA turn is shown as `未计价` rather than guessed when no registered price list owns\nthe provider.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What does the Cost Tracker plugin actually put on screen - only a total for the chat, or also my real DeepSeek balance and the price of each reply?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2362
+ },
+ "generation": {
+  "text": "The \"Cost Tracker\" plugin name does not appear in the provided passages; the available plugins are `rayadesune/DeepSeek-Harness-chat-billing`, `AGImentu/dsh-cost-stats`, `divineeagleblackhand/dsh-cost-receipt`, `spoon-man569/dsh-token-price`, and `JackGuo0310/dsh-cost`. Assuming you are asking about these cost-related plugins, here is what they display:\n\n*   **`rayadesune/DeepSeek-Harness-chat-billing`**: Shows the **real account balance** (`GET /user/balance`), **today's total spend** across all sessions, **this conversation's billed spend** on a pill under the composer, **turn cost** as a static amount at the end of the message actions row, and a **today session-spend ranking** in the detail panel [1].\n*   **`AGImentu/dsh-cost-stats`**: Shows the **cost of each assistant turn** next to the native turn-usage pill using provider-reported token buckets and official DeepSeek price tables in CNY and USD. It also displays the **account balance** (`GET /user/balance`) and allows picking which API key to query [2].\n*   **`divineeagleblackhand/dsh-cost-receipt`**: Adds one line",
+  "raw_text": "The \"Cost Tracker\" plugin name does not appear in the provided passages; the available plugins are `rayadesune/DeepSeek-Harness-chat-billing`, `AGImentu/dsh-cost-stats`, `divineeagleblackhand/dsh-cost-receipt`, `spoon-man569/dsh-token-price`, and `JackGuo0310/dsh-cost`. Assuming you are asking about these cost-related plugins, here is what they display:\n\n*   **`rayadesune/DeepSeek-Harness-chat-billing`**: Shows the **real account balance** (`GET /user/balance`), **today's total spend** across all sessions, **this conversation's billed spend** on a pill under the composer, **turn cost** as a static amount at the end of the message actions row, and a **today session-spend ranking** in the detail panel [1].\n*   **`AGImentu/dsh-cost-stats`**: Shows the **cost of each assistant turn** next to the native turn-usage pill using provider-reported token buckets and official DeepSeek price tables in CNY and USD. It also displays the **account balance** (`GET /user/balance`) and allows picking which API key to query [2].\n*   **`divineeagleblackhand/dsh-cost-receipt`**: Adds one line",
+  "thinking": "",
+  "prompt_tokens": 2362,
+  "completion_tokens": 280,
+  "ttft_ms": 884.76,
+  "generation_ms": 17202.51,
+  "decode_ms": 16317.75,
+  "tokens_per_sec": 17.16,
+  "tokens_per_sec_incl_prefill": 16.28,
+  "finish_reason": "length"
+ },
+ "answer": "The \"Cost Tracker\" plugin name does not appear in the provided passages; the available plugins are `rayadesune/DeepSeek-Harness-chat-billing`, `AGImentu/dsh-cost-stats`, `divineeagleblackhand/dsh-cost-receipt`, `spoon-man569/dsh-token-price`, and `JackGuo0310/dsh-cost`. Assuming you are asking about these cost-related plugins, here is what they display:\n\n*   **`rayadesune/DeepSeek-Harness-chat-billing`**: Shows the **real account balance** (`GET /user/balance`), **today's total spend** across all sessions, **this conversation's billed spend** on a pill under the composer, **turn cost** as a static amount at the end of the message actions row, and a **today session-spend ranking** in the detail panel [1].\n*   **`AGImentu/dsh-cost-stats`**: Shows the **cost of each assistant turn** next to the native turn-usage pill using provider-reported token buckets and official DeepSeek price tables in CNY and USD. It also displays the **account balance** (`GET /user/balance`) and allows picking which API key to query [2].\n*   **`divineeagleblackhand/dsh-cost-receipt`**: Adds one line",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "rayadesune/DeepSeek-Harness-chat-billing",
+   "chunk_id": "md_cap512-34e1efd4af49b6f7",
+   "heading_path": "DeepSeek Harness billing plugin",
+   "url": "https://github.com/rayadesune/DeepSeek-Harness-chat-billing/blob/HEAD/README.md#deepseek-harness-billing-plugin",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "AGImentu/dsh-cost-stats",
+   "chunk_id": "md_cap512-b3acbde1f3cfc176",
+   "heading_path": "dsh-cost-stats > English (overview)",
+   "url": "https://github.com/AGImentu/dsh-cost-stats/blob/31d0c47dec555cde3e1c79a4119133c6e006fb69/README.md#english-overview",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "divineeagleblackhand/dsh-cost-receipt",
+   "chunk_id": "md_cap512-c4f402bdbc4f86a9",
+   "heading_path": "dsh-cost-receipt",
+   "url": "https://github.com/divineeagleblackhand/dsh-cost-receipt/blob/ad7cc6492e51c8f1a0f5b6f5e40870602dc82c70/README.md#dsh-cost-receipt",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "spoon-man569/dsh-token-price",
+   "chunk_id": "md_cap512-caf734f729330487",
+   "heading_path": "dsh-token-price",
+   "url": "https://github.com/spoon-man569/dsh-token-price/blob/HEAD/README.md#dsh-token-price",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "JackGuo0310/dsh-cost",
+   "chunk_id": "md_cap512-872f1e1866bad006",
+   "heading_path": "dsh-cost > What it shows",
+   "url": "https://github.com/JackGuo0310/dsh-cost/blob/HEAD/README.md#what-it-shows",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "rayadesune/DeepSeek-Harness-chat-billing",
+    "chunk_id": "md_cap512-34e1efd4af49b6f7",
+    "heading_path": "DeepSeek Harness billing plugin",
+    "citation_status": "head_only",
+    "url": "https://github.com/rayadesune/DeepSeek-Harness-chat-billing/blob/HEAD/README.md#deepseek-harness-billing-plugin"
+   },
+   {
+    "number": 2,
+    "repo": "AGImentu/dsh-cost-stats",
+    "chunk_id": "md_cap512-b3acbde1f3cfc176",
+    "heading_path": "dsh-cost-stats > English (overview)",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/AGImentu/dsh-cost-stats/blob/31d0c47dec555cde3e1c79a4119133c6e006fb69/README.md#english-overview"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The \"Cost Tracker\" plugin name does not appear in the provided passages;",
+   "the available plugins are `rayadesune/DeepSeek-Harness-chat-billing`, `AGImentu/dsh-cost-stats`, `divineeagleblackhand/dsh-cost-receipt`, `spoon-man569/dsh-token-price`, and `JackGuo0310/dsh-cost`.",
+   "Assuming you are asking about these cost-related plugins, here is what they display:",
+   "**`AGImentu/dsh-cost-stats`**: Shows the **cost of each assistant turn** next to the native turn-usage pill using provider-reported token buckets and official DeepSeek price tables in CNY and USD.",
+   "**`divineeagleblackhand/dsh-cost-receipt`**: Adds one line"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 7,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 94.267,
+  "evidence_ms": 60.73,
+  "generation_ms": 17202.51,
+  "ttft_ms": 884.76,
+  "end_to_end_ms": 17357.51,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:06:46Z",
+   "generation_ms": 17208.2,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:06:46Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:06:46Z"
+ }
+}

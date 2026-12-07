@@ -1,0 +1,143 @@
+{
+  "recompute_version": "phase3d-recompute/v1",
+  "queries": 164,
+  "depth_rules": {
+    "plugin_discovery": 10,
+    "documentation_qa": 5
+  },
+  "recomputed": {
+    "bm25": {
+      "ndcg": 0.7302,
+      "recall": 0.7709,
+      "mrr": 0.7847
+    },
+    "dense": {
+      "ndcg": 0.5757,
+      "recall": 0.6626,
+      "mrr": 0.5845
+    },
+    "hybrid": {
+      "ndcg": 0.7543,
+      "recall": 0.8076,
+      "mrr": 0.8026
+    }
+  },
+  "recomputed_bootstrap_hybrid_minus_bm25": {
+    "ndcg": {
+      "delta": 0.0242,
+      "ci95_low": 0.0017,
+      "ci95_high": 0.0467,
+      "n_queries": 164
+    },
+    "recall": {
+      "delta": 0.0367,
+      "ci95_low": 0.0081,
+      "ci95_high": 0.0666,
+      "n_queries": 164
+    },
+    "mrr": {
+      "delta": 0.0179,
+      "ci95_low": -0.0153,
+      "ci95_high": 0.053,
+      "n_queries": 164
+    }
+  },
+  "checks": [
+    {
+      "check": "queries_164",
+      "ok": true,
+      "detail": "164"
+    },
+    {
+      "check": "depth_split_93_71",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "all_runs_164",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rankings_depth_respected",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "bm25:ndcg_matches",
+      "ok": true,
+      "detail": "recomputed 0.7302 vs stored 0.7302"
+    },
+    {
+      "check": "bm25:recall_matches",
+      "ok": true,
+      "detail": "recomputed 0.7709 vs stored 0.7709"
+    },
+    {
+      "check": "bm25:mrr_matches",
+      "ok": true,
+      "detail": "recomputed 0.7847 vs stored 0.7847"
+    },
+    {
+      "check": "dense:ndcg_matches",
+      "ok": true,
+      "detail": "recomputed 0.5757 vs stored 0.5757"
+    },
+    {
+      "check": "dense:recall_matches",
+      "ok": true,
+      "detail": "recomputed 0.6626 vs stored 0.6626"
+    },
+    {
+      "check": "dense:mrr_matches",
+      "ok": true,
+      "detail": "recomputed 0.5845 vs stored 0.5845"
+    },
+    {
+      "check": "hybrid:ndcg_matches",
+      "ok": true,
+      "detail": "recomputed 0.7543 vs stored 0.7543"
+    },
+    {
+      "check": "hybrid:recall_matches",
+      "ok": true,
+      "detail": "recomputed 0.8076 vs stored 0.8076"
+    },
+    {
+      "check": "hybrid:mrr_matches",
+      "ok": true,
+      "detail": "recomputed 0.8026 vs stored 0.8026"
+    },
+    {
+      "check": "bootstrap_n",
+      "ok": true,
+      "detail": "164"
+    },
+    {
+      "check": "bootstrap_delta_matches",
+      "ok": true,
+      "detail": "0.0242 vs 0.0242"
+    },
+    {
+      "check": "bootstrap_ci_low_matches",
+      "ok": true,
+      "detail": "0.0017 vs 0.0017"
+    },
+    {
+      "check": "bootstrap_ci_high_matches",
+      "ok": true,
+      "detail": "0.0467 vs 0.0467"
+    },
+    {
+      "check": "strict_denominators_match_judged_table",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "all_ok": true,
+  "source": {
+    "qrels": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\data\\eval_reviewed\\v4_test\\eval_test.jsonl",
+    "judged": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\data\\eval_reviewed\\v4_test\\judged_pairs_v4_test.jsonl",
+    "rankings": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\results\\phase3d_test\\rankings"
+  }
+}

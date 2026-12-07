@@ -1,0 +1,524 @@
+{
+ "question_id": "q-windows_desktop-009",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want a file browser in the harness web UI that can also read extra absolute folders outside the current workspace, with writes and uploads staying off until I enable them.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 94.542,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.208,
+    "encode_ms": 0.0,
+    "search_ms": 8.998
+   },
+   "dense": {
+    "retrieve_ms": 82.445,
+    "encode_ms": 60.686,
+    "search_ms": 21.999
+   },
+   "fusion_ms": 0.37,
+   "evidence_ms": 0.194,
+   "total_ms": 94.456
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "louisremi/dsh-always-on",
+    "rrf_score": 0.174208144796,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-34737d57387e2a6f",
+     "md_cap512-40f1eca1de8948c8",
+     "md_cap512-ec1dbc359d190bd0"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "graduy/Deepseek-Harness-FilesPath",
+    "rrf_score": 0.156126482213,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-bc9dc5383eb257d9",
+     "md_cap512-709f977a434f5c3b",
+     "md_cap512-257663fb6b169d2b"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "lihongxu0221/dsh-workspace-ui",
+    "rrf_score": 0.149350649351,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8024c08009772402",
+     "md_cap512-6dfce426772bdeb7",
+     "md_cap512-46dc6ef673e426d9"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "KaguraSayuki/dsh-file-download",
+    "rrf_score": 0.148351648352,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-2b4ed5193d1bdced",
+     "md_cap512-3c2f92b539e2be28",
+     "md_cap512-24fa9d3403cf4fdd"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "wlc114514/dsh-upload-origin",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-254cf530a2da12f3"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "bill9109/dsh-drag-and-drop",
+    "rrf_score": 0.117346938776,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4d0143193465b1df",
+     "md_cap512-4ee0c08701332216",
+     "md_cap512-27f2f6e08f30cef5"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "auroralab-art/dsh-file-ref",
+    "rrf_score": 0.111235955056,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-0f73a5b0399f43cc",
+     "md_cap512-5ae6832fc4da4f0b"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Plonkloving/dsh-browser",
+    "rrf_score": 0.105392156863,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b344878ff3c34a4a"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "dkjsiogu/dsh-file-path",
+    "rrf_score": 0.094572368421,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-66f673489a052cd8"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "sweet-boby/dsh-session-isolation",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ccd49a16d7283e94",
+     "md_cap512-19c19e188330e430"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "louisremi/dsh-always-on",
+   "chunk_id": "md_cap512-34737d57387e2a6f",
+   "heading_path": "@louisremi/dsh-always-on > Security",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/louisremi/dsh-always-on/blob/HEAD/README.md#security",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "dfed1acbe4885cc1c04471bbeb4f1a391670c8378b925c9ee8e600f9d9755614",
+   "readme_path": "README.md",
+   "quote": "- **Authenticated routes only.** Every route lives under `/api/` on the Harness's own connection layer (`ctx.connection.fetch`). Requests without a valid session cookie are rejected (401) before the plugin sees them, and only the Harness owner reaches the routes. Requests from foreign hosts or other sites are rejected too: cross-site `Sec-Fetch-Site` or a foreign `Origin` gets a 403. Nothing is served from a plain, unauthenticated web route.\n- **Writes follow the session's sandbox mode.** Saves go through the Harness filesystem layer with the sandbox policy of the session the file belongs to, and the plugin checks that policy itself first, so it also holds on a filesystem backend that does not enforce it. In `read-only` mode nothing is written. In `workspace-write` mode the target must be inside the session's writable roots (its workspace, any extra writable directories, the temp areas). Only `danger-full-access` allows writes anywhere, exactly as for the agent's own file tools. The plugin never widens a session's mode. For a session that is not running, it uses that session's saved workspace and the deployment's default mode.\n- **Creating, renaming and deleting are fenced by the plugin itself.** Before New file, New folder, Upload files, Rename/move or Delete touches anything, the plugin checks the canonical path (symlinks resolved) against the session's policy, and a path it may not touch is refused whether or not it exists. Because a folder could be swapped for a symlink right after that check, new folders, renamed files and uploaded files are checked again where they landed and undone if they ended up outside, and a file is re-identified just before it is deleted. An upload is streamed to a hidden temporary file first, so nothing gets the final name before that check; its 2 GiB limit is the plugin's own, since the Harness's request-body limit does not apply to streaming routes. This holds even on a Harness filesystem backend that does not enforce the policy. In `workspace-write` mode the check is stricter than for the agent: only the workspace and its extra writable directories count, never temp areas, and the workspace root itself can't be renamed or deleted, nor can a folder that holds the workspace or one of its extra writable directories (in every mode). These actions never replace an existing entry, and a rename is all or nothing: if it fails, the entry keeps its old name and no new folders are left behind.",
+   "full_chars": 2459,
+   "sent_chars": 2459,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "graduy/Deepseek-Harness-FilesPath",
+   "chunk_id": "md_cap512-bc9dc5383eb257d9",
+   "heading_path": "Deepseek-Harness-FilesPath",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/graduy/Deepseek-Harness-FilesPath/blob/HEAD/README.md#deepseek-harness-filespath",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "50f875eb9d4a68da631e3726b6d22cd35f40d87e53f6e1cb58651aa678269616",
+   "readme_path": "README.md",
+   "quote": "# Deepseek-Harness-FilesPath\n\nA **workspace file explorer plugin** for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web UI. Once you open a session in a workspace, a file browser appears at the bottom of the sidebar so you can:\n\n- **Browse workspace files** — a lazy tree rooted at the current session's workspace (cwd). Folders expand on click; entries are name-sorted with directories first.\n- **Right-click to copy a path** — context menu on any file/folder:\n  - Copy **absolute** path\n  - Copy **relative** path (relative to the current workspace)\n  - Insert into the input box\n  - Open with the system's default application\n- **Drag a file into the chat box** — drag any row onto the composer; the absolute path is inserted into the draft (and the input is focused), so you can press Enter and reference the file right away.\n\n[中文说明](README.zh.md)\n\n## How it works\n\n| Piece | Role |\n|---|---|\n| `lib/index.js` | Node half (a Cordis plugin). Mounts the `/api/workspace-files/list` HTTP route and lists a directory with `fs.readdir`, including **files** (the built-in DSH directory picker only lists directories). |\n| `lib/client.js` | Browser half (a `dsh.client` module). The sidebar panel, the context menu, and the drag-and-drop logic. |\n| `package.json` | Package manifest; the `dsh.client` declaration registers the browser half. |\n| `scripts/install.js`, `install.sh` | One-shot installer: deploys the package into the profile's `node_modules`, patches the sidebar seam (idempotent), and registers the loader row. |\n\n",
+   "full_chars": 1553,
+   "sent_chars": 1553,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "lihongxu0221/dsh-workspace-ui",
+   "chunk_id": "md_cap512-8024c08009772402",
+   "heading_path": "Workspace UI > Source folders on a host without the folder API",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lihongxu0221/dsh-workspace-ui/blob/HEAD/README.md#source-folders-on-a-host-without-the-folder-api",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "39b1d22fe05b149d7eb79ec30a6c2b5f7e6f9ef180c29a3c319dac18c882b32a",
+   "readme_path": "README.md",
+   "quote": "## Source folders on a host without the folder API\n\n`addFolder` / `removeFolder` / `setPrimaryFolder` and the `folders` projection on a workspace view exist only on the newer workspace controller; the shipped host has none of them. The plugin owns the first two there:\n\n- the folder list lives in the plugin's own persisted viewing store (`persist: 'dsh.workspace.view.v5'`) and is also written to `.dsh/storages/workspace-ui-folders.json`. A copied `.dsh` home carries that file; browser localStorage is outside `.dsh` and does not;\n- the browser merges those folders into the Workspace list it derives from (`mergePluginFolders` in [src/client/tree.ts](src/client/tree.ts)) and attributes Sessions to a Workspace by matching their `cwd` against the list — the host leaves such Sessions ungrouped, so only unclaimed ones are borrowed;\n- adding and removing folders works from the project editor exactly as it does on a newer host. Clicking a folder's own name opens that folder in the OS file manager — the *Set as primary* and remove buttons inside the row keep their own actions; a folder that has since disappeared says so inline in the dialog instead of only logging it.\n\nThe node half also tells the model about them. It registers a prompt context (`workspace-ui:folders`, order `SANDBOX_POLICY + 1`) that resolves the Session's Workspace from `ctx.workspaceRegistry` — membership first, then an exact `cwd` match, then the deepest folder containing the `cwd`, which is what finds a Session started in a promoted folder — and renders:\n\n```\nThe session workspace \"E:\\proj\" also includes these source folders: \"D:\\shared\", \"D:\\other\". Reads may use all of them; writes stay inside the primary folder unless the file policy above allows more.\n```\n\nThat sentence is the whole mechanism: the host's `workspace-write` policy still resolves a single root (`session.header.cwd`), so the plugin can widen what the model *knows*, never what it may *write*. Under `danger-full-access` the write caveat is moot. Nothing is injected when the Workspace has no extra folder, when the Session is unknown to the registry, or when the host has no `systemPrompt` service.\n\n",
+   "full_chars": 2160,
+   "sent_chars": 2160,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "KaguraSayuki/dsh-file-download",
+   "chunk_id": "md_cap512-2b4ed5193d1bdced",
+   "heading_path": "dsh-file-download",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/KaguraSayuki/dsh-file-download/blob/HEAD/README.md#dsh-file-download",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "43bd1c32781f5910ba7a2ecfa0cb3de9820a2656fca169143c27293a60b2991c",
+   "readme_path": "README.md",
+   "quote": "# dsh-file-download\n\n[English](README.md) | [简体中文](README.zh-CN.md)\n\nA file browser, download surface, and mode-gated upload for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) Web GUI: browse the machine that serves the agent — including everything outside the session workspace — download a file, download a folder as a ZIP, archive a multi-selection in one stream, and upload files with an overwrite prompt. It extends the official Sidebar through the official tab registry instead of patching DSH.\n\n## Why this exists\n\nDSH's native file actions are host-side: \"open in default app\" and \"reveal in file manager\" need a desktop on the machine that runs the agent. When the Web GUI is reached from another device — a phone, a tablet, a laptop over the LAN, or a headless cloud box behind a reverse proxy — that desktop either does not exist or is not the device showing the page. The file exists on the server, and the browser cannot save it.\n\nThe official Sidebar file tree is also confined to the session workspace, and it cannot hand a folder over at all. This plugin adds the missing read side: a browser that starts at the workspace but follows any absolute path the serving filesystem can read, plus downloads and folder archives.\n\n",
+   "full_chars": 1269,
+   "sent_chars": 1269,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "wlc114514/dsh-upload-origin",
+   "chunk_id": "md_cap512-254cf530a2da12f3",
+   "heading_path": "dsh-upload-origin",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wlc114514/dsh-upload-origin/blob/HEAD/README.md#dsh-upload-origin",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5c50a90cf3f0e26a7ac61c97231252ae1adc018a2a0738628e7d6a68edc27778",
+   "readme_path": "README.md",
+   "quote": "# dsh-upload-origin\n\nA host-side plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that resolves the **original local absolute path** of a file the user dragged into the conversation.\n\n## Why\n\nWhen a file is dragged into the web composer, the browser upload surface can send the file bytes and its display name, but it cannot expose the original absolute path to JavaScript. DSH stores the uploaded snapshot under:\n\n```text\n<session cwd>/.dsh-uploads/<sessionId>/<sha256-16>-<name>\n```\n\n`dsh-upload-origin` runs on the DSH host, scans the session workspace and common user folders, and matches that snapshot against local files by **name + size + sha256**. The resolved original path is then injected into the system prompt for the current agent and is also available through a tool.\n\n",
+   "full_chars": 814,
+   "sent_chars": 814,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 22,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 22,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1857,
+  "prompt_tokens": 2513,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-4d0143193465b1df",
+   "repo": "bill9109/dsh-drag-and-drop",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0f73a5b0399f43cc",
+   "repo": "auroralab-art/dsh-file-ref",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b344878ff3c34a4a",
+   "repo": "Plonkloving/dsh-browser",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-66f673489a052cd8",
+   "repo": "dkjsiogu/dsh-file-path",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-ccd49a16d7283e94",
+   "repo": "sweet-boby/dsh-session-isolation",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-40f1eca1de8948c8",
+   "repo": "louisremi/dsh-always-on",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-709f977a434f5c3b",
+   "repo": "graduy/Deepseek-Harness-FilesPath",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] louisremi/dsh-always-on — @louisremi/dsh-always-on > Security\n- **Authenticated routes only.** Every route lives under `/api/` on the Harness's own connection layer (`ctx.connection.fetch`). Requests without a valid session cookie are rejected (401) before the plugin sees them, and only the Harness owner reaches the routes. Requests from foreign hosts or other sites are rejected too: cross-site `Sec-Fetch-Site` or a foreign `Origin` gets a 403. Nothing is served from a plain, unauthenticated web route.\n- **Writes follow the session's sandbox mode.** Saves go through the Harness filesystem layer with the sandbox policy of the session the file belongs to, and the plugin checks that policy itself first, so it also holds on a filesystem backend that does not enforce it. In `read-only` mode nothing is written. In `workspace-write` mode the target must be inside the session's writable roots (its workspace, any extra writable directories, the temp areas). Only `danger-full-access` allows writes anywhere, exactly as for the agent's own file tools. The plugin never widens a session's mode. For a session that is not running, it uses that session's saved workspace and the deployment's default mode.\n- **Creating, renaming and deleting are fenced by the plugin itself.** Before New file, New folder, Upload files, Rename/move or Delete touches anything, the plugin checks the canonical path (symlinks resolved) against the session's policy, and a path it may not touch is refused whether or not it exists. Because a folder could be swapped for a symlink right after that check, new folders, renamed files and uploaded files are checked again where they landed and undone if they ended up outside, and a file is re-identified just before it is deleted. An upload is streamed to a hidden temporary file first, so nothing gets the final name before that check; its 2 GiB limit is the plugin's own, since the Harness's request-body limit does not apply to streaming routes. This holds even on a Harness filesystem backend that does not enforce the policy. In `workspace-write` mode the check is stricter than for the agent: only the workspace and its extra writable directories count, never temp areas, and the workspace root itself can't be renamed or deleted, nor can a folder that holds the workspace or one of its extra writable directories (in every mode). These actions never replace an existing entry, and a rename is all or nothing: if it fails, the entry keeps its old name and no new folders are left behind.\n\n[2] graduy/Deepseek-Harness-FilesPath — Deepseek-Harness-FilesPath\n# Deepseek-Harness-FilesPath\n\nA **workspace file explorer plugin** for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web UI. Once you open a session in a workspace, a file browser appears at the bottom of the sidebar so you can:\n\n- **Browse workspace files** — a lazy tree rooted at the current session's workspace (cwd). Folders expand on click; entries are name-sorted with directories first.\n- **Right-click to copy a path** — context menu on any file/folder:\n  - Copy **absolute** path\n  - Copy **relative** path (relative to the current workspace)\n  - Insert into the input box\n  - Open with the system's default application\n- **Drag a file into the chat box** — drag any row onto the composer; the absolute path is inserted into the draft (and the input is focused), so you can press Enter and reference the file right away.\n\n[中文说明](README.zh.md)\n\n## How it works\n\n| Piece | Role |\n|---|---|\n| `lib/index.js` | Node half (a Cordis plugin). Mounts the `/api/workspace-files/list` HTTP route and lists a directory with `fs.readdir`, including **files** (the built-in DSH directory picker only lists directories). |\n| `lib/client.js` | Browser half (a `dsh.client` module). The sidebar panel, the context menu, and the drag-and-drop logic. |\n| `package.json` | Package manifest; the `dsh.client` declaration registers the browser half. |\n| `scripts/install.js`, `install.sh` | One-shot installer: deploys the package into the profile's `node_modules`, patches the sidebar seam (idempotent), and registers the loader row. |\n\n\n\n[3] lihongxu0221/dsh-workspace-ui — Workspace UI > Source folders on a host without the folder API\n## Source folders on a host without the folder API\n\n`addFolder` / `removeFolder` / `setPrimaryFolder` and the `folders` projection on a workspace view exist only on the newer workspace controller; the shipped host has none of them. The plugin owns the first two there:\n\n- the folder list lives in the plugin's own persisted viewing store (`persist: 'dsh.workspace.view.v5'`) and is also written to `.dsh/storages/workspace-ui-folders.json`. A copied `.dsh` home carries that file; browser localStorage is outside `.dsh` and does not;\n- the browser merges those folders into the Workspace list it derives from (`mergePluginFolders` in [src/client/tree.ts](src/client/tree.ts)) and attributes Sessions to a Workspace by matching their `cwd` against the list — the host leaves such Sessions ungrouped, so only unclaimed ones are borrowed;\n- adding and removing folders works from the project editor exactly as it does on a newer host. Clicking a folder's own name opens that folder in the OS file manager — the *Set as primary* and remove buttons inside the row keep their own actions; a folder that has since disappeared says so inline in the dialog instead of only logging it.\n\nThe node half also tells the model about them. It registers a prompt context (`workspace-ui:folders`, order `SANDBOX_POLICY + 1`) that resolves the Session's Workspace from `ctx.workspaceRegistry` — membership first, then an exact `cwd` match, then the deepest folder containing the `cwd`, which is what finds a Session started in a promoted folder — and renders:\n\n```\nThe session workspace \"E:\\proj\" also includes these source folders: \"D:\\shared\", \"D:\\other\". Reads may use all of them; writes stay inside the primary folder unless the file policy above allows more.\n```\n\nThat sentence is the whole mechanism: the host's `workspace-write` policy still resolves a single root (`session.header.cwd`), so the plugin can widen what the model *knows*, never what it may *write*. Under `danger-full-access` the write caveat is moot. Nothing is injected when the Workspace has no extra folder, when the Session is unknown to the registry, or when the host has no `systemPrompt` service.\n\n\n\n[4] KaguraSayuki/dsh-file-download — dsh-file-download\n# dsh-file-download\n\n[English](README.md) | [简体中文](README.zh-CN.md)\n\nA file browser, download surface, and mode-gated upload for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) Web GUI: browse the machine that serves the agent — including everything outside the session workspace — download a file, download a folder as a ZIP, archive a multi-selection in one stream, and upload files with an overwrite prompt. It extends the official Sidebar through the official tab registry instead of patching DSH.\n\n## Why this exists\n\nDSH's native file actions are host-side: \"open in default app\" and \"reveal in file manager\" need a desktop on the machine that runs the agent. When the Web GUI is reached from another device — a phone, a tablet, a laptop over the LAN, or a headless cloud box behind a reverse proxy — that desktop either does not exist or is not the device showing the page. The file exists on the server, and the browser cannot save it.\n\nThe official Sidebar file tree is also confined to the session workspace, and it cannot hand a folder over at all. This plugin adds the missing read side: a browser that starts at the workspace but follows any absolute path the serving filesystem can read, plus downloads and folder archives.\n\n\n\n[5] wlc114514/dsh-upload-origin — dsh-upload-origin\n# dsh-upload-origin\n\nA host-side plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that resolves the **original local absolute path** of a file the user dragged into the conversation.\n\n## Why\n\nWhen a file is dragged into the web composer, the browser upload surface can send the file bytes and its display name, but it cannot expose the original absolute path to JavaScript. DSH stores the uploaded snapshot under:\n\n```text\n<session cwd>/.dsh-uploads/<sessionId>/<sha256-16>-<name>\n```\n\n`dsh-upload-origin` runs on the DSH host, scans the session workspace and common user folders, and matches that snapshot against local files by **name + size + sha256**. The resolved original path is then injected into the system prompt for the current agent and is also available through a tool.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want a file browser in the harness web UI that can also read extra absolute folders outside the current workspace, with writes and uploads staying off until I enable them.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2513
+ },
+ "generation": {
+  "text": "To achieve a file browser that reads extra absolute folders outside the current workspace while keeping writes and uploads disabled until explicitly enabled, you can use the following plugins:\n\n**1. `lihongxu0221/dsh-workspace-ui`**\nThis plugin provides a file browser that includes source folders on a host without the folder API.\n*   **Reading Extra Folders:** It merges extra source folders (e.g., \"D:\\shared\", \"D:\\other\") into the Workspace list derived from the session's `cwd` [3]. The model is told about these folders so reads may use them [3].\n*   **Write Restrictions:** Writes stay inside the primary folder unless the file policy allows more; the plugin never widens what the model may write [3].\n*   **Upload Restrictions:** The plugin does not inherently enable uploads; it only informs the model about extra folders. To enable uploads, you would need a separate plugin like `wlc114514/dsh-upload-origin` which resolves the original path but does not itself provide a browser or enable uploads without an existing upload mechanism [5].\n\n**2. `KaguraSayuki/dsh-file-download`**\nThis plugin extends the official Sidebar to browse the machine serving the agent, including everything outside the session workspace.\n*   **Reading Extra Folders:** It",
+  "raw_text": "To achieve a file browser that reads extra absolute folders outside the current workspace while keeping writes and uploads disabled until explicitly enabled, you can use the following plugins:\n\n**1. `lihongxu0221/dsh-workspace-ui`**\nThis plugin provides a file browser that includes source folders on a host without the folder API.\n*   **Reading Extra Folders:** It merges extra source folders (e.g., \"D:\\shared\", \"D:\\other\") into the Workspace list derived from the session's `cwd` [3]. The model is told about these folders so reads may use them [3].\n*   **Write Restrictions:** Writes stay inside the primary folder unless the file policy allows more; the plugin never widens what the model may write [3].\n*   **Upload Restrictions:** The plugin does not inherently enable uploads; it only informs the model about extra folders. To enable uploads, you would need a separate plugin like `wlc114514/dsh-upload-origin` which resolves the original path but does not itself provide a browser or enable uploads without an existing upload mechanism [5].\n\n**2. `KaguraSayuki/dsh-file-download`**\nThis plugin extends the official Sidebar to browse the machine serving the agent, including everything outside the session workspace.\n*   **Reading Extra Folders:** It",
+  "thinking": "",
+  "prompt_tokens": 2513,
+  "completion_tokens": 280,
+  "ttft_ms": 1022.9,
+  "generation_ms": 17253.04,
+  "decode_ms": 16230.14,
+  "tokens_per_sec": 17.25,
+  "tokens_per_sec_incl_prefill": 16.23,
+  "finish_reason": "length"
+ },
+ "answer": "To achieve a file browser that reads extra absolute folders outside the current workspace while keeping writes and uploads disabled until explicitly enabled, you can use the following plugins:\n\n**1. `lihongxu0221/dsh-workspace-ui`**\nThis plugin provides a file browser that includes source folders on a host without the folder API.\n*   **Reading Extra Folders:** It merges extra source folders (e.g., \"D:\\shared\", \"D:\\other\") into the Workspace list derived from the session's `cwd` [3]. The model is told about these folders so reads may use them [3].\n*   **Write Restrictions:** Writes stay inside the primary folder unless the file policy allows more; the plugin never widens what the model may write [3].\n*   **Upload Restrictions:** The plugin does not inherently enable uploads; it only informs the model about extra folders. To enable uploads, you would need a separate plugin like `wlc114514/dsh-upload-origin` which resolves the original path but does not itself provide a browser or enable uploads without an existing upload mechanism [5].\n\n**2. `KaguraSayuki/dsh-file-download`**\nThis plugin extends the official Sidebar to browse the machine serving the agent, including everything outside the session workspace.\n*   **Reading Extra Folders:** It",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "louisremi/dsh-always-on",
+   "chunk_id": "md_cap512-34737d57387e2a6f",
+   "heading_path": "@louisremi/dsh-always-on > Security",
+   "url": "https://github.com/louisremi/dsh-always-on/blob/HEAD/README.md#security",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "graduy/Deepseek-Harness-FilesPath",
+   "chunk_id": "md_cap512-bc9dc5383eb257d9",
+   "heading_path": "Deepseek-Harness-FilesPath",
+   "url": "https://github.com/graduy/Deepseek-Harness-FilesPath/blob/HEAD/README.md#deepseek-harness-filespath",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "lihongxu0221/dsh-workspace-ui",
+   "chunk_id": "md_cap512-8024c08009772402",
+   "heading_path": "Workspace UI > Source folders on a host without the folder API",
+   "url": "https://github.com/lihongxu0221/dsh-workspace-ui/blob/HEAD/README.md#source-folders-on-a-host-without-the-folder-api",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "KaguraSayuki/dsh-file-download",
+   "chunk_id": "md_cap512-2b4ed5193d1bdced",
+   "heading_path": "dsh-file-download",
+   "url": "https://github.com/KaguraSayuki/dsh-file-download/blob/HEAD/README.md#dsh-file-download",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "wlc114514/dsh-upload-origin",
+   "chunk_id": "md_cap512-254cf530a2da12f3",
+   "heading_path": "dsh-upload-origin",
+   "url": "https://github.com/wlc114514/dsh-upload-origin/blob/HEAD/README.md#dsh-upload-origin",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 3,
+    "repo": "lihongxu0221/dsh-workspace-ui",
+    "chunk_id": "md_cap512-8024c08009772402",
+    "heading_path": "Workspace UI > Source folders on a host without the folder API",
+    "citation_status": "head_only",
+    "url": "https://github.com/lihongxu0221/dsh-workspace-ui/blob/HEAD/README.md#source-folders-on-a-host-without-the-folder-api"
+   },
+   {
+    "number": 5,
+    "repo": "wlc114514/dsh-upload-origin",
+    "chunk_id": "md_cap512-254cf530a2da12f3",
+    "heading_path": "dsh-upload-origin",
+    "citation_status": "head_only",
+    "url": "https://github.com/wlc114514/dsh-upload-origin/blob/HEAD/README.md#dsh-upload-origin"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   4
+  ],
+  "uncited_claims": [
+   "To achieve a file browser that reads extra absolute folders outside the current workspace while keeping writes and uploads disabled until explicitly enabled, you can use the following plugins:",
+   "This plugin provides a file browser that includes source folders on a host without the folder API.",
+   "**Write Restrictions:** Writes stay inside the primary folder unless the file policy allows more;",
+   "**Upload Restrictions:** The plugin does not inherently enable uploads;",
+   "it only informs the model about extra folders.",
+   "This plugin extends the official Sidebar to browse the machine serving the agent, including everything outside the session workspace.",
+   "**Reading Extra Folders:** It"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 4,
+  "n_sentences": 15,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 94.542,
+  "evidence_ms": 64.36,
+  "generation_ms": 17253.04,
+  "ttft_ms": 1022.9,
+  "end_to_end_ms": 17411.94,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T15:05:25Z",
+   "generation_ms": 17259.02,
+   "finish_reason": "length",
+   "completion_tokens": 280
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T15:05:25Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T15:05:25Z"
+ }
+}

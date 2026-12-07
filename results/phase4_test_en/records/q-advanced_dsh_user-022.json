@@ -1,0 +1,497 @@
+{
+ "question_id": "q-advanced_dsh_user-022",
+ "task_type": null,
+ "subtype": null,
+ "question": "Do I need DSH installed globally before adding DSH OpenPencil to a profile, and should I install from the `latest` tag or the older `next` one?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 101.644,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 12.252,
+    "encode_ms": 0.0,
+    "search_ms": 12.065
+   },
+   "dense": {
+    "retrieve_ms": 85.988,
+    "encode_ms": 63.469,
+    "search_ms": 21.712
+   },
+   "fusion_ms": 0.423,
+   "evidence_ms": 0.219,
+   "total_ms": 101.542
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "dsh-external/dsh-openpencil",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3c2caaa86c1d44b1",
+     "md_cap512-8efc949437070a73",
+     "md_cap512-bdaa7dbd2bdb6f1d"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "fan56/dsh-tui-pi",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-989772cf5eabeebe"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "dushudou/dsh-rea",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-9b281865d081b772"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "idoall/dsh-quick-replies",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-652dea048bee7a28"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "ddldxiacan/dsh-freetap",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1ede4985bc98e97b",
+     "md_cap512-10ca0dbe5038d75c"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "wenzetan/dsh-llm-newapi",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-67ced2561472905c",
+     "md_cap512-4793fe2a59a23202"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "cwbcheng/dsh-commandcode-provider-zdr",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b14401d84a768815",
+     "md_cap512-6f11be31523d5961"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "IWAIBAOLI/dsh-with-pencil",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-22087d5e1d0c5c4f",
+     "md_cap512-e7b1f429eb21d661",
+     "md_cap512-0c1ad30aca720a26"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "7dgroup-ai/dsh-skill-7d-code-reviewer",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b5aaab38dab45416"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "My-Denia/dsh-autopilot-public",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-63979755177c1d20"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "dsh-external/dsh-openpencil",
+   "chunk_id": "md_cap512-3c2caaa86c1d44b1",
+   "heading_path": "Install into DSH",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/dsh-external/dsh-openpencil/blob/56650083e8b1ea01c625b73a4a5c15b98ef53965/README.md#install-into-dsh",
+   "citation_status": "pinned_commit",
+   "commit_sha": "56650083e8b1ea01c625b73a4a5c15b98ef53965",
+   "readme_sha256": "7ef5c7f3334dc4eb3e5c55a7db0c90da64d502c1a14ed0bc7861e13c2644c143",
+   "readme_path": "README.md",
+   "quote": "## Install into DSH\n\nDSH is a separate package. Install it once if you do not already have it:\n\n```sh\nnpm install -g @deepseek-ai/dsh@latest\n```\n\nThen add the plugin to a profile and start the web app:\n\n```sh\ndsh plugin --profile web add @zseven-w/dsh-openpencil@latest\ndsh web\n```\n\nThe plugin is still on a prerelease line. Releases use the npm `latest` tag; install from `latest` to receive the current version. The older `next` tag is not the active release channel.\n\nFor local development, build the checkout, link its absolute path into the Web profile, and then restart DSH:\n\n```sh\npnpm run build\ndsh plugin --profile web add link:/absolute/path/to/dsh-openpencil\ndsh web\n```\n\nThe `link:` dependency exposes subsequent rebuilds from this checkout, but DSH must be fully restarted after replacing the profile dependency because the shipped Web profile does not hot-reload host bundles by default.\n\nPrefer not to install DSH globally? Run the same two steps through `pnpm dlx`:\n\n```sh\npnpm dlx --package=@deepseek-ai/dsh@latest dsh plugin --profile web add @zseven-w/dsh-openpencil@latest\npnpm dlx --package=@deepseek-ai/dsh@latest dsh web\n```\n\n> The OpenPencil plugin is public and requires no npm token. If the DSH prerelease itself requires registry authentication, keep that credential in a user-level or temporary npm config outside the checkout. This repository intentionally contains no registry credentials.\n\n## Design Tools\n\nOptional style selection uses `openpencil_style_plan` → `openpencil_style_confirm` → `openpencil_pipeline_begin` with the original brief and `style_selection` handle. Catalog browsing and exact-guide choice work without a model recommendation; the recommendation provider is off by default. This handoff supports the script engine. App-agent and commerce handoffs remain unsupported; ordinary app-agent generation still works.\n\n",
+   "full_chars": 1866,
+   "sent_chars": 1866,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "fan56/dsh-tui-pi",
+   "chunk_id": "md_cap512-989772cf5eabeebe",
+   "heading_path": "dsh-tui-pi > Install and launch",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/fan56/dsh-tui-pi/blob/d917ab9b9c2d094d3b9a3ef21e3ef7f5ebd3b02e/README.md#install-and-launch",
+   "citation_status": "pinned_commit",
+   "commit_sha": "d917ab9b9c2d094d3b9a3ef21e3ef7f5ebd3b02e",
+   "readme_sha256": "613dd018c43b8eb81ad689f5d1519445d735f35f26903cff27bccda6df376d4c",
+   "readme_path": "README.md",
+   "quote": "## Install and launch\n\n```sh\nnpm i -g @aiwayds/dsh-tui-pi\ndsh-tui-pi          # or the short form: dst\n```\n\nThe package carries no install-time hook — the machine is set up on the first run of the launcher, which prints one progress line per step: it installs the `@deepseek-ai/dsh` host when missing (via npm, resolved as the newest of the `latest`/`next` dist-tags — the `latest` tag alone lags the rc line; if npm itself is not on PATH, it prints what to install and stops), installs pnpm, and creates the `tui` profile with this plugin and its bundled companions. The first run can take a few minutes — the host download is large. Host compatibility window: **0.2.2-rc.1 and newer** — a host at or above the floor is kept as-is; an older one is upgraded automatically. Whatever the first run cannot finish (e.g. an offline machine) completes automatically on a later launch. After a later `npm i -g` upgrade of this package, the profile's mounted copy is moved to the new version on the next launch — a profile that is newer than the global install (dev-upgraded ahead) is left untouched.\n\nThe manual steps do exactly what the onboarding runs, if you prefer them:\n\n```sh\nnpm i -g @deepseek-ai/dsh\nnpm i -g pnpm\ndsh plugin --profile tui add @aiwayds/dsh-tui-pi\ndsh --profile tui          # launch\n```\n\nNever add `@deepseek-ai/*` packages to a profile by hand — the host provides them, and their npm `latest` tag is a 0.0.1 stub (a bare-name `pnpm add @deepseek-ai/dsh-llm` lands that stub next to the plugin and shadows the host's copy; the symptom is the loader's `does not provide an export named …` and the plugin not activating). The `dsh-tui-pi` launcher checks for exactly this before every boot and, when it finds a shadowing copy, stops with both paths, both versions and the removal commands instead of booting into the broken state.\n\n",
+   "full_chars": 1847,
+   "sent_chars": 1847,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "dushudou/dsh-rea",
+   "chunk_id": "md_cap512-9b281865d081b772",
+   "heading_path": "dsh-rea > Install",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/dushudou/dsh-rea/blob/2b543f265753c2a46fcdac8e9b18e313c0866ee1/README.md#install",
+   "citation_status": "pinned_commit",
+   "commit_sha": "2b543f265753c2a46fcdac8e9b18e313c0866ee1",
+   "readme_sha256": "1bc047c3a7ad247af69a3a8174e371eee4de92bb9d2373515f1a3bf769f8c915",
+   "readme_path": "README.md",
+   "quote": "## Install\n\n**Prerequisites**\n\n- Node.js on a version REA accepts (`^22.19.0 || ^24.11.0 || >=26.0.0`).\n- The REA CLI installed globally, **version 6.3.0 or newer**: `npm i -g rea-agents@latest`.\n  Older releases advertise a tool schema with a `\\0` regex escape that DeepSeek's native model rejects, so\n  every turn fails while REA is connected (see [Troubleshooting](#troubleshooting)).\n- For native analysis, Ghidra **12.1.x** (Hopper / IDA are alternatives under their own licences).\n  Static JavaScript/Electron and .NET analysis need no engine at all.\n\n**The plugin**\n\n```\ndsh plugin --profile <profile> add dsh-rea\n```\n\nOr install `dsh-rea` from the **Plugins** page in the DSH Web sidebar.\n\n",
+   "full_chars": 698,
+   "sent_chars": 698,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "idoall/dsh-quick-replies",
+   "chunk_id": "md_cap512-652dea048bee7a28",
+   "heading_path": "Install",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/idoall/dsh-quick-replies/blob/HEAD/README.md#install",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "5043afeebc369a91a082328a18c14799c93c88b9a72d2efd520b41cc34e16e99",
+   "readme_path": "README.md",
+   "quote": "## Install\n\nYou need DeepSeek Harness with a Web profile. The plugin requires Node.js 20 or newer, but DSH `0.2.2-rc.3` itself requires **Node.js 24.9.0 or newer**; follow the stricter host requirement.\n\n```sh\ndsh plugin --profile web add dsh-quick-replies@latest\n```\n\nWorking from DSH source instead:\n\n```sh\ncorepack enable; pnpm install\npnpm dsh plugin --profile web add dsh-quick-replies@latest\n```\n\nOr from the plugin market:\n\n```sh\ndsh plugin --profile web add dshmarket\n```\n\nRestart DSH, then look for dsh-quick-replies under **Settings → Plugin market**.\n\nLocal development links this repo instead:\n\n```sh\npnpm install\npnpm run build\ndsh plugin --profile web add \"link:$(pwd)\"\n```\n\nRefresh the web UI after installing. The reply library is stored as that entry's `config` in the profile's `cordis.patch.yml` (`~/.dsh/profiles/<profile>/cordis.patch.yml`), not in the plugin directory — so reinstalling or upgrading the plugin leaves your chips alone.\n\n## Usage\n\n1. Open a session that already has messages.\n2. The bar appears above the composer. Narrow layouts start folded; tap the title or chevron to expand.\n3. Tap a chip to send. An idle session reports it as queued; a running one says it will be handled at the next boundary.\n4. Tap **＋** to add a reply — label and body, save, and it appears on the bar.\n5. Tap **⚙** to manage: edit, delete, reorder, import or export JSON.\n\nFour defaults ship with the plugin and stay deleted if you delete them: continue, continue after interrupt, what should I do next?, continue after restart.\n\n",
+   "full_chars": 1546,
+   "sent_chars": 1546,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "wenzetan/dsh-llm-newapi",
+   "chunk_id": "md_cap512-67ced2561472905c",
+   "heading_path": "dsh-llm-newapi > Choose a compatible version > Compatibility and upgrades",
+   "repo_rank": 6,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/wenzetan/dsh-llm-newapi/blob/HEAD/README.md#compatibility-and-upgrades",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "6fc9a26da1011e0c196410abbeb4e68b4c2bbe6654df42955d5fb5c2cb12a1bf",
+   "readme_path": "README.md",
+   "quote": "### Compatibility and upgrades\n\nPlugin `0.2.0-rc.2-v0.x` supports the **dsh `0.2.0-rc.2` line** and rejects `0.1.7` and older hosts with an explicit upgrade message; `0.1.7-rc.1` users run `0.1.7-rc.1-v0.x`. Compatibility is keyed to the host line rather than one patch: a later `0.2.0-rc` cut is covered as long as its export surface matches — `npm run test:host` compares the installed surface against the checked-in one and fails loudly when it does not, instead of assuming. See the [compatibility assessment (Chinese)](docs/2026-10-04-dsh-0.2.0-rc.2-assessment.md).\n\nBoth lines are GitHub Pre-releases (the plugin has no stable release yet). The host comes from npm while the plugin comes from this repository's tag, so do not assume their versions pair — pick a host line from the table and install the matching tag next to it.\n\n## Install from Git\n\nYou need Node.js, npm and pnpm. Repository CI uses Node.js 24. Install the host with npm, then install the plugin into dsh's `web` profile straight from this repository's tag.\n\n### Current promoted pair (dsh `0.2.0-rc.2`, tag `v0.2.0-rc.2-v0.1`)\n\n```sh\nnpm install -g @deepseek-ai/dsh@0.2.0-rc.2\nnpm install -g pnpm\ndsh plugin --profile web add \"github:wenzetan/dsh-llm-newapi#v0.2.0-rc.2-v0.1\"\n```\n\n",
+   "full_chars": 1256,
+   "sent_chars": 1256,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 17,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 17,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1945,
+  "prompt_tokens": 2594,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-1ede4985bc98e97b",
+   "repo": "ddldxiacan/dsh-freetap",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b14401d84a768815",
+   "repo": "cwbcheng/dsh-commandcode-provider-zdr",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-22087d5e1d0c5c4f",
+   "repo": "IWAIBAOLI/dsh-with-pencil",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b5aaab38dab45416",
+   "repo": "7dgroup-ai/dsh-skill-7d-code-reviewer",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-63979755177c1d20",
+   "repo": "My-Denia/dsh-autopilot-public",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8efc949437070a73",
+   "repo": "dsh-external/dsh-openpencil",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-10ca0dbe5038d75c",
+   "repo": "ddldxiacan/dsh-freetap",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] dsh-external/dsh-openpencil — Install into DSH\n## Install into DSH\n\nDSH is a separate package. Install it once if you do not already have it:\n\n```sh\nnpm install -g @deepseek-ai/dsh@latest\n```\n\nThen add the plugin to a profile and start the web app:\n\n```sh\ndsh plugin --profile web add @zseven-w/dsh-openpencil@latest\ndsh web\n```\n\nThe plugin is still on a prerelease line. Releases use the npm `latest` tag; install from `latest` to receive the current version. The older `next` tag is not the active release channel.\n\nFor local development, build the checkout, link its absolute path into the Web profile, and then restart DSH:\n\n```sh\npnpm run build\ndsh plugin --profile web add link:/absolute/path/to/dsh-openpencil\ndsh web\n```\n\nThe `link:` dependency exposes subsequent rebuilds from this checkout, but DSH must be fully restarted after replacing the profile dependency because the shipped Web profile does not hot-reload host bundles by default.\n\nPrefer not to install DSH globally? Run the same two steps through `pnpm dlx`:\n\n```sh\npnpm dlx --package=@deepseek-ai/dsh@latest dsh plugin --profile web add @zseven-w/dsh-openpencil@latest\npnpm dlx --package=@deepseek-ai/dsh@latest dsh web\n```\n\n> The OpenPencil plugin is public and requires no npm token. If the DSH prerelease itself requires registry authentication, keep that credential in a user-level or temporary npm config outside the checkout. This repository intentionally contains no registry credentials.\n\n## Design Tools\n\nOptional style selection uses `openpencil_style_plan` → `openpencil_style_confirm` → `openpencil_pipeline_begin` with the original brief and `style_selection` handle. Catalog browsing and exact-guide choice work without a model recommendation; the recommendation provider is off by default. This handoff supports the script engine. App-agent and commerce handoffs remain unsupported; ordinary app-agent generation still works.\n\n\n\n[2] fan56/dsh-tui-pi — dsh-tui-pi > Install and launch\n## Install and launch\n\n```sh\nnpm i -g @aiwayds/dsh-tui-pi\ndsh-tui-pi          # or the short form: dst\n```\n\nThe package carries no install-time hook — the machine is set up on the first run of the launcher, which prints one progress line per step: it installs the `@deepseek-ai/dsh` host when missing (via npm, resolved as the newest of the `latest`/`next` dist-tags — the `latest` tag alone lags the rc line; if npm itself is not on PATH, it prints what to install and stops), installs pnpm, and creates the `tui` profile with this plugin and its bundled companions. The first run can take a few minutes — the host download is large. Host compatibility window: **0.2.2-rc.1 and newer** — a host at or above the floor is kept as-is; an older one is upgraded automatically. Whatever the first run cannot finish (e.g. an offline machine) completes automatically on a later launch. After a later `npm i -g` upgrade of this package, the profile's mounted copy is moved to the new version on the next launch — a profile that is newer than the global install (dev-upgraded ahead) is left untouched.\n\nThe manual steps do exactly what the onboarding runs, if you prefer them:\n\n```sh\nnpm i -g @deepseek-ai/dsh\nnpm i -g pnpm\ndsh plugin --profile tui add @aiwayds/dsh-tui-pi\ndsh --profile tui          # launch\n```\n\nNever add `@deepseek-ai/*` packages to a profile by hand — the host provides them, and their npm `latest` tag is a 0.0.1 stub (a bare-name `pnpm add @deepseek-ai/dsh-llm` lands that stub next to the plugin and shadows the host's copy; the symptom is the loader's `does not provide an export named …` and the plugin not activating). The `dsh-tui-pi` launcher checks for exactly this before every boot and, when it finds a shadowing copy, stops with both paths, both versions and the removal commands instead of booting into the broken state.\n\n\n\n[3] dushudou/dsh-rea — dsh-rea > Install\n## Install\n\n**Prerequisites**\n\n- Node.js on a version REA accepts (`^22.19.0 || ^24.11.0 || >=26.0.0`).\n- The REA CLI installed globally, **version 6.3.0 or newer**: `npm i -g rea-agents@latest`.\n  Older releases advertise a tool schema with a `\\0` regex escape that DeepSeek's native model rejects, so\n  every turn fails while REA is connected (see [Troubleshooting](#troubleshooting)).\n- For native analysis, Ghidra **12.1.x** (Hopper / IDA are alternatives under their own licences).\n  Static JavaScript/Electron and .NET analysis need no engine at all.\n\n**The plugin**\n\n```\ndsh plugin --profile <profile> add dsh-rea\n```\n\nOr install `dsh-rea` from the **Plugins** page in the DSH Web sidebar.\n\n\n\n[4] idoall/dsh-quick-replies — Install\n## Install\n\nYou need DeepSeek Harness with a Web profile. The plugin requires Node.js 20 or newer, but DSH `0.2.2-rc.3` itself requires **Node.js 24.9.0 or newer**; follow the stricter host requirement.\n\n```sh\ndsh plugin --profile web add dsh-quick-replies@latest\n```\n\nWorking from DSH source instead:\n\n```sh\ncorepack enable; pnpm install\npnpm dsh plugin --profile web add dsh-quick-replies@latest\n```\n\nOr from the plugin market:\n\n```sh\ndsh plugin --profile web add dshmarket\n```\n\nRestart DSH, then look for dsh-quick-replies under **Settings → Plugin market**.\n\nLocal development links this repo instead:\n\n```sh\npnpm install\npnpm run build\ndsh plugin --profile web add \"link:$(pwd)\"\n```\n\nRefresh the web UI after installing. The reply library is stored as that entry's `config` in the profile's `cordis.patch.yml` (`~/.dsh/profiles/<profile>/cordis.patch.yml`), not in the plugin directory — so reinstalling or upgrading the plugin leaves your chips alone.\n\n## Usage\n\n1. Open a session that already has messages.\n2. The bar appears above the composer. Narrow layouts start folded; tap the title or chevron to expand.\n3. Tap a chip to send. An idle session reports it as queued; a running one says it will be handled at the next boundary.\n4. Tap **＋** to add a reply — label and body, save, and it appears on the bar.\n5. Tap **⚙** to manage: edit, delete, reorder, import or export JSON.\n\nFour defaults ship with the plugin and stay deleted if you delete them: continue, continue after interrupt, what should I do next?, continue after restart.\n\n\n\n[5] wenzetan/dsh-llm-newapi — dsh-llm-newapi > Choose a compatible version > Compatibility and upgrades\n### Compatibility and upgrades\n\nPlugin `0.2.0-rc.2-v0.x` supports the **dsh `0.2.0-rc.2` line** and rejects `0.1.7` and older hosts with an explicit upgrade message; `0.1.7-rc.1` users run `0.1.7-rc.1-v0.x`. Compatibility is keyed to the host line rather than one patch: a later `0.2.0-rc` cut is covered as long as its export surface matches — `npm run test:host` compares the installed surface against the checked-in one and fails loudly when it does not, instead of assuming. See the [compatibility assessment (Chinese)](docs/2026-10-04-dsh-0.2.0-rc.2-assessment.md).\n\nBoth lines are GitHub Pre-releases (the plugin has no stable release yet). The host comes from npm while the plugin comes from this repository's tag, so do not assume their versions pair — pick a host line from the table and install the matching tag next to it.\n\n## Install from Git\n\nYou need Node.js, npm and pnpm. Repository CI uses Node.js 24. Install the host with npm, then install the plugin into dsh's `web` profile straight from this repository's tag.\n\n### Current promoted pair (dsh `0.2.0-rc.2`, tag `v0.2.0-rc.2-v0.1`)\n\n```sh\nnpm install -g @deepseek-ai/dsh@0.2.0-rc.2\nnpm install -g pnpm\ndsh plugin --profile web add \"github:wenzetan/dsh-llm-newapi#v0.2.0-rc.2-v0.1\"\n```\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: Do I need DSH installed globally before adding DSH OpenPencil to a profile, and should I install from the `latest` tag or the older `next` one?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2594
+ },
+ "generation": {
+  "text": "Yes, you need DSH installed globally before adding the OpenPencil plugin. The installation command requires the global package `@deepseek-ai/dsh`:\n\n```sh\nnpm install -g @deepseek-ai/dsh@latest\n```\n\nRegarding the version tag, you should install from the `latest` tag to receive the current version. The `next` tag is explicitly not the active release channel:\n\n```sh\ndsh plugin --profile web add @zseven-w/dsh-openpencil@latest\n```\n\nThe passages do not state whether the `next` tag is ever required or if it functions as a valid release channel for the plugin.",
+  "raw_text": "Yes, you need DSH installed globally before adding the OpenPencil plugin. The installation command requires the global package `@deepseek-ai/dsh`:\n\n```sh\nnpm install -g @deepseek-ai/dsh@latest\n```\n\nRegarding the version tag, you should install from the `latest` tag to receive the current version. The `next` tag is explicitly not the active release channel:\n\n```sh\ndsh plugin --profile web add @zseven-w/dsh-openpencil@latest\n```\n\nThe passages do not state whether the `next` tag is ever required or if it functions as a valid release channel for the plugin.",
+  "thinking": "",
+  "prompt_tokens": 2594,
+  "completion_tokens": 138,
+  "ttft_ms": 1054.74,
+  "generation_ms": 9121.21,
+  "decode_ms": 8066.47,
+  "tokens_per_sec": 17.11,
+  "tokens_per_sec_incl_prefill": 15.13,
+  "finish_reason": "stop"
+ },
+ "answer": "Yes, you need DSH installed globally before adding the OpenPencil plugin. The installation command requires the global package `@deepseek-ai/dsh`:\n\n```sh\nnpm install -g @deepseek-ai/dsh@latest\n```\n\nRegarding the version tag, you should install from the `latest` tag to receive the current version. The `next` tag is explicitly not the active release channel:\n\n```sh\ndsh plugin --profile web add @zseven-w/dsh-openpencil@latest\n```\n\nThe passages do not state whether the `next` tag is ever required or if it functions as a valid release channel for the plugin.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "dsh-external/dsh-openpencil",
+   "chunk_id": "md_cap512-3c2caaa86c1d44b1",
+   "heading_path": "Install into DSH",
+   "url": "https://github.com/dsh-external/dsh-openpencil/blob/56650083e8b1ea01c625b73a4a5c15b98ef53965/README.md#install-into-dsh",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 2,
+   "repo": "fan56/dsh-tui-pi",
+   "chunk_id": "md_cap512-989772cf5eabeebe",
+   "heading_path": "dsh-tui-pi > Install and launch",
+   "url": "https://github.com/fan56/dsh-tui-pi/blob/d917ab9b9c2d094d3b9a3ef21e3ef7f5ebd3b02e/README.md#install-and-launch",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "dushudou/dsh-rea",
+   "chunk_id": "md_cap512-9b281865d081b772",
+   "heading_path": "dsh-rea > Install",
+   "url": "https://github.com/dushudou/dsh-rea/blob/2b543f265753c2a46fcdac8e9b18e313c0866ee1/README.md#install",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "idoall/dsh-quick-replies",
+   "chunk_id": "md_cap512-652dea048bee7a28",
+   "heading_path": "Install",
+   "url": "https://github.com/idoall/dsh-quick-replies/blob/HEAD/README.md#install",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "wenzetan/dsh-llm-newapi",
+   "chunk_id": "md_cap512-67ced2561472905c",
+   "heading_path": "dsh-llm-newapi > Choose a compatible version > Compatibility and upgrades",
+   "url": "https://github.com/wenzetan/dsh-llm-newapi/blob/HEAD/README.md#compatibility-and-upgrades",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "Yes, you need DSH installed globally before adding the OpenPencil plugin.",
+   "The installation command requires the global package `@deepseek-ai/dsh`:",
+   "npm install -g @deepseek-ai/dsh@latest",
+   "Regarding the version tag, you should install from the `latest` tag to receive the current version.",
+   "The `next` tag is explicitly not the active release channel:",
+   "dsh plugin --profile web add @zseven-w/dsh-openpencil@latest",
+   "The passages do not state whether the `next` tag is ever required or if it functions as a valid release channel for the plugin."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 0,
+  "n_sentences": 11,
+  "cites_evidence": false,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 101.644,
+  "evidence_ms": 55.5,
+  "generation_ms": 9121.21,
+  "ttft_ms": 1054.74,
+  "end_to_end_ms": 9278.35,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:15:55Z",
+   "generation_ms": 9126.04,
+   "finish_reason": "stop",
+   "completion_tokens": 138
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:15:55Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:15:55Z"
+ }
+}

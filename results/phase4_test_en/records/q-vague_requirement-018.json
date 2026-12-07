@@ -1,0 +1,542 @@
+{
+ "question_id": "q-vague_requirement-018",
+ "task_type": null,
+ "subtype": null,
+ "question": "I want to run an experiment file from the shell, see the plan first without anything executing, then approve it with `--max-usd 1` and my own `--prices` file.",
+ "status": "ok",
+ "retrieval": {
+  "ms": 97.722,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 8.706,
+    "encode_ms": 0.0,
+    "search_ms": 8.269
+   },
+   "dense": {
+    "retrieve_ms": 85.761,
+    "encode_ms": 63.411,
+    "search_ms": 22.344
+   },
+   "fusion_ms": 0.557,
+   "evidence_ms": 0.312,
+   "total_ms": 97.552
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "lisihao/dsh-solar-bench",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-44507f50597a2f3d",
+     "md_cap512-e50a657f44713a9d",
+     "md_cap512-81233dd153400e3e"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "MathieuPortmann/dsh-plan-runner",
+    "rrf_score": 0.133333333333,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-ca2aeb0fd12ce2f7",
+     "md_cap512-df3fe9b009e32fa2",
+     "md_cap512-d27139996557ab97"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "398894496-arch/KRouter",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-a9dbe399fed00e48"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "fishOfOUC/dsh-price-monitor",
+    "rrf_score": 0.119485294118,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-de2d2c5d702c7a68",
+     "md_cap512-c5e171ff29b4d6b1",
+     "md_cap512-50eed28a206a2eea"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "furkancak1r/dsh-composer-plus",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-338fd28556755067",
+     "md_cap512-2bca9f37c5c1e70f",
+     "md_cap512-ee10c601c87b8bda"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "Alice-Marx/dsh-model-router",
+    "rrf_score": 0.114661654135,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-24a7c9ac893bb916",
+     "md_cap512-62369035a269c912",
+     "md_cap512-6fc4d645c6225dc0"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "glitchless-gg/glitchless-dsh",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-777a942453b48d30"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "SenmuuuuW/dsh-diagnostic-tutor",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-61009489454aba8f",
+     "md_cap512-507e2b5a4aa9a27e",
+     "md_cap512-2107f33a125715b8"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "mubaid/dsh-linkedin-agent",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b9d8eac38f2001a0",
+     "md_cap512-0541a67a35264d5f"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "Morriaty-The-Murderer/dsh-plugin-abtest",
+    "rrf_score": 0.090277777778,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-dfde2ff1e0920899"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "lisihao/dsh-solar-bench",
+   "chunk_id": "md_cap512-44507f50597a2f3d",
+   "heading_path": "Solar Benchmarks > Command line",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/lisihao/dsh-solar-bench/blob/HEAD/README.md#command-line",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "be5397aeb7fe25ff403147d21e6fc3e0e55510e5de6239a4bb42756481002058",
+   "readme_path": "README.md",
+   "quote": "## Command line\n\n`lib/cli.js` runs experiment files from a shell, imports DSH 3.x ledgers and lists experiments, as before:\n\n```\nPLUGIN=~/.dsh/profiles/desktop/node_modules/@lisihao/dsh-solar-bench\nnode $PLUGIN/lib/cli.js run experiment.yml            # print the plan; nothing runs (exit 2)\nnode $PLUGIN/lib/cli.js run experiment.yml --yes --max-usd 1 --prices prices.json\nnode $PLUGIN/lib/cli.js import ~/.dsh/bench/<id>\nnode $PLUGIN/lib/cli.js list\n```\n\n## How it was verified\n\nRun on 2026-10-28 unless marked otherwise.\n\n",
+   "full_chars": 525,
+   "sent_chars": 525,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "MathieuPortmann/dsh-plan-runner",
+   "chunk_id": "md_cap512-ca2aeb0fd12ce2f7",
+   "heading_path": "dsh-plan-runner > How it works",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/MathieuPortmann/dsh-plan-runner/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "a5dc8fde0e882830a0809b55fcc07ccfb67a0cd100989136255ca54d44355f9e",
+   "readme_path": "README.md",
+   "quote": "## How it works\n\n1. Choose the **Plan** preset. The agent explores read-only, then records the steps with\n   `plan_begin`, `plan_add_step` (one call per step) and `plan_show`. A step that would exceed 60 %\n   of its model's context window is refused, so it has to be split. The plan is also saved as\n   `PLAN-<name>.md`.\n2. Approve the plan and press **Run step by step** (plan review card, or the strip above the composer).\n   Each step runs in its own conversation (native DSH subagent) with:\n   - its own **model** (see Configuration),\n   - its own **access level**: `read`, `read-shell` (read-only shell commands only), `write`\n     (files, limited to the step's declared outputs) or `full`,\n   - a worker persona and a fixed final report (`Summary / Files / Decisions / Open questions`).\n3. After each step the harness runs the **checks** of the step: `exists: <path>`,\n   `contains: <path> :: <text>`, `words: <path> >= <n>`, `count: <glob> >= <n>`,\n   `command: <shell command>` (exit 0 = ok). Important steps also get a read-only **reviewer** that\n   ends with `VERDICT: OK` or `VERDICT: PROBLEMS - ...`.\n4. A failing step gets **one retry** with the cause and a lesson; after a second failure a finer\n   split is proposed and nothing changes until you accept it.\n5. `for_each` steps run once per file or item, each in a short conversation, and write one result\n   file per item. Steps marked `stop` pause the run so you can check the result.\n6. Loops (the same tool call repeated) abort the step; a plan interrupted by a restart is paused\n   and resumes from the current step.\n\nState is kept in `<working folder>/.plan-<name>/state.json` (readable by humans) and an index of\nplans per conversation in `<DSH_HOME>/plan-runner/index.json`. Files a step overwrites are backed up\nunder `.plan-<name>/backups/`.\n\n",
+   "full_chars": 1817,
+   "sent_chars": 1817,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "398894496-arch/KRouter",
+   "chunk_id": "md_cap512-a9dbe399fed00e48",
+   "heading_path": "KRouter > Install > What it does not do",
+   "repo_rank": 3,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/398894496-arch/KRouter/blob/673007d601ad063653501e5e5dec26a93fbb4df8/README.md#what-it-does-not-do",
+   "citation_status": "pinned_commit",
+   "commit_sha": "673007d601ad063653501e5e5dec26a93fbb4df8",
+   "readme_sha256": "9dc53c0fef4565bdb520b15fcdc7c7cdf60908e33637ed229b9a4faaf748d0f2",
+   "readme_path": "README.md",
+   "quote": "| I want to… | Start here |\n|---|---|\n| see it answer, correct itself and refuse, before installing anything | `krouter demo` (above) |\n| see what it remembers, and why it answered the way it did | [`krouter view`, `krouter why`](#see-what-it-remembers) |\n| give the AI apps I already use a memory | [Install](#install): one line, asks nothing, wires every app it finds (`--minimal`: lookup only, the apps you name) |\n| check which apps it connects to | [Works with](#works-with) |\n| have it read the notes and documents I already have | [Your knowledge base](#it-is-also-your-knowledge-base) |\n| run one memory for my team: a token each, who changed what | [For a team](#for-a-team) |\n| call it from my own code | [From your own code](#from-your-own-code) |\n| check the numbers myself | [Check it yourself](#check-it-yourself) |\n| know exactly what leaves my machine | [What leaves your machine](#what-leaves-your-machine) |\n| read everything this page leaves out (a writer's example, every benchmark section, each app's notes) | [`docs/OVERVIEW.md`](docs/OVERVIEW.md) |\n\n",
+   "full_chars": 1073,
+   "sent_chars": 1073,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "fishOfOUC/dsh-price-monitor",
+   "chunk_id": "md_cap512-de2d2c5d702c7a68",
+   "heading_path": "(preamble)",
+   "repo_rank": 4,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/fishOfOUC/dsh-price-monitor/blob/HEAD/README.md",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "14de6ca65bbe7f2cb5792af15862b712582de62cc0d7ce321a0e6383adc913cf",
+   "readme_path": "README.md",
+   "quote": "description: \"dsh-price-monitor: a dsh-better-sidebar tab that prices a DeepSeek Harness session's provider-reported token usage.\"\nkind: \"user-guide\"\n\n# dsh-price-monitor\n\nSession cost monitoring for DeepSeek Harness: a host-side session projection\nfolds the durable log into a per-attempt token ledger, and a\n[dsh-better-sidebar](https://github.com/topics/dsh-better-sidebar) tab prices\nthat ledger with an official or hand-entered plan.\n\n## Requirements — read this first\n\n**This plugin has no user interface of its own. It renders entirely as a tab of\n[dsh-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar), which\nmust be installed and mounted first.** Without it:\n\n- there is no place for the cost view to appear — this package registers a\n  single sidebar tab and a plan-settings panel, nothing else;\n- the client half refuses to activate, and says so\n  (`dsh-price-monitor requires Better Sidebar features: pluginSettings, stateSubscription`),\n  rather than loading a half-working panel.\n\n| Requirement | Why |\n|---|---|\n| DeepSeek Harness with the `web` profile | the plugin ships a Host half (a session projection and an HTTP route) and a browser half |\n| [dsh-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) **≥ 0.18.0**, mounted and enabled | the tab, the settings panel, the plan catalog's storage, and the projection read all come from its service API (`ctx.betterSidebar`, `stateSubscription`, `pluginSettings`) — see [Install](#install) |\n| A plan for the rates you want to see | the selected plan prices the session; without one, every request is listed as unpriced rather than guessed |\n\nThe host half (the token ledger) works without the sidebar, but nothing reads\nit: the ledger has no UI besides that tab.\n\n",
+   "full_chars": 1758,
+   "sent_chars": 1758,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-338fd28556755067",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "repo_rank": 5,
+   "repo_slot": 1,
+   "focused": false,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "81e20be0237a224b488fa8202e86fc34c9d18c7e51e9a244c5e5fa0451b40f41",
+   "readme_path": "README.md",
+   "quote": "**Can I share the project memory with my team or another agent tool?** Yes, with **Export memory to AGENTS.md** (on by default): in **Open memory**, select the project, then **Export to AGENTS.md**. Check the diff, then **Write AGENTS.md**, and commit the file.\n\n**Can the AI suggest what to keep from a long chat?** Yes, with **Suggest memory notes from a chat** (on by default, while **Project memory** is on): click **Suggest for memory** in the chat header, then **Accept** the notes worth keeping.\n\n**Can I see all my chats as a kanban board and start new ones from it?** Yes, with **Task board** (on by default): open it in the left sidebar. Each chat is a card in **Doing**, **Review** (it waits for you) or **Done**. **New task** opens dsh's new chat in the project, and the board comes back when your first message goes; click **Answer** on an orange card to answer it without opening the chat. **Clear all** in **Done** asks first and takes the finished cards that you read off the board; **Undo** and **Removed (N)** bring them back, and the chats stay in dsh.\n\n**Can I have a personal assistant chat that reminds me and manages my other chats?** Yes, with **Assistant** (on by default): click Damon in the left sidebar. It sets reminders with dsh's scheduled tasks, searches the web, lists and reads your chats, and sends a message to a chat or starts, stops or archives one only after you approve it. Keep your profile in its project memory, topic \"profil\".\n\n",
+   "full_chars": 1472,
+   "sent_chars": 1472,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 23,
+  "selection_policy": "round_robin_repos",
+  "named_repositories": [],
+  "expanded_from_readme": 0,
+  "unique_after_dedupe": 23,
+  "selected": 5,
+  "selected_repos": 5,
+  "dropped_duplicates": 0,
+  "dropped_budget": 7,
+  "truncated_blocks": 0,
+  "focused_repos": [],
+  "sent_tokens": 1735,
+  "prompt_tokens": 2400,
+  "prompt_budget": 2600,
+  "block_cap": 12
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-24a7c9ac893bb916",
+   "repo": "Alice-Marx/dsh-model-router",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-777a942453b48d30",
+   "repo": "glitchless-gg/glitchless-dsh",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-61009489454aba8f",
+   "repo": "SenmuuuuW/dsh-diagnostic-tutor",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-b9d8eac38f2001a0",
+   "repo": "mubaid/dsh-linkedin-agent",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-dfde2ff1e0920899",
+   "repo": "Morriaty-The-Murderer/dsh-plugin-abtest",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e50a657f44713a9d",
+   "repo": "lisihao/dsh-solar-bench",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-df3fe9b009e32fa2",
+   "repo": "MathieuPortmann/dsh-plan-runner",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] lisihao/dsh-solar-bench — Solar Benchmarks > Command line\n## Command line\n\n`lib/cli.js` runs experiment files from a shell, imports DSH 3.x ledgers and lists experiments, as before:\n\n```\nPLUGIN=~/.dsh/profiles/desktop/node_modules/@lisihao/dsh-solar-bench\nnode $PLUGIN/lib/cli.js run experiment.yml            # print the plan; nothing runs (exit 2)\nnode $PLUGIN/lib/cli.js run experiment.yml --yes --max-usd 1 --prices prices.json\nnode $PLUGIN/lib/cli.js import ~/.dsh/bench/<id>\nnode $PLUGIN/lib/cli.js list\n```\n\n## How it was verified\n\nRun on 2026-10-28 unless marked otherwise.\n\n\n\n[2] MathieuPortmann/dsh-plan-runner — dsh-plan-runner > How it works\n## How it works\n\n1. Choose the **Plan** preset. The agent explores read-only, then records the steps with\n   `plan_begin`, `plan_add_step` (one call per step) and `plan_show`. A step that would exceed 60 %\n   of its model's context window is refused, so it has to be split. The plan is also saved as\n   `PLAN-<name>.md`.\n2. Approve the plan and press **Run step by step** (plan review card, or the strip above the composer).\n   Each step runs in its own conversation (native DSH subagent) with:\n   - its own **model** (see Configuration),\n   - its own **access level**: `read`, `read-shell` (read-only shell commands only), `write`\n     (files, limited to the step's declared outputs) or `full`,\n   - a worker persona and a fixed final report (`Summary / Files / Decisions / Open questions`).\n3. After each step the harness runs the **checks** of the step: `exists: <path>`,\n   `contains: <path> :: <text>`, `words: <path> >= <n>`, `count: <glob> >= <n>`,\n   `command: <shell command>` (exit 0 = ok). Important steps also get a read-only **reviewer** that\n   ends with `VERDICT: OK` or `VERDICT: PROBLEMS - ...`.\n4. A failing step gets **one retry** with the cause and a lesson; after a second failure a finer\n   split is proposed and nothing changes until you accept it.\n5. `for_each` steps run once per file or item, each in a short conversation, and write one result\n   file per item. Steps marked `stop` pause the run so you can check the result.\n6. Loops (the same tool call repeated) abort the step; a plan interrupted by a restart is paused\n   and resumes from the current step.\n\nState is kept in `<working folder>/.plan-<name>/state.json` (readable by humans) and an index of\nplans per conversation in `<DSH_HOME>/plan-runner/index.json`. Files a step overwrites are backed up\nunder `.plan-<name>/backups/`.\n\n\n\n[3] 398894496-arch/KRouter — KRouter > Install > What it does not do\n| I want to… | Start here |\n|---|---|\n| see it answer, correct itself and refuse, before installing anything | `krouter demo` (above) |\n| see what it remembers, and why it answered the way it did | [`krouter view`, `krouter why`](#see-what-it-remembers) |\n| give the AI apps I already use a memory | [Install](#install): one line, asks nothing, wires every app it finds (`--minimal`: lookup only, the apps you name) |\n| check which apps it connects to | [Works with](#works-with) |\n| have it read the notes and documents I already have | [Your knowledge base](#it-is-also-your-knowledge-base) |\n| run one memory for my team: a token each, who changed what | [For a team](#for-a-team) |\n| call it from my own code | [From your own code](#from-your-own-code) |\n| check the numbers myself | [Check it yourself](#check-it-yourself) |\n| know exactly what leaves my machine | [What leaves your machine](#what-leaves-your-machine) |\n| read everything this page leaves out (a writer's example, every benchmark section, each app's notes) | [`docs/OVERVIEW.md`](docs/OVERVIEW.md) |\n\n\n\n[4] fishOfOUC/dsh-price-monitor — (preamble)\ndescription: \"dsh-price-monitor: a dsh-better-sidebar tab that prices a DeepSeek Harness session's provider-reported token usage.\"\nkind: \"user-guide\"\n\n# dsh-price-monitor\n\nSession cost monitoring for DeepSeek Harness: a host-side session projection\nfolds the durable log into a per-attempt token ledger, and a\n[dsh-better-sidebar](https://github.com/topics/dsh-better-sidebar) tab prices\nthat ledger with an official or hand-entered plan.\n\n## Requirements — read this first\n\n**This plugin has no user interface of its own. It renders entirely as a tab of\n[dsh-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar), which\nmust be installed and mounted first.** Without it:\n\n- there is no place for the cost view to appear — this package registers a\n  single sidebar tab and a plan-settings panel, nothing else;\n- the client half refuses to activate, and says so\n  (`dsh-price-monitor requires Better Sidebar features: pluginSettings, stateSubscription`),\n  rather than loading a half-working panel.\n\n| Requirement | Why |\n|---|---|\n| DeepSeek Harness with the `web` profile | the plugin ships a Host half (a session projection and an HTTP route) and a browser half |\n| [dsh-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) **≥ 0.18.0**, mounted and enabled | the tab, the settings panel, the plan catalog's storage, and the projection read all come from its service API (`ctx.betterSidebar`, `stateSubscription`, `pluginSettings`) — see [Install](#install) |\n| A plan for the rates you want to see | the selected plan prices the session; without one, every request is listed as unpriced rather than guessed |\n\nThe host half (the token ledger) works without the sidebar, but nothing reads\nit: the ledger has no UI besides that tab.\n\n\n\n[5] furkancak1r/dsh-composer-plus — dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ\n**Can I share the project memory with my team or another agent tool?** Yes, with **Export memory to AGENTS.md** (on by default): in **Open memory**, select the project, then **Export to AGENTS.md**. Check the diff, then **Write AGENTS.md**, and commit the file.\n\n**Can the AI suggest what to keep from a long chat?** Yes, with **Suggest memory notes from a chat** (on by default, while **Project memory** is on): click **Suggest for memory** in the chat header, then **Accept** the notes worth keeping.\n\n**Can I see all my chats as a kanban board and start new ones from it?** Yes, with **Task board** (on by default): open it in the left sidebar. Each chat is a card in **Doing**, **Review** (it waits for you) or **Done**. **New task** opens dsh's new chat in the project, and the board comes back when your first message goes; click **Answer** on an orange card to answer it without opening the chat. **Clear all** in **Done** asks first and takes the finished cards that you read off the board; **Undo** and **Removed (N)** bring them back, and the chats stay in dsh.\n\n**Can I have a personal assistant chat that reminds me and manages my other chats?** Yes, with **Assistant** (on by default): click Damon in the left sidebar. It sets reminders with dsh's scheduled tasks, searches the web, lists and reads your chats, and sends a message to a chat or starts, stops or archives one only after you approve it. Keep your profile in its project memory, topic \"profil\".\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I want to run an experiment file from the shell, see the plan first without anything executing, then approve it with `--max-usd 1` and my own `--prices` file.\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2400
+ },
+ "generation": {
+  "text": "The `lisihao/dsh-solar-bench` repository provides a command-line interface (`lib/cli.js`) that runs experiment files from a shell, imports DSH 3.x ledgers, and lists experiments. To see the plan without executing anything, run:\n\n`node $PLUGIN/lib/cli.js run experiment.yml`\n\nThis command prints the plan and exits with code 2, indicating nothing runs [1].\n\nTo approve the plan and execute it with a maximum budget of 1 USD using a custom prices file, run:\n\n`node $PLUGIN/lib/cli.js run experiment.yml --yes --max-usd 1 --prices prices.json`\n\nThis requires setting the `PLUGIN` environment variable to the path of the plugin, for example: `PLUGIN=~/.dsh/profiles/desktop/node_modules/@lisihao/dsh-solar-bench` [1].\n\nThe `MathieuPortmann/dsh-plan-runner` repository operates differently; it requires manual plan approval via a UI card and step-by-step execution within the DeepSeek Harness interface, rather than a single command-line flag to approve and run [2]. It does not support the specific `--max-usd` and `--prices` command-line arguments used in `lisihao/dsh-solar-bench` [2].",
+  "raw_text": "The `lisihao/dsh-solar-bench` repository provides a command-line interface (`lib/cli.js`) that runs experiment files from a shell, imports DSH 3.x ledgers, and lists experiments. To see the plan without executing anything, run:\n\n`node $PLUGIN/lib/cli.js run experiment.yml`\n\nThis command prints the plan and exits with code 2, indicating nothing runs [1].\n\nTo approve the plan and execute it with a maximum budget of 1 USD using a custom prices file, run:\n\n`node $PLUGIN/lib/cli.js run experiment.yml --yes --max-usd 1 --prices prices.json`\n\nThis requires setting the `PLUGIN` environment variable to the path of the plugin, for example: `PLUGIN=~/.dsh/profiles/desktop/node_modules/@lisihao/dsh-solar-bench` [1].\n\nThe `MathieuPortmann/dsh-plan-runner` repository operates differently; it requires manual plan approval via a UI card and step-by-step execution within the DeepSeek Harness interface, rather than a single command-line flag to approve and run [2]. It does not support the specific `--max-usd` and `--prices` command-line arguments used in `lisihao/dsh-solar-bench` [2].",
+  "thinking": "",
+  "prompt_tokens": 2400,
+  "completion_tokens": 266,
+  "ttft_ms": 1029.28,
+  "generation_ms": 23326.18,
+  "decode_ms": 22296.89,
+  "tokens_per_sec": 11.93,
+  "tokens_per_sec_incl_prefill": 11.4,
+  "finish_reason": "stop"
+ },
+ "answer": "The `lisihao/dsh-solar-bench` repository provides a command-line interface (`lib/cli.js`) that runs experiment files from a shell, imports DSH 3.x ledgers, and lists experiments. To see the plan without executing anything, run:\n\n`node $PLUGIN/lib/cli.js run experiment.yml`\n\nThis command prints the plan and exits with code 2, indicating nothing runs [1].\n\nTo approve the plan and execute it with a maximum budget of 1 USD using a custom prices file, run:\n\n`node $PLUGIN/lib/cli.js run experiment.yml --yes --max-usd 1 --prices prices.json`\n\nThis requires setting the `PLUGIN` environment variable to the path of the plugin, for example: `PLUGIN=~/.dsh/profiles/desktop/node_modules/@lisihao/dsh-solar-bench` [1].\n\nThe `MathieuPortmann/dsh-plan-runner` repository operates differently; it requires manual plan approval via a UI card and step-by-step execution within the DeepSeek Harness interface, rather than a single command-line flag to approve and run [2]. It does not support the specific `--max-usd` and `--prices` command-line arguments used in `lisihao/dsh-solar-bench` [2].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "lisihao/dsh-solar-bench",
+   "chunk_id": "md_cap512-44507f50597a2f3d",
+   "heading_path": "Solar Benchmarks > Command line",
+   "url": "https://github.com/lisihao/dsh-solar-bench/blob/HEAD/README.md#command-line",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "MathieuPortmann/dsh-plan-runner",
+   "chunk_id": "md_cap512-ca2aeb0fd12ce2f7",
+   "heading_path": "dsh-plan-runner > How it works",
+   "url": "https://github.com/MathieuPortmann/dsh-plan-runner/blob/HEAD/README.md#how-it-works",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "398894496-arch/KRouter",
+   "chunk_id": "md_cap512-a9dbe399fed00e48",
+   "heading_path": "KRouter > Install > What it does not do",
+   "url": "https://github.com/398894496-arch/KRouter/blob/673007d601ad063653501e5e5dec26a93fbb4df8/README.md#what-it-does-not-do",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 4,
+   "repo": "fishOfOUC/dsh-price-monitor",
+   "chunk_id": "md_cap512-de2d2c5d702c7a68",
+   "heading_path": "(preamble)",
+   "url": "https://github.com/fishOfOUC/dsh-price-monitor/blob/HEAD/README.md",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 5,
+   "repo": "furkancak1r/dsh-composer-plus",
+   "chunk_id": "md_cap512-338fd28556755067",
+   "heading_path": "dsh-composer-plus — Composer Plus for DeepSeek Harness > FAQ",
+   "url": "https://github.com/furkancak1r/dsh-composer-plus/blob/HEAD/README.md#faq",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "lisihao/dsh-solar-bench",
+    "chunk_id": "md_cap512-44507f50597a2f3d",
+    "heading_path": "Solar Benchmarks > Command line",
+    "citation_status": "head_only",
+    "url": "https://github.com/lisihao/dsh-solar-bench/blob/HEAD/README.md#command-line"
+   },
+   {
+    "number": 2,
+    "repo": "MathieuPortmann/dsh-plan-runner",
+    "chunk_id": "md_cap512-ca2aeb0fd12ce2f7",
+    "heading_path": "dsh-plan-runner > How it works",
+    "citation_status": "head_only",
+    "url": "https://github.com/MathieuPortmann/dsh-plan-runner/blob/HEAD/README.md#how-it-works"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   3,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The `lisihao/dsh-solar-bench` repository provides a command-line interface (`lib/cli.js`) that runs experiment files from a shell, imports DSH 3.x ledgers, and lists experiments.",
+   "To see the plan without executing anything, run:",
+   "`node $PLUGIN/lib/cli.js run experiment.yml`",
+   "To approve the plan and execute it with a maximum budget of 1 USD using a custom prices file, run:",
+   "`node $PLUGIN/lib/cli.js run experiment.yml --yes --max-usd 1 --prices prices.json`",
+   "The `MathieuPortmann/dsh-plan-runner` repository operates differently;"
+  ],
+  "attribution_conflicts": [
+   {
+    "sentence": "It does not support the specific `--max-usd` and `--prices` command-line arguments used in `lisihao/dsh-solar-bench` [2].",
+    "named_repos": [
+     "lisihao/dsh-solar-bench"
+    ],
+    "cited_repos": [
+     "MathieuPortmann/dsh-plan-runner"
+    ]
+   }
+  ],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [
+   {
+    "sentence": "It does not support the specific `--max-usd` and `--prices` command-line arguments used in `lisihao/dsh-solar-bench` [2].",
+    "identifiers": [
+     "--max-usd",
+     "--prices"
+    ],
+    "cited_numbers": [
+     2
+    ]
+   }
+  ],
+  "n_markers": 4,
+  "n_sentences": 10,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 97.722,
+  "evidence_ms": 55.58,
+  "generation_ms": 23326.18,
+  "ttft_ms": 1029.28,
+  "end_to_end_ms": 23479.48,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:56:32Z",
+   "generation_ms": 23330.94,
+   "finish_reason": "stop",
+   "completion_tokens": 266
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:56:32Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:56:32Z"
+ }
+}

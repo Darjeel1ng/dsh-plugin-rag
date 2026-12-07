@@ -1,0 +1,413 @@
+{
+ "question_id": "q-beginner-021",
+ "task_type": null,
+ "subtype": null,
+ "question": "I'm using the DSH desktop app. For dsh-legal-workbench, is the install command `--profile desktop` or `--profile web`, and do I need Obsidian installed or an API key?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 86.442,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 11.164,
+    "encode_ms": 0.0,
+    "search_ms": 11.069
+   },
+   "dense": {
+    "retrieve_ms": 71.831,
+    "encode_ms": 50.258,
+    "search_ms": 20.999
+   },
+   "fusion_ms": 0.596,
+   "evidence_ms": 0.363,
+   "total_ms": 86.282
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "gaog88666-boop/dsh-legal-workbench",
+    "rrf_score": 0.227272727273,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1844fecb01bce23c"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "revive123456/dsh-obsidian-notes",
+    "rrf_score": 0.128419452888,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e2e13e0a13c67833",
+     "md_cap512-13ff494e59957f0e"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "Sal7one/DSH-Design-Studio",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-598ef626011ec7dd"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "2026heshao/dsh-obsidian-board",
+    "rrf_score": 0.118823529412,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-54226ead2249e12e",
+     "md_cap512-88dde0e8c138645a"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "nishuoyang/dsh-workbench-ecs",
+    "rrf_score": 0.115800865801,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-b03a9eedd27b217d",
+     "md_cap512-aa1725f9f918a5ca",
+     "md_cap512-beda60df4aa75c45"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "huyang2024/dsh-openai-api",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-4190ec4f6766fa2c"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "gitByteFree/dsh-pomodoro-pet",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-e14079a22f155f63",
+     "md_cap512-2818ad71c57d50c7"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "pioneer666-user/specdev-workbench",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3596752cad766b04"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "Meatware-Engineering/DSH-AnnotateAnything",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-afab5759aba924c2"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "DedsecLemon/dsh-obsidian",
+    "rrf_score": 0.085714285714,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-c9f5b40782da21d1",
+     "md_cap512-1c7f3b88b3fa93dc",
+     "md_cap512-0199eaca0447df16"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "gaog88666-boop/dsh-legal-workbench",
+   "chunk_id": "md_cap512-1844fecb01bce23c",
+   "heading_path": "dsh-legal-workbench",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/gaog88666-boop/dsh-legal-workbench/blob/HEAD/README.md#dsh-legal-workbench",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "96b986f74f6074083a161dc63b80cfcfdc21bfd6e89050948e64c329c3b901c1",
+   "readme_path": "README.md",
+   "quote": "# dsh-legal-workbench\n\nA right-sidebar workbench for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).\nIt turns your Obsidian notes into a working surface inside the chat window: look up SOPs,\nkeep a glossary, record meetings with live transcription and annotations, and search everything.\n\nAll files stay on your computer. No account, no telemetry. See [PRIVACY.md](./PRIVACY.md).\n\n中文说明见 [README.zh.md](./README.zh.md)。\n\n## Install\n\n**Requires** a DSH installation (0.2.0 or newer — check with `dsh --version`) and network access\n(the package comes from npm).\n\nPick the command that matches your DSH:\n\n**DSH Desktop app**\n\n```sh\ndsh plugin --profile desktop add dsh-legal-workbench\n```\n\n**Self-hosted DSH Web** (on your server)\n\n```sh\ndsh plugin --profile web add dsh-legal-workbench\n```\n\nUsing a custom profile name? Replace `desktop` / `web` with yours (see `~/.dsh/profiles/`).\n\nThen **restart DSH** and click the workbench icon next to the session title, or press `⌥W`.\n\nNo Obsidian required, no API keys, no account.\n\n> Fully verified on macOS only. Other platforms install and run, but the two actions that call\n> system commands (\"open in Obsidian\", \"open console\") may need a config tweak.\n\n## First run\n\nClick the workbench icon next to the session title (or press `⌥W`).\nThe first time, it asks for one thing: the full path of a folder holding your Markdown notes\n(an Obsidian vault, or any folder — the plugin only touches `.md` files).\nFill it in and press save — that's it.\n\nNothing else is required. The optional extras (transcription, usage badges, Pkulaw points)\nstay dormant until you provide your own credentials.\n\n",
+   "full_chars": 1653,
+   "sent_chars": 1653,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "gaog88666-boop/dsh-legal-workbench",
+   "chunk_id": "md_cap512-7aa49a23b81efd10",
+   "heading_path": "dsh-legal-workbench > What you get",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/gaog88666-boop/dsh-legal-workbench/blob/HEAD/README.md#what-you-get",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "96b986f74f6074083a161dc63b80cfcfdc21bfd6e89050948e64c329c3b901c1",
+   "readme_path": "README.md",
+   "quote": "## What you get\n\n| Card | What it does | Needs |\n|---|---|---|\n| SOP | Browse your SOP folder as a tree, read and edit notes in place | a vault |\n| Glossary | One row per term, edit inline, written back to a note | a vault |\n| Recordings | Record, transcribe live, highlight and annotate the transcript, play back | a vault; transcription needs a Volcengine key |\n| Search | Full-text search across notes, transcripts and annotations | a vault |\n| Email | Draft emails from your own rule library | optional: your own skill folder |\n| Usage badge | DeepSeek balance and remaining speech hours | optional: your own keys |\n\n## Where things live\n\n- Your notes and recordings: inside your vault (folders are configurable on the first screen).\n- Plugin configuration: `~/.dsh-workbench/config.json`.\n- Optional credentials: `~/.dsh-workbench/asr.json` (mode 600, never in this repo).\n\n## Keyboard\n\n- `⌥W` — open or close the workbench wherever you are\n- `Esc` — close it\n\n## Notes\n\n- The right sidebar is per-session in DSH. If the workbench cannot dock there, it opens as an\n  overlay instead of failing silently.\n- Transcription is off unless you configure a Volcengine key; recording and playback work without it.\n\n## Troubleshooting\n\n- **The panel opens but stays empty**: click the **refresh** button at the top right of the panel.\n  This is a known first-load issue in 1.1.0; one refresh fixes it.\n- **Clicking the icon does nothing**: some sessions have no right sidebar yet, so the workbench\n  opens as an overlay instead (shortcut `⌥W`).\n- **It asks you to configure something**: it just needs the folder holding your Markdown notes.\n  Fill it in once.\n\n",
+   "full_chars": 1657,
+   "sent_chars": 1657,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "gaog88666-boop/dsh-legal-workbench",
+   "chunk_id": "md_cap512-d039c74f8a8734bc",
+   "heading_path": "dsh-legal-workbench > Known limitations",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/gaog88666-boop/dsh-legal-workbench/blob/HEAD/README.md#known-limitations",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "96b986f74f6074083a161dc63b80cfcfdc21bfd6e89050948e64c329c3b901c1",
+   "readme_path": "README.md",
+   "quote": "## Known limitations\n\n- **Images in notes are not rendered.** They appear as a filename label (e.g. `图片 photo.png`).\n  Everything else in a note (headings, lists, bold, code, tables as text, wikilinks) is shown.\n- Markdown support is deliberately minimal: no HTML, no embedded PDFs, no mermaid rendering.\n- Annotations anchor to the **first line** of a multi-line selection.\n- Highlight colour is fixed (yellow); the storage supports more, the UI does not expose it yet.\n- The reimbursement card only checks that a template exists; it does not parse it yet.\n- Transcribing an imported audio file shows no progress bar.\n- The workbench reads and writes the vault directly. Edits made in Obsidian appear after a refresh,\n  and edits made here appear in Obsidian immediately (same files).\n- DSH gives each session its own right sidebar; if the workbench cannot dock there it opens as an\n  overlay instead of failing silently.\n\n## License\n\nMIT\n",
+   "full_chars": 940,
+   "sent_chars": 940,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 3,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "gaog88666-boop/dsh-legal-workbench"
+  ],
+  "expanded_from_readme": 2,
+  "unique_after_dedupe": 3,
+  "selected": 3,
+  "selected_repos": 1,
+  "dropped_duplicates": 0,
+  "dropped_budget": 0,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "gaog88666-boop/dsh-legal-workbench"
+  ],
+  "sent_tokens": 1080,
+  "prompt_tokens": 1717,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] gaog88666-boop/dsh-legal-workbench — dsh-legal-workbench\n# dsh-legal-workbench\n\nA right-sidebar workbench for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).\nIt turns your Obsidian notes into a working surface inside the chat window: look up SOPs,\nkeep a glossary, record meetings with live transcription and annotations, and search everything.\n\nAll files stay on your computer. No account, no telemetry. See [PRIVACY.md](./PRIVACY.md).\n\n中文说明见 [README.zh.md](./README.zh.md)。\n\n## Install\n\n**Requires** a DSH installation (0.2.0 or newer — check with `dsh --version`) and network access\n(the package comes from npm).\n\nPick the command that matches your DSH:\n\n**DSH Desktop app**\n\n```sh\ndsh plugin --profile desktop add dsh-legal-workbench\n```\n\n**Self-hosted DSH Web** (on your server)\n\n```sh\ndsh plugin --profile web add dsh-legal-workbench\n```\n\nUsing a custom profile name? Replace `desktop` / `web` with yours (see `~/.dsh/profiles/`).\n\nThen **restart DSH** and click the workbench icon next to the session title, or press `⌥W`.\n\nNo Obsidian required, no API keys, no account.\n\n> Fully verified on macOS only. Other platforms install and run, but the two actions that call\n> system commands (\"open in Obsidian\", \"open console\") may need a config tweak.\n\n## First run\n\nClick the workbench icon next to the session title (or press `⌥W`).\nThe first time, it asks for one thing: the full path of a folder holding your Markdown notes\n(an Obsidian vault, or any folder — the plugin only touches `.md` files).\nFill it in and press save — that's it.\n\nNothing else is required. The optional extras (transcription, usage badges, Pkulaw points)\nstay dormant until you provide your own credentials.\n\n\n\n[2] gaog88666-boop/dsh-legal-workbench — dsh-legal-workbench > What you get\n## What you get\n\n| Card | What it does | Needs |\n|---|---|---|\n| SOP | Browse your SOP folder as a tree, read and edit notes in place | a vault |\n| Glossary | One row per term, edit inline, written back to a note | a vault |\n| Recordings | Record, transcribe live, highlight and annotate the transcript, play back | a vault; transcription needs a Volcengine key |\n| Search | Full-text search across notes, transcripts and annotations | a vault |\n| Email | Draft emails from your own rule library | optional: your own skill folder |\n| Usage badge | DeepSeek balance and remaining speech hours | optional: your own keys |\n\n## Where things live\n\n- Your notes and recordings: inside your vault (folders are configurable on the first screen).\n- Plugin configuration: `~/.dsh-workbench/config.json`.\n- Optional credentials: `~/.dsh-workbench/asr.json` (mode 600, never in this repo).\n\n## Keyboard\n\n- `⌥W` — open or close the workbench wherever you are\n- `Esc` — close it\n\n## Notes\n\n- The right sidebar is per-session in DSH. If the workbench cannot dock there, it opens as an\n  overlay instead of failing silently.\n- Transcription is off unless you configure a Volcengine key; recording and playback work without it.\n\n## Troubleshooting\n\n- **The panel opens but stays empty**: click the **refresh** button at the top right of the panel.\n  This is a known first-load issue in 1.1.0; one refresh fixes it.\n- **Clicking the icon does nothing**: some sessions have no right sidebar yet, so the workbench\n  opens as an overlay instead (shortcut `⌥W`).\n- **It asks you to configure something**: it just needs the folder holding your Markdown notes.\n  Fill it in once.\n\n\n\n[3] gaog88666-boop/dsh-legal-workbench — dsh-legal-workbench > Known limitations\n## Known limitations\n\n- **Images in notes are not rendered.** They appear as a filename label (e.g. `图片 photo.png`).\n  Everything else in a note (headings, lists, bold, code, tables as text, wikilinks) is shown.\n- Markdown support is deliberately minimal: no HTML, no embedded PDFs, no mermaid rendering.\n- Annotations anchor to the **first line** of a multi-line selection.\n- Highlight colour is fixed (yellow); the storage supports more, the UI does not expose it yet.\n- The reimbursement card only checks that a template exists; it does not parse it yet.\n- Transcribing an imported audio file shows no progress bar.\n- The workbench reads and writes the vault directly. Edits made in Obsidian appear after a refresh,\n  and edits made here appear in Obsidian immediately (same files).\n- DSH gives each session its own right sidebar; if the workbench cannot dock there it opens as an\n  overlay instead of failing silently.\n\n## License\n\nMIT\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: I'm using the DSH desktop app. For dsh-legal-workbench, is the install command `--profile desktop` or `--profile web`, and do I need Obsidian installed or an API key?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 1717
+ },
+ "generation": {
+  "text": "For the DSH desktop app, the install command is `dsh plugin --profile desktop add dsh-legal-workbench` [1]. You do not need Obsidian installed or an API key; the plugin works without them [1].",
+  "raw_text": "For the DSH desktop app, the install command is `dsh plugin --profile desktop add dsh-legal-workbench` [1]. You do not need Obsidian installed or an API key; the plugin works without them [1].",
+  "thinking": "",
+  "prompt_tokens": 1717,
+  "completion_tokens": 50,
+  "ttft_ms": 788.69,
+  "generation_ms": 4765.92,
+  "decode_ms": 3977.23,
+  "tokens_per_sec": 12.57,
+  "tokens_per_sec_incl_prefill": 10.49,
+  "finish_reason": "stop"
+ },
+ "answer": "For the DSH desktop app, the install command is `dsh plugin --profile desktop add dsh-legal-workbench` [1]. You do not need Obsidian installed or an API key; the plugin works without them [1].",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "gaog88666-boop/dsh-legal-workbench",
+   "chunk_id": "md_cap512-1844fecb01bce23c",
+   "heading_path": "dsh-legal-workbench",
+   "url": "https://github.com/gaog88666-boop/dsh-legal-workbench/blob/HEAD/README.md#dsh-legal-workbench",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "gaog88666-boop/dsh-legal-workbench",
+   "chunk_id": "md_cap512-7aa49a23b81efd10",
+   "heading_path": "dsh-legal-workbench > What you get",
+   "url": "https://github.com/gaog88666-boop/dsh-legal-workbench/blob/HEAD/README.md#what-you-get",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 3,
+   "repo": "gaog88666-boop/dsh-legal-workbench",
+   "chunk_id": "md_cap512-d039c74f8a8734bc",
+   "heading_path": "dsh-legal-workbench > Known limitations",
+   "url": "https://github.com/gaog88666-boop/dsh-legal-workbench/blob/HEAD/README.md#known-limitations",
+   "citation_status": "head_only"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "gaog88666-boop/dsh-legal-workbench",
+    "chunk_id": "md_cap512-1844fecb01bce23c",
+    "heading_path": "dsh-legal-workbench",
+    "citation_status": "head_only",
+    "url": "https://github.com/gaog88666-boop/dsh-legal-workbench/blob/HEAD/README.md#dsh-legal-workbench"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   3
+  ],
+  "uncited_claims": [
+   "You do not need Obsidian installed or an API key;"
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 2,
+  "n_sentences": 3,
+  "cites_evidence": true,
+  "gap_statement": false
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 86.442,
+  "evidence_ms": 23.09,
+  "generation_ms": 4765.92,
+  "ttft_ms": 788.69,
+  "end_to_end_ms": 4875.45,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:19:15Z",
+   "generation_ms": 4772.22,
+   "finish_reason": "stop",
+   "completion_tokens": 50
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:19:15Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:19:15Z"
+ }
+}

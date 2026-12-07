@@ -1,0 +1,565 @@
+{
+ "question_id": "q-technical_power_user-030",
+ "task_type": null,
+ "subtype": null,
+ "question": "What is the exact command sequence to install dsh-community-plugins offline from its release tarball?",
+ "status": "ok",
+ "retrieval": {
+  "ms": 95.964,
+  "timings": {
+   "bm25": {
+    "retrieve_ms": 9.993,
+    "encode_ms": 0.0,
+    "search_ms": 10.104
+   },
+   "dense": {
+    "retrieve_ms": 82.168,
+    "encode_ms": 61.399,
+    "search_ms": 20.623
+   },
+   "fusion_ms": 0.438,
+   "evidence_ms": 0.212,
+   "total_ms": 95.865
+  },
+  "repos": [
+   {
+    "rank": 1,
+    "repo": "HubaKing/dsh-community-plugins",
+    "rrf_score": 0.219696969697,
+    "found_by": [
+     "bm25",
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-995f9736e482fef7",
+     "md_cap512-6a08253da121d4a3",
+     "md_cap512-845605cc8d75620e"
+    ]
+   },
+   {
+    "rank": 2,
+    "repo": "dujar/dsh-community-plugins",
+    "rrf_score": 0.125,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8fbe1f78e2ffe4eb",
+     "md_cap512-a3a5b08d003f6a0b",
+     "md_cap512-0f04cc7470911a51"
+    ]
+   },
+   {
+    "rank": 3,
+    "repo": "1473382/dsh-popper",
+    "rrf_score": 0.115384615385,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-8d835e59a41ea29c"
+    ]
+   },
+   {
+    "rank": 4,
+    "repo": "dujar/dsh-restart",
+    "rrf_score": 0.107142857143,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-3f596070c3de7f05",
+     "md_cap512-c24a14a3703ec628",
+     "md_cap512-6605aa13edca0daf"
+    ]
+   },
+   {
+    "rank": 5,
+    "repo": "DietCokewithSugar/dsh-user-experience",
+    "rrf_score": 0.1,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-7ba02535bf6b2cbb"
+    ]
+   },
+   {
+    "rank": 6,
+    "repo": "LM20230311/dsh-bundles",
+    "rrf_score": 0.09375,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-88e8a491c9255772"
+    ]
+   },
+   {
+    "rank": 7,
+    "repo": "KERBALMans/dsh-modpack",
+    "rrf_score": 0.090909090909,
+    "found_by": [
+     "dense"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-91ee8fd596776146"
+    ]
+   },
+   {
+    "rank": 8,
+    "repo": "Clearailhc/clearai-dsh",
+    "rrf_score": 0.088235294118,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-1684d50c1810bc17"
+    ]
+   },
+   {
+    "rank": 9,
+    "repo": "PensiveFei/dsh-secure-audit",
+    "rrf_score": 0.083333333333,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-03914cba39034442"
+    ]
+   },
+   {
+    "rank": 10,
+    "repo": "SereinHK/dsh-plugin-session-delete",
+    "rrf_score": 0.078947368421,
+    "found_by": [
+     "bm25"
+    ],
+    "evidence_chunk_ids": [
+     "md_cap512-cc6e4e1183ef27fe",
+     "md_cap512-ad2ac9d6b36882f4"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "cite": 1,
+   "repo": "HubaKing/dsh-community-plugins",
+   "chunk_id": "md_cap512-6a08253da121d4a3",
+   "heading_path": "dsh-community-plugins",
+   "repo_rank": 1,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/HubaKing/dsh-community-plugins/blob/HEAD/README.md#dsh-community-plugins",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "36db75ab513a372a655a92586a2b92b214ef24451e972b1e4614816de4f6d84f",
+   "readme_path": "README.md",
+   "quote": "# dsh-community-plugins\n\n> A DeepSeek Harness (dsh) plugin that teaches agents how to discover, evaluate and install **community plugins** — and gives them two tools to check those plugins against the dsh build actually running on this machine: one that stays offline, and one that fetches a package *before* it is installed.\n\n[**English**](README.md) · [**中文**](docs/lang/README_zh.md)\n\n## Scope\n\nThis plugin is **fully adapted to DSH Desktop (DeepSeek Harness Desktop)** and also runs under `dsh web` and other hosts: its skill and both tools register through official public interfaces and use no desktop-only API.\n\nInstallation and judgement follow the **profile that is actually running** by default (read at runtime from the official `profileContext` service's `name` / `dir`). `desktop` and `web` are peer profiles whose `dsh.profile.bundles`, dependencies and `compatibility.json` are independent; an install must target the running one, or the files on disk will be correct while the interface and the runtime change not at all. Measured (2026-09-30, Windows, dsh `0.2.0-rc.2`): the desktop application composes the `desktop` profile, and installing a skin into the `web` profile produced no visible effect.\n\nEvery `--profile web` in this document is an example; on DSH Desktop substitute `--profile desktop`.\n\n",
+   "full_chars": 1320,
+   "sent_chars": 1320,
+   "truncated": false
+  },
+  {
+   "cite": 2,
+   "repo": "dujar/dsh-community-plugins",
+   "chunk_id": "md_cap512-a3a5b08d003f6a0b",
+   "heading_path": "dsh-community-plugins",
+   "repo_rank": 2,
+   "repo_slot": 0,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/dujar/dsh-community-plugins/blob/078107d1d637a2e1fb24dd0048772a657b6c44f3/README.md#dsh-community-plugins",
+   "citation_status": "pinned_commit",
+   "commit_sha": "078107d1d637a2e1fb24dd0048772a657b6c44f3",
+   "readme_sha256": "eb4325d432586f50243e53f292972c67072137068ff3f583b5221072e14ea9ff",
+   "readme_path": "README.md",
+   "quote": "# dsh-community-plugins\n\nEnglish | [简体中文](README.zh-CN.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) web-GUI plugin that adds a **Community plugins** tab to **Settings → Plugins**. It discovers the plugins published under GitHub's [dsh-plugin topic](https://github.com/topics/dsh-plugin), keeps a **local SQLite catalog** of their metadata, refreshes it in the background, and lets you **search, browse, aggregate by tag, and install/uninstall** with one click.\n\nThe tab sits alongside the built-in *Plugin configuration* and *Plugin list* tabs. The built-in *Plugin list* only shows what is already installed; this tab makes the rest of the community discoverable.\n\n## Features\n\n",
+   "full_chars": 715,
+   "sent_chars": 715,
+   "truncated": false
+  },
+  {
+   "cite": 3,
+   "repo": "HubaKing/dsh-community-plugins",
+   "chunk_id": "md_cap512-845605cc8d75620e",
+   "heading_path": "dsh-community-plugins > When a plugin takes effect",
+   "repo_rank": 1,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "retrieved",
+   "selection_score": null,
+   "url": "https://github.com/HubaKing/dsh-community-plugins/blob/HEAD/README.md#when-a-plugin-takes-effect",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "36db75ab513a372a655a92586a2b92b214ef24451e972b1e4614816de4f6d84f",
+   "readme_path": "README.md",
+   "quote": "## When a plugin takes effect\n\nA bundle layer is **composed once, at process startup**. `dsh plugin add` only rewrites the profile's `dsh.profile.bundles` and its dependencies; it does not change the running process's graph. \"Installed successfully\" and \"visible in the interface\" are therefore two independent facts, and a plugin's behaviour may only be judged after the application has been fully quit and started again.\n\nThree states are independent, and only the third proves a plugin is active:\n\n| State | Location | Meaning |\n|---|---|---|\n| Listed | the profile's `dsh.profile.bundles` | maintained by `dsh plugin add` / `remove` |\n| Composed | the profile's `cordis.yml` | the startup composition product |\n| Loaded | the running process's live graph | the only evidence that a plugin is active |\n\n`dsh_plugin_audit` compares the calling process's start instant against the profile configuration and each installed package, reports an activation notice in the report header, and prints an `activation:` line under the affected plugin: a bundle layer written after that instant is not in that process's graph and takes effect only after a restart. This check is advisory and never changes a compatibility verdict.\n\nThe full criteria are in the skill's §7 (when a plugin takes effect) and §8 (the adaptation lines for skin and theme plugins).\n\nThis bundle adds three things to every session:\n\n1. **A skill** (`dsh-community-plugins`) — how to find plugins through the GitHub `dsh-plugin` topic, curated indexes and npm; how to vet one before installing; how to install through the official `dsh plugin` mechanism; how to verify the result.\n2. **An offline tool** (`dsh_plugin_audit`) — compares **installed** plugins against this machine's dsh build and reports, per plugin, what is broken, what is merely risky, and what could not be determined. It fetches nothing.\n3. **A networked tool** (`dsh_plugin_inspect`) — downloads a package's published tarball, verifies it against the registry's published hash, unpacks it into a temporary directory, and judges it **before** it is installed. It never installs anything and never runs the package's lifecycle scripts.\n\n",
+   "full_chars": 2171,
+   "sent_chars": 2171,
+   "truncated": false
+  },
+  {
+   "cite": 4,
+   "repo": "dujar/dsh-community-plugins",
+   "chunk_id": "md_cap512-770a99dda635c93f",
+   "heading_path": "dsh-community-plugins > Features",
+   "repo_rank": 2,
+   "repo_slot": 1,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/dujar/dsh-community-plugins/blob/078107d1d637a2e1fb24dd0048772a657b6c44f3/README.md#features",
+   "citation_status": "pinned_commit",
+   "commit_sha": "078107d1d637a2e1fb24dd0048772a657b6c44f3",
+   "readme_sha256": "eb4325d432586f50243e53f292972c67072137068ff3f583b5221072e14ea9ff",
+   "readme_path": "README.md",
+   "quote": "- **Two views** — **List** (rich cards) and **Grid** (compact cards), with a view switcher in the toolbar; the choice persists per browser.\n- **Categorized tags** — topic tags are grouped into labeled categories (DSH & DeepSeek, AI & Agents, Languages, Web & UI, Data & Storage, Tooling, Trading, Security, and Other) and shown in a compact, scrollable area with its own **filter box**; click a tag to drill into that category, click *All* (or the active-tag ×) to clear it. The umbrella `dsh-plugin` and `deepseek-harness` tags are omitted.\n- **Local SQLite catalog** — plugin metadata is cached in `$DSH_HOME/dsh-community-plugins/catalog.db` (`node:sqlite`). Browsing, searching, sorting and tag aggregation all read this local file, so they are instant and offline.\n- **Stable results** — the result list never reloads on its own. It is re-read only when you change a filter (search text, sort, tag, status filter) or press `Refresh`, and the filters plus the last result set survive switching settings tabs and reloading the page. **Clear filters** in the status row resets search, sort, tags and the status filter in one click.\n- **Status filter** — **All / Installed / Local only** chips, each with a count. *Installed* narrows the community list to plugins that are in this profile (by resolved GitHub repo or package name); *Local only* lists the installed plugins that are **not** in the community catalog at all — private repos, local checkouts, registry packages outside the dsh-plugin topic — each with its **description, version and author read from the installed package's manifest** (`file:`/`link:` specs resolve relative to the profile directory, anything else through the profile's `node_modules`), its install spec, an **Uninstall** button that removes by package name, and — when the package ships one — its **README rendered inline** (a safe minimal markdown subset: headings, bullets, fenced code, bold/italic, http(s) links; everything else is escaped, truncated at 12k chars). **Multiple README variants** (`README.md`, `README.zh-CN.md`, …) become language tabs on the card, so each reader can pick their preferred language. A local plugin whose repo exists on GitHub additionally renders with the **same rich card as catalog",
+   "full_chars": 2251,
+   "sent_chars": 2251,
+   "truncated": false
+  },
+  {
+   "cite": 5,
+   "repo": "HubaKing/dsh-community-plugins",
+   "chunk_id": "md_cap512-9870dbf43c229a28",
+   "heading_path": "dsh-community-plugins > When a plugin takes effect",
+   "repo_rank": 1,
+   "repo_slot": 2,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/HubaKing/dsh-community-plugins/blob/HEAD/README.md#when-a-plugin-takes-effect",
+   "citation_status": "head_only",
+   "commit_sha": null,
+   "readme_sha256": "36db75ab513a372a655a92586a2b92b214ef24451e972b1e4614816de4f6d84f",
+   "readme_path": "README.md",
+   "quote": "The two tools are separate on purpose. The audit's promise is that it touches no network; a flag that sometimes made it fetch would make the promise conditional, and a conditional promise is not one. Two tools, two guarantees, and each says which one it is.\n\n## Why this plugin\n\nDeepSeek Harness provides plugin capabilities through two complementary mechanisms: **Tools** and **Skills**.\n\n| | Tool (e.g. `market_search`) | Skill (registered by this plugin) |\n|---|---|---|\n| Nature | Capability channel: callable functions | Context knowledge: when, why, and how to call |\n| Effect alone | Tool exists, but the agent does not recognize it | No marketplace interface to call |\n\nA marketplace tool alone is not enough, because agent behavior is driven by context knowledge. `web_search` has an intuitive description and is any model's default approach; `market_search` is DSH-specific. Without this skill the agent does not know it exists, does not associate it with installing plugins, and does not understand the local profile layout, the bundle mechanism, the vetting workflow, or the restart requirement.\n\nAnd knowledge alone is not enough either: the ecosystem's one hard practical question — *\"will upgrading dsh break what I have installed?\"* — cannot be answered reliably by hand, because the rc-prerelease rule below defeats eyeballing.\n\n",
+   "full_chars": 1346,
+   "sent_chars": 1346,
+   "truncated": false
+  },
+  {
+   "cite": 6,
+   "repo": "dujar/dsh-community-plugins",
+   "chunk_id": "md_cap512-9817446f15dc2a62",
+   "heading_path": "dsh-community-plugins > Usage",
+   "repo_rank": 2,
+   "repo_slot": 5,
+   "focused": true,
+   "origin": "expanded_readme",
+   "selection_score": null,
+   "url": "https://github.com/dujar/dsh-community-plugins/blob/078107d1d637a2e1fb24dd0048772a657b6c44f3/README.md#usage",
+   "citation_status": "pinned_commit",
+   "commit_sha": "078107d1d637a2e1fb24dd0048772a657b6c44f3",
+   "readme_sha256": "eb4325d432586f50243e53f292972c67072137068ff3f583b5221072e14ea9ff",
+   "readme_path": "README.md",
+   "quote": "## Usage\n\n1. Open **Settings → Plugins → Community plugins**.\n2. Browse the top plugins (by stars), switch between **List / Grid**, and use the **category tags** to drill into a topic.\n3. Type to search — results come from the local cache instantly, and the host refreshes that query from GitHub in the background. Results then stay put until you edit a filter again; **Clear filters** puts you back at the unfiltered list.\n4. Click a card's **fork count** to browse that repo's forks, compare one against upstream on GitHub, and install from it if it carries changes you want.\n5. Click **Install** on a plugin. When it finishes, **restart `dsh web`** and refresh the page (the note under the result explains this). Newly installed plugins appear in the built-in *Plugin list* tab after the restart.\n\n",
+   "full_chars": 801,
+   "sent_chars": 801,
+   "truncated": false
+  }
+ ],
+ "evidence_stats": {
+  "strategy": "v1",
+  "candidates": 29,
+  "selection_policy": "named_repositories",
+  "named_repositories": [
+   "HubaKing/dsh-community-plugins",
+   "dujar/dsh-community-plugins"
+  ],
+  "expanded_from_readme": 23,
+  "unique_after_dedupe": 29,
+  "selected": 6,
+  "selected_repos": 2,
+  "dropped_duplicates": 0,
+  "dropped_budget": 10,
+  "truncated_blocks": 0,
+  "focused_repos": [
+   "HubaKing/dsh-community-plugins",
+   "dujar/dsh-community-plugins"
+  ],
+  "sent_tokens": 1958,
+  "prompt_tokens": 2595,
+  "prompt_budget": 2600,
+  "block_cap": 16
+ },
+ "dropped": [
+  {
+   "chunk_id": "md_cap512-dcf5ec1457e7818c",
+   "repo": "dujar/dsh-community-plugins",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-bd0cfdb99be4ff58",
+   "repo": "HubaKing/dsh-community-plugins",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0f04cc7470911a51",
+   "repo": "dujar/dsh-community-plugins",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-0ff365d0684d7c6d",
+   "repo": "HubaKing/dsh-community-plugins",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-8fbe1f78e2ffe4eb",
+   "repo": "dujar/dsh-community-plugins",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-2ab0cdcafc627704",
+   "repo": "HubaKing/dsh-community-plugins",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e2bd0a4377dc916f",
+   "repo": "HubaKing/dsh-community-plugins",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-1c9a5ef0346fdd96",
+   "repo": "dujar/dsh-community-plugins",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-fd6d376ca075abc3",
+   "repo": "HubaKing/dsh-community-plugins",
+   "reason": "context_budget"
+  },
+  {
+   "chunk_id": "md_cap512-e13a7ac0defe7588",
+   "repo": "dujar/dsh-community-plugins",
+   "reason": "context_budget"
+  }
+ ],
+ "prompt": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about DeepSeek Harness (DSH) plugins using ONLY the numbered README passages supplied by the user.\n\nRules:\n1. Every factual claim (capability, requirement, configuration key, command, limit, default value) must carry the number(s) of the passage(s) that state it in square brackets, immediately after the claim: [2] or [2][5]. Do not collect all citations at the end of the answer.\n2. Use only the passages. Do not use outside knowledge, and never invent configuration keys, commands, versions, URLs, repository names or file paths.\n3. Always write the full owner/repo name (for example alice/dsh-foo) when you name a repository. Never attribute one repository's behaviour, install steps or configuration to another repository.\n4. If the passages answer only part of the question, first answer the supported part with citations, then state which requirement the evidence does not cover, for example: \"The current evidence does not state whether ...\". Never guess to fill the gap, and never infer one property from a different one (for example, do not conclude that a plugin works headless because it \"runs on the host\" or \"is a host plugin\").\n5. Only cite numbers that exist in the passage list. If no passage supports a claim, do not make the claim.\n6. Answer in the same language as the question: a Chinese question gets a Chinese answer, an English question an English answer.\n7. Be compact: no preamble, no restating of the question, no closing summary.\n8. If the passages do not explicitly say that two repositories are the same project, treat them as different projects and compare them as alternatives. Never claim that two repositories are the same, a fork, a rename or a mirror, and never describe what the evidence \"cannot\" do — compare the repositories.\n9. In a comparison, attribute every bullet to exactly one owner/repo. Use \"both\" only when a cited passage positively states the fact for each repository; otherwise write one bullet per repository.\n10. Start with the answer itself, not with a statement about the evidence."
+   },
+   {
+    "role": "user",
+    "content": "Reference passages:\n\n[1] HubaKing/dsh-community-plugins — dsh-community-plugins\n# dsh-community-plugins\n\n> A DeepSeek Harness (dsh) plugin that teaches agents how to discover, evaluate and install **community plugins** — and gives them two tools to check those plugins against the dsh build actually running on this machine: one that stays offline, and one that fetches a package *before* it is installed.\n\n[**English**](README.md) · [**中文**](docs/lang/README_zh.md)\n\n## Scope\n\nThis plugin is **fully adapted to DSH Desktop (DeepSeek Harness Desktop)** and also runs under `dsh web` and other hosts: its skill and both tools register through official public interfaces and use no desktop-only API.\n\nInstallation and judgement follow the **profile that is actually running** by default (read at runtime from the official `profileContext` service's `name` / `dir`). `desktop` and `web` are peer profiles whose `dsh.profile.bundles`, dependencies and `compatibility.json` are independent; an install must target the running one, or the files on disk will be correct while the interface and the runtime change not at all. Measured (2026-09-30, Windows, dsh `0.2.0-rc.2`): the desktop application composes the `desktop` profile, and installing a skin into the `web` profile produced no visible effect.\n\nEvery `--profile web` in this document is an example; on DSH Desktop substitute `--profile desktop`.\n\n\n\n[2] dujar/dsh-community-plugins — dsh-community-plugins\n# dsh-community-plugins\n\nEnglish | [简体中文](README.zh-CN.md)\n\nA [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) web-GUI plugin that adds a **Community plugins** tab to **Settings → Plugins**. It discovers the plugins published under GitHub's [dsh-plugin topic](https://github.com/topics/dsh-plugin), keeps a **local SQLite catalog** of their metadata, refreshes it in the background, and lets you **search, browse, aggregate by tag, and install/uninstall** with one click.\n\nThe tab sits alongside the built-in *Plugin configuration* and *Plugin list* tabs. The built-in *Plugin list* only shows what is already installed; this tab makes the rest of the community discoverable.\n\n## Features\n\n\n\n[3] HubaKing/dsh-community-plugins — dsh-community-plugins > When a plugin takes effect\n## When a plugin takes effect\n\nA bundle layer is **composed once, at process startup**. `dsh plugin add` only rewrites the profile's `dsh.profile.bundles` and its dependencies; it does not change the running process's graph. \"Installed successfully\" and \"visible in the interface\" are therefore two independent facts, and a plugin's behaviour may only be judged after the application has been fully quit and started again.\n\nThree states are independent, and only the third proves a plugin is active:\n\n| State | Location | Meaning |\n|---|---|---|\n| Listed | the profile's `dsh.profile.bundles` | maintained by `dsh plugin add` / `remove` |\n| Composed | the profile's `cordis.yml` | the startup composition product |\n| Loaded | the running process's live graph | the only evidence that a plugin is active |\n\n`dsh_plugin_audit` compares the calling process's start instant against the profile configuration and each installed package, reports an activation notice in the report header, and prints an `activation:` line under the affected plugin: a bundle layer written after that instant is not in that process's graph and takes effect only after a restart. This check is advisory and never changes a compatibility verdict.\n\nThe full criteria are in the skill's §7 (when a plugin takes effect) and §8 (the adaptation lines for skin and theme plugins).\n\nThis bundle adds three things to every session:\n\n1. **A skill** (`dsh-community-plugins`) — how to find plugins through the GitHub `dsh-plugin` topic, curated indexes and npm; how to vet one before installing; how to install through the official `dsh plugin` mechanism; how to verify the result.\n2. **An offline tool** (`dsh_plugin_audit`) — compares **installed** plugins against this machine's dsh build and reports, per plugin, what is broken, what is merely risky, and what could not be determined. It fetches nothing.\n3. **A networked tool** (`dsh_plugin_inspect`) — downloads a package's published tarball, verifies it against the registry's published hash, unpacks it into a temporary directory, and judges it **before** it is installed. It never installs anything and never runs the package's lifecycle scripts.\n\n\n\n[4] dujar/dsh-community-plugins — dsh-community-plugins > Features\n- **Two views** — **List** (rich cards) and **Grid** (compact cards), with a view switcher in the toolbar; the choice persists per browser.\n- **Categorized tags** — topic tags are grouped into labeled categories (DSH & DeepSeek, AI & Agents, Languages, Web & UI, Data & Storage, Tooling, Trading, Security, and Other) and shown in a compact, scrollable area with its own **filter box**; click a tag to drill into that category, click *All* (or the active-tag ×) to clear it. The umbrella `dsh-plugin` and `deepseek-harness` tags are omitted.\n- **Local SQLite catalog** — plugin metadata is cached in `$DSH_HOME/dsh-community-plugins/catalog.db` (`node:sqlite`). Browsing, searching, sorting and tag aggregation all read this local file, so they are instant and offline.\n- **Stable results** — the result list never reloads on its own. It is re-read only when you change a filter (search text, sort, tag, status filter) or press `Refresh`, and the filters plus the last result set survive switching settings tabs and reloading the page. **Clear filters** in the status row resets search, sort, tags and the status filter in one click.\n- **Status filter** — **All / Installed / Local only** chips, each with a count. *Installed* narrows the community list to plugins that are in this profile (by resolved GitHub repo or package name); *Local only* lists the installed plugins that are **not** in the community catalog at all — private repos, local checkouts, registry packages outside the dsh-plugin topic — each with its **description, version and author read from the installed package's manifest** (`file:`/`link:` specs resolve relative to the profile directory, anything else through the profile's `node_modules`), its install spec, an **Uninstall** button that removes by package name, and — when the package ships one — its **README rendered inline** (a safe minimal markdown subset: headings, bullets, fenced code, bold/italic, http(s) links; everything else is escaped, truncated at 12k chars). **Multiple README variants** (`README.md`, `README.zh-CN.md`, …) become language tabs on the card, so each reader can pick their preferred language. A local plugin whose repo exists on GitHub additionally renders with the **same rich card as catalog\n\n[5] HubaKing/dsh-community-plugins — dsh-community-plugins > When a plugin takes effect\nThe two tools are separate on purpose. The audit's promise is that it touches no network; a flag that sometimes made it fetch would make the promise conditional, and a conditional promise is not one. Two tools, two guarantees, and each says which one it is.\n\n## Why this plugin\n\nDeepSeek Harness provides plugin capabilities through two complementary mechanisms: **Tools** and **Skills**.\n\n| | Tool (e.g. `market_search`) | Skill (registered by this plugin) |\n|---|---|---|\n| Nature | Capability channel: callable functions | Context knowledge: when, why, and how to call |\n| Effect alone | Tool exists, but the agent does not recognize it | No marketplace interface to call |\n\nA marketplace tool alone is not enough, because agent behavior is driven by context knowledge. `web_search` has an intuitive description and is any model's default approach; `market_search` is DSH-specific. Without this skill the agent does not know it exists, does not associate it with installing plugins, and does not understand the local profile layout, the bundle mechanism, the vetting workflow, or the restart requirement.\n\nAnd knowledge alone is not enough either: the ecosystem's one hard practical question — *\"will upgrading dsh break what I have installed?\"* — cannot be answered reliably by hand, because the rc-prerelease rule below defeats eyeballing.\n\n\n\n[6] dujar/dsh-community-plugins — dsh-community-plugins > Usage\n## Usage\n\n1. Open **Settings → Plugins → Community plugins**.\n2. Browse the top plugins (by stars), switch between **List / Grid**, and use the **category tags** to drill into a topic.\n3. Type to search — results come from the local cache instantly, and the host refreshes that query from GitHub in the background. Results then stay put until you edit a filter again; **Clear filters** puts you back at the unfiltered list.\n4. Click a card's **fork count** to browse that repo's forks, compare one against upstream on GitHub, and install from it if it carries changes you want.\n5. Click **Install** on a plugin. When it finishes, **restart `dsh web`** and refresh the page (the note under the result explains this). Newly installed plugins appear in the built-in *Plugin list* tab after the restart.\n\n\n\nThe question is in English. Write the whole answer in English, keeping repository names, configuration keys and commands exactly as they appear in the passages.\nQuestion: What is the exact command sequence to install dsh-community-plugins offline from its release tarball?\n\nAnswer with inline [n] citations:"
+   }
+  ],
+  "tokens": 2595
+ },
+ "generation": {
+  "text": "The provided passages do not contain an exact command sequence to install `dsh-community-plugins` offline from its release tarball.\n\nThe passages describe the plugin's capabilities and usage within the DeepSeek Harness environment but do not specify the installation commands for the plugin itself.\n\n*   **Passage [1]** states the plugin is a \"DeepSeek Harness (dsh) plugin that teaches agents how to discover, evaluate and install **community plugins**\" and mentions it has tools to check plugins against the dsh build, but it does not provide installation instructions for the plugin package.\n*   **Passage [3]** mentions that `dsh plugin add` rewrites the profile's `dsh.profile.bundles` and dependencies, and that a bundle layer is composed at process startup, but it does not provide the specific command syntax or steps to install the `dsh-community-plugins` package itself.\n*   **Passage [6]** describes the user interface usage (opening Settings, browsing, searching, clicking Install) for the plugin's GUI, but does not provide a command-line installation sequence.\n\nTherefore, the evidence does not cover the exact command sequence to install the plugin offline from a tarball.",
+  "raw_text": "The provided passages do not contain an exact command sequence to install `dsh-community-plugins` offline from its release tarball.\n\nThe passages describe the plugin's capabilities and usage within the DeepSeek Harness environment but do not specify the installation commands for the plugin itself.\n\n*   **Passage [1]** states the plugin is a \"DeepSeek Harness (dsh) plugin that teaches agents how to discover, evaluate and install **community plugins**\" and mentions it has tools to check plugins against the dsh build, but it does not provide installation instructions for the plugin package.\n*   **Passage [3]** mentions that `dsh plugin add` rewrites the profile's `dsh.profile.bundles` and dependencies, and that a bundle layer is composed at process startup, but it does not provide the specific command syntax or steps to install the `dsh-community-plugins` package itself.\n*   **Passage [6]** describes the user interface usage (opening Settings, browsing, searching, clicking Install) for the plugin's GUI, but does not provide a command-line installation sequence.\n\nTherefore, the evidence does not cover the exact command sequence to install the plugin offline from a tarball.",
+  "thinking": "",
+  "prompt_tokens": 2595,
+  "completion_tokens": 247,
+  "ttft_ms": 979.16,
+  "generation_ms": 22459.45,
+  "decode_ms": 21480.29,
+  "tokens_per_sec": 11.5,
+  "tokens_per_sec_incl_prefill": 11.0,
+  "finish_reason": "stop"
+ },
+ "answer": "The provided passages do not contain an exact command sequence to install `dsh-community-plugins` offline from its release tarball.\n\nThe passages describe the plugin's capabilities and usage within the DeepSeek Harness environment but do not specify the installation commands for the plugin itself.\n\n*   **Passage [1]** states the plugin is a \"DeepSeek Harness (dsh) plugin that teaches agents how to discover, evaluate and install **community plugins**\" and mentions it has tools to check plugins against the dsh build, but it does not provide installation instructions for the plugin package.\n*   **Passage [3]** mentions that `dsh plugin add` rewrites the profile's `dsh.profile.bundles` and dependencies, and that a bundle layer is composed at process startup, but it does not provide the specific command syntax or steps to install the `dsh-community-plugins` package itself.\n*   **Passage [6]** describes the user interface usage (opening Settings, browsing, searching, clicking Install) for the plugin's GUI, but does not provide a command-line installation sequence.\n\nTherefore, the evidence does not cover the exact command sequence to install the plugin offline from a tarball.",
+ "citation_map": [
+  {
+   "number": 1,
+   "repo": "HubaKing/dsh-community-plugins",
+   "chunk_id": "md_cap512-6a08253da121d4a3",
+   "heading_path": "dsh-community-plugins",
+   "url": "https://github.com/HubaKing/dsh-community-plugins/blob/HEAD/README.md#dsh-community-plugins",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 2,
+   "repo": "dujar/dsh-community-plugins",
+   "chunk_id": "md_cap512-a3a5b08d003f6a0b",
+   "heading_path": "dsh-community-plugins",
+   "url": "https://github.com/dujar/dsh-community-plugins/blob/078107d1d637a2e1fb24dd0048772a657b6c44f3/README.md#dsh-community-plugins",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 3,
+   "repo": "HubaKing/dsh-community-plugins",
+   "chunk_id": "md_cap512-845605cc8d75620e",
+   "heading_path": "dsh-community-plugins > When a plugin takes effect",
+   "url": "https://github.com/HubaKing/dsh-community-plugins/blob/HEAD/README.md#when-a-plugin-takes-effect",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 4,
+   "repo": "dujar/dsh-community-plugins",
+   "chunk_id": "md_cap512-770a99dda635c93f",
+   "heading_path": "dsh-community-plugins > Features",
+   "url": "https://github.com/dujar/dsh-community-plugins/blob/078107d1d637a2e1fb24dd0048772a657b6c44f3/README.md#features",
+   "citation_status": "pinned_commit"
+  },
+  {
+   "number": 5,
+   "repo": "HubaKing/dsh-community-plugins",
+   "chunk_id": "md_cap512-9870dbf43c229a28",
+   "heading_path": "dsh-community-plugins > When a plugin takes effect",
+   "url": "https://github.com/HubaKing/dsh-community-plugins/blob/HEAD/README.md#when-a-plugin-takes-effect",
+   "citation_status": "head_only"
+  },
+  {
+   "number": 6,
+   "repo": "dujar/dsh-community-plugins",
+   "chunk_id": "md_cap512-9817446f15dc2a62",
+   "heading_path": "dsh-community-plugins > Usage",
+   "url": "https://github.com/dujar/dsh-community-plugins/blob/078107d1d637a2e1fb24dd0048772a657b6c44f3/README.md#usage",
+   "citation_status": "pinned_commit"
+  }
+ ],
+ "checks": {
+  "citations": [
+   {
+    "number": 1,
+    "repo": "HubaKing/dsh-community-plugins",
+    "chunk_id": "md_cap512-6a08253da121d4a3",
+    "heading_path": "dsh-community-plugins",
+    "citation_status": "head_only",
+    "url": "https://github.com/HubaKing/dsh-community-plugins/blob/HEAD/README.md#dsh-community-plugins"
+   },
+   {
+    "number": 3,
+    "repo": "HubaKing/dsh-community-plugins",
+    "chunk_id": "md_cap512-845605cc8d75620e",
+    "heading_path": "dsh-community-plugins > When a plugin takes effect",
+    "citation_status": "head_only",
+    "url": "https://github.com/HubaKing/dsh-community-plugins/blob/HEAD/README.md#when-a-plugin-takes-effect"
+   },
+   {
+    "number": 6,
+    "repo": "dujar/dsh-community-plugins",
+    "chunk_id": "md_cap512-9817446f15dc2a62",
+    "heading_path": "dsh-community-plugins > Usage",
+    "citation_status": "pinned_commit",
+    "url": "https://github.com/dujar/dsh-community-plugins/blob/078107d1d637a2e1fb24dd0048772a657b6c44f3/README.md#usage"
+   }
+  ],
+  "invalid_numbers": [],
+  "uncited_numbers": [
+   2,
+   4,
+   5
+  ],
+  "uncited_claims": [
+   "The provided passages do not contain an exact command sequence to install `dsh-community-plugins` offline from its release tarball.",
+   "The passages describe the plugin's capabilities and usage within the DeepSeek Harness environment but do not specify the installation commands for the plugin itself.",
+   "Therefore, the evidence does not cover the exact command sequence to install the plugin offline from a tarball."
+  ],
+  "attribution_conflicts": [],
+  "shared_claims_single_source": [],
+  "unverified_identifiers": [],
+  "n_markers": 3,
+  "n_sentences": 6,
+  "cites_evidence": true,
+  "gap_statement": true
+ },
+ "budget": {
+  "max_context_tokens": 2944,
+  "max_new_tokens": 280,
+  "prompt_safety_margin": 64,
+  "prompt_budget": 2600,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "depth": 10,
+  "preset": "phase4b (prompt_budget=2600, max_new_tokens=280)"
+ },
+ "config": {
+  "eval_sha256": "0a75d35feef69e1b21dde507836e33c78fd8bfaeba512ffd51cc9054bbbf77fb",
+  "dataset_id": "sha256:ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "corpus_sha256": "ef566c55ae1a175a26b988ab50a790bad39807f77742da357118193ac858168c",
+  "chunks_sha256": "1b39ca6aab1b35c7ff229461dddcb3519e4a339f87bb63529c54c65f0607e6fd",
+  "content_store_sha256": "a18df59e66f2ff9468756889f2d127d0e4bcda0d72dbd10e1bd96dc2227e2188",
+  "hybrid_config_sha256": "8c2ec6f9aaabde3f75d274bd3522c3a28d5751ab759d426a21c493112fcca0e6",
+  "hybrid_selection_sha256": "92c92203325b6a0c00a0856fb43278211d95f7dbdbfd52b60e33d13b58540fea",
+  "selection_label": "bm25_x1.5",
+  "rrf_k": 10,
+  "weights": {
+   "bm25": 1.5,
+   "dense": 1.0
+  },
+  "candidate_depth": 100,
+  "final_depth": 10,
+  "strategy": "v1",
+  "expand_named": true,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "prompt_budget": 2600,
+  "max_new_tokens": 280,
+  "max_chunk_tokens": 900,
+  "max_blocks": 12,
+  "max_blocks_named": 16,
+  "system_prompt_sha256": "fe5d2f68b9059a9ff6dac55dbb03f917020ab5dc3f61d52dbbb950977518f018",
+  "rubric_sha256": "e93e385ed43f7282bd3ab376a828246bc1c0befd413f8e12ab5d5a5fef890aae",
+  "questions_input_sha256": "0faef0cc5c50f30610dbdd6e61ef375816f5cace9bb7d58c1fa11506bcdc5944",
+  "code": {
+   "scripts/hybridlib.py": "bc6d35c2c4f4233153176037e7b59203ed5c39cb911ef90d841eb380e2d9afcf",
+   "scripts/raglib.py": "1e281e2219d0fdc22a20f20a4147ef49214af487b65c3c18b1857d4f3f80cb23",
+   "scripts/localgen.py": "f960ce09a0a46dcd3c6392b4268bd8e11d3f5e203c47303b4a117b5541beadc8",
+   "scripts/ask_readme.py": "6b11222f1312ac12ca11dbfa43626b6de6e8d534bdf80ae69242a2d846166a6d",
+   "scripts/content_store.py": "34f74c4fad9116b31168fc768719f771cac07b16f79432174045897ecbb3dc9f",
+   "scripts/phase4_test_en_lib.py": "1dab76c77abf0cd9815698f45e5ffaadc207b38ce560e5dae3dd08f082a04514",
+   "scripts/run_phase4_test_en.py": "345026171e5cefda0340f123d9e36e32de218003b83753adb0d8dca574be8a80"
+  }
+ },
+ "timings": {
+  "retrieval_ms": 95.964,
+  "evidence_ms": 73.03,
+  "generation_ms": 22459.45,
+  "ttft_ms": 979.16,
+  "end_to_end_ms": 22628.44,
+  "note": "retrieval_ms measured in the separate retrieve stage; end_to_end_ms is the sum of stages, not wall clock"
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "error": null,
+   "at": "2026-12-06T14:47:07Z",
+   "generation_ms": 22464.68,
+   "finish_reason": "stop",
+   "completion_tokens": 247
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-06T14:12:55Z",
+  "updated_at": "2026-12-06T14:47:07Z",
+  "model_load_s": 13.26,
+  "warmup_s": 15.98,
+  "model": {
+   "backend": "transformers",
+   "model": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "params_b": 4.206,
+   "dtype": "bfloat16",
+   "quantization": "none (bf16)",
+   "device": "NVIDIA GeForce RTX 5070",
+   "capability": "12.0",
+   "torch": "2.13.0+cu130",
+   "torch_cuda": "13.0",
+   "vram_free_gb_after_load": 2.27,
+   "vram_total_gb": 12.79,
+   "enable_thinking": false,
+   "loaded_from": "C:\\Users\\Darjeel1ng\\OneDrive - Northeastern University\\Attachments\\cs 6120\\final project\\dsh-readme-rag\\.hf-cache\\hub\\models--Qwen--Qwen3.5-4B\\snapshots\\851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "loaded_offline": true,
+   "load_tokenizer_s": 0.48,
+   "load_model_s": 4.21,
+   "attn_fastpath": "torch fallback (flash-linear-attention/causal-conv1d absent)"
+  },
+  "phases": "retrieve stage separate",
+  "first_success_at": "2026-12-06T14:47:07Z"
+ }
+}
